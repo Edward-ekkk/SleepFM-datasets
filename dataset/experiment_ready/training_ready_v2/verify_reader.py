@@ -53,6 +53,6 @@ def main():
       'accepted_records_exercised':len(results),'per_dataset':dict(Counter(r['record_key'].split(':')[0] for r in results)),
       'held_records_checked':len(held),'all_active_held_records_rejected':rejected==len(held),'wrong_domain_rejected':True,'reader_sha256':sha(folder/'reader.py'),
       'registry_sha256':sha(folder/'registry.jsonl'),'records':results}
-    args.output.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8');print(json.dumps({k:v for k,v in result.items() if k!='records'}),flush=True)
+    args.output.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8',newline='\n');print(json.dumps({k:v for k,v in result.items() if k!='records'}),flush=True)
 
 if __name__=='__main__':main()
