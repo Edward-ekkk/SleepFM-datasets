@@ -1,0 +1,349 @@
+{
+  "round": 199,
+  "checked_UTC": "2026-12-02T21:20:47.863671+00:00",
+  "status": "PASS_COMPLETE_ATTACHMENTS_AND_MODEL_NOT_NEW_RECORDINGS",
+  "complete_primary_attachments": 3,
+  "primary_attachment_bytes": 8908201,
+  "items": [
+    {
+      "name": "Citherlet_AJPHeart_Supplemental_Table_S1.docx",
+      "bytes": 29858,
+      "sha256": "d9cdb993e15f84d715866c654575b40f3aa9bc392f17fa9b719175c643ea40b8",
+      "publisher_md5_verified": true,
+      "url": "https://zenodo.org/api/records/23189145/files/Citherlet_AJPHeart_Supplemental_Table_S1.docx/content",
+      "format": "DOCX",
+      "all_xml_parts_parsed": 12,
+      "tables": 2,
+      "paragraphs": 174,
+      "zip_crc": "PASS",
+      "embedded_objects": [],
+      "finding": "Full native text is ANOVA/mixed-effect statistics for hypoxia/hypercapnia versus normoxia; no continuous waveform arrays or event onset/duration timeline. No document layout-render claim."
+    },
+    {
+      "name": "Citherlet_AJPHeart_Supplemental_Figure_S1.png",
+      "bytes": 8485293,
+      "sha256": "c3d2296362e281c03e6e06576e00d47e4eada245a9a8a98219a7f36b6816db93",
+      "publisher_md5_verified": true,
+      "url": "https://zenodo.org/api/records/23189145/files/Citherlet_AJPHeart_Supplemental_Figure_S1.png/content",
+      "format": "PNG",
+      "image_dimensions": [
+        3375,
+        4219
+      ],
+      "all_pixels_decoded": true,
+      "animated": false,
+      "finding": "Official manifest/description identifies Supplemental FigureS1 experimental-protocol overview. PNG signature and all pixels decoded; no native sampled signals or event table format. Image display tool discarded image due output limit; no visual-content verification claimed."
+    },
+    {
+      "name": "actigraphy_polysomnography_insomnia_systematic-review_20260225_Orth_V1.rtf.rtf",
+      "format": "RTF",
+      "declared_MIME": "application/msword",
+      "bytes": 393050,
+      "sha256": "d59aba002c13c18fcc15edd4aa4ff3672c86bca6646ab3e122a78d24392a0ed6",
+      "publisher_md5_verified": true,
+      "url": "https://borealisdata.ca/api/access/datafile/1060282",
+      "native_text_characters": 18930,
+      "object_controls": 0,
+      "picture_controls": 4,
+      "embedded_picture_semantics_checked": false,
+      "finding": "Complete native RTF text contains literature-search strings and database hit counts for actigraphy/polysomnography/insomnia. Search-result counts and clinical keywords do not represent participant recordings. Not a raw PSG or manual-event data package. MIMEapplication/msword is not used to infer binaryDOC; RTF magic and parser govern."
+    }
+  ],
+  "model_checkpoint": {
+    "name": "best_preapnea_model.h5",
+    "bytes": 186008,
+    "sha256": "e645bfc7602e7ed6de5840bd6b7f2f726a1b2bef258b2ee33909fcda090dc98a",
+    "git_blob_sha": "0728a563739f5fd23deafed1e7d4d336dee13904",
+    "whole_object_hash_verified": true,
+    "groups": [
+      "model_weights",
+      "optimizer_weights"
+    ],
+    "datasets": [
+      {
+        "path": "model_weights/conv1d_6/conv1d_6/bias:0",
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/conv1d_6/conv1d_6/kernel:0",
+        "shape": [
+          5,
+          2,
+          16
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/conv1d_7/conv1d_7/bias:0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/conv1d_7/conv1d_7/kernel:0",
+        "shape": [
+          5,
+          16,
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/conv1d_8/conv1d_8/bias:0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/conv1d_8/conv1d_8/kernel:0",
+        "shape": [
+          3,
+          32,
+          64
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/dense_4/dense_4/bias:0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/dense_4/dense_4/kernel:0",
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/dense_5/dense_5/bias:0",
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "model_weights/dense_5/dense_5/kernel:0",
+        "shape": [
+          32,
+          1
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_6/bias/m:0",
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_6/bias/v:0",
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_6/kernel/m:0",
+        "shape": [
+          5,
+          2,
+          16
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_6/kernel/v:0",
+        "shape": [
+          5,
+          2,
+          16
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_7/bias/m:0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_7/bias/v:0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_7/kernel/m:0",
+        "shape": [
+          5,
+          16,
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_7/kernel/v:0",
+        "shape": [
+          5,
+          16,
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_8/bias/m:0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_8/bias/v:0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_8/kernel/m:0",
+        "shape": [
+          3,
+          32,
+          64
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/conv1d_8/kernel/v:0",
+        "shape": [
+          3,
+          32,
+          64
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/dense_4/bias/m:0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/dense_4/bias/v:0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/dense_4/kernel/m:0",
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/dense_4/kernel/v:0",
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/dense_5/bias/m:0",
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/dense_5/bias/v:0",
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/dense_5/kernel/m:0",
+        "shape": [
+          32,
+          1
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/dense_5/kernel/v:0",
+        "shape": [
+          32,
+          1
+        ],
+        "dtype": "float32",
+        "finite": true
+      },
+      {
+        "path": "optimizer_weights/Adam/iter:0",
+        "shape": [],
+        "dtype": "int64",
+        "finite": true
+      }
+    ],
+    "model_class": "Functional",
+    "input_shape": [
+      null,
+      200,
+      2
+    ],
+    "finding": "CompleteHDF5 contains Keras model/optimizer weights and JSONconfiguration. Not raw participant signals. Read withh5py only; no model deserialization or codeexecution."
+  },
+  "model_bytes": 186008,
+  "existing_source_alias": {
+    "source_doi": "10.5281/zenodo.23189145",
+    "canonical_existing_doi": "10.5281/zenodo.21793092",
+    "evidence": "Official supplementaldepositdescriptionandrelated_identifiers explicitly reference existing raw-data DOI. NativeDOCXisstatisticaloutput ofsameawakebreathingexperiment;notnewcohort."
+  },
+  "new_admitted_records": 0
+}

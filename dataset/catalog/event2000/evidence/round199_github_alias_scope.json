@@ -1,0 +1,325 @@
+{
+  "round": 199,
+  "checked_UTC": "2026-12-02T21:17:55.954516+00:00",
+  "status": "PASS_SOURCE_ALIASES_AND_CANONICAL_OBJECT_DEDUP",
+  "repositories": [
+    {
+      "repo": "RafaRaditya/sleep-apnea",
+      "pinned_ref": "6a1829164f80a669c2717d83cb45eecec4b4a16b",
+      "entries": 86,
+      "blobs": 81,
+      "manifest_records": 51,
+      "manifest_by_existing_cohort": {
+        "apnea-ecg": 8,
+        "slpdb": 18,
+        "ucddb": 25
+      },
+      "payload_npz_present": false,
+      "finding": "Complete tree has sidecar JSON, derived manifests/figures and code. README describes ECG plus one respiratory channel at100Hz with30s labels; described NPZ waveforms are absent from pinned tree. Canonical51 referenced records are8ApneaECG+18SLPDB+25UCDDB, not new acquisitions."
+    },
+    {
+      "repo": "kenwillg/Pre-Apnea-Prediction",
+      "pinned_ref": "d134617e78cb38b58f659293e07d20dd73dd566e",
+      "entries": 393,
+      "blobs": 386,
+      "HuGCDN_exact_object_matches": 249,
+      "HuGCDN_prior_repo": "happy2234/ECG-Based-Sleep-Apnea-Detection",
+      "HuGCDN_prior_ref": "833a516f60b2e91f0219c762cfa21804d852a21c",
+      "UCDDB_canonical_REC_exact_matches": 25,
+      "UCDDB_whole_original_bytes_compared": 805861632,
+      "fixed_lifecard_exports": 25,
+      "finding": "All249HuGCDN MAT object hashes/sizes match existing mirror. All25REC blobs independently matched to existing official-checksum-bound UCDDB original bodies. Twenty-five additional fixed Lifecard EDFs are header-edited ECG exports described by notebook code, not new nights; their full bodies were not rechecked here. Model checkpoint is reviewed separately."
+    }
+  ],
+  "verified_texts": [
+    {
+      "path": "code/README.md",
+      "tree_index": 0,
+      "bytes": 4044,
+      "git_blob_sha": "95e7351e55c4e6e754393d8041304961f489ca33",
+      "sha256": "3573e98fbff84eea0ab9a01e7808614b92ba065d627815a0557c65d8bd9ccc06",
+      "full_utf8_body_verified": true
+    },
+    {
+      "path": "outputs/harmonized/README.md",
+      "tree_index": 0,
+      "bytes": 7216,
+      "git_blob_sha": "c694ae6a7fd1c7b7c0f72956918b112d1bb31055",
+      "sha256": "880f29133d28c152593587cd97f6313426f37237f8dc07e5be9fecc161362a82",
+      "full_utf8_body_verified": true
+    },
+    {
+      "path": "outputs/data_dictionary.md",
+      "tree_index": 0,
+      "bytes": 4760,
+      "git_blob_sha": "a53b6ea7c953d27b9ea04659b689b5c31c569e18",
+      "sha256": "88c1ac1d6bda2c9c0740a13fdc7e8aaaafd0b9a355e346995bdec95b5c39b3ff",
+      "full_utf8_body_verified": true
+    },
+    {
+      "path": "outputs/harmonized/manifest.csv",
+      "tree_index": 0,
+      "bytes": 9887,
+      "git_blob_sha": "4b74b23588cc20d7a0c6e49fe92c8e27d47192e6",
+      "sha256": "d39a2bd559be8ca5f30b750e0246acdeddff2fad7ae9910b5cde49ce1644484b",
+      "full_utf8_body_verified": true
+    },
+    {
+      "path": "outputs/harmonized/signals/ucddb__ucddb002.json",
+      "tree_index": 0,
+      "bytes": 1763,
+      "git_blob_sha": "0e92be440b34bb27fff8ebd5fb84bccb8da106ea",
+      "sha256": "df877e3d8a423f23e10d4c7b9bf9ab12e02beb207a6523c8d7e9c9abda8e8052",
+      "full_utf8_body_verified": true
+    },
+    {
+      "path": "README.md",
+      "tree_index": 1,
+      "bytes": 122,
+      "git_blob_sha": "2da5500ec2c142da870e15772ce678ef24095a39",
+      "sha256": "e6cc6c31f7d161c38fb0094ee97190ca4e6939a0e198b9b16b737a50dcec170e",
+      "full_utf8_body_verified": true
+    },
+    {
+      "path": "eda_hugcdn.ipynb",
+      "tree_index": 1,
+      "bytes": 224017,
+      "git_blob_sha": "2d69616b9645a91bf54fc91fbd081f1e954e4f06",
+      "sha256": "aeb40ab883839a9433e90c173b14516bad035378b8defb3c88eff0afe5c0820d",
+      "full_utf8_body_verified": true
+    },
+    {
+      "path": "eda_ucddb.ipynb",
+      "tree_index": 1,
+      "bytes": 1998560,
+      "git_blob_sha": "b790ef12f08a2a5662189f3e5b14edbe5d5a206e",
+      "sha256": "833576a2a1d430b2b035558fe103265c30b9887d1751cbdbc7430033340bb700",
+      "full_utf8_body_verified": true
+    }
+  ],
+  "notebook_static_reviews": [
+    {
+      "path": "eda_hugcdn.ipynb",
+      "cells": 1,
+      "code_cells": 1,
+      "source_text_bytes": 19656,
+      "cells_executed": false
+    },
+    {
+      "path": "eda_ucddb.ipynb",
+      "cells": 4,
+      "code_cells": 4,
+      "source_text_bytes": 45339,
+      "cells_executed": false
+    }
+  ],
+  "UCDDB_matches": [
+    {
+      "record_id": "ucddb002",
+      "bytes": 28765440,
+      "canonical_sha256": "4c0d875242cbf7a9053384e711f7997b1053991e49925cfda1bc70ac37015d36",
+      "git_blob_sha": "daa7131610776834523a4a6e9c27f24b8758fc20",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb003",
+      "bytes": 33895680,
+      "canonical_sha256": "0a71fc60275c78d3917730cc23c2b87d81b44373945121530bd866b00542c406",
+      "git_blob_sha": "244cd5ba8182a5ebdf850ccaca6cb606d0634382",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb005",
+      "bytes": 31745280,
+      "canonical_sha256": "82e857b363faf7ae88c8019696e595acff01d645069c9c686e01302c44d581c6",
+      "git_blob_sha": "b07db786c0ac220c9c013baba5c97d12d515c569",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb006",
+      "bytes": 31065600,
+      "canonical_sha256": "c91075cf48306eeed6c28aa651d3f0799a1d69b7cd1364bac5ac81302522a34e",
+      "git_blob_sha": "9fe011f10d457f16ef420e21603a05aa59f7df13",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb007",
+      "bytes": 31242240,
+      "canonical_sha256": "4de49063f3ed9680e9c06faee726e0c04df21e125ce738e20d6fdb147fb77d9d",
+      "git_blob_sha": "ce7bd553385872e3c692a8aa7fe3fcf607ed753b",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb008",
+      "bytes": 29496320,
+      "canonical_sha256": "bf03f4dbaf22f1773e7d51e5b82f93b8e3ca4c7ed6bd1a38f9b03a80342cbd73",
+      "git_blob_sha": "048f27e835668bb4dff978d1d20fdab1829ab221",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb009",
+      "bytes": 35535360,
+      "canonical_sha256": "cb968bdd1e50c45aa3ace3df2f0a71c0946dff2390233799de6ee2b1c9de722d",
+      "git_blob_sha": "cf252eb20ce3cf153900afbf78e847825dd0bb89",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb010",
+      "bytes": 34833920,
+      "canonical_sha256": "c3dcbd61ae949c06aebdac4d7ed71162785cd2a872e7cd6752c7b4338310d4f8",
+      "git_blob_sha": "d49671691b432e3cc5f2eb41db61b9be3c9f0a9f",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb011",
+      "bytes": 41522432,
+      "canonical_sha256": "0a944f60400e5cb10ecefc5ea976fd5fb66d059d018e47dd38e78273819955af",
+      "git_blob_sha": "03caa00ed3e74d2fe2edb05cc9aa6ed685ce97a6",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb012",
+      "bytes": 33208320,
+      "canonical_sha256": "9ef2cf0d0415260bebda169149c950f9dd5f6fbf907311df91db860a5ec7142c",
+      "git_blob_sha": "712d6d167be904be7991e11b30a52599b33faaa7",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb013",
+      "bytes": 31150080,
+      "canonical_sha256": "e04cbc226c987da7bd85adf0c1523275ae363ebdd59fa0547f5461e7e2e4d541",
+      "git_blob_sha": "86ea622c23876eb02cbb7f4ebefb992c69e09232",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb014",
+      "bytes": 29749760,
+      "canonical_sha256": "183624b4ddb1a51cab471095c0bddcdb3adb64198ac5194169d161118026ae7e",
+      "git_blob_sha": "b80e516fe35cb4abad53aae75e9d402171fafa7d",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb015",
+      "bytes": 35188480,
+      "canonical_sha256": "4855cfec0e872870630ceca56abc41e42ecaecda094e9161fa762b4e1c53a7d2",
+      "git_blob_sha": "e6794bad7117018a7a5aab4f1d55f00984dcdf0f",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb017",
+      "bytes": 30319360,
+      "canonical_sha256": "a9353ccf6e5af161c82de614690ab2536db099897e3189e5f2b19d34bd284f41",
+      "git_blob_sha": "e36278c7d26d7a07d52cf2834e17fa1a3c06215b",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb018",
+      "bytes": 31600640,
+      "canonical_sha256": "cff47b159ede7d4f1c7ad5f09be8df771ae11d69c5fb89f75652c24f1c4018cc",
+      "git_blob_sha": "8671698c0cfeff69c175bfe8efbd46f99732ea80",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb019",
+      "bytes": 32737280,
+      "canonical_sha256": "54f1382148ec5fc5ae0d8f7c4b8581a5b10f5d4a7cf76e41c77aafc031982819",
+      "git_blob_sha": "bd7d64debb8307053594b8c7f9a8d1be3fb74bdc",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb020",
+      "bytes": 28913920,
+      "canonical_sha256": "8161ccf0df7ac3f596edbb89d8f4a8f5598394531ddc23257eac670ed1ab8d4c",
+      "git_blob_sha": "6ee5b8c5445202e8d051ecab70fb4c992903992a",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb021",
+      "bytes": 35087360,
+      "canonical_sha256": "ffded28138109808a0a2f0c22760c9de10ad0bd2bb6637ed5710adf9111cbbbc",
+      "git_blob_sha": "1da6b5dd05da95161055d8ea616ed92089bacc8c",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb022",
+      "bytes": 30263040,
+      "canonical_sha256": "1296577f17e4be390ef92ad6156e4b7a356e1e9ebaa8b2fe38581bee0ee5dd9e",
+      "git_blob_sha": "c4bc546e1a23d50c0be3b664a0ab0728a363527f",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb023",
+      "bytes": 33091840,
+      "canonical_sha256": "3a647a7ddf14e480976f34c758988b9d76530523d0abd7ab61e90cfcce7b0f34",
+      "git_blob_sha": "3605254eddec32af7820708d43cf751623e4beed",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb024",
+      "bytes": 34883840,
+      "canonical_sha256": "6d68c1d7dcc94c6d50d4d39470d54ce6e30ca95fcbe48bde540c9ad41948a9f3",
+      "git_blob_sha": "9b1c030ae11c2d2af9e896c98790aa8f0d33a897",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb025",
+      "bytes": 27331840,
+      "canonical_sha256": "776507da0752e40245cb7eb5d38ae356047de4b3fe1df4f37eac100ec8987f9b",
+      "git_blob_sha": "650a21c196554b50922a0167d0875862bf748e49",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb026",
+      "bytes": 32208640,
+      "canonical_sha256": "68defbd83b1961b41307f7240b274e5c9220b770d5370a38c3438c1cf931e5a2",
+      "git_blob_sha": "f09eed8e05b21d80f88f8e857b4093e1bcc6a905",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb027",
+      "bytes": 34296320,
+      "canonical_sha256": "5060640f2cbb46eb6c773c72ca98915dda68d0b6fb4927d1ea2d8196d2e4e204",
+      "git_blob_sha": "6d8ba44ab64265f48d4a276ed4480c05d56ac993",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    },
+    {
+      "record_id": "ucddb028",
+      "bytes": 27728640,
+      "canonical_sha256": "e778099ca7a36910d6e62fc959e87fcd25813b450e2d600b891f5f365f23bb31",
+      "git_blob_sha": "33391baf2a49a2d007259587959f953ea938cca7",
+      "canonical_source": "https://physionet.org/content/ucddb/1.0.0/",
+      "official_checksum_bound_existing_body": true
+    }
+  ],
+  "HuGCDN_scope": "Manifest object identity for all249files; previous nativeC1triplet review retained. All83MAT triplets not newly downloaded or decoded.",
+  "dedup_scope": "Wholefile/object identity and explicit canonical source references only; no claim of independent persons, same-person-different-night exclusion or new baseline waveform screening.",
+  "new_admitted_records": 0,
+  "tree_receipt_sha256": [
+    "0a2e975364e4bd36c373cf9dd155797be5bfdf69b891c1efe70409e5bf22f901",
+    "835a91c64c5441217c68945d5ba3678d6dccf93dcfa2250f9912e64b76490d34"
+  ]
+}

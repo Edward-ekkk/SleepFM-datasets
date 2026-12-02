@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1351项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1354项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -109,6 +109,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第197轮新增核查4份DCSM完整EDF、2份DOD-O完整HDF，累计分别为123/255和54/81份；前者520段新增标签全为分期，后者缺少所需四通道且事件组为空。3份公开论文工作簿、24张表已全部校验并解析：STOP-BANG附件有百万行重复内容和残留直接身份信息，原表及单元格值不转载；另外两份分别为六分钟坐位呼吸实验和176人临床随访汇总，均非整夜事件监督信号。BrainAHI和ApneaWhisper指向既有KISS/PSG-Audio来源，不重复计数。严格准入仍1,108条，差892条；DataCite待核查来源族剩288项。[原始EDF](evidence/round197_dcsm_native_body_scope.json)、[原始HDF](evidence/round197_dreem_native_body_scope.json)、[附件原生核查](evidence/round197_native_workbook_scope.json)、[来源结论](evidence/round197_training_v2_source_reviews.json)、[来源别名核对](evidence/round197_primary_alias_scope.json)、[候选队列](evidence/round197_metadata_family_routing_scope.json)、[下载状态](evidence/round197_acquisition_scope.json)、[后续步骤](evidence/round197_progress_and_queue.json)。
 
 第198轮新增核查5份DCSM完整EDF，累计128/255份，603段新增标注全部是睡眠分期，没有可用呼吸事件标签。完整下载并解析1份HSAT个案CSV和2份COPD论文DOCX附表，均为指标或统计汇总；两份附表按明确的母研究关联归为一个来源，不计作两批原始记录。Dryad两份Word附件仅完成官方清单核对，公开下载失败；IEEE来源同样尚未取得原始文件，均未标为正文验证通过。ScienceDB新来源官方标注受限。严格准入仍1,108条，差892条；DataCite待核查来源族剩282项。[原始EDF](evidence/round198_dcsm_native_body_scope.json)、[附件原生核查](evidence/round198_native_attachment_scope.json)、[来源结论](evidence/round198_training_v2_source_reviews.json)、[候选队列](evidence/round198_metadata_family_routing_scope.json)、[下载状态](evidence/round198_acquisition_scope.json)、[后续步骤](evidence/round198_progress_and_queue.json)。
+
+第199轮新增核查4份DCSM完整EDF和1份DOD-O完整HDF，累计132/255与55/81份；前者新增494段标注全为分期，后者无所需四通道且事件组为空。两个新GitHub来源已溯源：249个HuGCDN文件对象与既有镜像完全相同，25份UCDDB原始REC与官方校验绑定的已有完整文件逐一匹配；转换清单、修正导出和模型权重均不增加记录数。Zenodo论文补充材料为同一清醒呼吸实验的统计结果及流程图，Borealis附件为文献检索策略。严格准入仍1,108条，差892条；DataCite待核查来源族剩281项。[原始EDF](evidence/round199_dcsm_native_body_scope.json)、[原始HDF](evidence/round199_dreem_native_body_scope.json)、[GitHub来源去重](evidence/round199_github_alias_scope.json)、[附件核查](evidence/round199_supplement_scope.json)、[来源结论](evidence/round199_training_v2_source_reviews.json)、[候选队列](evidence/round199_metadata_family_routing_scope.json)、[下载状态](evidence/round199_acquisition_scope.json)、[后续步骤](evidence/round199_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
