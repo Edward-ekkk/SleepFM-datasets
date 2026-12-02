@@ -1,0 +1,1176 @@
+{
+  "round": 187,
+  "checked_UTC": "2026-12-02T18:07:16.375947+00:00",
+  "full_payload_count": 28,
+  "total_downloaded_bytes": 87473772,
+  "initial15": [
+    {
+      "node": "jn7ar",
+      "name": "cardiac_relaxation_beck.zip",
+      "url": "https://osf.io/download/ak2fu/",
+      "expected_bytes": 81196357,
+      "publisher_sha256": "26f70a7c3415ce4987868f34fbb7cd90491517b82b83bdbc3d56e58603643852",
+      "checked_UTC": "2026-12-02T17:57:52.761477+00:00",
+      "HTTP_status": 200,
+      "bytes": 81196357,
+      "sha256": "26f70a7c3415ce4987868f34fbb7cd90491517b82b83bdbc3d56e58603643852",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "zip_entries": 894,
+      "decoded_bytes": 81529100,
+      "extension_counts": {
+        "": 850,
+        ".DS_Store": 4,
+        ".md": 2,
+        ".ipynb": 14,
+        ".csv": 6,
+        ".pdf": 3,
+        ".mat": 2,
+        ".sample": 13
+      },
+      "README_sha256": "0b4be8949599fdd349e12d3289b53ba217ec3ffb407cb1700d4a395755892582",
+      "README_scope": "Author README describes cardiac RR/word-stimulus-response and slow-wave analyses of Beck2021; raw/preprocessed source data require contacting author. Public archive data members inspected below. No notebooks, scripts or git hooks executed.",
+      "data_members": [
+        {
+          "name": "cardiac_relaxation_beck/data/.DS_Store",
+          "bytes": 6148,
+          "sha256": "765d83b712825ac15da3a0745b97f2c8ce0a5d397b38aa6cc951b339de5350f3"
+        },
+        {
+          "name": "cardiac_relaxation_beck/data/df_mean_cardiac_reponses_neurokit.csv",
+          "bytes": 10481,
+          "sha256": "5d0ee05cb9c77d47475d2647c3209f73bd51f034a6fd6406d95e05c7a819a6b8",
+          "csv_scope": {
+            "row_count": 201,
+            "column_counts": {
+              "9": 201
+            },
+            "header": [
+              "",
+              "exp",
+              "subject",
+              "night",
+              "cuetype",
+              "stage",
+              "stimtype",
+              "RS",
+              "SR"
+            ],
+            "participant_rows_not_original_record_count": true
+          }
+        },
+        {
+          "name": "cardiac_relaxation_beck/data/SWA.export.long.F_N3.csv",
+          "bytes": 35723,
+          "sha256": "8c950a9eeb4b35556bfae1d49af74815b45f041e23fb3ca57ce52b50e69ebdea",
+          "csv_scope": {
+            "row_count": 401,
+            "column_counts": {
+              "14": 401
+            },
+            "header": [
+              "VP",
+              "night",
+              "lobe",
+              "hemi",
+              "sex",
+              "age",
+              "order",
+              "cueing",
+              "sug_t",
+              "freq",
+              "time",
+              "Pow",
+              "study",
+              "CTH"
+            ],
+            "participant_rows_not_original_record_count": true
+          }
+        },
+        {
+          "name": "cardiac_relaxation_beck/data/df_cardiac_brain_behavior.csv",
+          "bytes": 8893,
+          "sha256": "da5ef39c924220a9a826d41d0936991c3cdaac08f51705ba118211286eb5a6e9",
+          "csv_scope": {
+            "row_count": 101,
+            "column_counts": {
+              "7": 101
+            },
+            "header": [
+              "",
+              "subject",
+              "condition",
+              "contEEG",
+              "contECG",
+              "evokedEEG",
+              "evokedECG"
+            ],
+            "participant_rows_not_original_record_count": true
+          }
+        },
+        {
+          "name": "cardiac_relaxation_beck/data/cardiac_modulation_complete.pdf",
+          "bytes": 14827,
+          "sha256": "70edd989d5f2d8c43615fc4f5a6c44b592341d69412656790613a9567a2b0316"
+        },
+        {
+          "name": "cardiac_relaxation_beck/data/normRR_modulation.pdf",
+          "bytes": 15452,
+          "sha256": "dcca92e128cfba3891d8d062debbd999fee70a84d573154e3baedd52068ce2a0"
+        },
+        {
+          "name": "cardiac_relaxation_beck/data/stat_pow_VP_nr_SWA_dif.mat",
+          "bytes": 27754634,
+          "sha256": "8b4e35e4260a75a5950c3ba9a100aaa8f23a9aaaa49d66203bc0864fe0cd7187",
+          "MAT_variables": [
+            [
+              "rlx",
+              [
+                1,
+                1
+              ],
+              "struct"
+            ],
+            [
+              "ctrl",
+              [
+                1,
+                1
+              ],
+              "struct"
+            ],
+            [
+              "filename",
+              [
+                50,
+                1
+              ],
+              "cell"
+            ]
+          ],
+          "MAT_structure_fields": {
+            "rlx": [
+              "swa",
+              "swa_F7",
+              "swa_F8",
+              "swa_mean",
+              "swa_F7_mean",
+              "swa_F8_mean",
+              "swa_Gmean",
+              "swa_F7_Gmean",
+              "swa_F8_Gmean",
+              "swa_std",
+              "swa_F7_std",
+              "swa_F8_std",
+              "swa_sem",
+              "swa_F7_sem",
+              "swa_F8_sem"
+            ],
+            "ctrl": [
+              "swa",
+              "swa_F7",
+              "swa_F8",
+              "swa_mean",
+              "swa_F7_mean",
+              "swa_F8_mean",
+              "swa_Gmean",
+              "swa_F7_Gmean",
+              "swa_F8_Gmean",
+              "swa_std",
+              "swa_F7_std",
+              "swa_F8_std",
+              "swa_sem",
+              "swa_F7_sem",
+              "swa_F8_sem"
+            ],
+            "filename": []
+          },
+          "MAT_nested_field_shapes": {
+            "rlx": {
+              "swa": [
+                50,
+                33264
+              ],
+              "swa_F7": [
+                50,
+                1232
+              ],
+              "swa_F8": [
+                50,
+                1232
+              ],
+              "swa_mean": [
+                50,
+                1
+              ],
+              "swa_F7_mean": [
+                50,
+                1
+              ],
+              "swa_F8_mean": [
+                50,
+                1
+              ],
+              "swa_Gmean": [
+                1,
+                1
+              ],
+              "swa_F7_Gmean": [
+                1,
+                1
+              ],
+              "swa_F8_Gmean": [
+                1,
+                1
+              ],
+              "swa_std": [
+                1,
+                1
+              ],
+              "swa_F7_std": [
+                1,
+                1
+              ],
+              "swa_F8_std": [
+                1,
+                1
+              ],
+              "swa_sem": [
+                1,
+                1
+              ],
+              "swa_F7_sem": [
+                1,
+                1
+              ],
+              "swa_F8_sem": [
+                1,
+                1
+              ]
+            },
+            "ctrl": {
+              "swa": [
+                50,
+                33264
+              ],
+              "swa_F7": [
+                50,
+                1232
+              ],
+              "swa_F8": [
+                50,
+                1232
+              ],
+              "swa_mean": [
+                50,
+                1
+              ],
+              "swa_F7_mean": [
+                50,
+                1
+              ],
+              "swa_F8_mean": [
+                50,
+                1
+              ],
+              "swa_Gmean": [
+                1,
+                1
+              ],
+              "swa_F7_Gmean": [
+                1,
+                1
+              ],
+              "swa_F8_Gmean": [
+                1,
+                1
+              ],
+              "swa_std": [
+                1,
+                1
+              ],
+              "swa_F7_std": [
+                1,
+                1
+              ],
+              "swa_F8_std": [
+                1,
+                1
+              ],
+              "swa_sem": [
+                1,
+                1
+              ],
+              "swa_F7_sem": [
+                1,
+                1
+              ],
+              "swa_F8_sem": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "cardiac_relaxation_beck/data/df_mean_RR.csv",
+          "bytes": 25581,
+          "sha256": "815bfac0913435fe49c2a59d4bc9eba6be000f155711f658187cc3a3d55bf806",
+          "csv_scope": {
+            "row_count": 401,
+            "column_counts": {
+              "9": 401
+            },
+            "header": [
+              "",
+              "exp",
+              "subject",
+              "night",
+              "cuetype",
+              "stage",
+              "stimtype",
+              "RR",
+              "RMSSD"
+            ],
+            "participant_rows_not_original_record_count": true
+          }
+        },
+        {
+          "name": "cardiac_relaxation_beck/data/df_mean_cardiac_reponses.csv",
+          "bytes": 10703,
+          "sha256": "fd964a9ed8bb8bd9314750121b1186467c15134e91080af56b25297cdec1b84f",
+          "csv_scope": {
+            "row_count": 201,
+            "column_counts": {
+              "9": 201
+            },
+            "header": [
+              "",
+              "exp",
+              "subject",
+              "night",
+              "cuetype",
+              "stage",
+              "stimtype",
+              "RS",
+              "SR"
+            ],
+            "participant_rows_not_original_record_count": true
+          }
+        }
+      ]
+    },
+    {
+      "node": "tqy3m",
+      "name": "3tests.csv",
+      "url": "https://osf.io/download/6gejp/",
+      "expected_bytes": 9692,
+      "publisher_sha256": "6b93da61ede56c87d82d6762ef59bb5c17ce0d5c207986a925b90292fa4f947c",
+      "checked_UTC": "2026-12-02T17:57:52.761945+00:00",
+      "HTTP_status": 200,
+      "bytes": 9692,
+      "sha256": "6b93da61ede56c87d82d6762ef59bb5c17ce0d5c207986a925b90292fa4f947c",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "csv_scope": {
+        "row_count": 54,
+        "column_counts": {
+          "15": 54
+        },
+        "header": [
+          "Participant ID",
+          "Mean recall error at bedtime test for uncued items (pixels)",
+          "Mean recall error at bedtime test for cued items (pixels)",
+          "Mean recall error at test 1 for uncued items (pixels)",
+          "Mean recall error at test 1 for cued items (pixels)",
+          "Mean recall error at test 2 for uncued items (pixels)",
+          "Mean recall error at test 2 for cued items (pixels)",
+          "Mean recall error at test 3 for uncued items (pixels)",
+          "Mean recall error at test 3 for cued items (pixels)",
+          "Uncorrected TMR effect at test 1",
+          "Corrected TMR effect at test 1",
+          "Uncorrected TMR effect at test 2",
+          "Corrected TMR effect at test 2",
+          "Uncorrected TMR effect at test 3",
+          "Corrected TMR effect at test 3"
+        ],
+        "participant_rows_not_original_record_count": true
+      }
+    },
+    {
+      "node": "tqy3m",
+      "name": "last test data.csv",
+      "url": "https://osf.io/download/dfqgr/",
+      "expected_bytes": 9622,
+      "publisher_sha256": "39616e279438655fc443e3f902d5e0e998b729216a0e3dd40ccd2814debe9135",
+      "checked_UTC": "2026-12-02T17:57:52.762420+00:00",
+      "HTTP_status": 200,
+      "bytes": 9622,
+      "sha256": "39616e279438655fc443e3f902d5e0e998b729216a0e3dd40ccd2814debe9135",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "csv_scope": {
+        "row_count": 62,
+        "column_counts": {
+          "22": 62
+        },
+        "header": [
+          "Participant ID",
+          "Mean recall error at bedtime test for uncued items (pixels)",
+          "Mean recall error at last test for uncued items (pixels)",
+          "Mean recall error at bedtime test for cued items(pixels)",
+          "Mean recall error at last test for cued items (pixels)",
+          "Total number of times stimulation was stropped",
+          "Total number of stimuli",
+          "Uncorrected TMR effect (last test)",
+          "Corrected TMR effect (last test)",
+          "Maximum cue intensity",
+          "At least 25 cues on adaptation night?",
+          "Number of nights cued",
+          "Number of memory tests performed",
+          "Age at time of participation",
+          "Is male?",
+          "Reported hearing sounds?",
+          "Portion of cues in N3",
+          "Portion of cues in N2+N3",
+          "Portion of cues in wake/N1",
+          "Portion of cues in REM",
+          "Total cues in N3",
+          "Percent of total sleep time in N3"
+        ],
+        "participant_rows_not_original_record_count": true
+      }
+    },
+    {
+      "node": "tqy3m",
+      "name": "sleepdata.csv",
+      "url": "https://osf.io/download/se39z/",
+      "expected_bytes": 5131,
+      "publisher_sha256": "11732d0fbdd8aad2be0bb74e7687ea0be51519811f8a25b0eef1520751a98033",
+      "checked_UTC": "2026-12-02T17:57:57.091991+00:00",
+      "HTTP_status": 200,
+      "bytes": 5131,
+      "sha256": "11732d0fbdd8aad2be0bb74e7687ea0be51519811f8a25b0eef1520751a98033",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "csv_scope": {
+        "row_count": 46,
+        "column_counts": {
+          "11": 46
+        },
+        "header": [
+          "Participant ID",
+          "Fraction of cues in wake",
+          "Fraction of cues in N1",
+          "Fraction of cues in N2",
+          "Fraction of cues in N3",
+          "Fraction of cues in REM",
+          "Fraction of recording time in wake",
+          "Fraction of recording time in N1",
+          "Fraction of recording time in N2",
+          "Fraction of recording time in N3",
+          "Fraction of recording time in REM"
+        ],
+        "participant_rows_not_original_record_count": true
+      }
+    },
+    {
+      "node": "982xg",
+      "name": "experiment 2--data at last test.csv",
+      "url": "https://osf.io/download/tm3er/",
+      "expected_bytes": 2249,
+      "publisher_sha256": "9dddaa85e0ecb1ff53acabc56c19d41d6d43518bccf20e119f87c1368a2bcdc2",
+      "checked_UTC": "2026-12-02T17:57:57.099446+00:00",
+      "HTTP_status": 200,
+      "bytes": 2249,
+      "sha256": "9dddaa85e0ecb1ff53acabc56c19d41d6d43518bccf20e119f87c1368a2bcdc2",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "csv_scope": {
+        "row_count": 25,
+        "column_counts": {
+          "9": 25
+        },
+        "header": [
+          "Participant ID",
+          "Mean recall error at bedtime test for uncued items (pixels)",
+          "Mean recall error at last test for uncued items (pixels)",
+          "Mean recall error at bedtime test for cued items(pixels)",
+          "Mean recall error at last test for cued items (pixels)",
+          "TMR effect",
+          "Age at participation (years)",
+          "Is male",
+          "Reported hearing cue sounds?"
+        ],
+        "participant_rows_not_original_record_count": true
+      }
+    },
+    {
+      "node": "982xg",
+      "name": "experiment 2--3tests.csv",
+      "url": "https://osf.io/download/w4cj8/",
+      "expected_bytes": 3073,
+      "publisher_sha256": "cd6f83c55ef4ab5b6836a5143fdbf046505f5345b67e8f3a3a34de53b4ab58d0",
+      "checked_UTC": "2026-12-02T17:58:00.374877+00:00",
+      "HTTP_status": 200,
+      "bytes": 3073,
+      "sha256": "cd6f83c55ef4ab5b6836a5143fdbf046505f5345b67e8f3a3a34de53b4ab58d0",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "csv_scope": {
+        "row_count": 25,
+        "column_counts": {
+          "12": 25
+        },
+        "header": [
+          "Participant ID",
+          "Mean recall error at bedtime test for uncued items (pixels)",
+          "Mean recall error at test 1 for uncued items (pixels)",
+          "Mean recall error at bedtime test for cued items(pixels)",
+          "Mean recall error at test  1 for cued items (pixels)",
+          "Mean recall error at test 2 for uncued items (pixels)",
+          "Mean recall error at test 2 for cued items (pixels)",
+          "Mean recall error at test 3 for uncued items (pixels)",
+          "Mean recall error at test 3 for cued items (pixels)",
+          "TMR effect at test 1",
+          "TMR effect at test 2",
+          "TMR effect at test 3"
+        ],
+        "participant_rows_not_original_record_count": true
+      }
+    },
+    {
+      "node": "q4p9v",
+      "name": "DreemHeadbandDataset.xlsx",
+      "url": "https://osf.io/download/ndgp3/",
+      "expected_bytes": 12199,
+      "publisher_sha256": "e00edc78adafcda92596deef03da9faedf13beb1ea7e3c97ddc608d1ec1fac6d",
+      "checked_UTC": "2026-12-02T17:58:00.566377+00:00",
+      "HTTP_status": 200,
+      "bytes": 12199,
+      "sha256": "e00edc78adafcda92596deef03da9faedf13beb1ea7e3c97ddc608d1ec1fac6d",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "embedded_objects": [],
+      "worksheets": [
+        {
+          "sheet": "xl/worksheets/sheet1.xml",
+          "rows": 31,
+          "formula_cells": 0
+        }
+      ]
+    },
+    {
+      "node": "q4p9v",
+      "name": "SSS_Experiment1.xlsx",
+      "url": "https://osf.io/download/f9x2c/",
+      "expected_bytes": 14270,
+      "publisher_sha256": "852cb8ef1263035598002b096050dbf90433341f9111d1a8c9396bcda59c9ed8",
+      "checked_UTC": "2026-12-02T17:58:03.926852+00:00",
+      "HTTP_status": 200,
+      "bytes": 14270,
+      "sha256": "852cb8ef1263035598002b096050dbf90433341f9111d1a8c9396bcda59c9ed8",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "embedded_objects": [],
+      "worksheets": [
+        {
+          "sheet": "xl/worksheets/sheet1.xml",
+          "rows": 179,
+          "formula_cells": 0
+        }
+      ]
+    },
+    {
+      "node": "q4p9v",
+      "name": "SSS_Experiment2.xlsx",
+      "url": "https://osf.io/download/623c77638d53ef0cd367e031/",
+      "expected_bytes": 10347,
+      "publisher_sha256": "4d9b61abe465cfeb0e6e82c37ffb96fe1d7ca9c3bb1651103d72ad33584a7ec5",
+      "checked_UTC": "2026-12-02T17:58:04.711037+00:00",
+      "HTTP_status": 200,
+      "bytes": 10347,
+      "sha256": "4d9b61abe465cfeb0e6e82c37ffb96fe1d7ca9c3bb1651103d72ad33584a7ec5",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "embedded_objects": [],
+      "worksheets": [
+        {
+          "sheet": "xl/worksheets/sheet1.xml",
+          "rows": 34,
+          "formula_cells": 0
+        }
+      ]
+    },
+    {
+      "node": "q4p9v",
+      "name": "PAL_Experiment1.xlsx",
+      "url": "https://osf.io/download/4bj58/",
+      "expected_bytes": 12344,
+      "publisher_sha256": "87ac832c2a3c650dc698d6b0ccc972f3840195b7637a249b707325d833387a14",
+      "checked_UTC": "2026-12-02T17:58:04.775190+00:00",
+      "HTTP_status": 200,
+      "bytes": 12344,
+      "sha256": "87ac832c2a3c650dc698d6b0ccc972f3840195b7637a249b707325d833387a14",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "embedded_objects": [],
+      "worksheets": [
+        {
+          "sheet": "xl/worksheets/sheet1.xml",
+          "rows": 85,
+          "formula_cells": 0
+        }
+      ]
+    },
+    {
+      "node": "q4p9v",
+      "name": "PAL_Experiment2.xlsx",
+      "url": "https://osf.io/download/vp3fc/",
+      "expected_bytes": 10288,
+      "publisher_sha256": "9e62d9143e1ce46405b6ec75c1d9fff48c8ca185dc6a24fdc764eaaeb64421e4",
+      "checked_UTC": "2026-12-02T17:58:07.194307+00:00",
+      "HTTP_status": 200,
+      "bytes": 10288,
+      "sha256": "9e62d9143e1ce46405b6ec75c1d9fff48c8ca185dc6a24fdc764eaaeb64421e4",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "embedded_objects": [],
+      "worksheets": [
+        {
+          "sheet": "xl/worksheets/sheet1.xml",
+          "rows": 29,
+          "formula_cells": 0
+        }
+      ]
+    },
+    {
+      "node": "q4p9v",
+      "name": "PVT_Experiment1.xlsx",
+      "url": "https://osf.io/download/qmzfk/",
+      "expected_bytes": 13687,
+      "publisher_sha256": "30394ef4bfca646680047050edabb9de148ef651a3cb8489354945a058517022",
+      "checked_UTC": "2026-12-02T17:58:08.005227+00:00",
+      "HTTP_status": 200,
+      "bytes": 13687,
+      "sha256": "30394ef4bfca646680047050edabb9de148ef651a3cb8489354945a058517022",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "embedded_objects": [],
+      "worksheets": [
+        {
+          "sheet": "xl/worksheets/sheet1.xml",
+          "rows": 87,
+          "formula_cells": 0
+        }
+      ]
+    },
+    {
+      "node": "q4p9v",
+      "name": "PVT_Experiment2.xlsx",
+      "url": "https://osf.io/download/pa83w/",
+      "expected_bytes": 10604,
+      "publisher_sha256": "539eebdcaa361fb4e5d5b54192e8e0529532ff92d3c0527883593e6e10f3820b",
+      "checked_UTC": "2026-12-02T17:58:08.011694+00:00",
+      "HTTP_status": 200,
+      "bytes": 10604,
+      "sha256": "539eebdcaa361fb4e5d5b54192e8e0529532ff92d3c0527883593e6e10f3820b",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "embedded_objects": [],
+      "worksheets": [
+        {
+          "sheet": "xl/worksheets/sheet1.xml",
+          "rows": 29,
+          "formula_cells": 0
+        }
+      ]
+    },
+    {
+      "node": "q4p9v",
+      "name": "MSL_Experiment1.xlsx",
+      "url": "https://osf.io/download/b26d9/",
+      "expected_bytes": 12913,
+      "publisher_sha256": "4a8e1211767b669de64a01d9520d5071e16aac19c1b2663d718075441d9f98f9",
+      "checked_UTC": "2026-12-02T17:58:10.462655+00:00",
+      "HTTP_status": 200,
+      "bytes": 12913,
+      "sha256": "4a8e1211767b669de64a01d9520d5071e16aac19c1b2663d718075441d9f98f9",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "all_member_CRC_pass": true,
+      "embedded_objects": [],
+      "worksheets": [
+        {
+          "sheet": "xl/worksheets/sheet1.xml",
+          "rows": 88,
+          "formula_cells": 0
+        }
+      ]
+    },
+    {
+      "node": "m8sz2",
+      "name": "Sleep_Apnea_CNN_EEG_Siu_Miri_2025.pdf",
+      "url": "https://osf.io/download/xudba/",
+      "expected_bytes": 458482,
+      "publisher_sha256": "aa4585cec1b28a97f4533035ba6ba74894e93d9a1eaf7ae10807a138a304347b",
+      "checked_UTC": "2026-12-02T17:58:11.984120+00:00",
+      "HTTP_status": 200,
+      "bytes": 458482,
+      "sha256": "aa4585cec1b28a97f4533035ba6ba74894e93d9a1eaf7ae10807a138a304347b",
+      "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+      "pages": 5,
+      "paper_source_identity": "St. Vincent University Hospital / University College Dublin Sleep Apnea Database (UCDDB), existing canonical source; single-channel EEG algorithm paper.",
+      "native_data_payload": false
+    }
+  ],
+  "affect13": {
+    "status": "ALL12_DATA_SHARE_CSV_AND_README_SHA_FORMAT_PASS",
+    "checked_UTC": "2026-12-02T18:04:28.202418+00:00",
+    "results": [
+      {
+        "node": "bzpr9",
+        "name": "README.rtf",
+        "url": "https://osf.io/download/yba3h/",
+        "expected_bytes": 452,
+        "publisher_sha256": "ae4cbe05d5c2f419a016afb6df062a4328b27096b950102529d3eb47b6869838",
+        "checked_UTC": "2026-12-02T18:03:24.657159+00:00",
+        "HTTP_status": 200,
+        "bytes": 452,
+        "sha256": "ae4cbe05d5c2f419a016afb6df062a4328b27096b950102529d3eb47b6869838",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "text_scope": "Short RTF analysis README, not raw physiological data."
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_prepostPSG_diary_inddiff_brx_clean.csv",
+        "url": "https://osf.io/download/u394a/",
+        "expected_bytes": 9491,
+        "publisher_sha256": "f939c59eea6eb4784c8145d55aa26ef5f8da477f93cc1bfbd331e700eab4717a",
+        "checked_UTC": "2026-12-02T18:03:24.657477+00:00",
+        "HTTP_status": 200,
+        "bytes": 9491,
+        "sha256": "f939c59eea6eb4784c8145d55aa26ef5f8da477f93cc1bfbd331e700eab4717a",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 107,
+        "column_counts": {
+          "19": 107
+        },
+        "column_names": [
+          "",
+          "ID",
+          "negativenow_PM",
+          "income_1",
+          "age",
+          "edu1_1",
+          "house_ppl",
+          "ethn",
+          "gender",
+          "sbq_gen",
+          "bed",
+          "relation_status",
+          "ms",
+          "race_1",
+          "race_2",
+          "race_3",
+          "race_4",
+          "race_5",
+          "race_6"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_actigraphy_on_diary_days_with_diary_pmam.csv",
+        "url": "https://osf.io/download/ufvkj/",
+        "expected_bytes": 33091,
+        "publisher_sha256": "7771c16558d12eb2579668b4ed939f16ca98dc27fd94bf6f93e0d88b06f84748",
+        "checked_UTC": "2026-12-02T18:03:24.657924+00:00",
+        "HTTP_status": 200,
+        "bytes": 33091,
+        "sha256": "7771c16558d12eb2579668b4ed939f16ca98dc27fd94bf6f93e0d88b06f84748",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 1447,
+        "column_counts": {
+          "6": 1447
+        },
+        "column_names": [
+          "",
+          "ID",
+          "negativenow_PM",
+          "positivenow_PM",
+          "arousal_PM",
+          "StartDate_PM_PST_prepsg"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_prepostPSGdiary_inddiff_brx_actigmidpoints_actigmeansdsummary.csv",
+        "url": "https://osf.io/download/w6xg8/",
+        "expected_bytes": 2092,
+        "publisher_sha256": "8f14b5521509f12e9ad461adb52e7bc61c231c8b9b910990383f37a6fae0b9ef",
+        "checked_UTC": "2026-12-02T18:03:28.146356+00:00",
+        "HTTP_status": 200,
+        "bytes": 2092,
+        "sha256": "8f14b5521509f12e9ad461adb52e7bc61c231c8b9b910990383f37a6fae0b9ef",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 107,
+        "column_counts": {
+          "4": 107
+        },
+        "column_names": [
+          "",
+          "ID",
+          "avg_midpoint_all",
+          "meq_type"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_prepostPSGdiary_sleeparch_REMinterruptions_aggregatefulldiary_clean.csv",
+        "url": "https://osf.io/download/cj4ng/",
+        "expected_bytes": 12738,
+        "publisher_sha256": "cd8e40ee12c29a94384858530857a30937a937ff087c76ff0faabe84d97f146a",
+        "checked_UTC": "2026-12-02T18:03:28.232648+00:00",
+        "HTTP_status": 200,
+        "bytes": 12738,
+        "sha256": "cd8e40ee12c29a94384858530857a30937a937ff087c76ff0faabe84d97f146a",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 95,
+        "column_counts": {
+          "16": 95
+        },
+        "column_names": [
+          "",
+          "ID",
+          "negativenow_PM",
+          "positivenow_PM",
+          "arousal_PM",
+          "physhyperarousal_PM",
+          "menthyperarousal_PM",
+          "rem_arousal_density",
+          "psg_sws_perc",
+          "psg_rem_perc",
+          "psg_rem_latency",
+          "negativenow_PM_mean",
+          "positivenow_PM_mean",
+          "arousal_PM_mean",
+          "physhyperarousal_PM_mean",
+          "menthyperarousal_PM_mean"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_prepostPSGdiary_allpsg_inddiff_brux_clean.csv",
+        "url": "https://osf.io/download/mrpga/",
+        "expected_bytes": 1544255,
+        "publisher_sha256": "a78eeacb52baf2f11cca06acb9bfb518813159e48b43f282661b1f8dbadf6db5",
+        "checked_UTC": "2026-12-02T18:03:29.101775+00:00",
+        "HTTP_status": 200,
+        "bytes": 1544255,
+        "sha256": "a78eeacb52baf2f11cca06acb9bfb518813159e48b43f282661b1f8dbadf6db5",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 6773,
+        "column_counts": {
+          "32": 6773
+        },
+        "column_names": [
+          "",
+          "ID",
+          "stage",
+          "freq",
+          "type",
+          "all_eeg_avg",
+          "F3_F4_avg",
+          "negativenow_PM",
+          "positivenow_PM",
+          "arousal_PM",
+          "psg_tst",
+          "psg_tib",
+          "psg_wake",
+          "psg_waso",
+          "psg_slp_eff",
+          "psg_slp_latency",
+          "psg_n1",
+          "psg_n1_perc",
+          "psg_n2",
+          "psg_n2_perc",
+          "psg_sws",
+          "psg_sws_perc",
+          "psg_rem",
+          "psg_rem_perc",
+          "psg_rem_latency",
+          "rem_arousal_density",
+          "psqi_sd",
+          "psqi_global",
+          "sbq_gen",
+          "age",
+          "gender",
+          "income_1"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_prepostPSGdiary_sleeparch_REMinterruptions_clean.csv",
+        "url": "https://osf.io/download/37jyw/",
+        "expected_bytes": 15087,
+        "publisher_sha256": "1f11cf0d7e485fdd969eeb72a000ccb7ec398c9d5394b2fb71ef6cdaa825428c",
+        "checked_UTC": "2026-12-02T18:03:32.390529+00:00",
+        "HTTP_status": 200,
+        "bytes": 15087,
+        "sha256": "1f11cf0d7e485fdd969eeb72a000ccb7ec398c9d5394b2fb71ef6cdaa825428c",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 87,
+        "column_counts": {
+          "24": 87
+        },
+        "column_names": [
+          "",
+          "ID",
+          "timeinbed",
+          "negativenow_PM",
+          "positivenow_PM",
+          "arousal_PM",
+          "physhyperarousal_PM",
+          "menthyperarousal_PM",
+          "psg_tst",
+          "psg_tib",
+          "psg_wake",
+          "psg_waso",
+          "psg_slp_eff",
+          "psg_slp_latency",
+          "psg_n1",
+          "psg_n1_perc",
+          "psg_n2",
+          "psg_n2_perc",
+          "psg_sws",
+          "psg_sws_perc",
+          "psg_rem",
+          "psg_rem_perc",
+          "psg_rem_latency",
+          "rem_arousal_density"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_prepostPSGdiary_spectral_actigmidpoints_actigmeansdsummary.csv",
+        "url": "https://osf.io/download/qzf39/",
+        "expected_bytes": 527205,
+        "publisher_sha256": "7811e702fc8891949625a9a47468f3dd64a1852726ea4a8821c9cd3b0654064c",
+        "checked_UTC": "2026-12-02T18:03:32.877130+00:00",
+        "HTTP_status": 200,
+        "bytes": 527205,
+        "sha256": "7811e702fc8891949625a9a47468f3dd64a1852726ea4a8821c9cd3b0654064c",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 6756,
+        "column_counts": {
+          "13": 6756
+        },
+        "column_names": [
+          "",
+          "ID",
+          "stage",
+          "freq",
+          "type",
+          "negativenow_PM",
+          "positivenow_PM",
+          "arousal_PM",
+          "physhyperarousal_PM",
+          "menthyperarousal_PM",
+          "all_eeg_avg",
+          "F3_F4_avg",
+          "avg_midpoint_all"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_prepostPSGdiary_spectral_clean.csv",
+        "url": "https://osf.io/download/ung9r/",
+        "expected_bytes": 548212,
+        "publisher_sha256": "a01ededb44b543c4e7b3503b14b928e7c65fc0afc9566be135878e0fd28ab172",
+        "checked_UTC": "2026-12-02T18:03:34.041618+00:00",
+        "HTTP_status": 200,
+        "bytes": 548212,
+        "sha256": "a01ededb44b543c4e7b3503b14b928e7c65fc0afc9566be135878e0fd28ab172",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 6751,
+        "column_counts": {
+          "13": 6751
+        },
+        "column_names": [
+          "",
+          "ID",
+          "stage",
+          "freq",
+          "type",
+          "negativenow_PM",
+          "positivenow_PM",
+          "arousal_PM",
+          "physhyperarousal_PM",
+          "menthyperarousal_PM",
+          "all_eeg_avg",
+          "F3_F4_avg",
+          "frontal_asymm"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_psg_sleeparch_REMinterruptions_clean.csv",
+        "url": "https://osf.io/download/hp28d/",
+        "expected_bytes": 11710,
+        "publisher_sha256": "b817daedc8c60a1b7a9bead9ba39cd59179668549a91c4c6f3192fbe223373ae",
+        "checked_UTC": "2026-12-02T18:03:35.970747+00:00",
+        "HTTP_status": 200,
+        "bytes": 11710,
+        "sha256": "b817daedc8c60a1b7a9bead9ba39cd59179668549a91c4c6f3192fbe223373ae",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 77,
+        "column_counts": {
+          "18": 77
+        },
+        "column_names": [
+          "",
+          "ID",
+          "psg_tst",
+          "psg_tib",
+          "psg_wake",
+          "psg_waso",
+          "psg_slp_eff",
+          "psg_slp_latency",
+          "psg_n1",
+          "psg_n1_perc",
+          "psg_n2",
+          "psg_n2_perc",
+          "psg_sws",
+          "psg_sws_perc",
+          "psg_rem",
+          "psg_rem_perc",
+          "psg_rem_latency",
+          "rem_arousal_density"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "merged_psg_sleeparch_spectral_reminterrupt_clean.csv",
+        "url": "https://osf.io/download/6ha4m/",
+        "expected_bytes": 2564366,
+        "publisher_sha256": "f11e1d3607a175081c9ad14077750f13a63dc44317ba3fd9bc93a70615148b82",
+        "checked_UTC": "2026-12-02T18:03:38.180329+00:00",
+        "HTTP_status": 200,
+        "bytes": 2564366,
+        "sha256": "f11e1d3607a175081c9ad14077750f13a63dc44317ba3fd9bc93a70615148b82",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 6743,
+        "column_counts": {
+          "41": 6743
+        },
+        "column_names": [
+          "",
+          "ID",
+          "type",
+          "stage",
+          "freq",
+          "C3",
+          "C4",
+          "P3",
+          "P4",
+          "F3",
+          "F4",
+          "O1",
+          "O2",
+          "F3_log",
+          "F4_log",
+          "P3_log",
+          "P4_log",
+          "O1_log",
+          "O2_log",
+          "C3_log",
+          "C4_log",
+          "F3_F4_avg",
+          "frontal_asymm",
+          "all_eeg_avg",
+          "REM_theta_beta_ratio",
+          "psg_tst",
+          "psg_tib",
+          "psg_wake",
+          "psg_waso",
+          "psg_slp_eff",
+          "psg_slp_latency",
+          "psg_n1",
+          "psg_n1_perc",
+          "psg_n2",
+          "psg_n2_perc",
+          "psg_sws",
+          "psg_sws_perc",
+          "psg_rem",
+          "psg_rem_perc",
+          "psg_rem_latency",
+          "rem_arousal_density"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "psg_spectral_clean.csv",
+        "url": "https://osf.io/download/wdgpt/",
+        "expected_bytes": 421684,
+        "publisher_sha256": "2dda60864658c84d00b4a214bda291ce35c1a1e80774e8399fccae7bfb4ed2a2",
+        "checked_UTC": "2026-12-02T18:03:39.521387+00:00",
+        "HTTP_status": 200,
+        "bytes": 421684,
+        "sha256": "2dda60864658c84d00b4a214bda291ce35c1a1e80774e8399fccae7bfb4ed2a2",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 6733,
+        "column_counts": {
+          "8": 6733
+        },
+        "column_names": [
+          "",
+          "ID",
+          "stage",
+          "freq",
+          "type",
+          "all_eeg_avg",
+          "F3_F4_avg",
+          "C3"
+        ],
+        "row_data_not_published": true
+      },
+      {
+        "node": "bzpr9",
+        "name": "prepost.psg.diary_clean.csv",
+        "url": "https://osf.io/download/n6ebp/",
+        "expected_bytes": 2131,
+        "publisher_sha256": "af85eeca9d6dcee119d3f7c3afe91c9d9acdc69c6548833d43868efe41f7a0ac",
+        "checked_UTC": "2026-12-02T18:03:39.530397+00:00",
+        "HTTP_status": 200,
+        "bytes": 2131,
+        "sha256": "af85eeca9d6dcee119d3f7c3afe91c9d9acdc69c6548833d43868efe41f7a0ac",
+        "status": "FULL_SIZE_AND_PUBLISHER_SHA256_PASS",
+        "rows": 81,
+        "column_counts": {
+          "7": 81
+        },
+        "column_names": [
+          "",
+          "ID",
+          "arousal_PM",
+          "negativenow_PM",
+          "positivenow_PM",
+          "menthyperarousal_PM",
+          "physhyperarousal_PM"
+        ],
+        "row_data_not_published": true
+      }
+    ],
+    "total_bytes": 5692514,
+    "scope": "All12 current data_share CSVs parsed; column/row structure and hashes saved. Summary sleep architecture, spectral measurements, actigraphy, affect and diary tables; not new native PSG. Other model-output RDS objects not executed or treated as original acquisitions.",
+    "new_admitted_records": 0
+  },
+  "private_full_format_review_sha256": "84fdfd7fad01396d87484c729816c99842e6347ab091184293d847bfc86b702f",
+  "individual_table_cells_not_republished": true,
+  "all_publisher_full_SHA256_and_independent_rehash_pass": true,
+  "new_admitted_records": 0
+}
