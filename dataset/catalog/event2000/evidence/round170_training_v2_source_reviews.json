@@ -1,0 +1,95 @@
+{
+  "round": 170,
+  "checked_UTC": "2026-12-02T11:47:29.167980+00:00",
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-ROSA_RADAR_ARXIV240919217",
+      "dataset_id": "ROSA_SHANGHAI_RADAR_COHORT",
+      "title": "ROSA radar and oximetry apnea-event study, arXiv2409.19217v2",
+      "source_url": "https://arxiv.org/pdf/2409.19217v2",
+      "status": "HOLD_PUBLIC_ORIGINAL_RELEASE_NOT_ESTABLISHED",
+      "finding": "Study reports100 subjects at Shanghai Sixth People Hospital, concurrent PSG,60GHz radar and pulse oximetry, with technician-scored respiratory events. No application-free native waveform/event download was located in the reviewed paper and bounded author/provider search. Shared institution, protocol and group counts suggest overlap with arXiv2501.15264; this is not record-level duplicate proof and the two paper counts are not added.",
+      "locator": "PDF p3 Data Collection and TableII; ClinicalTrials NCT06038006.",
+      "scope": "Primary five-page PDF parsed text reviewed; no native file manifest or body obtained. Absence of a located release is not a claim that no release exists anywhere.",
+      "possible_overlap_work_id": "PRIMARY-ROSA_FUSION_ARXIV250115264",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-ROSA_FUSION_ARXIV250115264",
+      "dataset_id": "ROSA_SHANGHAI_RADAR_COHORT",
+      "title": "ROSA radar/oximetry fusion study, arXiv2501.15264v1",
+      "source_url": "https://arxiv.org/pdf/2501.15264v1",
+      "status": "HOLD_PUBLIC_ORIGINAL_RELEASE_NOT_ESTABLISHED",
+      "finding": "Preprint reports100 subjects and over800 hours with concurrent PSG, radar and oximetry. Protocol and severity-group counts align with arXiv2409.19217, so independent records are not assumed. No original download verified. Later IEEE abstract reports141 subjects; the current article full text and a public release were not verified, so neither141 nor an increment of41 is counted.",
+      "locator": "Preprint p6 Data Collection and TableII; later abstract DOI10.1109/JIOT.2026.3727912.",
+      "related_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/11667374/"
+      ],
+      "scope": "Primary twelve-page preprint parsed text and later publication abstract metadata; no raw file or current journal full-text availability claim.",
+      "possible_overlap_work_id": "PRIMARY-ROSA_RADAR_ARXIV240919217",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-PEDIATRIC_RADAR_ARXIV240919276",
+      "dataset_id": "BEIJING_CHILDREN_RADAR_281",
+      "title": "Pediatric radar and oximeter study, arXiv2409.19276v2",
+      "source_url": "https://arxiv.org/pdf/2409.19276v2",
+      "status": "EXCLUDED_AUTHOR_REQUEST_REQUIRED_AND_PEDIATRIC_DOMAIN",
+      "finding": "Primary paper describes281 children aged1-18, simultaneous QSA600 radar and PSG at Beijing Children Hospital during September-November2023. Data availability explicitly routes access to the corresponding author on reasonable request. This is outside application-free acquisition and the present adult model domain; no accessible adult subset is established.",
+      "locator": "PDF abstract and p14 Data and source code availability.",
+      "scope": "Primary27-page PDF parsed text; no contact, application, file transfer or record-level inspection.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-SLEEPAL_ARXIV260416442",
+      "dataset_id": "SLEEPAL_RADAR_PSG_RESEARCH_COHORT",
+      "title": "Sleepal AI Lamp concurrent radar/PSG sleep-staging study",
+      "source_url": "https://arxiv.org/html/2604.16442v1",
+      "status": "HOLD_PUBLIC_ORIGINAL_RELEASE_NOT_ESTABLISHED",
+      "finding": "Methods describe1117 recruited adults and1022 retained simultaneous radar/PSG nights, split762/260. These are research cohort counts, not verified downloadable originals. No public native quartet/manual-respiratory-event manifest or payload was located in the reviewed article and bounded author/provider follow-up.",
+      "locator": "Version1,7April2026, Methods2.2 Datasets.",
+      "related_urls": [
+        "https://kailaisun.github.io/",
+        "https://www.qingleitech.com/lwfb"
+      ],
+      "scope": "Primary full article HTML and relevant author-homepage links reviewed. Provider paper-list page not readable beyond indexed result; no complete provider-site review, required-permission claim or global absence claim.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-WITHINGS_VASCULAR_S4174602602469",
+      "dataset_id": "WITHINGS_VASCULAR_AGING_STUDY",
+      "title": "Multi night digital assessment of sleep disordered breathing and vascular aging",
+      "source_url": "https://www.nature.com/articles/s41746-026-02469-w",
+      "status": "EXCLUDED_PROVIDER_APPLICATION_AND_CUSTODIAN_APPROVAL",
+      "finding": "Study analyzes consumer under-mattress sleep metrics and smart-scale vascular measurements. The primary Data availability section says the Withings repository is not public; access needs an application/data-sharing agreement and ethics/custodian approval. Published participant counts are not public PSG originals.",
+      "locator": "Methods: SDB/PWV assessments; Data availability.",
+      "scope": "Primary publisher methods and data-availability sections; no participant data requested or downloaded.",
+      "goal_count": 0
+    }
+  ],
+  "existing_source_refreshes": [
+    {
+      "work_id": "PRIMARY-SPLIT_COMORBID144",
+      "source_url": "https://www.mdpi.com/1424-8220/26/3/1056",
+      "finding": "Current primary Data Description and Data Availability explicitly retain the existing raw-data-not-public conclusion for144 clinical PSG patients. The PMC search hit is an alias, not an independent cohort.",
+      "status": "EXCLUDED_AUTHOR_STATES_RAW_DATA_NOT_PUBLIC",
+      "scope": "Publisher text only; PMC direct page returned a browser check, which was not bypassed.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-nemarDatasets/nm000225",
+      "source_url": "https://www.nemar.org/dataset/nm000225",
+      "finding": "Current primary NEMAR v1.1.0 landing still separates994 annotated PhysioNet2018 training subjects from989 signals-only test subjects. Advertised1983 total and the BIDS/Zarr conversion do not add event-supervised originals.",
+      "status": "ALIAS_PHYSIONET_2018_TRAIN_AND_UNLABELED_TEST",
+      "scope": "Current primary catalog and source identity; no full converted manifest, waveform or label bodies downloaded this round.",
+      "goal_count": 0
+    }
+  ],
+  "new_source_entries": 5,
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "progress_basis": "Followed four paper references into primary full text and source-availability checks; one additional primary Withings access rule; confirmed two existing aliases; independently checked three newly complete EDF annotation bodies.",
+  "not_a_global_exhaustion_claim": true
+}
