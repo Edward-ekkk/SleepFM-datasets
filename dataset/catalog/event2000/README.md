@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1317项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1322项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -93,6 +93,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第189轮独立复核2条新完成的DCSM原始EDF（825段标签均为睡眠分期），累计核查84/255条；另核查3条Dreem完整文件，累计45/81条，均未满足呼吸四通道和事件监督要求。新来源检查包括一份完整临床统计表和全部8个铁路噪声刺激音频头文件，另确认CPAP汇总报告、受限数据和申请制数据不符合本项目范围；补齐2处已有来源的DOI对应关系。可用清单仍1,108条，差892条。三个下载进程实际运行中，工作计划内旧的停止状态和过期重试时间已修正。[DCSM原始标签](evidence/round189_dcsm_native_body_scope.json)、[Dreem文件验证](evidence/round189_dreem_increment_scope.json)、[新来源文件检查](evidence/round189_primary_file_scope.json)、[来源结论](evidence/round189_training_v2_source_reviews.json)、[检索线索归并](evidence/round189_metadata_family_routing_scope.json)、[当前下载状态](evidence/round189_acquisition_scope.json)、[后续步骤](evidence/round189_progress_and_queue.json)。
 
 第190轮新增独立核查6条DCSM完整原始EDF（3,633,221,544字节），743段原始标签均为睡眠分期，累计核查90/255条，未增加事件监督记录。另完整校验8个论文工作簿（205,716字节），内容为病例汇总、临床编码及遗传关联统计；其中7个附件属于同一篇论文，已统一归到一个来源。复查PSG-Audio当前259条暂缓记录：233条即使替换为理想气流也不满足其他通道/标签/时长条件，另26条仍不满足热敏设备失效区间的乐观上界；此前15条可恢复记录已全部入选。本轮准入仍1,108条，差892条，三个下载进程继续运行。[DCSM原始核查](evidence/round190_dcsm_native_body_scope.json)、[PSG-Audio暂缓原因复核](evidence/round190_psg_audio_hold_bounds_reconciliation.json)、[附件验证](evidence/round190_primary_file_scope.json)、[来源结论](evidence/round190_training_v2_source_reviews.json)、[检索归并](evidence/round190_metadata_family_routing_scope.json)、[下载状态](evidence/round190_acquisition_scope.json)、[后续步骤](evidence/round190_progress_and_queue.json)。
+
+第191轮新增独立核查5份DCSM完整原始EDF（2,994,617,120字节），548段标注均为睡眠分期，累计核查95/255份，未增加事件监督记录。另完整校验10个公开附件（4,380,333字节）：鼻减充血研究只有15人临床统计表；K-complex研究提供特征和事件关联表，未包含连续四通道；两份PSG报告附件为词语矩阵与分析代码；一个APSAA发布包为既有数据的派生分析。论文所链接的Kaggle压缩包包含10/500/500行表格，两份500行表的共同字段逐行完全一致，仅新增睡眠分期列，均不是原始信号。本轮新增5项来源核查，训练准入仍1,108条，差892条，三个下载进程继续运行。[原始文件核查](evidence/round191_dcsm_native_body_scope.json)、[附件与表格重复核查](evidence/round191_primary_file_scope.json)、[来源结论](evidence/round191_training_v2_source_reviews.json)、[检索归并](evidence/round191_metadata_family_routing_scope.json)、[下载状态](evidence/round191_acquisition_scope.json)、[后续步骤](evidence/round191_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
