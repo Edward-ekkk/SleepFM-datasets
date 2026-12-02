@@ -1,3 +1,12 @@
+# 当前正式训练质量清单
+
+原1,475条逐条复筛后，**1,093条通过，382条未入选**；2,587,309个监督窗口，对应7,186.97小时不重复目标时间。目标2,000条，仍缺907条。
+
+[完整新清单与逐条表格](training_ready_v2/README.md) · [1,093条registry](training_ready_v2/registry.jsonl) · [全部1,475条指标](training_ready_v2/ALL_RECORD_METRICS.jsonl) · [382条排除原因](training_ready_v2/held_records.jsonl)。下方为历史技术验收，已被v2筛选替代。
+
+<details>
+<summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
+
 # 已准入事件实验记录总索引
 
 共1475条事件记录、1613条信号推理记录；记录数不代表独立人数。合计3,335,761个信号窗口；每条记录选择一份已准入原生参考时，共2,876,163个监督窗口。
@@ -6,7 +15,7 @@
 
 每条记录通过四通道、原生时间轴、CURRENT数学、去重及最终读取器验证。可再分发载荷已完成LFS回读；APSAA使用官方源完整校验和独立重建一致性验证，载荷保存在私有缓存。各来源传感器、标签、睡眠/TST和去重覆盖限制见对应批次；不同域不自动混合训练。
 
-完整机器索引见 [EXPERIMENT_INDEX.json](EXPERIMENT_INDEX.json)。每行是一条规范原始记录，不以窗口、版本或镜像重复计数。
+完整机器索引见 [training_ready_v2/source_technical_index.json](training_ready_v2/source_technical_index.json)。每行是一条规范原始记录，不以窗口、版本或镜像重复计数。
 
 |来源|记录|读取协议|参考 / 限制|
 |---|---|---|
@@ -1485,3 +1494,6 @@
 |PSG_AUDIO|00001049-100507|[event2000_native_window_v1](event2000_psgaudio_legacy_b005/README.md)|V1 原始人工 RML；鼻压力域；154 监督窗口（3 阳性、151 阴性）；胸带失效较多，仅使用通过质量掩码的窗口|
 |PSG_AUDIO|00001496-100507|[event2000_native_window_v1](event2000_psgaudio_legacy_b006/README.md)|V1 原始人工 RML；鼻压力域；1069 监督窗口（325 阳性、744 阴性）；无效段和 unknown 排除|
 |PSG_AUDIO|00001077-100507|[event2000_native_window_v1](event2000_psgaudio_legacy_b007/README.md)|V1 原始人工 RML；鼻压力域；973 监督窗口（58 阳性、915 阴性）；无效段和47个 unknown 排除|
+
+
+</details>

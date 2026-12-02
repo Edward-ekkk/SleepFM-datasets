@@ -1,3 +1,14 @@
+# 数据目录：当前训练质量清单
+
+原1,475条逐条复筛后，**1,093条通过，382条未入选**；2,587,309个监督窗口，对应7,186.97小时不重复目标时间。目标2,000条，仍缺907条。
+
+新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
+
+当前入口：[逐记录结果及读取代码](experiment_ready/training_ready_v2/README.md) · [机器可读索引](experiment_ready/EXPERIMENT_INDEX.json) · [来源说明](experiment_ready/datasets/README.md) · [搜索进度](catalog/event2000/README.md)。以下折叠部分是旧技术验收历史，不再用于目标计数。
+
+<details>
+<summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
+
 # 数据下载、去重与实验验收清单
 
 公开独立仓库：[SleepFM-datasets](https://github.com/Edward-ekkk/SleepFM-datasets)。按来源查看 [12 个数据集的独立说明](experiment_ready/datasets/README.md)：每页列出准入数量、四通道、时间轴、标签、去重、读取方式与许可；事件监督和仅信号推理分别标明。数据扩展任务当前暂停，正式总索引保持 1,475 条事件记录。
@@ -10,15 +21,15 @@
 
 此前三个冻结批次已完成 **1,963 个源文件、38.555 GB** 下载；新增来源在服务器独立下载和验证，未通过记录不进入实验清单。检索索引含 **2552 个来源条目**，它们包含镜像、论文版本、代码仓库和非波形数据，不能称作2552个独立可用数据集。原始下载数量也不等于受试者数。
 
-当前总索引含 **1475条事件记录、1613条信号推理记录**，合计3,335,761个推理窗和2,876,163个监督窗（每条记录选一份原生参考）。可再分发载荷已回读校验；APSAA通过官方源独立重建验证，使用私有缓存。详见 [正式总索引](experiment_ready/EXPERIMENT_INDEX.json)。目标为2,000条事件监督原始记录，目前还差525条；论文及GitHub小数据集扩展搜索继续，核查进度见[工作清单](catalog/event2000/README.md)。各域和标签标准须显式选择。
+当前总索引含 **1475条事件记录、1613条信号推理记录**，合计3,335,761个推理窗和2,876,163个监督窗（每条记录选一份原生参考）。可再分发载荷已回读校验；APSAA通过官方源独立重建验证，使用私有缓存。详见 [正式总索引](experiment_ready/training_ready_v2/source_technical_index.json)。目标为2,000条事件监督原始记录，目前还差525条；论文及GitHub小数据集扩展搜索继续，核查进度见[工作清单](catalog/event2000/README.md)。各域和标签标准须显式选择。
 
 ## 逐库结论
 
 | 数据源 | 本批实读规模 | 可用范围及限制 | 逐记录清单 |
 |---|---|---|---|
 | [APSAA](https://zenodo.org/records/14096541) | 32条原件全部核查并准入 | 鼻压力四导；人工事件、unknown掩码；无EEG分期/TST；75,443个输入窗、74,260个监督窗；官方源重建至私有缓存 | [25条严格时钟批次](experiment_ready/event2000_apsaa_b001/README.md) / [7条末端边界批次](experiment_ready/event2000_apsaa_b002/README.md) |
-| [PSG-Audio](https://doi.org/10.11922/sciencedb.00345) | V3 287条已核查、270条事件准入（275条信号推理）；旧版18个候选中8条准入；合计278条事件、283条推理 | 鼻压力与热敏气流分域四导及原始人工RML事件；无效段和unknown排除；来源分组与波形去重 | [读取代码和批次索引](experiment_ready/EXPERIMENT_INDEX.json) |
-| [PhysioNet2018](https://physionet.org/content/challenge-2018/1.0.0/) | 994条训练原件已核查；993条准入、1条保留HOLD | 四通道和原生WFDB事件；诊断/CPAP混合域，未准入临床AHI/TST | [各批次索引](experiment_ready/EXPERIMENT_INDEX.json) |
+| [PSG-Audio](https://doi.org/10.11922/sciencedb.00345) | V3 287条已核查、270条事件准入（275条信号推理）；旧版18个候选中8条准入；合计278条事件、283条推理 | 鼻压力与热敏气流分域四导及原始人工RML事件；无效段和unknown排除；来源分组与波形去重 | [读取代码和批次索引](experiment_ready/training_ready_v2/source_technical_index.json) |
+| [PhysioNet2018](https://physionet.org/content/challenge-2018/1.0.0/) | 994条训练原件已核查；993条准入、1条保留HOLD | 四通道和原生WFDB事件；诊断/CPAP混合域，未准入临床AHI/TST | [各批次索引](experiment_ready/training_ready_v2/source_technical_index.json) |
 | [UCDDB](https://physionet.org/content/ucddb/1.0.0/) | 25人 / 25夜 | 当前TimeBase原生事件实验25条；分期起点未证实，人工TST/AHI保持HOLD | [最终清单](experiment_ready/READY_RECORDS.md) |
 | [iSLEEPS](https://doi.org/10.6084/m9.figshare.29253068.v2) | 100发布记录 / 99不同完整波形 | 当前TimeBase准入88条；7缺腹带、1全零、1血氧单位待核、2信号质量HOLD、1重复别名 | [最终清单](experiment_ready/READY_RECORDS.md) |
 | [Respiration insomnia](https://doi.org/10.17632/zt4rgyf5yf.2) | 82记录 | 热敏四导82条信号推理；无独立MAT时钟锚点，监督HOLD | [新验收表](experiment_ready/additional_v1/READY_RECORDS.md) |
@@ -121,3 +132,6 @@ python dataset/scripts/download_public.py --plan dataset/catalog/download_plan_v
 恢复原件不会自动使HOLD记录变为可用。EDF/XLSX、旧版WFDB、RAR与pickle各自使用明确的解析器；不执行下载的notebook。OSASUD采用静态opcode审计、构造函数白名单和流式数组导出。重采样不会增加原传感器的信息带宽。
 
 所有数据权利归原作者。来源链接、许可和修改范围见 [ATTRIBUTION.md](ATTRIBUTION.md) 以及逐库源清单；APNIWAVE的非商业/相同方式共享条件继续适用。本项目的QC、去标识、重采样和标签适配不代表原作者认可新的实验结论。
+
+
+</details>

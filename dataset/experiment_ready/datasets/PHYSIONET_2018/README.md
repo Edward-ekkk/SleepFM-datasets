@@ -1,8 +1,21 @@
+# PHYSIONET_2018：当前准入状态
+
+2026-12-02新标准：**978条训练质量准入**；旧技术事件池993条，历史信号推理池993条。只以新registry计数。
+
+[逐记录原始/有效时长、窗口数与排除原因](../../training_ready_v2/records/PHYSIONET_2018.md) · [新标准与读取器](../../training_ready_v2/README.md)。
+
+本来源必须选择域 `adult_MGH_unspecified_airflow_diagnostic_and_CPAP_mixed`。原始通道、采集、事件定义及许可详见下方来源说明。
+
+
+
+<details>
+<summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
+
 # PhysioNet Challenge 2018：成人 PSG 呼吸事件
 
 MGH 成人 PSG 的公开挑战赛训练数据。994 个训练原件已经核查，993 条满足当前事件与信号准入规则，1 条保留 HOLD。
 
-正式来源：[原始发布入口](https://physionet.org/content/challenge-2018/1.0.0/)。本文按 2026-12-01 的[正式总索引](../../EXPERIMENT_INDEX.json)及其 registry 汇总，未完成发布收尾的批次不计入。
+正式来源：[原始发布入口](https://physionet.org/content/challenge-2018/1.0.0/)。本文按 2026-12-01 的[正式总索引](../../training_ready_v2/source_technical_index.json)及其 registry 汇总，未完成发布收尾的批次不计入。
 
 ## 准入数量与用途
 
@@ -70,10 +83,10 @@ git lfs pull --include="experiment_ready/event2000_physionet_b000/**,dataset/exp
 from pathlib import Path
 import sys, json
 root = Path.cwd()
-if not (root / "experiment_ready" / "EXPERIMENT_INDEX.json").is_file():
+if not (root / "experiment_ready" / "training_ready_v2/source_technical_index.json").is_file():
     root = root / "dataset"
 root = root.resolve()
-assert (root / "experiment_ready" / "EXPERIMENT_INDEX.json").is_file()
+assert (root / "experiment_ready" / "training_ready_v2/source_technical_index.json").is_file()
 sys.path.insert(0, str(root))
 batch = root / "experiment_ready" / "event2000_physionet_b000"
 import importlib.util
@@ -104,3 +117,6 @@ ds.close()
 - [publication_verification.json](../../event2000_physionet_b000/publication_verification.json)
 
 [返回数据集目录](../README.md) · [全部正式记录](../../ALL_READY_RECORDS.md)
+
+
+</details>

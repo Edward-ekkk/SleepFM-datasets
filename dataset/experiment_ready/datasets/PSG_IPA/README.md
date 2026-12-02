@@ -1,8 +1,21 @@
+# PSG_IPA：当前准入状态
+
+2026-12-02新标准：**0条训练质量准入**；旧技术事件池10条，历史信号推理池20条。只以新registry计数。
+
+[逐记录原始/有效时长、窗口数与排除原因](../../training_ready_v2/records/PSG_IPA.md) · [新标准与读取器](../../training_ready_v2/README.md)。
+
+该来源目前没有记录进入新成人训练质量清单；不能用下方历史读取样例绕过准入。
+
+
+
+<details>
+<summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
+
 # PSG-IPA：多评分者 PSG
 
 用于评估 PSG 评分者一致性的公开数据，包含 20 个原始 PSG 与多份评分参考。多个评分版本、标注文件和评分者不能当作额外原始记录。
 
-正式来源：[原始发布入口](https://physionet.org/content/psg-ipa/1.0.0/)。本文按 2026-12-01 的[正式总索引](../../EXPERIMENT_INDEX.json)及其 registry 汇总，未完成发布收尾的批次不计入。
+正式来源：[原始发布入口](https://physionet.org/content/psg-ipa/1.0.0/)。本文按 2026-12-01 的[正式总索引](../../training_ready_v2/source_technical_index.json)及其 registry 汇总，未完成发布收尾的批次不计入。
 
 ## 准入数量与用途
 
@@ -60,10 +73,10 @@ git lfs pull --include="experiment_ready/additional_v1/**,dataset/experiment_rea
 from pathlib import Path
 import sys, json
 root = Path.cwd()
-if not (root / "experiment_ready" / "EXPERIMENT_INDEX.json").is_file():
+if not (root / "experiment_ready" / "training_ready_v2/source_technical_index.json").is_file():
     root = root / "dataset"
 root = root.resolve()
-assert (root / "experiment_ready" / "EXPERIMENT_INDEX.json").is_file()
+assert (root / "experiment_ready" / "training_ready_v2/source_technical_index.json").is_file()
 sys.path.insert(0, str(root))
 batch = root / "experiment_ready" / "additional_v1"
 from experiment_ready.additional_v1.reader import AdditionalWindowDataset
@@ -93,3 +106,6 @@ ds.close()
 - [actual_current_cpu_validation.json](../../additional_v1/evidence/actual_current_cpu_validation.json)
 
 [返回数据集目录](../README.md) · [全部正式记录](../../ALL_READY_RECORDS.md)
+
+
+</details>

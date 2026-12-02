@@ -1,12 +1,23 @@
+# 当前TimeBase训练质量清单
+
+原1,475条逐条复筛后，**1,093条通过，382条未入选**；2,587,309个监督窗口，对应7,186.97小时不重复目标时间。目标2,000条，仍缺907条。
+
+新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
+
+从 [training_ready_v2](training_ready_v2/README.md) 查看清单、逐记录有效时长/窗口数、排除原因和读取入口；[机器索引](EXPERIMENT_INDEX.json)只绑定新清单。[逐数据集说明](datasets/README.md)区分当前准入和历史技术结果。以下原113条示例与各旧批次保留用于审计，不能绕过新准入门槛。
+
+<details>
+<summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
+
 # 可直接读取的TimeBase实验数据
 
 **按数据集浏览：[12 个来源的独立 README](datasets/README.md)**。公开访问入口为 [SleepFM-datasets](https://github.com/Edward-ekkk/SleepFM-datasets/tree/main/dataset/experiment_ready)。每个来源分别说明事件/推理准入数量、通道与时钟、原生标签、重复筛查、读取样例及许可。读取器可以独立使用；本页下方的原项目模型集成示例需另备相应训练代码。
 
-全部已准入事件记录现为 **1475 条**，信号推理 **1613 条**，见 [总索引](ALL_READY_RECORDS.md) 和 [机器可读批次索引](EXPERIMENT_INDEX.json)。可再分发批次采用已回读校验的 LFS；APSAA 采用官方源重建至私有缓存，清单、读取器与重建证据公开。新增 [旧版 PSG-Audio 1 条](event2000_psgaudio_legacy_b007/README.md)，仅使用通过质量掩码的窗口。下面的 113 条统计及 `registry.jsonl` 专指原冻结版本。
+全部已准入事件记录现为 **1475 条**，信号推理 **1613 条**，见 [总索引](ALL_READY_RECORDS.md) 和 [机器可读批次索引](training_ready_v2/source_technical_index.json)。可再分发批次采用已回读校验的 LFS；APSAA 采用官方源重建至私有缓存，清单、读取器与重建证据公开。新增 [旧版 PSG-Audio 1 条](event2000_psgaudio_legacy_b007/README.md)，仅使用通过质量掩码的窗口。下面的 113 条统计及 `registry.jsonl` 专指原冻结版本。
 
 2026-12-01 复核后，5 条 PSG-Audio 记录因人工呼吸评分覆盖证据不足撤回事件监督资格，保留信号推理资格。详见[原始标签复核及修正](../catalog/event2000/evidence/round142_psgaudio_supervision_correction.json)。
 
-本页以下示例对应根目录原冻结的113条记录，使用独立协议 `native_current_window_v1`，提供当前TimeBase窗口分类器所需的四导输入和标量呼吸事件标签。该批正式记录见 [registry.jsonl](registry.jsonl) 和 [READY_RECORDS.md](READY_RECORDS.md)；全部1,475条事件记录及各批次读取入口以 [EXPERIMENT_INDEX.json](EXPERIMENT_INDEX.json) 为准。`provisional_registry.jsonl` 是生成过程记录，读取器拒绝将其当作已准入数据。
+本页以下示例对应根目录原冻结的113条记录，使用独立协议 `native_current_window_v1`，提供当前TimeBase窗口分类器所需的四导输入和标量呼吸事件标签。该批正式记录见 [registry.jsonl](registry.jsonl) 和 [READY_RECORDS.md](READY_RECORDS.md)；全部1,475条事件记录及各批次读取入口以 [training_ready_v2/source_technical_index.json](training_ready_v2/source_technical_index.json) 为准。`provisional_registry.jsonl` 是生成过程记录，读取器拒绝将其当作已准入数据。
 
 来源评分标准保持原义，没有把新数据称为AHI3A同标准队列。既有SHHS/MESA/MrOS训练划分、模型代码和权重均未修改，也没有自动分配这些记录的训练/验证角色。
 
@@ -137,3 +148,6 @@ python -m unittest dataset.experiment_ready.test_contract -v
 ```
 
 来源证据：[逐记录源审计](evidence/source_records.jsonl)、[总审计](evidence/source_audit.json)、[标签类型更正](evidence/source_mapping_corrections.jsonl)、[时间精度更正](evidence/source_timestamp_corrections.jsonl)。来源作者与许可继续适用，见[数据归属说明](../ATTRIBUTION.md)。
+
+
+</details>

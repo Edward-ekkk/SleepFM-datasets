@@ -12,6 +12,8 @@ def write_rows(p,rs):p.write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' 
 
 
 def refresh():
+    if (ROOT/'experiment_ready/training_ready_v2/POLICY.json').exists():
+        return refresh_training_v2()
     index=read(ROOT/'experiment_ready/EXPERIMENT_INDEX.json');admitted=[];proof=[]
     for batch in index['batches']:
         folder=ROOT/'experiment_ready'/batch['folder'];a=read(folder/'admission.json')
@@ -58,6 +60,25 @@ def refresh():
             state['status']='BLOCKED_NO_ACTIONABLE_PUBLIC_SOURCE'
             state['operational_status_evidence']='operational_status.json'
     dump(OUT/'state.json',state);print(json.dumps({k:state[k] for k in ['status','current_admitted_event_records','remaining_to_target']}))
+
+
+def refresh_training_v2():
+    from verify_training_quality_admission import verify_training_quality_admission
+    index,selected=verify_training_quality_admission(ROOT)
+    policy=read(ROOT/'experiment_ready/training_ready_v2/POLICY.json')
+    state=read(OUT/'state.json') if (OUT/'state.json').exists() else {}
+    state.update(status='ACTIVE' if len(selected)<2000 else 'TARGET_COUNT_REACHED_REQUIRES_FINAL_AUDIT',
+      target_event_records=2000,current_admitted_event_records=len(selected),remaining_to_target=max(0,2000-len(selected)),
+      historical_technical_event_records=1475,current_inference_records_not_target=index['historical_inference_records_not_training_admitted'],
+      admission_policy=policy['policy_id'],admission_policy_sha256=sha(ROOT/'experiment_ready/training_ready_v2/POLICY.json'),
+      active_training_registry='experiment_ready/training_ready_v2/registry.jsonl',
+      old_one_window_admission_disabled=True,by_dataset=dict(Counter(r['dataset_id'] for r in selected)),
+      admission_gates=policy['inherited_gates']+['minimum4h_unique_supervised_targets','minimum1440_supervised_windows','minimum80pct_signal_window_coverage','minimum80pct_known_label_coverage','adult_explicit_domain'],
+      historical_batches_not_active_count=state.get('historical_batches_not_active_count',state.get('batches',[])),
+      search_scope=['paper_supplements','institutional_repositories','Zenodo','Figshare','Mendeley_Data','ScienceDB','PhysioNet','OpenNeuro','OSF','Dataverse','GitHub'])
+    state.pop('batches',None)
+    dump(OUT/'state.json',state)
+    print(json.dumps({k:state[k] for k in ('status','current_admitted_event_records','remaining_to_target','admission_policy')}))
 
 
 def initialize():

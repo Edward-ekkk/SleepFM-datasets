@@ -1,8 +1,8 @@
 {
   "goal": "At least2000 verified original recordings usable for respiratory event supervision",
   "target_event_records": 2000,
-  "current_admitted_event_records": 1475,
-  "remaining_to_target": 525,
+  "current_admitted_event_records": 1093,
+  "remaining_to_target": 907,
   "current_inference_records_not_target": 1613,
   "status": "ACTIVE",
   "count_unit": "canonical original acquisition record/night, not windows, channels, scorer versions, mirrors or independent people",
@@ -14,15 +14,19 @@
   "source_scope_confirmation_evidence": "evidence/user_source_scope_confirmation.json",
   "candidate_storage": "acquisition workspace outside experiment_ready; GitHub catalog/event2000 holds worklist only",
   "admission_gates": [
-    "legitimate_public_access_and_publication_scope",
-    "full_download_and_integrity",
-    "four_real_native_channels",
-    "signal_QC_and_explicit_sensor_domain",
-    "anchored_native_event_time_axis",
-    "known_unknown_masks_and_CURRENT_targets",
-    "exact_and_shifted_waveform_duplicate_review",
-    "actual_CURRENT_reader_CPU_validation",
-    "licensed_distribution_and_verified_reproducibility"
+    "legitimate_public_access_without_application",
+    "original_integrity",
+    "four_real_channels",
+    "source_specific_signal_QC",
+    "manual_reference_and_audited_clock",
+    "bounded_duplicate_review_PASS",
+    "source_reader_and_CURRENT_CPU_validation",
+    "verified_publication_or_official_private_rebuild",
+    "minimum4h_unique_supervised_targets",
+    "minimum1440_supervised_windows",
+    "minimum80pct_signal_window_coverage",
+    "minimum80pct_known_label_coverage",
+    "adult_explicit_domain"
   ],
   "existing_baseline_cohorts_not_added_to_goal": [
     "MESA",
@@ -30,7 +34,20 @@
     "SHHS"
   ],
   "training_or_existing_split_changes_authorized_by_this_task": false,
-  "batches": [
+  "by_dataset": {
+    "APSAA": 31,
+    "OSASUD": 24,
+    "PHYSIONET_2018": 978,
+    "PSG_AUDIO": 4,
+    "UCDDB": 25,
+    "isleeps_combined": 31
+  },
+  "historical_technical_event_records": 1475,
+  "admission_policy": "training_ready_v2_4h_80_80",
+  "admission_policy_sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+  "active_training_registry": "experiment_ready/training_ready_v2/registry.jsonl",
+  "old_one_window_admission_disabled": true,
+  "historical_batches_not_active_count": [
     {
       "batch": ".",
       "admission_sha256": "476d0c23cdeb142d76b7f0f85270f251e80bff9bf1906ef8002c2ac2ef49e596",
@@ -224,14 +241,17 @@
       "event_records": 1
     }
   ],
-  "by_dataset": {
-    "UCDDB": 25,
-    "isleeps_combined": 88,
-    "PSG_IPA": 10,
-    "OSASUD": 30,
-    "neonatal_robin": 19,
-    "PHYSIONET_2018": 993,
-    "PSG_AUDIO": 278,
-    "APSAA": 32
-  }
+  "search_scope": [
+    "paper_supplements",
+    "institutional_repositories",
+    "Zenodo",
+    "Figshare",
+    "Mendeley_Data",
+    "ScienceDB",
+    "PhysioNet",
+    "OpenNeuro",
+    "OSF",
+    "Dataverse",
+    "GitHub"
+  ]
 }

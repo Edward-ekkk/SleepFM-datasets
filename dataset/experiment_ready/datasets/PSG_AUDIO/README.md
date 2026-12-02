@@ -1,8 +1,21 @@
+# PSG_AUDIO：当前准入状态
+
+2026-12-02新标准：**4条训练质量准入**；旧技术事件池278条，历史信号推理池283条。只以新registry计数。
+
+[逐记录原始/有效时长、窗口数与排除原因](../../training_ready_v2/records/PSG_AUDIO.md) · [新标准与读取器](../../training_ready_v2/README.md)。
+
+本来源必须选择域 `adult_PSG_Audio_nasal_pressure_original_RML_manual_reference`。原始通道、采集、事件定义及许可详见下方来源说明。
+
+
+
+<details>
+<summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
+
 # PSG-Audio：原始人工 RML 呼吸事件
 
 ScienceDB PSG-Audio 的原始分段 EDF 与原始人工 RML 参考。本页按唯一原始采集记录统计，分段、镜像、V3/旧版重复与自动清理版 RML 不增加记录数。
 
-正式来源：[原始发布入口](https://doi.org/10.11922/sciencedb.00345)。本文按 2026-12-01 的[正式总索引](../../EXPERIMENT_INDEX.json)及其 registry 汇总，未完成发布收尾的批次不计入。
+正式来源：[原始发布入口](https://doi.org/10.11922/sciencedb.00345)。本文按 2026-12-01 的[正式总索引](../../training_ready_v2/source_technical_index.json)及其 registry 汇总，未完成发布收尾的批次不计入。
 
 ## 准入数量与用途
 
@@ -75,10 +88,10 @@ git lfs pull --include="experiment_ready/event2000_psgaudio_b000/**,dataset/expe
 from pathlib import Path
 import sys, json
 root = Path.cwd()
-if not (root / "experiment_ready" / "EXPERIMENT_INDEX.json").is_file():
+if not (root / "experiment_ready" / "training_ready_v2/source_technical_index.json").is_file():
     root = root / "dataset"
 root = root.resolve()
-assert (root / "experiment_ready" / "EXPERIMENT_INDEX.json").is_file()
+assert (root / "experiment_ready" / "training_ready_v2/source_technical_index.json").is_file()
 sys.path.insert(0, str(root))
 batch = root / "experiment_ready" / "event2000_psgaudio_b000"
 import importlib.util
@@ -112,3 +125,6 @@ ds.close()
 - [撤回 5 条自动事件监督的修正证据](../../../catalog/event2000/evidence/round142_psgaudio_supervision_correction.json)
 
 [返回数据集目录](../README.md) · [全部正式记录](../../ALL_READY_RECORDS.md)
+
+
+</details>

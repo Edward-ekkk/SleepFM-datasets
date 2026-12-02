@@ -1,0 +1,63 @@
+{
+  "status": "ACTIVE",
+  "goal": 2000,
+  "admitted": 1093,
+  "remaining": 907,
+  "policy": "../../experiment_ready/training_ready_v2/POLICY.json",
+  "admission_rule": "Every original record must pass inherited integrity/clock/channel/label/dedup/model gates AND4h/80/80 before publication/counting.",
+  "search_sources": [
+    "paper_data_availability_and_supplements",
+    "institutional_and_hospital_repositories",
+    "Zenodo",
+    "Figshare",
+    "Mendeley_Data",
+    "ScienceDB",
+    "PhysioNet",
+    "OpenNeuro",
+    "OSF",
+    "Dataverse",
+    "GitHub"
+  ],
+  "tasks": [
+    {
+      "id": "v2_reaudit_1475",
+      "status": "COMPLETE",
+      "evidence": "../../experiment_ready/training_ready_v2/README.md"
+    },
+    {
+      "id": "v2_publication_readback",
+      "status": "PENDING"
+    },
+    {
+      "id": "review_unpublished_round149_evidence",
+      "status": "PENDING",
+      "goal_count": 0
+    },
+    {
+      "id": "reassess_held_paper_attached_originals_with_complete_quartet_and_events",
+      "status": "PENDING",
+      "note": "Investigate independent public sources and explicit private-rebuild permissions; do not treat source licensing or manual clock ambiguity as resolved by user transfer permission."
+    },
+    {
+      "id": "new_primary_repository_discovery",
+      "status": "PENDING"
+    },
+    {
+      "id": "verify_new_candidates_in_native_clock_then_v2",
+      "status": "PENDING"
+    },
+    {
+      "id": "legacy1167_pending_batch",
+      "status": "REQUIRES_V2_QUALITY_CHECK_NOT_COUNTED",
+      "note": "Do not execute the old index finalizer or admit from legacy technical PASS."
+    }
+  ],
+  "excluded": [
+    "application_required_cohorts",
+    "baseline_MESA_MrOS_SHHS",
+    "predictions_as_truth",
+    "window_or_scorer_version_counting",
+    "duplicate_releases"
+  ],
+  "old_download_workers": "Remain OS-stopped until their command/queue behavior is reconciled with v2; old admission finalizers must not run."
+}

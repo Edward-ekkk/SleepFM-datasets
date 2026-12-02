@@ -1,0 +1,20 @@
+{
+  "model": "original_four_channel_TimeBase_H64",
+  "parameters": 84082,
+  "source_sha256": {
+    "timebase_window_current_v1/train.py": "9976b5b0b764f8894a66ea11d10608ad5d0f89e272bf136071cc14ccb04ee275",
+    "timebase_window_current_v1/data.py": "c184289f01b33098e3726fec721871ee0e536bc370fdc3fe5851a8db591194de",
+    "timebase_window_current_v1/prepare.py": "a0a0b85d245ae690c5a12cb5179fee4bd0b7161bb3cf56a21b997351c2652778",
+    "timebase_window_current_v1/vendor_timebase.py": "8e7213f425dce62eecd00f73f280c47fd2f4206bf39c2240c47068e28e6dc7a3"
+  },
+  "input_channels": [
+    "Flow",
+    "SpO2",
+    "Thor",
+    "Abdo"
+  ],
+  "window_sampling": "RandomSampler over training windows, no per-night minimum built in",
+  "loss": "two-class focal; inverse-square-root weights from training-only class counts",
+  "both_classes_required_at_pool_level": true,
+  "existing_baseline_splits_and_weights_changed": false
+}

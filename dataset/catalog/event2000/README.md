@@ -1,3 +1,18 @@
+# 持久化搜索与验证工作清单
+
+原1,475条逐条复筛后，**1,093条通过，382条未入选**；2,587,309个监督窗口，对应7,186.97小时不重复目标时间。目标2,000条，仍缺907条。
+
+新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
+
+用户已恢复任务并授权所需文件转移。完成新清单发布回读后继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
+
+[当前工作步骤](training_v2_workplan.json) · [945项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+
+刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。旧下载/验证进程继续保持OS暂停，只有核对新门槛后才恢复必要工作。
+
+<details>
+<summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
+
 # 2,000条事件监督记录工作清单
 
 **目标尚未完成：1,475 / 2,000 条，缺 525 条。** 新增旧版 PSG-Audio 原始记录 00001077-100507：5 个分段 EDF 与原始 RML 完整校验，四通道、连续时间轴、人工事件、实际 CURRENT、全部登记 MESA/MrOS 与既有公开记录去重、最终 CPU 读取和 2 个 LFS 对象独立回读均通过。保留 1,020 个输入窗口、973 个监督窗口（58 阳性、915 阴性），47 个 unknown 不进入损失，只计 1 条原始采集。本轮另核查 8 个 GitHub 仓库和 10 份完整文本，无其他合格记录新增；模型、统计特征表、设备自动事件与既有队列重复入口均未计数。worklist 共 945 条来源或别名，余 253 个仓库待查；后续 6 条旧版候选继续下载和验证，4 条人工事件来源不足保持 HOLD。见[新实验批次](../../experiment_ready/event2000_psgaudio_legacy_b007/README.md)、[当前队列](evidence/round148_progress_and_queue.json)、[逐仓库核查](evidence/github_round148_source_reviews.json)。
@@ -83,3 +98,6 @@ Dreem原始Zenodo ZIP中一个真实OSA HDF成员经完整解压、CRC和SHA256�
 完成[全部5组相同来源URL的条目核对](evidence/exact_source_url_alias_review.json)，包括RF_PSG20、DREAMT、主动屏息数据、深圳50人发布和Health Sensing。重复名称统一关联原来源，保留历史证据，不新增记录；本次为来源级别去重，不替代原始波形去重。事件准入仍1,472条。
 
 补齐[一个此前目录读取失败的候选](evidence/captain_docker_complete_source_followup.json)：完整26,167项Git目录主要是Google Cloud SDK，项目附带501行SpO₂/BPM监测值，只有488个不同时间戳，且存在倒退及143,002秒间断。4份相关原件Git哈希通过，但缺Flow、Thor、Abdo和人工事件真值；已明确排除，不增加事件记录数。
+
+
+</details>

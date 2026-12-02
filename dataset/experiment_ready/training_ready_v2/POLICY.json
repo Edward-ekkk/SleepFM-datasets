@@ -1,0 +1,64 @@
+{
+  "schema": "timebase_training_admission_policy_v2",
+  "policy_id": "training_ready_v2_4h_80_80",
+  "fixed_before_record_metric_selection": true,
+  "frozen_at": "2026-12-02T05:19:41.051270+00:00",
+  "purpose": "Adult source-native respiratory-window experiments; explicit separate domains. Not clinical AHI/TST admission or permission to pool all domains.",
+  "minimum_unique_supervised_target_seconds": 14400,
+  "minimum_supervised_windows": 1440,
+  "minimum_signal_window_coverage": 0.8,
+  "minimum_known_label_fraction_of_signal_windows": 0.8,
+  "geometry": {
+    "fs": 32,
+    "context_seconds": 80,
+    "target_start_seconds": 40,
+    "target_seconds": 10,
+    "stride_seconds": 10,
+    "trim_each_end_seconds": 900
+  },
+  "signal_window_coverage_denominator": "All geometrically possible 80s windows after both900s trims, before QC or label filtering.",
+  "known_label_fraction_denominator": "All source-QC-valid 80s input windows, before label filtering.",
+  "unique_supervision_duration": "Union of known supervised10s target intervals; overlapping80s contexts never added as independent time.",
+  "minimum_positive_windows_per_record": 0,
+  "minimum_negative_windows_per_record": 0,
+  "training_pool_requires_both_classes": true,
+  "per_record_balancing_required": false,
+  "excluded_from_adult_goal_datasets": [
+    "neonatal_robin"
+  ],
+  "automatic_cross_domain_pooling": false,
+  "training_validation_test_assignment_in_this_review": false,
+  "inherited_gates": [
+    "legitimate_public_access_without_application",
+    "original_integrity",
+    "four_real_channels",
+    "source_specific_signal_QC",
+    "manual_reference_and_audited_clock",
+    "bounded_duplicate_review_PASS",
+    "source_reader_and_CURRENT_CPU_validation",
+    "verified_publication_or_official_private_rebuild"
+  ],
+  "rationale": [
+    "The actual TimeBase trainer iterates windows with RandomSampler and computes class weights on the training pool; no per-night minimum is built into the architecture. These are NEW research-cohort quality requirements, not a claimed architectural or clinical requirement.",
+    "At least1440 nonoverlapping10s supervised targets gives4h of label-bearing observations instead of isolated snippets.",
+    "80% signal-window coverage prevents long corrupted records passing via small islands;80% known-label coverage prevents supervision dominated by unknown regions.",
+    "All-negative and all-positive nights are retained if quality gates pass, avoiding disease-severity selection through a per-record class requirement.",
+    "Thresholds are fixed before looking at acceptance counts; sensitivity tables report alternatives without changing the chosen4h/80/80 rule."
+  ],
+  "context_sources": [
+    {
+      "url": "https://www.aasm.org/resources/clinicalguidelines/diagnostic-testing-osa.pdf",
+      "scope": "HSAT4h flow/oximetry is contextual support for substantial recordings only; it does NOT prescribe our four-channel supervised-window or80% thresholds."
+    },
+    {
+      "url": "https://sleepdata.org/datasets/mesa/files/documentation/MESA_Sleep_Polysomnography_Manual_of_Procedures.pdf",
+      "scope": "MESA assesses duration and per-signal quality; its clinical acquisition criteria differ from our machine-learning admission policy."
+    }
+  ],
+  "limitations": [
+    "Existing source QC is reused; this is not a new exhaustive clinician artifact rescore.",
+    "Finite waveform dedup cannot establish all participants independent; SHHS full-waveform comparison remains incomplete.",
+    "Treatment/airflow uncertainties remain explicit domain constraints; quality-pass MGH records are not automatically equivalent to MESA/MrOS.",
+    "Source-known-label coverage can correlate with sleep/wake and severity. Report rejection reasons and source/class distributions."
+  ]
+}
