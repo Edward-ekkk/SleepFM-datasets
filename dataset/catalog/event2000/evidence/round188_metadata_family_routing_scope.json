@@ -1,0 +1,59 @@
+{
+  "round": 188,
+  "checked_UTC": "2026-12-02T18:26:56.881193+00:00",
+  "status": "COMPLETE_METADATA_FAMILY_ROUTING_NOT_RECORD_DEDUP",
+  "metadata_dois": 755,
+  "families": 443,
+  "known_families": 105,
+  "unresolved_families": 338,
+  "route_counts": {
+    "UNRESOLVED_METADATA_FAMILY_PRIMARY_FILES_REQUIRED": 338,
+    "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY": 105
+  },
+  "input_receipts": [
+    {
+      "path": "round182\\datacite_primary_discovery.json",
+      "sha256": "919a725e4dc4f5fb927efcef5109c9f286c088341d0e2bab09cc313ea774bc65"
+    },
+    {
+      "path": "round183\\channel_metadata_discovery.json",
+      "sha256": "8f9769a8d7367539a18a8ee567b95fcef75e399e594d0d309e6e4605220c2ab2"
+    }
+  ],
+  "scope": "Exact source DOI/URL keys and explicit DataCite version/identity relations only. No title-based cohort merging, waveform dedup or sample admission. Known family does not mean all versions/files checked; new versions still require manifest-delta review. Priority is only a search ordering aid, never an exclusion gate. Metadata titles and private candidate queue are not republished.",
+  "new_admitted_records": 0,
+  "checks": {
+    "status": "PASS_SOURCE_ROUTING_REGRESSION_CHECKS",
+    "checked_UTC": "2026-12-02T18:26:56.898052+00:00",
+    "function_checks": 5,
+    "known_identity_cases": [
+      [
+        "10.25954/r5fv-pp36",
+        "PRIMARY-FIGSHARE_PSG_METADATA_30929867"
+      ],
+      [
+        "10.6084/m9.figshare.24849198.v1",
+        "PRIMARY-NATU_POSITION_24849198"
+      ],
+      [
+        "10.13026/1949-4b29",
+        "CPS"
+      ],
+      [
+        "10.6084/m9.figshare.14611581",
+        "PRIMARY-FIGSHARE_PSG_AUDIO_METADATA14611581"
+      ]
+    ],
+    "total_dois_preserved": 755,
+    "known_families": 105,
+    "unresolved_families": 338,
+    "no_title_based_merge": true,
+    "known_route_still_requires_version_delta_review": true,
+    "script_sha256": "20f2bd4f68d162f2197651425a44de0e99542244c443e28ea2536548a50f520a",
+    "queue_sha256": "e7696ed3b57cbc0628e6021eb97829b58e758db9c09a4a1759d2ed904230e2a9"
+  },
+  "private_candidate_queue_not_republished": true,
+  "known_source_families_are_not_all_versions_verified": true,
+  "unresolved_families_are_not_verified_datasets": true,
+  "scope_details": "Exact provider DOI/URL identities and explicit DataCite HasVersion/IsVersionOf/IsIdenticalTo relations; structured existing source aliases and evidence links only. No title-based merging. No record/person/waveform dedup inferred. Search-priority score orders review only and never admits or rejects records."
+}

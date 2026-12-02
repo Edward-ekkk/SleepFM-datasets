@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1295项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1303项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -87,6 +87,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第186轮又独立复核4个完整Dreem HDF文件（共3,192,545,923字节），仍缺少呼吸四通道、事件组为空；累计40/81，剩余41个。新增OSF标题检索返回84个不同项目元数据，核查5个来源；其中一项研究的322份原始PSG需要数据协议，另一项公开附件的1,066个DAT已全部解析，确认为频率域EEG功率谱，不能算作原始记录。严格准入仍1,108条，差892条。[新增完整文件复核](evidence/round186_dreem_increment_scope.json)、[频谱附件验证](evidence/round186_spectral_payload_scope.json)、[来源结论](evidence/round186_training_v2_source_reviews.json)、[OSF检索和目录](evidence/round186_osf_discovery_and_manifests.json)、[任务状态](evidence/round186_acquisition_scope.json)、[后续步骤](evidence/round186_progress_and_queue.json)。
 
 第187轮核查6个论文数据项目及11个公开子组件，逐条读取并独立复核 Gamma-Sleep 的93个原始 EDF 头文件，均缺少呼吸四通道。另完整下载和校验28个附件（87,473,772字节），确认其为统计表、脑电/心率分析结果或论文；其中一篇算法论文使用已有 UCDDB，已建立来源对应关系，不重复计数。本轮新增准入0条，严格清单仍1,108条，差892条。[原始头文件结论](evidence/round187_gamma_native_header_scope.json)、[附件内容验证](evidence/round187_attachment_format_scope.json)、[来源与去重结论](evidence/round187_training_v2_source_reviews.json)、[完整目录范围](evidence/round187_primary_manifest_scope.json)、[下载状态](evidence/round187_acquisition_scope.json)、[后续步骤](evidence/round187_progress_and_queue.json)。
+
+第188轮新增核查7个公开来源目录，完整下载并校验9个附件（311,182字节），确认统计表、论文补充说明和分析代码均不能替代原始PSG；其中PSG-Audio介绍文件明确指向已有来源，已归并且不重复计数。另1个候选接口返回404，保留待核查。Dreem新增2条完整文件的结构检查，累计42/81条，均未满足四通道和事件标签要求，余39条待查。DCSM官方地址已恢复并通过文件版本核对，已保留旧进度恢复下载；恢复下载尚不代表新增准入。本轮新增准入0条，严格清单仍1,108条，差892条。检索队列已将755个DOI线索按明确来源和版本关系整理为443组；其中338组仍需核查，不能当作已验证数据集。[原始文件验证](evidence/round188_dreem_increment_scope.json)、[附件验证](evidence/round188_attachment_format_scope.json)、[来源结论](evidence/round188_training_v2_source_reviews.json)、[目录核查范围](evidence/round188_primary_manifest_scope.json)、[线索整理](evidence/round188_metadata_family_routing_scope.json)、[下载状态](evidence/round188_acquisition_scope.json)、[后续步骤](evidence/round188_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
