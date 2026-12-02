@@ -1,0 +1,80 @@
+{
+  "checked_UTC": "2026-12-02T10:34:04.267280+00:00",
+  "jobs": [
+    {
+      "config_name": "dreem_full_schema_20261202",
+      "pid": 3689543,
+      "process_exists": true,
+      "process_state": "S",
+      "is_expected_worker": true,
+      "reports": {
+        "status.json": {
+          "status": "RUNNING_COMPLETE_ORIGINAL_ACQUISITION_AND_ALL81_SCHEMA_CHECKS",
+          "started_UTC": "2026-12-02T09:39:37.961377+00:00",
+          "pid": 3689543,
+          "expected_archives": 2,
+          "expected_records": 81,
+          "new_admitted_records": 0,
+          "active_registry_modified": false
+        },
+        "dodo.zip.progress.json": {
+          "archive": "dodo.zip",
+          "status": "HOLD_ACQUISITION_OR_SCHEMA_ERROR",
+          "checked_UTC": "2026-12-02T10:06:25.783585+00:00",
+          "error": "AssertionError()",
+          "records_checked": 0
+        },
+        "dodh.zip.progress.json": {
+          "status": "DOWNLOADING",
+          "checked_UTC": "2026-12-02T10:33:56.025613+00:00",
+          "bytes_received": 3120562176,
+          "expected_bytes": 21872016217,
+          "attempt": 1
+        }
+      },
+      "log_tail": ""
+    },
+    {
+      "config_name": "dreem_dodo_resume_20261202",
+      "pid": 3706532,
+      "process_exists": true,
+      "process_state": "S",
+      "is_expected_worker": true,
+      "reports": {
+        "status.json": {
+          "status": "RUNNING_DODO_RESUME_AND_ALL56_SCHEMA_CHECKS",
+          "started_UTC": "2026-12-02T10:16:14.225449+00:00",
+          "pid": 3706532,
+          "original_worker_pid": 3689543,
+          "scope": "Only stopped dodo archive resumed; original dodh worker retained. No active registry changes.",
+          "new_admitted_records": 0
+        },
+        "dodo.zip.progress.json": {
+          "status": "DOWNLOADING_EXACT_PUBLIC_RANGES",
+          "checked_UTC": "2026-12-02T10:33:51.267544+00:00",
+          "bytes_received": 1294374792,
+          "expected_bytes": 36184521821,
+          "range_end": 1327929223,
+          "attempt": 1
+        },
+        "range_support_receipt.json": {
+          "checked_UTC": "2026-12-02T10:16:15.979237+00:00",
+          "status": 206,
+          "content_range": "bytes 858167176-925276039/36184521821",
+          "content_length": "67108864",
+          "ETag": null,
+          "source_url": "https://zenodo.org/api/records/15900394/files/dodo.zip/content"
+        },
+        "last_transport_retry.json": {
+          "checked_UTC": "2026-12-02T10:17:31.605916+00:00",
+          "error": "EOFError('PUBLIC_RESPONSE_ENDED_BEFORE_REQUESTED_RANGE_END')",
+          "bytes_received": 881631188,
+          "attempt": 2
+        }
+      },
+      "log_tail": ""
+    }
+  ],
+  "scope": "Original dodh and separate dodo resume workers are active; old dodo HOLD is historical, not a second original source. Full official MD5 and all81HDFschema checks remain pending.",
+  "new_admitted_records": 0
+}

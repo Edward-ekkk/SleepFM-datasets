@@ -1,0 +1,101 @@
+{
+  "launch": {
+    "status": "LAUNCHED_COMPLETE_EDF_ANNOTATION_AUDIT_NOT_ADMITTED",
+    "checked_UTC": "2026-12-02T10:32:44.049149+00:00",
+    "pid": 3714015,
+    "configuration": "/mnt/data2/home_yimiao_store/sleep_public_event2000_20261130/dcsm_all_edf_annotations_20261202",
+    "settings": {
+      "worker_sha256": "5918253c47d86f3fd1996a3df89ac341af2ade10f88f917f34b59df499a6ddd9",
+      "index_sha256": "378266ed02015d2c52ee82320c2bce8203f58ed809d56c28409ab9d5d2c1545b",
+      "expected_new_records": 254,
+      "expected_full_scope_with_prior_pilot": 255,
+      "compressed_download_bytes": 128310646466,
+      "decoded_EDF_bytes": 152541083876
+    },
+    "server_pyedflib_version": "0.1.42"
+  },
+  "local_complete_pilot_parser_control": {
+    "annotation_count": 55,
+    "annotation_vocabulary": {
+      "W": 8,
+      "N1": 9,
+      "REM": 8,
+      "N2": 20,
+      "N3": 10
+    },
+    "non_stage_annotations": [],
+    "exactly_matches_paired_hypnogram": true,
+    "strict_EDF_reader_open": true,
+    "nonannotation_signal_labels": [
+      "E1-M2",
+      "E2-M2",
+      "F3-M2",
+      "F4-M1",
+      "C3-M2",
+      "C4-M1",
+      "O1-M2",
+      "O2-M1",
+      "CHIN",
+      "LAT",
+      "RAT",
+      "SNORE",
+      "NASAL",
+      "THORAX",
+      "ABDOMEN",
+      "ECG-II",
+      "SPO2"
+    ],
+    "duration_seconds": 69480.0,
+    "full_signal_QC_and_TimeBase_admission_performed": false,
+    "new_admitted_records": 0,
+    "complete_EDF_sha256": "50a0f311e2146441975d5c21ab42d33d808e18ad83510ab33d88e60498041cad",
+    "status": "PASS_EXISTING_COMPLETE_EDF_CONTROL"
+  },
+  "live_snapshot": {
+    "config_name": "dcsm_all_edf_annotations_20261202",
+    "pid": 3714015,
+    "process_exists": true,
+    "process_state": "S",
+    "is_expected_worker": true,
+    "reports": {
+      "status.json": {
+        "status": "RUNNING_254_FULL_EDF_DOWNLOAD_AND_ANNOTATION_CHECKS",
+        "started_UTC": "2026-12-02T10:32:47.080522+00:00",
+        "pid": 3714015,
+        "expected_new_EDF_records": 254,
+        "prior_complete_pilot_records": 1,
+        "total_expected": 255,
+        "new_admitted_records": 0
+      },
+      "fresh_archive_binding.json": {
+        "checked_UTC": "2026-12-02T10:32:47.078412+00:00",
+        "source_url": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/dcsm_dataset.zip",
+        "bytes": 392015383349,
+        "ETag": "\"5b45f00b35-5bd94a2f5bef0\"",
+        "Last_Modified": "Mon, 15 Mar 2021 15:09:30 GMT"
+      }
+    },
+    "member_reports_written": 2,
+    "active_members": [
+      {
+        "status": "DOWNLOADING_COMPLETE_COMPRESSED_EDF",
+        "checked_UTC": "2026-12-02T10:33:57.942090+00:00",
+        "record_id": "tp87e67000_b3d7_4187_817a_54380901dba3",
+        "bytes_received": 79691776,
+        "expected_bytes": 481146695,
+        "attempt": 1
+      },
+      {
+        "status": "DOWNLOADING_COMPLETE_COMPRESSED_EDF",
+        "checked_UTC": "2026-12-02T10:33:54.341514+00:00",
+        "record_id": "tp318d5976_5b25_4761_84a8_0359d978a5e9",
+        "bytes_received": 71303168,
+        "expected_bytes": 506680392,
+        "attempt": 1
+      }
+    ],
+    "held_members": [],
+    "log_tail": ""
+  },
+  "scope": "One prior complete EDF parser control rehashed and all55annotations matched its full paired hypnogram.254remaining completeEDF ZIP members are actively downloading under a fresh unchanged archiveETag; each requires full decoded ZIP CRC, source headerSHA and strict EDF annotation decode. No254body conclusion yet, no whole392GB ZIP hash, no HDF/QC/dedup/model gates and no new admission."
+}

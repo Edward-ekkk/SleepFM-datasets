@@ -1,0 +1,67 @@
+{
+  "round": 165,
+  "checked_UTC": "2026-12-02T10:36:23.522824+00:00",
+  "new_primary_checks": [
+    {
+      "work_id": "PRIMARY-TRANSPORTABILITY_26368655",
+      "dataset_id": "PSG_PHYSIOLOGICAL_FINGERPRINT_DERIVED_RESULTS",
+      "title": "Transportability of polysomnography-derived sleep physiological fingerprints across cohorts, measurement modalities and time",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.21.26368655v1",
+      "status": "ALIAS_EXISTING_NSrr_ADNI_DERIVED_RESULTS_NO_NEW_RAW",
+      "finding": "Primary preprint identifies retrospective secondary analysis of SHHS,MESA,MrOS andADNI. Its indexed Availability section requires NSRR/ADNI applications for source data and excludes public redistribution of rawEDF,XML and individual source tables. Publicly described products are derived features/results/code; the3928-row MrOS feature matrix is not3928new raw recordings. No source data obtained or new admission.",
+      "scope": "Primary medRxiv indexed full-text Availability and Methods passages inspected. Direct article opens failed through the web tool; supplementary file bodies and dataset identity hashes were not checked. No whole-paper or native-payload verification claimed.",
+      "goal_count": 0
+    }
+  ],
+  "existing_source_rechecks": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_33985870",
+      "status": "EXCLUDED_ALL110_WORKBOOKS_NO_FLOW_THOR_ABDO_OR_EVENT_REFERENCE",
+      "finding": "All110 complete official XLSX files now checked against publisherMD5 and all ZIP CRCs, reusing the prior complete pilot download. All110worksheets decoded, including3583358actual data rows and all numericTime values:107nonempty files have strictly increasing1Hz time axes within1ms;3files are header-only. Ninety files have9columns,20omitHP and have8. No Flow/Thor/Abdo or respiratory-event table; no exact duplicate containers. File count is not a verified unique-night count, and none is admitted.",
+      "scope": "Complete XLSX bytes checked against official MD5 and all member CRCs. All worksheet rows read with cell types preserved; all numericTime values checked in source order. No workbook edits, source code or formulas executed. Schema/time checks are not native quartet signal QC, event supervision or original-person dedup; no container count treated as qualifying nights.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_33986122",
+      "status": "ALIAS_ALS_CO2_STUDY_SUMMARY_TABLES",
+      "finding": "Fresh official manifest retains the same companion summary CSVs and analysis R script. Prior full CSV validation remains applicable; these tables do not add raw original nights.",
+      "scope": "Fresh official metadata/file list and per-file sizes/MD5 compared against prior round127manifest. No repeat CSV download or R execution.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-HARMONIZED_PSG_SCHEMA_21090107",
+      "status": "EXCLUDED_SCHEMA_AND_CODE_NO_ORIGINAL_RECORDINGS",
+      "finding": "Fresh official record still exposes the149644-byte schema/software ZIP, MD5 2ddedc416c0c8ceb61ff4b5fb2c9bc2a. Primary paper explicitly excludes redistribution of the eight NSRR original cohorts. This is the previously checked schema release, not new PSG.",
+      "scope": "Current official manifest and primary publisher Data Availability reviewed; prior round150full archive proof retained without redownloading.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "DC-ac46bbaf4dec",
+      "status": "EXCLUDED_DERIVED_RESULTS_AND_SYNTHETIC_EXAMPLE_NO_RAW",
+      "finding": "Current author landing page explicitly excludes rawNORMAL20/OSA24/UCDDB recordings and absolute event onset times. Local cohorts remain restricted and the example is generated; no new public originals established.",
+      "scope": "Current primary Mendeley landing-page description reviewed; no file-body re-download or model execution.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_DMS8VYW4J9",
+      "status": "EXCLUDED_PATIENT_FEATURE_TABLES",
+      "finding": "Current author landing page describes10044patient rows with47engineered features, derived from listed Kaggle/other structured health tables. Signal-like column names are scalar features, not released continuous quartet waveforms/manual intervals. No original acquisitions added.",
+      "scope": "Primary description, reproduction steps and related-source links read; CSV body not downloaded in this round.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "DC-e24bd08f753f",
+      "status": "HOLD_REMAINING254_FULL_EDF_ANNOTATION_AUDIT_RUNNING",
+      "finding": "All255hypnograms andEDFheaders remain verified from round163. A control reproduced all55stage-only annotations in the prior complete EDF. Fresh archiveETag matches; the254unread completeEDF members are now actively downloading for memberCRC/headerSHA/embeddedannotation checks. No result for unfinished files or respiratory-negative truth inferred.",
+      "scope": "Fresh primary landing page and archiveHEAD, known completeEDF parser control, actual OS/process and per-member download progress. No completed new body yet at this snapshot.",
+      "goal_count": 0
+    }
+  ],
+  "new_source_entries": 1,
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "all110Sentec_workbooks_reviewed": true,
+  "known_active_acquisition_processes": 3,
+  "not_a_global_exhaustion_claim": true
+}
