@@ -1,0 +1,67 @@
+{
+  "round": 184,
+  "checked_UTC": "2026-12-02T17:19:11.196027+00:00",
+  "new_primary_source_entries": 2,
+  "existing_primary_sources_updated": 1,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-ARZI_SLEEP_LEARNING_3925729",
+      "dataset_id": "ARZI_SLEEP_LEARNING_3925729",
+      "title": "Supplementary materials for Arzi et al 2012: Humans can learn new information during sleep",
+      "source_url": "https://zenodo.org/records/3925729",
+      "status": "EXCLUDED_DOCUMENTED_NO_THOR_ABDO_STIMULUS_LABELS",
+      "finding": "Two official open archives expose56 mainTXT files and one INFO workbook. Full workbook44,397B passed outer memberCRC and all internalXLSX CRCs; all four documented channel mappings lack thoracic/abdominal effort. Trigger codes are tone/odor conditioning, not apnea intervals. Two nativeTXT prefixes have ten numeric columns and1ms initial step, not full-record validation. One pair subject18A/18B sharesCRC andsizes, only a duplicate candidate until full hashes. No newly verified original event records.",
+      "new_source_entry": true,
+      "new_admitted_records": 0,
+      "evidence": "round184_arzi_archive_schema_review.json",
+      "next_step": "Keep excluded under current native-quartet requirement. Revisit only on a genuinely new author release supplying missing effort channels and manual respiratory interval labels. Do not bulkdownload or treat healthy/stimulus segments as respiratory negatives."
+    },
+    {
+      "work_id": "PRIMARY-ALTITUDE_HRV_6415062",
+      "dataset_id": "ALTITUDE_HRV_6415062",
+      "title": "Heart Rate Variability from Wearable Photoplethysmography Systems:  Implications in Sleep Studies at High Altitude (dataset)",
+      "source_url": "https://zenodo.org/records/6415062",
+      "status": "EXCLUDED_OFFICIAL_RESTRICTED_ACCESS",
+      "finding": "Complete official Zenodo metadata marks access restricted and exposes no public file entries. Described21 volunteers and5 guides are participant counts, not verified downloaded nights. No raw payload, quartet, timeline, respiratory labels or dedup check performed.",
+      "metadata_receipt": {
+        "url": "https://zenodo.org/api/records/6415062",
+        "final_url": "https://zenodo.org/api/records/6415062",
+        "checked_UTC": "2026-12-02T17:09:31.111017+00:00",
+        "status": 200,
+        "bytes": 5314,
+        "sha256": "1d766580ff72823633d2207ab1ed145c7681b30f2e95529a1715933443fd3ce8"
+      },
+      "new_source_entry": true,
+      "new_admitted_records": 0,
+      "next_step": "Revisit only if provider publishes application-free original native quartet and manual interval labels. No access application or author contact."
+    },
+    {
+      "work_id": "PRIMARY-PHYSIONET_CHALLENGE2026",
+      "dataset_id": "PHYSIONET_CHALLENGE2026",
+      "title": "PhysioNet Challenge2026: official release schema and current eligibility",
+      "source_url": "https://moody-challenge.physionet.org/2026/",
+      "status": "HOLD_BDSP_REQUIRED_TRAINING_QUALIFICATION_NOT_MET",
+      "finding": "Fresh official Kaggle metadata and organizer channel table reconfirm physiological signals and potential native quartet/manual resp intervals. Public metadata is accessible, but BDSP license clause7 requires current human-subject protection andHIPAA training. Current project eligibility does not meet that condition. No raw download, no admission. Small is a subset oflarge; parentHSP is not a new source. Organizer-level counts and channelaliases are not per-record verified eligibility or quality.",
+      "metadata_receipt": {
+        "url": "https://www.kaggle.com/api/v1/datasets/view/physionet/physionetchallenge2026datalargeversion",
+        "final_url": "https://www.kaggle.com/api/v1/datasets/view/physionet/physionetchallenge2026datalargeversion",
+        "checked_UTC": "2026-12-02T17:09:29.592849+00:00",
+        "status": 200,
+        "bytes": 15279,
+        "sha256": "eb321b58d9534f1ec6837e3a27b66ce35d85ba47af8029837c41b8ba0ff088db"
+      },
+      "channel_table_source": "https://github.com/physionetchallenges/python-example-2026/blob/main/channel_table.csv",
+      "channel_table_git_blob": "c42b4e0a27c94ab72d9fcecd9b18a7f1abea3d95",
+      "new_source_entry": false,
+      "new_admitted_records": 0,
+      "next_step": "No original payload acquisition while required training qualification is unmet. Revisit only after an affirmative change in actual authorized-researcher eligibility or provider license; broad operation permission is not certification. Any future original requires ordinary permitted download, source dedup, all frozen quality gates and private-source handling."
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Two complete official archive directories, one complete native workbook, two bounded signal prefixes, new restricted-source access evidence and resolved license eligibility.",
+  "not_a_global_exhaustion_claim": true
+}
