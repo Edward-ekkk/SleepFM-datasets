@@ -1,0 +1,343 @@
+{
+  "round": 198,
+  "checked_UTC": "2026-12-02T21:09:23.584328+00:00",
+  "new_worklist_entries": 5,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_26870662",
+      "dataset_id": "FIGSHARE_26870662",
+      "title": "Home Sleep Apnea Test (HSAT) results for case study titled \"A case study reviewing the activation, clinical course, and clinical outcome using an unconventional electrode configuration in a patient newly implanted with Inspire<sup>®</sup> therapy\"",
+      "source_url": "https://figshare.com/articles/dataset/26870662",
+      "doi": "10.6084/m9.figshare.26870662.v1",
+      "status": "EXCLUDED_COMPLETE_HSAT_CASE_SUMMARY_CSV_NO_NATIVE_SIGNALS",
+      "finding": "Official sole675-byte CSV fully downloaded and publisher MD5 verified;22 CSV rows/6 columns parsed. Stimulation-setting HSAT summaries for one case: AHI,ODI,oxygen nadir,hypoxic burden. No continuous quartet or manual onset-duration events. Neither repeated settings/visits nor aggregate indices count as original training nights.",
+      "next_step": "Revisit only a new original waveform/manual-event release; do not count spreadsheet rows.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-DRYAD_000000040",
+      "dataset_id": "DRYAD_000000040",
+      "title": "Frequency and characterization of movement disorders in anti-IgLON5 disease",
+      "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.000000040",
+      "doi": "10.5061/dryad.000000040",
+      "status": "HOLD_MANIFEST_TWO_DOCX_PAYLOAD_ACCESS_FAILED",
+      "finding": "Official version133510 manifest contains only eQuestionnaire.docx48591B and eTable_1.docx27864B, with publisher SHA256 values. API download URLs return401; both official landing-page download links return403. Native DOCX contents remain unverified. Clinical-study participant totals do not establish original PSG availability; no admission or invented negative labels.",
+      "next_step": "Retain manifest and failed-download receipts. Follow a material public-file/access change; no access application, authentication workaround, or claim that native contents were inspected.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-CSIC_COPD_CAROTID_2023",
+      "dataset_id": "CSIC_COPD_CAROTID_2023",
+      "title": "Sleep apnea-COPD overlap syndrome and carotid plaques: supplementary tables1 and3",
+      "source_url": "https://digital.csic.es/handle/10261/361600",
+      "doi": "10.20350/digitalCSIC/16400",
+      "status": "EXCLUDED_COMPLETE_AGGREGATE_TABLES_SAME_PARENT_STUDY",
+      "finding": "Both complete DOCX files10140B/10081B pass ZIP CRC and all XML parsing. Table1 is aggregate pulmonary-function comparison(n=32/n=74);Table3 is regression coefficients for COPD cohort(n=74). Neither contains original PSG signals or event times. Both official records identify supplemental tables of parent article10.3389/fcvm.2023.1104377; grouped as one study source. Readmes differ in table title/citation, not identical files. This is source association, not person-level dedup.",
+      "next_step": "No admission. Follow only a new original signal/event release for the parent study.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://digital.csic.es/handle/10261/361602",
+          "doi": "10.20350/digitalCSIC/16401",
+          "scope": "OfficialTable3 companion of same explicitly named parent article; native completeDOCX checked."
+        },
+        {
+          "source_url": "https://doi.org/10.3389/fcvm.2023.1104377.s001",
+          "doi": "10.3389/fcvm.2023.1104377.s001",
+          "scope": "OfficialTable1 original supplementary DOI."
+        },
+        {
+          "source_url": "https://doi.org/10.3389/fcvm.2023.1104377.s003",
+          "doi": "10.3389/fcvm.2023.1104377.s003",
+          "scope": "OfficialTable3 original supplementary DOI."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-IEEE_EVC4VQ42",
+      "dataset_id": "IEEE_EVC4VQ42",
+      "title": "Sleep Position Classification using a Single Abdominal Accelerometer",
+      "source_url": "https://ieee-dataport.org/documents/sleep-position-classification-using-single-abdominal-accelerometer",
+      "doi": "10.21227/evc4-vq42",
+      "status": "HOLD_PRIMARY_LANDING_403_NO_NATIVE_FILES",
+      "finding": "DOI resolution and official IEEE DataPort landing both return403. Title/DOI from discovery metadata only; no primary file manifest or native payload obtained. The title is not proof of exact channels or labels, so no native-content exclusion or admission asserted.",
+      "next_step": "Retain unresolved file-access status; revisit a material public access or manifest change without applying for access.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-SCIENCEDB_41412",
+      "dataset_id": "SCIENCEDB_41412",
+      "title": "An analysis dataset of mitophagy-related genes in obstructive sleep apnea syndrome by using WGCNA to map gene networks and employs machine learning techniques to identify key OSAS-related genes.",
+      "source_url": "https://www.scidb.cn/detail?dataSetId=2062d05a86644104bc8fb652c10eeabd",
+      "doi": "10.57760/sciencedb.41412",
+      "status": "EXCLUDED_CURRENT_RESTRICTED_GENE_ANALYSIS_DEPOSIT",
+      "finding": "Official landing JSON-LD states conditionsOfAccess RESTRICTED, no public distribution list. Repository description concerns mitophagy gene-expression/network analysis of OSAS; no original PSG manifest or payload was obtained. No claim of native channel verification.",
+      "next_step": "Revisit only a new public original-signal release; do not request access or count gene-expression observations as sleep recordings.",
+      "known_source_aliases": []
+    }
+  ],
+  "primary_receipts": {
+    "figshare_26870662": {
+      "name": "figshare_26870662",
+      "url": "https://api.figshare.com/v2/articles/26870662",
+      "checked_UTC": "2026-12-02T20:59:59.351106+00:00",
+      "status": 200,
+      "final_url": "https://api.figshare.com/v2/articles/26870662",
+      "content_type": "application/json",
+      "bytes": 4211,
+      "sha256": "91f0592eb73f3d0513e0e3ce476177ef2b06cfcb39635902e3407dffc7069ac5",
+      "title": "Home Sleep Apnea Test (HSAT) results for case study titled \"A case study reviewing the activation, clinical course, and clinical outcome using an unconventional electrode configuration in a patient newly implanted with Inspire<sup>®</sup> therapy\"",
+      "doi": "10.6084/m9.figshare.26870662.v1",
+      "description": "<p dir=\"ltr\">Home Sleep Apnea Test results for a patient included in a case study titled \"A case study reviewing the activation, clinical course, and clinical outcome using an unconventional electrode configuration in a patient newly implanted with Inspire<sup>®</sup> therapy\"</p><p dir=\"ltr\">This case study reviews a novel electrode configuration that is not currently recommended by Inspire Medical Systems. The data includes the following metrics to assess the patient's sleep apnea: <br><br>Apnea Hypopnea Index <br>Oxygen Desaturation Index<br>O2 Nadir (%)<br>Hypoxic Burden (%min/hr)</p><p dir=\"ltr\"><br></p>",
+      "files": [
+        {
+          "id": 48882391,
+          "name": "Raw Data_Frontiers .csv",
+          "size": 675,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/48882391",
+          "supplied_md5": "9ea1e2fbc41dc1bc403e8af235e53a38",
+          "computed_md5": "9ea1e2fbc41dc1bc403e8af235e53a38",
+          "mimetype": "text/csv"
+        }
+      ],
+      "related_materials": [],
+      "license": {
+        "value": 2,
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "figshare_48882391": {
+      "name": "figshare_48882391",
+      "url": "https://ndownloader.figshare.com/files/48882391",
+      "checked_UTC": "2026-12-02T21:03:13.951236+00:00",
+      "status": 200,
+      "final_url": "https://44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com/figshare-com-storage/48882391/RawData_Frontiers.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ff06dacca0bd4b78c42274ace031d878/20261202/auto/s3/aws4_request&X-Amz-Date=20261202T210315Z&X-Amz-Expires=10&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raw%2520Data_Frontiers%2520.csv%22&response-content-type=text%2Fcsv&X-Amz-Signature=90886e3c7e2a82bce33e34a3d8534ec8bde49be249c37b42b624e2999812e5c2",
+      "content_type": "text/csv",
+      "bytes": 675,
+      "sha256": "f3c49b96559339b9da1f48b15ef188d0684a14833fb1572eab2ef349f2feadb9"
+    },
+    "dryad_000000040": {
+      "name": "dryad_000000040",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.000000040",
+      "checked_UTC": "2026-12-02T20:59:59.351700+00:00",
+      "status": 200,
+      "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.000000040",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 4742,
+      "sha256": "52db1784cdeba229f61869bc7af8a6d6b027b1621e0f4a671ed78edf0f58cf7a",
+      "json_type": "dict",
+      "entry_count": 21
+    },
+    "dryad_version133510": {
+      "name": "dryad_version133510",
+      "url": "https://datadryad.org/api/v2/versions/133510",
+      "checked_UTC": "2026-12-02T21:03:13.949870+00:00",
+      "status": 200,
+      "final_url": "https://datadryad.org/api/v2/versions/133510",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 4495,
+      "sha256": "41531c492cd1961fa6b6bc28893949b34d17e8debc960ceb1ea43d49383655a2",
+      "json_type": "dict",
+      "entry_count": 15
+    },
+    "dryad_files133510": {
+      "name": "dryad_files133510",
+      "url": "https://datadryad.org/api/v2/versions/133510/files",
+      "checked_UTC": "2026-12-02T21:03:55.343500+00:00",
+      "status": 200,
+      "final_url": "https://datadryad.org/api/v2/versions/133510/files",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1576,
+      "sha256": "e92fa094dfa78dd28b563e9beefcd57b8648c8074b3a41d82e7c9774d1d678e1",
+      "json_type": "dict",
+      "entry_count": 4
+    },
+    "dryad_862301": {
+      "name": "dryad_862301",
+      "url": "https://datadryad.org/api/v2/files/862301/download",
+      "checked_UTC": "2026-12-02T21:04:28.125177+00:00",
+      "status": 401,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    "dryad_862300": {
+      "name": "dryad_862300",
+      "url": "https://datadryad.org/api/v2/files/862300/download",
+      "checked_UTC": "2026-12-02T21:04:28.125699+00:00",
+      "status": 401,
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    "dryad_public_landing": {
+      "name": "dryad_public_landing",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.000000040",
+      "checked_UTC": "2026-12-02T21:04:54.887391+00:00",
+      "status": 200,
+      "final_url": "https://datadryad.org/dataset/doi:10.5061/dryad.000000040",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 33620,
+      "sha256": "fee84b3928f7e3d105f5bd7dd4ca24412bcf4129785e18e2d58539b17e6dcf82",
+      "links": []
+    },
+    "dryad_public_862301": {
+      "name": "dryad_public_862301",
+      "url": "https://datadryad.org/downloads/file_stream/862301",
+      "checked_UTC": "2026-12-02T21:05:15.316033+00:00",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "dryad_public_862300": {
+      "name": "dryad_public_862300",
+      "url": "https://datadryad.org/downloads/file_stream/862300",
+      "checked_UTC": "2026-12-02T21:05:15.316617+00:00",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "csic_16400": {
+      "name": "csic_16400",
+      "url": "https://digital.csic.es/handle/10261/361600",
+      "checked_UTC": "2026-12-02T20:59:59.352040+00:00",
+      "status": 200,
+      "final_url": "https://digital.csic.es/handle/10261/361600",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 55987,
+      "sha256": "b62a53b78d319cdef3294cb477e7b9012fc5876ff03e1e88493b382b72604fc6",
+      "links": []
+    },
+    "csic_16401": {
+      "name": "csic_16401",
+      "url": "https://digital.csic.es/handle/10261/361602",
+      "checked_UTC": "2026-12-02T21:00:00.224593+00:00",
+      "status": 200,
+      "final_url": "https://digital.csic.es/handle/10261/361602",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 55985,
+      "sha256": "aabbcd1efbc20444ca0216269286be65fccd88b9190b1fc78bc6703c302fe4eb",
+      "links": []
+    },
+    "ieee_evc4vq42": {
+      "name": "ieee_evc4vq42",
+      "url": "https://doi.org/10.21227/evc4-vq42",
+      "checked_UTC": "2026-12-02T21:00:00.939620+00:00",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "ieee_landing": {
+      "name": "ieee_landing",
+      "url": "https://ieee-dataport.org/documents/sleep-position-classification-using-single-abdominal-accelerometer",
+      "checked_UTC": "2026-12-02T21:03:13.950858+00:00",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "sciencedb_41412": {
+      "name": "sciencedb_41412",
+      "url": "https://www.scidb.cn/detail?dataSetId=2062d05a86644104bc8fb652c10eeabd",
+      "checked_UTC": "2026-12-02T21:00:02.941562+00:00",
+      "status": 200,
+      "final_url": "https://www.scidb.cn/detail?dataSetId=2062d05a86644104bc8fb652c10eeabd",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 796952,
+      "sha256": "b94d63753e3aa6e2202c7e287e92e25e1a1b17cb1bb5929399c2413c20e34094",
+      "links": []
+    }
+  },
+  "Dryad": {
+    "manifest": {
+      "_links": {
+        "self": {
+          "href": "/api/v2/versions/133510/files"
+        },
+        "first": {
+          "href": "/api/v2/versions/133510/files"
+        },
+        "last": {
+          "href": "/api/v2/versions/133510/files?page=1"
+        }
+      },
+      "count": 2,
+      "total": 2,
+      "_embedded": {
+        "stash:files": [
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/files/862301"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.000000040"
+              },
+              "stash:version": {
+                "href": "/api/v2/versions/133510"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/133510/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/files/862301/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "path": "eQuestionnaire.docx",
+            "size": 48591,
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "status": "copied",
+            "digest": "fee1791ddcccad70c6f536a5205dee130fd0b407e16f749aabe9943836583a53",
+            "digestType": "sha-256"
+          },
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/files/862300"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.000000040"
+              },
+              "stash:version": {
+                "href": "/api/v2/versions/133510"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/133510/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/files/862300/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "path": "eTable_1.docx",
+            "size": 27864,
+            "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "status": "copied",
+            "digest": "459e86f4bf0085922b4f2bfec7c8e22b6beffd45d6d542024026f9b9ffe92929",
+            "digestType": "sha-256"
+          }
+        ]
+      }
+    },
+    "payloads_obtained": 0,
+    "scope": "Public manifest and official links checked;401 API and403 public download errors retained. Native DOCX contents not verified."
+  },
+  "ScienceDB": {
+    "official_doi": "https://doi.org/10.57760/sciencedb.41412",
+    "conditionsOfAccess": "RESTRICTED",
+    "distribution_present": false,
+    "croissant_sha256": "644a046b4d694cf67f2498ce21a869a89097baa5803b1b582e7d42c76c235f8a"
+  },
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Five new complete native EDFs independentlychecked. Three complete CSV/DOCX attachments andtwoREADMEs parsed; two companion supplementary DOIs grouped underone explicit parentstudy. Five canonical source reviews andsix metadata families routed. Access errors are not native content verification.",
+  "not_a_global_exhaustion_claim": true
+}
