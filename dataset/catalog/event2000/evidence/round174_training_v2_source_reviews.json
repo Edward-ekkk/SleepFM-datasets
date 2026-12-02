@@ -1,0 +1,213 @@
+{
+  "round": 174,
+  "checked_UTC": "2026-12-02T14:06:07.798410+00:00",
+  "new_source_entries": 3,
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "progress_basis": "One new complete primary attached archive officially checksummed and all328 CSV/TXT bodies parsed; two additional primary source/access decisions; 7 new DCSM complete-body receipts independently reviewed.",
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_DOC_CLASSIFICATION_5669641",
+      "dataset_id": "FIGSHARE_DOC_CLASSIFICATION_5669641",
+      "title": "Sleep in patients with disorders of consciousness characterized by means of machine learning DATA",
+      "source_url": "https://figshare.com/articles/dataset/5669641",
+      "status": "EXCLUDED_DERIVED_CLASSIFICATION_TABLES_AND_MODELS",
+      "finding": "Complete official241959592-byte ZIP matches publisher MD5; all341 member CRCs pass. All24 CSV and304 TXT bodies were parsed:23 epoch-prediction/eye-state tables, one headerless diagnostic table, and304 sleep-stage true/prediction tables containing290184 data rows. Ten RData files are documented models or sampled/averaged data and were not deserialized. Three source scripts were read without execution. No original respiratory quartet/manual-event record verified; classification rows, electrode variants and models do not count as new acquisitions.",
+      "manifest_receipt": {
+        "url": "https://api.figshare.com/v2/articles/5669641",
+        "checked_UTC": "2026-12-02T13:49:05.031686+00:00",
+        "status": 200,
+        "final_url": "https://api.figshare.com/v2/articles/5669641",
+        "bytes": 4189,
+        "sha256": "67f53242565a93584b307f99abbb1289ab2be980e32cd00166d4c0082b4d2112",
+        "content_type": "application/json"
+      },
+      "payload_evidence": "round174_doc_complete_archive_scope.json"
+    },
+    {
+      "work_id": "PRIMARY-SLEEP_LIFT_PONE0350039",
+      "dataset_id": "SLEEP_LIFT_PONE0350039",
+      "title": "Sleep Lift insomnia herbal supplement crossover pilot PSG study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13189356/",
+      "status": "EXCLUDED_REPOSITORY_REQUEST_AND_COMMITTEE_APPROVAL",
+      "finding": "Primary paper reports a10-participant insomnia crossover pilot and laboratory PSG with respiratory measurements. Its data availability statement explicitly requires repository registration, a special request and committee approval at Pennington/Louisiana NORC. Excluded from the user-required application-free source scope; no application, account, original payload download or record admission.",
+      "paper_receipt": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13189356/",
+        "checked_UTC": "2026-12-02T13:49:03.326057+00:00",
+        "status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13189356/",
+        "bytes": 197686,
+        "sha256": "ab9c39fe301cd9aca8b05a1341ddd77e8ef1839836c466adefeac50281fd1d7c",
+        "content_type": "text/html; charset=utf-8"
+      }
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_SWALLOW_SM2JJN4RJZ",
+      "dataset_id": "MENDELEY_SWALLOW_SM2JJN4RJZ",
+      "title": "Reflex swallowing elicited by electrical stimulation in obstructive sleep apnea patients",
+      "source_url": "https://data.mendeley.com/datasets/sm2jjn4rjz/1",
+      "status": "HOLD_PUBLIC_ATTACHMENT_DELIVERY_RETURNS_BACKEND_ERROR_JSON",
+      "finding": "Author landing page reports8 OSA patients studied on3 nights each, but these are paper counts, not verified originals. Current official public client exposes a root file list containing one XLSX and two RAR attachments named hypnograms/XML, with source sizes and SHA256. Old metadata and current folder endpoints returned502; total folder scope is unverified. All three normal attachment endpoints returned HTTP200 application/json backend errors instead of the expected originals. No complete payload passes official size/hash, and no native waveform, event timeline or quality claim is made.",
+      "landing_receipt": {
+        "url": "https://data.mendeley.com/datasets/sm2jjn4rjz/1",
+        "status": 200,
+        "bytes": 120367,
+        "sha256": "ba07fc4424e797d488bd0875b16905ecaba99a3f0b4e0684c9851d139befd4f2",
+        "checked_UTC": "2026-12-02T13:57:53.997251+00:00"
+      },
+      "root_file_manifest_receipt": {
+        "url": "https://data.mendeley.com/public-api/datasets/sm2jjn4rjz/files?folder_id=root&version=1&$start=0&$limit=1000",
+        "checked_UTC": "2026-12-02T13:58:51.755584+00:00",
+        "route_basis": "Current official public client bundle; allowAnonymous=true and public files endpoint. No authentication or private endpoint used.",
+        "status": 200,
+        "bytes": 2200,
+        "sha256": "261c00af33e792b7fed20afd96150b526e840f80bfdc5ff9f510cee314437ff2"
+      },
+      "folder_receipt": {
+        "url": "https://data.mendeley.com/public-api/datasets/sm2jjn4rjz/folders/1",
+        "checked_UTC": "2026-12-02T14:03:09.419883+00:00",
+        "status": 502
+      },
+      "metadata_retry": {
+        "url": "https://data.mendeley.com/public-api/datasets/sm2jjn4rjz/versions/1",
+        "checked_UTC": "2026-12-02T13:56:45.381503+00:00",
+        "ordinary_same_route_retry_after_transient_502": true,
+        "previous": {
+          "url": "https://data.mendeley.com/public-api/datasets/sm2jjn4rjz/versions/1",
+          "checked_UTC": "2026-12-02T13:55:17.732268+00:00",
+          "status": 502
+        },
+        "status": 502
+      },
+      "root_files": [
+        {
+          "name": "RowData-OSA-Study.xlsx",
+          "bytes": 1029871,
+          "official_sha256": "a1e9f762d14276a0561e242a209cd2c7dd594b1c0ea5b434f44c04cc769c4c76",
+          "download_url": "https://data.mendeley.com/public-files/datasets/sm2jjn4rjz/files/cbb38a09-be20-44a0-a700-e0f66dfd7f0a/file_downloaded"
+        },
+        {
+          "name": "Study-Hypnograms.rar",
+          "bytes": 4070036,
+          "official_sha256": "abbd1afed8ed71bfea87168215146c574bb6a8dbec2e4f5f9740b84803e9c95d",
+          "download_url": "https://data.mendeley.com/public-files/datasets/sm2jjn4rjz/files/e745483c-2c69-44c8-8b3b-2dd87173711e/file_downloaded"
+        },
+        {
+          "name": "Study-XML-Files.rar",
+          "bytes": 188062,
+          "official_sha256": "b4d35c0d84631f420b30d10d3002ac97447170f56a35f293b69e31968e713840",
+          "download_url": "https://data.mendeley.com/public-files/datasets/sm2jjn4rjz/files/6f48969e-3853-4f48-8cd8-d3c7708b479f/file_downloaded"
+        }
+      ],
+      "first_payload_response": {
+        "name": "RowData-OSA-Study.xlsx",
+        "url": "https://data.mendeley.com/public-files/datasets/sm2jjn4rjz/files/cbb38a09-be20-44a0-a700-e0f66dfd7f0a/file_downloaded",
+        "expected_bytes": 1029871,
+        "expected_sha256": "a1e9f762d14276a0561e242a209cd2c7dd594b1c0ea5b434f44c04cc769c4c76",
+        "checked_UTC": "2026-12-02T14:00:45.864480+00:00",
+        "scope": "One diagnostic ordinary request after200 response failed original-size/hash assertion; never bypass challenges.",
+        "status": 200,
+        "final_url": "https://data.mendeley.com/public-files/datasets/sm2jjn4rjz/files/cbb38a09-be20-44a0-a700-e0f66dfd7f0a/file_downloaded",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 395,
+        "sha256": "2bd180743e14d9344440d1d031de326a8c10059c9498e256ceb8d72f18403450",
+        "content_length": "395",
+        "expected_size_matches": false,
+        "official_SHA256_matches": false,
+        "prefix_type": "OTHER"
+      },
+      "other_payload_responses": [
+        {
+          "name": "Study-Hypnograms.rar",
+          "url": "https://data.mendeley.com/public-files/datasets/sm2jjn4rjz/files/e745483c-2c69-44c8-8b3b-2dd87173711e/file_downloaded",
+          "expected_bytes": 4070036,
+          "official_sha256": "abbd1afed8ed71bfea87168215146c574bb6a8dbec2e4f5f9740b84803e9c95d",
+          "checked_UTC": "2026-12-02T14:02:15.687986+00:00",
+          "status": 200,
+          "content_type": "application/json; charset=utf-8",
+          "bytes": 395,
+          "sha256": "166639b1581ba90af6315a8ac5776233de19f1960352af08f06af7a1797c2c5d",
+          "original_complete_and_SHA256_matches": false,
+          "returned_error": "{\"message\":\"invalid json response body at https://data.mendeley.com/public-api/datasets/sm2jjn4rjz/files/e745483c-2c69-44c8-8b3b-2dd87173711e/file_downloaded reason: Unexpected token '<', \\\"<!DOCTYPE \\\"... is not valid JSON\",\"type\":\"invalid-json\"}"
+        },
+        {
+          "name": "Study-XML-Files.rar",
+          "url": "https://data.mendeley.com/public-files/datasets/sm2jjn4rjz/files/6f48969e-3853-4f48-8cd8-d3c7708b479f/file_downloaded",
+          "expected_bytes": 188062,
+          "official_sha256": "b4d35c0d84631f420b30d10d3002ac97447170f56a35f293b69e31968e713840",
+          "checked_UTC": "2026-12-02T14:02:18.053633+00:00",
+          "status": 200,
+          "content_type": "application/json; charset=utf-8",
+          "bytes": 395,
+          "sha256": "8ae2430388177a2ab4cac0ed84000497476a46ea34ed4dfcf6f563058567d7aa",
+          "original_complete_and_SHA256_matches": false,
+          "returned_error": "{\"message\":\"invalid json response body at https://data.mendeley.com/public-api/datasets/sm2jjn4rjz/files/6f48969e-3853-4f48-8cd8-d3c7708b479f/file_downloaded reason: Unexpected token '<', \\\"<!DOCTYPE \\\"... is not valid JSON\",\"type\":\"invalid-json\"}"
+        }
+      ],
+      "public_client_bundle_sha256": "12671d3bfb1e74199783a65d7e6dded33add2cbddfbf27f03d05505addd0a3a9"
+    }
+  ],
+  "existing_source_checks": [
+    {
+      "work_id": "PHYSIONET_2026_HSP_CHALLENGE",
+      "source_url": "https://moody-challenge.physionet.org/2026/",
+      "finding": "Current official challenge documentation distinguishes manual training respiratory-event annotations from CAISR-generated annotations. Current official Kaggle metadata still carries BDSP Credentialed Health Data License1.0.0 with qualified-user/certification and restricted-access-sharing requirements. No user qualification attested, no application or restricted original downloaded. Existing hold remains; small/large partitions and HSP/PhysioNet2018 overlap cannot be counted independently.",
+      "documentation_receipt": {
+        "url": "https://moody-challenge.physionet.org/2026/",
+        "checked_UTC": "2026-12-02T13:49:03.325720+00:00",
+        "status": 200,
+        "final_url": "https://moody-challenge.physionet.org/2026/",
+        "bytes": 72853,
+        "sha256": "41a09ef1ac096e1fd03aca2a1ae5f9f108c36bf6d665bfb2c3cda6537b2c157c",
+        "content_type": "text/html; charset=utf-8"
+      },
+      "official_Kaggle_metadata_receipt": {
+        "url": "https://www.kaggle.com/api/v1/datasets/view/physionet/physionetchallenge2026datalargeversion",
+        "checked_UTC": "2026-12-02T13:52:27.757543+00:00",
+        "status": 200,
+        "bytes": 15279,
+        "sha256": "272a8c1f36875551758ddb88d1e68f1ee42a6b03b7030f4bc1ce9fe840681e64",
+        "license_fields": {
+          "licenseNameNullable": "Other (specified in description)",
+          "licenseName": "Other (specified in description)",
+          "hasLicenseName": true
+        }
+      }
+    },
+    {
+      "work_id": "PRIMARY-PAAWS",
+      "source_url": "https://www.paawsstudy.org/data.html",
+      "finding": "Current author page still lists156 participants/282 PSG nights with release1v1.4 and release2 corrections. It explicitly explains repository throttling and possible403/institutional-login responses. Official download links are unchanged; no new repository request or payload acquisition was made this round. Raw redistribution remains prohibited; original-signal, label, clock, quality and private-rebuild checks are still pending.",
+      "documentation_receipt": {
+        "url": "https://www.paawsstudy.org/data.html",
+        "checked_UTC": "2026-12-02T13:49:03.325168+00:00",
+        "status": 200,
+        "final_url": "https://www.paawsstudy.org/data.html",
+        "bytes": 123474,
+        "sha256": "4d7c6325b576496f5643e74f624f479aecb732dbc4a482f46ecc3b5fbd7a2de6",
+        "content_type": "text/html; charset=UTF-8"
+      }
+    }
+  ],
+  "broader_search": {
+    "scope": "Primary papers, institutional repositories, device-specific release searches, Figshare, Mendeley, Dataverse, Zenodo and PhysioNet; not restricted to GitHub.",
+    "queries": [
+      "\"dataset\" \"Nox A1\" \"download\"",
+      "\"dataset\" \"Embletta\" \"zenodo\"",
+      "\"Somnoscreen\" \"data availability\" dataset",
+      "\"polysomnography\" \"Dataverse\" \"dataset\"",
+      "\"hypopnea\" \"data\" \"Mendeley\" \"dataset\""
+    ],
+    "repeated_existing_sources": [
+      "COVISLEEP complete annotation exclusion retained",
+      "RF-PSG20 previous native channel audit missingSpO2",
+      "DualSleep accelerometry/temperature/stage release",
+      "Mendeley wrf77nvb8z audio features and models",
+      "ABED processed examples and restricted cohorts",
+      "PhysioNet2018 existing original cohort"
+    ]
+  },
+  "not_a_global_exhaustion_claim": true
+}
