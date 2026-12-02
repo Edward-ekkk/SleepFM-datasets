@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "same_original_two_sensor_adaptations_independent": true,
+  "old_shared_pressure_cache_unchanged": true,
+  "builder_sha256": "b4c2252c0bb4db290b7853466ae63da6da31da8dcc6e56df8d4ca54e61236116",
+  "records": [
+    {
+      "adaptation": "thermal",
+      "native_cache_path": "staging/dataset/candidates/cache_isolation_smoke2_thermal_20261202/native_cache/PSG_AUDIO/00001016-100507.npy",
+      "native_cache_sha256": "798bcc50f731968f294d0707a31228251e0ef04c4ecb6db2cac47b30261f9827",
+      "signal_windows": 1671,
+      "supervised_windows": 1671,
+      "CURRENT": "CANDIDATE_MATH_CPU_PASS_NOT_ADMITTED"
+    },
+    {
+      "adaptation": "pressure",
+      "native_cache_path": "staging/dataset/candidates/cache_isolation_smoke2_pressure_20261202/native_cache/PSG_AUDIO/00001016-100507.npy",
+      "native_cache_sha256": "6647325f59ad9e61fb0136eeecdace70ce21aa92f22ccaf387c83b9c8fdc4f22",
+      "signal_windows": 418,
+      "supervised_windows": 418,
+      "CURRENT": "CANDIDATE_MATH_CPU_PASS_NOT_ADMITTED"
+    }
+  ],
+  "repeated_output_rejected_without_changes": [
+    {
+      "folder": "cache_isolation_smoke2_thermal_20261202",
+      "all_existing_bytes_unchanged": true
+    },
+    {
+      "folder": "cache_isolation_smoke2_pressure_20261202",
+      "all_existing_bytes_unchanged": true
+    }
+  ],
+  "scope": "Real thermal and pressure native audits of the same record rebuilt into separate candidate outputs; both pass actualCURRENT; old shared cache unchanged. Repeating each completed adaptation is rejected before modifying any output byte. No newnative re-audit or admission."
+}

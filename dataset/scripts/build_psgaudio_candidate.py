@@ -15,11 +15,19 @@ def main():
     sys.path.insert(0,str(a.reference_code/'dataset'))
     from experiment_ready.remaining_v1.build_sources import finish
     proof=json.loads((native/'native_validation.json').read_text());assert proof['status']=='NATIVE_PILOT_PASS_NOT_ADMITTED'
+    rid=proof['record_id']
+    # A batch may contain several records, but a completed or partial record
+    # belongs to an immutable adaptation. Choose a new output for a new variant.
+    destinations=[out/'record_receipts'/(rid+'.json'),
+      out/'native_cache/PSG_AUDIO'/(rid+'.npy'),out/'native_cache/PSG_AUDIO'/(rid+'.valid.npy'),
+      out/'signals/PSG_AUDIO'/(rid+'.npz'),out/'plans/PSG_AUDIO'/(rid+'.npz'),
+      out/'source_intervals/PSG_AUDIO'/(rid+'.jsonl')]
+    assert all(not path.exists() for path in destinations),'IMMUTABLE_RECORD_DESTINATION_EXISTS'
     for name,digest in proof['derived_payload_sha256'].items():assert sha(native/name)==digest
     x=np.load(native/'signal_samples32.npy',allow_pickle=False);valid=np.load(native/'signal_valid32.npy',allow_pickle=False)
     with np.load(native/'event_masks32.npz',allow_pickle=False) as z:positive=z['positive'];known=z['known']
     events=[json.loads(l) for l in (native/'native_intervals.jsonl').read_text().splitlines()]
-    rid=proof['record_id'];duration=proof['duration_seconds'];flow=proof['flow_modality']
+    duration=proof['duration_seconds'];flow=proof['flow_modality']
     assert flow in ['Thermistor','Pressure']
     flow_domain={'Thermistor':'thermal','Pressure':'nasal_pressure'}[flow]
     r={'dataset_id':'PSG_AUDIO','record_id':rid,'person_group_id':'PSG_AUDIO:'+rid,
@@ -32,7 +40,9 @@ def main():
       'event_known_scope':'Original RML manual-stage-covered time; machine-flagged respiratory events, periodic respiration and sub5s events unknown; automatic cleaned RML not used',
       'source_signal_qc':'Explicit '+flow+' transducer, native percentSpO2(1,100], respiratory ADC rails, device ChannelFail metadata; full FIR support with conservative segment-edge exclusion',
       'channels_by_segment':proof['channels_by_segment'],'source_clock':proof['segments']}
-    r=finish(out,out.parents[2]/'native_cache',r,x,valid,positive,known,'original_RML_manual_events_v1',events)
+    # A second sensor adaptation of the same original must never overwrite the
+    # native cache used by an earlier candidate's hash-bound duplicate screen.
+    r=finish(out,out/'native_cache',r,x,valid,positive,known,'original_RML_manual_events_v1',events)
     r['protocol']='psgaudio_candidate_window_v1'
     if not r['four_channel_ready'] or r['references'][0]['supervised_windows']==0:
         dest=out/'record_receipts'/(rid+'.json');dest.parent.mkdir(parents=True,exist_ok=True)
