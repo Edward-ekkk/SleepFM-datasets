@@ -1,0 +1,59 @@
+{
+  "round": 200,
+  "checked_UTC": "2026-12-02T21:36:09.530569+00:00",
+  "new_worklist_entries": 3,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-LUNG_ENTROPY_00864",
+      "dataset_id": "LUNG_ENTROPY_00864",
+      "title": "Oxygen Saturation Sample Entropy, a Novel Diagnostic Tool in Sleep Disordered Breathing",
+      "source_url": "https://link.springer.com/article/10.1007/s00408-025-00864-w",
+      "doi": "10.1007/s00408-025-00864-w",
+      "status": "EXCLUDED_COMPLETE_METHODS_AND_AGGREGATE_DOCX_NO_NATIVE_SIGNALS",
+      "finding": "Methods, one aggregate demographic table for 105 analysed studies, summary scatter and recruitment diagram captions, and references. No native continuous signal arrays or event timestamp files in the complete package. Described analysis channels are nasal flow, flow-derived respiratory rate, heart rate and SpO2; these are not the required independent Flow/SpO2/Thor/Abdo quartet. Four-hour analysis described by the authors does not establish our record-level admission.",
+      "next_step": "Reopen only for a new public native waveform/manual event release with the required quartet; no admission from study participant counts.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-MEDICAIR_207",
+      "dataset_id": "MEDICAIR_207",
+      "title": "Muscular Response in Sleep-Disordered Breathing Patients: New Methods of Assessment and Measurement",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13692476/",
+      "doi": "10.3390/clockssleep8040065",
+      "status": "HOLD_AUTHOR_REQUEST_REQUIRED",
+      "finding": "207 adult Italian home polygraphy studies from the Medicair database, collected in 2021–2023. Article requires author request for data; no application-free original manifest supplied.",
+      "next_step": "Outside application-free source scope; no author contact or access application.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-OSA_DECISION_1854",
+      "dataset_id": "OSA_DECISION_1854",
+      "title": "Design of an Intelligent Decision Support System Applied to the Diagnosis of Obstructive Sleep Apnea",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10252542/",
+      "doi": "10.3390/diagnostics13111854",
+      "status": "HOLD_NO_PUBLIC_ORIGINAL_MANIFEST",
+      "finding": "Article describes a clinical decision-support dataset with 4400 training/validation patients and 183 held-out patients. Availability statement provides no public original data manifest; clinical feature rows and AHI categories cannot establish timed four-channel event supervision.",
+      "next_step": "Consider only a newly evidenced public original signal/event release.",
+      "known_source_aliases": []
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "DC-e4e46329657d",
+      "source_url": "https://www.redalyc.org/pdf/806/80650840006.pdf",
+      "doi": "10.1016/j.rcp.2016.04.005",
+      "scope": "Paper explicitly identifies its source as the existing 25 overnight PhysioNet St Vincent Dublin studies; its 23-person analysis subset is not a new collection. Source association established from article methods, not a new waveform identity or person-level dedup test.",
+      "canonical_dataset_id": "UCDDB",
+      "paper_reported_analysis_subset": 23,
+      "new_original_records": 0
+    }
+  ],
+  "primary_content_evidence": "round200_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Five new native EDFs independently verified. Complete primary DOCX, PDF and two full HTML articles inspected: UCDDB reuse identified, methods/aggregate attachment excluded, request-only cohort and absent public-original manifest recorded.",
+  "not_a_global_exhaustion_claim": true
+}
