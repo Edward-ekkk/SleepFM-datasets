@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1184项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1227项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -49,6 +49,8 @@
 第167轮核查20个GitHub来源及1个Hugging Face发布：DOSED两个完整HDF5试点各为6分钟双通道EEG与纺锤波标注，六个分支的12条路径重复这两个文件；Hugging Face全部32个数据JSON和README已校验，实际为既有队列衍生统计与3条合成演示信号，没有新原始PSG。DCSM又完成4份完整EDF注释检查，当前覆盖9/255份，仍只有睡眠分期；剩余246份继续下载检查，不能据试点外推。当前严格准入1,108/2,000条不变。见[来源结论](evidence/round167_training_v2_source_reviews.json)、[完整文件与去重证据](evidence/round167_github_integrity_and_fixture_review.json)、[Hugging Face文件核查](evidence/round167_huggingface_snapshot_review.json)、[完整EDF范围](evidence/round167_acquisition_scope.json)和[后续清单](evidence/round167_progress_and_queue.json)。
 
 第168轮检查12个GitHub来源和2条论文数据线索，完成300个实际文件的完整字节校验。197个EDF均为既有Sleep-EDF分期标签文件，另有3个ECG文件与官方Apnea-ECG完全一致，均不新增记录；7个分期EDF无法通过严格读取，已单独记录限制。实际特征表缺少原生四通道，另有项目的数据说明标明合成演示，不能按README中的真实数据描述计数。DCSM新增4份完整EDF注释检查，当前覆盖13/255份，仍只有分期标签；剩余242份继续检查。严格准入仍为1,108/2,000条。见[来源结论](evidence/round168_training_v2_source_reviews.json)、[完整文件和去重证据](evidence/round168_github_integrity_and_payload_review.json)、[DCSM检查范围](evidence/round168_acquisition_scope.json)和[后续清单](evidence/round168_progress_and_queue.json)。
+
+第169轮完成此前待查的41个GitHub来源，并检查1个Hugging Face镜像和1条机构数据发布。36条CSV文件路径主要为预测、特征或分组表；10个DOSED分支的20条HDF5路径重复两个已检查EEG试点。五折表同一ID重复出现，不能按行数计原始记录。DREAMS镜像所标示的呼吸暂停压缩包哈希与既有官方包一致，许可文件也未改变，故不新增记录。DCSM新增3份完整EDF注释检查，当前覆盖16/255份，仍只有分期标签；239份继续检查。严格准入仍为1,108/2,000条。见[逐来源结论](evidence/round169_training_v2_source_reviews.json)、[文件与去重证据](evidence/round169_github_integrity_and_payload_review.json)、[镜像核对](evidence/round169_hf_dreams_mirror_review.json)、[完整注释检查范围](evidence/round169_acquisition_scope.json)和[下一步](evidence/round169_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
