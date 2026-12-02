@@ -1,0 +1,146 @@
+{
+  "round": 173,
+  "checked_UTC": "2026-12-02T13:41:20.178042+00:00",
+  "new_source_entries": 1,
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "progress_basis": "67 newly completed FHC original containers plus independent all68 native annotation/clock review, 9 new DCSM complete EDF receipts, one new primary-source exclusion verified against actual checksum-matched data, and current APSAA anonymous access confirmation.",
+  "existing_source_checks": [
+    {
+      "work_id": "PRIMARY-MNC_AUTHOR_PUBLIC_BOX",
+      "source_url": "https://stanfordmedicine.app.box.com/s/r9e92ygq0erf7hn5re6j51aaggf50jly",
+      "finding": "All68 FHC originals now have complete native TAL and clock audits, reusing the prior pilot. All unique annotation texts were reviewed: no manual respiratory event intervals. Combined with prior all890 EDF headers and1175 standalone STA/small-MAT bodies, known original EDF annotation streams are fully covered. Across76 complete MNC containers, only the four prior CNC full-container/native-payload duplicate pairs were found. No waveform-quality, person-level uniqueness or model admission is implied; uninspected large DHC objects and external labels remain outside scope.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "DC-fa376e4c8165",
+      "source_url": "https://zenodo.org/records/14096541",
+      "current_anonymous_access": {
+        "checked_UTC": "2026-12-02T13:25:57.761239+00:00",
+        "source_url": "https://zenodo.org/records/14096541",
+        "file_url": "https://zenodo.org/api/records/14096541/files/APSAA.zip/content",
+        "HTTP_status": 206,
+        "content_range": "bytes 0-1023/3927427834",
+        "anonymous": true,
+        "credentials_or_application_used": false,
+        "prefix_bytes": 1024,
+        "prefix_sha256": "177a7a28db8de586a4e66e6f0dd10e505b03251c83aef3bb8bec57dd8d69b857",
+        "official_MD5": "md5:44420c64647f6b7d898d3e84ff48e910",
+        "official_full_bytes": 3927427834,
+        "current_manifest_access_right": "open",
+        "structured_license": {
+          "id": "cc-by-4.0"
+        },
+        "existing_full_archive_MD5_matches": true,
+        "complete_archive_redownloaded_this_round": false,
+        "new_records_added": 0,
+        "prior_private_rebuild_only_boundary_retained": true
+      },
+      "current_manifest_sha256": "2d9f4ad536d64211fdc991d1246ad193fa54fa281369b426bc10e566762829d0",
+      "finding": "Current official metadata and actual anonymous1024-byte content response confirm the existing original archive remains openly downloadable. Same official full size and MD5 as the prior complete verification. Structured CC BY4.0 conflicts with descriptive academic/noncommercial/no-redistribution terms; existing private-rebuild-only boundary and31 admitted records remain unchanged. This is not a new full-archive download or rights clearance."
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_DMS8VYW4J9",
+      "source_url": "https://data.mendeley.com/datasets/dms8vyw4j9/1",
+      "landing_page_receipt": {
+        "url": "https://data.mendeley.com/datasets/dms8vyw4j9/1",
+        "status": 200,
+        "bytes": 143183,
+        "sha256": "74eca4c4dfd0bbac9e9bfd8b64e85e8d69eec506c078c80a3b5a7279aff8e6f5"
+      },
+      "finding": "Current primary page still describes10044 patient rows with47 engineered features. Previously reviewed source; no new alias, native recordings or goal count."
+    }
+  ],
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-PHYSIONET_PEEP_RESPIRATORY",
+      "source_url": "https://physionet.org/content/respiratory-dataset/1.0.0/",
+      "status": "EXCLUDED_AWAKE_PEEP_NO_SPO2_OR_SLEEP_EVENTS",
+      "finding": "Primary documentation describes80 adults in seated awake CPAP/PEEP pulmonary-mechanics experiments. Complete official SHA256SUMS contains329 entries, including80 processed CSVs. One complete processed file was downloaded and matched to the official SHA256:119837 rows,10 columns,1198.36s with uniform0.01s timebase; no SpO2 or apnea onset/duration columns. Not an overnight adult sleep respiratory-event dataset. Other79 processed bodies were not inspected; no per-record training or unique-person claim.",
+      "documentation_receipt": {
+        "url": "https://physionet.org/content/respiratory-dataset/1.0.0/",
+        "status": 200,
+        "bytes": 79365,
+        "sha256": "a2b81e7205f5886b3837da749bb0e5b81bcc5a0f6f5773c4e90d902260bc425e"
+      },
+      "official_manifest_receipt": {
+        "url": "https://physionet.org/files/respiratory-dataset/1.0.0/SHA256SUMS.txt",
+        "status": 200,
+        "bytes": 31949,
+        "sha256": "6f31eb21dad19e24d6f036aa3fe685ed7dde31f11593862abed9b935c7660319"
+      },
+      "complete_processed_probe": {
+        "url": "https://physionet.org/files/respiratory-dataset/1.0.0/Processed_Dataset/ProcessedData_Subject01.csv",
+        "status": 200,
+        "bytes": 13175069,
+        "content_length": "13175069",
+        "sha256": "72073e27318f364fedc117d0693180d42b5ae8b35ab5b7636545a5cf442062bc",
+        "official_sha256_match": true,
+        "columns": [
+          "Time [s]",
+          "Pressure [cmH2O]",
+          "Flow [L/s]",
+          "V_tidal [L]",
+          "Chest [mm]",
+          "Abd [mm]",
+          "Inspiratory Indicies",
+          "Time (Aeration Data)_[s]",
+          "Global Aeration",
+          "Inspiratory Indicies (Aeration Data)"
+        ],
+        "data_rows": 119837,
+        "column_count": 10,
+        "consistent_row_width": true,
+        "first_time_values": [
+          "-0.00999999999999773",
+          "2.27595720048157e-15",
+          "0.0100000000000023"
+        ],
+        "last_time_values": [
+          "1198.33",
+          "1198.34",
+          "1198.35"
+        ],
+        "all_time_values_read": true,
+        "time_monotonic": true,
+        "sample_period_seconds": 0.01,
+        "first_time_seconds": -0.00999999999999773,
+        "last_time_seconds": 1198.35,
+        "time_extent_seconds": 1198.36,
+        "source_rows": 119837,
+        "SpO2_column_present": false,
+        "apnea_onset_duration_label_columns_present": false,
+        "native_PSG_or_model_validation": false,
+        "scope": "One complete published processed CSV, matched to publisher SHA256. Primary documentation describes seated pulmonary mechanics CPAP/PEEP trials for80subjects; not overnight sleep-event supervision. Other dataset bodies not inspected."
+      },
+      "goal_count": 0
+    }
+  ],
+  "broader_primary_search": {
+    "scope": "Paper supplements, PhysioNet, Zenodo, Mendeley, Figshare, OSF, Dataverse and Chinese/English primary-source discovery; not restricted to GitHub.",
+    "queries": [
+      "\"sleep apnea\" \"dataset\" \"thoracic\" \"abdominal\" \"supplementary\" download",
+      "\"polysomnography\" \"event annotations\" \"data availability\" 2026",
+      "\"sleep apnea\" \"open dataset\" \"nasal\" repository 2025 2026",
+      "\"polysomnography\" \"dataset\" \"OSF\" respiratory",
+      "\"polysomnography\" \"airflow\" \"dataset\" \"figshare.com\"",
+      "\"apnea\" \"thorax\" \"abdomen\" \"zenodo\""
+    ],
+    "repeated_known_sources": [
+      "APSAA",
+      "PSG-Audio",
+      "iSLEEPS",
+      "Mendeley dms8vyw4j9 engineered features",
+      "ANPHY-Sleep",
+      "SomnoDex source directory",
+      "OUP zpag054 author-request cohort",
+      "Scientific Data s41597-026-08474-8 radar source",
+      "Harmonized-PSG-Schema",
+      "NSRR controlled-access cohorts"
+    ],
+    "no_new_originals_inferred_from_search_results": true
+  },
+  "not_a_global_exhaustion_claim": true
+}
