@@ -1,0 +1,91 @@
+{
+  "round": 182,
+  "checked_UTC": "2026-12-02T16:42:49.677731+00:00",
+  "new_primary_source_entries": 3,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-PEDIATRIC_PSG_23222498",
+      "dataset_id": "PEDIATRIC_PSG_23222498",
+      "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+      "source_url": "https://zenodo.org/records/23222498",
+      "status": "EXCLUDED_DECLARED_NEONATAL_PEDIATRIC_POPULATION_NO_ADULT_TRAINING",
+      "finding": "Author release describes nine neonatal/young pediatric patients at Children's Mercy Hospital, Kansas City, exported with Polysmith. Concept23222497 resolves to version23222498. Public CC-BY4.0 manifest lists one 1,436,384,667-byte ZIP, but the population fails the frozen adult policy. Author-described channels/events are not a native waveform or label verification. No ZIP body downloaded, no record quality, timing, dedup or reader admission asserted.",
+      "evidence_type": "complete_official_Zenodo_API_response",
+      "metadata_receipt": {
+        "url": "https://zenodo.org/api/records/23222497",
+        "final_url": "https://zenodo.org/api/records/23222498",
+        "status": 200,
+        "bytes": 8216,
+        "sha256": "0416d35b7fde82bd2eaf432e619756a288eea30dff944e9847891ead10a8d8fa",
+        "checked_UTC": "2026-12-02T16:35:57.277070+00:00"
+      },
+      "manifest_files": [
+        {
+          "id": "220b4826-d567-4c6f-b9aa-db9942caa781",
+          "key": "Pediatric_Sleep_Studies.zip",
+          "size": 1436384667,
+          "checksum": "md5:a1cbae35017d6b6b924d02375cdcc73c",
+          "links": {
+            "self": "https://zenodo.org/api/records/23222498/files/Pediatric_Sleep_Studies.zip/content"
+          }
+        }
+      ],
+      "declared_person_count": 9,
+      "verified_native_PSG_records": 0,
+      "new_admitted_records": 0,
+      "next_step": "Keep as separate pediatric research lead outside the adult target. No count or download is needed unless the study population scope explicitly changes."
+    },
+    {
+      "work_id": "PRIMARY-SLEEPLAB_SPLIT144_1056",
+      "dataset_id": "SLEEPLAB_SPLIT144",
+      "title": "SleepLab Split 144-patient comorbidity study",
+      "source_url": "https://www.mdpi.com/1424-8220/26/3/1056",
+      "status": "EXCLUDED_EXPLICIT_RAW_DATA_NOT_PUBLIC",
+      "finding": "Publisher fulltext sections3.1 and Data Availability state that raw PSG/clinical data are not publicly available because of privacy and ethical restrictions. Clinical ALICE6 acquisition and a study count of144 do not establish a public EDF release. No original recordings downloaded; no quartet, event, quality or duplicate verification.",
+      "evidence_type": "publisher_fulltext_read_via_web_tool",
+      "publisher_doi": "10.3390/s26031056",
+      "primary_page_sections": [
+        "3.1 Dataset Description",
+        "Data Availability Statement"
+      ],
+      "local_PMC_attempt": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12900160/",
+        "status": 200,
+        "bytes": 21403,
+        "sha256": "10e3fcfcd8a397801383b552d701a56e762d399775e587d460f83401da5925b7",
+        "page_title": "Checking your browser - reCAPTCHA",
+        "scope": "HTTP200 browser challenge, not article text; no bypass attempted."
+      },
+      "declared_person_count": 144,
+      "verified_native_PSG_records": 0,
+      "new_admitted_records": 0,
+      "next_step": "Do not submit access requests or count this cohort. Revisit only on an authoritative application-free raw release."
+    },
+    {
+      "work_id": "PRIMARY-SNE_SNORE_NAA_EEG_3661359",
+      "dataset_id": "SNE_SNORE_NAA_EEG",
+      "title": "Snore-NaA-EEG (SNE) hospital study",
+      "source_url": "https://ir.pku.edu.cn/handle/20.500.11897/792595",
+      "status": "HOLD_AUTHOR_PUBLIC_RAW_RELEASE_UNLOCATED",
+      "finding": "Institutional indexed metadata identifies the SNE multimodal hospital dataset and DOI10.1109/JIOT.2026.3661359; the item has no associated files. Bounded exact-name/DOI searches did not establish a public native release. Local direct TLS request timed out. This is not proof that no public release exists; native channels, event intervals, participant count and access terms remain unverified.",
+      "evidence_type": "institutional_indexed_metadata_plus_bounded_search",
+      "local_request": {
+        "name": "sne_pku",
+        "url": "https://ir.pku.edu.cn/handle/20.500.11897/792595",
+        "checked_UTC": "2026-12-02T16:35:56.126668+00:00",
+        "error": "URLError(TimeoutError('_ssl.c:1011: The handshake operation timed out'))",
+        "status": null
+      },
+      "verified_native_PSG_records": 0,
+      "new_admitted_records": 0,
+      "next_step": "Look for a new official author-linked public artifact or supplemental manifest; do not infer a quartet from the dataset name or count paper claims."
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "New complete public DOI search snapshot and durable routing queue; nine explicit old-source aliases bound, seven figure/table file manifests exactly matched; new pediatric publication/access reviews; Dreem download bytes advanced.",
+  "not_a_global_exhaustion_claim": true
+}

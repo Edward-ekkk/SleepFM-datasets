@@ -1,0 +1,167 @@
+{
+  "round": 182,
+  "checked_UTC": "2026-12-02T16:42:49.677731+00:00",
+  "live_snapshot": {
+    "checked_UTC": "2026-12-02T16:38:11.119514+00:00",
+    "jobs": [
+      {
+        "config_name": "dreem_full_schema_20261202",
+        "pid": 3689543,
+        "process_exists": false,
+        "process_state": null,
+        "is_expected_worker": false,
+        "reports": {
+          "status.json": {
+            "status": "HOLD_TERMINAL_ACQUISITION_OR_SCHEMA_ERROR",
+            "checked_UTC": "2026-12-02T12:31:51.957950+00:00",
+            "new_admitted_records": 0,
+            "active_registry_modified": false
+          },
+          "dodo.zip.progress.json": {
+            "archive": "dodo.zip",
+            "status": "HOLD_ACQUISITION_OR_SCHEMA_ERROR",
+            "checked_UTC": "2026-12-02T10:06:25.783585+00:00",
+            "error": "AssertionError()",
+            "records_checked": 0
+          },
+          "dodh.zip.progress.json": {
+            "archive": "dodh.zip",
+            "status": "HOLD_ACQUISITION_OR_SCHEMA_ERROR",
+            "checked_UTC": "2026-12-02T12:31:51.956415+00:00",
+            "error": "AssertionError()",
+            "records_checked": 0
+          }
+        },
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dreem_dodo_resume_20261202",
+        "pid": 3706532,
+        "process_exists": true,
+        "process_state": "S",
+        "is_expected_worker": true,
+        "reports": {
+          "status.json": {
+            "status": "RUNNING_DODO_RESUME_AND_ALL56_SCHEMA_CHECKS",
+            "started_UTC": "2026-12-02T10:16:14.225449+00:00",
+            "pid": 3706532,
+            "original_worker_pid": 3689543,
+            "new_admitted_records": 0
+          },
+          "dodo.zip.progress.json": {
+            "status": "DOWNLOADING_EXACT_PUBLIC_RANGES",
+            "checked_UTC": "2026-12-02T16:38:02.387315+00:00",
+            "bytes_received": 10639284104,
+            "expected_bytes": 36184521821,
+            "range_end": 10656061319,
+            "attempt": 1
+          }
+        },
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dreem_dodh_resume_20261202",
+        "pid": 3770376,
+        "process_exists": true,
+        "process_state": "S",
+        "is_expected_worker": true,
+        "reports": {
+          "status.json": {
+            "status": "RUNNING_DODH_RESUME_AND_ALL25_SCHEMA_CHECKS",
+            "started_UTC": "2026-12-02T12:36:12.845880+00:00",
+            "pid": 3770376,
+            "original_worker_pid": 3689543,
+            "new_admitted_records": 0
+          },
+          "dodh.zip.progress.json": {
+            "status": "DOWNLOADING_EXACT_PUBLIC_RANGES",
+            "checked_UTC": "2026-12-02T16:38:05.139292+00:00",
+            "bytes_received": 15777888088,
+            "expected_bytes": 21872016217,
+            "range_end": 15803053911,
+            "attempt": 1
+          }
+        },
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dcsm_all_edf_annotations_20261202",
+        "pid": 3714015,
+        "process_exists": false,
+        "process_state": null,
+        "is_expected_worker": false,
+        "reports": {
+          "status.json": {
+            "status": "HOLD_INCOMPLETE_EDF_ANNOTATION_SCOPE",
+            "checked_UTC": "2026-12-02T15:47:37.435165+00:00",
+            "new_admitted_records": 0,
+            "whole_archive_checksum_verified": false
+          }
+        },
+        "held_member_count": 173
+      },
+      {
+        "config_name": "mnc_fhc_all_native_tal_20261202",
+        "pid": 3785921,
+        "process_exists": false,
+        "process_state": null,
+        "is_expected_worker": false,
+        "reports": {
+          "status.json": {
+            "status": "COMPLETE_ALL68_NATIVE_TAL_SCOPE_NOT_ADMITTED",
+            "checked_UTC": "2026-12-02T13:40:09.448380+00:00",
+            "complete_containers": 68,
+            "expected_containers": 68,
+            "new_admitted_records": 0
+          }
+        },
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dreem_prefix_schema_20261203",
+        "pid": 3869886,
+        "process_exists": false,
+        "process_state": null,
+        "is_expected_worker": false,
+        "reports": {
+          "status.json": {
+            "status": "COMPLETE31_FIXED_PREFIX_MEMBER_SCHEMAS_NOT_ADMITTED",
+            "checked_UTC": "2026-12-02T16:17:37.289423+00:00",
+            "remaining_archive_HDF_members_not_in_this_scope": 50,
+            "whole_archive_MD5_verified": false,
+            "new_admitted_records": 0
+          }
+        },
+        "held_member_count": 0
+      }
+    ]
+  },
+  "DCSM": {
+    "complete_body_annotations": 82,
+    "total": 255,
+    "unverified_remaining": 173,
+    "ordinary_recovery_probe": {
+      "checked_UTC": "2026-12-02T16:27:26.477380+00:00",
+      "source_url": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/dcsm_dataset.zip",
+      "old_pid_present": false,
+      "resume_config_exists": false,
+      "ordinary_same_endpoint_probe": true,
+      "error": "URLError(TimeoutError('timed out'))",
+      "status": null,
+      "exact_original_archive_binding_pass": false
+    },
+    "old_worker_terminal": true,
+    "recovery_worker_not_deployed": true,
+    "do_not_probe_before_UTC": "2026-12-02T17:27:26.477380+00:00",
+    "scope": "Original worker terminal separately from this timeout. No HTTP response or original archive binding, so no restart. Preserve81newcomplete receipts plus pilot and two deflate partials."
+  },
+  "DREEM": {
+    "cumulative_schema_checked_members": 32,
+    "total_members": 81,
+    "uninspected_members": 49,
+    "latest_complete_schema_evidence": "round181_dreem_complete_prefix_scope.json",
+    "full_archive_MD5_pending": true
+  },
+  "new_admitted_records": 0,
+  "scope": "Two ongoing downloads advanced; no new full archive/member completion or admission asserted. DCSM source timeout is not a native data failure or proof of permanent unavailability."
+}

@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1274项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1277项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -75,6 +75,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第180轮完整下载并核查一个新的可穿戴呼吸数据包：官方MD5及248个压缩包成员CRC通过，104份原始记录工作簿全部解析。按作者10Hz采样率，每条约8–52分钟，只有三种呼吸带信号和清醒活动标签，缺少所需气流、血氧及手工睡眠呼吸事件，因此不准入。另记录ID列和组别标签问题，修订版本不另计记录。Sleep Revolution新论文明确为封闭数据。DCSM已完成82/255条，随后连接拒绝导致任务停止；其余173条未验证，断点保留，恢复代码完成测试但未启动。目前仅两个Dreem下载任务运行。严格准入仍1,108条，差892条。[完整工作簿检查](evidence/round180_wearable_belt_all_workbooks_scope.json)、[来源核查](evidence/round180_training_v2_source_reviews.json)、[搜索对照](evidence/round180_discovery_scope.json)、[下载故障及恢复条件](evidence/round180_acquisition_scope.json)、[后续步骤](evidence/round180_progress_and_queue.json)。
 
 第181轮从Dreem已下载部分中取出31个完整HDF文件，逐个核对压缩成员CRC、长度、完整哈希，并独立重新读取文件验证内部结构。15个DODO、16个DODH均只有脑电、眼电、肌电或心电通道，事件组为空，不符合当前事件监督要求。加上此前另一试读文件，累计检查32/81，另49个尚未检查，两个整包仍下载中，整包官方MD5待完成。新核查的加拿大睡眠资料库、HypnoLaus和EPISONO均有申请或作者请求要求，不计入目标。DCSM仍停在82/255，保留173条未核查状态及恢复条件。严格准入仍1,108条，差892条。[完整HDF检查范围](evidence/round181_dreem_complete_prefix_scope.json)、[官方来源核查](evidence/round181_training_v2_source_reviews.json)、[多语种搜索对照](evidence/round181_discovery_scope.json)、[下载状态](evidence/round181_acquisition_scope.json)、[后续步骤](evidence/round181_progress_and_queue.json)。
+
+第182轮检索并保存569个不同DOI的公开元数据，建立后续逐条核查队列；这些是检索线索，不是569个已验证数据集。补齐9条既有来源的DOI或版本对应关系，其中一个重复图表发布的7项文件名、大小和官方MD5全部对应。新公开的9人儿科PSG不符合当前成人范围；Split的144人研究明确不公开原始数据；SNE论文的公开原始文件尚未找到，均未计入。两个Dreem整包继续下载，DCSM正常地址本轮超时，未启动恢复任务。严格准入仍1,108条，差892条。[来源核查](evidence/round182_training_v2_source_reviews.json)、[DOI检索队列](evidence/round182_datacite_discovery_and_routing.json)、[旧来源对应关系](evidence/round182_alias_bindings.json)、[下载范围](evidence/round182_acquisition_scope.json)、[后续步骤](evidence/round182_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
