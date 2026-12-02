@@ -44,12 +44,13 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE",
-      "latest_evidence": "evidence/round191_training_v2_source_reviews.json",
+      "latest_evidence": "evidence/round192_training_v2_source_reviews.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
-      "latest_OSF_provider_evidence": "evidence/round187_primary_manifest_scope.json",
-      "latest_metadata_routing_evidence": "evidence/round191_metadata_family_routing_scope.json"
+      "latest_OSF_provider_evidence": "evidence/round192_primary_file_scope.json",
+      "latest_metadata_routing_evidence": "evidence/round191_metadata_family_routing_scope.json",
+      "latest_OSF_routing_evidence": "evidence/round192_OSF_queue_routing_scope.json"
     },
     {
       "id": "verify_new_candidates_in_native_clock_then_v2",
@@ -65,14 +66,16 @@
     },
     {
       "id": "dreem_all81_complete_archive_and_schema",
-      "status": "RUNNING_TWO_ARCHIVES_45_OF81_SCHEMAS_HELD",
-      "latest_evidence": "evidence/round189_dreem_increment_scope.json",
-      "goal_count": 0
+      "status": "DODH_COMPLETE25_NO_QUARTET_DODO_SOLE3706532_RUNNING_48_OF81",
+      "latest_evidence": "evidence/round192_dodh_completion_scope.json",
+      "goal_count": 0,
+      "current_worker_pid": 3706532,
+      "completed_DODH_worker_pid": 3770376
     },
     {
       "id": "dcsm_all255_complete_edf_annotation_scope",
-      "status": "RUNNING_SOLE_RESUME3936809_95_INDEPENDENT_160_PENDING",
-      "latest_evidence": "evidence/round191_acquisition_scope.json",
+      "status": "RUNNING_SOLE_RESUME3936809_98_INDEPENDENT_157_PENDING",
+      "latest_evidence": "evidence/round192_acquisition_scope.json",
       "goal_count": 0,
       "current_worker_pid": 3936809
     },
@@ -133,11 +136,15 @@
     },
     {
       "id": "datacite569_primary_metadata_routing",
-      "status": "ACTIVE_451_UNREVIEWED_METADATA_LEADS_NOT_DATASETS",
-      "latest_evidence": "evidence/round182_datacite_discovery_and_routing.json",
-      "confirmed_new_source_reviews": 3,
-      "explicit_alias_bindings": 9,
-      "goal_count": 0
+      "status": "ACTIVE303_UNRESOLVED_METADATA_FAMILIES",
+      "latest_evidence": "evidence/round191_metadata_family_routing_scope.json",
+      "goal_count": 0,
+      "metadata_DOIs": 755,
+      "families": 442,
+      "known_families": 139,
+      "unresolved_families": 303,
+      "historical_round182_confirmed_new_source_reviews": 3,
+      "historical_round182_explicit_alias_bindings": 9
     },
     {
       "id": "dreem4_incremental_prefix_member_schemas_round183",
@@ -196,7 +203,7 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 191,
+  "latest_completed_search_round": 192,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json"
