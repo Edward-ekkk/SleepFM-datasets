@@ -6,11 +6,13 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [949项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [958项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
 第150轮完成4个新来源和1个既有来源的主来源核查，新增合格记录0条。论文格式映射代码、补充图表及临床统计表不计原始记录；PAAWS官方原件入口仍为403。见[来源证据](evidence/primary_round150_training_v2_source_reviews.json)及[新清单公开回读](evidence/training_v2_publication_readback.json)。
+
+第151轮收尾8个GitHub来源，并核查1篇论文来源、复核2个既有来源；新增合格记录0条。新完成的PSG-Audio 1075仅有33个有效输入窗口、11个监督窗口（110秒独立监督时长），不满足v2门槛。下载继续。见[来源核查](evidence/round151_training_v2_source_reviews.json)、[逐条拒收证据](evidence/training_v2_pending_legacy1075_rejection.json)与[后续队列](evidence/round151_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

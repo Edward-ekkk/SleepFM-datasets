@@ -1,0 +1,52 @@
+{
+  "round": 151,
+  "checked_UTC": "2026-12-02T06:06:21.322644+00:00",
+  "status": "ACTIVE_V2_SOURCE_REVIEWS_AND_ORIGINAL_ACQUISITION",
+  "admitted_event_records": 1093,
+  "remaining_to_2000": 907,
+  "new_admitted_originals_this_round": 0,
+  "next7_download": {
+    "status": "RUNNING",
+    "selected_version": "V1",
+    "selected_records": [
+      "00001077-100507",
+      "00001167-100507",
+      "00001075-100507",
+      "00001165-100507",
+      "00001002-100507",
+      "00001055-100507",
+      "00000993-100507"
+    ],
+    "planned_objects": 45,
+    "planned_bytes": 24345826849,
+    "verified_objects": 24,
+    "verified_bytes": 11599202676,
+    "complete_records": [
+      "00001077-100507",
+      "00001167-100507",
+      "00001075-100507"
+    ],
+    "failures": [],
+    "elapsed_seconds": 83884.61490488052,
+    "experiment_ready": false
+  },
+  "jobs": [
+    "2896717 Ss   python",
+    "2922766 Ssl  python",
+    "2922778 Ss   python",
+    "2925234 Ts   python",
+    "2925235 Ts   python"
+  ],
+  "pending_GitHub_repositories": 245,
+  "github_next_queue": "github_round151_pending_candidates.json",
+  "newly_completed_candidate": "00001075-100507",
+  "candidate_result": "EXCLUDED_FROM_TRAINING_V2",
+  "candidate_evidence": "training_v2_pending_legacy1075_rejection.json",
+  "next_steps": [
+    "Gate each newly completed original with v2 before expensive full dedup.",
+    "Continue primary paper and institutional/public repository discovery.",
+    "Review remaining GitHub queue; do not rescan already resolved aliases without new evidence."
+  ],
+  "unchanged_admitted_registry_sha256": "d541691c162d93f6e1c7586d02ab7fc09d3831ec40624b576863dad5059d3c89",
+  "no_training_or_split_changes": true
+}

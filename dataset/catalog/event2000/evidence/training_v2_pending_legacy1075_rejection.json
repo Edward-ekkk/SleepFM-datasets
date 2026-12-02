@@ -1,0 +1,91 @@
+{
+  "status": "EXCLUDED_FROM_TRAINING_V2",
+  "checked_UTC": "2026-12-02T06:06:21.322644+00:00",
+  "dataset_id": "PSG_AUDIO",
+  "record_id": "00001075-100507",
+  "policy_id": "training_ready_v2_4h_80_80",
+  "policy_sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+  "source_receipt_sha256": "51341fad3af96c6e6679a7ac9785ead597e4810d97569f80e2582c36523b1752",
+  "source_plan_sha256": "7a8333f387c25827d0f045562836636b1349e7549f4b81fe1866f0856e1d136b",
+  "record_duration_seconds": 15735,
+  "geometric_windows": 1386,
+  "signal_valid_windows": 33,
+  "supervised_windows": 11,
+  "positive_windows": 0,
+  "negative_windows": 11,
+  "unknown_target_windows": 22,
+  "usable_signal_context_union_seconds": 750,
+  "longest_signal_context_seconds": 220,
+  "unique_supervised_target_seconds": 110,
+  "longest_supervised_target_run_seconds": 60,
+  "signal_window_coverage": 0.023809523809523808,
+  "known_label_fraction": 0.3333333333333333,
+  "rejection_reasons": [
+    "SUPERVISION_LT_4H",
+    "SUPERVISED_WINDOWS_LT_1440",
+    "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+    "KNOWN_LABEL_FRACTION_LT_80PCT"
+  ],
+  "even_geometric_max_below_1440": true,
+  "source_objects": [
+    {
+      "source_path": "/V1/APNEA_RML/00001075-100507.rml",
+      "official_md5": "6b158ff4be44515582ccd2cc630fd3d4",
+      "sha256": "61b0b21ff598fb16948cb071d1ba1d19023ca04180a4f788d24214cd974be54b",
+      "bytes": 518873
+    },
+    {
+      "source_path": "/V1/APNEA_EDF/00001075-100507/00001075-100507[001].edf",
+      "official_md5": "2d0735702bd4e6a473956518ec9fc89c",
+      "sha256": "5fad692c9ac3e25ca9da740c9efa84431c66d8252233185530f781b762a53336",
+      "bytes": 710738976
+    },
+    {
+      "source_path": "/V1/APNEA_EDF/00001075-100507/00001075-100507[002].edf",
+      "official_md5": "bd597af78650a92648cdd4e73d9ea4a9",
+      "sha256": "8d26198c1ccd1942486c39b361306205f8df171caf3bb2a08a463ad7d22675f2",
+      "bytes": 710738976
+    },
+    {
+      "source_path": "/V1/APNEA_EDF/00001075-100507/00001075-100507[003].edf",
+      "official_md5": "b017d22c2ca8efa3eedcce7b44a2e663",
+      "sha256": "0e799832aef230bfda3f96fc4d06119c1a5325dfbcf98d1d13a43905c80af8db",
+      "bytes": 710738976
+    },
+    {
+      "source_path": "/V1/APNEA_EDF/00001075-100507/00001075-100507[004].edf",
+      "official_md5": "5f3bd8ba3f41a1cd27e18f9cdd70e937",
+      "sha256": "c1d982476b904d6fbbefe2c536ed224f1aa0f89a554b695cf1bbf8515e148c7b",
+      "bytes": 710738976
+    },
+    {
+      "source_path": "/V1/APNEA_EDF/00001075-100507/00001075-100507[005].edf",
+      "official_md5": "a92e6e13c8c19e648bdc8e94b8172553",
+      "sha256": "b457b4d5bbc2a916cce7c52a5c4ea36a8a0b84eaa75d2497160800df092f9871",
+      "bytes": 263569086
+    }
+  ],
+  "inherited_CURRENT_proof": {
+    "status": "CANDIDATE_MATH_CPU_PASS_NOT_ADMITTED",
+    "all_normalized_samples_equal_actual_CURRENT": true,
+    "all_input_starts_equal_actual_CURRENT": true,
+    "all_targets_equal_actual_CURRENT": true,
+    "input_windows_checked": 33,
+    "supervised_windows_checked": 11,
+    "unknown_windows_excluded_from_loss": 22,
+    "CPU_windows_forwarded": 3,
+    "CPU_focal_loss": 0.12090567499399185,
+    "parameters": 84082,
+    "training_performed": false,
+    "checkpoint_loaded": false,
+    "GPU_used": false,
+    "production_reader_after_admission_checked": false,
+    "cross_dataset_waveform_dedup_complete": false,
+    "experiment_ready": false
+  },
+  "full_waveforms_reread_in_this_check": false,
+  "full_dedup_performed_in_this_check": false,
+  "new_goal_count": 0,
+  "experiment_ready_modified": false,
+  "method": "Plan SHA verified; all 33 input starts, label masks and class counts rechecked. Exact unions use frozen v2 audit utility. Candidate remains PROVISIONAL; no FINAL flag was invented to use the historical audit entry point."
+}
