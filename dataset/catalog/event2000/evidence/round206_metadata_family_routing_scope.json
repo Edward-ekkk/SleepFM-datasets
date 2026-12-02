@@ -1,0 +1,107 @@
+{
+  "round": 206,
+  "checked_UTC": "2026-12-02T22:57:02.738686+00:00",
+  "status": "COMPLETE_METADATA_FAMILY_ROUTING_NOT_RECORD_DEDUP",
+  "metadata_dois": 755,
+  "families": 442,
+  "known_families": 174,
+  "unresolved_families": 268,
+  "route_counts": {
+    "UNRESOLVED_METADATA_FAMILY_PRIMARY_FILES_REQUIRED": 268,
+    "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY": 174
+  },
+  "input_receipts": [
+    {
+      "path": "round182\\datacite_primary_discovery.json",
+      "sha256": "919a725e4dc4f5fb927efcef5109c9f286c088341d0e2bab09cc313ea774bc65"
+    },
+    {
+      "path": "round183\\channel_metadata_discovery.json",
+      "sha256": "8f9769a8d7367539a18a8ee567b95fcef75e399e594d0d309e6e4605220c2ab2"
+    }
+  ],
+  "scope": "Exact source DOI/URL keys and explicit DataCite version/identity relations only. No title-based cohort merging, waveform dedup or sample admission. Known family does not mean all versions/files checked; new versions still require manifest-delta review. Priority is only a search ordering aid, never an exclusion gate. Metadata titles and private candidate queue are not republished.",
+  "new_admitted_records": 0,
+  "newly_routed_families": [
+    {
+      "family_key": "doi:10.25934/00002499",
+      "member_dois": [
+        "10.25934/00002499"
+      ],
+      "known_work_ids": [
+        "PRIMARY-VIVLI_PSG_TRIAL00002499"
+      ],
+      "route": "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY"
+    },
+    {
+      "family_key": "doi:10.25934/00002499.0",
+      "member_dois": [
+        "10.25934/00002499.0"
+      ],
+      "known_work_ids": [
+        "PRIMARY-VIVLI_PSG_TRIAL00002499"
+      ],
+      "route": "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY"
+    },
+    {
+      "family_key": "doi:10.25934/00002499.1",
+      "member_dois": [
+        "10.25934/00002499.1"
+      ],
+      "known_work_ids": [
+        "PRIMARY-VIVLI_PSG_TRIAL00002499"
+      ],
+      "route": "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY"
+    },
+    {
+      "family_key": "doi:10.25934/00002511",
+      "member_dois": [
+        "10.25934/00002511"
+      ],
+      "known_work_ids": [
+        "PRIMARY-VIVLI_PSG_TRIAL00002511"
+      ],
+      "route": "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY"
+    },
+    {
+      "family_key": "doi:10.6084/m9.figshare.24003654",
+      "member_dois": [
+        "10.6084/m9.figshare.24003654",
+        "10.6084/m9.figshare.24003654.v1"
+      ],
+      "known_work_ids": [
+        "PRIMARY-FIGSHARE_24003654"
+      ],
+      "route": "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY"
+    },
+    {
+      "family_key": "doi:10.6084/m9.figshare.28547884",
+      "member_dois": [
+        "10.6084/m9.figshare.28547884",
+        "10.6084/m9.figshare.28547884.v1"
+      ],
+      "known_work_ids": [
+        "PRIMARY-FIGSHARE_28547884"
+      ],
+      "route": "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY"
+    },
+    {
+      "family_key": "doi:10.5281/zenodo.15756417",
+      "member_dois": [
+        "10.5281/zenodo.15756417",
+        "10.5281/zenodo.15756418"
+      ],
+      "known_work_ids": [
+        "PRIMARY-ZENODO_15756418"
+      ],
+      "route": "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY"
+    }
+  ],
+  "new_primary_sources_outside_existing_metadata_queue": 1,
+  "OSF_queue_unchanged": {
+    "total_hints": 84,
+    "known": 14,
+    "unresolved": 70,
+    "latest_evidence": "round192_OSF_queue_routing_scope.json"
+  }
+}
