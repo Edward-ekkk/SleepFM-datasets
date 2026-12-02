@@ -26,11 +26,12 @@
     },
     {
       "id": "v2_publication_readback",
-      "status": "PENDING"
+      "status": "COMPLETE",
+      "evidence": "evidence/training_v2_publication_readback.json"
     },
     {
       "id": "review_unpublished_round149_evidence",
-      "status": "PENDING",
+      "status": "PARTIAL_THREE_FIGSHARE_MANIFESTS_RECONCILED_EIGHT_GITHUB_REVIEWS_REMAIN",
       "goal_count": 0
     },
     {
@@ -40,7 +41,8 @@
     },
     {
       "id": "new_primary_repository_discovery",
-      "status": "PENDING"
+      "status": "ACTIVE",
+      "latest_evidence": "evidence/primary_round150_training_v2_source_reviews.json"
     },
     {
       "id": "verify_new_candidates_in_native_clock_then_v2",
@@ -48,8 +50,9 @@
     },
     {
       "id": "legacy1167_pending_batch",
-      "status": "REQUIRES_V2_QUALITY_CHECK_NOT_COUNTED",
-      "note": "Do not execute the old index finalizer or admit from legacy technical PASS."
+      "status": "EXCLUDED_FAILS_V2_DURATION",
+      "note": "Do not execute the old index finalizer or admit from legacy technical PASS.",
+      "evidence": "evidence/training_v2_pending_legacy1167_rejection.json"
     }
   ],
   "excluded": [
@@ -59,5 +62,6 @@
     "window_or_scorer_version_counting",
     "duplicate_releases"
   ],
-  "old_download_workers": "Remain OS-stopped until their command/queue behavior is reconciled with v2; old admission finalizers must not run."
+  "old_download_workers": "Reviewed coordinator/download/native-candidate processes resumed. Both obsolete dedup workers stay OS-stopped. No automatic admission/publication.",
+  "latest_completed_search_round": 150
 }
