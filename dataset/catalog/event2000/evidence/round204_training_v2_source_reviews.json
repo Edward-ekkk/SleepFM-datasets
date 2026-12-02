@@ -1,0 +1,92 @@
+{
+  "round": 204,
+  "checked_UTC": "2026-12-02T22:30:36.677488+00:00",
+  "new_worklist_entries": 5,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-DATAVERSE_WASN36",
+      "dataset_id": "EASED_WASN36",
+      "title": "The acute effect of aerobic exercise on sleep in patients with depression: a randomized controlled trial",
+      "source_url": "https://doi.org/10.7910/DVN/WASN36",
+      "doi": "10.7910/DVN/WASN36",
+      "status": "HOLD_ALL12_SOURCE_FILES_RESTRICTED",
+      "finding": "Released version2.0 complete manifest lists12 files; every file is restricted and access requests are enabled. These are trial/questionnaire and HRV table exports, not an application-free native quartet release. No restricted payload was requested. Public metadata and trial planned sample counts do not constitute accessible PSG records.",
+      "next_step": "Revisit only an official application-free file release. Do not apply for access or count protocol sample sizes.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_9djgjvtj8d",
+      "dataset_id": "BANGLADESH_UNIVERSITY_SLEEP_SURVEY",
+      "title": "A Cross-Sectional Dataset of Sleep Disorder Indicators Among Bangladeshi University Students",
+      "source_url": "https://data.mendeley.com/datasets/9djgjvtj8d/1",
+      "doi": {
+        "id": "10.17632/9djgjvtj8d.1",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "status": "EXCLUDED_NATIVE_SURVEY_WORKBOOK_NO_WAVEFORMS",
+      "finding": "Entire44842-byte XLSX downloaded and provider SHA256 matched; all14 ZIP members/CRC and13 XML parts parsed. Actual sheet has619 responses and13 nonempty headers, not12 as provider prose states; trailing columns are empty. Questionnaire sleep/health variables and a disorder category are not native quartet waveforms or timed respiratory events. No embedded waveform payload/macros. Individual cells not rehosted; rows do not add PSG records.",
+      "next_step": "Retain structural review; do not count questionnaire respondents or diagnostic categories as event-supervised recordings.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-DRYAD_302jq43",
+      "dataset_id": "SCI_VASCULAR_REACTIVITY_SUPPLEMENTS",
+      "title": "Data from: Sleep disordered breathing is associated with brain vascular reactivity in spinal cord injury",
+      "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.302jq43",
+      "doi": "10.5061/dryad.302jq43",
+      "status": "HOLD_NATIVE_SUPPLEMENTS_UNAVAILABLE_NO_RAW_MANIFEST",
+      "finding": "Official complete3-file manifest is one supplemental PDF plus two CSV tables, total1872861bytes. All3 API download links returned401; each separately advertised public page link returned403. No file body obtained or parsed. Manifest metadata alone establishes neither a native waveform release nor usable respiratory labels. Study/meta-analysis participant counts do not add records.",
+      "next_step": "Revisit only changed official accessible files or a separate original waveform/event release. Do not repeat unchanged failed URLs or claim native parsing.",
+      "known_source_aliases": [
+        {
+          "doi": "10.1212/wnl.0000000000008619",
+          "source_url": "https://doi.org/10.1212/wnl.0000000000008619",
+          "scope": "Provider related publication; not another source cohort or an independently parsed paper."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-DRYAD_80h0d",
+      "dataset_id": "COPD_OSA_STATISTICAL_OUTPUTS",
+      "title": "Data from: Age, gender, neck circumference, and Epworth sleepiness scale do not predict obstructive sleep apnea (OSA) in moderate to severe chronic obstructive pulmonary disease (COPD): the challenge to predict OSA in advanced COPD",
+      "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.80h0d",
+      "doi": "10.5061/dryad.80h0d",
+      "status": "EXCLUDED_DOCUMENTED_STATISTICAL_OUTPUTS_NATIVE_BODIES_UNAVAILABLE",
+      "finding": "Complete3-file manifest totals15468743bytes. Provider descriptions identify RTF outputs for cross-validation, logistic regression and ROC analyses. Each API download returned401 and each advertised public page download403; no native RTF bodies inspected. The44 study patients are not44 public PSG files. Statistical output descriptions cannot establish native quartet or event clocks.",
+      "next_step": "Revisit only a distinct accessible native PSG release; preserve the manifest-only scope and transport failures.",
+      "known_source_aliases": [
+        {
+          "doi": "10.1371/journal.pone.0177289",
+          "source_url": "https://doi.org/10.1371/journal.pone.0177289",
+          "scope": "Provider related publication; not another source cohort or an independently parsed paper."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-DSDS_AROUSAL_67022_9",
+      "dataset_id": "DRESDEN_SLEEP_DATASET_AROUSAL",
+      "title": "State-of-the-art sleep arousal detection evaluated on a comprehensive clinical dataset",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11247076/",
+      "doi": "10.1038/s41598-024-67022-9",
+      "status": "HOLD_EXPLICIT_AUTHOR_REQUEST_NONPUBLIC_CLINICAL_PSG",
+      "finding": "Complete204918-byte primary HTML parsed. Data Availability explicitly says DSDS recordings are not publicly available and require author request; the other datasets are SHHS/MESA/MrOS baselines. Public GitLab code/models are distinct from clinical recordings. No raw DSDS or GitLab tree inspected. Another Dresden study is not merged without participant evidence.",
+      "next_step": "Revisit only if authors release original recordings without application. No author contact or restricted file acquisition.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://gitlab.com/sleep-is-all-you-need/arousaldetector",
+          "scope": "Code availability link in the exact primary article; code is not a new data acquisition."
+        }
+      ]
+    }
+  ],
+  "existing_source_alias_updates": [],
+  "primary_content_evidence": "round204_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Five complete EDFs and one HDF independently verified; four official provider inventories and a complete primary article reviewed, plus one complete native XLSX. Restricted files, questionnaires and statistical supplements do not add training recordings.",
+  "not_a_global_exhaustion_claim": true
+}

@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1370项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1375项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -119,6 +119,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第202轮新增核查4份DCSM完整EDF，累计145/255份；新增439段标注均为睡眠分期，不能充当呼吸事件监督。Dreem保持56/81份。追查了整夜呼吸声音、临床气流、腹部传感器和雷达研究，以及一个GitHub肌电项目：已公开的材料未提供可直接纳入的原始四通道与事件文件。另确认一篇新论文复用已有PSG-Audio；两组论文的队列相似性仅标为疑似关联，未冒充记录级去重。严格准入仍1,108条，差892条。[原始EDF](evidence/round202_dcsm_native_body_scope.json)、[GitHub文件核查](evidence/round202_github_native_content_scope.json)、[论文及来源关联](evidence/round202_primary_content_scope.json)、[来源结论](evidence/round202_training_v2_source_reviews.json)、[候选队列](evidence/round202_metadata_family_routing_scope.json)、[下载状态](evidence/round202_acquisition_scope.json)、[后续步骤](evidence/round202_progress_and_queue.json)。
 
 第203轮又独立核查4份完整DCSM EDF，累计149/255份；850段新增标注仍全部是睡眠分期，未增加事件监督记录。继续核查4个论文数据条目：一个136人BCG库公开了单路床垫信号及事件表，实际检查的两个样本缺少四通道，其中一个按作者采样率换算仅2.19小时，时间字段还存在未解释偏移；另有临床变量工作簿、统计表附件和文件处于保密禁运状态的条目，均未加入训练。Dreem保持56/81份；严格准入仍1,108条，差892条。[EDF核查](evidence/round203_dcsm_native_body_scope.json)、[实际文件与论文](evidence/round203_primary_content_scope.json)、[逐来源结论](evidence/round203_training_v2_source_reviews.json)、[候选队列](evidence/round203_metadata_family_routing_scope.json)、[下载状态](evidence/round203_acquisition_scope.json)、[后续步骤](evidence/round203_progress_and_queue.json)。
+
+第204轮独立核查5份新DCSM EDF和1份Dreem HDF，分别累计154/255与57/81份。新增EDF的652段标注均为睡眠分期；新HDF事件组为空且缺少所需四通道，均未加入训练。另核查5个论文或机构数据来源：一项试验12个附件均需申请；一份完整问卷表有619份回答而非PSG记录；两项Dryad补充材料只有文件清单证据，下载失败，尚未检查原文件；Dresden论文明确原始数据不公开。严格准入仍1,108条，差892条。[EDF核查](evidence/round204_dcsm_native_body_scope.json)、[HDF核查](evidence/round204_dreem_native_body_scope.json)、[原文件与来源证据](evidence/round204_primary_content_scope.json)、[逐来源结论](evidence/round204_training_v2_source_reviews.json)、[候选队列](evidence/round204_metadata_family_routing_scope.json)、[下载状态](evidence/round204_acquisition_scope.json)、[后续步骤](evidence/round204_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
