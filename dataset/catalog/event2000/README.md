@@ -56,6 +56,8 @@
 
 第171轮把ISRUC的核查范围从单条试点扩展到官方全部126个记录目录：完整读取508份标注附件、检查127个REC文件头。254份工作簿的epoch长度与各自REC总时长一致，但没有精确呼吸事件起止时间，不能直接作为当前10秒目标窗口的监督；15份分期文本的1,163个空行保留为未知。另证实一对REC文件头虽不同，完整信号样本完全相同，属于重复容器。原始身份字段和报告未发布。DCSM本轮新增9份完整注释核查，累计覆盖28/255份，227份继续下载检查；尚无新准入，总数仍为1,108/2,000。见[ISRUC逐记录检查](evidence/round171_isruc_complete_annotation_scope.json)、[来源结论](evidence/round171_training_v2_source_reviews.json)、[DCSM范围](evidence/round171_acquisition_scope.json)和[下一步](evidence/round171_progress_and_queue.json)。
 
+Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA and166 DHC small MAT files checked. Stage tables do not provide respiratory-event intervals; missing labels remain unknown. Eight full CNC files contain four proven duplicate pairs. Remaining embedded annotations in68 EDF candidates need full-body review. DCSM full-body annotation scope now39/255. Interrupted Dreem dodh download resumed from9.43GB; three server workers continue. No new admission:1,108/2,000. [MNC evidence](evidence/round172_mnc_complete_header_label_scope.json), [source decisions](evidence/round172_training_v2_source_reviews.json), [acquisition scope](evidence/round172_acquisition_scope.json), [next steps](evidence/round172_progress_and_queue.json).
+
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
 
