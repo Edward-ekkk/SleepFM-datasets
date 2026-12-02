@@ -1,0 +1,72 @@
+{
+  "round": 153,
+  "checked_UTC": "2026-12-02T06:37:59.005305+00:00",
+  "status": "ACTIVE_SOURCE_REVIEW_AND_CANDIDATE_SCREENING",
+  "event_records": 1093,
+  "remaining_to_2000": 907,
+  "new_admitted_originals_this_round": 0,
+  "next7_download": {
+    "status": "RUNNING",
+    "selected_version": "V1",
+    "selected_records": [
+      "00001077-100507",
+      "00001167-100507",
+      "00001075-100507",
+      "00001165-100507",
+      "00001002-100507",
+      "00001055-100507",
+      "00000993-100507"
+    ],
+    "planned_objects": 45,
+    "planned_bytes": 24345826849,
+    "verified_objects": 40,
+    "verified_bytes": 20899136861,
+    "complete_records": [
+      "00001077-100507",
+      "00001167-100507",
+      "00001075-100507",
+      "00001165-100507",
+      "00001002-100507",
+      "00001055-100507"
+    ],
+    "failures": [],
+    "elapsed_seconds": 85714.2740392685,
+    "experiment_ready": false
+  },
+  "next7_build": {
+    "status": "RUNNING",
+    "selected": 7,
+    "processed": 6,
+    "candidate_math_CPU_pass": 6,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "jobs": [
+    "2896717 Ss   python",
+    "2922766 Ssl  python",
+    "2922778 Ss   python",
+    "2925234 Ts   python",
+    "2925235 Ts   python"
+  ],
+  "screened_new_originals": [
+    {
+      "record_id": "00001055-100507",
+      "status": "EXCLUDED_FROM_TRAINING_V2",
+      "signal_valid_windows": 1003,
+      "supervised_windows": 994,
+      "unique_supervised_target_seconds": 9940,
+      "signal_window_coverage": 0.5395373856912319,
+      "known_label_fraction": 0.9910269192422732
+    }
+  ],
+  "pending_GitHub_repositories": 225,
+  "github_next_queue": "github_round153_pending_candidates.json",
+  "next_steps": [
+    "Check993download/native completion and apply fixed v2 inspector.",
+    "Only quantitative-pass candidates proceed to full latest historical/baseline dedup and CURRENT/reader/publication gates.",
+    "Continue remaining225GitHubsources plus primary paper/institutional release search."
+  ],
+  "experiment_ready_modified": false,
+  "no_training_or_split_changes": true
+}
