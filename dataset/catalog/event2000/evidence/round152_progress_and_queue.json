@@ -1,0 +1,70 @@
+{
+  "round": 152,
+  "checked_UTC": "2026-12-02T06:22:44.614107+00:00",
+  "status": "ACTIVE_ORIGINAL_DOWNLOAD_AND_V2_SCREENING",
+  "event_records": 1093,
+  "remaining_to_2000": 907,
+  "new_admitted_originals_this_round": 0,
+  "next7_download": {
+    "status": "RUNNING",
+    "selected_version": "V1",
+    "selected_records": [
+      "00001077-100507",
+      "00001167-100507",
+      "00001075-100507",
+      "00001165-100507",
+      "00001002-100507",
+      "00001055-100507",
+      "00000993-100507"
+    ],
+    "planned_objects": 45,
+    "planned_bytes": 24345826849,
+    "verified_objects": 33,
+    "verified_bytes": 16858586878,
+    "complete_records": [
+      "00001077-100507",
+      "00001167-100507",
+      "00001075-100507",
+      "00001165-100507",
+      "00001002-100507"
+    ],
+    "failures": [],
+    "elapsed_seconds": 84773.46644544601,
+    "experiment_ready": false
+  },
+  "jobs": [
+    "2896717 Ss   python",
+    "2922766 Ssl  python",
+    "2922778 Ss   python",
+    "2925234 Ts   python",
+    "2925235 Ts   python"
+  ],
+  "pending_GitHub_repositories": 241,
+  "github_next_queue": "github_round152_pending_candidates.json",
+  "screened_new_originals": [
+    {
+      "record_id": "00001165-100507",
+      "status": "EXCLUDED_FROM_TRAINING_V2",
+      "supervised_windows": 95,
+      "unique_supervised_target_seconds": 950,
+      "signal_window_coverage": 0.0750481077613855,
+      "known_label_fraction": 0.811965811965812
+    },
+    {
+      "record_id": "00001002-100507",
+      "status": "EXCLUDED_FROM_TRAINING_V2",
+      "supervised_windows": 972,
+      "unique_supervised_target_seconds": 9720,
+      "signal_window_coverage": 0.6144646924829157,
+      "known_label_fraction": 0.9008341056533827
+    }
+  ],
+  "next_steps": [
+    "Apply reproducible candidate inspector to newly completed1055and993 before full dedup.",
+    "Continue primary paper and institutional repository releases.",
+    "Continue241remainingGitHubcandidate reviews; revisit closed sources only with new evidence."
+  ],
+  "candidate_inspector": "../../../scripts/inspect_candidate_training_quality.py",
+  "experiment_ready_modified": false,
+  "no_training_or_split_changes": true
+}

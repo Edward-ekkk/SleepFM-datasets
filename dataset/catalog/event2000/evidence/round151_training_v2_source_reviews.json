@@ -275,7 +275,6 @@
       "status": "HOLD_PREPROCESSED_EXAMPLE_NATIVE_SOURCE_UNRESOLVED",
       "finding": "Current author tree, README, preprocessing code and example CSV still establish a preprocessed 8 Hz example, not a separately identified native recording. Preprocessing transforms SpO2 and respiratory signals and adds arousal/wake probabilities. Prior full binary verification is retained; binaries were not downloaded again.",
       "scope": "Complete current tree and three hash-verified full text files; prior binary review inherited.",
-      "tree_sha": "1c03eae1bb3b04ae2f79fcab2d85ebf547f59d2e",
       "inspected_texts": [
         {
           "path": "README.md",
@@ -297,7 +296,10 @@
         }
       ],
       "prior_evidence": "primary_source_round13_rechecks.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "source_commit_sha": "1c03eae1bb3b04ae2f79fcab2d85ebf547f59d2e",
+      "git_tree_sha": "9e2c9aefb8b8c8de6d5b0dda98eb0cd9539717d3",
+      "tree_response_sha_semantics": "Connector tree response SHA is the source commit; underlying Git tree SHA independently read from commit metadata."
     },
     {
       "work_id": "DREEM_DOD",
@@ -337,5 +339,6 @@
     "Nox T3 public data Zenodo Figshare Dataverse",
     "jsr.13036 institutional repository and data availability",
     "ABED DREEM publisher data availability and author repository"
-  ]
+  ],
+  "metadata_semantics_verified_round152": "Correctly distinguish source commit SHA from underlying tree SHA; no content hash, finding or admission changes."
 }
