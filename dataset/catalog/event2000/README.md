@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1277项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1278项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -77,6 +77,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第181轮从Dreem已下载部分中取出31个完整HDF文件，逐个核对压缩成员CRC、长度、完整哈希，并独立重新读取文件验证内部结构。15个DODO、16个DODH均只有脑电、眼电、肌电或心电通道，事件组为空，不符合当前事件监督要求。加上此前另一试读文件，累计检查32/81，另49个尚未检查，两个整包仍下载中，整包官方MD5待完成。新核查的加拿大睡眠资料库、HypnoLaus和EPISONO均有申请或作者请求要求，不计入目标。DCSM仍停在82/255，保留173条未核查状态及恢复条件。严格准入仍1,108条，差892条。[完整HDF检查范围](evidence/round181_dreem_complete_prefix_scope.json)、[官方来源核查](evidence/round181_training_v2_source_reviews.json)、[多语种搜索对照](evidence/round181_discovery_scope.json)、[下载状态](evidence/round181_acquisition_scope.json)、[后续步骤](evidence/round181_progress_and_queue.json)。
 
 第182轮检索并保存569个不同DOI的公开元数据，建立后续逐条核查队列；这些是检索线索，不是569个已验证数据集。补齐9条既有来源的DOI或版本对应关系，其中一个重复图表发布的7项文件名、大小和官方MD5全部对应。新公开的9人儿科PSG不符合当前成人范围；Split的144人研究明确不公开原始数据；SNE论文的公开原始文件尚未找到，均未计入。两个Dreem整包继续下载，DCSM正常地址本轮超时，未启动恢复任务。严格准入仍1,108条，差892条。[来源核查](evidence/round182_training_v2_source_reviews.json)、[DOI检索队列](evidence/round182_datacite_discovery_and_routing.json)、[旧来源对应关系](evidence/round182_alias_bindings.json)、[下载范围](evidence/round182_acquisition_scope.json)、[后续步骤](evidence/round182_progress_and_queue.json)。
+
+第183轮从现有Dreem下载断点中新取出4个完整HDF文件（共3,127,645,287字节），独立复算完整SHA256、CRC并重读结构；这4个文件仍缺少呼吸四通道，事件组为空，不计入实验数据。累计检查36/81，剩余45个；两个整包仍在下载，官方整包MD5待完成。本轮按通道描述检索到243个不同DOI元数据，补齐9条既有来源对应关系；DAPA-LUNG-HF明确限制访问，LOFT-HF要求批准的数据协议，PPG研究附件为特征表和程序。严格准入仍1,108条，差892条。[新增完整文件检查](evidence/round183_dreem_increment_scope.json)、[来源核查](evidence/round183_training_v2_source_reviews.json)、[检索和来源对应](evidence/round183_channel_discovery_and_aliases.json)、[任务状态](evidence/round183_acquisition_scope.json)、[后续步骤](evidence/round183_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

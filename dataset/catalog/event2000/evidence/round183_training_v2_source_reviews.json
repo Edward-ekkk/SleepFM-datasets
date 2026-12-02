@@ -1,0 +1,162 @@
+{
+  "round": 183,
+  "checked_UTC": "2026-12-02T16:59:37.924620+00:00",
+  "new_primary_source_entries": 1,
+  "existing_primary_sources_updated": 2,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-DAPA_LUNG_HF_20085175",
+      "dataset_id": "DAPA_LUNG_HF_20085175",
+      "title": "Raw data of paper entitled: \"Short-term effects of DAPAgliflozin on Lung fUNction, sleep apneas, and circulatinG surfactant protein B in Heart Failure with reduced ejection fraction (DAPA-LUNG-HF)\"",
+      "source_url": "https://zenodo.org/records/20085175",
+      "status": "EXCLUDED_OFFICIAL_RESTRICTED_ACCESS_NO_PUBLIC_FILES",
+      "finding": "Complete official Zenodo response marks access_right restricted and exposes no public file entries. A CC-BY metadata license and a title containing raw data do not override the access restriction. Author describes73 enrolled patients and66 completing follow-up; neither number establishes downloaded original nights. No waveform, clock, events, quality or duplicate verification.",
+      "metadata_receipt": {
+        "url": "https://zenodo.org/api/records/20085175",
+        "final_url": "https://zenodo.org/api/records/20085175",
+        "checked_UTC": "2026-12-02T16:48:58.800775+00:00",
+        "status": 200,
+        "bytes": 5816,
+        "sha256": "6c4f006e92bfdb97ea4ef64d3d92bb63aa64fe06c7a40e4f3ddf84f22c0955c7"
+      },
+      "new_source_entry": true,
+      "new_admitted_records": 0,
+      "next_step": "Revisit only if the official release changes to application-free public original signals and interval labels. Do not submit a data request or count enrolled/follow-up numbers."
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_21981998",
+      "dataset_id": "FIGSHARE_21981998",
+      "title": "Motin Charite PPG sleep study: Dryad feature tables and companion Zenodo software",
+      "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.1rn8pk0z4",
+      "status": "EXCLUDED_CONFIRMED_FEATURE_TABLE_MANIFEST_COMPANION_CODE_ONLY",
+      "finding": "Official Dryad dataset/version/files API now supplies the complete four-entry manifest: README and three named feature XLSX files, totaling11,389,158bytes. Linked Zenodo7385322 supplies seven MATLAB source files totaling33,360bytes. These are the same10-person Charite study already tracked underFigshare21981998. Full PSG in acquisition methods does not establish a waveform release. Historical README403 retained; no file-body retry, XLSX parse or code execution this round. No claim of identical binaries across services.",
+      "metadata_receipts": [
+        {
+          "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.1rn8pk0z4",
+          "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.1rn8pk0z4",
+          "checked_UTC": "2026-12-02T16:48:58.800187+00:00",
+          "status": 200,
+          "bytes": 5469,
+          "sha256": "11dbc6ea9f3b15f94ffffaa792c275cfd7b4a7dcb18e3f04c065afe7f6f8e722"
+        },
+        {
+          "url": "https://datadryad.org/api/v2/versions/226853",
+          "status": 200,
+          "bytes": 5436,
+          "sha256": "48fd1a22fee3111d59b2d33810b25b30aa989eb5dc208199e4c12dc4d4702c31",
+          "checked_UTC": "2026-12-02T16:49:43.739251+00:00"
+        },
+        {
+          "url": "https://datadryad.org/api/v2/versions/226853/files",
+          "checked_UTC": "2026-12-02T16:50:16.679317+00:00",
+          "status": 200,
+          "bytes": 2919,
+          "sha256": "774bff23d8131156ff755b31f001177544a12bf136163da3fcd9fce64daa7c61"
+        },
+        {
+          "url": "https://zenodo.org/api/records/7385322",
+          "final_url": "https://zenodo.org/api/records/7385322",
+          "checked_UTC": "2026-12-02T16:48:59.751284+00:00",
+          "status": 200,
+          "bytes": 6948,
+          "sha256": "e2e016c56977f29bce2e2c2f4acda7d644f011403da6345ba062c0eb32d2d497"
+        }
+      ],
+      "dryad_files": [
+        {
+          "name": "README.md",
+          "bytes": 7896,
+          "digest_type": "sha-256",
+          "digest": "ef55fa5882d5adaa2235c833a17891dbd76d289a2de3da5a417f291a7182e21a",
+          "download_url": "https://datadryad.org/api/v2/files/2189596/download"
+        },
+        {
+          "name": "SleepStagingArterialFeatures.xlsx",
+          "bytes": 3200761,
+          "digest_type": "sha-256",
+          "digest": "b6e21c8c3440ecb7dcf5b0b3d5c56c1c067521c53275b64cfc9e4b20e15bfc7c",
+          "download_url": "https://datadryad.org/api/v2/files/2189590/download"
+        },
+        {
+          "name": "SleepStagingCardioRespiratoryFeatures.xlsx",
+          "bytes": 4090199,
+          "digest_type": "sha-256",
+          "digest": "ab54d064800fdbeb9fd625bfd19259fe8d3f5cd7c82724999653c9a7396fb991",
+          "download_url": "https://datadryad.org/api/v2/files/2189591/download"
+        },
+        {
+          "name": "SleepStagingStatisticalFeatures.xlsx",
+          "bytes": 4090302,
+          "digest_type": "sha-256",
+          "digest": "08b331707472457ea3d4bda37a7f10f94d8b7e30954cb23950a80d100f6a02a6",
+          "download_url": "https://datadryad.org/api/v2/files/2189592/download"
+        }
+      ],
+      "zenodo_software_files": [
+        {
+          "name": "anovaBasedAllFeaAnalysisCv10FoldWakeLsDsRem_1.m",
+          "bytes": 7075,
+          "checksum": "md5:823d2e85deb6c51d7b9693c7a22f5745"
+        },
+        {
+          "name": "featuresExtraction_TimeDomainMorphological.m",
+          "bytes": 2093,
+          "checksum": "md5:31312f54f7a6a61cb4b701d57d91d36d"
+        },
+        {
+          "name": "featuresExtraction_Statistical.m",
+          "bytes": 2256,
+          "checksum": "md5:e78b99df4b54bf39cef17b21269db39c"
+        },
+        {
+          "name": "anovaBasedAllFeaAnalysisCv10FoldWakeNremRem.m",
+          "bytes": 8917,
+          "checksum": "md5:2c6bc176c661b3d4993ce820d0721a34"
+        },
+        {
+          "name": "featuresExtraction_Nonlinear.m",
+          "bytes": 733,
+          "checksum": "md5:eea0069e0dcc096137b29b81694d7162"
+        },
+        {
+          "name": "featuresExtraction_HRV.m",
+          "bytes": 5279,
+          "checksum": "md5:7e9862f0a16d99d0e928782185761dbc"
+        },
+        {
+          "name": "anovaBasedAllFeaAnalysisCv10FoldWakeSleep.m",
+          "bytes": 7007,
+          "checksum": "md5:f60d4e9de87b3fbbaa60afefde2deffc"
+        }
+      ],
+      "new_source_entry": false,
+      "new_admitted_records": 0,
+      "next_step": "Keep feature/code release excluded. Revisit only on official release of missing native quartet and manual respiratory intervals; do not repeatedly fetch feature tables."
+    },
+    {
+      "work_id": "LOFTHF",
+      "dataset_id": "LOFTHF",
+      "title": "LOFT-HF: updated primary publication data-availability policy",
+      "source_url": "https://academic.oup.com/sleep/advance-article/doi/10.1093/sleep/zsag202/8740642",
+      "status": "EXCLUDED_PRIMARY_PUBLICATION_REQUIRES_APPROVED_NSrr_DUA",
+      "finding": "The primary SLEEP article10.1093/sleep/zsag202 Data availability section says deidentified LOFT-HF data/documentation will be available via NSRR after an approved online Data Use Agreement; source-available MATLAB analysis tools are separate. This resolves the earlier unavailable access-page check toward an explicit approval requirement. No originals downloaded or counted. Local article GET403 was retained; primary text read through the web tool, not via a proxy or repeated download.",
+      "evidence_type": "publisher_fulltext_Data_availability_section",
+      "local_request": {
+        "url": "https://academic.oup.com/sleep/advance-article/doi/10.1093/sleep/zsag202/8740642",
+        "checked_UTC": "2026-12-02T16:49:00.094106+00:00",
+        "status": 403,
+        "error": "<HTTPError 403: 'Forbidden'>"
+      },
+      "new_source_entry": false,
+      "new_admitted_records": 0,
+      "next_step": "Exclude from application-free target unless provider publishes an explicitly unrestricted original release; no author contact or access application."
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Four additional complete native HDF files independently rehashed/CRC/schema-checked; new full channel-metadata search; explicit source policy/feature manifest and source-family bindings.",
+  "not_a_global_exhaustion_claim": true
+}
