@@ -1,0 +1,140 @@
+{
+  "round": 176,
+  "checked_UTC": "2026-12-02T14:52:30.035290+00:00",
+  "new_primary_source_entries": 4,
+  "new_hf_source_entries": 12,
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "progress_basis": "New primary-source/access distinctions;12HF sources individually inspected with16complete smallfiles plus one completeWAV, twoZIP indexes, authoritative994annotation/3087mirrorhash comparisons;5newDCSM full native annotation receipts.",
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-TIDIS_AIRFLOW_200804473",
+      "dataset_id": "TIDIS_AIRFLOW_200804473",
+      "title": "TIDIS/MMH and UPenn airflow recovery study",
+      "source_url": "https://arxiv.org/html/2008.04473",
+      "status": "HOLD_ORIGINAL_RELEASE_UNLOCATED_PROJECT_DOMAIN_PARKED",
+      "finding": "Entire author-deposited preprint read and hashed. It describes5 overnight MMH PSGs with nasal pressure and separate thoracic/abdominal bands, plus one829.3-second anesthetized UPenn recording. It establishes no public native quartet/manual-event download; absence of SpO2 from the described model inputs does not prove absence in original PSG. Current linked TIDIS domain returns a domain-auction landing page, despite older indexed project text. No subject count or normal-AHI criterion used as event truth.",
+      "next_step": "Seek a current authoritative original release/project host; do not count5study subjects or the short anesthesia signal as admitted records.",
+      "receipts": [
+        {
+          "name": "airflow_author_preprint",
+          "source_url": "https://arxiv.org/html/2008.04473",
+          "checked_UTC": "2026-12-02T14:34:39.658700+00:00",
+          "status": 200,
+          "final_url": "https://arxiv.org/html/2008.04473",
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 330180,
+          "sha256": "8ce2fe55003c902c56983446deaf1e7f7a4954055eb083d0ae847ce262afc5bd",
+          "complete_under_limit": true
+        },
+        {
+          "name": "tidis_author",
+          "source_url": "https://tidis.org/",
+          "checked_UTC": "2026-12-02T14:36:44.887664+00:00",
+          "status": 200,
+          "final_url": "https://tidis.org/",
+          "content_type": "text/html",
+          "bytes": 4730,
+          "sha256": "2a3a28951d5ad48ee8c6bf8ae5bf9667f11e452837ed6c6de3c9d889d05622d7",
+          "complete_under_limit": true
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-STARLIT_RISK_753269",
+      "dataset_id": "STARLIT_RISK_753269",
+      "title": "STARLIT foundation model for sleep-based risk stratification",
+      "source_url": "https://www.nature.com/articles/s41467-026-75326-9",
+      "status": "EXCLUDED_INSTITUTIONAL_IRB_AND_DATA_USE_APPLICATION",
+      "finding": "Primary publisher-indexed Data availability explicitly states Cleveland Clinic originals are not public, require a new IRB application and data-use agreement; SHHS is the existing controlled baseline. Direct current publisher GET returned a3038-byte JavaScript challenge, not article text. Decision scope is the indexed primary availability statement, not downloaded article/supplement contents. No application, external message or restricted data request made.",
+      "next_step": "Excluded from application-free target; reopen only an authoritative application-free original release.",
+      "receipt": {
+        "name": "sleep_risk_foundation",
+        "source_url": "https://www.nature.com/articles/s41467-026-75326-9",
+        "checked_UTC": "2026-12-02T14:33:34.485656+00:00",
+        "status": 200,
+        "final_url": "https://www.nature.com/articles/s41467-026-75326-9",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 3038,
+        "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+        "complete_under_limit": true
+      },
+      "indexed_primary_source": "https://doi.org/10.1038/s41467-026-75326-9"
+    },
+    {
+      "work_id": "PRIMARY-EVOAPNEA_1755071",
+      "dataset_id": "EVOAPNEA_1755071",
+      "title": "EvoApneaFormer / ApneaSense wearable study",
+      "source_url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1755071/full",
+      "status": "HOLD_NO_PUBLIC_ORIGINAL_ROUTE_OR_SEPARATE_BELTS_ESTABLISHED",
+      "finding": "Complete publisher article and embedded source read and hashed. It claims61new wearable participants plus25existingUCDDB subjects. Described sensors are ECG,SpO2,airflow andIMU, without established separate native thoracic/abdominal channels. Generic Data availability mentions online repositories but no original-dataset download/DOI was found in inspected links or supplementary references. Annotation passages describe differing manual/model-assisted review scopes; no native paired events were obtained. Counts and performance are paper claims, not verified originals.",
+      "next_step": "Require actual author-released files, separate thorax/abdomen channels and manually anchored event reference before native QC; do not recount UCDDB.",
+      "receipt": {
+        "name": "evoapnea_paper",
+        "source_url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1755071/full",
+        "checked_UTC": "2026-12-02T14:34:39.659490+00:00",
+        "status": 200,
+        "final_url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1755071/full",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 1435543,
+        "sha256": "93b5376f8546238762626b16e1796fb84e0c9f294e45bac9f5f278257ff11528",
+        "complete_under_limit": true
+      }
+    },
+    {
+      "work_id": "DISCOVERY-SWISS_APNEASENSE_486",
+      "dataset_id": "SWISS_APNEASENSE_486",
+      "title": "Swiss ApneaSense wearable/PSG study,486participants",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jsr.70459",
+      "status": "PENDING_PRIMARY_RELEASE_ROUTE_NO_ORIGINALS_VERIFIED",
+      "finding": "Primary conference abstract indexed under Detecting Sleep Apnea using Deep Learning and Wearables names CSEM/HOCH St.Gallen authors and486PSG participants with upper-arm/wrist PPG/ACC/SpO2. This is a separate source identity from the Mexican61participant wearable paper and the SomniSense40participant audio project. A public raw PSG/manual-event route and individual records are not yet verified.",
+      "next_step": "Prioritize official CSEM/HOCH study documentation and public data-release evidence;486is an abstract claim, not acquired records.",
+      "evidence_scope": "Primary indexed conference abstract only; no waveform or attachment acquired."
+    }
+  ],
+  "existing_checks": [
+    {
+      "work_id": "GITHUB-somnisense/audio-sleep-cnn-baselines",
+      "receipt": {
+        "name": "somnisense_author",
+        "source_url": "https://apneasense.com/research/",
+        "checked_UTC": "2026-12-02T14:34:39.659856+00:00",
+        "status": 200,
+        "final_url": "https://apneasense.com/research/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 20324,
+        "sha256": "60b5e19f31a09c8f9c8e556c39102f4b7fbac99048acb67ae7032d451f0ef073",
+        "complete_under_limit": true
+      },
+      "finding": "Current author research page identifies its40participant/80person-night audio project and says participant audio, labels and features are not distributed. It is distinct from the two other ApneaSense-named studies; prior exclusion remains."
+    },
+    {
+      "work_id": "PRIMARY-CPAP_CIRCUMFERENCE30",
+      "finding": "New paper title resolves to the previously worklisted30person controlled-breathing protocol; no new independent cohort or changed native quartet/event evidence.",
+      "current_page_receipt": {
+        "name": "cpap_breath_protocol",
+        "source_url": "https://www.nature.com/articles/s41597-023-02326-5",
+        "checked_UTC": "2026-12-02T14:33:34.486224+00:00",
+        "status": 200,
+        "final_url": "https://www.nature.com/articles/s41597-023-02326-5",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 3038,
+        "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+        "complete_under_limit": true
+      }
+    }
+  ],
+  "access_observations": {
+    "sciencedirect": {
+      "name": "airflow_recovery",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0167947321002188",
+      "checked_UTC": "2026-12-02T14:33:34.486570+00:00",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "nature": "Both HTTP200 bodies were identical JavaScript challenges, not articles. No challenge solved or alternate origin used. Author arXiv deposit is an independently public source, not a publisher-content fetch."
+  },
+  "not_a_global_exhaustion_claim": true
+}
