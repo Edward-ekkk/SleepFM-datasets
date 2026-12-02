@@ -1,0 +1,79 @@
+{
+  "round": 190,
+  "checked_UTC": "2026-12-02T19:05:50.562622+00:00",
+  "status": "COMPLETE_METADATA_FAMILY_ROUTING_NOT_RECORD_DEDUP",
+  "metadata_dois": 755,
+  "families": 442,
+  "known_families": 134,
+  "unresolved_families": 308,
+  "route_counts": {
+    "UNRESOLVED_METADATA_FAMILY_PRIMARY_FILES_REQUIRED": 308,
+    "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY": 134
+  },
+  "input_receipts": [
+    {
+      "path": "round182\\datacite_primary_discovery.json",
+      "sha256": "919a725e4dc4f5fb927efcef5109c9f286c088341d0e2bab09cc313ea774bc65"
+    },
+    {
+      "path": "round183\\channel_metadata_discovery.json",
+      "sha256": "8f9769a8d7367539a18a8ee567b95fcef75e399e594d0d309e6e4605220c2ab2"
+    }
+  ],
+  "scope": "Exact source DOI/URL keys and explicit DataCite version/identity relations only. No title-based cohort merging, waveform dedup or sample admission. Known family does not mean all versions/files checked; new versions still require manifest-delta review. Priority is only a search ordering aid, never an exclusion gate. Metadata titles and private candidate queue are not republished.",
+  "new_admitted_records": 0,
+  "checks": {
+    "status": "PASS_NINE_SOURCE_HINT_ROUTES_TO_THREE_WORKLIST_ENTRIES",
+    "checked_UTC": "2026-12-02T19:05:50.582105+00:00",
+    "metadata_dois": 755,
+    "families": 442,
+    "known_families": 134,
+    "unresolved_families": 308,
+    "checks": [
+      {
+        "hint": "figshare:12719981",
+        "canonical": "PRIMARY-FIGSHARE_OSA_EHR_GENETICS_2020"
+      },
+      {
+        "hint": "figshare:12719984",
+        "canonical": "PRIMARY-FIGSHARE_OSA_EHR_GENETICS_2020"
+      },
+      {
+        "hint": "figshare:12719987",
+        "canonical": "PRIMARY-FIGSHARE_OSA_EHR_GENETICS_2020"
+      },
+      {
+        "hint": "figshare:12719990",
+        "canonical": "PRIMARY-FIGSHARE_OSA_EHR_GENETICS_2020"
+      },
+      {
+        "hint": "figshare:12719993",
+        "canonical": "PRIMARY-FIGSHARE_OSA_EHR_GENETICS_2020"
+      },
+      {
+        "hint": "figshare:12719996",
+        "canonical": "PRIMARY-FIGSHARE_OSA_EHR_GENETICS_2020"
+      },
+      {
+        "hint": "figshare:12719999",
+        "canonical": "PRIMARY-FIGSHARE_OSA_EHR_GENETICS_2020"
+      },
+      {
+        "hint": "10.25384/sage.13194290.v2",
+        "canonical": "PRIMARY-SAGE_CPAP_MAD13194290"
+      },
+      {
+        "hint": "10.21227/0wc8-4r42",
+        "canonical": "PRIMARY-IEEE_CORTICAL_APNEA_0WC84R42"
+      }
+    ],
+    "script_unchanged_from189": true,
+    "script_sha256": "807aa7c502201fb35409c71fa1c6fab76d9601e4e9cf7a8a6341f6f7fdd3514a",
+    "queue_sha256": "fc4971e7e262637ef9945921117d070d63baf6ef62b4d179a16327d702a58edc",
+    "scope": "Seven paper supplement entries route to one worklist source; two previously unresolved source families are now held, not eligible. No individual-record identity or admission implied."
+  },
+  "private_candidate_queue_not_republished": true,
+  "known_families_do_not_mean_all_versions_checked": true,
+  "unresolved_families_are_not_verified_datasets": true,
+  "scope_details": "Same identity-routing implementation as189. Nine existing metadata hints now route to three source worklist entries: seven paper supplements plus two held source families.134 known/308 unresolved metadata families are search-routing counts, never original sample counts. No new record/person/waveform dedup inferred."
+}

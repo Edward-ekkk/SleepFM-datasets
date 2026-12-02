@@ -1,0 +1,42 @@
+{
+  "round": 190,
+  "status": "PASS_CURRENT259_HOLDS_RECONCILED_TO_PRIOR_HASH_BOUND_FEASIBILITY",
+  "checked_UTC": "2026-12-02T18:59:46.327660+00:00",
+  "current_PSG_AUDIO_admitted": 19,
+  "held": 259,
+  "no_alternate_Flow_can_clear_existing_other_channel_label_bounds": 233,
+  "thermal_device_failure_optimistic_bounds_still_fail": 26,
+  "all15_prior_viable_thermal_candidates_already_admitted": true,
+  "geometric_supervision_capacity_below4h_subset": 138,
+  "all_held_original_plan_hashes_match_prior_audit": true,
+  "input_artifacts": [
+    {
+      "file": "SleepFM-datasets\\dataset\\experiment_ready\\training_ready_v2\\held_records.jsonl",
+      "sha256": "7f150ba4cdc1f120c3280d55dee1c70fef8af14ba5381582364fd20210141061"
+    },
+    {
+      "file": "SleepFM-datasets\\dataset\\experiment_ready\\training_ready_v2\\registry.jsonl",
+      "sha256": "190d41860106edb3d3a08a2908b60add218d5b148664810a6ca296280f49e476"
+    },
+    {
+      "file": "event2000\\training_readiness_v2_20261202\\round158\\psgaudio_feasibility_review.json",
+      "sha256": "5da005dc6557ad649cf2a91c4278d39bb667d3af4d35ffe73b336df2d0d2ff3f"
+    },
+    {
+      "file": "event2000\\training_readiness_v2_20261202\\round159\\thermal_failure_bounds.json",
+      "sha256": "feeedec8bdbf04aaf2da17116e976012f14eeea5c8519afab894b1b92ef8d4f8"
+    },
+    {
+      "file": "SleepFM-datasets\\dataset\\experiment_ready\\training_ready_v2\\ADAPTATION_REVISIONS.json",
+      "sha256": "2cfef40da946b67441e40a0bc1197627785f26c9ee9289e67ff73343511d2306"
+    }
+  ],
+  "scope": "Read-only reconciliation of already completed hash-bound native-cache feasibility and thermal device-failure upper-bound audits, not a fresh raw waveform reread.233 records fail even with perfect replacement Flow while retaining actual other channels/manual labels;26 more fail optimistic native thermal failure bounds. No evidence of an unprocessed viable thermal candidate remains under these measured channels and frozen policy. This does not rule out a genuinely new source recording or other documented sensor release. No repair, missing-label inference, relaxed quality threshold or admission.",
+  "new_admitted_records": 0,
+  "prior_public_evidence": [
+    "round158_psgaudio_channel_feasibility.json",
+    "round159_thermal_failure_bounds.json"
+  ],
+  "active_revision_manifest": "experiment_ready/training_ready_v2/ADAPTATION_REVISIONS.json",
+  "historical_round159_pending_status_superseded_by_active_revision": true
+}
