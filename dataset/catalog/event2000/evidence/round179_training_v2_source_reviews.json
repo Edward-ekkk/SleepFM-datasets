@@ -1,0 +1,61 @@
+{
+  "round": 179,
+  "checked_UTC": "2026-12-02T15:42:02.710169+00:00",
+  "new_primary_source_entries": 2,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-DAZHOU_SLEEP83_1929036",
+      "dataset_id": "DAZHOU_SLEEP83_1929036",
+      "title": "Dazhou83 clinical cohort in multimodal sleep respiratory-event learning study",
+      "source_url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1929036/full",
+      "status": "HOLD_PUBLIC_ORIGINAL_RELEASE_AND_EVENT_INTERVALS_UNESTABLISHED",
+      "finding": "Complete publisher article1310882bytes read. It separates existing PSG-Audio212participants from a retrospective83patient Dazhou hospital cohort with54,370 nonoverlapping30s segments and two-expert consensus segment labels. Original physiological quartet, native respiratory onset/duration files and application-free clinical raw downloads are not established. The generic availability sentence refers to article/supplementary materials; no original-data artifact URL found in inspected HTML links/embedded text. Public Figshare collection search for the exact DOI, via the page-advertised endpoint, returned0entries. This bounded lookup does not prove no release anywhere. Do not count published patient/segment numbers as downloaded records.",
+      "next_step": "Seek an actual authoritative application-free original quartet and manual interval release for Dazhou83; retain existing PSG-Audio lineage and avoid recounting its212participants.",
+      "receipt": {
+        "name": "clinical_multimodal_psgaudio",
+        "source_url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1929036/full",
+        "checked_UTC": "2026-12-02T15:36:18.581913+00:00",
+        "status": 200,
+        "final_url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1929036/full",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 1310882,
+        "sha256": "dbdf6e3174df9df7870122bd93f68e19f5b20432e1c835b5a774d57d2cd21282",
+        "complete_under_limit": true
+      },
+      "attachment_search": {
+        "checked_UTC": "2026-12-02T15:37:55.826478+00:00",
+        "url": "https://api.figshare.com/v2/collections/search",
+        "method": "POST_READ_ONLY_COLLECTION_SEARCH",
+        "query": "10.3389/fneur.2026.1929036",
+        "response_bytes": 2,
+        "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "collections": 0,
+        "metadata": []
+      }
+    },
+    {
+      "work_id": "PRIMARY-REFINED_SDB_LABELS_70264",
+      "dataset_id": "REFINED_SDB_LABELS_70264",
+      "title": "Refining Sleep-Disordered Breathing Annotations Across Multiple Public Sleep Study Datasets",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jsr.70264",
+      "status": "EXCLUDED_BASELINE_RELABELS_AND_KISS_APPLICATION_REQUIRED",
+      "finding": "Primary publisher-indexed Data Availability identifies existing SHHS/MrOS/MESA and states the complete KISS dataset requires a permit from the Korean National Information Society Agency under legal data restrictions. Refined annotations do not create new original acquisitions. The direct publisher request returned403; no fullarticle or attachment-body validation claimed, no access workaround or application made.",
+      "next_step": "Exclude controlled KISS and existing baseline relabels from the application-free target; reopen only authoritative public new-original evidence.",
+      "receipt": {
+        "name": "refining_respiratory_annotations",
+        "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jsr.70264",
+        "checked_UTC": "2026-12-02T15:36:18.582535+00:00",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "evidence_scope": "Primary publisher-indexed availability statement plus direct403 transport receipt; no complete publisher body."
+    }
+  ],
+  "existing_DHC_scope": "All827large signalMAT variable headers plus1complete1215byte DAT; one32768byte BIN prefix unresolved.83documented EEG/EOG/EMG/ECG folders, not827originalrecords.",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "progress_basis": "New827nativeMAT variable-header checks with independent cached-byte/metadata/source-document matching, fullDAT event emptiness verified,5newDCSM complete annotation receipts, and two new primary-source/access checks.",
+  "not_a_global_exhaustion_claim": true
+}
