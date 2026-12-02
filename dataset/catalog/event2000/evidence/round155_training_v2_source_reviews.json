@@ -1,0 +1,443 @@
+{
+  "round": 155,
+  "checked_UTC": "2026-12-02T07:09:42.823302+00:00",
+  "policy_id": "training_ready_v2_4h_80_80",
+  "new_source_entries": 17,
+  "updated_existing_primary_entries": 1,
+  "checks": [
+    {
+      "work_id": "GITHUB-CHETAN-KAURAV/CHETAN-KAURAV",
+      "dataset_id": "SOURCE_CHETAN-KAURAV_CHETAN-KAURAV",
+      "title": "CHETAN-KAURAV/CHETAN-KAURAV",
+      "source_url": "https://github.com/CHETAN-KAURAV/CHETAN-KAURAV",
+      "status": "EXCLUDED_PROFILE_DOCUMENTATION_NO_RECORDING_RELEASE",
+      "finding": "The sole released file is a profile README describing projects, including a sleep-apnea application. No signal, event or original acquisition file is released.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "58bba393bc226fcacc751e4e1786d205c1de7316",
+      "git_tree_sha": "39d5fe92da9d3528b0ca3a8586b305565ac42764",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 1,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 7902,
+          "git_blob_sha": "3d2727e1c9f6e322210d5702566d97d83ee62b77",
+          "sha256": "0c76f861fd5b14451821954c8e453a01a820b3cd61781eddd1801aadad2586ad"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-Kush5699/sleep-apnea-detection",
+      "dataset_id": "SOURCE_Kush5699_sleep-apnea-detection",
+      "title": "Kush5699/sleep-apnea-detection",
+      "source_url": "https://github.com/Kush5699/sleep-apnea-detection",
+      "status": "HOLD_AP_FIVE_THREE_CHANNEL_WINDOW_DERIVATIVES",
+      "finding": "README describes five AP participants, Flow/Thor/SpO2 and8800 derived windows. The complete16-file tree contains a processed dataset, model/code and reports; no raw Data directory or abdominal channel release is established.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "6d29f9bd4cd63160ca72eb8203c3a61c358d5441",
+      "git_tree_sha": "24e1c975f9f7f956417765d38c3cfe062afadd9c",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 16,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 9122,
+          "git_blob_sha": "cb0f1af209310c74dfedfee9c2e2e308f1f5acce",
+          "sha256": "3ae5667a595a5fce9f7c2fda64235702950bc02279248f8fb572fba6d8ced512"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-Kittipong-Dev/time-series-tutorial",
+      "dataset_id": "SOURCE_Kittipong-Dev_time-series-tutorial",
+      "title": "Kittipong-Dev/time-series-tutorial",
+      "source_url": "https://github.com/Kittipong-Dev/time-series-tutorial",
+      "status": "EXCLUDED_ALL15_NATIVE_EDF_HEADERS_MISSING_ABDO",
+      "finding": "All15 pinned EDF headers were read. They contain Resp nasal, Resp thorax, SaO2, Pulse, Battery, Position and three acceleration axes;13files additionally contain EDF Annotations. None has a separate abdominal signal. These files and accompanying MMRX/event JSON objects recur in all four tutorial repositories. No waveform QC or event-clock validation performed after the channel gate failed.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "b8e20a5babcaa654092f70d15d89687a4edb87c2",
+      "git_tree_sha": "51b93206cb678a67bd5afd29c766590f51be3202",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 108,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 13599,
+          "git_blob_sha": "09ffc76364720aff3d0585e847df374d99068f4c",
+          "sha256": "5df33417255572b6af135982f41457772b456226a812c9e79d5000015ce66e79"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-CidChoknakawaro/time-series-tutorial",
+      "dataset_id": "SOURCE_CidChoknakawaro_time-series-tutorial",
+      "title": "CidChoknakawaro/time-series-tutorial",
+      "source_url": "https://github.com/CidChoknakawaro/time-series-tutorial",
+      "status": "ALIAS_IDENTICAL_HST_TUTORIAL_TREE_MISSING_ABDO",
+      "finding": "All108 Git blob paths/hashes/sizes match Kittipong-Dev/time-series-tutorial, including the same15 EDF files whose native headers lack Abdo. A repository copy, event JSON or original-container counterpart does not add acquisitions.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "b8e20a5babcaa654092f70d15d89687a4edb87c2",
+      "git_tree_sha": "51b93206cb678a67bd5afd29c766590f51be3202",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 108,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 13599,
+          "git_blob_sha": "09ffc76364720aff3d0585e847df374d99068f4c",
+          "sha256": "5df33417255572b6af135982f41457772b456226a812c9e79d5000015ce66e79"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-pojii/time-series-tutorial",
+      "dataset_id": "SOURCE_pojii_time-series-tutorial",
+      "title": "pojii/time-series-tutorial",
+      "source_url": "https://github.com/pojii/time-series-tutorial",
+      "status": "ALIAS_IDENTICAL_HST_TUTORIAL_TREE_MISSING_ABDO",
+      "finding": "All108 Git blob paths/hashes/sizes match the other three tutorial trees, including the same15 EDF files. All15 native headers were checked once against the shared pinned objects and lack Abdo. No additional original records are supplied.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "b8e20a5babcaa654092f70d15d89687a4edb87c2",
+      "git_tree_sha": "51b93206cb678a67bd5afd29c766590f51be3202",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 108,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 13599,
+          "git_blob_sha": "09ffc76364720aff3d0585e847df374d99068f4c",
+          "sha256": "5df33417255572b6af135982f41457772b456226a812c9e79d5000015ce66e79"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-ryusr/time-series-tutorial",
+      "dataset_id": "SOURCE_ryusr_time-series-tutorial",
+      "title": "ryusr/time-series-tutorial",
+      "source_url": "https://github.com/ryusr/time-series-tutorial",
+      "status": "ALIAS_IDENTICAL_HST_TUTORIAL_TREE_MISSING_ABDO",
+      "finding": "The full108-object manifest is identical to the other three tutorial copies. Shared native EDF headers lack Abdo. No additional acquisitions or independent-person claim follows from the fork.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "b8e20a5babcaa654092f70d15d89687a4edb87c2",
+      "git_tree_sha": "51b93206cb678a67bd5afd29c766590f51be3202",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 108,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 13599,
+          "git_blob_sha": "09ffc76364720aff3d0585e847df374d99068f4c",
+          "sha256": "5df33417255572b6af135982f41457772b456226a812c9e79d5000015ce66e79"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-Ye-Hong-Mary/real-time-sleep-stage-estimation",
+      "dataset_id": "SOURCE_Ye-Hong-Mary_real-time-sleep-stage-estimation",
+      "title": "Ye-Hong-Mary/real-time-sleep-stage-estimation",
+      "source_url": "https://github.com/Ye-Hong-Mary/real-time-sleep-stage-estimation",
+      "status": "ALIAS_RESTRICTED_DREAMT_MODEL_CODE_NO_ORIGINALS",
+      "finding": "README explicitly identifies DREAMT2.1.0. Complete34-file tree supplies notebooks, models and helper code, with no original PSG files. The linked official2.1.0 page was checked and requires registration and a signed restricted data-use agreement. Earlier/newer versions of the same cohort are not additional public originals.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "e87275792a60eb9ee2ba739b47ea5c13f9310cef",
+      "git_tree_sha": "e3371c45d232a64c16beff247aa9dcd693cc076a",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 34,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 10310,
+          "git_blob_sha": "6c372ab29bf8dbc1e2237f0bbd67a3be01a41808",
+          "sha256": "b08b8e9c84b466d634a5e0af1f381b0c829726a0356928151fff421686d18620"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-zwl1671/RF-Vital-Sensing",
+      "dataset_id": "SOURCE_zwl1671_RF-Vital-Sensing",
+      "title": "zwl1671/RF-Vital-Sensing",
+      "source_url": "https://github.com/zwl1671/RF-Vital-Sensing",
+      "status": "ALIAS_RF_METHOD_CODE_NO_PUBLIC_SLEEP_QUARTET",
+      "finding": "Complete235-file tree and both READMEs describe NCS/RF analysis with BIOPAC/Hexoskin reference devices, respiratory belts, pneumotach and PPG. PPG is not calibrated SpO2. All234 non-README blobs match the other two RF forks. No public native full-night quartet/manual-event cohort is established; binary ECG examples were not decoded.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "55367344fe6234f1ef9714b296cfdd726970bb29",
+      "git_tree_sha": "eb43461145179f6e6399e3213ea6131bc490c80e",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 235,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 12865,
+          "git_blob_sha": "e0d32e572d96a0ce2fd4481a31b4c78eb88b152c",
+          "sha256": "39087d08a3a5f8358054b0dec124ec839a7b9799b99d14572cce3216033279b4"
+        },
+        {
+          "path": "MassStudy2019/MassStudyReadme.md",
+          "bytes": 6805,
+          "git_blob_sha": "bb72dd787873334be7e97ba3f52fe45c829ee278",
+          "sha256": "7da9128d40b92e6b871ac49b2e8edc201846255ebb6f9ba344ecc60c42663ce7"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-JackZhouSz/RF-Vital-Sensing",
+      "dataset_id": "SOURCE_JackZhouSz_RF-Vital-Sensing",
+      "title": "JackZhouSz/RF-Vital-Sensing",
+      "source_url": "https://github.com/JackZhouSz/RF-Vital-Sensing",
+      "status": "ALIAS_IDENTICAL_RF_METHOD_REPOSITORY",
+      "finding": "Complete235-blob tree is identical to PeterZs/RF-Vital-Sensing and differs from zwl1671 only in README. Both READMEs concern RF/BIOPAC/Hexoskin research code and protocols, without an established native sleep quartet/manual-event release. Existing psharma15/schgirl sources are related prior entries, not new cohorts.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "d7bdfb425682de3ae56e389dfe4fddb0d24cfaa3",
+      "git_tree_sha": "b204b662c95cd58f6cd1316541d739a27e5e54e2",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 235,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 13210,
+          "git_blob_sha": "e43f09625d44ca7c4e419c409b7596c42282afaa",
+          "sha256": "ec0c68ace6b1b2e873b0d4617381ec4f08b93a80f87fc44d221eb251073ec322"
+        },
+        {
+          "path": "MassStudy2019/MassStudyReadme.md",
+          "bytes": 6805,
+          "git_blob_sha": "bb72dd787873334be7e97ba3f52fe45c829ee278",
+          "sha256": "7da9128d40b92e6b871ac49b2e8edc201846255ebb6f9ba344ecc60c42663ce7"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-PeterZs/RF-Vital-Sensing",
+      "dataset_id": "SOURCE_PeterZs_RF-Vital-Sensing",
+      "title": "PeterZs/RF-Vital-Sensing",
+      "source_url": "https://github.com/PeterZs/RF-Vital-Sensing",
+      "status": "ALIAS_IDENTICAL_RF_METHOD_REPOSITORY",
+      "finding": "Complete235-blob tree is identical to JackZhouSz/RF-Vital-Sensing;234 non-README blobs also match zwl1671. Study documentation does not establish application-free original sleep quartet/manual-event files. Binary examples were not treated as new sleep nights.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "d7bdfb425682de3ae56e389dfe4fddb0d24cfaa3",
+      "git_tree_sha": "b204b662c95cd58f6cd1316541d739a27e5e54e2",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 235,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 13210,
+          "git_blob_sha": "e43f09625d44ca7c4e419c409b7596c42282afaa",
+          "sha256": "ec0c68ace6b1b2e873b0d4617381ec4f08b93a80f87fc44d221eb251073ec322"
+        },
+        {
+          "path": "MassStudy2019/MassStudyReadme.md",
+          "bytes": 6805,
+          "git_blob_sha": "bb72dd787873334be7e97ba3f52fe45c829ee278",
+          "sha256": "7da9128d40b92e6b871ac49b2e8edc201846255ebb6f9ba344ecc60c42663ce7"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-devyanshagrawal/Sleep-Apnea-Detection",
+      "dataset_id": "SOURCE_devyanshagrawal_Sleep-Apnea-Detection",
+      "title": "devyanshagrawal/Sleep-Apnea-Detection",
+      "source_url": "https://github.com/devyanshagrawal/Sleep-Apnea-Detection",
+      "status": "EXCLUDED_TRUNCATED_HDF5_AND_EXISTING_COHORT_ANALYSIS",
+      "finding": "All three named HDF5 paths have the same96-byte Git object. One complete object was downloaded and hash verified; h5py rejects it as truncated because its stored EOF is2048bytes. The inspected notebook loads external ucddb002 MAT/annotation files and the metric code is a Dreem-named event scorer. No usable original quartet is released in this13-file tree; CSVs were not decoded.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "cb80ca8b1eecd3825f5b4903224b5cc59d1fc197",
+      "git_tree_sha": "feafe712f2fecc6a4a86b87b25ff57ad7df1ebfb",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 13,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 1524,
+          "git_blob_sha": "7c8f99b6192d7a3c301dd2aef9a67a47ec010531",
+          "sha256": "a6f09d16b434c9376206945ed583d21f8cf9376b3c135dc5b1bf4e6d8631bce4"
+        },
+        {
+          "path": "metric_dreem.py",
+          "bytes": 4693,
+          "git_blob_sha": "2b0b1ea0f09d0d95607abf3dc37f4aab4665d2b7",
+          "sha256": "da806deddb15220f574abe43da6b496679c3f23066d428d9a72d7c7b2071a9a4"
+        },
+        {
+          "path": "Untitled1.ipynb",
+          "bytes": 590434,
+          "git_blob_sha": "d0b9ac8002f29df34ecff9c7234fb96d94b188e4",
+          "sha256": "394b994a99fb1a83a0804ff57283d2f903acce4050d7d5c1b28a4221c6373927"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-arunim123/sleep_apnea",
+      "dataset_id": "SOURCE_arunim123_sleep_apnea",
+      "title": "arunim123/sleep_apnea",
+      "source_url": "https://github.com/arunim123/sleep_apnea",
+      "status": "EXCLUDED_HARDWARE_DASHBOARD_SYNTHETIC_FALLBACK",
+      "finding": "Complete four-file repository is a browser dashboard for a local Raspberry Pi sensor. README explicitly describes simulated waveform/apnea fallback. It contains no acquired quartet or manually scored original cohort.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "a2501e8fd3b94b79a193ca46c1e922a569784721",
+      "git_tree_sha": "7c2d092961ca89fda1259d1df3da4964d1403e63",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 4,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 3124,
+          "git_blob_sha": "d8dbe84a0e9600e41613eeb0b84c780434e9cece",
+          "sha256": "1323f220c90c92eef1c470fdcf628c0e292c7a1c953850d4ae73f1f562b86763"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-jawatech/DDx",
+      "dataset_id": "SOURCE_jawatech_DDx",
+      "title": "jawatech/DDx",
+      "source_url": "https://github.com/jawatech/DDx",
+      "status": "EXCLUDED_DIFFERENTIAL_DIAGNOSIS_TEXT_NOT_SIGNALS",
+      "finding": "Complete two-file tree contains a differential-diagnosis text reference and license. A mention of sleep apnea among conditions is not a time-series dataset release.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "99d29f16b8e18cda79cc9ff0795905a26b846376",
+      "git_tree_sha": "8494dec2ebea59c292fe24596d710505b77acb0c",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 2,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 3735,
+          "git_blob_sha": "683ca2a791f4b28b771235831a405762f754778a",
+          "sha256": "6b88935a785cdc4c27da7acac19876b1b48f5b56a9eba74d02822499863260c9"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-pradosh-dash/Ultrasound-Gesture-Recognition",
+      "dataset_id": "SOURCE_pradosh-dash_Ultrasound-Gesture-Recognition",
+      "title": "pradosh-dash/Ultrasound-Gesture-Recognition",
+      "source_url": "https://github.com/pradosh-dash/Ultrasound-Gesture-Recognition",
+      "status": "EXCLUDED_ULTRASOUND_GESTURE_SOFTWARE_NO_PSG_RELEASE",
+      "finding": "Complete four-file tree contains an echomyography implementation, example code, README and license. Sleep apnea is listed as a possible application, not a released original PSG cohort. No code was executed.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "f85b47cb58667c223583f6d3ed7d39a341e7fac7",
+      "git_tree_sha": "680fcdee25e010728cccaf68d7fb34535cbf4f3d",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 4,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 8021,
+          "git_blob_sha": "9afef579ced0ee30d59906cd0f240428c4d26861",
+          "sha256": "fda419eb58ad0ae3c7105a9a4c9e17d30ecd27777ec7e5ee50072482d75540c9"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-gensurgeryunit6-png/surgery",
+      "dataset_id": "SOURCE_gensurgeryunit6-png_surgery",
+      "title": "gensurgeryunit6-png/surgery",
+      "source_url": "https://github.com/gensurgeryunit6-png/surgery",
+      "status": "EXCLUDED_SURGERY_WORKFLOW_APPLICATION_NO_PSG_RELEASE",
+      "finding": "README contains hospital workflow form/application code; complete66-file tree contains app/web assets and documentation. Sleep apnea occurs as a selectable comorbidity. No PSG waveform/manual-event dataset release is established; patient form text is not published in this evidence.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "cc842c90138f0694c41b32b743cb4e4fe49924e0",
+      "git_tree_sha": "beecb9d9c2a8c25ddba00383dbfd9dc72e7bced4",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 66,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 77475,
+          "git_blob_sha": "8da19f21e0d3c4e0a1a5a60471bf9a7371aa6c6b",
+          "sha256": "869fccfdcac73bc7a26d83e8158ce3ae32e83c92ff40bbe3acf8c4b6be70885e"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-708san/DATA_JSON_OUTPUT",
+      "dataset_id": "SOURCE_708san_DATA_JSON_OUTPUT",
+      "title": "708san/DATA_JSON_OUTPUT",
+      "source_url": "https://github.com/708san/DATA_JSON_OUTPUT",
+      "status": "EXCLUDED_DIAGNOSTIC_TEXT_JSON_NOT_RESPIRATORY_RECORDINGS",
+      "finding": "Complete five-file tree and README contain disease/phenotype/differential-diagnosis text and JSON outputs. References to sleep apnea are medical narrative, not recorded respiratory time series or manual event intervals. No clinical narrative or individual details are republished.",
+      "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded.",
+      "source_commit_sha": "f5a32a70757e7da8aa631d805cf2897a21245efc",
+      "git_tree_sha": "fa890879541f7bdcc603b0192d3fdd0bd549ca99",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 5,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 39380,
+          "git_blob_sha": "88eebe60627b517a436417446c20d1d6888f36b2",
+          "sha256": "15932ce881ea43e208b4631c0f5f9d61b81167a263ed73351121cd18a1128a6a"
+        }
+      ],
+      "goal_count": 0
+    }
+  ],
+  "primary_checks": [
+    {
+      "work_id": "PRIMARY-APNEAEYE_2611_39743",
+      "dataset_id": "APNEAEYE_CLINICAL_THERMAL_PSG",
+      "title": "ApneaEye clinical thermal and PSG study",
+      "source_url": "https://arxiv.org/abs/2611.39743",
+      "status": "EXCLUDED_RESEARCH_TEAM_RESTRICTED_ORIGINALS",
+      "finding": "Author manuscript v1 describes261 retained clinical recordings from316 enrolled participants, with nasal thermistor/pressure, separate thoracic/abdominal RIP, SpO2 and physician-reviewed event timing. Section4.1.1 explicitly restricts data access to authorized research-team members. No application-free original download was established. These are the same clinical source behind the previously checked educational thermal demo, not261 downloaded or admitted records.",
+      "scope": "Primary abstract and full HTML methods/ethics/annotation/cohort sections reviewed; no original signals acquired.",
+      "evidence_urls": [
+        "https://arxiv.org/html/2611.39743v1"
+      ],
+      "related_existing_work_id": "GH147-ACM_HEALTH",
+      "goal_count": 0
+    },
+    {
+      "work_id": "DC-7afdc1eb10ce",
+      "dataset_id": "RADAR_PSG60",
+      "title": "Synchronized overnight PSG-radar dataset for60participants",
+      "source_url": "https://www.nature.com/articles/s41597-026-08474-8",
+      "status": "HOLD_PUBLISHED_REFERENCE_SCHEMA_MISSING_FLOW_SPO2",
+      "finding": "Current publisher-indexed Data Records and Figure3 list Alice_Array fields ABD, HR, BR, SleepStage, EventsN, Events_name and Time_Compensated, plus radar arrays. The description does not establish release of native Flow or SpO2; no raw MAT files were downloaded this round. This is the existing ScienceDB010gz source. Earlier34 publisher-MD5 matches to Figshare remain prior evidence, not a new dedup calculation.",
+      "scope": "Publisher-indexed paper Data Records, acquisition and synchronization sections reviewed. Direct article open redirected to an inaccessible identity-provider page; indexed publisher text was available. No claimed native parsing of all60records.",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41597-026-08474-8_reference.pdf"
+      ],
+      "goal_count": 0
+    }
+  ],
+  "complete_GitHub_trees": 16,
+  "fulltext_blob_hashes_verified": 21,
+  "native_EDF_headers_inspected": 15,
+  "new_admitted_records": 0,
+  "admitted_total": 1093,
+  "remaining_to_2000": 907,
+  "duplicate_evidence": "round155_repository_duplicate_review.json",
+  "native_header_evidence": "round155_HST_native_header_review.json",
+  "truncated_container_evidence": "round155_truncated_HDF5_review.json",
+  "not_a_global_exhaustion_claim": true,
+  "additional_provider_check": {
+    "source_url": "https://physionet.org/content/dreamt/2.1.0/",
+    "finding": "The exact older version linked by the reviewed repository requires registration and signing the restricted data-use agreement. No credentialed-user requirement is inferred; no authenticated file download or new cohort count performed.",
+    "scope": "Official Access/Files sections reviewed."
+  },
+  "searches": [
+    "public apnea original abdominal data",
+    "respiratory signals Dataverse data availability",
+    "2026airflow/abdominal datasets",
+    "public PSG respiratory-event releases excluding known baselines",
+    "specific radar paper release and ApneaEye source"
+  ],
+  "primary_search_outcome": "Most results repeated already reviewed PAAWS, ABED/DREEM, NSRR, iSLEEPS, HSP/Stanford, BOAS and schema releases. New primary ApneaEye paper and existing radar source were followed to their actual availability/schema statements. No paper cohort size counted as a download."
+}
