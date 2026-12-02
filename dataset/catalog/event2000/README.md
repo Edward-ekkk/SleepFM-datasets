@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1126项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1149项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -43,6 +43,8 @@
 第164轮逐条核查20个GitHub仓库，完整校验26份文档/代码和47个数据文件；7个仓库的178个AP导出文件中177个与既有版本完全相同，另1个未判重复。两套各8,800窗口的NumPy文件仍只有AP01–AP05三通道，另有一份8,800窗标签全为Normal的CSV及随机生成生命体征示例，均不准入。当前仍为1,108条，待查GitHub入口93个。Dreem一包因短响应中断，已保留原字节并启动严格Range续传，另一包继续下载；两包均须完成官方校验和全部HDF审查。见[逐项结论](evidence/round164_training_v2_source_reviews.json)、[数据对象去重](evidence/round164_AP_export_duplicate_review.json)、[47文件结构](evidence/round164_complete_payload_schema_review.json)、[下载状态](evidence/round164_dreem_transport_resume_status.json)及[后续清单](evidence/round164_progress_and_queue.json)。
 
 第165轮补查Sentec全部110份完整XLSX：107份含时间样本、3份只有表头，共3,583,358行；逐行时间为1Hz，但均缺Flow/Thor/Abdo和呼吸事件标注，零准入。另核查一篇新预印本，公开的是既有队列的衍生结果。DCSM剩余254份完整EDF已启动下载和内嵌注释检查，复用了此前1份完整试点；Dreem两包也继续下载。未完成的文件尚不计数，当前仍为1,108/2,000条。见[来源结论](evidence/round165_training_v2_source_reviews.json)、[110文件和完整时间列证据](evidence/round165_sentec_all110_schema_time_review.json)、[DCSM实际任务](evidence/round165_dcsm_full_edf_acquisition.json)、[Dreem状态](evidence/round165_dreem_live_snapshot.json)与[后续清单](evidence/round165_progress_and_queue.json)。
+
+第166轮核查20个GitHub仓库和3份论文配套发布：125份AP导出文件与既有版本完全相同；另检查52个文件路径（含重复CSV、2份LFS指针和1份编码修复README）及3份完整官方附件，未发现新的合格原始记录。DCSM新增4份完整EDF的603条注释均为睡眠分期，与对应时间轴一致；加上既有试点，目前完整注释检查覆盖5/255份，不能据此外推剩余文件。Dreem及DCSM下载继续运行，当前计数仍为1,108/2,000。见[逐来源结论](evidence/round166_training_v2_source_reviews.json)、[哈希和重复证据](evidence/round166_github_integrity_and_duplicate_review.json)、[文件结构](evidence/round166_github_payload_review.json)、[论文附件](evidence/round166_primary_payload_review.json)、[完整EDF范围](evidence/round166_acquisition_scope.json)及[后续清单](evidence/round166_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
