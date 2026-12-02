@@ -1,0 +1,620 @@
+{
+  "repo": "FiveSeasonsMedical/BCGNet",
+  "source_commit_sha": "7a7d0e6aee18208fb5b152c5cedde31ea8445ae5",
+  "files": 59,
+  "full_text_checks": [
+    {
+      "path": "README.md",
+      "bytes": 4065,
+      "git_blob_sha": "9fa7e6915f25f018049f35c84ccb4d0eb568f861",
+      "sha256": "ebfdace6599e7b3753243c45eaa1e3645124f4d6acda8f0025f41e4eb90da75e"
+    },
+    {
+      "path": "index/example.csv",
+      "bytes": 259,
+      "git_blob_sha": "8c616e7d715abd763b6a4ce5198157a19f9b7eaa",
+      "sha256": "eb1daaf2f2834749aff2089ca81bd27b76820d428aa3dd671bc36e072d744780"
+    }
+  ],
+  "index_example_rows": 2,
+  "example_NPZ_bodies_present": false,
+  "no_third_party_code_executed": true,
+  "full_tree": {
+    "sha": "7a7d0e6aee18208fb5b152c5cedde31ea8445ae5",
+    "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/7a7d0e6aee18208fb5b152c5cedde31ea8445ae5",
+    "tree": [
+      {
+        "path": ".gitignore",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "89ceac3e72b2f7fdd9a0fcd7beffb1ab52c8947d",
+        "size": 34,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/89ceac3e72b2f7fdd9a0fcd7beffb1ab52c8947d"
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9fa7e6915f25f018049f35c84ccb4d0eb568f861",
+        "size": 4065,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/9fa7e6915f25f018049f35c84ccb4d0eb568f861"
+      },
+      {
+        "path": "augment",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2beb5a728e1b7bbf2f931a2663199762a3beffdf",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/2beb5a728e1b7bbf2f931a2663199762a3beffdf"
+      },
+      {
+        "path": "augment/augment",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5e7f8b6dc507ccf4dfa498fde9a66baa8405e9dc",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/5e7f8b6dc507ccf4dfa498fde9a66baa8405e9dc"
+      },
+      {
+        "path": "augment/augment/default_augmenter.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "1daffaa35ae7889936000cc1f6eab3f357341d05",
+        "size": 4316,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/1daffaa35ae7889936000cc1f6eab3f357341d05"
+      },
+      {
+        "path": "augment/augment/transforms",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "27c764adbb502dbaa5f453ba25bb404e620923c5",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/27c764adbb502dbaa5f453ba25bb404e620923c5"
+      },
+      {
+        "path": "augment/augment/transforms/__init__.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "e6398087506a57c03e085f30b3db797755d55154",
+        "size": 346,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/e6398087506a57c03e085f30b3db797755d55154"
+      },
+      {
+        "path": "augment/augment/transforms/aug.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "1b5ed2e373701b0c2d3c0e7082fb5d672c0ed8cb",
+        "size": 6655,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/1b5ed2e373701b0c2d3c0e7082fb5d672c0ed8cb"
+      },
+      {
+        "path": "augment/augment/transforms/noise.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "6220d152c5c341b39c5990c29268c67cb398f128",
+        "size": 269,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/6220d152c5c341b39c5990c29268c67cb398f128"
+      },
+      {
+        "path": "augment/augment/transforms/scale.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "34a195abc194486d832b79f93fdeef9087762e86",
+        "size": 400,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/34a195abc194486d832b79f93fdeef9087762e86"
+      },
+      {
+        "path": "augment/augment/transforms/zscore.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "66ad04bf74a9cca966b688156b52fd047735be00",
+        "size": 1221,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/66ad04bf74a9cca966b688156b52fd047735be00"
+      },
+      {
+        "path": "augment/augment/utils.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "1d4ae01fcd1194a99516e2a6e2da87c362c5364b",
+        "size": 237,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/1d4ae01fcd1194a99516e2a6e2da87c362c5364b"
+      },
+      {
+        "path": "augment/default_augmenter.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "1daffaa35ae7889936000cc1f6eab3f357341d05",
+        "size": 4316,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/1daffaa35ae7889936000cc1f6eab3f357341d05"
+      },
+      {
+        "path": "augment/transforms",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "27c764adbb502dbaa5f453ba25bb404e620923c5",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/27c764adbb502dbaa5f453ba25bb404e620923c5"
+      },
+      {
+        "path": "augment/transforms/__init__.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "e6398087506a57c03e085f30b3db797755d55154",
+        "size": 346,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/e6398087506a57c03e085f30b3db797755d55154"
+      },
+      {
+        "path": "augment/transforms/aug.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "1b5ed2e373701b0c2d3c0e7082fb5d672c0ed8cb",
+        "size": 6655,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/1b5ed2e373701b0c2d3c0e7082fb5d672c0ed8cb"
+      },
+      {
+        "path": "augment/transforms/noise.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "6220d152c5c341b39c5990c29268c67cb398f128",
+        "size": 269,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/6220d152c5c341b39c5990c29268c67cb398f128"
+      },
+      {
+        "path": "augment/transforms/scale.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "34a195abc194486d832b79f93fdeef9087762e86",
+        "size": 400,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/34a195abc194486d832b79f93fdeef9087762e86"
+      },
+      {
+        "path": "augment/transforms/zscore.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "66ad04bf74a9cca966b688156b52fd047735be00",
+        "size": 1221,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/66ad04bf74a9cca966b688156b52fd047735be00"
+      },
+      {
+        "path": "augment/utils.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "1d4ae01fcd1194a99516e2a6e2da87c362c5364b",
+        "size": 237,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/1d4ae01fcd1194a99516e2a6e2da87c362c5364b"
+      },
+      {
+        "path": "configs",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1e2346e5c640bcfe33e34a2704059034001806ac",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/1e2346e5c640bcfe33e34a2704059034001806ac"
+      },
+      {
+        "path": "configs/ahi",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "acdb9fd8a02bef3c8350a6a6eb1ce7e2a75a73d7",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/acdb9fd8a02bef3c8350a6a6eb1ce7e2a75a73d7"
+      },
+      {
+        "path": "configs/ahi/base.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "93e49eb096c86f83d140531626c6a6a8b5eed992",
+        "size": 1522,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/93e49eb096c86f83d140531626c6a6a8b5eed992"
+      },
+      {
+        "path": "configs/ahi/fine_tuning_bcg.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6c92258ad89e257ff39a9a2980a8262b2e22c4c9",
+        "size": 1907,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/6c92258ad89e257ff39a9a2980a8262b2e22c4c9"
+      },
+      {
+        "path": "configs/ahi/model-base.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6becbbf432df4ef03caf311269fa6579588c18c7",
+        "size": 847,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/6becbbf432df4ef03caf311269fa6579588c18c7"
+      },
+      {
+        "path": "configs/ahi/psg_ahi.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5dbe6940a69ec50ab042104f2a08beb87dfa0713",
+        "size": 736,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/5dbe6940a69ec50ab042104f2a08beb87dfa0713"
+      },
+      {
+        "path": "configs/ahi/pure_bcg.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2e81c593a079856c5f39671675c8a4ae3824f3d3",
+        "size": 368,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/2e81c593a079856c5f39671675c8a4ae3824f3d3"
+      },
+      {
+        "path": "configs/ahi/wxbase.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "037ee25f2df2b5550f2ea87f796feff4d1542456",
+        "size": 889,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/037ee25f2df2b5550f2ea87f796feff4d1542456"
+      },
+      {
+        "path": "configs/ahi/wxmodel-base.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "112838f05d1be4ec4828da5a4614b29e5011193f",
+        "size": 412,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/112838f05d1be4ec4828da5a4614b29e5011193f"
+      },
+      {
+        "path": "configs/sleep_staging",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6092c14414ffff210647a89084f2fd5dafb799ca",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/6092c14414ffff210647a89084f2fd5dafb799ca"
+      },
+      {
+        "path": "configs/sleep_staging/base.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "53e8a8e873d5b467d9514e517d257030a063744d",
+        "size": 1389,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/53e8a8e873d5b467d9514e517d257030a063744d"
+      },
+      {
+        "path": "configs/sleep_staging/bcg5.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a7a667433450e2b704381ffa1e47be74716c6885",
+        "size": 1657,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/a7a667433450e2b704381ffa1e47be74716c6885"
+      },
+      {
+        "path": "configs/sleep_staging/fine_tuning_bcg5.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8d0ffd97dc2ebe4e72a298aba759ddf73b024549",
+        "size": 1910,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/8d0ffd97dc2ebe4e72a298aba759ddf73b024549"
+      },
+      {
+        "path": "configs/sleep_staging/model-base.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "24b61e0e5c744ea12e3f8511b846f6cc30a0189c",
+        "size": 164,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/24b61e0e5c744ea12e3f8511b846f6cc30a0189c"
+      },
+      {
+        "path": "configs/sleep_staging/psg5.yaml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "10de29a9c093756ece847e88bca22cabf092c1ac",
+        "size": 1235,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/10de29a9c093756ece847e88bca22cabf092c1ac"
+      },
+      {
+        "path": "data",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e5c1f7532609893ea518e87b61c6dbb9a31d3561",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/e5c1f7532609893ea518e87b61c6dbb9a31d3561"
+      },
+      {
+        "path": "data/ahi.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "ed14cd08875c0ed04c1d669e8fad2d3bdc40aa11",
+        "size": 8490,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/ed14cd08875c0ed04c1d669e8fad2d3bdc40aa11"
+      },
+      {
+        "path": "data/default_dataset.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "2c0d178cf075f83e066e5474ac7c9ff3176b1ac0",
+        "size": 5357,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/2c0d178cf075f83e066e5474ac7c9ff3176b1ac0"
+      },
+      {
+        "path": "data/extractors.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "0ed15dc081e19bbb89fc1c1946071a7cef24a4e8",
+        "size": 4927,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/0ed15dc081e19bbb89fc1c1946071a7cef24a4e8"
+      },
+      {
+        "path": "data/sleep_staging.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "26c77f2e33747199ebc0ae7c9db1898f8ac55be2",
+        "size": 8297,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/26c77f2e33747199ebc0ae7c9db1898f8ac55be2"
+      },
+      {
+        "path": "index",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e3b0d9bbe988f7bbc71390c244e11b690d20ae9e",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/e3b0d9bbe988f7bbc71390c244e11b690d20ae9e"
+      },
+      {
+        "path": "index/example.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8c616e7d715abd763b6a4ce5198157a19f9b7eaa",
+        "size": 259,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/8c616e7d715abd763b6a4ce5198157a19f9b7eaa"
+      },
+      {
+        "path": "losses",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3dcf9775895fd51e1ee03b2b5ad80e8687c07c50",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/3dcf9775895fd51e1ee03b2b5ad80e8687c07c50"
+      },
+      {
+        "path": "losses/dicefocal.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bf7aa2985d8f0a47f232312e23c6cd8da4f46054",
+        "size": 3992,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/bf7aa2985d8f0a47f232312e23c6cd8da4f46054"
+      },
+      {
+        "path": "metrics",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d36d1dbd375e765ab9b7d426d5e584faf429402d",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/d36d1dbd375e765ab9b7d426d5e584faf429402d"
+      },
+      {
+        "path": "metrics/event_eval.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "8a0f2cb684a55045eedfb0c15c6bc19f090d9410",
+        "size": 14465,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/8a0f2cb684a55045eedfb0c15c6bc19f090d9410"
+      },
+      {
+        "path": "models",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d4b7b0e3caffcf874c37a8caf3e4c20543eb5ef9",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/d4b7b0e3caffcf874c37a8caf3e4c20543eb5ef9"
+      },
+      {
+        "path": "models/base.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "8db20f7eb71a04dcfeb50dee187834bc07c9387d",
+        "size": 552,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/8db20f7eb71a04dcfeb50dee187834bc07c9387d"
+      },
+      {
+        "path": "models/heads.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "cc1261034a3f83a61a58204e7a8f4ff71557a5e4",
+        "size": 5519,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/cc1261034a3f83a61a58204e7a8f4ff71557a5e4"
+      },
+      {
+        "path": "models/sleep_net_zero.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "d35caa2226a289d7c5bb1e2cb3396ad834ef7289",
+        "size": 8947,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/d35caa2226a289d7c5bb1e2cb3396ad834ef7289"
+      },
+      {
+        "path": "models/sleep_staging.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "00930200493179384ce586e79822f301e270903a",
+        "size": 1350,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/00930200493179384ce586e79822f301e270903a"
+      },
+      {
+        "path": "setup.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "8d7bf288e1a38263b4308ab69f04d79e93cd9508",
+        "size": 1566,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/8d7bf288e1a38263b4308ab69f04d79e93cd9508"
+      },
+      {
+        "path": "tasks",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1a1e19edcb383706159b9dcff4d61fa4ee26f0e6",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/1a1e19edcb383706159b9dcff4d61fa4ee26f0e6"
+      },
+      {
+        "path": "tasks/ahi.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "dd7828d16942453b4dbc53e730fdeb45255172e1",
+        "size": 10431,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/dd7828d16942453b4dbc53e730fdeb45255172e1"
+      },
+      {
+        "path": "tasks/sleep_staging.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "106139d65a1da01066f0eea65e714a06f94a15c9",
+        "size": 4036,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/106139d65a1da01066f0eea65e714a06f94a15c9"
+      },
+      {
+        "path": "wuji_dl",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "dd98eae167f28fa85cd48a1a9236b3f81d9104a7",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/dd98eae167f28fa85cd48a1a9236b3f81d9104a7"
+      },
+      {
+        "path": "wuji_dl/__init__.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "wuji_dl/cli.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "ba6a5c66f250e70a77678dd288632b1b5686b0e9",
+        "size": 372,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/ba6a5c66f250e70a77678dd288632b1b5686b0e9"
+      },
+      {
+        "path": "wuji_dl/data.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "9f9d1568587fbd0a42a41cf425d515b2c52fb7d8",
+        "size": 1429,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/9f9d1568587fbd0a42a41cf425d515b2c52fb7d8"
+      },
+      {
+        "path": "wuji_dl/display.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "79ef32bebd6f6cbdb0a7242a9eaff5e0a49eb4de",
+        "size": 1046,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/79ef32bebd6f6cbdb0a7242a9eaff5e0a49eb4de"
+      },
+      {
+        "path": "wuji_dl/factory.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "6cd06a3253216618575ee74c94834ede8b312f4a",
+        "size": 949,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/6cd06a3253216618575ee74c94834ede8b312f4a"
+      },
+      {
+        "path": "wuji_dl/metrics",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6f3d571da452b7bd3d7e0883c846c01f9420dc6a",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/6f3d571da452b7bd3d7e0883c846c01f9420dc6a"
+      },
+      {
+        "path": "wuji_dl/metrics/__init__.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "1a369ca15b8d1d1a7dd00dc009f1c762fbdda73b",
+        "size": 49,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/1a369ca15b8d1d1a7dd00dc009f1c762fbdda73b"
+      },
+      {
+        "path": "wuji_dl/metrics/classification.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "a4bc9f85b753c64de9c8cc72f1cbfce70dfc88cd",
+        "size": 2183,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/a4bc9f85b753c64de9c8cc72f1cbfce70dfc88cd"
+      },
+      {
+        "path": "wuji_dl/ops",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ccd80924eced1658f3a34db66c82914099713d2a",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/ccd80924eced1658f3a34db66c82914099713d2a"
+      },
+      {
+        "path": "wuji_dl/ops/__init__.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "21c5f57d7e4b108633378d57535ae81c8ee55d4c",
+        "size": 124,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/21c5f57d7e4b108633378d57535ae81c8ee55d4c"
+      },
+      {
+        "path": "wuji_dl/ops/bce_with_logits.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "3a06d40d61f0513c785a0ab4464072d1f82cd83a",
+        "size": 273,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/3a06d40d61f0513c785a0ab4464072d1f82cd83a"
+      },
+      {
+        "path": "wuji_dl/ops/cross_entropy.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "82ed4a0ab0781e734d7f63765fb811151ce2a79a",
+        "size": 548,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/82ed4a0ab0781e734d7f63765fb811151ce2a79a"
+      },
+      {
+        "path": "wuji_dl/ops/functional.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "67d1f3e0ae8fef73a77f91e2d717f22cc1272bb8",
+        "size": 1246,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/67d1f3e0ae8fef73a77f91e2d717f22cc1272bb8"
+      },
+      {
+        "path": "wuji_dl/ops/res_block1d.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "9fbf9d08beef04c8d4702545581eb9c868cae183",
+        "size": 939,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/9fbf9d08beef04c8d4702545581eb9c868cae183"
+      },
+      {
+        "path": "wuji_dl/ops/transpose.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "cb59011992b199d38f74b757398b4f841b93de18",
+        "size": 154,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/cb59011992b199d38f74b757398b4f841b93de18"
+      },
+      {
+        "path": "wuji_dl/optim",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2c9492b06d3c92d7426c70e129e7310bd635a255",
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/trees/2c9492b06d3c92d7426c70e129e7310bd635a255"
+      },
+      {
+        "path": "wuji_dl/optim/__init__.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "4ad302ee788d7c1743dd2728f2b9327068865bc1",
+        "size": 42,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/4ad302ee788d7c1743dd2728f2b9327068865bc1"
+      },
+      {
+        "path": "wuji_dl/optim/single.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "3682d72826a1189987acf0e7477024bdfab17587",
+        "size": 814,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/3682d72826a1189987acf0e7477024bdfab17587"
+      },
+      {
+        "path": "wuji_dl/runner.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "ba2925cf3f0ba121539f93082eecf1be6ef58bdf",
+        "size": 6479,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/ba2925cf3f0ba121539f93082eecf1be6ef58bdf"
+      },
+      {
+        "path": "wuji_dl/slicing.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "edeaac7b634abb6e1f297250c093f414367aa0fa",
+        "size": 236,
+        "url": "https://api.github.com/repos/FiveSeasonsMedical/BCGNet/git/blobs/edeaac7b634abb6e1f297250c093f414367aa0fa"
+      }
+    ],
+    "truncated": false
+  }
+}

@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1100项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1105项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -37,6 +37,8 @@
 第161轮15条原未达标PSG-Audio记录的实测热敏适配通过完整核验；当前1,108条，367条未入选，距目标892条。见[逐项结果](evidence/round161_thermal_admission.md)。原始采集总数没有因多传感器表示增加。
 
 第162轮核查20个GitHub入口和2份论文公开数据，新增准入0条。完整下载并校验的TURKAPNE文件是12,715人的临床汇总表；另一ZIP中的754,238行是既有队列的睡眠分期/CAP等注释，没有目标波形或呼吸事件。另确认一个41文件仓库与既有版本完全相同。Dreem两个官方压缩包约58GB已在服务器下载，计划逐份检查81个真实HDF，尚未作为实验准入。当前仍为1,108条，待查GitHub入口113个。见[逐项来源核查](evidence/round162_training_v2_source_reviews.json)、[完整附件结构核查](evidence/round162_primary_original_schema_review.json)、[重复对象证据](evidence/round162_repository_duplicate_review.json)与[实际下载状态快照](evidence/round162_dreem_acquisition_status.json)。
+
+第163轮逐条读取DCSM全部255份完整分期标签和255份EDF文件头，255份头信息具备目标四通道；配套标签只有睡眠分期，不能当呼吸事件阴性标签。此轮未读取EDF内嵌注释正文，不将单份旧试点结论外推到其余254份。另核查5个新论文/官方来源，并完整校验一个代码RAR和其中4个示例信号文件；它们均未提供新的合格PSG。当前仍为1,108条，Dreem完整下载继续。见[逐项来源](evidence/round163_training_v2_source_reviews.json)、[255份标签与文件头证据](evidence/round163_dcsm_all255_label_header_review.json)、[代码附件示例结构](evidence/round163_ecg_code_native_example_review.json)和[后续清单](evidence/round163_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

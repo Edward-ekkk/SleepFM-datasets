@@ -1,0 +1,115 @@
+{
+  "round": 163,
+  "checked_UTC": "2026-12-02T10:02:11.035927+00:00",
+  "new_primary_checks": [
+    {
+      "work_id": "PRIMARY-BCGNET_02885",
+      "dataset_id": "BCGNET_MULTICENTER_REQUEST_ONLY",
+      "title": "BCGNet under-pillow sleep monitoring cohorts",
+      "source_url": "https://www.nature.com/articles/s41746-026-02885-y",
+      "status": "HOLD_CHINESE_COHORTS_REQUIRE_AUTHOR_REQUEST",
+      "finding": "Publisher Data availability directs Chinese clinical cohorts to author requests; NSRR/HSP remain existing separately controlled sources. Complete59-file author Git tree and full README plus example CSV checked. The CSV has two external HSP NPZ paths, with no NPZ bodies in the repository. Training hours and patient totals do not create a new public original release.",
+      "scope": "Publisher-indexed primary paper data-availability/methods, complete pinned Git tree and two full byte/hash-verified text objects. No third-party code run or clinical waveform obtained.",
+      "evidence_urls": [
+        "https://github.com/FiveSeasonsMedical/BCGNet"
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-CHEST_WALL_ACCELEROMETRY_1858267",
+      "dataset_id": "OLVG_SOMNIA_CHEST_ACCELEROMETRY_REQUEST_ONLY",
+      "title": "Apnea-hypopnea index estimation using overnight chest-wall accelerometry",
+      "source_url": "https://www.frontiersin.org/journals/sleep/articles/10.3389/frsle.2026.1858267/full",
+      "status": "HOLD_AUTHOR_REQUEST_NO_APPLICATION_FREE_ORIGINALS",
+      "finding": "Primary paper reports413 referred adults from OLVG and SOMNIA settings. Data availability requires contacting the corresponding author to determine access; no application-free original download was established. The research population is not an admitted sample count.",
+      "scope": "Primary full-text dataset/methods and Data availability sections reviewed; no restricted originals requested or downloaded.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-ANTIDEPRESSANT_RESPIRATION_01830",
+      "dataset_id": "MIT_ANTIDEPRESSANT_RESPIRATION_REQUEST_ONLY",
+      "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
+      "source_url": "https://www.nature.com/articles/s41551-026-01830-4",
+      "status": "HOLD_MIT_IRB_DUA_AND_EXISTING_NSrr_COHORTS",
+      "finding": "The2026-12-01 primary paper uses five existing NSRR cohorts plus an MIT cohort requiring institutional review and a Data Use Agreement. The source-data links are described as statistical figure workbooks; they are not established native quartet/event files. No new original admission.",
+      "scope": "Primary full-text Data/Code availability and all listed source/supplementary attachment descriptions reviewed. Workbook bodies not downloaded; no protected data or code requested.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-ECG_HMM_CODE_23098056",
+      "dataset_id": "ECG_HMM_CODE_BIOSIGKIT_EXAMPLES",
+      "title": "ECG-Based Automated Detection of Sleep Apnea Using Deep Neural Networks and Hidden Markov Models source code",
+      "source_url": "https://zenodo.org/records/23098056",
+      "status": "EXCLUDED_ECG_SOFTWARE_AND_UNRELATED_LIBRARY_SAMPLES",
+      "finding": "Complete766084-byte RAR passed official MD5;249 archive entries listed. Three bundled MAT examples were decoded as ACC(24000,3), EKG1(16350,1), EKG5(180000,1); fetal-ECG ASCII file has2500rows/9columns. Library README explains test examples. Full sleep ECG study dataset is excluded by publisher; these examples establish no original respiratory quartet/manual-event reference.",
+      "scope": "Official API metadata, full archive bytes and directory, complete library README, all three bundled MAT arrays and all fetal-ECG ASCII rows read. No scripts/models executed.",
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-CPAP_COGNITION_23469302",
+      "dataset_id": "CPAP_COGNITION_RESTRICTED_23469302",
+      "title": "Cognitive Profile and Short-Term Cognitive Change Following CPAP Initiation in Adults With Obstructive Sleep Apnea and Obesity",
+      "source_url": "https://zenodo.org/records/23469302",
+      "status": "HOLD_RESTRICTED_FILES_DESPITE_PUBLIC_METADATA",
+      "finding": "Official Zenodo API returns public metadata but explicitly sets access_right=restricted. No public original payload access was established. The CC-BY license field does not remove the file access restriction.",
+      "scope": "Fresh official API metadata and access flag inspected; no restricted file requests or access applications.",
+      "goal_count": 0
+    }
+  ],
+  "existing_source_rechecks": [
+    {
+      "work_id": "GITHUB-dslaborg/AnySleep",
+      "status": "ALIAS_MODELS_AND_PREDICTIONS_OF_EXISTING_COHORTS",
+      "finding": "New primary paper explicitly describes secondary analysis with no newly collected participants. Its availability list points to existing NSRR, DCSM, Dreem, Sleep-EDF, ISRUC, MASS, SVUH/UCDDB, Stanford and CAP sources. The code/checkpoints/predictions repository is already catalogued;20,589 study recordings are not new public originals.",
+      "scope": "Publisher-indexed primary paper methods and Data availability reviewed; prior author repository checks retained, not repeated.",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41746-026-03406-7"
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "DC-7a8559b9f210",
+      "status": "EXCLUDED_AUDIO_FEATURES_RESULTS_REPOSITORY",
+      "finding": "Current author Mendeley landing page still describes processed acoustic features, weights and numerical results, excludes raw audio and points to the existing PSG-Audio derivative GitHub project. No new native respiratory quartet release established.",
+      "scope": "Current official landing page description read; file bodies not re-downloaded.",
+      "evidence_urls": [
+        "https://data.mendeley.com/datasets/wrf77nvb8z/1"
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-RESPIAI_COOPERATION",
+      "status": "EXCLUDED_PROVIDER_REQUIRES_RESEARCH_COOPERATION_OR_DUA",
+      "finding": "Current provider page still requires authorized institutional cooperation or a signed data-use agreement for subsets. Marketing counts and accuracy claims are not independently verified or counted.",
+      "scope": "Current provider data/access page reviewed; no access request, contact or raw download.",
+      "evidence_urls": [
+        "https://www.respiai.com/data"
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "DC-e24bd08f753f",
+      "status": "HOLD_ALL255_HYPNOGRAMS_STAGING_ONLY_EDF_EVENT_BODIES_UNVERIFIED",
+      "finding": "All255 complete hypnograms parsed with CRC/SHA checks and all255 EDF headers inspected. 255 headers have one each of NASAL/SPO2/THORAX/ABDOMEN; label vocabulary is N1,N2,N3,REM,W. No respiratory-event labels in the released hypnograms. Original pilot header and hypnogram match the earlier full-member review. Remaining254 embedded EDF annotation bodies were not read, so no whole-source absence claim is made.",
+      "scope": "All255 complete hypnograms and all255 EDF headers independently downloaded using normal bounded public ZIP ranges under one ETag. Hypnogram ZIP CRC and SHA256 verified. EDF bodies/embedded annotations, all HDF5 bodies, whole392GB archive hash, signal QC, native timing, dedup and model gates NOT verified in this round. No record admitted.",
+      "evidence_urls": [
+        "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/published-archive.html"
+      ],
+      "goal_count": 0
+    }
+  ],
+  "new_source_entries": 5,
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "search_sources": [
+    "publisher_data_availability",
+    "paper_supplements",
+    "Zenodo",
+    "Mendeley",
+    "ERDA",
+    "Chinese_provider_pages",
+    "GitHub_author_software"
+  ],
+  "not_a_global_exhaustion_claim": true
+}
