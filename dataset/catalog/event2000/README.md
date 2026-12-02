@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1396项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1405项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -131,6 +131,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第208轮新增核查4份完整DCSM EDF和1份Dreem HDF，累计172/255与60/81份；新增490段EDF标注均为分期，HDF事件组为空且缺少目标四通道，均未准入。另核查6项论文/软件/预注册发布：RAVEN与TAA仓库仅有代码，APSAA和Apnea-ECG论文属于既有数据再分析，ICP附件是图表，公开预注册目录没有原始文件。7个完整附件共2,084,320字节，包含20页PDF；未将论文人数或重复版本计入。搜索扩展到非Dataset类型发布，增加1,088个元数据DOI；合并队列现1,843个DOI、1,113个版本家族，其中928个待逐项核查，这些数字不是样本数。严格准入仍1,108条，差892条。[EDF与文件去重](evidence/round208_dcsm_native_body_scope.json)、[HDF](evidence/round208_dreem_native_body_scope.json)、[附件与代码](evidence/round208_primary_content_scope.json)、[逐来源结论](evidence/round208_training_v2_source_reviews.json)、[扩展搜索范围](evidence/round208_non_dataset_discovery_scope.json)、[候选队列](evidence/round208_metadata_family_routing_scope.json)、[下载状态](evidence/round208_acquisition_scope.json)、[后续步骤](evidence/round208_progress_and_queue.json)。
 
 第209轮新增核查5份完整DCSM EDF，累计177/255份；新增430段标注均为分期，文件哈希互不重复仍不代表受试者去重或事件监督准入。Dreem当前60/81份，固定下载前缀内暂未出现下一份完整待检文件。新增核查MODA及HR/SpO₂软件：前者公开纺锤波标注、完整PSG需MASS申请，后者复用ScienceDB19070且只含代码和汇总输出；同时补齐SLF、HPP与ROSA的论文别名。元数据查询剩余6页已读完，合并队列4,349个DOI、2,997个版本家族，2,801个仍待逐项检查，不能当成数据集或样本数。严格准入仍1,108条，差892条。[EDF核查](evidence/round209_dcsm_native_body_scope.json)、[Dreem前缀](evidence/round209_dreem_prefix_scope.json)、[附件和标注证据](evidence/round209_primary_content_scope.json)、[来源与别名](evidence/round209_training_v2_source_reviews.json)、[分页范围](evidence/round209_non_dataset_pagination_scope.json)、[候选队列](evidence/round209_metadata_family_routing_scope.json)、[下载状态](evidence/round209_acquisition_scope.json)、[后续步骤](evidence/round209_progress_and_queue.json)。
+
+第210轮新增核查3份完整DCSM EDF及1份Dreem HDF，累计180/255与61/81份；新增EDF的439段标注均为分期，HDF仍缺目标四通道及呼吸事件。另批量核对40份官方文件清单，其中9项完成进一步内容核查：12份完整附件共10,549,547字节。17份午睡评分表声明的记录时长均为4,904—6,073秒，低于4小时；其余主要是代码、模型、既有数据的派生特征、临床研究论文或小鼠电生理。还有31项只检查了清单，保留待内容核查，未提前判为可用或排除。严格准入仍1,108条，差892条。[EDF](evidence/round210_dcsm_native_body_scope.json)、[HDF](evidence/round210_dreem_native_body_scope.json)、[原生附件内容](evidence/round210_primary_content_scope.json)、[来源结论](evidence/round210_training_v2_source_reviews.json)、[40项清单与31项待检](evidence/round210_provider_manifest_scope.json)、[候选队列](evidence/round210_metadata_family_routing_scope.json)、[下载状态](evidence/round210_acquisition_scope.json)、[后续步骤](evidence/round210_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
