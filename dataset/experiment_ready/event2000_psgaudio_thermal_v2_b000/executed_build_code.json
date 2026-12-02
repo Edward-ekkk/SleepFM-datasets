@@ -1,0 +1,40 @@
+{
+  "status": "THERMAL_REPLACEMENT_OF_FROZEN_HELD_ORIGINALS_NOT_NEW_ACQUISITIONS",
+  "script_sha256": {
+    "audit_psgaudio_native.py": "7f3c66b41387e1d888551577afb81d5204871d8d160120ddac93e61eb343c6c4",
+    "build_psgaudio_candidate.py": "c75527ddcc677a3ef5a50b7fe1bb0f892f4dcc4ba9bfce4cdea5c5157229046c",
+    "check_event2000_current_candidate.py": "7941a88e88455cec69cb52f5dc1b959aea5915b5bf5c5fbb3cff4bd2c746534f",
+    "audit_psgaudio_quality_native.py": "763df3f466d7ed1d7e7820660b4b8d03f9c7fcdb84753eae80011f5dc610c574",
+    "run_full_thermal_candidates.py": "c4096d6109023fa937f896cec910f9849583ce05c0fb1393864f45b3c853429d"
+  },
+  "runner_sha256": "c4096d6109023fa937f896cec910f9849583ce05c0fb1393864f45b3c853429d",
+  "policy_sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+  "official_source_manifest": "c18ce24cb9e35735199a98543979c6f6f2d96bfe1e7b020245f2047911dad0cf",
+  "reference_code_manifest": "2fc4ab49fa70a621834b99120089827b6762c8185a164237283df8011f575e3e",
+  "prior_pressure_native_audit_sha256": {
+    "00001016-100507": "a261cc62749dad70f993b13d972984b2b79d46759568409483ef43330ec5b65b",
+    "00001250-100507": "544f64edef07e944ac77be873ce4a9d8700e0867a3f2d245e18bd55aa13b2d9a",
+    "00001287-100507": "098ab029905c44f612fe0a0d5f6bf6ad1c2f7ff54a8579197b4a684556f2e23c",
+    "00001320-100507": "a05ffd8e625543829f90e24dc30f1ddba0e338042e25564dcfae3b2038302cec",
+    "00001474-100507": "b2a6c6e3f90a1d31fd4d84c2ecdf249da8006aa5d0f43354120cc7fe8f5559c5",
+    "00001506-100507": "49a891edc342e35054784df14a103374448ab2be6bf444cee6c49db54b714d1b",
+    "00001563-100507": "4fe52486323e99ad92d4790a38dd1ef9e3578d9b141fb3ea58d4e2aee0238030",
+    "00001569-100507": "b07f89bf58196892263d1aebc31a12ce8e5ef6ca6c388a5d84a48215387e5f50",
+    "00001577-100507": "408848995ffd49330c6b701ce5ad359cf1ffcad9ed265485e4acfff06df3385a",
+    "00001579-100507": "3a15fe226243b4f2eacd7434f64e2ce28326d2a2f349567548689bade65ecd44",
+    "00001597-100507": "dadf1d009f08cc7d5f75428099bef36248cd0601119e50e35168330cd0ce7804",
+    "00001607-100507": "ea7db3a6b46165fbead409a21bcd0d971e479254c1ca6f319218e6a29083fbc8",
+    "00001626-100507": "474bc35d50af8da49cfd330058917e648fddce7b8b108390bc56b51c14db175d",
+    "00001679-100507": "34aab9e47801efacd0273d7e290e75e1f0551ee48b50cf611da05cc1f0a5aef6",
+    "00001683-100507": "0429d96d6f83198ad8640cc3d741c4985efae13b4bbb9f976965f77038759479"
+  },
+  "new_admitted_records": 0,
+  "cache_isolation_repair": {
+    "status": "SAME_ARRAY_BYTES_NEW_EXCLUSIVE_LOCATIONS",
+    "original_candidate_root": "psgaudio_thermal_v2_20261202",
+    "original_code_proof_sha256": "ea0b78f4a27ea38d4d0ebb2c05e6e4b9f231d62c704511452df43d75827a8ef0",
+    "repair_script_sha256": "e71756be8f9c802222f161c4fb0ee4856426b14158be072a7a81da63a22ae4b9",
+    "reason": "Original builder used a shared dataset/record cache. New thermal candidates now refer to their unique full-native-audit files; old pressure files are restored only against immutable expected hashes.",
+    "model_math_waveforms_labels_changed": false
+  }
+}
