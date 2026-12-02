@@ -1,0 +1,78 @@
+{
+  "round": 195,
+  "checked_UTC": "2026-12-02T20:27:01.717744+00:00",
+  "new_worklist_entries": 5,
+  "existing_source_alias_updates": 1,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-MENDELEY_SW2J2NV2T6",
+      "dataset_id": "MENDELEY_SW2J2NV2T6",
+      "title": "Short-term postoperative CPAP and velopharyngeal surgery outcomes",
+      "source_url": "https://data.mendeley.com/datasets/sw2j2nv2t6/1",
+      "status": "EXCLUDED_95_CASE_SAV_SUMMARIES_NO_NATIVE_SIGNALS_OR_EVENTS",
+      "finding": "Complete current version1/root manifest contains one7654B SPSS SAV and no subfolders. Whole publisherSHA/independent reread pass; native pyreadstat parses95 rows and14 fields: baseline/postoperative AHI,oxygen minima,CT90,ESS,BMI,age,group and tonsil. Clinical case summaries, no native Flow/SpO2/Thor/Abdo timeline or manual event intervals.95 table rows are not PSG recordings.",
+      "next_step": "Revisit only a new public native waveform/manual sleep-event release.",
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_MCXW28K99P",
+      "dataset_id": "MENDELEY_MCXW28K99P",
+      "title": "Sleep apnea and functional outcome in acute ischemic stroke",
+      "source_url": "https://data.mendeley.com/datasets/mcxw28k99p/1",
+      "status": "EXCLUDED_CLINICAL_TABLES_AND_EMBEDDED_WORKBOOK",
+      "finding": "Complete version1/root manifest has4 files107725B, no subfolders. All publisherSHA/independent reread pass. Three XLSX case tables have31,31 and71 data rows; both31-row tables are identical on all11 shared columns in original row order, so exports do not represent separate records. DOCX contains one21617B embedded XLSX:101 clinical rows,26 fields including hospital-ID/admission fields; parsed privately, no record values republished. Embedded101-row table is not identical to71-row external table and unique people are not inferred. No native waveform or timed respiratory events.",
+      "next_step": "Retain private original files; revisit only a new public native PSG/manual-event release. Do not add spreadsheet rows or overlapping exports as recordings.",
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_STZMR3H37C",
+      "dataset_id": "MENDELEY_STZMR3H37C",
+      "title": "Impact of obstructive sleep apnea on cardiovascular events after ischemic stroke",
+      "source_url": "https://data.mendeley.com/datasets/stzmr3h37c/1",
+      "status": "EXCLUDED_TRINETX_AGGREGATE_OUTCOMES_REPORT",
+      "finding": "Complete version1/root manifest contains sole1123340B Raw Data.docx, no subfolders. PublisherSHA/reread and ZIP/XML pass. Native text and8 tables are a TriNetX propensity-matched aggregate outcome report, not released patient PSGs;27 PNG media fully decoded, no embedded data objects. Reported cohort totals do not indicate downloaded originals. Bundled python-docx native structure checked; bundled LibreOffice absent, no page-render/layout claim.",
+      "next_step": "Revisit only a new public native waveform/manual sleep-event release; do not count report cohort totals.",
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-DRYAD_72DK5",
+      "dataset_id": "DRYAD_72DK5",
+      "title": "Scoring tools for infant respiratory inductive plethysmography",
+      "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.72dk5",
+      "status": "EXCLUDED_PUBLISHER_DOCUMENTED_INFANT_POSTANESTHESIA_COHORT",
+      "finding": "Complete current publisher metadata and single-file manifest reviewed: StudyData.zip1346006393B, publisher MD5ad446c03c47774eed826b7fffcf1f45d. Original/preprocessed MATLAB data and4 scorers documented for infants at risk of postoperative apnea. Population and protocol fail the frozen adult sleep-study scope. Archive not downloaded/native signals and event clocks not independently checked; no checksum/body-verification or absence-of-label claim.",
+      "next_step": "Do not acquire the unchanged infant dataset for this adult training pool. Revisit only a distinct eligible adult native release.",
+      "new_admitted_records": 0,
+      "doi": "10.5061/dryad.72dk5",
+      "native_payload_downloaded": false
+    },
+    {
+      "work_id": "PRIMARY-BOREALIS_CAPNOBASE_8MIN",
+      "dataset_id": "BOREALIS_CAPNOBASE_8MIN",
+      "title": "CapnoBase 8-minute (long) Dataset",
+      "source_url": "https://borealisdata.ca/citation?persistentId=doi:10.5683/SP2/MR0PTF",
+      "status": "EXCLUDED_PEDIATRIC_8MIN_NO_EVENT_RATINGS_RESTRICTED_SIGNALS",
+      "finding": "Complete released version1.0 official manifest:82 files42223022B,36 restricted and46 public. All18 signal MAT/TAB entries are restricted. Publisher documents nine8-minute pediatric spontaneous-breathing cases not rated for respiratory events. Under4h and outside adult sleep scope; native files not downloaded, no restriction bypass or waveform/body verification. Multiple exports not counted as independent recordings.",
+      "next_step": "Revisit only a changed application-free adult full-night native quartet/manual-event release; do not request or download restricted files.",
+      "new_admitted_records": 0,
+      "doi": "10.5683/SP2/MR0PTF",
+      "native_payload_downloaded": false
+    }
+  ],
+  "alias_updates": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_9788903",
+      "source_url": "https://data.mendeley.com/datasets/xzpvnh2ntw",
+      "doi": "10.17632/xzpvnh2ntw",
+      "scope": "Mendeley v1/v2 each same4 publisher-hashed files; two exact file hashes match Figshare9788903 and both other XLS files have exactly equal typed cells in all7 sheets. One clinical release family, no extra cohort/PSG admission.",
+      "evidence": "catalog/event2000/evidence/round195_native_table_overlap_scope.json"
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Seven new whole native EDFs checked; ten full public attachments verified with eight new downloads; native SPSS/embedded workbook/Word content read; cross-platform seven-sheet equality and two exact file hashes proved; six primary source families routed. Metadata-only review explicitly separated for infant/short/restricted signals.",
+  "not_a_global_exhaustion_claim": true
+}
