@@ -1,0 +1,87 @@
+{
+  "round": 208,
+  "checked_UTC": "2026-12-02T23:19:05.403091+00:00",
+  "status": "METADATA_DISCOVERY_NOT_NATIVE_VALIDATION",
+  "queries": [
+    {
+      "query": "(polysomnograph* OR polygraphy) AND NOT types.resourceTypeGeneral:Dataset",
+      "url": "https://api.datacite.org/dois?query=%28polysomnograph%2A+OR+polygraphy%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=500&sort=-created",
+      "checked_UTC": "2026-12-02T23:18:55.076824+00:00",
+      "status": 200,
+      "bytes": 2674235,
+      "sha256": "d3e49aea7385f5a27f620c3825a6368e0c326257fa8e20f4b028473b6bef7877",
+      "returned": 500,
+      "meta": {
+        "total": 3117,
+        "totalPages": 7,
+        "page": 1
+      },
+      "links": {
+        "self": "https://api.datacite.org/dois?query=%28polysomnograph%2A+OR+polygraphy%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=500&sort=-created",
+        "next": "https://api.datacite.org/dois?page%5Bnumber%5D=2&page%5Bsize%5D=500&query=%28polysomnograph%2A+OR+polygraphy%29+AND+NOT+types.resourceTypeGeneral%3ADataset"
+      }
+    },
+    {
+      "query": "(sleep OR apnea OR apnoea) AND (\"EDF\" OR \"RML\") AND NOT types.resourceTypeGeneral:Dataset",
+      "url": "https://api.datacite.org/dois?query=%28sleep+OR+apnea+OR+apnoea%29+AND+%28%22EDF%22+OR+%22RML%22%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=500&sort=-created",
+      "checked_UTC": "2026-12-02T23:18:55.077408+00:00",
+      "status": 200,
+      "bytes": 4023494,
+      "sha256": "0e7bf249b7094a0da4494381e6e2c932d25b4f0f6d64b31eafd4b83d2bccdde7",
+      "returned": 329,
+      "meta": {
+        "total": 329,
+        "totalPages": 1,
+        "page": 1
+      },
+      "links": {
+        "self": "https://api.datacite.org/dois?query=%28sleep+OR+apnea+OR+apnoea%29+AND+%28%22EDF%22+OR+%22RML%22%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=500&sort=-created"
+      }
+    },
+    {
+      "query": "(apnea OR apnoea) AND (thoracic OR abdominal) AND NOT types.resourceTypeGeneral:Dataset",
+      "url": "https://api.datacite.org/dois?query=%28apnea+OR+apnoea%29+AND+%28thoracic+OR+abdominal%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=500&sort=-created",
+      "checked_UTC": "2026-12-02T23:18:59.300228+00:00",
+      "status": 200,
+      "bytes": 8425903,
+      "sha256": "e521aee831d56299a7584de2a825712145cc9be833b340b7179d128a82e6a40d",
+      "returned": 202,
+      "meta": {
+        "total": 202,
+        "totalPages": 1,
+        "page": 1
+      },
+      "links": {
+        "self": "https://api.datacite.org/dois?query=%28apnea+OR+apnoea%29+AND+%28thoracic+OR+abdominal%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=500&sort=-created"
+      }
+    },
+    {
+      "query": "(sleep OR apnea OR apnoea) AND (\"respiratory polygraphy\" OR \"home sleep apnea\") AND NOT types.resourceTypeGeneral:Dataset",
+      "url": "https://api.datacite.org/dois?query=%28sleep+OR+apnea+OR+apnoea%29+AND+%28%22respiratory+polygraphy%22+OR+%22home+sleep+apnea%22%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=500&sort=-created",
+      "checked_UTC": "2026-12-02T23:18:59.759623+00:00",
+      "status": 200,
+      "bytes": 683287,
+      "sha256": "a04d1434611bfafbd23ed0f738d7e948e5d9593f1ce8e68dc1b6a0c499360ee0",
+      "returned": 100,
+      "meta": {
+        "total": 100,
+        "totalPages": 1,
+        "page": 1
+      },
+      "links": {
+        "self": "https://api.datacite.org/dois?query=%28sleep+OR+apnea+OR+apnoea%29+AND+%28%22respiratory+polygraphy%22+OR+%22home+sleep+apnea%22%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=500&sort=-created"
+      }
+    }
+  ],
+  "total_unique_metadata_dois": 1088,
+  "new_dois_outside_prior755": 1088,
+  "new_admitted_records": 0,
+  "private_snapshot_sha256": "8cff9aea22b498232aad0818055fcd692b5f6c683d9a58c898ed030ddf0991cd",
+  "pending_first_query_pages": {
+    "returned": 500,
+    "provider_total": 3117,
+    "unretrieved_at_snapshot": 2617,
+    "next_page": 2
+  },
+  "scope": "Four DataCite non-Dataset queries expand discovery to software/text/supplements. Three result sets exhausted; polysomnography/polygraphy query retrieved first500 of3117. Counts are metadata DOI records, not unique clinical cohorts, files, access eligibility, or samples. Raw candidate descriptions remain local."
+}

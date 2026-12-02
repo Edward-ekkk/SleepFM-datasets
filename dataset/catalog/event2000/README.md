@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1388项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1394项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -127,6 +127,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第206轮独立核查4份新DCSM EDF，累计162/255份；新增509段标注均为睡眠分期，不能作为呼吸事件负标签。Dreem保持58/81份，本轮固定下载前缀没有新完整成员。另核查6个来源、完整下载并解析6份附件：两项Vivli试验需申请；CARE清单、REVEALS附图及儿童临床工作簿不含所需原始PSG；USRP最新版本虽已公开，但只有225次10秒射频实验，32,850行处理后数据不能计作原始整夜记录。严格准入仍1,108条，差892条。[EDF核查](evidence/round206_dcsm_native_body_scope.json)、[原附件与访问证据](evidence/round206_primary_content_scope.json)、[逐来源结论](evidence/round206_training_v2_source_reviews.json)、[候选队列](evidence/round206_metadata_family_routing_scope.json)、[下载状态](evidence/round206_acquisition_scope.json)、[后续步骤](evidence/round206_progress_and_queue.json)。
 
 第207轮独立核查6份新DCSM EDF和1份Dreem HDF，分别累计168/255与59/81份。新增EDF的752段标注均为分期，新HDF事件组为空且缺少所需四通道，均未准入。补齐单独保存的首份DCSM样本后，168份完整EDF的已验证哈希均不同；这仅是文件内容比较，不代替受试者或既有队列去重。另核查4项新的临床研究：Vigo数据暂不共享，MASOS及Bern数据需向作者申请，房颤居家监测研究也未给出直接原始下载。完整Bern附件为4页字段说明；房颤附件下载返回HTML验证页，未误计为已检查DOCX。严格准入仍1,108条，差892条。[EDF与文件去重](evidence/round207_dcsm_native_body_scope.json)、[HDF核查](evidence/round207_dreem_native_body_scope.json)、[论文和附件证据](evidence/round207_primary_content_scope.json)、[逐来源结论](evidence/round207_training_v2_source_reviews.json)、[候选队列](evidence/round207_metadata_family_routing_scope.json)、[下载状态](evidence/round207_acquisition_scope.json)、[后续步骤](evidence/round207_progress_and_queue.json)。
+
+第208轮新增核查4份完整DCSM EDF和1份Dreem HDF，累计172/255与60/81份；新增490段EDF标注均为分期，HDF事件组为空且缺少目标四通道，均未准入。另核查6项论文/软件/预注册发布：RAVEN与TAA仓库仅有代码，APSAA和Apnea-ECG论文属于既有数据再分析，ICP附件是图表，公开预注册目录没有原始文件。7个完整附件共2,084,320字节，包含20页PDF；未将论文人数或重复版本计入。搜索扩展到非Dataset类型发布，增加1,088个元数据DOI；合并队列现1,843个DOI、1,113个版本家族，其中928个待逐项核查，这些数字不是样本数。严格准入仍1,108条，差892条。[EDF与文件去重](evidence/round208_dcsm_native_body_scope.json)、[HDF](evidence/round208_dreem_native_body_scope.json)、[附件与代码](evidence/round208_primary_content_scope.json)、[逐来源结论](evidence/round208_training_v2_source_reviews.json)、[扩展搜索范围](evidence/round208_non_dataset_discovery_scope.json)、[候选队列](evidence/round208_metadata_family_routing_scope.json)、[下载状态](evidence/round208_acquisition_scope.json)、[后续步骤](evidence/round208_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

@@ -1,0 +1,110 @@
+{
+  "round": 208,
+  "checked_UTC": "2026-12-02T23:30:28.979669+00:00",
+  "new_worklist_entries": 6,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-RAVEN_ZENODO15437114",
+      "dataset_id": "RAVEN_EEG_SOFTWARE",
+      "title": "RAVEN: Software for automated sleep microstructure analysis from electroencephalography",
+      "doi": "10.5281/zenodo.15437114",
+      "source_url": "https://zenodo.org/records/15437114",
+      "known_source_aliases": [
+        {
+          "source_url": "https://zenodo.org/records/15386928",
+          "scope": "Exact provider version/concept or linked primary source; not a separate original cohort."
+        },
+        {
+          "source_url": "https://zenodo.org/records/15386929",
+          "scope": "Exact provider version/concept or linked primary source; not a separate original cohort."
+        }
+      ],
+      "status": "EXCLUDED_SOFTWARE_ONLY_EXTERNAL_EEG_INPUT_REQUIRED",
+      "finding": "All three MATLAB source files (148868bytes) match provider MD5s. EEG microstructure analysis requires external EDF/SLF inputs. No original recording bundle in this deposit.",
+      "next_step": "Revisit only a new application-free original quartet and timed manual-event release; no participant count inferred from publication metadata."
+    },
+    {
+      "work_id": "PRIMARY-APSAA_MICROPHONE_22382813",
+      "dataset_id": "APSAA_MICROPHONE_SECONDARY_SOFTWARE",
+      "title": "Microphone-Derived Respiratory Rhythm Organization During Sleep: Event-Specific Disruption and Cross-Modal Convergence With Oximetry",
+      "doi": "10.5281/zenodo.22382813",
+      "source_url": "https://zenodo.org/records/22382813",
+      "known_source_aliases": [
+        {
+          "source_url": "https://zenodo.org/records/22373186",
+          "scope": "Exact provider version/concept or linked primary source; not a separate original cohort."
+        },
+        {
+          "source_url": "https://zenodo.org/records/22373187",
+          "scope": "Exact provider version/concept or linked primary source; not a separate original cohort."
+        }
+      ],
+      "status": "EXCLUDED_SECONDARY_APSAA_CODE_NO_NEW_ORIGINALS",
+      "finding": "Full46374-byteZIP provider MD5/CRC and19 internal SHA256 entries pass. Code plus aggregate result registry only; original APSAA and required derived window inputs absent. Author states reuse of32 APSAA nights/no new data; exact source DOI remains pending in its own README. No new samples or independently proven participant matching.",
+      "next_step": "Revisit only a new application-free original quartet and timed manual-event release; no participant count inferred from publication metadata."
+    },
+    {
+      "work_id": "PRIMARY-ICP_FIGSHARE26621764",
+      "dataset_id": "ICP_APNEA_PUBLISHED_SUPPLEMENT",
+      "title": "Additional file1: Transient intracranial pressure elevations (B waves) are associated with sleep apnea",
+      "doi": "10.6084/m9.figshare.26621764.v1",
+      "source_url": "https://api.figshare.com/v2/articles/26621764",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_PDF_FIGURES_AND_SUMMARIES_NO_NATIVE_RECORDINGS",
+      "finding": "Full1343243-bytePDF matches provider MD5;12pages text-read,10figure captions and3tables, zero embedded files. Summary/patient tables and rendered traces do not supply original quartet arrays or native event timing. Original article access policy was not established from this supplement alone.",
+      "next_step": "Revisit only a new application-free original quartet and timed manual-event release; no participant count inferred from publication metadata."
+    },
+    {
+      "work_id": "PRIMARY-REDUCED_PSG_22839133",
+      "dataset_id": "APNEA_ECG_REDUCED_PSG_SECONDARY_PAPER",
+      "title": "Automated Obstructive Sleep Apnea Detection Using Reduced Polysomnography Channels",
+      "doi": "10.5281/zenodo.22839133",
+      "source_url": "https://zenodo.org/records/22839133",
+      "known_source_aliases": [
+        {
+          "source_url": "https://zenodo.org/records/22839132",
+          "scope": "Exact provider version/concept or linked primary source; not a separate original cohort."
+        }
+      ],
+      "status": "ALIAS_APNEA_ECG_PAPER_MINUTE_LABELS_NO_NEW_RECORDS",
+      "finding": "Full475637-byte8-pagePDF matches provider MD5. Methods explicitly use the8 Apnea-ECG respiratory records and minute-presence labels; no new clinical cohort. Current10s event targets cannot be established by treating a positive minute as continuous apnea. Canonical work item DC-2cf622c1793c remains held for event supervision.",
+      "next_step": "Revisit only a new application-free original quartet and timed manual-event release; no participant count inferred from publication metadata."
+    },
+    {
+      "work_id": "PRIMARY-OSF_DZSRP_EFFORT",
+      "dataset_id": "OSF_RESPIRATORY_EFFORT_PREREGISTRATION",
+      "title": "Respiratory effort before and after scored sleep-disordered breathing events in home polygraphy and laboratory polysomnography",
+      "doi": "10.17605/osf.io/dzsrp",
+      "source_url": "https://osf.io/dzsrp/",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_PUBLIC_PREREGISTRATION_NO_ORIGINAL_FILES",
+      "finding": "Public registration references322 clinical PSGs, about515 home PGs lacking abdominal belt, and DUA-controlled LOFT-HF. Exhausted public storage/child inventories contain zero files/nodes. Related project401; no access workaround. Cohort counts are not public original-file counts.",
+      "next_step": "Revisit only a new application-free original quartet and timed manual-event release; no participant count inferred from publication metadata."
+    },
+    {
+      "work_id": "PRIMARY-TAA_RESP_ARXIV2604_22907",
+      "dataset_id": "TAA_RESP_FINGERTIP_CLINICAL_PAPER",
+      "title": "Fingertip Micro-Motion as a Source of Respiratory Information During Sleep Using Triaxial Accelerometers",
+      "doi": "10.48550/arxiv.2604.22907",
+      "source_url": "https://arxiv.org/html/2604.22907",
+      "known_source_aliases": [
+        {
+          "source_url": "https://github.com/hautiengwu2/TAA-resp",
+          "scope": "Exact provider version/concept or linked primary source; not a separate original cohort."
+        }
+      ],
+      "status": "EXCLUDED_LINKED_REPO_CODE_ONLY_NO_CLINICAL_ORIGINALS",
+      "finding": "Full584978-byte latest article read and linked repo pinned at0fefa5b6f059d01427fe2aad30448619532dd1fd. Complete tree has README, annotation GUI and70198-bytecodeZIP; all3Git blob hashes pass, ZIP CRC/member inventory contains code/macOS metadata only. Clinical PSG/accelerometer originals and event files absent from this repository. Quality labels in GUI are not respiratory event truth.",
+      "next_step": "Revisit only a new application-free original quartet and timed manual-event release; no participant count inferred from publication metadata."
+    }
+  ],
+  "existing_source_alias_updates": [],
+  "primary_content_evidence": "round208_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Four new complete EDFs and one HDF independently checked. Six primary deposits examined through native software archives, two complete PDFs, an article and public preregistration inventories. Expanded discovery beyond Dataset resource type adds1088 metadata DOIs, not samples. No new admission.",
+  "not_a_global_exhaustion_claim": true
+}

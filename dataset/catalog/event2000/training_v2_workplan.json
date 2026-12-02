@@ -44,12 +44,12 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE",
-      "latest_evidence": "evidence/round207_training_v2_source_reviews.json",
+      "latest_evidence": "evidence/round208_training_v2_source_reviews.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
       "latest_OSF_provider_evidence": "evidence/round192_primary_file_scope.json",
-      "latest_metadata_routing_evidence": "evidence/round207_metadata_family_routing_scope.json",
+      "latest_metadata_routing_evidence": "evidence/round208_metadata_family_routing_scope.json",
       "latest_OSF_routing_evidence": "evidence/round192_OSF_queue_routing_scope.json"
     },
     {
@@ -66,17 +66,17 @@
     },
     {
       "id": "dreem_all81_complete_archive_and_schema",
-      "status": "DODH_COMPLETE_DODO_RUNNING_59_OF81_SCHEMAS_CHECKED",
-      "latest_evidence": "evidence/round207_acquisition_scope.json",
+      "status": "DODH_COMPLETE_DODO_RUNNING_60_OF81_SCHEMAS_CHECKED",
+      "latest_evidence": "evidence/round208_acquisition_scope.json",
       "goal_count": 0,
       "current_worker_pid": 3706532,
       "completed_DODH_worker_pid": 3770376,
-      "completed_increment_worker_pid": 4066638
+      "completed_increment_worker_pid": 4072962
     },
     {
       "id": "dcsm_all255_complete_edf_annotation_scope",
-      "status": "RUNNING_SOLE_RESUME3936809_168_INDEPENDENT_87_PENDING",
-      "latest_evidence": "evidence/round207_acquisition_scope.json",
+      "status": "RUNNING_SOLE_RESUME3936809_172_INDEPENDENT_83_PENDING",
+      "latest_evidence": "evidence/round208_acquisition_scope.json",
       "goal_count": 0,
       "current_worker_pid": 3936809
     },
@@ -137,15 +137,21 @@
     },
     {
       "id": "datacite569_primary_metadata_routing",
-      "status": "ACTIVE268_UNRESOLVED_METADATA_FAMILIES",
-      "latest_evidence": "evidence/round207_metadata_family_routing_scope.json",
+      "status": "ACTIVE928_UNRESOLVED_METADATA_FAMILIES",
+      "latest_evidence": "evidence/round208_metadata_family_routing_scope.json",
       "goal_count": 0,
-      "metadata_DOIs": 755,
+      "metadata_DOIs": 1843,
       "families": 442,
-      "known_families": 174,
-      "unresolved_families": 268,
+      "known_families": 185,
+      "unresolved_families": 928,
       "historical_round182_confirmed_new_source_reviews": 3,
-      "historical_round182_explicit_alias_bindings": 9
+      "historical_round182_explicit_alias_bindings": 9,
+      "metadata_families": 1113,
+      "required_input_snapshots": [
+        "round182/datacite_primary_discovery.json",
+        "round183/channel_metadata_discovery.json",
+        "round208/non_dataset_metadata_discovery.json"
+      ]
     },
     {
       "id": "dreem4_incremental_prefix_member_schemas_round183",
@@ -194,6 +200,17 @@
       "status": "COMPLETE_NO_UNPROCESSED_VIABLE_THERMAL_CANDIDATE_WITHIN_EXISTING_BOUNDS",
       "latest_evidence": "evidence/round190_psg_audio_hold_bounds_reconciliation.json",
       "goal_count": 0
+    },
+    {
+      "id": "datacite_non_dataset_primary_pagination_208",
+      "status": "ACTIVE_FIRST500_OF3117_METADATA_ENTRIES_RETRIEVED",
+      "query": "(polysomnograph* OR polygraphy) AND NOT types.resourceTypeGeneral:Dataset",
+      "sort": "-created",
+      "page_size": 500,
+      "next_page": 2,
+      "unretrieved_at_snapshot": 2617,
+      "latest_evidence": "evidence/round208_non_dataset_discovery_scope.json",
+      "next_step": "Fetch remaining pages with response hash receipts; exact DOI/version normalization and individual native-file review required. Not native dataset counts."
     }
   ],
   "excluded": [
@@ -204,7 +221,7 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 207,
+  "latest_completed_search_round": 208,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json"
