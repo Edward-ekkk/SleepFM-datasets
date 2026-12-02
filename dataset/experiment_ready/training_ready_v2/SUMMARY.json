@@ -1,19 +1,19 @@
 {
-  "status": "METRICS_COMPLETE",
+  "status": "METRICS_COMPLETE_WITH_BOUND_ADAPTATION_REVISION",
   "policy_id": "training_ready_v2_4h_80_80",
   "reviewed_original_records": 1475,
   "accepted": {
-    "records": 1093,
-    "supervised_windows": 2587309,
-    "unique_supervised_target_hours": 7186.969444444445,
-    "positive_windows": 263502,
-    "negative_windows": 2323807,
-    "records_with_both_classes": 1084,
+    "records": 1108,
+    "supervised_windows": 2614494,
+    "unique_supervised_target_hours": 7262.483333333334,
+    "positive_windows": 267744,
+    "negative_windows": 2346750,
+    "records_with_both_classes": 1099,
     "all_negative_records": 9,
     "all_positive_records": 0
   },
-  "held_records": 382,
-  "remaining_to_2000": 907,
+  "held_records": 367,
+  "remaining_to_2000": 892,
   "per_dataset": {
     "APSAA": {
       "legacy_records": 32,
@@ -50,12 +50,12 @@
     },
     "PSG_AUDIO": {
       "legacy_records": 278,
-      "records": 4,
-      "supervised_windows": 6466,
-      "unique_supervised_target_hours": 17.961111111111112,
-      "positive_windows": 1612,
-      "negative_windows": 4854,
-      "records_with_both_classes": 4,
+      "records": 19,
+      "supervised_windows": 33651,
+      "unique_supervised_target_hours": 93.475,
+      "positive_windows": 5854,
+      "negative_windows": 27797,
+      "records_with_both_classes": 19,
       "all_negative_records": 0,
       "all_positive_records": 0
     },
@@ -135,6 +135,16 @@
       "all_negative_records": 0,
       "all_positive_records": 0
     },
+    "adult_PSG_Audio_thermal_original_RML_manual_reference": {
+      "records": 15,
+      "supervised_windows": 27185,
+      "unique_supervised_target_hours": 75.51388888888889,
+      "positive_windows": 4242,
+      "negative_windows": 22943,
+      "records_with_both_classes": 15,
+      "all_negative_records": 0,
+      "all_positive_records": 0
+    },
     "adult_stroke_nasal_pressure_1s_labels": {
       "records": 24,
       "supervised_windows": 67932,
@@ -167,16 +177,20 @@
     }
   },
   "rejection_reason_occurrences_overlap": {
-    "SUPERVISION_LT_4H": 319,
-    "SUPERVISED_WINDOWS_LT_1440": 319,
-    "SIGNAL_WINDOW_COVERAGE_LT_80PCT": 340,
+    "SUPERVISION_LT_4H": 310,
+    "SUPERVISED_WINDOWS_LT_1440": 310,
+    "SIGNAL_WINDOW_COVERAGE_LT_80PCT": 325,
     "KNOWN_LABEL_FRACTION_LT_80PCT": 66,
     "SEPARATE_NEONATAL_DOMAIN_NOT_ADULT_GOAL": 19
   },
   "duplicate_record_keys": 0,
   "duplicate_normalized_signal_hashes": 0,
-  "new_cross_cohort_waveform_dedup_performed": false,
+  "new_cross_cohort_waveform_dedup_performed": true,
   "inherited_dedup_scope": "All registered5542 MESA/MrOS waveforms and batch-specific public comparators; SHHS8020 container hashes only, not full-waveform comparison.",
   "automatic_cross_domain_pooling": false,
-  "new_training_or_split_assignment": false
+  "new_training_or_split_assignment": false,
+  "recovered_previously_held_originals": 15,
+  "new_canonical_originals": 0,
+  "initial_selection_history": "history/initial_1475/SUMMARY.json",
+  "new_dedup_scope": "15recovered originals;5542MESA/MrOS waveforms and1630public signal representations/1615canonical originals. Native32 candidate count0; bounded screening is not participant identity proof."
 }

@@ -1,10 +1,10 @@
 # PSG_AUDIO：当前准入状态
 
-2026-12-02新标准：**4条训练质量准入**；旧技术事件池278条，历史信号推理池283条。只以新registry计数。
+2026-12-02新标准：**19条训练质量准入（4条鼻压力、15条热敏）**；旧技术事件池278条，历史信号推理池283条。只以新registry计数。
 
 [逐记录原始/有效时长、窗口数与排除原因](../../training_ready_v2/records/PSG_AUDIO.md) · [新标准与读取器](../../training_ready_v2/README.md)。
 
-本来源必须选择域 `adult_PSG_Audio_nasal_pressure_original_RML_manual_reference`。原始通道、采集、事件定义及许可详见下方来源说明。
+4条鼻压力记录选择域 `adult_PSG_Audio_nasal_pressure_original_RML_manual_reference`；15条热敏记录选择域 `adult_PSG_Audio_thermal_original_RML_manual_reference`。这15条是旧未入选夜晚的重新适配，人工掩码/原始文件不变，不增加历史原始采集数。详见[适配修订及参考名称说明](../../training_ready_v2/README.md#同一原始记录的适配修订)。原始通道、采集、事件定义及许可详见下方来源说明。
 
 
 

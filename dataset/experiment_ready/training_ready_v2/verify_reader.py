@@ -7,6 +7,7 @@ import numpy as np
 def main():
     p=argparse.ArgumentParser();p.add_argument('--root',type=Path,required=True);p.add_argument('--datasets',nargs='+',required=True)
     p.add_argument('--output',type=Path,required=True);p.add_argument('--apsaa-roots',type=Path,nargs='*',default=[])
+    p.add_argument('--record-keys',nargs='+',help='Exercise only this explicit subset; all active held records are still checked.')
     args=p.parse_args();root=args.root.resolve();sys.path.insert(0,str(root))
     from experiment_ready.training_ready_v2.reader import TrainingWindowDataset
     from experiment_ready.training_ready_v2.audit import sha
@@ -14,6 +15,9 @@ def main():
     rows=[json.loads(l) for l in (folder/'registry.jsonl').read_text().splitlines()]
     held=[json.loads(l) for l in (folder/'held_records.jsonl').read_text().splitlines()]
     chosen=[r for r in rows if r['dataset_id'] in args.datasets];results=[]
+    if args.record_keys:
+        chosen=[r for r in chosen if r['record_key'] in args.record_keys]
+        assert {r['record_key'] for r in chosen}==set(args.record_keys)
     assert chosen
     for r in chosen:
         kwargs=dict(dataset_id=r['dataset_id'],record_ids=[r['record_id']],domain=r['required_domain'],dataset_root=root,max_cached_records=1)
@@ -47,7 +51,7 @@ def main():
     else:raise AssertionError('WRONG_DOMAIN_ALLOWED')
     result={'status':'PASS','scope':'All selected records constructed, exact class/window totals checked; first/middle/last and class examples read. Not an all-window reread or new model fit.',
       'accepted_records_exercised':len(results),'per_dataset':dict(Counter(r['record_key'].split(':')[0] for r in results)),
-      'all_382_held_records_rejected':rejected==382,'wrong_domain_rejected':True,'reader_sha256':sha(folder/'reader.py'),
+      'held_records_checked':len(held),'all_active_held_records_rejected':rejected==len(held),'wrong_domain_rejected':True,'reader_sha256':sha(folder/'reader.py'),
       'registry_sha256':sha(folder/'registry.jsonl'),'records':results}
     args.output.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8');print(json.dumps({k:v for k,v in result.items() if k!='records'}),flush=True)
 

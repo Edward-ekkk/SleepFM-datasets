@@ -1,0 +1,41 @@
+{
+  "schema": "held_original_adaptation_revisions_v1",
+  "policy_sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+  "initial_metrics_sha256": "8043be10884919eec535f00a2deba88999ae268c59e18305b3abd28f4b819c9a",
+  "recovered_original_records": 15,
+  "history_manifest": "history/initial_1475/HISTORY.json",
+  "history_manifest_sha256": "6a04e866e7a77bd1d615c0fc3b0e4fd139e20f0404bab53c74df3ad37f871eb6",
+  "revisions": [
+    {
+      "revision_id": "PSG_AUDIO_THERMAL_HELD_RECOVERY_20261202",
+      "status": "FINAL_VERIFIED_ADAPTATION",
+      "records": 15,
+      "new_canonical_originals": 0,
+      "source_admission": "experiment_ready/event2000_psgaudio_thermal_v2_b000/admission.json",
+      "source_admission_sha256": "0693ce94ab7ea65777b568b92b2fa07086aaceebc5418fbea8e7fb45843a3f8a",
+      "files_sha256": {
+        "admission.json": "0693ce94ab7ea65777b568b92b2fa07086aaceebc5418fbea8e7fb45843a3f8a",
+        "registry.jsonl": "4535790fc57c0c8fe90d98a50d37067ed91f2e739d74cb7f5a2db575325de062",
+        "reader.py": "c92cf4c4ad7aea767ad978103a32c2a334d3fe43b1d17d173528053887a2638f",
+        "payloads.jsonl": "9c0df88ad16db1b4154857dcff4d18b8d9b13263b8c02f18ae081f7fb669febc",
+        "original_held_recovery_lineage.json": "896ad955fbcac5586c608c851f66e7f2e307770044f570dd308f03a70edec8b6",
+        "source_identity_grouping.json": "0470f754139d358f1039a4509b411a50d7a53f0eb89fbb7aed8b9079c3e150ab",
+        "native_source_validation.jsonl": "5e8b9581eca3eb18432a4c3e1d29458a8f32445e6abb35bd55548a6c42a7988b",
+        "actual_CURRENT_candidate_validation.jsonl": "a3f60a8d5f1f2bd888fcad83c1949d738866aa1a6d86b80483f1f632cab3aa69",
+        "duplicate_review.json": "b4ccd9c27e4a8892c342be49ec313ebd92780ba47cd6d74fec6b49db1c9f668e",
+        "final_reader_CPU_validation.json": "1a43f224ea7973e9b65eb876c8418d53f69b768185bcf50df9fe13b55c8d71a5",
+        "training_quality_metrics.jsonl": "86504c016fea481548b8d9b36ff1e337c941609ddfd56c49b4526d2a0bd3121e",
+        "publication_verification.json": "8dc6d0694b66f0f642104759fc5aa2a9bef2ba969238baa44315165a699f432f"
+      },
+      "reference_name_aliases": {
+        "PSG_AUDIO:00001626-100507": {
+          "original_reference": "original_RML_manual_events_all_ChannelFail_unknown_v2",
+          "source_reader_reference": "original_RML_manual_events_v1",
+          "event_masks32_sha256": "93cf63ffef68a1aad26a4e0e3f86bf34b0f4aeb74b674e15b49afadc9e837332",
+          "channel_failure_reference_policy": "All explicit User ChannelFail intervals are unknown in reference coverage; source endpoints retained. Accept absent Machine flag as a quality exclusion only; allow exactly one second beyond verified record end, intersect for masking without moving any event.",
+          "reason": "The generic thermal builder retained its v1 reader identifier for this record. Actual known/positive masks remain byte-identical to the stricter original all-ChannelFail-unknown v2 reference. This is an explicit naming alias, not a label-policy relaxation."
+        }
+      }
+    }
+  ]
+}

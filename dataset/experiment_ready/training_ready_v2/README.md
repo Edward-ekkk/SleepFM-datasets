@@ -1,6 +1,6 @@
 # 按训练质量重新筛选的记录
 
-2026-12-02：原1,475条技术可读记录逐条复查，**1,093条通过新训练质量门槛，382条未入选**。目标2,000条，仍缺907条。计数单位为规范原始采集记录，不是独立人数、滑窗或评分版本。
+2026-12-02：原1,475条技术可读记录逐条复查后，结合15条同一原始记录的实测热敏气流适配修订，当前 **1,108条通过、367条未入选**。目标2,000条，仍缺892条。计数单位为规范原始采集记录，不是独立人数、滑窗或评分版本。
 
 ## 固定准入标准
 
@@ -22,21 +22,29 @@
 |[APSAA](records/APSAA.md)|32|31|1|73,296|203.60|
 |[OSASUD](records/OSASUD.md)|30|24|6|67,932|188.70|
 |[PHYSIONET_2018](records/PHYSIONET_2018.md)|993|978|15|2,310,250|6417.36|
-|[PSG_AUDIO](records/PSG_AUDIO.md)|278|4|274|6,466|17.96|
+|[PSG_AUDIO](records/PSG_AUDIO.md)|278|19|259|33,651|93.48|
 |[PSG_IPA](records/PSG_IPA.md)|10|0|10|0|0.00|
 |[UCDDB](records/UCDDB.md)|25|25|0|57,093|158.59|
 |[isleeps_combined](records/isleeps_combined.md)|88|31|57|72,272|200.76|
 |[neonatal_robin](records/neonatal_robin.md)|19|0|19|0|0.00|
 
-通过记录共 **2,587,309个监督窗口、7,186.97小时不重复目标时间**；阴性2,323,807，阳性263,502。完整逐记录结果按上表链接查看。未入选原因有重叠，不能把各原因次数相加当成独立记录数。
+通过记录共 **2,614,494个监督窗口、7,262.48小时不重复目标时间**；阴性2,346,750，阳性267,744。完整逐记录结果按上表链接查看。未入选原因有重叠，不能把各原因次数相加当成独立记录数。
 
-**1,093条不是可无条件混合训练的同质队列。** 其中978条PhysioNet2018属于气流类型未明确、诊断/CPAP混合域，应单独做域实验；其余115条也分热敏、鼻压力、卒中及呼吸多导域。准入只保证本项目已核实的原生事件窗口接口及质量门槛，未证明与MESA/MrOS的AHI3A、设备或人群等价。APSAA的31条需先按官方条款重建私有缓存，不能直接从GitHub取得波形。
+**1,108条不是可无条件混合训练的同质队列。** 其中978条PhysioNet2018属于气流类型未明确、诊断/CPAP混合域，应单独做域实验；其余130条也分热敏、鼻压力、卒中及呼吸多导域。准入只保证本项目已核实的原生事件窗口接口及质量门槛，未证明与MESA/MrOS的AHI3A、设备或人群等价。APSAA的31条需先按官方条款重建私有缓存，不能直接从GitHub取得波形。
+
+## 同一原始记录的适配修订
+
+初次审核为1,093条通过、382条未入选，保存在[初审历史](history/initial_1475/SUMMARY.json)。15条PSG-Audio记录改用同次采集的真实Thermistor通道后通过同一质量门槛，新增27,185个监督窗、75.5138889小时目标时间。原EDF/RML、人工事件掩码、事件区间和原始人组保持一致。旧鼻压力适配不作为另一条夜晚计数。
+
+[ADAPTATION_REVISIONS.json](ADAPTATION_REVISIONS.json)绑定旧未入选记录、原生证据、新计划统计、完整去重、全部源读取窗口及匿名发布验证；[源批次](../event2000_psgaudio_thermal_v2_b000/README.md)保存真实文件。所有15条的旧、新人工掩码文件SHA256相同。记录`00001626-100507`旧参考名为`original_RML_manual_events_all_ChannelFail_unknown_v2`，通用热敏读取器使用`original_RML_manual_events_v1`标识；修订明确记录这个名称映射，其实际掩码仍按全部ChannelFail区间置未知，未放宽标签规则。
+
+新增15条使用域`adult_PSG_Audio_thermal_original_RML_manual_reference`。当前PSG-Audio共19条：4条鼻压力、15条热敏，分别指定域。准入核验器会重新计算15个计划，并拒绝未知原始ID、重复适配、未完成发布或改变原始标签的修订。
 
 ## 清单与读取
 
-- [registry.jsonl](registry.jsonl)：仅1,093条入选记录，含窗口/时长/类别/来源哈希及必选域。
-- [ALL_RECORD_METRICS.jsonl](ALL_RECORD_METRICS.jsonl)：全部1,475条精确统计。
-- [held_records.jsonl](held_records.jsonl)：382条未入选及原因。
+- [registry.jsonl](registry.jsonl)：仅1,108条入选记录，含窗口/时长/类别/来源哈希及必选域。
+- [ALL_RECORD_METRICS.jsonl](ALL_RECORD_METRICS.jsonl)：初次1,475条精确统计，保持字节不变；当前15条替代结果由修订清单绑定。
+- [held_records.jsonl](held_records.jsonl)：367条未入选及原因。
 - [SUMMARY.json](SUMMARY.json)：逐来源、逐域、类别和去重范围。
 - [METRICS_VERIFICATION.json](METRICS_VERIFICATION.json)：全部窗口计划逐件SHA256复核及统计验证。
 - [READER_VERIFICATION.json](READER_VERIFICATION.json)：本轮读取测试范围和结果。

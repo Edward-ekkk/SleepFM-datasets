@@ -5,11 +5,11 @@
   "admission_policy": "training_ready_v2_4h_80_80",
   "active_training_registry": "training_ready_v2/registry.jsonl",
   "active_training_admission": "training_ready_v2/admission.json",
-  "active_training_admission_sha256": "c189424a647a2a447e1aed5cb6b6da1d78a0375f64d916e84a97b201a63af077",
+  "active_training_admission_sha256": "af2611c0525193399548387bdf70552b5f7377e88de9de82f671188ff0b7812e",
   "active_training_reader": "training_ready_v2/reader.py",
-  "total_event_records_not_independent_people": 1093,
-  "total_supervised_windows_one_reference_per_record": 2587309,
-  "unique_supervised_target_hours": 7186.969444444445,
+  "total_event_records_not_independent_people": 1108,
+  "total_supervised_windows_one_reference_per_record": 2614494,
+  "unique_supervised_target_hours": 7262.483333333334,
   "historical_technical_event_records_not_current_admission": 1475,
   "historical_inference_records_not_training_admitted": 1613,
   "historical_source_batch_index": "training_ready_v2/source_technical_index.json",
@@ -18,13 +18,13 @@
     "APSAA": 31,
     "OSASUD": 24,
     "PHYSIONET_2018": 978,
-    "PSG_AUDIO": 4,
+    "PSG_AUDIO": 19,
     "PSG_IPA": 0,
     "UCDDB": 25,
     "isleeps_combined": 31,
     "neonatal_robin": 0
   },
-  "remaining_to_target": 907,
+  "remaining_to_target": 892,
   "automatic_pooling_across_sensor_or_label_domains": false,
   "existing_training_splits_changed": false,
   "old_batch_FINAL_status_is_not_training_quality_admission": true,
@@ -32,5 +32,8 @@
   "notes": [
     "The old batches key is intentionally absent so old aggregation scripts fail closed.",
     "Only the active v2 registry counts toward the goal. Historical source artifacts remain byte-exact."
-  ]
+  ],
+  "adaptation_revisions": "training_ready_v2/ADAPTATION_REVISIONS.json",
+  "recovered_previously_held_records": 15,
+  "new_canonical_originals": 0
 }

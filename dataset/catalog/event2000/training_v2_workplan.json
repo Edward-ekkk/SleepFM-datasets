@@ -1,8 +1,8 @@
 {
   "status": "ACTIVE",
   "goal": 2000,
-  "admitted": 1093,
-  "remaining": 907,
+  "admitted": 1108,
+  "remaining": 892,
   "policy": "../../experiment_ready/training_ready_v2/POLICY.json",
   "admission_rule": "Every original record must pass inherited integrity/clock/channel/label/dedup/model gates AND4h/80/80 before publication/counting.",
   "search_sources": [
@@ -48,8 +48,8 @@
     },
     {
       "id": "verify_new_candidates_in_native_clock_then_v2",
-      "status": "ISOLATED_CACHE_DEDUP_RERUN_AND_READER_QUEUED",
-      "latest_evidence": "evidence/round160_progress_and_queue.json",
+      "status": "15THERMAL_SOURCE_AND_REVISION_CHECKS_PASS",
+      "latest_evidence": "evidence/round161_progress.json",
       "inspector": "../../scripts/inspect_candidate_training_quality.py"
     },
     {
@@ -69,6 +69,6 @@
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
   "latest_completed_search_round": 158,
   "github_pending_queue": "evidence/github_round158_pending_candidates.json",
-  "latest_completed_recovery_round": 160,
-  "latest_recovery_evidence": "evidence/round160_progress_and_queue.json"
+  "latest_completed_recovery_round": 161,
+  "latest_recovery_evidence": "evidence/round161_progress.json"
 }
