@@ -1,0 +1,1902 @@
+{
+  "round": 178,
+  "source": {
+    "work_id": "HF178-Feng613/MASS-EX",
+    "dataset_id": "SOURCE_HF_Feng613_MASS_EX",
+    "title": "MASS-EX expert annotations for interpretable sleep staging",
+    "source_url": "https://huggingface.co/datasets/Feng613/MASS-EX",
+    "status": "EXCLUDED_EXISTING_MASS_STAGE_RATIONALES_WITHOUT_ORIGINAL_SIGNALS",
+    "finding": "Complete74-file inventory and all62 annotation CSV bodies verified against pinned Gitblob/LFS hashes.59,317 rows have existing MASS SS3 subject IDs and contiguous epoch indices;59,193 have rule identifiers and5,006 have rationale text. README explicitly supplies stage annotations only, with raw PSG obtainable separately through MASS application/data-use conditions. Expert-reviewed model-assisted stage explanations are not manual respiratory-event intervals; original quartet and clock are not provided.",
+    "next_step": "Do not count62subjects or59,317epochs as new recordings. Reopen only authoritative application-free native quartet/manual respiratory-event release."
+  },
+  "complete_annotation_scope": {
+    "checked_UTC": "2026-12-02T15:20:19.664389+00:00",
+    "repository_id": "Feng613/MASS-EX",
+    "commit": "8ebc578d97cc1e6be290d0ae3015790722f55bf9",
+    "complete_annotation_files": 62,
+    "whole_bytes": 9543372,
+    "rows": 59317,
+    "with_rule_identifier": 59193,
+    "with_reasoning_text": 5006,
+    "subjects": 62,
+    "all_epoch_indices_contiguous": true,
+    "files": [
+      {
+        "file": "annotations/coarse/01-03-0006.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0006.csv",
+        "bytes": 32417,
+        "sha256": "c0eb371f4506da5570999e1b25a858a528561528de43da27ae58400c2f636d67",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 803,
+        "subjects": [
+          "01-03-0006"
+        ],
+        "stage_counts": {
+          "W": 61,
+          "N1": 96,
+          "N2": 442,
+          "N3": 71,
+          "R": 133
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 802,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 801,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0007.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0007.csv",
+        "bytes": 33995,
+        "sha256": "b2ace752122b1527db064d256a9c2aaddcc04bbeb43a1cbd24b9eee5ac182fc9",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 841,
+        "subjects": [
+          "01-03-0007"
+        ],
+        "stage_counts": {
+          "W": 96,
+          "N1": 46,
+          "N2": 375,
+          "N3": 187,
+          "R": 137
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 840,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 839,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0008.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0008.csv",
+        "bytes": 36453,
+        "sha256": "5a9d74c67ae4301aab108249d83e882f339d36a2e58c2750443f1b878ce684b8",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 900,
+        "subjects": [
+          "01-03-0008"
+        ],
+        "stage_counts": {
+          "W": 26,
+          "N1": 23,
+          "N2": 423,
+          "N3": 309,
+          "R": 119
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 899,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 898,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0009.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0009.csv",
+        "bytes": 38848,
+        "sha256": "18b9c3ec8dc0d9cc0faf04ff33c64b8ca61a90c31465b4b810b5e7df923d3665",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 954,
+        "subjects": [
+          "01-03-0009"
+        ],
+        "stage_counts": {
+          "W": 239,
+          "N2": 505,
+          "N1": 95,
+          "N3": 79,
+          "R": 36
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 953,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 952,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0010.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0010.csv",
+        "bytes": 38476,
+        "sha256": "f76cb9a328ab42e3b4a052f8a8184e6ec1f1803564322a2b772de5f3e9ee98aa",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 961,
+        "subjects": [
+          "01-03-0010"
+        ],
+        "stage_counts": {
+          "W": 21,
+          "N1": 19,
+          "N2": 440,
+          "N3": 230,
+          "R": 251
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 960,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 959,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0011.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0011.csv",
+        "bytes": 38733,
+        "sha256": "4b1cfd0ff8a7dd7f1f1eb32e1ff8fc1dd33eba358a903a5f3a9eec9f16d6e85a",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 963,
+        "subjects": [
+          "01-03-0011"
+        ],
+        "stage_counts": {
+          "W": 41,
+          "N1": 38,
+          "N2": 513,
+          "N3": 169,
+          "R": 202
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 962,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 961,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0012.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0012.csv",
+        "bytes": 33621,
+        "sha256": "386e6a7b35abf93361432ca8776a160d69066575b5d2c4e13d698443b93492cf",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 833,
+        "subjects": [
+          "01-03-0012"
+        ],
+        "stage_counts": {
+          "W": 121,
+          "N1": 36,
+          "N2": 412,
+          "N3": 135,
+          "R": 129
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 832,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 831,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0013.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0013.csv",
+        "bytes": 38453,
+        "sha256": "903605e757c07f143ea24788ef947a07d1a7df09a7a74c07cad4443c65313071",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 949,
+        "subjects": [
+          "01-03-0013"
+        ],
+        "stage_counts": {
+          "W": 81,
+          "N1": 127,
+          "N2": 594,
+          "N3": 19,
+          "R": 128
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 948,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 947,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0014.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0014.csv",
+        "bytes": 43855,
+        "sha256": "0bbb46db14242098d02f810ffb98a12d90184075a493623f98aacc4d23c1bf33",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1074,
+        "subjects": [
+          "01-03-0014"
+        ],
+        "stage_counts": {
+          "W": 257,
+          "N1": 152,
+          "N2": 529,
+          "N3": 30,
+          "R": 106
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1073,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1072,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0015.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0015.csv",
+        "bytes": 38953,
+        "sha256": "5f71403912165d03febb677e76798b6c34d4d271d1ce2207b51c2628a2da9cf1",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 965,
+        "subjects": [
+          "01-03-0015"
+        ],
+        "stage_counts": {
+          "W": 42,
+          "N1": 77,
+          "N2": 570,
+          "N3": 100,
+          "R": 176
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 964,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 963,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0016.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0016.csv",
+        "bytes": 41292,
+        "sha256": "a07bd1765e9775a5a52967a36ab6f5cd41338e24799b29421931bddf5bc733d3",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1021,
+        "subjects": [
+          "01-03-0016"
+        ],
+        "stage_counts": {
+          "W": 172,
+          "N1": 120,
+          "N2": 510,
+          "N3": 34,
+          "R": 185
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1020,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1019,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0017.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0017.csv",
+        "bytes": 38882,
+        "sha256": "d51851fb93e7f0bbd9dbe3a588416a49b7e86c893526fc87f8d8c7d79beee603",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 960,
+        "subjects": [
+          "01-03-0017"
+        ],
+        "stage_counts": {
+          "W": 123,
+          "N1": 93,
+          "N2": 591,
+          "N3": 24,
+          "R": 129
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 959,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 958,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0018.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0018.csv",
+        "bytes": 42925,
+        "sha256": "02eea757307dc4cc58b67d2fad8cbc525ce8584e08c6af4a9f2b7e4c1ad1d0fa",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1055,
+        "subjects": [
+          "01-03-0018"
+        ],
+        "stage_counts": {
+          "W": 125,
+          "N1": 60,
+          "N2": 569,
+          "N3": 157,
+          "R": 144
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1054,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1053,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0019.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0019.csv",
+        "bytes": 38790,
+        "sha256": "27539a8b7f141186bb1357a5686ab84662fc5bfdf2562ed25b5d5f7e10fd6490",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 960,
+        "subjects": [
+          "01-03-0019"
+        ],
+        "stage_counts": {
+          "W": 209,
+          "N1": 59,
+          "N2": 486,
+          "N3": 71,
+          "R": 135
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 959,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 958,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0020.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0020.csv",
+        "bytes": 43530,
+        "sha256": "e2075d6f864ab98dfb0d8b6ecd3f37477ef91d5798283a95627e9edc7b4df06a",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1077,
+        "subjects": [
+          "01-03-0020"
+        ],
+        "stage_counts": {
+          "W": 294,
+          "N1": 99,
+          "N2": 349,
+          "N3": 201,
+          "R": 134
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1076,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1075,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0021.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0021.csv",
+        "bytes": 35823,
+        "sha256": "5aaafff3a4408c6783119bc41c7258ddce4bf11563ee3bdb377ad941ab708bbb",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 888,
+        "subjects": [
+          "01-03-0021"
+        ],
+        "stage_counts": {
+          "W": 44,
+          "N1": 76,
+          "N2": 448,
+          "N3": 160,
+          "R": 160
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 887,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 886,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0022.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0022.csv",
+        "bytes": 40579,
+        "sha256": "0a5bcff2f34cf145b0bc612da736fe8408715be9a740ef68642ec6849b19333a",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1009,
+        "subjects": [
+          "01-03-0022"
+        ],
+        "stage_counts": {
+          "W": 30,
+          "N1": 41,
+          "N2": 496,
+          "N3": 211,
+          "R": 231
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1008,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1007,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0023.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0023.csv",
+        "bytes": 36093,
+        "sha256": "a116293da2ba8888cb347e681d8ff9a90d401e892ffcdb2f95394ea6bb6aaa1d",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 892,
+        "subjects": [
+          "01-03-0023"
+        ],
+        "stage_counts": {
+          "W": 47,
+          "N1": 45,
+          "N2": 551,
+          "N3": 86,
+          "R": 163
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 891,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 890,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0024.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0024.csv",
+        "bytes": 35284,
+        "sha256": "3b47634387c4d566e5cb5b4b5dea3f85bf20184eebe7cad73b1c71e19eeac94e",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 871,
+        "subjects": [
+          "01-03-0024"
+        ],
+        "stage_counts": {
+          "W": 159,
+          "N1": 149,
+          "N2": 413,
+          "N3": 7,
+          "R": 143
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 870,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 869,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0025.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0025.csv",
+        "bytes": 38785,
+        "sha256": "52a4c274aabc55938115b705d96579500a212f172724a480ac0a01761ffcbbc9",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 963,
+        "subjects": [
+          "01-03-0025"
+        ],
+        "stage_counts": {
+          "W": 45,
+          "N1": 88,
+          "N2": 516,
+          "N3": 110,
+          "R": 204
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 962,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 961,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0026.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0026.csv",
+        "bytes": 38398,
+        "sha256": "4ba0f728e4c0bf073a7281fc91c11367f52eac77908b2b89e8dadcb82e78a455",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 954,
+        "subjects": [
+          "01-03-0026"
+        ],
+        "stage_counts": {
+          "W": 138,
+          "N1": 57,
+          "N2": 524,
+          "N3": 80,
+          "R": 155
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 953,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 952,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0027.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0027.csv",
+        "bytes": 38173,
+        "sha256": "b94f39369e586cb4bad71e91c2608cf14ed94cc1e9a69c12cad9b1860ca5d69c",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 944,
+        "subjects": [
+          "01-03-0027"
+        ],
+        "stage_counts": {
+          "W": 155,
+          "N1": 74,
+          "N2": 567,
+          "N3": 5,
+          "R": 143
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 943,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 942,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0028.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0028.csv",
+        "bytes": 35809,
+        "sha256": "ed205fbd78c53a07b70cd4921f5af619c408579f2df793db893fa7ddbd33543c",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 891,
+        "subjects": [
+          "01-03-0028"
+        ],
+        "stage_counts": {
+          "W": 81,
+          "N1": 42,
+          "N2": 433,
+          "N3": 131,
+          "R": 204
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 890,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 889,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0029.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0029.csv",
+        "bytes": 41186,
+        "sha256": "2a3a801d63e6402f78d7c52cdc116463af0805f05de691e1d662955a27a1ee81",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1020,
+        "subjects": [
+          "01-03-0029"
+        ],
+        "stage_counts": {
+          "W": 111,
+          "N1": 61,
+          "N2": 560,
+          "N3": 142,
+          "R": 146
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1019,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1018,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0030.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0030.csv",
+        "bytes": 38726,
+        "sha256": "ecc5dfbda45fb5f4e040426b1ec54339c4e8d9a04f0c89073f3105abc6d2447d",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 959,
+        "subjects": [
+          "01-03-0030"
+        ],
+        "stage_counts": {
+          "W": 153,
+          "N1": 110,
+          "N2": 374,
+          "N3": 142,
+          "R": 180
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 958,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 957,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0031.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0031.csv",
+        "bytes": 43867,
+        "sha256": "3998c3322c1de4d9215d6f8145053a242f8f686643bdd822f6d21183ca5f8645",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1080,
+        "subjects": [
+          "01-03-0031"
+        ],
+        "stage_counts": {
+          "W": 231,
+          "N1": 93,
+          "N2": 601,
+          "N3": 29,
+          "R": 126
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1079,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1078,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0032.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0032.csv",
+        "bytes": 38701,
+        "sha256": "2d926ab0b882849ac65186e5d73aec65144be0edb57a4ad58aaa3b8104d57321",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 959,
+        "subjects": [
+          "01-03-0032"
+        ],
+        "stage_counts": {
+          "W": 203,
+          "N1": 87,
+          "N2": 485,
+          "N3": 41,
+          "R": 143
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 958,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 957,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0033.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0033.csv",
+        "bytes": 35874,
+        "sha256": "08b3ae6fd65d691713904d8d30baf5ec27e163ad9775166cc7595f2323a42ebe",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 880,
+        "subjects": [
+          "01-03-0033"
+        ],
+        "stage_counts": {
+          "W": 84,
+          "N1": 27,
+          "N2": 481,
+          "N3": 164,
+          "R": 124
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 879,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 878,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0034.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0034.csv",
+        "bytes": 36209,
+        "sha256": "1b1462d17c4da87832d50c5392b6354eca6e7855f9de03448fc0de74d255b382",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 898,
+        "subjects": [
+          "01-03-0034"
+        ],
+        "stage_counts": {
+          "W": 40,
+          "N1": 35,
+          "N2": 498,
+          "N3": 133,
+          "R": 192
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 897,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 896,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0035.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0035.csv",
+        "bytes": 39133,
+        "sha256": "24a194479088b64120d91afb47e5319e2f7e467c5199102331496f27571a8663",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 960,
+        "subjects": [
+          "01-03-0035"
+        ],
+        "stage_counts": {
+          "W": 211,
+          "N1": 179,
+          "N2": 362,
+          "N3": 140,
+          "R": 68
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 959,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 958,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0036.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0036.csv",
+        "bytes": 31285,
+        "sha256": "199cc9bf046361179ae215bfb3c3d975f9b07b394225d7be36fffd4d6c198836",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 776,
+        "subjects": [
+          "01-03-0036"
+        ],
+        "stage_counts": {
+          "W": 115,
+          "N1": 81,
+          "N2": 451,
+          "R": 129
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 775,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 774,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0037.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0037.csv",
+        "bytes": 41727,
+        "sha256": "e643bb4ce5e06c0136124ba39ce0cc9758c3cf9f5d15d61c18d00ed3ac9acca3",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1036,
+        "subjects": [
+          "01-03-0037"
+        ],
+        "stage_counts": {
+          "W": 296,
+          "N1": 70,
+          "N2": 381,
+          "N3": 93,
+          "R": 196
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1035,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1034,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0038.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0038.csv",
+        "bytes": 36238,
+        "sha256": "99f27c7c6e9e5d00c79862f983d23d461444f440d0e8c3beaf97fcd13fe55d03",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 902,
+        "subjects": [
+          "01-03-0038"
+        ],
+        "stage_counts": {
+          "W": 74,
+          "N1": 122,
+          "N2": 437,
+          "N3": 72,
+          "R": 197
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 901,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 900,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0039.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0039.csv",
+        "bytes": 33723,
+        "sha256": "7ca886e27c8405a49ddf59ec108eccd66b340dc8d604a07e6062488636ab0d30",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 830,
+        "subjects": [
+          "01-03-0039"
+        ],
+        "stage_counts": {
+          "W": 111,
+          "N1": 69,
+          "N2": 420,
+          "N3": 119,
+          "R": 111
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 829,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 828,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0040.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0040.csv",
+        "bytes": 41152,
+        "sha256": "ecd155a748cfaecddc47f86a899f98c5dd4804f1d176c68bb59e09088aa2f503",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1023,
+        "subjects": [
+          "01-03-0040"
+        ],
+        "stage_counts": {
+          "W": 61,
+          "N1": 97,
+          "N2": 400,
+          "N3": 198,
+          "R": 267
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1022,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1021,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0041.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0041.csv",
+        "bytes": 37909,
+        "sha256": "d5543857923aa0dd0175e7bef1bebf789d8a57f22c42df004265b1d99a2f5d04",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 942,
+        "subjects": [
+          "01-03-0041"
+        ],
+        "stage_counts": {
+          "W": 46,
+          "N1": 52,
+          "N2": 470,
+          "N3": 187,
+          "R": 187
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 941,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 940,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0042.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0042.csv",
+        "bytes": 38483,
+        "sha256": "b64db7aadafec51d0b7bdcc938103d7afbf338eb306ce922588533e3aae23199",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 960,
+        "subjects": [
+          "01-03-0042"
+        ],
+        "stage_counts": {
+          "W": 32,
+          "N1": 52,
+          "N2": 432,
+          "N3": 207,
+          "R": 237
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 959,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 958,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0044.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0044.csv",
+        "bytes": 39020,
+        "sha256": "f1c17f62f742c622f122702f6e9f9b1ff2192e9d9df36311936ee484db0a51d8",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 964,
+        "subjects": [
+          "01-03-0044"
+        ],
+        "stage_counts": {
+          "W": 65,
+          "N1": 95,
+          "N2": 514,
+          "N3": 140,
+          "R": 150
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 963,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 962,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0045.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0045.csv",
+        "bytes": 39518,
+        "sha256": "3f93c2bbf19c8e3406d354ec2a4291bd0786d565ed0314b952d34beb013ec9a3",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 985,
+        "subjects": [
+          "01-03-0045"
+        ],
+        "stage_counts": {
+          "W": 80,
+          "N1": 82,
+          "N2": 453,
+          "N3": 133,
+          "R": 237
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 984,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 983,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0046.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0046.csv",
+        "bytes": 43698,
+        "sha256": "26bab8d38a055cb2ddf6e35c30cbdd4bf1b7139acd29ebafbd8a0e62d865f2a4",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1080,
+        "subjects": [
+          "01-03-0046"
+        ],
+        "stage_counts": {
+          "W": 28,
+          "N1": 50,
+          "N2": 586,
+          "N3": 175,
+          "R": 241
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1079,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1078,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0047.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0047.csv",
+        "bytes": 44084,
+        "sha256": "01874349a5f5edcd9ba7688d3412ad6cbaa4de8e0e97d527e32558652db76a64",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1080,
+        "subjects": [
+          "01-03-0047"
+        ],
+        "stage_counts": {
+          "W": 95,
+          "N1": 107,
+          "N2": 574,
+          "N3": 189,
+          "R": 115
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1079,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1078,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0048.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0048.csv",
+        "bytes": 39753,
+        "sha256": "10aa839ccbd8d240e98e7fd92e0f3d6ab52be9fb7ee493af100cbd9d46f73ac1",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 969,
+        "subjects": [
+          "01-03-0048"
+        ],
+        "stage_counts": {
+          "W": 109,
+          "N1": 102,
+          "N2": 368,
+          "N3": 236,
+          "R": 154
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 968,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 967,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0050.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0050.csv",
+        "bytes": 39559,
+        "sha256": "9a550c311a9ed26b3b239439181ab1aeff2a5df37396bb425063c17fbbb57def",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 982,
+        "subjects": [
+          "01-03-0050"
+        ],
+        "stage_counts": {
+          "W": 38,
+          "N1": 58,
+          "N2": 520,
+          "N3": 161,
+          "R": 205
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 981,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 980,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0051.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0051.csv",
+        "bytes": 33769,
+        "sha256": "a82a6c3c749880d7133dbcad16bf5f4ee27c9cfbce62c60044b629503c6ebbb3",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 839,
+        "subjects": [
+          "01-03-0051"
+        ],
+        "stage_counts": {
+          "W": 78,
+          "N1": 45,
+          "N2": 459,
+          "N3": 95,
+          "R": 162
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 838,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 837,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0052.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0052.csv",
+        "bytes": 36226,
+        "sha256": "08a076859406694854329fcede066cce4441c144e0406478073e605933e8b1ee",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 900,
+        "subjects": [
+          "01-03-0052"
+        ],
+        "stage_counts": {
+          "W": 37,
+          "N1": 48,
+          "N2": 444,
+          "N3": 183,
+          "R": 188
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 899,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 898,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0053.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0053.csv",
+        "bytes": 38805,
+        "sha256": "44e88d65a6c5d5127ae1f488b2f861ec53a35f8f6a5fdbf923e8962490bf4de9",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 956,
+        "subjects": [
+          "01-03-0053"
+        ],
+        "stage_counts": {
+          "W": 166,
+          "N1": 59,
+          "N2": 505,
+          "N3": 117,
+          "R": 109
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 955,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 954,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0054.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0054.csv",
+        "bytes": 40274,
+        "sha256": "54a184fbdff80e461762781b96d18b89c2976e17cc1b1ba8ae3d1cc26184da2e",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 992,
+        "subjects": [
+          "01-03-0054"
+        ],
+        "stage_counts": {
+          "W": 114,
+          "N1": 97,
+          "N2": 505,
+          "N3": 125,
+          "R": 151
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 991,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 990,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0055.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0055.csv",
+        "bytes": 38796,
+        "sha256": "21fb7ac59b996625ce223639c5ef3398744ed84469c6b478d508f70fedddb57a",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 961,
+        "subjects": [
+          "01-03-0055"
+        ],
+        "stage_counts": {
+          "W": 48,
+          "N1": 68,
+          "N2": 440,
+          "N3": 205,
+          "R": 200
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 960,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 959,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0056.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0056.csv",
+        "bytes": 38840,
+        "sha256": "5b35c834113a57355b150eb027798adfa80ce6952725e71bf6add0c4832c20a2",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 962,
+        "subjects": [
+          "01-03-0056"
+        ],
+        "stage_counts": {
+          "W": 97,
+          "N1": 168,
+          "N2": 465,
+          "N3": 41,
+          "R": 191
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 961,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 960,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0057.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0057.csv",
+        "bytes": 40852,
+        "sha256": "8f5945e9ee93a246fce9a80f03b0aee6568bdf953611b517a9d854fd976ade12",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 1007,
+        "subjects": [
+          "01-03-0057"
+        ],
+        "stage_counts": {
+          "W": 86,
+          "N1": 93,
+          "N2": 559,
+          "N3": 123,
+          "R": 146
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1006,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1005,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0058.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0058.csv",
+        "bytes": 38703,
+        "sha256": "0b59e888f0e597c6d43d21181b345cc184aa1092d07fb245c64f3c6eae01cc7c",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 961,
+        "subjects": [
+          "01-03-0058"
+        ],
+        "stage_counts": {
+          "N1": 153,
+          "N2": 456,
+          "R": 258,
+          "W": 80,
+          "N3": 14
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 960,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 959,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0059.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0059.csv",
+        "bytes": 40245,
+        "sha256": "75d9fbeba022fcaedeca3f6e545ca7096152ef943bfb14ea8111fd79ecbab4c4",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 995,
+        "subjects": [
+          "01-03-0059"
+        ],
+        "stage_counts": {
+          "W": 27,
+          "N1": 48,
+          "N2": 510,
+          "N3": 229,
+          "R": 181
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 994,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 993,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0060.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0060.csv",
+        "bytes": 36195,
+        "sha256": "3f103b51092c7e69b3fb100fde6e90bdc3c4bb35b491bfd39663576c73e2dd50",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 902,
+        "subjects": [
+          "01-03-0060"
+        ],
+        "stage_counts": {
+          "W": 32,
+          "N1": 62,
+          "N2": 366,
+          "N3": 202,
+          "R": 240
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 901,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 900,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0061.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0061.csv",
+        "bytes": 39288,
+        "sha256": "5697d0cf4778ae1054b34bdd6b521e91019d57889902d294f915bd23134662a6",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 971,
+        "subjects": [
+          "01-03-0061"
+        ],
+        "stage_counts": {
+          "W": 90,
+          "N1": 88,
+          "N2": 614,
+          "N3": 14,
+          "R": 165
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 970,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 969,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0062.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0062.csv",
+        "bytes": 39214,
+        "sha256": "6e0b7a6f09940132c0f26005014d8f1eed6a0dce808ef7758da651aa9a96d6cf",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 970,
+        "subjects": [
+          "01-03-0062"
+        ],
+        "stage_counts": {
+          "W": 184,
+          "N1": 123,
+          "N2": 492,
+          "N3": 4,
+          "R": 167
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 969,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 968,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0063.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0063.csv",
+        "bytes": 39113,
+        "sha256": "3aeb584d35e809e01e62c8d55a2f45703e0f3544dc00d58e3c35a449afb66621",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 972,
+        "subjects": [
+          "01-03-0063"
+        ],
+        "stage_counts": {
+          "W": 271,
+          "N1": 29,
+          "N2": 373,
+          "N3": 198,
+          "R": 101
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 971,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 970,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/coarse/01-03-0064.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/coarse/01-03-0064.csv",
+        "bytes": 36371,
+        "sha256": "5403d06160eb94018d893d857923f0d187f269f861d1740d65b71f1b54edecef",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "applicable_rules"
+        ],
+        "rows": 900,
+        "subjects": [
+          "01-03-0064"
+        ],
+        "stage_counts": {
+          "W": 40,
+          "N1": 101,
+          "N2": 509,
+          "N3": 93,
+          "R": 157
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 899,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 898,
+        "with_reasoning_text": 0
+      },
+      {
+        "file": "annotations/fine/01-03-0001.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/fine/01-03-0001.csv",
+        "bytes": 1491813,
+        "sha256": "ded60275d257e02d1addcf06410af6a20d7febf30f810c1375cf5e17a62988ad",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "reasoning_text",
+          "applicable_rules"
+        ],
+        "rows": 1008,
+        "subjects": [
+          "01-03-0001"
+        ],
+        "stage_counts": {
+          "W": 69,
+          "N1": 74,
+          "N2": 538,
+          "N3": 146,
+          "R": 181
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1007,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1006,
+        "with_reasoning_text": 1006
+      },
+      {
+        "file": "annotations/fine/01-03-0002.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/fine/01-03-0002.csv",
+        "bytes": 1554077,
+        "sha256": "526fb19dbb82d37fdf8949f07324aa1e99916ae398deaf0088e5863a0ed4dbe4",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "reasoning_text",
+          "applicable_rules"
+        ],
+        "rows": 1072,
+        "subjects": [
+          "01-03-0002"
+        ],
+        "stage_counts": {
+          "W": 117,
+          "N1": 62,
+          "N2": 477,
+          "N3": 174,
+          "R": 242
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1071,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1070,
+        "with_reasoning_text": 1070
+      },
+      {
+        "file": "annotations/fine/01-03-0003.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/fine/01-03-0003.csv",
+        "bytes": 1399477,
+        "sha256": "5914895d177fed32cb21c71116159e4ae6b499ef07ec42dfcbf06616f1ef8f8a",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "reasoning_text",
+          "applicable_rules"
+        ],
+        "rows": 955,
+        "subjects": [
+          "01-03-0003"
+        ],
+        "stage_counts": {
+          "W": 52,
+          "N1": 57,
+          "N2": 454,
+          "N3": 124,
+          "R": 268
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 954,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 953,
+        "with_reasoning_text": 953
+      },
+      {
+        "file": "annotations/fine/01-03-0004.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/fine/01-03-0004.csv",
+        "bytes": 1341490,
+        "sha256": "fad468598e6a5eb951da5b76b9b0488399b1082f2f2c97b314de70806a2f5a98",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "reasoning_text",
+          "applicable_rules"
+        ],
+        "rows": 912,
+        "subjects": [
+          "01-03-0004"
+        ],
+        "stage_counts": {
+          "W": 11,
+          "N1": 48,
+          "N2": 544,
+          "N3": 64,
+          "R": 245
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 911,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 910,
+        "with_reasoning_text": 910
+      },
+      {
+        "file": "annotations/fine/01-03-0005.csv",
+        "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/annotations/fine/01-03-0005.csv",
+        "bytes": 1561812,
+        "sha256": "d2a7fdbe1000a169d10b6aacd1bbd244c75d08d413ea63a373557f11acfb34af",
+        "whole_file_integrity": "GIT_BLOB_SHA1",
+        "columns": [
+          "custom_id",
+          "Subject",
+          "N",
+          "Stage",
+          "reasoning_text",
+          "applicable_rules"
+        ],
+        "rows": 1069,
+        "subjects": [
+          "01-03-0005"
+        ],
+        "stage_counts": {
+          "W": 53,
+          "N1": 75,
+          "N2": 469,
+          "N3": 195,
+          "R": 277
+        },
+        "epoch_index_min": 0,
+        "epoch_index_max": 1068,
+        "epoch_indices_contiguous_sorted": true,
+        "with_rule_identifier": 1067,
+        "with_reasoning_text": 1067
+      }
+    ],
+    "new_admitted_records": 0,
+    "source_scripts_executed": false,
+    "scope": "Every published annotation CSV completely read and hash verified. Epoch labels/rationales are sleep staging on existing MASS SS3; no original signals released here. Contiguous epoch indices are not verification of original EDF clock or manual respiratory events."
+  },
+  "metadata_sha256": "bb7494190a70e26e7dc88317641b7d01b99e2a6970448f7295b2b9cce6bb3f0e",
+  "readme_receipt": {
+    "url": "https://huggingface.co/datasets/Feng613/MASS-EX/resolve/8ebc578d97cc1e6be290d0ae3015790722f55bf9/README.md",
+    "bytes": 12013,
+    "sha256": "e149898148e9a6a19861605f6f044dfbceed6c9bebe2b637706b1b4100e1f232"
+  },
+  "complete_inventory_file_count": 74,
+  "private_tree_sha256": "484735d5f428c447bf8ff208ccd94dde9296dd7cf89411fe10fb2f2a5e58ebe6",
+  "new_admitted_records": 0
+}

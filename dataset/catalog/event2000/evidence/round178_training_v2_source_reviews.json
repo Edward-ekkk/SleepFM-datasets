@@ -1,0 +1,70 @@
+{
+  "round": 178,
+  "checked_UTC": "2026-12-02T15:22:45.586477+00:00",
+  "new_primary_source_entries": 2,
+  "new_HF_source_entries": 1,
+  "primary_sources": [
+    {
+      "work_id": "PRIMARY-PLOS_HARMONIZED_PSG_0361116",
+      "dataset_id": "PLOS_HARMONIZED_PSG_0361116",
+      "title": "Polysomnography harmonization schemes: A multi-institutional sleep research resource",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361116",
+      "status": "EXCLUDED_SCHEMAS_AND_CODE_EXISTING_NSRR_COHORTS",
+      "finding": "Complete publisher HTML and cited Zenodo archive inspected. The149,644-byte archive passes officialMD5; all24 members pass CRC32, including6 spreadsheet dictionaries/schemas with7 XML sheets, code/configuration and documentation. No original PSGs are distributed in this artifact. The paper explicitly identifies8existing NSRR cohorts, retains their access policies and does not redistribute source recordings. Schema tables and participant/attribute counts are not new acquisitions.",
+      "next_step": "Retain as a metadata/schema reference only; no admission or baseline recount.",
+      "receipts": [
+        {
+          "name": "plos_harmonization",
+          "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361116",
+          "checked_UTC": "2026-12-02T15:17:51.367225+00:00",
+          "status": 200,
+          "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361116",
+          "content_type": "text/html;charset=UTF-8",
+          "bytes": 202932,
+          "sha256": "64a666eee1c6d57c95eef1825840726b9e7a89cecbf95db127c4232f5798887d",
+          "complete_under_limit": true
+        },
+        {
+          "name": "harmonized_schema_zenodo",
+          "source_url": "https://zenodo.org/api/records/21090107",
+          "checked_UTC": "2026-12-02T15:17:51.368184+00:00",
+          "status": 200,
+          "final_url": "https://zenodo.org/api/records/21090107",
+          "content_type": "application/json",
+          "bytes": 5161,
+          "sha256": "adb8633e8ef156b18cc6834c36b1dd77a1d66a0eca297eecdd978fa9565f789d",
+          "complete_under_limit": true
+        }
+      ],
+      "archive_evidence": "round178_harmonized_schema_archive_scope.json"
+    },
+    {
+      "work_id": "PRIMARY-PSS_SLEEP_STAGING_03497_2",
+      "dataset_id": "PSS_SLEEP_STAGING_03497_2",
+      "title": "Proto-Sequence-to-Sequence sleep staging study (doi10.1038/s41746-026-03497-2)",
+      "source_url": "https://www.nature.com/articles/s41746-026-03497-2",
+      "status": "HOLD_INDEXED_ACCESS_STATEMENT_NO_NEW_PUBLIC_ORIGINALS",
+      "finding": "Primary publisher-indexed Data availability identifies11existing or access-controlled sources:5NSRR,2PhysioNet,MASS/DCSM, and restricted KU Leuven ASD/KPD data requiring ethical approval and a transfer agreement. Direct current publisher GET returned a3038-byte JavaScript challenge, not article text. Scope is indexed primary availability, not a downloaded full article/supplement audit. This paper provides no verified new application-free original cohort. Its DCSM access wording does not override our independently verified public ERDA route.",
+      "next_step": "Reopen on an actual new public original release. Do not count model prototypes, reconstructed signals or existing cohort visits as new recordings.",
+      "receipt": {
+        "name": "protosleep_paper",
+        "source_url": "https://www.nature.com/articles/s41746-026-03497-2",
+        "checked_UTC": "2026-12-02T15:17:51.367816+00:00",
+        "status": 200,
+        "final_url": "https://www.nature.com/articles/s41746-026-03497-2",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 3038,
+        "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+        "complete_under_limit": true
+      },
+      "indexed_primary_url": "https://www.nature.com/articles/s41746-026-03497-2_reference.pdf",
+      "access_scope": "No challenge solved, restricted originals requested, alternate publisher-origin fetch or application submitted."
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "progress_basis": "All62MASS-EX annotation files fully decoded, complete24-member schema release audited; primary availability distinctions;3newDCSM full native annotation receipts.",
+  "not_a_global_exhaustion_claim": true
+}

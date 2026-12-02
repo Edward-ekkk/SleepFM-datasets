@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1264项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1267项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -67,6 +67,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第176轮核查12个Hugging Face入口和4项论文/项目线索。已完整读取16个小文件及1段音频、检查2份ZIP目录；994份标注的公布哈希与PhysioNet2018官方一致，另核对3087项镜像文件公布哈希，实际下载的3份PH2018文件及4份CAP标注也逐字节一致。5015条问答文本不计原始信号。另发现旧TIDIS官网已成域名出售页，并区分了三个同名ApneaSense项目；瑞士486人研究仅作待查线索。DCSM完整标注检查推进到66/255，新增5条仍仅有分期标签。严格准入1,108条不变，仍缺892条。[HF逐项核查](evidence/round176_hf_source_reviews.json)、[限定范围的重复证据](evidence/round176_hf_duplicate_scope.json)、[论文来源](evidence/round176_training_v2_source_reviews.json)、[下一批10个入口](evidence/round176_hf_discovery_queue.json)、[采集核验](evidence/round176_acquisition_scope.json)、[后续步骤](evidence/round176_progress_and_queue.json)。
 
 第177轮完成上一轮待查的10个Hugging Face入口：完整读取并校验16份文件，另检查4份Parquet页脚。发现RR间期/分期表、六路EEG衍生数据、学生睡眠统计、二维特征表及与睡眠无关的图像关系数据；1个入口需人工审批。Sleep-EDF镜像的197份信号公布哈希与官方一致，两份完整分期标注也匹配，均不增加原始记录。瑞士研究已核实官方项目和完整作者论文，但尚未找到原始信号与事件标注的公开下载。DCSM推进至72/255，本轮新增6条仍只有分期标注。严格准入仍为1,108条，差892条。[逐项文件核查](evidence/round177_hf_source_reviews.json)、[重复检查范围](evidence/round177_hf_duplicate_scope.json)、[论文核查](evidence/round177_training_v2_source_reviews.json)、[采集检查](evidence/round177_acquisition_scope.json)、[后续步骤](evidence/round177_progress_and_queue.json)。
+
+第178轮继续检索论文附件和非GitHub平台，新增核查3项来源。MASS-EX的62份CSV已完整读取并核对哈希，59,317行均为既有MASS队列的睡眠分期及解释标注，未提供原始信号。另一篇论文的公开压缩包含24项规范、字典和代码文件，6份表格已检查结构，不是新采集的PSG。近期PSS研究的原始新队列仍有伦理审批及数据协议条件，直接网页只返回验证页面，未作全文下载声明。DCSM推进至75/255，本轮新增3条仍仅有分期标注。严格准入仍1,108条，差892条。[MASS-EX完整标注核查](evidence/round178_mass_ex_annotation_scope.json)、[规范压缩包核查](evidence/round178_harmonized_schema_archive_scope.json)、[论文来源](evidence/round178_training_v2_source_reviews.json)、[搜索与已有来源对照](evidence/round178_discovery_scope.json)、[采集检查](evidence/round178_acquisition_scope.json)、[后续步骤](evidence/round178_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
