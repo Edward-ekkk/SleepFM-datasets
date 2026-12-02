@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1014项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1036项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -23,6 +23,8 @@
 第154轮逐个核查16个GitHub来源：5个仓库重复既有AP导出，另2个仓库互相重复另一版本的25个导出文件；两组均缺腹部通道。另有2个仓库的“2000条记录”只是代码生成的界面元数据。下一批7条候选的45个原始文件现已全部下载并完成原生检查，全部未通过v2；最后的993仅660个监督窗口、6600秒独立监督时长。当前仍为1093条，GitHub待查入口209个，继续搜索论文和机构数据。见[来源核查](evidence/round154_training_v2_source_reviews.json)、[重复对象证据](evidence/round154_AP_export_duplicate_review.json)与[整批最终结果](evidence/round154_progress_and_queue.json)。
 
 第155轮核查16个GitHub入口及2篇原始论文。四个HST教程仓库的108个Git对象完全相同；逐份读取其中15份EDF头信息，全部缺腹部通道，不能计为60条新记录。另一个仓库的三个HDF5路径指向同一个96字节截断文件。ApneaEye论文的261条临床记录仅限获授权研究团队访问；雷达60人数据的公开字段仍未建立气流和血氧通道。新增准入0条，保持1093条，GitHub待查193个。见[逐项核查](evidence/round155_training_v2_source_reviews.json)、[15份原生通道检查](evidence/round155_HST_native_header_review.json)和[重复对象证据](evidence/round155_repository_duplicate_review.json)。
+
+第156轮核查20个GitHub入口和2篇论文，新增准入0条。三个论文目录仓库的6个文件完全相同，两个书目目录也互相重复；六个NSRR仓库是下载客户端，未提供新原始记录。UNC季节性研究的6851例是论文分析规模，未建立公开原始波形下载；CASTLE试验需要专门的数据申请和协议。当前仍为1093条，GitHub待查173个。见[逐项来源证据](evidence/round156_training_v2_source_reviews.json)、[重复目录核查](evidence/round156_repository_duplicate_review.json)和[后续工作清单](evidence/round156_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

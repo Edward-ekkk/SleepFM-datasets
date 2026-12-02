@@ -1,0 +1,510 @@
+{
+  "round": 156,
+  "checked_UTC": "2026-12-02T07:20:12.783254+00:00",
+  "policy_id": "training_ready_v2_4h_80_80",
+  "new_source_entries": 22,
+  "checks": [
+    {
+      "work_id": "GITHUB-nordeim/Medical-Knowledge",
+      "dataset_id": "SOURCE_nordeim_Medical-Knowledge",
+      "title": "nordeim/Medical-Knowledge",
+      "source_url": "https://github.com/nordeim/Medical-Knowledge",
+      "status": "EXCLUDED_MEDICAL_REFERENCE_TEXT_NO_ORIGINAL_SIGNALS",
+      "finding": "Complete ten-file tree contains medical reference Markdown and a PDF. Sleep-apnea mentions are general disease descriptions, not a physiological recording/event release.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "a6ceff2c1024b9fbb620ecbe7df1987eaea05ed0",
+      "git_tree_sha": "bc0a364c74ba480002dccf847c64444794b90905",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 10,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 153363,
+          "git_blob_sha": "4e34c05b3bd1fe7de6f818169cbc40a1f3d15248",
+          "sha256": "0d64ff3954abf77b2cb2d9eee33d22e7ddc94f523430440c8e4a307c8a63a139"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-barisaakan/llm-patients",
+      "dataset_id": "SOURCE_barisaakan_llm-patients",
+      "title": "barisaakan/llm-patients",
+      "source_url": "https://github.com/barisaakan/llm-patients",
+      "status": "EXCLUDED_MEDICAL_CONVERSATION_TEXT_NO_PSG",
+      "finding": "The single README contains clinical question-and-answer/conversation text. A recommendation to obtain a sleep study does not provide any recorded native signals or event intervals. No clinical narrative is republished.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "9a00d650de96f1ea6fdd5a897fcd1cccb45ee8b7",
+      "git_tree_sha": "5b62b3c37fbe9ac9db821e0efabae6cced6ed78f",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 1,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 76974,
+          "git_blob_sha": "f7f9cd09252fd25d223668e14190e79319933f56",
+          "sha256": "7814475ac0751e8dfe44ffcfaf2960cc6eaa326543e0f088b68b27c7fc8e498a"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-ayu12317/Machine-Datasets",
+      "dataset_id": "SOURCE_ayu12317_Machine-Datasets",
+      "title": "ayu12317/Machine-Datasets",
+      "source_url": "https://github.com/ayu12317/Machine-Datasets",
+      "status": "EXCLUDED_COPIED_DATASET_CATALOG_HTML",
+      "finding": "The only file is a saved dataset-catalog HTML page embedded in README. The relevant entry describes already known Sleep-EDF; no native recordings are tracked. Embedded page-state values were not used as credentials or republished.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "95905d042bcd87de7214111641ed187b82d0eec5",
+      "git_tree_sha": "e49363fb71d7411d40ff11edd038da4f60d6e2d1",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 1,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 466740,
+          "git_blob_sha": "6226272386726c506f4aff2a5b5e14119c367cef",
+          "sha256": "3a856103ace56061a60d9796e3e0c9bcdf13b0deeb1a77be713069d64c64c31a"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-joycezw/fuckingpapers",
+      "dataset_id": "SOURCE_joycezw_fuckingpapers",
+      "title": "joycezw/fuckingpapers",
+      "source_url": "https://github.com/joycezw/fuckingpapers",
+      "status": "EXCLUDED_PAPER_BIBLIOGRAPHY_NO_DATA_RELEASE",
+      "finding": "Complete six-file tree contains an AI-paper bibliography, notes and four unrelated computer-vision PDFs. Relevant apnea/PSG matches are paper titles, not original data. All six Git objects are identical to the other two bibliography copies.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "8fc213c2139c638c18ca976894c820df3eb82bfd",
+      "git_tree_sha": "1f640bec709cfd3bd177802171697b541406b69f",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 6,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 820466,
+          "git_blob_sha": "7ca0dc4913fb0ce69b21ee8c969c5bc646be7169",
+          "sha256": "e9e6306336517ae7f0761d7c6fd29d6ea39eaae537ccfdbbdf4e258967979fab"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-github4210/fuckingpapers",
+      "dataset_id": "SOURCE_github4210_fuckingpapers",
+      "title": "github4210/fuckingpapers",
+      "source_url": "https://github.com/github4210/fuckingpapers",
+      "status": "ALIAS_IDENTICAL_PAPER_BIBLIOGRAPHY_TREE",
+      "finding": "All six Git blob paths/hashes/sizes match joycezw/fuckingpapers. This copied bibliography supplies no original signal or manual-event records.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "8fc213c2139c638c18ca976894c820df3eb82bfd",
+      "git_tree_sha": "1f640bec709cfd3bd177802171697b541406b69f",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 6,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 820466,
+          "git_blob_sha": "7ca0dc4913fb0ce69b21ee8c969c5bc646be7169",
+          "sha256": "e9e6306336517ae7f0761d7c6fd29d6ea39eaae537ccfdbbdf4e258967979fab"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-wsgan001/fuckingpapers",
+      "dataset_id": "SOURCE_wsgan001_fuckingpapers",
+      "title": "wsgan001/fuckingpapers",
+      "source_url": "https://github.com/wsgan001/fuckingpapers",
+      "status": "ALIAS_IDENTICAL_PAPER_BIBLIOGRAPHY_TREE",
+      "finding": "Although the source commit differs, all six Git blob paths/hashes/sizes match the other two bibliography repositories. These are documentation/PDF copies, not new acquisitions.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "d61cf2cbfb3b9923fad94067afee7f1b7f0e6057",
+      "git_tree_sha": "1f640bec709cfd3bd177802171697b541406b69f",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 6,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 820466,
+          "git_blob_sha": "7ca0dc4913fb0ce69b21ee8c969c5bc646be7169",
+          "sha256": "e9e6306336517ae7f0761d7c6fd29d6ea39eaae537ccfdbbdf4e258967979fab"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-drmcoder/book",
+      "dataset_id": "SOURCE_drmcoder_book",
+      "title": "drmcoder/book",
+      "source_url": "https://github.com/drmcoder/book",
+      "status": "EXCLUDED_TEXTBOOK_CATALOG_NO_PHYSIOLOGICAL_DATA",
+      "finding": "The only README is a code-formatted book catalog with descriptions and links. Sleep-apnea mentions occur in textbook subject descriptions. It is byte-identical to Tubbz-alt/book and contains no recorded time series.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "2cee22c7d09b75f88c815f1cf366cedcbbe74935",
+      "git_tree_sha": "88875cd7387325f405449c8d15196663417683b6",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 1,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 675933,
+          "git_blob_sha": "512c5f799d2b8f446f8af98c0da5ca785c30493c",
+          "sha256": "7a78d3e2b719f0b541de59fecd1c310610c949269ca1e2147adc7b6971cc7c57"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-arnob-gestalt/placeholder",
+      "dataset_id": "SOURCE_arnob-gestalt_placeholder",
+      "title": "arnob-gestalt/placeholder",
+      "source_url": "https://github.com/arnob-gestalt/placeholder",
+      "status": "EXCLUDED_MEDICAL_SCORE_CALCULATOR_SPECIFICATION",
+      "finding": "Complete33-file tree contains a calculator specification, score registries, application code and tests. STOP-BANG and respiratory score fields are formulas/questionnaires, not original sleep recordings. Embedded agent/build instructions were treated solely as source text and not executed.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "535f8fb9188c85bea16fc2d618e3ad84baec63c0",
+      "git_tree_sha": "ad0333fc7012147719b9517cd972ecd90f108d2e",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 33,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 1229504,
+          "git_blob_sha": "dccd6dcfee9905a229a7bdd23b72b616ec266c76",
+          "sha256": "a8ca907ed27607cbd0c0090f6f1a92d43af78d90d17833fab077b4eab052780c"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-akbari59/tm",
+      "dataset_id": "SOURCE_akbari59_tm",
+      "title": "akbari59/tm",
+      "source_url": "https://github.com/akbari59/tm",
+      "status": "EXCLUDED_MEDICAL_QA_TEXT_NOT_SLEEP_RECORDINGS",
+      "finding": "The only README is a large medical question-and-answer text collection. Sleep-apnea mentions do not identify any downloadable PSG signals or manual respiratory-event intervals. No clinical responses are reproduced or acted upon.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "a6a3bc6430804f55f06ff470dc6482a38ea377a1",
+      "git_tree_sha": "825ad618a67c00d90a2bd2f040ed3c2590fc8969",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 1,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 3644963,
+          "git_blob_sha": "7cd2b6bc064019302f1e1b8a9347adfc25365f30",
+          "sha256": "180ea3caff0417259bca452b6a43726c9781ccae0ebd4627a258dba5d33d2b0e"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-BruceChen034020/2025TWMLE",
+      "dataset_id": "SOURCE_BruceChen034020_2025TWMLE",
+      "title": "BruceChen034020/2025TWMLE",
+      "source_url": "https://github.com/BruceChen034020/2025TWMLE",
+      "status": "EXCLUDED_MEDICAL_EXAM_MATERIAL_NO_PSG_RELEASE",
+      "finding": "Complete24-file tree contains Taiwanese medical examination notes, PDFs, illustrations and configuration. The apnea match links a clinical reference article; no raw physiological/event release is supplied.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "b9ca844062b0b7a575a4ce72ba7540ba27edf36d",
+      "git_tree_sha": "9bf58f90974156b433ea9ba6541eff31bb85ec28",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 24,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 170631,
+          "git_blob_sha": "bb91c26d7328830aed8115846e7886d53b916df8",
+          "sha256": "3d7727676890e23457adcb488c812fe3de508816c910b68ebc2eb8672b3e0218"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-ranjmalak1982-jpg/The-Opening-from-the-All-Knower-The-Generous-a-comparative-study-between-microorganisms-and-Jinn",
+      "dataset_id": "SOURCE_ranjmalak1982-jpg_The-Opening-from-the-All-Knower-The-Generous-a-comparative-study-between-microorganisms-and-Jinn",
+      "title": "ranjmalak1982-jpg/The-Opening-from-the-All-Knower-The-Generous-a-comparative-study-between-microorganisms-and-Jinn",
+      "source_url": "https://github.com/ranjmalak1982-jpg/The-Opening-from-the-All-Knower-The-Generous-a-comparative-study-between-microorganisms-and-Jinn",
+      "status": "EXCLUDED_NARRATIVE_MANUSCRIPT_NOT_DATA_RELEASE",
+      "finding": "Complete three-file tree contains the same narrative manuscript as README, DOCX and PDF. Its medical references do not constitute a PSG cohort release. No manuscript claims were used as clinical evidence or acted upon.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "3cebd762fc7d0d50b882661b504bb8728f43d2d4",
+      "git_tree_sha": "52f55f9db99b442fc5bc5973fa0bbe845047b440",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 3,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 1093424,
+          "git_blob_sha": "3c91a1eeda4b7fd948bd57faf153d37c96a622fd",
+          "sha256": "baf5a36e3a7b1e693bf0d6ffc9a9a4744125174c35c19fbab3e745599a314f54"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-Tubbz-alt/book",
+      "dataset_id": "SOURCE_Tubbz-alt_book",
+      "title": "Tubbz-alt/book",
+      "source_url": "https://github.com/Tubbz-alt/book",
+      "status": "ALIAS_IDENTICAL_TEXTBOOK_CATALOG",
+      "finding": "The single README Git object and size are identical to drmcoder/book. Book descriptions and links are not additional original recordings.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "2cee22c7d09b75f88c815f1cf366cedcbbe74935",
+      "git_tree_sha": "88875cd7387325f405449c8d15196663417683b6",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 1,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 675933,
+          "git_blob_sha": "512c5f799d2b8f446f8af98c0da5ca785c30493c",
+          "sha256": "7a78d3e2b719f0b541de59fecd1c310610c949269ca1e2147adc7b6971cc7c57"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-muschellij2/nsrr",
+      "dataset_id": "SOURCE_muschellij2_nsrr",
+      "title": "muschellij2/nsrr",
+      "source_url": "https://github.com/muschellij2/nsrr",
+      "status": "ALIAS_NSrr_R_DOWNLOAD_CLIENT_NO_ORIGINALS",
+      "finding": "Complete103-file tree is the nsrr R client and documentation. README distinguishes public changelog files from EDF downloads requiring prior dataset access. No original EDF or event payload is bundled; listing/downloading APIs do not create new cohorts.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "c8feb6ad1d33aaddc9cec95df3a2c362e2772dac",
+      "git_tree_sha": "d71bd391878022cbbbcfbae0cc7215ad4dda99c6",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 103,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 4981,
+          "git_blob_sha": "e0c0661009b23decf1b6511650b4ef0d31efeef0",
+          "sha256": "79320e474d090e6adbcc8a663758eaca1f789807a3416316068620d92f774832"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-chajy1212/Superlet-MAE",
+      "dataset_id": "SOURCE_chajy1212_Superlet-MAE",
+      "title": "chajy1212/Superlet-MAE",
+      "source_url": "https://github.com/chajy1212/Superlet-MAE",
+      "status": "ALIAS_SLEEPEDF_SINGLE_EEG_STAGING_SOFTWARE",
+      "finding": "README identifies single-channel Fpz-Cz EEG from Sleep-EDF and instructs users to acquire it separately. Complete16-file tree contains preprocessing/model code and images, not a new native respiratory quartet or event-supervision release.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "e87f30fa696e47bd11bdf37cbcc5c04adf862748",
+      "git_tree_sha": "ff2343b5048e92d30bcb01228c50f27dfc8007ad",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 16,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 5584,
+          "git_blob_sha": "d2a61e2874987fcbd3d9301eab08b692b4b9f51c",
+          "sha256": "3b6ac02eac3397011a554c65c93291d6efa06dac49d506301ece51455cc951a2"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-oslerinhealth-releases/nsrr",
+      "dataset_id": "SOURCE_oslerinhealth-releases_nsrr",
+      "title": "oslerinhealth-releases/nsrr",
+      "source_url": "https://github.com/oslerinhealth-releases/nsrr",
+      "status": "ALIAS_NSrr_R_DOWNLOAD_CLIENT_NO_ORIGINALS",
+      "finding": "Complete79-file tree is an nsrr R package release with code/documentation. README requires existing NSRR dataset access for restricted data, while its public download example is a changelog. No original sleep waveform files are included.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "405625fd10bf4772172264004fe8396e576dddc0",
+      "git_tree_sha": "05830fd7a2891dd609e1a19eea30110f36d174cb",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 79,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 4968,
+          "git_blob_sha": "9d305444afce44c7834082216792439713e01159",
+          "sha256": "3b7fe7d811d0963fc5571907fcac071ea4ec2298563944d78adf8eee7e5da8f1"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-oslerinhealth/nsrr",
+      "dataset_id": "SOURCE_oslerinhealth_nsrr",
+      "title": "oslerinhealth/nsrr",
+      "source_url": "https://github.com/oslerinhealth/nsrr",
+      "status": "ALIAS_NSrr_R_DOWNLOAD_CLIENT_NO_ORIGINALS",
+      "finding": "Complete106-file tree contains another nsrr R client version and documentation. The known NSRR cohorts and access controls remain unchanged; package/fork versions are not original-record releases.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "8faa87a7d3fb9f2f4ebfe91b248836d705bbee87",
+      "git_tree_sha": "7fec659236fb23c58104242dfc69e492c1c6fed3",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 106,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 4981,
+          "git_blob_sha": "e0c0661009b23decf1b6511650b4ef0d31efeef0",
+          "sha256": "79320e474d090e6adbcc8a663758eaca1f789807a3416316068620d92f774832"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-neuroconductor/nsrr",
+      "dataset_id": "SOURCE_neuroconductor_nsrr",
+      "title": "neuroconductor/nsrr",
+      "source_url": "https://github.com/neuroconductor/nsrr",
+      "status": "ALIAS_NSrr_R_DOWNLOAD_CLIENT_NO_ORIGINALS",
+      "finding": "Complete106-file tree contains an nsrr R client mirror. README describes dataset-specific authorized downloads; no original PSG waveform/event bundle is released.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "bda4239e74d1f3cdeb86faa2e409d17b55ccce98",
+      "git_tree_sha": "4a3c39e35a62ed8c5895a132fb7c10113423c794",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 106,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 4981,
+          "git_blob_sha": "e0c0661009b23decf1b6511650b4ef0d31efeef0",
+          "sha256": "79320e474d090e6adbcc8a663758eaca1f789807a3416316068620d92f774832"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-neuroconductor-devel/nsrr",
+      "dataset_id": "SOURCE_neuroconductor-devel_nsrr",
+      "title": "neuroconductor-devel/nsrr",
+      "source_url": "https://github.com/neuroconductor-devel/nsrr",
+      "status": "ALIAS_NSrr_R_DOWNLOAD_CLIENT_NO_ORIGINALS",
+      "finding": "Complete106-file tree is another development mirror of the same nsrr client. Documentation and API helper differences do not establish a new cohort or application-free original release.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "b6641002fb5e5e1bb77d6943431d2b382a0803eb",
+      "git_tree_sha": "75f57e19dbda6b4db4e123c0ec9082e847d6cdb3",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 106,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 4981,
+          "git_blob_sha": "e0c0661009b23decf1b6511650b4ef0d31efeef0",
+          "sha256": "79320e474d090e6adbcc8a663758eaca1f789807a3416316068620d92f774832"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-cran/nsrr",
+      "dataset_id": "SOURCE_cran_nsrr",
+      "title": "cran/nsrr",
+      "source_url": "https://github.com/cran/nsrr",
+      "status": "ALIAS_NSrr_R_DOWNLOAD_CLIENT_NO_ORIGINALS",
+      "finding": "Complete31-file tree is the CRAN distribution of the nsrr R client. README names prior-access requirements for EDF examples and public changelog downloads. The package contains code/documentation rather than original recordings.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "2afae3edd6e648ad89b29a8d31e375e7cb0b408e",
+      "git_tree_sha": "a1d38925be21005051545294ec72a6cc22ff951e",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 31,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 4981,
+          "git_blob_sha": "e0c0661009b23decf1b6511650b4ef0d31efeef0",
+          "sha256": "79320e474d090e6adbcc8a663758eaca1f789807a3416316068620d92f774832"
+        }
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "GITHUB-dlh-team-4/t4",
+      "dataset_id": "SOURCE_dlh-team-4_t4",
+      "title": "dlh-team-4/t4",
+      "source_url": "https://github.com/dlh-team-4/t4",
+      "status": "ALIAS_AUTHORIZED_CHAT_NCH_REPRODUCTION_CODE",
+      "finding": "README explicitly states that CHAT/NCH study data were obtained after HIPAA training and NSRR approval. Complete59-file tree contains notebooks, models, logs and summary CSVs, with placeholders in data directories. It supplies no new application-free quartet/event release; models and summaries were not executed or counted.",
+      "scope": "Complete pinned recursive tree and full README object hash verified. Data/source-related sections and relevant keyword/link context inspected; unrelated long narrative is not treated as validated medical content. Other PDF/DOCX/model/CSV payloads not downloaded or executed.",
+      "source_commit_sha": "7d269ba528c692d1b814892b11fb15306909e164",
+      "git_tree_sha": "698ef8e3047f57c44e23096187e2c1f2a7e3f5f9",
+      "tree_response_sha_semantics": "Connector response SHA is source commit; actual tree SHA independently read from commit metadata.",
+      "files": 59,
+      "inspected_fulltext_files": [
+        {
+          "path": "README.md",
+          "bytes": 2451,
+          "git_blob_sha": "1f2e367e4a13093a88be417d3c8adfc9a3cb1625",
+          "sha256": "754407c64c0399cf3dd552879d699473e992bb3fb741ce8118025065d2edd827"
+        }
+      ],
+      "goal_count": 0
+    }
+  ],
+  "primary_checks": [
+    {
+      "work_id": "PRIMARY-UNC_SEASONAL_PSG_00013_6",
+      "dataset_id": "UNC_SEASONAL_PSG_SUMMARIES",
+      "title": "Seasonal variation in sleep apnea and other sleep parameters from diagnostic polysomnography data,2003-2024",
+      "source_url": "https://www.nature.com/articles/s44528-026-00013-6",
+      "status": "HOLD_PROCESSED_SUMMARY_SUPPLEMENT_NO_PUBLIC_ORIGINAL_RELEASE_ESTABLISHED",
+      "finding": "The paper analyzes6851 selected diagnostic PSG studies and describes a native montage including airflow, respiratory belts and oxygenation. Its availability statement describes processed analyses by request and a supplementary final analysis table/source R code. No application-free original waveform/manual-event download was established. The supplement itself was not obtained; no claim is made about fully decoding its contents or about6851available records.",
+      "scope": "Publisher-indexed Methods/Data availability/supplement description reviewed. Direct PMC access returned a browser challenge; direct publisher open was unavailable. No bypass or original-data acquisition attempted.",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s44528-026-00013-6.pdf"
+      ],
+      "goal_count": 0
+    },
+    {
+      "work_id": "PRIMARY-CASTLE_COSI_27206_3",
+      "dataset_id": "CASTLE_COSI_SLEEP_INTERVENTION",
+      "title": "Randomised controlled trial of online behavioural sleep intervention for children with epilepsy",
+      "source_url": "https://www.nature.com/articles/s41598-025-27206-3",
+      "status": "EXCLUDED_REQUEST_REVIEW_AND_SIGNED_DATA_ACCESS_REQUIRED",
+      "finding": "The paper reports an85-child behavioral sleep intervention trial with questionnaire outcomes. The primary Data availability section requires detailed proposals, CASTLE data-access committee review and a signed data-access agreement; secure Figshare hosting does not make participant data publicly downloadable. No original quartet/manual-event files were obtained.",
+      "scope": "Publisher-indexed abstract/Data availability reviewed and Crossref title verified. Direct publisher open redirected to an inaccessible identity-provider page. No data requests, credentials or raw downloads used.",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41598-025-27206-3.pdf",
+        "https://crossmark.crossref.org/dialog/?doi=10.1038%2Fs41598-025-27206-3"
+      ],
+      "goal_count": 0
+    }
+  ],
+  "complete_GitHub_trees": 20,
+  "fulltext_blob_hashes_verified": 20,
+  "new_admitted_records": 0,
+  "admitted_total": 1093,
+  "remaining_to_2000": 907,
+  "duplicate_evidence": "round156_repository_duplicate_review.json",
+  "not_a_global_exhaustion_claim": true,
+  "official_Figshare_resource_DOI_queries": [
+    {
+      "doi": "10.1038/s44528-026-00013-6",
+      "url": "https://api.figshare.com/v2/articles?resource_doi=10.1038%2Fs44528-026-00013-6&page_size=100",
+      "returned_entries": 0
+    },
+    {
+      "doi": "10.1038/s41598-025-27206-3",
+      "url": "https://api.figshare.com/v2/articles?resource_doi=10.1038%2Fs41598-025-27206-3&page_size=100",
+      "returned_entries": 0
+    }
+  ],
+  "query_limit": "These exact public API filters returned no articles; this does not prove that no supplement or release exists elsewhere.",
+  "searches": [
+    "Chinese public original PSG/ScienceDB releases",
+    "Chinese apnea raw data releases",
+    "SpO2/EDF/OSF releases",
+    "nasal apnea Zenodo releases",
+    "Dataverse airflow data",
+    "paper supplementary respiratory data",
+    "2026PSG Figshare releases",
+    "OSF respiratory signals",
+    "targeted UNC seasonal PSG and CASTLE supplement availability"
+  ],
+  "primary_search_outcome": "Most hits repeated known APSAA, ASPEN, Sleep-EDF, ANPHY, PSG-Audio, NSRR and metadata catalogues. Two new paper sources were followed to their actual access statements. Medical text, bibliographies, software packages, paper study populations and processed statistics were not counted as original nights.",
+  "local_capture_handling": "A saved public catalogue HTML contains an embedded page CSRF value; it was not used, sent as a credential or republished. Long medical narrative, agent-like source instructions and book links were not executed or reproduced in the evidence. Public evidence includes canonical source URLs, hashes and source-suitability findings only."
+}
