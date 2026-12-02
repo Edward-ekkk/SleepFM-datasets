@@ -1,0 +1,66 @@
+{
+  "round": 205,
+  "checked_UTC": "2026-12-02T22:43:29.650864+00:00",
+  "new_worklist_entries": 3,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_25877302",
+      "dataset_id": "LEMURS_SLEEP_HEART_RATE_SHAPES",
+      "title": "Dataset for \"The two fundamental shapes of sleep heart rate dynamics and their connection to mental health in college students\"",
+      "source_url": "https://figshare.com/articles/dataset/Dataset_for_The_two_fundamental_shapes_of_sleep_heart_rate_dynamics_and_their_connection_to_mental_health_in_college_students_/25877302",
+      "doi": "10.6084/m9.figshare.25877302.v1",
+      "known_source_aliases": [
+        {
+          "doi": "10.1159/000539487",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250749/",
+          "scope": "Primary article explicitly links this Figshare release; repeated Oura sleep periods are not a separate PSG cohort."
+        }
+      ],
+      "status": "EXCLUDED_NATIVE_OURA_HEART_RATE_ONLY_NO_QUARTET_EVENTS",
+      "finding": "Both complete files4766991bytes pass provider MD5; ZIP CRC and full native CSV parsing pass. Heart-rate CSV has20167rows/16columns:5-minute Oura estimates, plus30-value PAA summaries. Native vectors40-181values contain86372missing None entries, preserved;20167vector hashes distinct. Demography table15073rows/505pseudonyms is separate, not extra nights. Complete primary article confirms Oura Gen3 repeated measurements. No native Flow/SpO2/Thor/Abdo quartet or manual respiratory-event intervals; no person/baseline dedup or TimeBase admission. Individual cells not rehosted.",
+      "next_step": "Revisit only a separate public original quartet/manual-event release. Do not count heart-rate nights, PAA representations or demographic rows as eligible PSG."
+    },
+    {
+      "work_id": "GITLAB-sleep-is-all-you-need/SleePyPhases",
+      "dataset_id": "SLEEPYPHASES_FRAMEWORK",
+      "title": "SleePyPhases: A Workflow Framework for Sleep Data Harmonization, Analysis and Machine Learning",
+      "source_url": "https://gitlab.com/sleep-is-all-you-need/SleePyPhases",
+      "doi": "10.64898/2026.01.14.26344163",
+      "known_source_aliases": [
+        {
+          "doi": "10.64898/2026.01.14.26344163",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.01.14.26344163v1.full",
+          "scope": "Primary framework paper identifies this implementation and existing source cohorts."
+        }
+      ],
+      "status": "EXCLUDED_FRAMEWORK_EXTERNAL_RECORD_INPUTS_NOT_DATA_RELEASE",
+      "finding": "Complete266213-byte primary HTML identifies SHHS/MESA/MrOS,PhysioNet2018 andSleep-EDF sources. Pinned GitLab commit e380887a92e0365b4cc76123f0f79bdf9f7d7df2 has185tree entries/156blobs over2pages. Six full text blobs60821bytes independently match Git object hashes. Test-loader config references external /opt/records EDF/RML paths; no native recording or archive extensions in this main tree. Example CSV is100 model-training epochs with metrics. Framework channel names/loaders do not establish new original acquisitions. Other linked subprojects not fully inspected; no author code executed.",
+      "next_step": "Do not count loader compatibility, training epochs or known baseline dataset references as new samples. Review any separately published native examples only if an actual file release is identified."
+    },
+    {
+      "work_id": "PRIMARY-POLYMAN_TEACHING_10181_55528",
+      "dataset_id": "POLYMAN_NIMHANS_TEACHING_EXAMPLE",
+      "title": "Basics of Polysomnography - How to score sleep data in POLYMAN software",
+      "source_url": "https://www.researchgate.net/doi/10.13140/RG.2.2.10181.55528",
+      "doi": "10.13140/rg.2.2.10181.55528",
+      "known_source_aliases": [
+        {
+          "source_url": "https://www.researchgate.net/publication/322102837_Basics_of_Polysomnography_-_How_to_score_sleep_data_in_POLYMAN_software",
+          "scope": "Exact author-profile title link for the DOI-registered tutorial, not a second cohort."
+        }
+      ],
+      "status": "HOLD_NATIVE_FILES_UNAVAILABLE_AUTHOR_DESCRIBES_ELECTRICAL_ONLY",
+      "finding": "Current DataCite DOI metadata identifies the tutorial. Author profile describes an overnight example with3EEG/2EOG/1chinEMG and a scoring file, supplied by NIMHANS Human Sleep Lab. Exact publication link returned403 to an ordinary request; web tool also could not open it. No complete file inventory or native recording retrieved, so full channels, labels, duration and participant identity remain unverified. Same institution as iSLEEPS does not establish duplication. Described electrical montage cannot establish required respiratory quartet.",
+      "next_step": "Retain as a nonadmitted metadata/author-description lead. Revisit changed official file availability; no access workaround, author request, or assumed overlap with iSLEEPS."
+    }
+  ],
+  "existing_source_alias_updates": [],
+  "primary_content_evidence": "round205_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Four complete EDFs and one HDF independently verified; complete native heart-rate and demographic CSVs, two full primary articles, a pinned complete GitLab tree and six text blobs inspected. One DOI metadata family routed; no questionnaire, heart-rate period, training epoch or inaccessible tutorial counted as eligible PSG.",
+  "not_a_global_exhaustion_claim": true
+}

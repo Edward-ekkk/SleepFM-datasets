@@ -1,0 +1,205 @@
+{
+  "round": 205,
+  "checked_UTC": "2026-12-02T22:41:18.446603+00:00",
+  "status": "PASS_NATIVE_AND_PRIMARY_SCOPE_NOT_ADMISSION",
+  "complete_source_files": 2,
+  "complete_source_file_bytes": 4766991,
+  "complete_primary_HTML_documents": 2,
+  "complete_primary_HTML_bytes": 510375,
+  "complete_pinned_Git_texts": 6,
+  "complete_pinned_Git_text_bytes": 60821,
+  "heart_rate_source": {
+    "source_doi": "10.6084/m9.figshare.25877302.v1",
+    "manifest": {
+      "url": "https://api.figshare.com/v2/articles/25877302",
+      "bytes": 4708,
+      "sha256": "e7ffcb134f422bab7e486abe18c6cdad0583dbd6d4e53aa15f0672f7eaf6b38a"
+    },
+    "files": [
+      {
+        "id": 46473367,
+        "name": "heartrate_ts_data.csv.zip",
+        "bytes": 4361646,
+        "md5": "10f4e8feb9c09f21a9765df1bba8b1f3",
+        "sha256": "a838d1c5e0891562677b7c262a931c247ed955a5d4535a761765f092bd45aa13",
+        "publisher_checksum_pass": true
+      },
+      {
+        "id": 46473370,
+        "name": "user_demog_hrcluster.csv",
+        "bytes": 405345,
+        "md5": "0ab64529f67707bf2b08529e0cef64b4",
+        "sha256": "718d06ec94d58e8a2e19a5c7b6557ec4470ef3cb6f7ff8d4e1574c619a0a3088",
+        "publisher_checksum_pass": true
+      }
+    ],
+    "ZIP_CRC_pass": true,
+    "zip_members": [
+      {
+        "name": "heartrate_ts_data.csv",
+        "bytes": 20915981,
+        "CRC32": 3013042216
+      },
+      {
+        "name": "__MACOSX/._heartrate_ts_data.csv",
+        "bytes": 233,
+        "CRC32": 1243986082
+      }
+    ],
+    "native_heart_rate_table": {
+      "rows": 20167,
+      "columns": [
+        "heart_rate_ts",
+        "heart_rate_paa_n=30",
+        "mode_cluster",
+        "bedtime_start_delta",
+        "bedtime_end_delta",
+        "average_breath",
+        "average_breath_variation",
+        "average_heart_rate",
+        "average_hrv",
+        "efficiency",
+        "total_sleep_duration",
+        "deep_sleep_duration_pct",
+        "light_sleep_duration_pct",
+        "rem_sleep_duration_pct",
+        "latency_mins",
+        "lowest_heart_rate_time_offset_actual_pct"
+      ],
+      "decoded_CSV_bytes": 20915981,
+      "decoded_CSV_sha256": "b5fb05361a1c423f9b33a9d316a85d78cdb306cfd2123c5bcd013677cce20ffa",
+      "vector_length_range": [
+        40,
+        181
+      ],
+      "native_values_including_missing": 2070354,
+      "missing_values": {
+        "heart_rate_ts": 86372,
+        "heart_rate_paa_n=30": 0
+      },
+      "PAA_values_per_row": 30,
+      "distinct_canonical_native_vector_hashes": 20167,
+      "repeated_native_vector_groups": 0,
+      "scope": "Full CSV rows and both list-valued columns parsed. Exact vector equality only; not participant/night identity or baseline dedup. Missing None entries preserved; no interpolation or generated channels."
+    },
+    "native_demographic_table": {
+      "rows": 15073,
+      "columns": [
+        "user_id",
+        "weeknum",
+        "dayofweek",
+        "mode_cluster",
+        "pss",
+        "gad",
+        "gender",
+        "with_mental_cond_diag",
+        "with_traumatic_event_binary",
+        "dysfunc_depr_anx"
+      ],
+      "unique_pseudonymous_user_ids": 505,
+      "scope": "Full table parsed; identifiers and individual mental-health/demographic values are not printed or rehosted."
+    },
+    "primary_article": {
+      "doi": "10.1159/000539487",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250749/",
+      "bytes": 244162,
+      "sha256": "351c7d7d36d7af0f3331ab441efe17fdba05d179c866745cc69b14d1b895b808"
+    },
+    "acquisition_interpretation": "The LEMURS study collected Gen3 Oura ring heart-rate estimates at5-minute intervals during repeated sleep periods in first-year university students. The paper links this exact Figshare release. Public files contain heart-rate vectors, PAA summaries and demographics; no Flow/SpO2/Thor/Abdo waveform quartet or manually timed respiratory-event table.",
+    "new_admitted_records": 0
+  },
+  "sleepyphases_source": {
+    "source_doi": "10.64898/2026.01.14.26344163",
+    "article": {
+      "url": "https://www.medrxiv.org/content/10.64898/2026.01.14.26344163v1.full",
+      "bytes": 266213,
+      "sha256": "9b6cf6eabe139b86cffeda0d487d07de77aab17f0108092efcd551dacca7dafc"
+    },
+    "project_id": 41977237,
+    "project_url": "https://gitlab.com/sleep-is-all-you-need/SleePyPhases",
+    "pinned_commit": "e380887a92e0365b4cc76123f0f79bdf9f7d7df2",
+    "complete_recursive_tree_pages": [
+      {
+        "page": 1,
+        "entries": 100,
+        "sha256": "90421e3211ab1b1eb34842dba07ade2f05d61f3ca2c71dcb9b62ce4331a8cfd4"
+      },
+      {
+        "page": 2,
+        "entries": 85,
+        "sha256": "a3ca88cd95190abc59f666db74ff8abc695349c985a008d861ccda2751438e03"
+      }
+    ],
+    "tree_entries": 185,
+    "blobs": 156,
+    "raw_recording_extension_candidates": [],
+    "complete_Git_blob_verified_texts": [
+      {
+        "path": "README.md",
+        "bytes": 13202,
+        "Git_blob": "a5079ccf3e39daef94770e1808b6e72a352f9474",
+        "sha256": "cf9191e1229a82e338c1ad5d6970efc049fa55332ebaf414e74774faba938b52"
+      },
+      {
+        "path": ".gitattributes",
+        "bytes": 0,
+        "Git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "configs/datasets/test/loader.yaml",
+        "bytes": 2261,
+        "Git_blob": "3b2c79f76bb5427fbb587303f4b2e54345af5781",
+        "sha256": "572620187cc2ab8093e186a3a8467571d49ee1efb03f8fba030c108e04dba936"
+      },
+      {
+        "path": "configs/datasets/test/init.yaml",
+        "bytes": 89,
+        "Git_blob": "12b7c29cff37d7edd6c3e4ebc592467119ec7aa5",
+        "sha256": "8eabebd58fe317212e13479dccdf372975cd6c4d1af59790ae7e379345a289a5"
+      },
+      {
+        "path": "tests/conftest.py",
+        "bytes": 383,
+        "Git_blob": "93b2c44991105c6e84ba47caf577da9fda1240b4",
+        "sha256": "510fa0523f46f44d36ecd0c42cea80edd5f04e53f49a1bcb46f7ad0e77d435e8"
+      },
+      {
+        "path": "scripts/log120.csv",
+        "bytes": 44886,
+        "Git_blob": "a90b710cc14e495b10223b89b825bff984071b3c",
+        "sha256": "379ef1e75c3c2be15d1975e4f9f9b338f2e27c4a5134f1890cabaa354bc52841"
+      }
+    ],
+    "training_log_example_rows": 100,
+    "findings": "The primary availability section uses existing SHHS/MESA/MrOS, PhysioNet2018 and Sleep-EDF. Complete pinned main-project tree contains framework code/configuration/docs/logs; six selected blobs independently matched Git object hashes. The test loader references external /opt/records EDF/RML inputs, not included native files. Example CSV contains model training epochs/metrics. No author code executed, loader packages or all GitLab subprojects inspected, or original participant acquisition established.",
+    "new_admitted_records": 0
+  },
+  "polyman_source": {
+    "source_doi": "10.13140/rg.2.2.10181.55528",
+    "primary_metadata": {
+      "url": "https://api.datacite.org/dois/10.13140/rg.2.2.10181.55528",
+      "bytes": 2676,
+      "sha256": "029be2312d6cbceea38bc23565c13c658c289b75bdea8f5c6888e10eb115fe3f"
+    },
+    "DOI_registered_url": "https://www.researchgate.net/doi/10.13140/RG.2.2.10181.55528",
+    "actual_landing_attempt": {
+      "name": "polyman_landing",
+      "url": "https://www.researchgate.net/publication/322102837_Basics_of_Polysomnography_-_How_to_score_sleep_data_in_POLYMAN_software",
+      "checked_UTC": "2026-12-02T22:37:25.334292+00:00",
+      "expected_bytes": null,
+      "expected_checksum": null,
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "author_profile_observation": {
+      "url": "https://www.researchgate.net/profile/Arun-Sasidharan-2/2",
+      "observed_publication_url": "https://www.researchgate.net/publication/322102837_Basics_of_Polysomnography_-_How_to_score_sleep_data_in_POLYMAN_software",
+      "method": "Web tool opened author profile and followed the exact title link; destination body inaccessible. Public description observed on profile.",
+      "interpretation": "Author describes a whole-night teaching example with3 EEG,2 EOG and1 chin-EMG channel and a scoring file, supplied by NIMHANS Human Sleep Lab."
+    },
+    "scope": "DOI metadata and author description only. No complete file manifest or native recording retrieved; actual channels/event clocks/duration/identity remain unverified. Source described electrical montage does not establish required quartet. Same institution as iSLEEPS is not evidence of duplicate subjects.",
+    "new_admitted_records": 0
+  },
+  "new_admitted_records": 0
+}
