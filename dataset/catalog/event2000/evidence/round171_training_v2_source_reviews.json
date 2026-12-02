@@ -1,0 +1,22 @@
+{
+  "round": 171,
+  "checked_UTC": "2026-12-02T12:18:46.508198+00:00",
+  "new_source_entries": 0,
+  "existing_source_checks": [
+    {
+      "work_id": "DC-52931fdacc67",
+      "title": "ISRUC-Sleep complete source annotation audit",
+      "source_url": "https://sleeptight.isr.uc.pt/index.html@page_id=48.html",
+      "status": "HOLD_ALL126_EPOCH_ONLY_RESPIRATORY_REFERENCE",
+      "finding": "All126 official record folders audited:508 annotation files fully downloaded/parsed and127 complete REC headers checked.254 epoch tables span their respective header durations, but provide no precise respiratory-event intervals; all127 headers lack an EDF annotation channel. Extra container in one folder has identical complete native sample bytes despite different headers.15 stage TXT files have1163 blank lines retained as unknown. No new training admission; source identity fields withheld from publication.",
+      "scope": "All officially linked source annotation files and REC headers, plus complete-byte comparison of two containers in one folder. This is not126 globally deduplicated training admissions or a full-waveform audit of the whole cohort.",
+      "goal_count": 0
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "progress_basis": "Replaced single-record pilot scope with complete annotation/header coverage of the official ISRUC release, verified an actual duplicate sample body, and checked nine new complete DCSM EDF bodies.",
+  "not_a_global_exhaustion_claim": true
+}

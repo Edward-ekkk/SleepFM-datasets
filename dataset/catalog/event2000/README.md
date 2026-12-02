@@ -54,6 +54,8 @@
 
 第170轮跟进4篇雷达/血氧论文的原始来源，另核查Withings研究的访问条件，新增5项来源结论；3项尚未核实公开原始文件，儿童研究及Withings研究需向作者或数据保管方申请，均未计入。两篇ROSA论文存在队列重叠线索，尚无记录级证明，不能把论文样本数相加。再次确认NEMAR的1,983条是既有PhysioNet2018的994条带标注训练记录和989条无标注测试记录，不能新增计数。DCSM新增3份完整EDF注释检查，当前覆盖19/255份，236份继续检查；本轮完整标注仍只有睡眠分期。严格准入保持1,108/2,000条。见[逐来源结论](evidence/round170_training_v2_source_reviews.json)、[完整文件检查范围](evidence/round170_acquisition_scope.json)和[下一步](evidence/round170_progress_and_queue.json)。
 
+第171轮把ISRUC的核查范围从单条试点扩展到官方全部126个记录目录：完整读取508份标注附件、检查127个REC文件头。254份工作簿的epoch长度与各自REC总时长一致，但没有精确呼吸事件起止时间，不能直接作为当前10秒目标窗口的监督；15份分期文本的1,163个空行保留为未知。另证实一对REC文件头虽不同，完整信号样本完全相同，属于重复容器。原始身份字段和报告未发布。DCSM本轮新增9份完整注释核查，累计覆盖28/255份，227份继续下载检查；尚无新准入，总数仍为1,108/2,000。见[ISRUC逐记录检查](evidence/round171_isruc_complete_annotation_scope.json)、[来源结论](evidence/round171_training_v2_source_reviews.json)、[DCSM范围](evidence/round171_acquisition_scope.json)和[下一步](evidence/round171_progress_and_queue.json)。
+
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
 
