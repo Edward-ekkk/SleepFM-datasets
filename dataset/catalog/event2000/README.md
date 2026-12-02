@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1057项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1078项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -27,6 +27,8 @@
 第156轮核查20个GitHub入口和2篇论文，新增准入0条。三个论文目录仓库的6个文件完全相同，两个书目目录也互相重复；六个NSRR仓库是下载客户端，未提供新原始记录。UNC季节性研究的6851例是论文分析规模，未建立公开原始波形下载；CASTLE试验需要专门的数据申请和协议。当前仍为1093条，GitHub待查173个。见[逐项来源证据](evidence/round156_training_v2_source_reviews.json)、[重复目录核查](evidence/round156_repository_duplicate_review.json)和[后续工作清单](evidence/round156_progress_and_queue.json)。
 
 第157轮核查20个GitHub入口，新增准入0条。实际解码3个MAT和4个NPZ，检查1个EDF文件头及1个ZIP目录；四个NPZ只有ECG和分钟标签，EDF缺少血氧、胸带和腹带，HuGCDN示例也不具备所需四通道。另核验一份论文补充图PDF，未将图片或研究人数计为原始记录。当前仍为1093条，GitHub待查153个。见[逐项来源核查](evidence/round157_training_v2_source_reviews.json)、[实际文件结构](evidence/round157_native_source_object_review.json)、[重复仓库核查](evidence/round157_repository_duplicate_review.json)和[后续工作清单](evidence/round157_progress_and_queue.json)。
+
+第158轮重新读取278条PSG-Audio的哈希绑定信号和标签掩码，逐条复现旧窗口计数。274条未准入记录中，233条即使仅将气流换成理想信号也仍无法达标；其余41条已检查实际热敏气流，其中0条全程恒定、0条缺少完整明确热敏通道、41条待进一步核验。另核查20个仓库和1项正在招募的研究方案，未新增准入。当前仍为1093条，GitHub待查133个。见[逐通道复算](evidence/round158_psgaudio_channel_feasibility.json)、[真实热敏信号检查](evidence/round158_psgaudio_thermal_screen.json)、[来源核查](evidence/round158_training_v2_source_reviews.json)和[后续工作清单](evidence/round158_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
