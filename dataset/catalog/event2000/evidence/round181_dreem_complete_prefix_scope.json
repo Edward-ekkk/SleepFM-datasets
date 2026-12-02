@@ -1,0 +1,6286 @@
+{
+  "round": 181,
+  "checked_UTC": "2026-12-02T16:23:04.649616+00:00",
+  "completed_local_prefix_worker": {
+    "checked_UTC": "2026-12-02T16:13:27.214720+00:00",
+    "pid": 3869886,
+    "config": "/mnt/data2/home_yimiao_store/sleep_public_event2000_20261130/dreem_prefix_schema_20261203",
+    "worker_sha256": "c52be6b6e76d9ce608420a399d4bbcf1be122e3601e73b1b9d297cff70660e5a",
+    "plan_sha256": "4469e3befb1e0161ecc6d6d1d870fe96edc2f94db31fa56ee95de711f7295f4a",
+    "reads_only_existing_download_prefixes": true
+  },
+  "complete_member_readback": {
+    "checked_UTC": "2026-12-02T16:18:52.248426+00:00",
+    "pid": 3869886,
+    "process_exists": false,
+    "is_expected_worker": false,
+    "status.json": {
+      "status": "COMPLETE31_FIXED_PREFIX_MEMBER_SCHEMAS_NOT_ADMITTED",
+      "checked_UTC": "2026-12-02T16:17:37.289423+00:00",
+      "remaining_archive_HDF_members_not_in_this_scope": 50,
+      "whole_archive_MD5_verified": false,
+      "new_admitted_records": 0,
+      "scope": "31 complete member CRC, data descriptor sizes/CRC, hashes, HDF trees and stage values checked within fixed append-only local prefixes. Entire archive integrity, remaining50HDFs, full waveform QC, adult/person/baseline dedup and model admission remain unverified. No download writers or training registries modified."
+    },
+    "summary_progress.json": {
+      "checked_UTC": "2026-12-02T16:17:37.287983+00:00",
+      "complete_members": 31,
+      "expected_members": 31,
+      "by_archive": {
+        "dodo.zip": 15,
+        "dodh.zip": 16
+      },
+      "records_with_event_elements": 0,
+      "new_admitted_records": 0
+    },
+    "completed_review.json": {
+      "status": "COMPLETE31_FIXED_PREFIX_MEMBER_SCHEMAS_NOT_ADMITTED",
+      "checked_UTC": "2026-12-02T16:17:37.289423+00:00",
+      "records": [
+        {
+          "checked_UTC": "2026-12-02T16:13:33.499619+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/6e2aa933-c51c-5a31-8c7b-83da8d076a12.h5",
+          "decoded_bytes": 628659724,
+          "compressed_bytes": 604938205,
+          "decoded_sha256": "dc2b480c0e035ada0491988c8856477b903f01c9473b30c1ea61e7b90a088492",
+          "compressed_sha256": "f60ea9b923c42e521eb1dd86ed13e5af4cf47205f9f32e7f1d9e0c706652a5fe",
+          "member_crc32": 2509449989,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                905
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                6787500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:13:42.356640+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/c8110476-594c-533d-95bd-86147fccc987.h5",
+          "decoded_bytes": 690604043,
+          "compressed_bytes": 664133230,
+          "decoded_sha256": "7d4dc347c08c9fd9adf294b0165b60e381abfe5391875dd8431af02774cf8846",
+          "compressed_sha256": "85dd556dc0738e09f2da5673750cbdae77b3995f4d0dbe2768329884694dda45",
+          "member_crc32": 580881253,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                995
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:13:45.344575+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/b3534fa3-7676-50dc-8412-07f0eff4f7a9.h5",
+          "decoded_bytes": 525820402,
+          "compressed_bytes": 505948002,
+          "decoded_sha256": "2ab577250546acf7701d2fb67799e8778af5b711641dec2485dd1143acef1619",
+          "compressed_sha256": "e63c366c6d273a137d87ee09239c17d7ecd00b5268a268ed5700198777598b44",
+          "member_crc32": 775763061,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                757
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                5677500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:13:49.217898+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/e8ec8ec4-dc48-50ce-985a-a06d87861030.h5",
+          "decoded_bytes": 677255521,
+          "compressed_bytes": 651825680,
+          "decoded_sha256": "3c003e701f411e684f3f338e9fdd1517a6ef9625dc8fa3ccccbc2494dda0fd88",
+          "compressed_sha256": "83e0ab2328b44cd120d15292d18d1d4f7a1aedc2f501c031eb87238ce47dda80",
+          "member_crc32": 965387105,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                975
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:13:52.408612+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/a35a118e-e65e-5928-92a9-4354a6a0f4ce.h5",
+          "decoded_bytes": 564498587,
+          "compressed_bytes": 543013292,
+          "decoded_sha256": "5c029f00dbada9148c06757f76e9b976ca3210f1ef1f652947d87b68df8e823d",
+          "compressed_sha256": "f0757ed97dbebeee321b808f457ca7df699777567ade004866dfb471d264e80a",
+          "member_crc32": 2134586975,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                813
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                6097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:13:55.935181+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/b2d3ccdd-395c-5dd2-81d9-252bcfc0c337.h5",
+          "decoded_bytes": 626623962,
+          "compressed_bytes": 603024042,
+          "decoded_sha256": "b25a13fcdd7705a44e74f35118455827051730808450738f7e0239b1ddba3de9",
+          "compressed_sha256": "9c3d18b99ae821a8a92e2860402f0cd0726d1bb1cdaf31b29e292a83757134dc",
+          "member_crc32": 1147873100,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                902
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                6765000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:13:59.937471+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/83c1394e-9c69-5c11-9102-9ff8d59b1cfd.h5",
+          "decoded_bytes": 702105937,
+          "compressed_bytes": 675632696,
+          "decoded_sha256": "7304bddc969cb8d23ac85750bee9fc6723a526f4828b58fe1d503e582bbef0bf",
+          "compressed_sha256": "bcaa30d870012c8b8a929151948772d7d7d6b535752b90b726cd6b79c35a193a",
+          "member_crc32": 2694954616,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1011
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:04.347671+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/730aba3b-e310-5be0-9eed-7c3123466834.h5",
+          "decoded_bytes": 777786881,
+          "compressed_bytes": 748589437,
+          "decoded_sha256": "c2eaf06ea4d8e657ffcdaf3b5525b66aad95f87f158c343e2a71d80214231686",
+          "compressed_sha256": "72cfea1d1f3fd6f1568133793b63bf70631312a65d055109d5c91bf9122259fc",
+          "member_crc32": 2587051129,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1120
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                8400000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:09.118469+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/6a7503ac-ab3a-5d5b-b474-4b0fe37748dd.h5",
+          "decoded_bytes": 843080504,
+          "compressed_bytes": 812099794,
+          "decoded_sha256": "0b430ab4045bfb3239b36615e41e1e22b2a0c1a00fab6cd55ed381595a850736",
+          "compressed_sha256": "0f03a0f7411beae9781d05573d7b0bb88365815f04d7f9155dc8ee56ed6a6fe7",
+          "member_crc32": 3965180806,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1213
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                9097500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:12.747714+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/fc10ee0b-b863-511b-bce8-4dfa7af8ac3a.h5",
+          "decoded_bytes": 632681345,
+          "compressed_bytes": 609393229,
+          "decoded_sha256": "94276b926ab67d60e44d379bc24329b39cf5c12e7b60fec7e084e67acec1da7d",
+          "compressed_sha256": "fed2fc0e274d01fb0dca4354cf2566abe8c47d12969cb49ce4a3376fb017fbb9",
+          "member_crc32": 1260506574,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                910
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                6825000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:16.138647+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/f66bc75e-778b-5037-af86-b5275cd4c79f.h5",
+          "decoded_bytes": 601007008,
+          "compressed_bytes": 578310921,
+          "decoded_sha256": "e6e6138dfa6f30fffa7b8d72fe20243e58948504f3a869a5a75c824134e2a19d",
+          "compressed_sha256": "224a3fb12e7095d9b9f0b3c884df280a30afde3d90dc98de334dc1e2770b8c2a",
+          "member_crc32": 2334916657,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                865
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                6487500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:20.611384+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/c03e27b0-4cb5-584f-aaea-8f1e1ed6513c.h5",
+          "decoded_bytes": 778352697,
+          "compressed_bytes": 748992426,
+          "decoded_sha256": "aa4f03cc463cb84524b3c7b8abcc032e95eee54e8bdd4e30d17b8fdc279f9b41",
+          "compressed_sha256": "c2825aad98333dae77b8de089f0daab7bea3a6fb3415b5a1867b148841372837",
+          "member_crc32": 1580328322,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1121
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                8407500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:24.883472+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/5b94ec8a-c34d-5e45-84d1-bec2ea965609.h5",
+          "decoded_bytes": 753102101,
+          "compressed_bytes": 720786654,
+          "decoded_sha256": "2c50408d04f17b370377b6d84e33427da29739ef946ce9edb80a490abfe81957",
+          "compressed_sha256": "3706079e6973bb6559220d31dd412735dbea555b677c208cd1e6627de8c15a08",
+          "member_crc32": 2798512781,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1090
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                8175000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:28.118277+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/e6b7cbef-4c9d-5541-82e8-04810de0fb60.h5",
+          "decoded_bytes": 569038765,
+          "compressed_bytes": 547779517,
+          "decoded_sha256": "36ea172fe470478647052ff956f9ae25c881efdf5b1291570e06449f93ae2e1a",
+          "compressed_sha256": "6d09398c6d7d06ff6a4bd70a3d9ce83aceaf67ec29d21dc8ab43a4ebc2013aa6",
+          "member_crc32": 228725272,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                819
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                6142500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:32.394148+00:00",
+          "archive": "dodo.zip",
+          "member": "dodo/cc3b4b63-4a6f-5f28-ac7e-62f83c271449.h5",
+          "decoded_bytes": 747730581,
+          "compressed_bytes": 720131537,
+          "decoded_sha256": "e0a639c3a5d5255923019d26bfc6ecd7a5165099ff706f0fc46eac801bc12628",
+          "compressed_sha256": "187747b2eb6112ec06357c96bb01edfb293ebe36f9142d38468403b7475612c2",
+          "member_crc32": 2733967890,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 9842366344,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1076
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C4_M1",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O1_M2",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/O2_M1",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                8070000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/C4_M1",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/O1_M2",
+            "signals/eeg/O2_M1",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:14:57.117017+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/1da3544e-dc5c-5795-adc3-f5068959211f.h5",
+          "decoded_bytes": 882622232,
+          "compressed_bytes": 847617123,
+          "decoded_sha256": "bec793df4398df9136caad5c45a73838433eeaf9bcaf43ed7a22a7dc2a0a957d",
+          "compressed_sha256": "148ff0c7942f02053d3f68f6bcb7f1107b208fe7e0b2df1fb77625dfb96334cd",
+          "member_crc32": 3898294955,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                955
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7162500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:15:20.478500+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/5bf0f969-304c-581e-949c-50c108f62846.h5",
+          "decoded_bytes": 876315373,
+          "compressed_bytes": 842660565,
+          "decoded_sha256": "5b2cf7654479e57ab13cdb2805071c1e00effaed82dac188cbdbdbe38a7d1913",
+          "compressed_sha256": "6ab2bf4ccce0f4fe997557fa2425fb1feb7b104e5bf22fddee2969c7a528afc0",
+          "member_crc32": 4127629888,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                947
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7102500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:15:29.651146+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/a25b2296-343b-53f6-8792-ada2669d466e.h5",
+          "decoded_bytes": 932613178,
+          "compressed_bytes": 896772402,
+          "decoded_sha256": "255fb27a4074d88b074a836e183ab587338cd4c8812abe24a07cfaeb37512932",
+          "compressed_sha256": "209cfe3def47857a38d7b8941932cbae74eaae4f26fb2efb7b335f3146d86eff",
+          "member_crc32": 3779289106,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1008
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7560000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:15:41.327122+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/119f9726-eb4c-5a0e-a7bb-9e15256149a1.h5",
+          "decoded_bytes": 862176942,
+          "compressed_bytes": 828759808,
+          "decoded_sha256": "cc5f7f7eaaad230b0ce3345e6ec99eabb9160a1e79bc1658cfd161401b906261",
+          "compressed_sha256": "61459e7ab4ee38c10f5cbe9473667db12fbee84306607197e485d0b340e0abbb",
+          "member_crc32": 472897449,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                932
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                6990000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:15:50.169305+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/0d79f4b1-e74f-5e87-8e42-f9dd7112ada5.h5",
+          "decoded_bytes": 893082165,
+          "compressed_bytes": 856082090,
+          "decoded_sha256": "b6953e17f93c5bc49ee97969e667d201a4d6cc2bb6b90ce4ece3b13b745e6d04",
+          "compressed_sha256": "0c7d67a7b30332471721990b739ff3b1f75a209be14d17f495da2d45eeca4ede",
+          "member_crc32": 882386507,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                968
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7260000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:16:03.063771+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/64959ac4-53b5-5868-a845-c7476e9fdf7b.h5",
+          "decoded_bytes": 913767821,
+          "compressed_bytes": 876358673,
+          "decoded_sha256": "10980ba374724a33c21d7e34e4b4842969c063ba86446d9357b2db83f16ff9af",
+          "compressed_sha256": "736eb9068eef9cbe37f2bc0ef1e9714fbfe02189f74bd62846dab6a5ba6fa7c4",
+          "member_crc32": 233110449,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                990
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7425000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:16:16.227418+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/1fa6c401-d819-50f5-8146-a0bb9e2b2516.h5",
+          "decoded_bytes": 910796335,
+          "compressed_bytes": 874218850,
+          "decoded_sha256": "8529bad4a06ae5938b451a310447ba5935eb1c961c5b28a7a7dde84f4e22c822",
+          "compressed_sha256": "8fc49e83849710c47867326112731c09a617d5bd4db8be1b811d473e6e6f7bb5",
+          "member_crc32": 3994253424,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                986
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7395000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:16:33.484820+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/37d0da97-9ae8-5413-b889-4e843ff35488.h5",
+          "decoded_bytes": 932091383,
+          "compressed_bytes": 892816585,
+          "decoded_sha256": "7b3b82dbde44239f53972c71672cdd7284bc85cfaa99dbba8df4c87d30602475",
+          "compressed_sha256": "29df7beec2d159f258ea4067f97118fc5934ee26dfa302d812b362e1e9cbe9f4",
+          "member_crc32": 4274330936,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1011
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7582500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:16:46.168417+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/7d778801-88e7-5086-ad1d-70f31a371876.h5",
+          "decoded_bytes": 924406290,
+          "compressed_bytes": 888987660,
+          "decoded_sha256": "b3be30b5fa11315b590aa3d11c1ea60de47133f18331b62c2a34964c1895e869",
+          "compressed_sha256": "ea149503ee4ffdc246900d9ee29319e2ea1b6fd88e8d0284e24c580ae966871f",
+          "member_crc32": 3464921370,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                999
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7492500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:16:59.147260+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/769df255-2284-50b3-8917-2155c759fbbd.h5",
+          "decoded_bytes": 857353981,
+          "compressed_bytes": 821981856,
+          "decoded_sha256": "5aacc5a93812a5402734e2791043ec743688eb494bc5b3d5821a655aea63a016",
+          "compressed_sha256": "e4a9b3be09b8fd01030d7333b2c71cb6d0ead6677a18a58fc9ca31a47efd8f0d",
+          "member_crc32": 1871423930,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                929
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                6967500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:17:10.537274+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/18ede714-aba3-5ad8-bb1a-18fc9b1c4192.h5",
+          "decoded_bytes": 919142447,
+          "compressed_bytes": 882330162,
+          "decoded_sha256": "1dcc7ed8f6fc2487726962badb0b25e6c4195b66788f29b3f0134b2340c6b2b3",
+          "compressed_sha256": "5d09b25c7084cc7a7d7b2e07aec77e0c3e8ea6dd8e5440d2031bf35b02b35918",
+          "member_crc32": 4267445185,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                995
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7462500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:17:15.808451+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/a4568951-bf87-5bbc-bc4f-28e93c360be6.h5",
+          "decoded_bytes": 899505396,
+          "compressed_bytes": 862156681,
+          "decoded_sha256": "b75031f830b7c1d04417c55131971a8058edd99cbb56e61a2474c8879ca2c57f",
+          "compressed_sha256": "11d5957ada294ee763ed357f7695a9722c8485f2920eca9a444ced54adfc8a51",
+          "member_crc32": 1008632027,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                975
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7312500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:17:21.744014+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/bb474ab0-c2ce-573b-8acd-ef86b0fa26a2.h5",
+          "decoded_bytes": 1054581966,
+          "compressed_bytes": 1011772817,
+          "decoded_sha256": "25b4eafb8d5eefe32ce6eef8b66296933880529bac44fa29b0f226cd3a60d6c7",
+          "compressed_sha256": "9408715cc6631b8e358a60e588e573f880bed48ef0bd246a075f21ad0d4e9462",
+          "member_crc32": 3722265971,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1142
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                8565000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:17:27.233932+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/67fa8e29-6f4d-530e-9422-bbc3aca86ed0.h5",
+          "decoded_bytes": 966304966,
+          "compressed_bytes": 927690278,
+          "decoded_sha256": "bc7e9fce7acaa48d789540db2fb0ba25dfb2890a986a4ede31081a7928badae7",
+          "compressed_sha256": "786476ce824209b5902226d02c3e0ad26862f3a389ca7b6479b4c3ebbb72f001",
+          "member_crc32": 740577462,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                1046
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7845000
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:17:32.207895+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/844f68ba-265e-53e6-bf47-6c85d1804a7b.h5",
+          "decoded_bytes": 883587255,
+          "compressed_bytes": 847589271,
+          "decoded_sha256": "95544d0e0416283196cf991fcdc86b60fba273b4729018d20a71947db8a78c48",
+          "compressed_sha256": "0921f68230023972cfb2c304ba1539e00cb686f2bfd660c73c0dc0513293b665",
+          "member_crc32": 4258117054,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                957
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7177500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        },
+        {
+          "checked_UTC": "2026-12-02T16:17:37.287566+00:00",
+          "archive": "dodh.zip",
+          "member": "dodh/14c012bd-65b0-56f5-bc74-2dffcea69837.h5",
+          "decoded_bytes": 895594306,
+          "compressed_bytes": 860208287,
+          "decoded_sha256": "2be4200b7aebdaa7b02137a11d5a10b1458e3c202525962099631127c008bc94",
+          "compressed_sha256": "544b0e2429af3f9108ea377742dc18620a4a916240d3ae4102ffbcb870b99019",
+          "member_crc32": 3215353094,
+          "member_crc_verified": true,
+          "local_data_descriptor_CRC_and_lengths_verified": true,
+          "whole_archive_official_MD5_verified": false,
+          "snapshot_prefix_bytes": 14976776024,
+          "matches_prior_complete_pilot_sha256": false,
+          "root_keys": [
+            "events",
+            "hypnogram",
+            "signals"
+          ],
+          "root_attribute_keys": [
+            "description",
+            "duration",
+            "events_description",
+            "record_id",
+            "start_time"
+          ],
+          "datasets": [
+            {
+              "path": "hypnogram",
+              "shape": [
+                969
+              ],
+              "dtype": "int64",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/C3_M2",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_F4",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_M2",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F3_O1",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_M1",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/F4_O2",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_F3",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_M2",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP1_O1",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_F4",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_M1",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eeg/FP2_O2",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/ECG",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/emg/EMG",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG1",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            },
+            {
+              "path": "signals/eog/EOG2",
+              "shape": [
+                7267500
+              ],
+              "dtype": "float32",
+              "attribute_keys": []
+            }
+          ],
+          "signal_dataset_paths": [
+            "signals/eeg/C3_M2",
+            "signals/eeg/F3_F4",
+            "signals/eeg/F3_M2",
+            "signals/eeg/F3_O1",
+            "signals/eeg/F4_M1",
+            "signals/eeg/F4_O2",
+            "signals/eeg/FP1_F3",
+            "signals/eeg/FP1_M2",
+            "signals/eeg/FP1_O1",
+            "signals/eeg/FP2_F4",
+            "signals/eeg/FP2_M1",
+            "signals/eeg/FP2_O2",
+            "signals/emg/ECG",
+            "signals/emg/EMG",
+            "signals/eog/EOG1",
+            "signals/eog/EOG2"
+          ],
+          "event_dataset_count": 0,
+          "event_elements": 0,
+          "events_description_empty": true,
+          "hypnogram_unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "nonlocal_links": [],
+          "admission_status": "NOT_ADMITTED_SCHEMA_ONLY",
+          "manual_respiratory_reference_verified": false
+        }
+      ],
+      "remaining_archive_HDF_members_not_in_this_scope": 50,
+      "whole_archive_MD5_verified": false,
+      "new_admitted_records": 0,
+      "scope": "31 complete member CRC, data descriptor sizes/CRC, hashes, HDF trees and stage values checked within fixed append-only local prefixes. Entire archive integrity, remaining50HDFs, full waveform QC, adult/person/baseline dedup and model admission remain unverified. No download writers or training registries modified."
+    }
+  },
+  "independent_review": {
+    "checked_UTC": "2026-12-02T16:20:18.666464+00:00",
+    "status": "PASS_COMPLETE31_MEMBER_HASH_AND_SCHEMA_REVIEW",
+    "complete_members": 31,
+    "by_archive": {
+      "dodo.zip": 15,
+      "dodh.zip": 16
+    },
+    "decoded_bytes": 24722290094,
+    "independently_rehashed_members": 31,
+    "empty_event_groups": 31,
+    "required_native_quartet_present_records": 0,
+    "within_subset_identical_HDF_groups": [],
+    "prior_pilot_member": "dodo/30e8a05b-4cf1-5aa8-9ef7-28d6e2949ad5.h5",
+    "prior_pilot_outside_current_subset": true,
+    "union_with_prior_full_pilot": 32,
+    "remaining_never_inspected_HDFs": 49,
+    "remaining_HDFs_outside_current_subset": 50,
+    "whole_archives_MD5_pending": true,
+    "native_person_or_baseline_dedup_performed": false,
+    "full_signal_quality_or_TimeBase_reader_performed": false,
+    "new_admitted_records": 0,
+    "items": [
+      {
+        "member": "dodo/6e2aa933-c51c-5a31-8c7b-83da8d076a12.h5",
+        "archive": "dodo.zip",
+        "bytes": 628659724,
+        "decoded_sha256": "dc2b480c0e035ada0491988c8856477b903f01c9473b30c1ea61e7b90a088492",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          6787500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/c8110476-594c-533d-95bd-86147fccc987.h5",
+        "archive": "dodo.zip",
+        "bytes": 690604043,
+        "decoded_sha256": "7d4dc347c08c9fd9adf294b0165b60e381abfe5391875dd8431af02774cf8846",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          7462500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/b3534fa3-7676-50dc-8412-07f0eff4f7a9.h5",
+        "archive": "dodo.zip",
+        "bytes": 525820402,
+        "decoded_sha256": "2ab577250546acf7701d2fb67799e8778af5b711641dec2485dd1143acef1619",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          5677500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/e8ec8ec4-dc48-50ce-985a-a06d87861030.h5",
+        "archive": "dodo.zip",
+        "bytes": 677255521,
+        "decoded_sha256": "3c003e701f411e684f3f338e9fdd1517a6ef9625dc8fa3ccccbc2494dda0fd88",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          7312500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/a35a118e-e65e-5928-92a9-4354a6a0f4ce.h5",
+        "archive": "dodo.zip",
+        "bytes": 564498587,
+        "decoded_sha256": "5c029f00dbada9148c06757f76e9b976ca3210f1ef1f652947d87b68df8e823d",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          6097500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/b2d3ccdd-395c-5dd2-81d9-252bcfc0c337.h5",
+        "archive": "dodo.zip",
+        "bytes": 626623962,
+        "decoded_sha256": "b25a13fcdd7705a44e74f35118455827051730808450738f7e0239b1ddba3de9",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          6765000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/83c1394e-9c69-5c11-9102-9ff8d59b1cfd.h5",
+        "archive": "dodo.zip",
+        "bytes": 702105937,
+        "decoded_sha256": "7304bddc969cb8d23ac85750bee9fc6723a526f4828b58fe1d503e582bbef0bf",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          7582500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/730aba3b-e310-5be0-9eed-7c3123466834.h5",
+        "archive": "dodo.zip",
+        "bytes": 777786881,
+        "decoded_sha256": "c2eaf06ea4d8e657ffcdaf3b5525b66aad95f87f158c343e2a71d80214231686",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          8400000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/6a7503ac-ab3a-5d5b-b474-4b0fe37748dd.h5",
+        "archive": "dodo.zip",
+        "bytes": 843080504,
+        "decoded_sha256": "0b430ab4045bfb3239b36615e41e1e22b2a0c1a00fab6cd55ed381595a850736",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          9097500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/fc10ee0b-b863-511b-bce8-4dfa7af8ac3a.h5",
+        "archive": "dodo.zip",
+        "bytes": 632681345,
+        "decoded_sha256": "94276b926ab67d60e44d379bc24329b39cf5c12e7b60fec7e084e67acec1da7d",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          6825000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/f66bc75e-778b-5037-af86-b5275cd4c79f.h5",
+        "archive": "dodo.zip",
+        "bytes": 601007008,
+        "decoded_sha256": "e6e6138dfa6f30fffa7b8d72fe20243e58948504f3a869a5a75c824134e2a19d",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          6487500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/c03e27b0-4cb5-584f-aaea-8f1e1ed6513c.h5",
+        "archive": "dodo.zip",
+        "bytes": 778352697,
+        "decoded_sha256": "aa4f03cc463cb84524b3c7b8abcc032e95eee54e8bdd4e30d17b8fdc279f9b41",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          8407500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/5b94ec8a-c34d-5e45-84d1-bec2ea965609.h5",
+        "archive": "dodo.zip",
+        "bytes": 753102101,
+        "decoded_sha256": "2c50408d04f17b370377b6d84e33427da29739ef946ce9edb80a490abfe81957",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          8175000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/e6b7cbef-4c9d-5541-82e8-04810de0fb60.h5",
+        "archive": "dodo.zip",
+        "bytes": 569038765,
+        "decoded_sha256": "36ea172fe470478647052ff956f9ae25c881efdf5b1291570e06449f93ae2e1a",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          6142500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodo/cc3b4b63-4a6f-5f28-ac7e-62f83c271449.h5",
+        "archive": "dodo.zip",
+        "bytes": 747730581,
+        "decoded_sha256": "e0a639c3a5d5255923019d26bfc6ecd7a5165099ff706f0fc46eac801bc12628",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 12,
+        "sample_lengths": [
+          8070000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/1da3544e-dc5c-5795-adc3-f5068959211f.h5",
+        "archive": "dodh.zip",
+        "bytes": 882622232,
+        "decoded_sha256": "bec793df4398df9136caad5c45a73838433eeaf9bcaf43ed7a22a7dc2a0a957d",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7162500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/5bf0f969-304c-581e-949c-50c108f62846.h5",
+        "archive": "dodh.zip",
+        "bytes": 876315373,
+        "decoded_sha256": "5b2cf7654479e57ab13cdb2805071c1e00effaed82dac188cbdbdbe38a7d1913",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7102500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/a25b2296-343b-53f6-8792-ada2669d466e.h5",
+        "archive": "dodh.zip",
+        "bytes": 932613178,
+        "decoded_sha256": "255fb27a4074d88b074a836e183ab587338cd4c8812abe24a07cfaeb37512932",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7560000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/119f9726-eb4c-5a0e-a7bb-9e15256149a1.h5",
+        "archive": "dodh.zip",
+        "bytes": 862176942,
+        "decoded_sha256": "cc5f7f7eaaad230b0ce3345e6ec99eabb9160a1e79bc1658cfd161401b906261",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          6990000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/0d79f4b1-e74f-5e87-8e42-f9dd7112ada5.h5",
+        "archive": "dodh.zip",
+        "bytes": 893082165,
+        "decoded_sha256": "b6953e17f93c5bc49ee97969e667d201a4d6cc2bb6b90ce4ece3b13b745e6d04",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7260000
+        ],
+        "hypnogram_values": [
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/64959ac4-53b5-5868-a845-c7476e9fdf7b.h5",
+        "archive": "dodh.zip",
+        "bytes": 913767821,
+        "decoded_sha256": "10980ba374724a33c21d7e34e4b4842969c063ba86446d9357b2db83f16ff9af",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7425000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/1fa6c401-d819-50f5-8146-a0bb9e2b2516.h5",
+        "archive": "dodh.zip",
+        "bytes": 910796335,
+        "decoded_sha256": "8529bad4a06ae5938b451a310447ba5935eb1c961c5b28a7a7dde84f4e22c822",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7395000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/37d0da97-9ae8-5413-b889-4e843ff35488.h5",
+        "archive": "dodh.zip",
+        "bytes": 932091383,
+        "decoded_sha256": "7b3b82dbde44239f53972c71672cdd7284bc85cfaa99dbba8df4c87d30602475",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7582500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/7d778801-88e7-5086-ad1d-70f31a371876.h5",
+        "archive": "dodh.zip",
+        "bytes": 924406290,
+        "decoded_sha256": "b3be30b5fa11315b590aa3d11c1ea60de47133f18331b62c2a34964c1895e869",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7492500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/769df255-2284-50b3-8917-2155c759fbbd.h5",
+        "archive": "dodh.zip",
+        "bytes": 857353981,
+        "decoded_sha256": "5aacc5a93812a5402734e2791043ec743688eb494bc5b3d5821a655aea63a016",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          6967500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/18ede714-aba3-5ad8-bb1a-18fc9b1c4192.h5",
+        "archive": "dodh.zip",
+        "bytes": 919142447,
+        "decoded_sha256": "1dcc7ed8f6fc2487726962badb0b25e6c4195b66788f29b3f0134b2340c6b2b3",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7462500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/a4568951-bf87-5bbc-bc4f-28e93c360be6.h5",
+        "archive": "dodh.zip",
+        "bytes": 899505396,
+        "decoded_sha256": "b75031f830b7c1d04417c55131971a8058edd99cbb56e61a2474c8879ca2c57f",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7312500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/bb474ab0-c2ce-573b-8acd-ef86b0fa26a2.h5",
+        "archive": "dodh.zip",
+        "bytes": 1054581966,
+        "decoded_sha256": "25b4eafb8d5eefe32ce6eef8b66296933880529bac44fa29b0f226cd3a60d6c7",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          8565000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/67fa8e29-6f4d-530e-9422-bbc3aca86ed0.h5",
+        "archive": "dodh.zip",
+        "bytes": 966304966,
+        "decoded_sha256": "bc7e9fce7acaa48d789540db2fb0ba25dfb2890a986a4ede31081a7928badae7",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7845000
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/844f68ba-265e-53e6-bf47-6c85d1804a7b.h5",
+        "archive": "dodh.zip",
+        "bytes": 883587255,
+        "decoded_sha256": "95544d0e0416283196cf991fcdc86b60fba273b4729018d20a71947db8a78c48",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7177500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      },
+      {
+        "member": "dodh/14c012bd-65b0-56f5-bc74-2dffcea69837.h5",
+        "archive": "dodh.zip",
+        "bytes": 895594306,
+        "decoded_sha256": "2be4200b7aebdaa7b02137a11d5a10b1458e3c202525962099631127c008bc94",
+        "independently_rehashed": true,
+        "independent_HDF_tree_matches_receipt": true,
+        "empty_event_group_and_description": true,
+        "signal_dataset_count": 16,
+        "sample_lengths": [
+          7267500
+        ],
+        "hypnogram_values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "whole_archive_MD5_verified": false
+      }
+    ]
+  },
+  "dodh_directory_receipt": {
+    "source_url": "https://zenodo.org/api/records/15900394/files/dodh.zip/content",
+    "status": 206,
+    "content_range": "bytes 21871950660-21872016216/21872016217",
+    "bytes": 65557,
+    "sha256": "05d3ac1525b214107637ec32a532cc50fecfc74dba8140734c256e6e0eff1e25",
+    "complete_central_directory_entries": 51,
+    "full_archive_MD5_verified": false
+  },
+  "dodo_prior_cached_directory_sha256": "6c9414ca45978cd2313364b0ff2f42688591d9d2ac49bca194e7542d593a7f11",
+  "fixed_prefix_bounds": [
+    {
+      "archive": "dodo.zip",
+      "snapshot_prefix_bytes": 9842366344,
+      "complete_members": 15,
+      "pending_members": 41
+    },
+    {
+      "archive": "dodh.zip",
+      "snapshot_prefix_bytes": 14976776024,
+      "complete_members": 16,
+      "pending_members": 9
+    }
+  ],
+  "new_waveform_network_bytes_for_this_prefix_review": 0,
+  "new_directory_network_bytes": 65557,
+  "raw_quarantine_payloads_not_in_git": true,
+  "new_admitted_records": 0,
+  "scope": "31new completeHDF members (15DODO/16DODH),24,722,290,094decoded bytes. Each passes ZIPcentralCRC, signeddata-descriptorCRC/size, completeSHA256, fullHDFtree inspection and independent fullfile rehash/tree reopening. Only EEG/EOG/EMG/ECG signal paths; event groups and event description empty. Priorpilot is a differentDODOmember, giving32of81HDFs inspected across rounds;49never inspected. Both whole-archive officialMD5 checks remain pending. These are schema exclusions, not trained/admitted records; no crosscohort person/baseline dedup or fullsignalQC claimed."
+}

@@ -1,0 +1,105 @@
+{
+  "round": 181,
+  "checked_UTC": "2026-12-02T16:23:04.649616+00:00",
+  "new_primary_source_entries": 3,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-CANADIAN_SLEEP_REPOSITORY_CSRC",
+      "dataset_id": "CANADIAN_SLEEP_REPOSITORY_CSRC",
+      "title": "Canadian Sleep Repository access and official open-data catalogue",
+      "source_url": "https://fr.researchsleep.ca/repository",
+      "status": "EXCLUDED_DATA_ACCESS_COMMITTEE_ETHICS_AND_AGREEMENT_REQUIRED",
+      "finding": "Complete official409084byte repository page explicitly describes project-level data requests, Data Access Committee review, institutional ethics approval, signed data-sharing agreement and provisioned approved-user accounts. Open sharing language does not establish application-free raw download. Its separately linked open-data catalogue was also read fully (220350bytes) and points to familiar MASS/NSRR/PhysioNet/Sleep-EDF sources, general Zenodo searches and population surveys; catalogue links are not a new acquisition cohort. No participant count inferred, applications submitted or raw clinical records accessed.",
+      "receipts": [
+        {
+          "source_url": "https://fr.researchsleep.ca/repository",
+          "checked_UTC": "2026-12-02T16:15:39.540755+00:00",
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "resolved_url": "https://fr.researchsleep.ca/repository",
+          "bytes": 409084,
+          "sha256": "6b29ba6a9074fab12e010b25af5270ab48d631f824aa5869c59d0250f5ab0b27",
+          "text_length": 13177
+        },
+        {
+          "checked_UTC": "2026-12-02T16:17:23.316688+00:00",
+          "source_url": "https://fr.researchsleep.ca/open-data",
+          "status": 200,
+          "resolved_url": "https://www.researchsleep.ca/open-data",
+          "bytes": 220350,
+          "sha256": "d5f65a020da6fd87b5139f169d3ff1916eddfaae8d0763e2ac6b8a4b97c1bd86"
+        }
+      ],
+      "next_step": "Exclude the approval-dependent repository from the current source scope; reopen only an authoritative direct public original release, not a catalogue link."
+    },
+    {
+      "work_id": "PRIMARY-HYPNOLAUS_AUTHOR_ACCESS",
+      "dataset_id": "HYPNOLAUS_AUTHOR_ACCESS",
+      "title": "HypnoLaus cohort and official CoLaus data access procedures",
+      "source_url": "https://www.colaus-psycolaus.ch/professionals/hypnolaus/",
+      "status": "EXCLUDED_RESEARCH_APPLICATION_AND_TRANSFER_AGREEMENT",
+      "finding": "Complete official cohort page21994bytes and collaboration/access page17058bytes reviewed. Cohort page reports2168 participants agreeing to full home PSG, a study description rather than verified downloadable records. Official access route requires a research application and data transfer agreement. No application-free original waveform/manual-event release is provided by the inspected route. General CoLaus totals, follow-up visits and nested paper subsets are not added as independent available nights; no raw files downloaded or baseline/person dedup claimed.",
+      "receipts": [
+        {
+          "source_url": "https://www.colaus-psycolaus.ch/professionals/hypnolaus/",
+          "checked_UTC": "2026-12-02T16:15:39.541356+00:00",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "resolved_url": "https://www.colaus-psycolaus.ch/professionals/hypnolaus/",
+          "bytes": 21994,
+          "sha256": "421b20e2327bdc4c92fdc2d49630a7449a1b2d6d08d40fc8072afb2823271f43",
+          "text_length": 3460
+        },
+        {
+          "source_url": "https://www.colaus-psycolaus.ch/professionals/how-to-collaborate",
+          "checked_UTC": "2026-12-02T16:15:39.541699+00:00",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "resolved_url": "https://www.colaus-psycolaus.ch/professionals/how-to-collaborate",
+          "bytes": 17058,
+          "sha256": "63d09c81badee9f696c3bec44a81e8a2b5669d00f6c636ad45402d6cce116630",
+          "text_length": 2130
+        }
+      ],
+      "next_step": "Exclude this request-dependent cohort; revisit only an official application-free original release. Do not submit applications or treat paper subject totals as acquired records."
+    },
+    {
+      "work_id": "PRIMARY-EPISONO_AUTHOR_REQUEST",
+      "dataset_id": "EPISONO_AUTHOR_REQUEST",
+      "title": "EPISONO population sleep cohort native-data availability",
+      "source_url": "https://www.frontiersin.org/journals/sleep/articles/10.3389/frsle.2025.1422169/full",
+      "status": "EXCLUDED_AUTHOR_REQUEST_NO_APPLICATION_FREE_ORIGINALS",
+      "finding": "Complete primary2025paper788064bytes read. Data availability states that participant-anonymity concerns prevent ready availability and directs access requests to an author. Publisher-indexed2026paper10.1007/s00403-026-05014-7 likewise offers data by author request; direct Springer response is a3038byte JavaScript challenge, not a full article. No unrestricted native PSG/event download established. Baseline2007, follow-up2015 and otherEPISONO waves are not summed as downloaded records; no author contact/application made.",
+      "receipts": [
+        {
+          "source_url": "https://www.frontiersin.org/journals/sleep/articles/10.3389/frsle.2025.1422169/full",
+          "checked_UTC": "2026-12-02T16:15:41.913348+00:00",
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "resolved_url": "https://www.frontiersin.org/journals/sleep/articles/10.3389/frsle.2025.1422169/full",
+          "bytes": 788064,
+          "sha256": "d845581e0c0dce1f447e123febb64702d8aa942b0a7a41c599e9fc66ec6f19b2",
+          "text_length": 45921
+        },
+        {
+          "source_url": "https://link.springer.com/article/10.1007/s00403-026-05014-7",
+          "checked_UTC": "2026-12-02T16:15:41.867835+00:00",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "resolved_url": "https://link.springer.com/article/10.1007/s00403-026-05014-7",
+          "bytes": 3038,
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "text_length": 315
+        }
+      ],
+      "next_step": "Revisit only an authoritative application-free original waveform/manual-event artifact; do not infer open raw data from an open paper or its tables."
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "31new original HDF bodies recovered from existing fixed local prefixes with full member integrity and independent rehash/schema verification; three additional primary access policies and one institutional catalogue fully read.",
+  "not_a_global_exhaustion_claim": true
+}
