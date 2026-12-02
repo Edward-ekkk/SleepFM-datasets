@@ -1,0 +1,21 @@
+{
+  "review_date": "2026-11-30",
+  "status": "HOLD_NETWORK_ACCESS_RESTRICTION",
+  "observation": "Standard official Zenodo file requests returned HTTP 403 with an explicit unusual-network-traffic restriction. Repeated file requests stopped; no alternate IP/proxy used.",
+  "records": [
+    {
+      "dataset_id": "COVISLEEP",
+      "url": "https://zenodo.org/records/10527276",
+      "file_attempted": "annotations.zip",
+      "verified_full_payload": false
+    },
+    {
+      "dataset_id": "DC-fea49ab2edd4",
+      "url": "https://zenodo.org/records/14020530",
+      "EDF_header_attempts": 60,
+      "successful_headers": 0,
+      "verified_full_payload": false
+    }
+  ],
+  "conclusions": "Neither respiratory channel coverage nor event label coverage is inferred from failed requests. Retry ordinary official access after cooldown; no admission."
+}

@@ -1,0 +1,176 @@
+{
+  "checked_UTC": "2026-11-30T20:16:25.474786+00:00",
+  "reviewed_repositories": 7,
+  "new_event_admissions": 0,
+  "code_tree_duplicate_check": {
+    "repositories": [
+      "imics-lab/multi-output-psg",
+      "komehz/multi-output-psg"
+    ],
+    "entries": 16,
+    "all_path_type_blob_size_equal": true
+  },
+  "reviews": [
+    {
+      "repository": "Kevin11Kaikai/Awesome-Open-Sleep-Datasets",
+      "source_url": "https://github.com/Kevin11Kaikai/Awesome-Open-Sleep-Datasets",
+      "returned_tree_reference_sha": "69a101cf48d8283503d4fed1d31c0c2b2ef7b257",
+      "tree_entries": 24,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Kevin11Kaikai/Awesome-Open-Sleep-Datasets",
+          "path": "README.md",
+          "bytes": 14140,
+          "git_blob_sha1": "51f8258a9bb0a9ae81fd5f44f15b18e3e7960faa",
+          "verified": true
+        },
+        {
+          "repo": "Kevin11Kaikai/Awesome-Open-Sleep-Datasets",
+          "path": "datasets/datasets.json",
+          "bytes": 52836,
+          "git_blob_sha1": "ead29758f8e89581b4839ddab7490aff46ab4efc",
+          "verified": true
+        }
+      ],
+      "status": "CATALOG_EXISTING_PUBLIC_AND_CONTROLLED_SOURCES",
+      "finding": "Complete 24-entry tree and full README/catalog JSON verified. The 23 catalog rows describe established public or controlled datasets, not a new original acquisition. Catalog tier labels do not establish native quartet/event admission.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "itorne/psg-metrics-framework",
+      "source_url": "https://github.com/itorne/psg-metrics-framework",
+      "returned_tree_reference_sha": "46c7cee790b6a38249905913759cfddf697e7c01",
+      "tree_entries": 9,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "itorne/psg-metrics-framework",
+          "path": "README.md",
+          "bytes": 1931,
+          "git_blob_sha1": "6365a19e771ff538b5c5ad8acc7fef0e30e2cd85",
+          "verified": true
+        },
+        {
+          "repo": "itorne/psg-metrics-framework",
+          "path": "data/psg_summary_metrics.csv",
+          "bytes": 3354,
+          "git_blob_sha1": "952c0a282d505081e534cc007f98c6a538ed5353",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_SINGLE_SUBJECT_SUMMARY_METRICS",
+      "finding": "Complete 9-entry tree and README/CSV Git blobs verified. The 77-row CSV (header plus 76 metrics) describes one author-consented subject report, including total apnea counts and sleep architecture. No waveform samples or timed human event intervals. IEEE DataPort DOI 10.21227/23q6-b434 refers to the same described summary release, not a new waveform cohort.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "Syrym275/wrist-sleep-staging",
+      "source_url": "https://github.com/Syrym275/wrist-sleep-staging",
+      "returned_tree_reference_sha": "90c2c27b684e26d2e34b3b889f0c134588e439f5",
+      "tree_entries": 9,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Syrym275/wrist-sleep-staging",
+          "path": "README.md",
+          "bytes": 4356,
+          "git_blob_sha1": "991c93ad10d79ef5adeafaecc3b6a6509ef094e7",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_PHYSIONET_WRIST_MOTION_HEART_RATE_STAGING",
+      "finding": "Complete 9-entry tree and README verified. Notebooks use existing PhysioNet wrist motion/heart rate/step counts with PSG stage labels. No independent original quartet/manual respiratory-event release.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "imics-lab/multi-output-psg",
+      "source_url": "https://github.com/imics-lab/multi-output-psg",
+      "returned_tree_reference_sha": "24ce86240005b742f4a8ce43367e769bfbd5f78c",
+      "tree_entries": 16,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "imics-lab/multi-output-psg",
+          "path": "README.md",
+          "bytes": 711,
+          "git_blob_sha1": "de22ae00c13ae5203a67ed478eee864e05861c0d",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_EXISTING_PSG_AUDIO_MODEL_CODE",
+      "finding": "Complete 16-entry tree and README verified. Author explicitly uses processed PSG-Audio and links conversion code. Repository contains evaluation/model notebooks, not a new independent original cohort. Existing PSG-Audio admissions cannot be counted again.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "RGGPiva/respiratoryEvents",
+      "source_url": "https://github.com/RGGPiva/respiratoryEvents",
+      "returned_tree_reference_sha": "1d6e163a6e3df17bb778fdf00950181ba28d791d",
+      "tree_entries": 569,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "RGGPiva/respiratoryEvents",
+          "path": "README.md",
+          "bytes": 375,
+          "git_blob_sha1": "6b6627b137917f601f876fd94e4daede6864517b",
+          "verified": true
+        },
+        {
+          "repo": "RGGPiva/respiratoryEvents",
+          "path": "signals.py",
+          "bytes": 7351,
+          "git_blob_sha1": "b02832cd5fbdadcaa52538d6b44c2f284824a21d",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_VARIABLE_LENGTH_SINGLE_SIGNAL_EVENT_FRAGMENTS",
+      "finding": "Complete 569-entry tree, README, parser and entire 22702802-byte events20mb.txt verified by Git blob hashes. All 296 nonempty rows parse as a prefix plus one variable-length integer signal, totaling 4075006 samples. Rows range from 7783 to 50946 samples. No named quartet, native sampling frequency, acquisition mapping, original time offsets or separate human interval table was established. Source script detects low-amplitude regions algorithmically; these outputs are not human event truth. The 296 fragments are not 296 original nights.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "komehz/multi-output-psg",
+      "source_url": "https://github.com/komehz/multi-output-psg",
+      "returned_tree_reference_sha": "24ce86240005b742f4a8ce43367e769bfbd5f78c",
+      "tree_entries": 16,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "komehz/multi-output-psg",
+          "path": "README.md",
+          "bytes": 711,
+          "git_blob_sha1": "de22ae00c13ae5203a67ed478eee864e05861c0d",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_IDENTICAL_IMICS_PSG_AUDIO_CODE_TREE",
+      "finding": "All 16 returned tree entries match imics-lab/multi-output-psg exactly by path/type/Git blob SHA/size. README also matches. This is a code-tree duplicate; no independent data or new waveform dedup admission is implied.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "urjitadas7/ROP_Pain_and_Stress_Dataset",
+      "source_url": "https://github.com/urjitadas7/ROP_Pain_and_Stress_Dataset",
+      "returned_tree_reference_sha": "16ff83b1c8341a04f40d596d7c6007392993728b",
+      "tree_entries": 3,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "urjitadas7/ROP_Pain_and_Stress_Dataset",
+          "path": "README.md",
+          "bytes": 850,
+          "git_blob_sha1": "b666871d828c30405f1319854c5cd5e534d71bf6",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_RETINAL_SCREENING_SUMMARY_TABLES",
+      "finding": "Complete 3-entry tree, README and complete 105029-byte XLSX verified. All ZIP members passed CRC. Three worksheets contain variable descriptions, 100 participant rows and 252 screening-examination rows. Measurements are summary physiology/pain/intervention variables during retinal screening, including apnea indicators; they are not full-night quartet waveforms or anchored respiratory-event intervals.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    }
+  ]
+}

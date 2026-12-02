@@ -1,0 +1,249 @@
+{
+  "checked_UTC": "2026-11-30T19:50:46.119642+00:00",
+  "reviewed_repositories": 8,
+  "new_event_admissions": 0,
+  "reviews": [
+    {
+      "repository": "yang-ai-lab/SleepLM",
+      "source_url": "https://github.com/yang-ai-lab/SleepLM",
+      "returned_tree_reference_sha": "05cba79c9fe2f3fd5e5f42615f7abf2cfda7e8bc",
+      "tree_entries": 33,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "b756a20f2e87e045dfc175e7bf3771cb6ba853da",
+          "sha256": "c6c2fd28db92f25e4016ae5f71c3b87a78cd92c2301361a44273a745e391186b",
+          "verified_bytes": 5739
+        }
+      ],
+      "status": "ALIAS_NSRR_MODEL_CODE_NO_RAW_RELEASE",
+      "finding": "The 33-entry tree and author README describe a model trained on five NSRR cohorts. Inputs are prepared 30-second 10-channel tensors and model weights; the current repository supplies no original PSG/manual-event release. Model-generated text is not ground truth.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "JulianBvW/Wearable-Sleep-Event-Detection",
+      "source_url": "https://github.com/JulianBvW/Wearable-Sleep-Event-Detection",
+      "returned_tree_reference_sha": "e4bbda7b5331ae7065fe2adaec29db342360302f",
+      "tree_entries": 318,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "d6848f831469ec3b3b1fcb0fd35b67dfc0f9618f",
+          "sha256": "c8044d964e743627df888b3f25e0559febef8eb2b22f676097828efe17cf2a6f",
+          "verified_bytes": 4557
+        }
+      ],
+      "status": "ALIAS_MESA_CFS_MODEL_AND_RESULTS",
+      "finding": "The 318-entry tree and author README identify MESA training/testing and CFS evaluation with PPG/SpO2-based prediction. Result/demographic CSVs and code are not new original acquisitions; existing baseline/controlled cohort records remain excluded from the target.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "killzie5678/Zinthefer-Self-Supervised-Learning-for-Airflow-Limitation-Detection-in-Pregnancy-PSG",
+      "source_url": "https://github.com/killzie5678/Zinthefer-Self-Supervised-Learning-for-Airflow-Limitation-Detection-in-Pregnancy-PSG",
+      "returned_tree_reference_sha": "a97d73290c82b619176ac5dd6ccda1ac2877ed6b",
+      "tree_entries": 24,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "766c087103e019e10841d723d236b4f079fb3d48",
+          "sha256": "a9e40a741cb3f91aac8584e81cb33d27b64e7bf859edee6e5870ef7ebbdc6ebb",
+          "verified_bytes": 1480
+        },
+        {
+          "path": ".gitignore",
+          "git_blob_sha1": "651f5b5f1e6d338024381c35c458af8acf61c343",
+          "sha256": "c875ecd2f411d8a65cd81ddfbde0f8c40fa6f467fd84878b7b894ea8aa1bdead",
+          "verified_bytes": 408
+        },
+        {
+          "path": "channels.py",
+          "git_blob_sha1": "e604fa7b630230fcfb1c56c354a044d5f0dddd5f",
+          "sha256": "c65668e2dfe8f666bd327cfb5c3291fe6c68f38b8aefd1eb1bcfa1ba8e79829c",
+          "verified_bytes": 3585
+        },
+        {
+          "path": "make_upload_tree.py",
+          "git_blob_sha1": "b96d229ce9f9005e33506a7b70e3f11880586124",
+          "sha256": "6bf172a3ae958a6ba3342e3b93c89be58571af0303858bd78d4dcb99532af2a4",
+          "verified_bytes": 4354
+        },
+        {
+          "path": "specificchannelnames.txt",
+          "git_blob_sha1": "e6621fdebed25ac45ffd9775d96d6c5e10f07485",
+          "sha256": "b421268852dd1d815a6cdedb4e4fee4af62c38b0f15589592cbd26f8de318b31",
+          "verified_bytes": 1318
+        }
+      ],
+      "status": "HOLD_PREGNANCY_CODE_NO_PUBLIC_RECORDINGS",
+      "finding": "The complete 24-entry tree, README, ignore rules and channel/upload code were read statically. The claimed 559 labeled breaths from 52 patients are not released original nights. Patient EDF/NPZ/ZIP files are explicitly excluded from GitHub; selected channel metadata and upload scripts do not provide an authorized public original download or respiratory-event reference.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "giuuusepeda/Sleep_Apnea",
+      "source_url": "https://github.com/giuuusepeda/Sleep_Apnea",
+      "returned_tree_reference_sha": "3645e18cff02c788ffe418d76e42c446440f1348",
+      "tree_entries": 864,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "00_DataProcessing/README.md",
+          "git_blob_sha1": "47295cc0bb7ea3452785dba1d11326bca9aa2e49",
+          "sha256": "6ae5d6e0131ef0ad4b8ef4f59b2d949d61385ec9c375c8d79c177f6fc9ff60b2",
+          "verified_bytes": 3894
+        },
+        {
+          "path": "1_DatasetCharacteristics/README.md",
+          "git_blob_sha1": "9df474455fd499d38a3f96ea16ea9a5896d90115",
+          "sha256": "3ccd1c673baa4adee18386c9ce5b87ed5fa3dcd0d964f7228cf3ac8a0ff909e2",
+          "verified_bytes": 2636
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "886546789d49d39cdae214a9eadf5149bfca6104",
+          "sha256": "824ae3ca781f5004985718d68f4c0dc719b7180f29396754ba7a55a73a56b374",
+          "verified_bytes": 6329
+        },
+        {
+          "path": "00_DataProcessing/01_Data/01_Original/X_test_meta.csv",
+          "git_blob_sha1": "875e92ea7f41f0dc2ad2c61fd7154b77134087b1",
+          "sha256": "03da56913a98f510dcf9ad01683a47204e3c1f0944e9526b4a084661bcf726fa",
+          "verified_bytes": 52814
+        },
+        {
+          "path": "00_DataProcessing/01_Data/01_Original/X_train_meta.csv",
+          "git_blob_sha1": "81989cced733fc3e00bebbbe41fb273a55971f9e",
+          "sha256": "6b22f2b57d5d8dbcc5af1e91112ead692213233e2a62fc1243517d473dfd2c43",
+          "verified_bytes": 49704
+        }
+      ],
+      "status": "HOLD_DREEM_CHALLENGE_SAMPLED_WINDOWS_NO_ORIGINAL_CLOCK",
+      "finding": "The 864-entry tree, three READMEs and both complete subject-ID metadata CSVs were checked. The author describes 44 source nights represented by 200 sampled non-overlapping 90-second windows each. Both 4400-row metadata tables contain only ID/Subject_ID, no absolute/relative source start timestamps. Window concatenation in the project is not proof of chronological continuity or original-clock recovery. The official participant URL returned a login page; no original full-night signal/clock release or new admission is established.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "AnkitChoudhary3002/sleep-breathing-analysis",
+      "source_url": "https://github.com/AnkitChoudhary3002/sleep-breathing-analysis",
+      "returned_tree_reference_sha": "7afc0fe068bb57147cfe64963d8c995f5dc7b6a1",
+      "tree_entries": 28,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "Data/Readme.md",
+          "git_blob_sha1": "6965156201ff4dc2c3e2c73db3cc67572e666eef",
+          "sha256": "8451f902eba5509f9b03df195ffd3331f6f7e96dec61188a21de7aaf2fbe7163",
+          "verified_bytes": 539
+        },
+        {
+          "path": "Dataset/Readme.md",
+          "git_blob_sha1": "96a547e973f60fd12fe2dc8b1dd9a8aca369f47c",
+          "sha256": "b06daf05cb2fa1b36b097b144856e0e958bf17d0e01765967106d6bcbcea194f",
+          "verified_bytes": 997
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "e55960c16f81c76c279d677995859e6da4951016",
+          "sha256": "b51e0f0738658e09d69d2ff779d75b48c97a0097eadbfddeb044f43c59a0b9f7",
+          "verified_bytes": 3806
+        }
+      ],
+      "status": "HOLD_FIVE_PERSON_THREE_CHANNEL_EXAMPLE",
+      "finding": "The 28-entry tree and three READMEs were read. The described five AP01-AP05 records provide Flow, Thorac and SpO2 with event/stage TXT references; no Abdo is documented. Raw files are absent from the Git tree; linked Drive folders were not downloaded. The in-repository CSV is stage data, and generated flow windows are not new nights.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "devangk003/Nidra",
+      "source_url": "https://github.com/devangk003/Nidra",
+      "returned_tree_reference_sha": "2c4f17077f5e2a9c9f3cb1a0f50b3952f57253c7",
+      "tree_entries": 38,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "8571203f70e23b1a39f5bb78cfecae9acac67bcc",
+          "sha256": "5a508452df3d479ad3d75f92fa569b3b919519d5011eec0e8663171a65b2a584",
+          "verified_bytes": 8019
+        }
+      ],
+      "status": "ALIAS_PSG_AUDIO_STAGE_MODEL",
+      "finding": "The 38-entry tree and complete README were checked. The acknowledged source is PSG-Audio; H5 files are model weights. The code converts tracheal/mic audio to stage predictions. No independent native quartet/respiratory-event recording release is established.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "Yuuuu-YW/OSA",
+      "source_url": "https://github.com/Yuuuu-YW/OSA",
+      "returned_tree_reference_sha": "7574641846e3c9e52c96b86dad0d7d8335f71442",
+      "tree_entries": 14,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "bbdd65b477b0f85bbe813520425f05aa9613a91f",
+          "sha256": "815c295800f28dd43dc4e31934abdbf810b9d6dc9d1b815e8c5773e95a2058bd",
+          "verified_bytes": 2392
+        }
+      ],
+      "status": "ALIAS_MITBIH_SLPDB_FEATURE_SMOKE_TEST",
+      "finding": "The 14-entry tree and README identify MIT-BIH SLPDB. The included output is a 14-row smoke-test feature/sample table from one existing record, not the advertised desired count of 20 recordings and not a new original quartet/event source.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "HY-Wong/TeamProject",
+      "source_url": "https://github.com/HY-Wong/TeamProject",
+      "returned_tree_reference_sha": "309b5e65aeca29c2c1e88827d16494c0bf517a5a",
+      "tree_entries": 715,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "2910f964b99f41c979b304ec01a2ebad138c4e07",
+          "sha256": "fb8ce8710e997ed6fe61b30324abbba990c12cc0b4f140fc17d6b6aaa16ec0d5",
+          "verified_bytes": 3061
+        }
+      ],
+      "status": "ALIAS_PSG_AUDIO_AUDIO_CLASSIFICATION",
+      "finding": "The 715-entry tree and README identify the existing PSG-Audio source. Downloader links, extracted audio features and automatically cleaned labels are derivatives, not new source acquisitions or independent human reference labels.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    }
+  ],
+  "dreem_sample_metadata": [
+    {
+      "path": "00_DataProcessing/01_Data/01_Original/X_test_meta.csv",
+      "data_rows": 4400,
+      "columns": [
+        "ID",
+        "Subject_ID"
+      ],
+      "unique_source_ids": 22,
+      "source_clock_field_present": false
+    },
+    {
+      "path": "00_DataProcessing/01_Data/01_Original/X_train_meta.csv",
+      "data_rows": 4400,
+      "columns": [
+        "ID",
+        "Subject_ID"
+      ],
+      "unique_source_ids": 22,
+      "source_clock_field_present": false
+    }
+  ],
+  "official_challenge_request": {
+    "url": "https://challengedata.ens.fr/participants/challenges/45/",
+    "http_status": 200,
+    "html_bytes": 8321,
+    "sha256": "d486e6acb74ebe0d12358e043a810f6ed85ea10fa5b43cb57601a936e31ccb1d",
+    "result": "LOGIN_PAGE_NOT_ORIGINAL_DATA"
+  },
+  "scope": "Source identity and release gates only; no waveform dedup pass claimed for rejected/held sources."
+}

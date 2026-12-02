@@ -1,0 +1,237 @@
+{
+  "goal": "At least2000 verified original recordings usable for respiratory event supervision",
+  "target_event_records": 2000,
+  "current_admitted_event_records": 1475,
+  "remaining_to_target": 525,
+  "current_inference_records_not_target": 1613,
+  "status": "ACTIVE",
+  "count_unit": "canonical original acquisition record/night, not windows, channels, scorer versions, mirrors or independent people",
+  "metric_confirmed_by_user": "2026-11-30",
+  "no_signal_only_or_unknown_label_records_counted": true,
+  "source_scope": "public_download_without_individual_application_or_research_authorization",
+  "source_scope_confirmed_by_user": "2026-11-30",
+  "restricted_cohorts_excluded_even_if_already_available_on_server": true,
+  "source_scope_confirmation_evidence": "evidence/user_source_scope_confirmation.json",
+  "candidate_storage": "acquisition workspace outside experiment_ready; GitHub catalog/event2000 holds worklist only",
+  "admission_gates": [
+    "legitimate_public_access_and_publication_scope",
+    "full_download_and_integrity",
+    "four_real_native_channels",
+    "signal_QC_and_explicit_sensor_domain",
+    "anchored_native_event_time_axis",
+    "known_unknown_masks_and_CURRENT_targets",
+    "exact_and_shifted_waveform_duplicate_review",
+    "actual_CURRENT_reader_CPU_validation",
+    "licensed_distribution_and_verified_reproducibility"
+  ],
+  "existing_baseline_cohorts_not_added_to_goal": [
+    "MESA",
+    "MrOS",
+    "SHHS"
+  ],
+  "training_or_existing_split_changes_authorized_by_this_task": false,
+  "batches": [
+    {
+      "batch": ".",
+      "admission_sha256": "476d0c23cdeb142d76b7f0f85270f251e80bff9bf1906ef8002c2ac2ef49e596",
+      "event_registry_sha256": "94f0333997b9ce9de496b11bb5da8353023d0cffc24dbfb08daea0717de2b9df",
+      "event_records": 113
+    },
+    {
+      "batch": "additional_v1",
+      "admission_sha256": "370535f5d980ddef74b1b44b3c148140c6accdbcf63a7e59cb46ebbc6c1de0e1",
+      "event_registry_sha256": "1de76a5d2159a8a0b720eab5124395183d059087c36fb275d3d238975f02036b",
+      "event_records": 10
+    },
+    {
+      "batch": "remaining_v1",
+      "admission_sha256": "9b7a67b79f64e4c8508ae2241aac0a7631db6fddde47ce677b1ad225d9772124",
+      "event_registry_sha256": "237b3410a7c2244e5f3a40ddded883766c0457ed5afb428b7b6996ba76ee3360",
+      "event_records": 49
+    },
+    {
+      "batch": "event2000_physionet_b000",
+      "admission_sha256": "6702c541f87becbd94552f70da58241ff240c22480888956a1b7208c2910bdf6",
+      "event_registry_sha256": "1ffd82696c813c8af9b0d1542945bbddac824d14a378202a0dda0adb7487acf1",
+      "event_records": 100
+    },
+    {
+      "batch": "event2000_physionet_b001",
+      "admission_sha256": "be03664b404dbc82bfaad99d985ac203c3ce4da513ce526c82f08959d6941223",
+      "event_registry_sha256": "35e6fb881b65167e79884e7a4386cc57958e4254c718c03d24e625fc1d970233",
+      "event_records": 100
+    },
+    {
+      "batch": "event2000_physionet_b002",
+      "admission_sha256": "9c0972ccb879deccb84a67e3bdbe7cb38c2d872076a64214da36030c56a0c751",
+      "event_registry_sha256": "ec0765f7c89b84c953438c1d1192e59068fef7d51cc3903f3739febfb9dafb92",
+      "event_records": 91
+    },
+    {
+      "batch": "event2000_psgaudio_b000",
+      "admission_sha256": "73a7d3b865983a367b12d199caadda399b6bc950e0674b8b214b7283220d64b5",
+      "event_registry_sha256": "84d3cca47e3d3c6e03521665dce1d9d5086a28e79dfc0491abac622f466a2d65",
+      "event_records": 48
+    },
+    {
+      "batch": "event2000_psgaudio_b001",
+      "admission_sha256": "dc7e8bb6c0b94a0efe78f60077b7122ee241b0082e0cc2c52ff80134b6bcf748",
+      "event_registry_sha256": "fabd13e24511d48aaa0f9a7cd9794466cd26f282e77d5d67b7439947491516d2",
+      "event_records": 50
+    },
+    {
+      "batch": "event2000_physionet_b003",
+      "admission_sha256": "f3eef5f2505b7bb10eaf168d2c4c11e46bc049da0d9e106e00738b4498a42a57",
+      "event_registry_sha256": "f812493c8eb767d46b6248cef54d7c88d9b12f25d6ad4f6bd035df0385bf0029",
+      "event_records": 100
+    },
+    {
+      "batch": "event2000_psgaudio_b002",
+      "admission_sha256": "cedd2e38fadb9228260d1217288e0deb8c93fae4e2f1cf2bc7555c5301891b9e",
+      "event_registry_sha256": "d69c10528a3b7a0ee24191137da97d56983887c8be578178a2ca929cb685f15d",
+      "event_records": 47
+    },
+    {
+      "batch": "event2000_physionet_b004",
+      "admission_sha256": "def5ce0efc890373f711cc7e876d3826f10e5fd9dd99170d6aa64ab28ab182ba",
+      "event_registry_sha256": "360a7f308619d6cee3aafeeabace0329767b0ce30800ac792397ba24446f1796",
+      "event_records": 100
+    },
+    {
+      "batch": "event2000_psgaudio_b003",
+      "admission_sha256": "566ce0ed9e261554d8195a904416f538f9f5d6a3eadf9eb9a7409acb5a181d40",
+      "event_registry_sha256": "38a71067bae63e51560e6100c8119b7bd874d1f22c6265005b33e2381d5c35b7",
+      "event_records": 50
+    },
+    {
+      "batch": "event2000_physionet_b005",
+      "admission_sha256": "d3cf0eb8e490d5629b957d818b1391f3bfb4f6fc67ca07083bb35b075b7ed7d6",
+      "event_registry_sha256": "ebf84320e3e241c126f9efa47ab2be5d07526b5a405d1e91fe8a5abffa6f5432",
+      "event_records": 100
+    },
+    {
+      "batch": "event2000_physionet_b006",
+      "admission_sha256": "fe51b9af3c235385aa39f8df98aa7397bb46db8b96bb189fd76cdda2e338ea1a",
+      "event_registry_sha256": "1d5b1f9542bd83e994b83090342650b72641a580d31493793ead8c9f83ef0c53",
+      "event_records": 100
+    },
+    {
+      "batch": "event2000_physionet_b007",
+      "admission_sha256": "ffe5b2f170437e7474430d2b149323280b98cc7273e7ff5408017c9f3ff90c31",
+      "event_registry_sha256": "65d54487f912ec100790f9396151a033f7e8dec8b8647bad8ed64db6adcf6946",
+      "event_records": 100
+    },
+    {
+      "batch": "event2000_physionet_b008",
+      "admission_sha256": "6c17ea2d7bfbe97712f2ca7c96eb2cd4c08f51db05219fc90bfc0785cb05f6a9",
+      "event_registry_sha256": "3f58e36b9c0d5d30f1398b8982ddb99da8953074d497770e2503774e27726d3b",
+      "event_records": 100
+    },
+    {
+      "batch": "event2000_physionet_b009",
+      "admission_sha256": "935620162410771c16b339c6c096eeeda9d0fc17a3b73102eba4e9ab9563cf93",
+      "event_registry_sha256": "5737f284f9e83f625d4072a3daf5edb5ba950d956c1a1b5789c1fc326d638016",
+      "event_records": 86
+    },
+    {
+      "batch": "event2000_psgaudio_b004",
+      "admission_sha256": "12ac48adc0a0f2447044da022d517ac971b830f1b82870fadad4d7fee74cb309",
+      "event_registry_sha256": "611825089333e560e55a88ab0f0adf5c5f73f92028c5d21673453f866f798cc9",
+      "event_records": 50
+    },
+    {
+      "batch": "event2000_psgaudio_b005",
+      "admission_sha256": "0ff8589fc081345fdc4c821b00cb579e27cdb7483eae51637b009a84631cbc98",
+      "event_registry_sha256": "e70ab441c013bae728b40013f4bfb5c7e739e3b0ced193a245c6d219d88a0a85",
+      "event_records": 15
+    },
+    {
+      "batch": "event2000_physionet_b010",
+      "admission_sha256": "33c5490ac91ca8ffc112fb84fd77fe7458bbf22dc20ca350c0c9dac7cea0d5f6",
+      "event_registry_sha256": "859d9dd6b30d2d0c5c7811a32d391525eb0f7c3141e5d45ed7b22ddf68af84b9",
+      "event_records": 16
+    },
+    {
+      "batch": "event2000_psgaudio_b006",
+      "admission_sha256": "0cd4dd8d79878b203c2649772e7d3a14eb963d0a868b5c7f2f59afa1b1acaf98",
+      "event_registry_sha256": "5d098677aeda905fbb0d3d56e92393ecec2ed8546a9e7681a80488f02a852139",
+      "event_records": 9
+    },
+    {
+      "batch": "event2000_psgaudio_b007",
+      "admission_sha256": "50842f65f85d5cca138a786739976b37daef76b97f088efcac58d9c37f96bb24",
+      "event_registry_sha256": "e765b99cef08912b400566132101c4c1ee651365aa80ec52d2a189b3e0d48cac",
+      "event_records": 1
+    },
+    {
+      "batch": "event2000_apsaa_b001",
+      "admission_sha256": "11915e36fd7313736b185d48c412f8530189c7d7b69b1c60aec3eb24eea05b71",
+      "event_registry_sha256": "f6f3eed70dd623e99c4337e90e3ac8864be29e5d478eaab553e2e08bf56e826f",
+      "event_records": 25
+    },
+    {
+      "batch": "event2000_apsaa_b002",
+      "admission_sha256": "7acb6d40fde31ac6424f15218ba9ada238210822bacfb0fee3a768635896d185",
+      "event_registry_sha256": "2081ee01d776171ff68204b99431b6a5d68bb3bfd828f5ba162702f51844dcb6",
+      "event_records": 7
+    },
+    {
+      "batch": "event2000_psgaudio_legacy_b000",
+      "admission_sha256": "5492e812469ee13c88df40574f5d6a339c97e3cb468a0efaa3abb9af8b37735c",
+      "event_registry_sha256": "9345025548e881787d6e4a6bff9c0c485045e1674e3709abad157e9fd5149101",
+      "event_records": 1
+    },
+    {
+      "batch": "event2000_psgaudio_legacy_b001",
+      "admission_sha256": "f9436810d94d734f8fd6622cd1814c2ee85c420a6c79039c413f83d4f8068a78",
+      "event_registry_sha256": "c1241af80fa77ccb982adfd397ebbd7029f05d4edf4dff9e6fca7fd40aa8d149",
+      "event_records": 1
+    },
+    {
+      "batch": "event2000_psgaudio_legacy_b002",
+      "admission_sha256": "788eea2568b64ea65a149edd71c7c01571f28348a256d0a0fcba198afe89e14c",
+      "event_registry_sha256": "fd0ff09529e8d453d625494516e5007034f5f208fa1301401420fd4a9877dc47",
+      "event_records": 1
+    },
+    {
+      "batch": "event2000_psgaudio_legacy_b003",
+      "admission_sha256": "67a2f1d7f873b8baa2d601689379f19ea194280d21aa6c285df23cd526fc5b31",
+      "event_registry_sha256": "9d0d9bc206eb4ae452c6126e5caec60d9eac8dad4d6b6675b8773769633174db",
+      "event_records": 1
+    },
+    {
+      "batch": "event2000_psgaudio_legacy_b004",
+      "admission_sha256": "94a0d709aaf87fa4a5449cf608fe1fdc5aa6f5ee232ddda97526f58b9a0cc006",
+      "event_registry_sha256": "3dc611422ca542a031a16437f4e0a6db391742996156267f9fe189e40dab33da",
+      "event_records": 1
+    },
+    {
+      "batch": "event2000_psgaudio_legacy_b005",
+      "admission_sha256": "1fa6f03b709bd50c956c1cf8da330d2e7550235b4993906bfebfc12a6d15b9cc",
+      "event_registry_sha256": "9e7a072249a872c930d4210991b180b26604c1a390077e787df008b6847b4a2f",
+      "event_records": 1
+    },
+    {
+      "batch": "event2000_psgaudio_legacy_b006",
+      "admission_sha256": "5f7ec0a072dee205b23ffd1acf86d0d657281a4d326204b3746aeca2f0c434fe",
+      "event_registry_sha256": "9fafc1254613b8901facb6168a5f886e7382eff3ad170ec66fc2193732e81c6a",
+      "event_records": 1
+    },
+    {
+      "batch": "event2000_psgaudio_legacy_b007",
+      "admission_sha256": "eedd7aff743fbee0480773f617c5f5830f452d11f8c4acc0ff8f263bfe1e9462",
+      "event_registry_sha256": "38c4049d35785df989ea66aa931276a945d5856191ce66c007f857a6636a0e45",
+      "event_records": 1
+    }
+  ],
+  "by_dataset": {
+    "UCDDB": 25,
+    "isleeps_combined": 88,
+    "PSG_IPA": 10,
+    "OSASUD": 30,
+    "neonatal_robin": 19,
+    "PHYSIONET_2018": 993,
+    "PSG_AUDIO": 278,
+    "APSAA": 32
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "checked_UTC": "2026-12-01T04:46:53.963831+00:00",
+  "live_snapshot_checked_epoch": 1796100122.490557,
+  "status": "ACTIVE_THREE_LEGACY_ORIGINALS_PUBLISHED",
+  "event_records": 1475,
+  "remaining_to_2000": 525,
+  "inference_records_not_target": 1608,
+  "new_admitted_originals_this_round": 1,
+  "published_legacy_record_ids": [
+    "00001079-100507",
+    "00001141-100507",
+    "00001004-100507"
+  ],
+  "latest_release": "../../experiment_ready/event2000_psgaudio_legacy_b002/publication_verification.json",
+  "latest_release_coverage": {
+    "original_records": 1,
+    "inference_windows": 10,
+    "supervised_windows": 9,
+    "negative_windows": 6,
+    "positive_windows": 3,
+    "unknown_windows": 1,
+    "note": "Limited valid retained coverage; full source download does not mean full-night model usability. Do not estimate whole-night AHI from retained windows."
+  },
+  "source_annotations_verified": 18,
+  "annotation_metadata_pass": 16,
+  "annotation_holds": 2,
+  "annotation_hold_record_ids": [
+    "00001032-100507",
+    "00001051-100507"
+  ],
+  "native_download": {
+    "status": "RUNNING",
+    "selected_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507",
+      "00001012-100507",
+      "00001049-100507",
+      "00001496-100507"
+    ],
+    "planned_objects": 48,
+    "planned_bytes": 24869666909,
+    "verified_objects": 23,
+    "verified_bytes": 10424625457,
+    "complete_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507"
+    ],
+    "failures": []
+  },
+  "native_CURRENT_build": {
+    "status": "RUNNING",
+    "selected": 8,
+    "processed": 3,
+    "candidate_math_CPU_pass": 3,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "next8": {
+    "status": "WAITING_FOR_EXISTING_DOWNLOAD",
+    "selected_records": [
+      "00000993-100507",
+      "00001002-100507",
+      "00001030-100507",
+      "00001055-100507",
+      "00001075-100507",
+      "00001077-100507",
+      "00001165-100507",
+      "00001167-100507"
+    ],
+    "manifest_sha256": "aac208932bfdf22d5cb816637906ab067a7a9eef79a4a0a726cbaa13b77185c0",
+    "objects": 50,
+    "bytes": 26957144388,
+    "parent_process_confirmed_live": true
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": true
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next8_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": true
+    }
+  ],
+  "pending_GitHub_repositories": 204,
+  "github_next_queue": "github_round140_pending_candidates.json",
+  "next_steps": [
+    "Follow the existing first8 downloader/native watcher/screen queue; three originals published, five first8 candidates remain unadmitted.",
+    "Every subsequent final release must compare required_public_admissions_1608.json against frozen public_targets, including all three newly published legacy nights.",
+    "When next8 native candidates exist, start a separate dedup queue with all old roots plus first8 legacy candidates and the latest registry; do not alter running writers.",
+    "Review204 newly discovered repositories and paginate three100-result queries; these metadata hits add zero admissions."
+  ],
+  "dedup_limits": "MESA/MrOS all5542reference records and1607previous public records waveform-screened for latest release. SHHS8020original-container hash comparison only; fullSHHSwaveforms not compared.",
+  "no_windows_versions_or_mirrors_counted": true,
+  "no_training_or_split_changes": true
+}

@@ -1,0 +1,130 @@
+{
+  "dataset_id": "APNIWAVE",
+  "source_url": "https://zenodo.org/records/7703322",
+  "downloaded_files": 2,
+  "downloaded_bytes": 10304869,
+  "official_md5_verified_files": 2,
+  "source_reported_people": 11,
+  "person_ids_available": false,
+  "participant_count_independently_verified": false,
+  "selected_segments": 1011,
+  "segment_seconds": 10,
+  "total_selected_signal_hours": 2.808333333333333,
+  "sampling_hz": 17,
+  "range_bins": 5,
+  "signal_shape": [
+    171870,
+    5
+  ],
+  "full_signal_decoded": true,
+  "label_counts": {
+    "1": 337,
+    "2": 337,
+    "0": 337
+  },
+  "label_mapping": {
+    "0": "normal_breathing",
+    "1": "apnea_or_hypopnea",
+    "2": "other_posture_or_absence"
+  },
+  "exact_duplicate_segment_groups": [
+    [
+      153,
+      327
+    ],
+    [
+      366,
+      606
+    ]
+  ],
+  "raw_or_derived": "selected radar range-bin signal windows; not full raw radar frames nor continuous overnight recordings",
+  "current_joint_ahi_training_ready": false,
+  "auxiliary_signal_label_parser_pass": true,
+  "patient_independent_split_ready": false,
+  "license": "CC-BY-NC-SA-4.0",
+  "release_status": "usable research candidate subject to attribution/noncommercial/share-alike conditions; subject-independent evaluation blocked by absent group IDs",
+  "limitations": [
+    "No continuous sleep-time denominator or stage labels: do not derive AHI",
+    "One label mixes apnea and hypopnea",
+    "No participant mapping: 1,011 segments do not mean 1,011 datasets or patients"
+  ],
+  "channels": [
+    {
+      "name": "Dist1",
+      "samples": 171870,
+      "sampling_hz": 17.0,
+      "duration_seconds": 10110.0,
+      "nonfinite_samples": 0,
+      "min": 2.74e-06,
+      "max": 0.003883178,
+      "mean": 0.0006349681021353349,
+      "std": 0.00043006557137210304,
+      "zero_samples": 0,
+      "constant_channel": false,
+      "longest_exact_constant_seconds": 0.11764705882352941,
+      "constant_runs_are_diagnostic_only": true
+    },
+    {
+      "name": "Dist2",
+      "samples": 171870,
+      "sampling_hz": 17.0,
+      "duration_seconds": 10110.0,
+      "nonfinite_samples": 0,
+      "min": 1.34e-06,
+      "max": 0.003328254,
+      "mean": 0.0006144963462908012,
+      "std": 0.00039053380209809273,
+      "zero_samples": 0,
+      "constant_channel": false,
+      "longest_exact_constant_seconds": 0.11764705882352941,
+      "constant_runs_are_diagnostic_only": true
+    },
+    {
+      "name": "Dist3",
+      "samples": 171870,
+      "sampling_hz": 17.0,
+      "duration_seconds": 10110.0,
+      "nonfinite_samples": 0,
+      "min": 7.95e-07,
+      "max": 0.00365452,
+      "mean": 0.0006154270070169314,
+      "std": 0.00038342529616393047,
+      "zero_samples": 0,
+      "constant_channel": false,
+      "longest_exact_constant_seconds": 0.11764705882352941,
+      "constant_runs_are_diagnostic_only": true
+    },
+    {
+      "name": "Dist4",
+      "samples": 171870,
+      "sampling_hz": 17.0,
+      "duration_seconds": 10110.0,
+      "nonfinite_samples": 0,
+      "min": 4.59e-06,
+      "max": 0.004338928,
+      "mean": 0.000583626805585617,
+      "std": 0.0003689413284496577,
+      "zero_samples": 0,
+      "constant_channel": false,
+      "longest_exact_constant_seconds": 0.11764705882352941,
+      "constant_runs_are_diagnostic_only": true
+    },
+    {
+      "name": "Dist5",
+      "samples": 171870,
+      "sampling_hz": 17.0,
+      "duration_seconds": 10110.0,
+      "nonfinite_samples": 0,
+      "min": 3.04e-06,
+      "max": 0.00335119,
+      "mean": 0.0005545849504683772,
+      "std": 0.0003536944303410753,
+      "zero_samples": 0,
+      "constant_channel": false,
+      "longest_exact_constant_seconds": 0.11764705882352941,
+      "constant_runs_are_diagnostic_only": true
+    }
+  ],
+  "unique_decoded_signal_segments": 1009,
+  "duplicate_groups_with_conflicting_labels": 0
+}

@@ -1,0 +1,29 @@
+{
+  "new_datasets": [
+    "neonatal_robin",
+    "pediatric_psg9"
+  ],
+  "new_record_count": 28,
+  "comparison_catalogs": [
+    "records_neonatal_robin.jsonl",
+    "records_pediatric_psg9.jsonl",
+    "records_isleeps_combined.jsonl"
+  ],
+  "compared_record_count": 128,
+  "all_nonconstant_channel_multiset_duplicates_involving_new_records": [],
+  "any_nonconstant_full_channel_payload_matches_involving_new_records": [],
+  "new_canonical_signal_count": 28,
+  "known_control_duplicate_detected": [
+    [
+      "isleeps_combined:SN15",
+      "isleeps_combined:SN28"
+    ]
+  ],
+  "hash_method": "Full original signed digital sample sequences encoded little-endian int32 per channel; unordered multiset permits channel rename/reorder; exclude globally constant channels. Also compare canonical calibration-aware hashes.",
+  "limits": [
+    "No partial-window, resampling-invariant, or approximate waveform similarity test performed.",
+    "No shared-person conclusion follows from distinct signals.",
+    "UCDDB hashes represent physical float arrays, so they were not mixed with this digital-hash comparison."
+  ],
+  "source_cohort_context": "Robin:19 infants Tuebingen; pediatric9:9 young pediatric/neonatal patients Kansas City according to official sources."
+}

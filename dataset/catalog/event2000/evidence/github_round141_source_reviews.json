@@ -1,0 +1,166 @@
+{
+  "checked_UTC": "2026-12-01T05:04:51.649506+00:00",
+  "repositories_reviewed": 6,
+  "records": [
+    {
+      "work_id": "GH141-CANOPY_OSA",
+      "dataset_id": "GH141-CANOPY_OSA",
+      "repo": "Canopy10979/osa_ml",
+      "source_url": "https://github.com/Canopy10979/osa_ml",
+      "status": "EXISTING_SOURCE_FEATURE_PIPELINES",
+      "finding": "Complete repository tree, root README and four raw-source READMEs reviewed. Pipelines reuse Apnea-ECG, UCDDB, HuGCDN2014 RR/HRV and Sleep Bioradiolocation sources. Tracked features/model results and alternate dataset-directory names are not independent original acquisitions; no new original native quartet/manual-event release established.",
+      "tree_complete": true,
+      "tree_entries": 241,
+      "returned_tree_reference_sha": "14b147b1d3f1f7d08f0876ea377c4f15d76767e1",
+      "tree_inventory_sha256": "bd00a92ca7f5b8af906204dd055b4c21a5422d54d35ff24466abbbc40b6b66f0",
+      "readme_full_content_read": true,
+      "readme_review_sha256": "494ba5c4b9c28b07c613b747b0e6cc707a944405ec290a520bc6f2bd88fae900",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH141-RBD_DETECTION",
+      "dataset_id": "GH141-RBD_DETECTION",
+      "repo": "navsnav/RBD-Sleep-Detection",
+      "source_url": "https://github.com/navsnav/RBD-Sleep-Detection",
+      "status": "CODE_MODELS_AND_EXISTING_CAP_DEMO",
+      "finding": "Complete tree and README identify four MAT files as trained classifiers. PSG demo downloads come from the existing CAP Sleep Database; the training cohort is described but no independent original cohort recordings/manual respiratory-event files are released in this repository.",
+      "tree_complete": true,
+      "tree_entries": 52,
+      "returned_tree_reference_sha": "290e889dc15fe7d0c96d7967a58f904a24e89235",
+      "tree_inventory_sha256": "414c5704aa1683c152501953f5a98fb1785bd635e14b6ee67aa8d8b7978abd33",
+      "readme_full_content_read": true,
+      "readme_review_sha256": "17d32768ea767960fc4b5c0e503cdadf4f861959e53cbc9b771ca0cabe80d06d",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH141-SLEEP_SENSE3",
+      "dataset_id": "GH141-SLEEP_SENSE3",
+      "repo": "indreshvikramsingh2119/sleep_sense_3",
+      "source_url": "https://github.com/indreshvikramsingh2119/sleep_sense_3",
+      "status": "DASHBOARD_RULE_OUTPUTS_NO_PUBLIC_NATIVE_REFERENCE",
+      "finding": "Complete tree and README describe a dashboard accepting user-provided PSG-style files and generating rule-based events. Public source code declares patient/report management tables and recording file_path references. A public native quartet with anchored manual respiratory labels is not established. The SQLite file was not downloaded or inspected; no individual patient rows were read or exported.",
+      "tree_complete": true,
+      "tree_entries": 98,
+      "returned_tree_reference_sha": "8ebe4e4d6d8347458b43e9695d9513d614959976",
+      "tree_inventory_sha256": "e77fc0a34ef6450ddda3ebd8ede8517b2180c56eb44e77301d7eea091ed50fe5",
+      "readme_full_content_read": true,
+      "readme_review_sha256": "48df5ab226cf8d37b4bd4d942dd52dfec6d97f00d4c5936d4059f6f52a14ae9a",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH141-RIYA_APNEA_ECG",
+      "dataset_id": "GH141-RIYA_APNEA_ECG",
+      "repo": "build-with-riya/sleep-apnea-research",
+      "source_url": "https://github.com/build-with-riya/sleep-apnea-research",
+      "status": "CONFIRMED_EXISTING_APNEA_ECG_MIRROR",
+      "finding": "Complete tree and README identify PhysioNet Apnea-ECG with minute annotations. Entire public a01r.dat (23654368 bytes) and a01.apn (3908 bytes) match the previously verified official originals byte-for-byte. Resp C/Resp A/Resp N/SpO2 header read. These are existing records and the minute labels do not establish current fine event-window truth; no new admission.",
+      "tree_complete": true,
+      "tree_entries": 387,
+      "returned_tree_reference_sha": "e339813346f0bd26d7044456164ae31b4887108d",
+      "tree_inventory_sha256": "042b258f1e36b4386f00da38bf5c1742fc517b9c1a8119dd83f96523f83b352a",
+      "readme_full_content_read": true,
+      "readme_review_sha256": "7dd664d3247d4629ad0fc4ccd7db289daa573956ef38dbb56d3674253164cb3b",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH141-POSA_UCDDB",
+      "dataset_id": "GH141-POSA_UCDDB",
+      "repo": "AkshitMital/posa-research-project",
+      "source_url": "https://github.com/AkshitMital/posa-research-project",
+      "status": "UCDDB_DERIVED_RESULTS_NO_NEW_ACQUISITIONS",
+      "finding": "Complete tree and paper-linked README identify 25 existing UCDDB subjects. Raw EDF/REC files and feature caches are excluded; tracked CSVs are model predictions, haptic simulation, features and evaluation outputs. New models or windows are not new original recordings.",
+      "tree_complete": true,
+      "tree_entries": 184,
+      "returned_tree_reference_sha": "4dc200520c29edd42f8fe26e4ba5c837963efdf9",
+      "tree_inventory_sha256": "b208ddd90cb64dfd0edeb7eb8236a98f234471394f581f02a457de3b6de40d0a",
+      "readme_full_content_read": true,
+      "readme_review_sha256": "c99a777562c163685ca898f75b8726cb46b2fb02b4a6f32bc3516ce1787593d9",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH141-PHYSIO_SIGNAL_LAB",
+      "dataset_id": "GH141-PHYSIO_SIGNAL_LAB",
+      "repo": "Yikuan-Yan/Physiological-Signal-Analysis",
+      "source_url": "https://github.com/Yikuan-Yan/Physiological-Signal-Analysis",
+      "status": "EXISTING_FANTASIA_SLEEPEDF_MITBIH_ANALYSIS",
+      "finding": "Complete tree, README and respiratory-source review read. Raw waveforms are explicitly excluded; manifests and outputs reuse Fantasia, Sleep-EDF and MIT-BIH PSG. Tracked clinical proxies/stage predictions are not new manually anchored respiratory-event labels or new original records.",
+      "tree_complete": true,
+      "tree_entries": 340,
+      "returned_tree_reference_sha": "a3c35df643d96309522032fec32f292422442367",
+      "tree_inventory_sha256": "831cfe37099924715c90aba98c6c12b2c3ed65ce58937e69f7d1dcc01c006d42",
+      "readme_full_content_read": true,
+      "readme_review_sha256": "7f4fc43bd8390c1a5a79cdd26fd903d9ca4dd1699639161c9e7f9fdf97c4c9a5",
+      "new_event_admissions": 0
+    }
+  ],
+  "full_text_files_retrieved": 13,
+  "additional_text_evidence": [
+    {
+      "repo": "Canopy10979/osa_ml",
+      "path": "dataset_bioradiolocation/raw/README.md",
+      "local_name": "github_extra_0.txt",
+      "full_content_read": true,
+      "review_sha256": "a4a9c9d8d1d09606e5716a53fa333a164f76c0c40d15283420a0b589c94e8e1e",
+      "review_bytes": 404
+    },
+    {
+      "repo": "Canopy10979/osa_ml",
+      "path": "dataset_apnea_hrv/raw/README.md",
+      "local_name": "github_extra_1.txt",
+      "full_content_read": true,
+      "review_sha256": "57c982d95bb41a9c378632d2d0ab40726ff20934b09e6569de5101d5aa9844f3",
+      "review_bytes": 1633
+    },
+    {
+      "repo": "Canopy10979/osa_ml",
+      "path": "dataset_ucddb_v2/raw/README.md",
+      "local_name": "github_extra_2.txt",
+      "full_content_read": true,
+      "review_sha256": "003cc25528e8f23ab8a356db67684dfe5978f9bda80791e0bab7e8697db0f4d5",
+      "review_bytes": 1696
+    },
+    {
+      "repo": "Canopy10979/osa_ml",
+      "path": "dataset_apnea_ecg/raw/README.md",
+      "local_name": "github_extra_3.txt",
+      "full_content_read": true,
+      "review_sha256": "c682649098b417c986b703566dad825ed823ed1db9f3d7598c4c9bdb6e0a5f98",
+      "review_bytes": 300
+    },
+    {
+      "repo": "Yikuan-Yan/Physiological-Signal-Analysis",
+      "path": "reports/project/respiratory_dataset_candidates.md",
+      "local_name": "github_extra_4.txt",
+      "full_content_read": true,
+      "review_sha256": "b98bb7dfd09e64d950b96a6b537fdf5798761b723709156f911074cddac63dd6",
+      "review_bytes": 6185
+    },
+    {
+      "repo": "build-with-riya/sleep-apnea-research",
+      "path": "apnea_ecg_full/a01r.hea",
+      "local_name": "github_extra_5.txt",
+      "full_content_read": true,
+      "review_sha256": "aaea38d4819f7ef8ce26f9322ac8159383bba1ee101262b780ee995f5496a053",
+      "review_bytes": 188
+    },
+    {
+      "repo": "indreshvikramsingh2119/sleep_sense_3",
+      "path": "src/utils/database_manager.py",
+      "local_name": "sleepsense_database_manager.py.txt",
+      "full_content_read_for_schema": true,
+      "patient_database_downloaded": false,
+      "review_sha256": "6e7a64dfa40e1ead2efa57d39ea94b92117f7f96bc46a52fdbf975405cb6a19c",
+      "review_bytes": 20724
+    }
+  ],
+  "binary_and_label_byte_review": "round141_apnea_ecg_mirror_review.json",
+  "native_files_downloaded_and_compared": 2,
+  "metadata_only_alternative": {
+    "source_repo": "indreshvikramsingh2119/sleep_sense_3",
+    "source_code": "src/utils/database_manager.py",
+    "code_sha256": "6e7a64dfa40e1ead2efa57d39ea94b92117f7f96bc46a52fdbf975405cb6a19c",
+    "SQLite_downloaded": false,
+    "individual_rows_read": false
+  },
+  "new_event_admissions_from_repository_search": 0
+}

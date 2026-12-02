@@ -1,0 +1,75 @@
+{
+  "status": "FINAL",
+  "protocol": "remaining_native_window_v1",
+  "counts": {
+    "registry.jsonl": 49,
+    "inference_registry.jsonl": 90,
+    "all_records.jsonl": 90,
+    "held_from_supervision.jsonl": 41,
+    "total_remaining_sources": 10,
+    "total_remaining_records_or_segments": 1283,
+    "event_records_by_dataset": {
+      "OSASUD": 30,
+      "neonatal_robin": 19
+    },
+    "inference_records_by_dataset": {
+      "OSASUD": 30,
+      "neonatal_robin": 19,
+      "pediatric_psg9": 9,
+      "RICHSLEEP": 24,
+      "APNEA_ECG": 8
+    },
+    "signal_only_windows": 225123,
+    "supervised_windows": 96114,
+    "class_counts": [
+      82137,
+      13977
+    ]
+  },
+  "registry_hashes": {
+    "experiment_ready/remaining_v1/registry.jsonl": "237b3410a7c2244e5f3a40ddded883766c0457ed5afb428b7b6996ba76ee3360",
+    "experiment_ready/remaining_v1/inference_registry.jsonl": "6e843b0c937f982fc34639716efc03f58791ebb5ceb380fa78dbbc92ad8e258a",
+    "experiment_ready/remaining_v1/all_records.jsonl": "6e843b0c937f982fc34639716efc03f58791ebb5ceb380fa78dbbc92ad8e258a",
+    "experiment_ready/remaining_v1/held_from_supervision.jsonl": "59f8011271a776ebdc753290899a9cc259972b85af922ca167721ff997838b7b",
+    "experiment_ready/remaining_v1/inventory_records.jsonl": "9f7b0dabed115106a9507fc016e72e9e462d4daa885b885623582e0b3810ee5b"
+  },
+  "admission_evidence": [
+    {
+      "path": "experiment_ready/remaining_v1/source_records.jsonl",
+      "sha256": "086f58ca5872632b26777cde3b74e7951f6c86d6fc33638f4c25790c76b526fd"
+    },
+    {
+      "path": "experiment_ready/remaining_v1/inventory_source_records.jsonl",
+      "sha256": "46aec441606eeb4bad70af179f3b126b2d5716c04b39cf9f0508ec6d254c2c1e"
+    },
+    {
+      "path": "experiment_ready/remaining_v1/evidence/source_summary.json",
+      "sha256": "31e7aee4764830510c3d93fe055ee23a6e5eda840b55a878bd3514ea42e16497"
+    },
+    {
+      "path": "experiment_ready/remaining_v1/evidence/duplicate_report.json",
+      "sha256": "8dba4639967b8dfa27d30586195e99bd4999f9ff54e3b2db664c1a4fcfca31cc"
+    },
+    {
+      "path": "experiment_ready/remaining_v1/evidence/all_remaining_inventory.json",
+      "sha256": "05758319dfcbbc405ee471fa2b10a250e98ea9032e5e231da4305ac425f07a3b"
+    },
+    {
+      "path": "experiment_ready/remaining_v1/evidence/actual_current_math_validation.json",
+      "sha256": "135b3cadc7facd302f96e2a3c4005a15f559f21537f25a44d53d12e7c17bf823"
+    },
+    {
+      "path": "experiment_ready/remaining_v1/evidence/published_dedup_algorithm_binding.json",
+      "sha256": "18f93adfc36a9ae6005f10cc4f52046ac413bbe15b23a531e14e3ad6ea239597"
+    }
+  ],
+  "payload_manifest_path": "experiment_ready/remaining_v1/payloads.jsonl",
+  "payload_manifest_sha256": "59e130a550151be4c7a0dd84f1eb9bf8e11272694823867d95567a88a60252dd",
+  "cohort_domain_and_native_reference_explicitly_required": true,
+  "manual_sleep_TST_AHI_reference_available": false,
+  "OSASUD_label_resolution_seconds": 1,
+  "neonatal_sub5s_events_preserved_and_target_intersections_unknown": true,
+  "old_releases_or_splits_changed": false,
+  "training_started": false,
+  "non_four_channel_records_are_not_zero_padded": true
+}

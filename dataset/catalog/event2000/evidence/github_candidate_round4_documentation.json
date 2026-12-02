@@ -1,0 +1,64 @@
+[
+  {
+    "repository": "IoBT-VISTEC/ApSense",
+    "source_url": "https://github.com/IoBT-VISTEC/ApSense",
+    "source_blob_sha": "027e562102dde3043e68aa997b24f9635dd511cf",
+    "status": "EXCLUDED_APPLICATION_REQUIRED_MESA_HEARTBEAT_ALIAS",
+    "finding": "Author README explicitly directs readers to request MESA and HeartBEAT access. These are existing/restricted cohorts, excluded from the confirmed public-without-application goal. PPG windows do not add original nights.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Primary author documentation and explicitly described source inspection only; no native payload admission."
+  },
+  {
+    "repository": "DertMatt24/Apnoea-EEG",
+    "source_url": "https://github.com/DertMatt24/Apnoea-EEG",
+    "source_blob_sha": "f21e9b0f5408b0811be51f6301b6ce5e2f1c98fa",
+    "status": "HOLD_AUTHOR_DESCRIBED_EEG_AND_NIGHT_AHI_ONLY",
+    "finding": "Author README describes Kaggle yfrite/polysom as 40 people with two EEG nights, six EEG channels and night-level AHI. It explicitly states labels are weak night-level labels rather than event windows. Primary Kaggle page supplied no readable body to this client, so raw release not claimed verified.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Primary author documentation and explicitly described source inspection only; no native payload admission."
+  },
+  {
+    "repository": "bensonhsieh2006/Sleep_Apnea",
+    "source_url": "https://github.com/bensonhsieh2006/Sleep_Apnea",
+    "source_blob_sha": "139c54d93e85ae35e976d8148048e551e10424c2",
+    "status": "HOLD_AUDIO_MODEL_NO_NATIVE_QUARTET_RELEASE_ESTABLISHED",
+    "finding": "Author README describes audio spectrogram-based CNN-LSTM event inference. No original Flow/SpO2/Thor/Abdo release established by the inspected documentation; model samples are audio windows.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Primary author documentation and explicitly described source inspection only; no native payload admission."
+  },
+  {
+    "repository": "sadam-99/Obstructive-Sleep-Apnea-Detector",
+    "source_url": "https://github.com/sadam-99/Obstructive-Sleep-Apnea-Detector",
+    "source_blob_sha": "13578c9c7fb177051f2bbca0b73e994c7092e2bc",
+    "status": "HOLD_ECG_HRV_DETECTOR_NO_NATIVE_QUARTET_RELEASE_ESTABLISHED",
+    "finding": "Author README describes ECG-derived HRV with SVM and clustering. No original quartet/native respiratory interval release established by the inspected documentation.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Primary author documentation and explicitly described source inspection only; no native payload admission."
+  },
+  {
+    "repository": "Himansu97/Sleep-Apnea-Detection",
+    "source_url": "https://github.com/Himansu97/Sleep-Apnea-Detection",
+    "source_blob_sha": "f4cc8d4cdcd145cb1e52d1d1c4b3cbcc88c90fdc",
+    "status": "HOLD_PROCESSED_ECG_LINK_ORIGINAL_QUARTET_UNVERIFIED",
+    "finding": "README links a Google Drive dataset; complete repository tree has code and papers. The inspected ECGDataset reader loads train_apnea/train_normal MAT arrays and adds a singleton input channel. This does not establish original nights, quartet channels or anchored event intervals; external Drive payload not validated.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Primary author documentation and explicitly described source inspection only; no native payload admission.",
+    "reader_blob_sha": "a456f6365fef2b542d96f785eda4b17edd2cd46d",
+    "repository_tree_sha": "622bd01c9c1c04d20ae4ea6352225b0dd1fa86af"
+  },
+  {
+    "repository": "somaiaahmed/Sleep-Apnea-Monitor",
+    "source_url": "https://github.com/somaiaahmed/Sleep-Apnea-Monitor",
+    "source_blob_sha": "9c92518e369cb4d1bae27f8caf450b82483f844f",
+    "status": "HOLD_DEVICE_PROTOTYPE_NO_NATIVE_PSG_RELEASE_ESTABLISHED",
+    "finding": "Author README describes an experimental LDR/mirror microcontroller monitor and links a poster/report. No native PSG quartet/event dataset established by the inspected documentation.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Primary author documentation and explicitly described source inspection only; no native payload admission."
+  }
+]

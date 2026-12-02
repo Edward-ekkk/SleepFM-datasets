@@ -1,0 +1,55 @@
+PSG-IPA portable research package
+
+Source: https://physionet.org/content/psg-ipa/1.0.0/
+Dataset DOI: 10.13026/esx0-nw71
+Study DOI: 10.1371/journal.pone.0275530
+License: CC BY 4.0, reproduced in LICENSE.txt. Attribute the source and identify
+these header-cleaned, relative-time and resampled derivatives as modifications.
+
+The package contains 20 original PSG recordings, five for each of four scoring
+tasks. SN numbering restarts in each task. The 12 scorers are expert technicians,
+not 12 additional patients. Original patient identities are not present in this
+package. Direct identification header fields were replaced by EDF placeholders;
+all native signal payload bytes and the source's shifted recording dates remain
+unchanged. Native_signal_manifest.jsonl records source and derivative hashes.
+
+There are 500 relative-time CSV scoring sets: 240 manual, 240 semi-automatic,
+and 20 automatic. They come from the full-precision EDF+ annotation payload,
+cross-checked against the companion text exports. Text exports round the clock
+to milliseconds and numeric fields to about six significant digits. Absolute
+dates and patient header text are excluded from the relative annotation CSVs.
+
+For event-scoring tasks the supplied clinical hypnogram is fixed context.
+It is not twelve independent expert sleep-stage scorings. For respiratory
+scoring the arousal and limb annotations are also context. Manual, assisted,
+and automatic labels are separate. No majority vote or default consensus has
+been created; automatic prefill is never identified as expert gold standard.
+
+respiration_32hz contains five compact NPZ files, one per respiratory PSG.
+signal has shape (4, time), ordered Flow, SpO2, Thor, Abdo, in physical units.
+Nasal flow uses antialias polyphase downsampling, SpO2 uses zero-order hold,
+and 32-Hz chest/abdomen channels retain their native rate. No normalization
+statistics have been fitted. signal_valid identifies nonfinite/ADC-rail samples
+and invalid oxygen values; the mask expands conservatively across FIR support.
+Constant signal runs are not automatically removed as artifacts.
+
+Each NPZ contains 12 manual and 12 semi-automatic event/stage/mask arrays and
+one automatic array. Use load_respiration.load_record with explicit setting
+and scorer_id. Do not ignore label_valid or convert unknown stage (-1) to wake.
+Event bits preserve overlapping types; bits 1,2,4,8,16 are apnea/hypopnea,
+32 is RERA, and 64 is desaturation. Exact source intervals remain available
+in annotations_relative. Sample timestamp i/32 is positive for an interval
+when onset <= i/32 < onset+duration.
+
+This is a separate multirater experiment package. It is not automatically
+admitted into the project's frozen training cohort or current AHI3A protocol.
+Count/TST indices are native exploratory summaries, not independently
+validated clinical AHI3A. Full-length hash comparisons found no exact match
+to the 100 inspected iSLEEPS records, but cropped/resampled/source-patient
+overlap is not excluded. Twenty recordings do not establish twenty distinct
+patients independently of the source's study description.
+
+Validation: all 1,026 planned source files were downloaded; all 1,025 files
+listed in the official checksum manifest matched. All 20 waveform payloads
+and 500 EDF/text scoring pairs were decoded. All NPZ arrays passed an exact
+save/load round trip; loader_selection tests are in loader_validation.json.

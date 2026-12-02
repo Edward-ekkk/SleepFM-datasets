@@ -1,0 +1,139 @@
+{
+  "checked_date": "2026-11-30",
+  "source_url": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/dcsm_dataset.zip",
+  "official_landing": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/published-archive.html",
+  "archive_manifest": {
+    "source_url": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/dcsm_dataset.zip",
+    "official_archive_size": 392015383349,
+    "central_directory_entries": 1021,
+    "edf_members": 255,
+    "extensions": {
+      ".h5": 255,
+      ".edf": 255,
+      ".ids": 255
+    }
+  },
+  "central_directory_sha256": "5de2002e864da1d3449fc132d948a14551567a4b5b2d24eaef2bac44743cd513",
+  "complete_original_pilot": {
+    "source_url": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/dcsm_dataset.zip",
+    "member": "data/sleep/DCSM/tp6ef5ce2a_8ab5_4754_ab79_029771498c63/psg.edf",
+    "uncompressed_bytes": 612679504,
+    "compressed_bytes": 519157393,
+    "complete_member_crc_verified": true,
+    "CRC32": 1868089075,
+    "sha256": "50a0f311e2146441975d5c21ab42d33d808e18ad83510ab33d88e60498041cad",
+    "whole_archive_checksum_verified": false,
+    "strict_reader_opens_original": true,
+    "duration_seconds": 69480.0,
+    "channels": [
+      {
+        "label": "E1-M2",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "E2-M2",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "F3-M2",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "F4-M1",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "C3-M2",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "C4-M1",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "O1-M2",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "O2-M1",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "CHIN",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "LAT",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "RAT",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "SNORE",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "NASAL",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "THORAX",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "ABDOMEN",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "ECG-II",
+        "hz": 256.0,
+        "unit": "unit"
+      },
+      {
+        "label": "SPO2",
+        "hz": 256.0,
+        "unit": "unit"
+      }
+    ],
+    "annotation_count": 55,
+    "unique_annotation_texts": 5,
+    "respiratory_keyword_annotation_count": 0,
+    "hypnogram_complete_bytes": 709,
+    "hypnogram_sha256": "857898e77a15e426eef785d8721ed586e4f0ddae0b7e2d3371ab2b4075a0d4e9",
+    "hypnogram_line_count": 55,
+    "full_signal_quality_checks_performed": false,
+    "admitted_event_records": 0
+  },
+  "manually_reviewed_full_annotation_vocabulary": {
+    "W": 8,
+    "N1": 9,
+    "REM": 8,
+    "N2": 20,
+    "N3": 10
+  },
+  "conclusion": "The original EDF pilot does retain NASAL, SPO2, THORAX and ABDOMEN. All 55 original annotations are five sleep-stage categories; no respiratory event reference is present in this full pilot. The paired hypnogram was also completely downloaded. This replaces the prior documentation-only uncertainty about the quartet, but does not establish event supervision.",
+  "limitations": [
+    "One EDF and its paired hypnogram decoded; the remaining 254 EDF bodies and all H5 bodies are uninspected.",
+    "ZIP member CRC32 and complete member SHA256 verified; whole 392GB archive not downloaded or hashed.",
+    "No full signal-quality, deduplication, or TimeBase admission validation performed because native respiratory event labels have not been established.",
+    "A public download route alone does not resolve data redistribution licensing."
+  ],
+  "admitted_event_records": 0
+}

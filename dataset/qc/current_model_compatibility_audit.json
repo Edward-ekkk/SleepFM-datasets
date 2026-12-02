@@ -1,0 +1,484 @@
+{
+  "schema": "current_model_compatibility_audit_v1",
+  "audit_time_utc": "2026-11-29T12:43:00.455342+00:00",
+  "main_conclusion_zh": "184条仅表示已准备四通道与原生标签的pilot记录（UCD25+iSLEEPS90+insomnia69），不是已获CURRENT冻结主实验准入的184条记录。PSG-IPA5例单列。五库代表窗口经显式接口转换可在真实TimeBase代码中完成CPU forward/loss，但尚不能直接启动当前冻结训练或主表评价。",
+  "scope": {
+    "tested_datasets": 5,
+    "windows_per_dataset": 3,
+    "total_transport_probe_windows": 15,
+    "additional_exact_native_32hz_target_forward_windows": 5,
+    "full_dataset_model_validation": false,
+    "whole_source_QC_separate_from_this_model_probe": true,
+    "fresh_random_initialization": true,
+    "existing_trained_weights_loaded": false,
+    "trained_model_accuracy_or_external_calibration_tested": false,
+    "training_performed": false,
+    "optimizer_or_gradient_updates": false,
+    "sealed_cohort_waveform_or_label_files_opened": false,
+    "model_or_frozen_data_files_modified": false
+  },
+  "current_vs_historical": {
+    "CURRENT_20261129": {
+      "architecture": "timebase_window_current_v1.vendor_timebase.TimeBaseClassifier",
+      "parameters": 84082,
+      "output": "main_logits[B,2]; one respiratory label per central10s window",
+      "active_scope": "respiratory-only CURRENT comparator; manual-sleep-assisted AHI evaluation",
+      "ahi": "positive-window clusters *3600 / manually scored sleep seconds on common valid observed time",
+      "event_count_limitation": "window clusters approximate events; they do not precisely separate all adjacent independent clinical events"
+    },
+    "historical_independent_sleep": "The 2026-11-15 window release also defines a separate four-channel sleep/wake model. Its code remains but the later 2026-11-29 respiratory-only policy supersedes describing it as the current main table.",
+    "historical_context_dense": {
+      "module": "timebase/context_model.py",
+      "revision": "context_connected_dense_v1",
+      "shared_parameters": 85626,
+      "independent_pair_parameters": 168806,
+      "outputs": "event/sleep/onset/offset[B,10,2], anchor[B,2]",
+      "not_current_mainline": true,
+      "checkpoint_compatible_with_original_window_classifier": false
+    },
+    "configuration_probe_limit": "Real local implementations with the documented H64 configuration were exercised. The server frozen CONFIG/checkpoints were not loaded; this is not a trained-model result."
+  },
+  "current_input_contract": {
+    "dtype": "float32 torch Tensor",
+    "batch_shape": [
+      "B",
+      4,
+      2560
+    ],
+    "channels": [
+      "Flow",
+      "SpO2",
+      "Thor",
+      "Abdo"
+    ],
+    "sampling_hz": 32,
+    "context_seconds": 80,
+    "stride_seconds": 10,
+    "target_seconds": [
+      40,
+      50
+    ],
+    "trim_each_end_seconds": 900,
+    "recording_clock": "full original record; input starts at900+10k",
+    "validity": "Every sample of all4channels throughout80s must satisfy registered source-valid mask and finite-value checks; strict inference starts independent of reference labels",
+    "normalization": {
+      "scope": "joint-source-valid samples of retained [900,duration-900) record, before windows and independent of labels",
+      "Flow_Thor_Abdo": "float64 values; stable sort abs(x-mean(x)); retain max(2,floor(.95*N)); mean/std(ddof=1); std floor1e-6; output float32",
+      "SpO2": "physical percent /100 then clip[0,1]; no fitted centering/std",
+      "not_equivalent": [
+        "per-window zscore",
+        "generic whole-record zscore",
+        "normalization on sleep/event-selected samples"
+      ]
+    },
+    "resampling": "SpO2 zero-order hold; other channels polyphase when needed. Resampling8Hz/10Hz/20Hz to32Hz creates no additional sensor bandwidth.",
+    "coverage": "Even ideal valid recordings lose at least [0,940) and [duration-930,duration) from predicted central targets, with further loss for quality gaps and incomplete end-grid windows.",
+    "not_fullnight_ahi_without_qualification": true
+  },
+  "flow_sensor_contract": {
+    "canonical_name_is_not_sensor_proof": true,
+    "new_raw_EDF_route": "Requires an explicit thermal_oronasal source declaration, exact channel name/index and percentage SpO2. Nasal-pressure declaration is rejected by code.",
+    "registered_existing_HDF": "Preserves hash-bound original signals and verified thermal AIRFLOW overlays. The generic HDF reader itself labels non-overlay sensor identity as not independently verified from channel name alone.",
+    "source_handling_required": "Confirm actual sensor type/calibration/polarity/bandwidth from source metadata; pressure and thermal flow are not made equivalent by renaming or robust normalization.",
+    "examples": {
+      "UCDDB": "Combined with the current modality/source audit: the official UCDDB acquisition description identifies oronasal thermistor airflow. The selected EDF Flow channel is therefore classified as thermal airflow, stored at8Hz in all25 records. This conclusion uses source documentation plus channel audit, not the generic FLOW header alone; bandwidth/scoring/clock differences still require a separate native-label protocol.",
+      "iSLEEPS": "Combined with the current modality/source audit: the actual four-channel adapter selects Flow Th, classified as the thermal airflow channel, rather than the separate Pressure Flow channel. Flow Th is stored at32Hz in98 records and256Hz in2 records; the CPU example SN3 uses32Hz. Source-aware mapping does not establish common sensor response, scoring rules or whole-cohort model validity.",
+      "Respiration_insomnia": "Explicit PressureFlow; not the declared thermal_oronasal new-EDF route.",
+      "PSG_IPA": "Combined with the current modality/source audit and official acquisition description: Resp nasal is nasal-pressure airflow, stored at256Hz in all20 native PSG records. The5 respiratory adapters select this pressure channel. It does not satisfy the current raw-EDF route requiring thermal_oronasal declaration; a successful tensor forward does not make pressure and thermal signals equivalent.",
+      "OSASUD": "PSG_Flow20Hz; the exported name alone does not prove thermal sensor equivalence."
+    },
+    "cross_audit_reconciliation": {
+      "updated_at_utc": "2026-11-29T12:47:15.851476+00:00",
+      "evidence_file": "catalog/psg_modality_coverage.json",
+      "basis": "Current acquisition-source and full-channel audit supersedes the earlier header-only uncertainty for these three source examples. The CURRENT non-overlay NSRR HDF caveat is unchanged.",
+      "source_urls": {
+        "UCDDB": "https://physionet.org/content/ucddb/1.0.0/",
+        "PSG_IPA": "https://physionet.org/content/psg-ipa/1.0.0/",
+        "iSLEEPS": "https://doi.org/10.6084/m9.figshare.29253068.v2"
+      },
+      "source_fields": {
+        "UCDDB": [
+          "datasets[dataset_id=UCDDB].source_acquisition",
+          "datasets[dataset_id=UCDDB].downloaded_package.modalities.airflow_thermal"
+        ],
+        "iSLEEPS": [
+          "datasets[dataset_id=isleeps_combined].downloaded_package.modalities.airflow_thermal",
+          "catalog/records_isleeps_combined.jsonl:four_channel_mapping.Flow"
+        ],
+        "PSG_IPA": [
+          "datasets[dataset_id=PSG_IPA].source_acquisition",
+          "datasets[dataset_id=PSG_IPA].downloaded_package.modalities.airflow_pressure"
+        ]
+      },
+      "CPU_evidence_rerun_or_modified": false,
+      "hash_binding_status": "bound_to_published_LF_artifacts",
+      "evidence_sha256": "e321a02a53db18b10300f8f322e3ef514caad960f4fccd3c5dc7b1e8993f6cd3",
+      "acquisition_coverage_sha256": "f7d3d2044ea544afdd8103cb380b92dc072465dab58c03dab9c9ba1c02c344a8"
+    }
+  },
+  "labels_and_loader_contract": {
+    "current_respiratory": "Original retained HDF labels/sample_labels, integer codes0..4; positive if >=160 consecutive nonzero samples within central320samples. Scalar0/1 only.",
+    "current_sleep_historical": "Ten1Hz reference bins all known; >=5 sleep bins -> scalar1, otherwise0; unknown excludes window from task loss.",
+    "current_data_interface": "(x_float32[4,2560], scalar_int64_y); DataLoader collates to(B,4,2560),(B,). Extra dense label dictionaries are not accepted by current predict_dataset.",
+    "current_focal": "No ignore_index=-1 support; explicit exclusion required. Class weights for real training must come only from the new designated training split.",
+    "dense_interface": "dict x,event,sleep,onset,offset,anchor, each dense target10int64 with-1 unknown; existing losses mask-1. This is separate historical dense protocol.",
+    "registered_dataset_schema": "Published catalog rows are not current WindowDataset/AllWindows registry rows. Requires separate source hashes/signatures, person-group roles, window plan hashes, task target hashes, fit/evaluation admission, and no silent modifications to existing CURRENT manifests.",
+    "one_second_anchor_not_frozen_current_target": {
+      "record": "SN2_Respiration",
+      "scoring": "manual1",
+      "windows": 1377,
+      "fully_source_label_known_windows": 1377,
+      "same_source_event_known_windows_with_different_scalar_target": 2,
+      "examples": [
+        {
+          "window_start_seconds": 9240,
+          "exact_160_samples": 0,
+          "one_second_overlap_5_bins": 1
+        },
+        {
+          "window_start_seconds": 9720,
+          "exact_160_samples": 0,
+          "one_second_overlap_5_bins": 1
+        }
+      ],
+      "synthetic_4p5sec_target": {
+        "exact_32hz": 0,
+        "1hz_overlap": 1
+      },
+      "real_current_forward_and_focal_using_exact_native_32hz_targets": {
+        "windows_checked": 5,
+        "loss": 0.11408407986164093,
+        "passed": true,
+        "source_qualification": "PSG native apnea/hypopnea bits, not relabelled SHHS/AHI3A"
+      },
+      "conclusion": "Dense one-second anchor is not automatically the frozen CURRENT 160-consecutive-sample target; native event raster and explicit unknown handling are required."
+    },
+    "clinical_qualification": "Source-native apnea/hypopnea, label clocks and unknown handling remain source-specific; no implicit AHI3A or original-SHHS label equivalence."
+  },
+  "cpu_results_file": "qc/current_model_compatibility_cpu_results.json",
+  "cpu_results_sha256": "a3a628f2533155f82f0004a17e8d0bf5d0239d504fdd8cb7a26e6556c6696a84",
+  "cpu_summary": [
+    {
+      "dataset": "UCDDB",
+      "record": "ucddb002",
+      "windows": 3,
+      "native_dtype": "float32",
+      "raw_current_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "raw_dense_loss": {
+        "accepted": true
+      },
+      "explicit_transport_forward_loss_passed": true,
+      "current_frozen_label_protocol_admitted": false,
+      "payload_sha256_unchanged": true
+    },
+    {
+      "dataset": "iSLEEPS",
+      "record": "SN3",
+      "windows": 3,
+      "native_dtype": "float32",
+      "raw_current_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "raw_dense_loss": {
+        "accepted": true
+      },
+      "explicit_transport_forward_loss_passed": true,
+      "current_frozen_label_protocol_admitted": false,
+      "payload_sha256_unchanged": true
+    },
+    {
+      "dataset": "Respiration_insomnia",
+      "record": "normal_01",
+      "windows": 3,
+      "native_dtype": "float32",
+      "raw_current_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "raw_dense_loss": {
+        "accepted": false,
+        "exception": "KeyError",
+        "reason": "'x'"
+      },
+      "explicit_transport_forward_loss_passed": true,
+      "current_frozen_label_protocol_admitted": false,
+      "payload_sha256_unchanged": true
+    },
+    {
+      "dataset": "PSG_IPA",
+      "record": "SN2_Respiration_manual1",
+      "windows": 3,
+      "native_dtype": "float32",
+      "raw_current_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "raw_dense_loss": {
+        "accepted": true
+      },
+      "explicit_transport_forward_loss_passed": true,
+      "current_frozen_label_protocol_admitted": false,
+      "payload_sha256_unchanged": true
+    },
+    {
+      "dataset": "OSASUD",
+      "record": "patient_1",
+      "windows": 3,
+      "native_dtype": "float64",
+      "raw_current_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "raw_dense_loss": {
+        "accepted": false,
+        "exception": "KeyError",
+        "reason": "'x'"
+      },
+      "explicit_transport_forward_loss_passed": true,
+      "current_frozen_label_protocol_admitted": false,
+      "payload_sha256_unchanged": true
+    }
+  ],
+  "direct_schema_checks": {
+    "current_focal_unknown": {
+      "accepted": false,
+      "exception": "IndexError",
+      "reason": "Target -1 is out of bounds."
+    },
+    "current_registry_rejects_generic_public_row": {
+      "accepted": false,
+      "exception": "ValueError",
+      "reason": "FIT_PATIENT_PERMISSION_REQUIRED_BEFORE_SOURCE_ACCESS"
+    },
+    "published_HDF_is_not_original_TimeBase_HDF_schema": {
+      "normal_01": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "ORIGINAL_HDF_INFO_REQUIRED"
+      },
+      "OSASUD_1": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "ORIGINAL_HDF_INFO_REQUIRED"
+      }
+    },
+    "pressure_EDF_declaration_rejected": {
+      "accepted": false,
+      "exception": "ValueError",
+      "reason": "EXPLICIT_THERMAL_ORONASAL_FLOW_REQUIRED"
+    }
+  },
+  "dataset_adaptation_decisions": [
+    {
+      "dataset": "UCDDB",
+      "native_pilot_records": 25,
+      "tensor_forward": "passes float32",
+      "dense_batch_loss": "passes unmodified batch",
+      "CURRENT_adapter": "new tuple wrapper + exact native32Hz window targets/unknown selection + registry; legacy sleep-origin and scoring caveats retained"
+    },
+    {
+      "dataset": "iSLEEPS",
+      "native_pilot_records": 90,
+      "tensor_forward": "passes float32",
+      "dense_batch_loss": "passes unmodified batch",
+      "CURRENT_adapter": "new tuple wrapper + source event re-rasterization at32Hz; retain SN15 canonical/SN28 duplicate, flow identity and timing evidence; all-source person-independence not proved"
+    },
+    {
+      "dataset": "Respiration_insomnia",
+      "native_pilot_records": 69,
+      "additional_masked_only_records": 1,
+      "tensor_forward": "strict profile passes float32",
+      "dense_batch_loss": "signals must be renamed x; target fields renamed with explicit masks; missing onset/offset remain unknown",
+      "CURRENT_adapter": "must choose strict_inference; original scalar target from native32Hz source labels, not1Hz mixed-boundary-masked labels; nasal-pressure protocol requires explicit domain decision"
+    },
+    {
+      "dataset": "PSG_IPA",
+      "native_pilot_records": 5,
+      "tensor_forward": "project80s loader passes float32",
+      "dense_batch_loss": "passes unmodified batch",
+      "CURRENT_adapter": "explicit setting/scorer; use native32Hz bits/relative event times for scalar target, not dense anchor; five records not125subjects; shared context hypnogram not independent12staging labels"
+    },
+    {
+      "dataset": "OSASUD",
+      "event_auxiliary_records": 30,
+      "tensor_forward": "raw float64 fails real model; explicit float32 passes",
+      "dense_batch_loss": "rename fields/masks; event+anchor only; missing sleep/onset/offset remain-1",
+      "CURRENT_adapter": "new native1Hz event protocol/tuple registry; no sleep/TST, hence cannot evaluate manual-sleep AHI or train sleep target from this source"
+    },
+    {
+      "dataset": "MITBIH_PSG",
+      "CURRENT_adapter": "no prepared complete current4channel input;30s native event/stage auxiliary, not direct"
+    },
+    {
+      "dataset": "APNEA_ECG",
+      "CURRENT_adapter": "70ECG minute-apnea task;8respiratory companion records need dedicated mapping/resampling and labels remain minute-level; no direct current window/AHI protocol"
+    },
+    {
+      "dataset": "APNIWAVE",
+      "CURRENT_adapter": "radar five-range-bin10s segments, not Flow/SpO2/Thor/Abdo; independent auxiliary model only"
+    },
+    {
+      "dataset": "HuGCDN2014_OXI",
+      "CURRENT_adapter": "RR/SpO2 rolling features/signals lack full current4channels; independent auxiliary model; no random overlapping-window split"
+    },
+    {
+      "dataset": "neonatal_robin",
+      "CURRENT_adapter": "native-rate neonatal source with explicit author-clock correction and quality masks; no adult sleep/TST; no current32Hz80s loader supplied"
+    },
+    {
+      "dataset": "pediatric_psg9",
+      "CURRENT_adapter": "native pediatric channels/stage/event exports; infant stage semantics and residual clock/calibration issues preclude exact adult joint protocol; no current80s loader"
+    },
+    {
+      "dataset": "RICHSLEEP",
+      "CURRENT_adapter": "HOLD for stage timeline/encoding; no respiratory event truth"
+    },
+    {
+      "dataset": "github_wearable_ppg_sleep_2p",
+      "CURRENT_adapter": "HOLD; no apnea event truth, PPG/PSG synchronization and data license scope unconfirmed"
+    },
+    {
+      "dataset": "github_megawiz_hst_15",
+      "CURRENT_adapter": "HOLD; license/scorer/TST unresolved, no direct current training admission"
+    }
+  ],
+  "SleepFM_distinction": {
+    "current_model": "TimeBase respiratory4channel classifier; no EEG/EOG/EMG/ECG branches; not the multimodal SleepFM foundation model.",
+    "repository_name_warning": "The private repository named SleepFM and its dataset folder do not by themselves identify the model implementation in use.",
+    "historical_local_multimodal_config": "SleepFM/configs/shhs_config.yaml defines EEG/EOG/EMG/ECG/respiratory,128Hz,30s epochs,zscore; it is a different configuration from CURRENT32Hz80s and not a proved drop-in model route.",
+    "published_model_reference": "The multimodal SleepFM paper integrates brain, cardiac, muscle and respiratory streams; its tokenizer/encoder/checkpoint/preprocessing require a separately pinned input contract.",
+    "primary_reference_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12920147/",
+    "original_2024_primary_reference_url": "https://ai.stanford.edu/~bryanhe/publications/sleepfm.pdf",
+    "full_PSG_implication": "Full PSG is a source modality inventory, not a guarantee that this4channel model or a particular SleepFM checkpoint can consume the files directly. Missing modalities cannot be fabricated; a model-specific missing-modality interface must be verified.",
+    "SleepFM_checkpoint_or_forward_tested": false
+  },
+  "next_concrete_work_without_changing_existing_frozen_experiment": [
+    "Choose a separately versioned native-label external protocol; confirm thermal versus pressure input and per-source scoring definitions.",
+    "Use explicit subject/record groups, remove known exact duplicate aliases, and prohibit rater/window overlap across splits.",
+    "Build native32Hz scalar respiratory targets with unknown masks, preserve source interval identities; do not silently reuse dense1Hz anchor.",
+    "Expose float32(x, scalar_y) for current window trainer, or use the deliberately chosen dense interface for a separate experiment; masked-only contexts require a separately designed model/protocol.",
+    "Register source hashes, time origin, strict input-valid windows, normalization and record/person identities; keep inference selection label-free.",
+    "Only after these decisions, use a frozen trained checkpoint in a separate evaluation, with source-native references and observed-time coverage disclosed."
+  ],
+  "evidence": [
+    {
+      "file": "baseline_reproduction/reviews/20261129_active_scope_v1/ACTIVE_METHOD_POLICY.json",
+      "line": 5,
+      "supports": "11月29日允许的当前训练方法列表；当前方法准入默认关闭，其余任务不能自动重启"
+    },
+    {
+      "file": "baseline_reproduction/reviews/20261129_baseline_selection/FINAL_PAPER_BASELINE_LIST_20261129.txt",
+      "line": 20,
+      "supports": "当前主表：4导、32Hz、80秒上下文、10秒目标、仅呼吸模型；下一行规定人工睡眠分母"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_current_v1/README.md",
+      "line": 25,
+      "supports": "原始TimeBase窗口模型、84,082参数；旧dense实验独立保留"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_current_v1/data.py",
+      "line": 65,
+      "supports": "原始HDF标签在中央10秒中至少连续160个非零采样点即阳性"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_current_v1/data.py",
+      "line": 88,
+      "supports": "历史独立睡眠模型标量目标：10秒全部已知且至少5秒为睡眠"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_current_v1/data.py",
+      "line": 279,
+      "supports": "WindowDataset需要冻结登记行、角色/身份、源签名、输入计划和标签文件，输出(x,scalar_y)"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_current_v1/train.py",
+      "line": 38,
+      "supports": "当前focal直接使用类别索引，不接受-1；unknown应在loss前排除"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_current_v1/train.py",
+      "line": 93,
+      "supports": "真实predict_dataset逐批解包x,y；原始dict loader不能直接接入"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_current_v1/prepare.py",
+      "line": 201,
+      "supports": "当前呼吸目标实际来自原HDF labels/sample_labels，不读取旧dense呼吸标签替代"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_delivery_v1/inputs.py",
+      "line": 22,
+      "supports": "通道顺序/采样率/窗口/步长/900秒两端裁剪"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_delivery_v1/inputs.py",
+      "line": 70,
+      "supports": "robust95选择距全样本均值最近的95%，ddof=1，std最小1e-6"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_delivery_v1/inputs.py",
+      "line": 81,
+      "supports": "窗口必须整80秒source-valid；目标中央10秒；不依赖标签筛窗"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_delivery_v1/inputs.py",
+      "line": 215,
+      "supports": "归一化仅用保留区间内joint-valid源样本；SpO2单独除100"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_delivery_v1/inputs.py",
+      "line": 245,
+      "supports": "既有HDF通道名本身不等于独立验证了传感器；verified thermal overlay另行标记"
+    },
+    {
+      "file": "baseline_reproduction/timebase_window_delivery_v1/edf_input.py",
+      "line": 76,
+      "supports": "新EDF入口明确要求thermal_oronasal Flow，不接受nasal_pressure声明"
+    },
+    {
+      "file": "baseline_reproduction/timebase_original_input_v1/README.md",
+      "line": 27,
+      "supports": "66条热敏气流身份未核实的历史CURRENT记录保持排除"
+    },
+    {
+      "file": "timebase/context_model.py",
+      "line": 105,
+      "supports": "旧context dense输出B×10×2，区别于CURRENT窗口B×2"
+    },
+    {
+      "file": "baseline_reproduction/timebase_multitask_v1/train.py",
+      "line": 53,
+      "supports": "旧dense losses消费event/sleep/onset/offset/anchor；-1掩码"
+    },
+    {
+      "file": "outputs/dataset_acquisition_20261129/SleepFM/configs/shhs_config.yaml",
+      "line": 22,
+      "supports": "另有历史多模态128Hz/30秒/zscore配置，不能替代当前32Hz输入合同"
+    }
+  ],
+  "source_pins": {
+    "timebase/context_model.py": "da8905aa89a4544aa07e6b357f7ecf206d881d926306b97f7a1ee0127b189313",
+    "timebase/CONTEXT_MODEL.md": "5ef374badeae235a2baefefad138837d61b5f938498d4ca7c9c802e4184c942d",
+    "baseline_reproduction/timebase_window_current_v1/vendor_timebase.py": "8e7213f425dce62eecd00f73f280c47fd2f4206bf39c2240c47068e28e6dc7a3",
+    "baseline_reproduction/timebase_window_current_v1/data.py": "c184289f01b33098e3726fec721871ee0e536bc370fdc3fe5851a8db591194de",
+    "baseline_reproduction/timebase_window_current_v1/train.py": "9976b5b0b764f8894a66ea11d10608ad5d0f89e272bf136071cc14ccb04ee275",
+    "baseline_reproduction/timebase_window_current_v1/prepare.py": "a0a0b85d245ae690c5a12cb5179fee4bd0b7161bb3cf56a21b997351c2652778",
+    "baseline_reproduction/timebase_window_delivery_v1/inputs.py": "b8ffb8483dd6209f684ff3aa036195fd0d0b8993d49866f9f7e07c13d929d232",
+    "baseline_reproduction/timebase_window_delivery_v1/edf_input.py": "6c595d6890a8b6dacbba26df40271e43109058151bb49db4df155c7eb553269c",
+    "baseline_reproduction/timebase_multitask_v1/train.py": "6bcc3fd83baa4e514743c330794daf04aa2cd9da7023bba5b26de468146c0e02",
+    "baseline_reproduction/reviews/20261129_active_scope_v1/ACTIVE_METHOD_POLICY.json": "5ac8c1245b267e6b3511d819f48e1965f9f955ac7591007f7751868f85518387",
+    "baseline_reproduction/reviews/20261129_baseline_selection/FINAL_PAPER_BASELINE_LIST_20261129.txt": "ec000b5d8090c9693684700b3d9a3217066bef168c3859edbed0d26b5e56c701"
+  },
+  "acquisition_cpu_results_sha256": "f4e1a74473bf0ff5a3ce3a74282487e723321f5576e4ef06a3800b44d434ab06",
+  "publication_hash_note": "CPU text changes only CRLF to LF; coverage manifest path/hash now names the published Git blob. Acquisition hashes remain recorded separately."
+}

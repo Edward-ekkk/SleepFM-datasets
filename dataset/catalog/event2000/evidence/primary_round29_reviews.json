@@ -1,0 +1,57 @@
+{
+  "status": "PRIMARY_SOURCE_SCOPE_AND_RELEASE_CONTENT_REVIEW_NOT_ADMITTED",
+  "checked_date": "2026-11-30",
+  "records": [
+    {
+      "work_id": "DC-6b73b8c40344",
+      "dataset_id": "MASS_SS1_SIGNALS",
+      "title": "SS1 Biosignals and Sleep stages SS1 Biosignaux et stades de sommeil",
+      "source_url": "https://borealisdata.ca/citation?persistentId=doi:10.5683/SP3/OVISPE",
+      "doi": "10.5683/sp3/ovispe",
+      "status": "EXCLUDED_APPLICATION_REQUIRED_FOR_ALL106_FILES",
+      "finding": "Official Borealis API marks all106 files restricted (53 PSGs and53 stage files). Access terms explicitly require a locally approved research project and proof of ethics approval. Public annotations do not make these raw signals application-free.",
+      "official_metadata_sha256": "4baf3f633297bb9b93258a88038b9e96382cdd95a9f4a2512f10b0d95ee6f1c3"
+    },
+    {
+      "work_id": "DC-9203c4118dcf",
+      "dataset_id": "MASS_SS1_PUBLIC_ANNOTATIONS",
+      "title": "SS1 Sleep Annotations SS1 Annotations de sommeil",
+      "source_url": "https://borealisdata.ca/citation?persistentId=doi:10.5683/SP3/8ZEAWT",
+      "doi": "10.5683/sp3/8zeawt",
+      "status": "EXCLUDED_PUBLIC_ANNOTATIONS_WITH_RESTRICTED_RAW_PSG",
+      "finding": "Official API lists53 unrestricted annotation EDFs; author documentation includes manual apnea/hypopnea and arousal annotations. The matching53 original PSGs are in a separate restricted release requiring project/IRB review. Annotation files alone cannot provide a new public quartet record.",
+      "official_metadata_sha256": "d1d2dfd292e4ff9e3091795c2624fdd9a3f15a55577997f35c452657cafcdb6d"
+    },
+    {
+      "work_id": "DC-c23aab06245b",
+      "dataset_id": "HOME_SIGNAL_QC_4017367",
+      "title": "Dataset related to article: \"Quantitative assessment of the quality of home sleep studies: A computer‐assisted approach\"",
+      "source_url": "https://zenodo.org/record/4017367",
+      "doi": "10.5281/zenodo.4017367",
+      "status": "EXCLUDED_RESTRICTED_ZENODO_RELEASE",
+      "finding": "The official API reports access_right=restricted and exposes no downloadable files. The paper describes30 quality-assessment records and270 evaluation records, but those figures are not a count of public original records. Signal quality labels also do not establish apnea event truth.",
+      "official_metadata_sha256": "0fc0fefea74d15cf7291698dd77d85a8927a836252239b479f3e23f29ccbce18"
+    },
+    {
+      "work_id": "DC-5b715b6b0a60",
+      "dataset_id": "AICUMENE_SYNTHETIC_SLEEP",
+      "title": "AiCumene EEG-BCI Sleep–Wake Dataset",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.22923070",
+      "doi": "10.5281/zenodo.22923070",
+      "status": "EXCLUDED_SYNTHETIC_PUBLIC_AND_CONTROLLED_REAL_DATA",
+      "finding": "Depositor explicitly identifies the45 public records as phase-randomized oscillator resyntheses of Sleep-EDF. Its40 real wearable-EEG records are controlled and not in the public archive. Neither synthetic records nor requested-access originals count toward this goal.",
+      "official_metadata_sha256": "3d25916135788c47d79bfa1ccf10d35e582e2e7ed1118867f481f79769294440"
+    },
+    {
+      "work_id": "DC-ac46bbaf4dec",
+      "dataset_id": "SLEEP_DEPTH_AROUSAL_DERIVATIVES",
+      "title": "Blunted event-locked sleep-depth dynamics around arousals in obstructive sleep apnea",
+      "source_url": "https://data.mendeley.com/datasets/ffrsvwvky6/1",
+      "doi": "10.17632/ffrsvwvky6.1",
+      "status": "EXCLUDED_DERIVED_RESULTS_AND_SYNTHETIC_EXAMPLE_NO_RAW",
+      "finding": "Author explicitly excludes raw NORMAL20, OSA24 and UCDDB EEG/PSG, sleep stages and absolute event onset times. The release contains aggregate/source-table metrics, analysis code and a generated example. NORMAL20 and OSA24 are restricted; reused UCDDB/CAP/CH2018 are not new cohorts."
+    }
+  ],
+  "raw_original_records_downloaded_for_this_review": 0,
+  "admitted_event_records": 0
+}

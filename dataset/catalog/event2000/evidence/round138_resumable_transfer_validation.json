@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "command": "python -X utf8 dataset/scripts/test_psgaudio_legacy_transfer.py -v",
+  "exit_code": 0,
+  "tests_run": 5,
+  "test_names": [
+    "test_interruption_resumes_saved_bytes_and_rotates_official_alias",
+    "test_ignored_range_restarts_instead_of_appending",
+    "test_malformed_range_never_changes_saved_prefix",
+    "test_checksum_mismatch_is_preserved_then_retried_from_zero",
+    "test_repeated_bad_checksum_never_creates_verified_object"
+  ],
+  "network_requests_made": false,
+  "transfer_code_sha256": "5d0824f5c1a7e669ef679b8bb2dc007a29ab5de311704528e2266bd1fd272038",
+  "test_code_sha256": "cd9c1ddad984058f9ec27414f7463d8403566e03756e04eef65ed55ef07fc44e",
+  "scope": "Deterministic interruption/resume, ignored Range restart, malformed range rejection, fresh retry after checksum mismatch, permanent checksum rejection. Real-provider throughput remains separate runtime evidence."
+}

@@ -1,0 +1,324 @@
+{
+  "checked_UTC": "2026-12-01T02:19:46.892574+00:00",
+  "source_repositories_reviewed": 12,
+  "full_text_files_hash_verified": 21,
+  "complete_csv_files_parsed": 2,
+  "complete_npz_containers_checked": 3,
+  "npz_object_deserialization": false,
+  "no_third_party_code_executed": true,
+  "new_event_admissions": 0,
+  "reviews": [
+    {
+      "repository": "mackelab/neonatal_apnea_prediction",
+      "source_url": "https://github.com/mackelab/neonatal_apnea_prediction",
+      "returned_tree_reference_sha": "9ddbc04b6d9486ef9f99b311e0ff3f94344645c5",
+      "tree_entries": 43,
+      "tree_truncated": false,
+      "status": "ALIAS_ALREADY_ADMITTED_NEONATAL_ROBIN_CODE",
+      "finding": "Complete43-entry repository and README link the existing Zenodo7711137 neonatal Robin source. Code and experiments do not add original acquisitions beyond the existing19 admissions; no new waveform identity claim is made from this reference alone.",
+      "verified_text_files": [
+        {
+          "repository": "mackelab/neonatal_apnea_prediction",
+          "path": "README.md",
+          "size_bytes": 1298,
+          "git_blob_sha1": "1066ae1b1684fe3971b8320521755769ffdb92f7",
+          "sha256": "92b5a5a54a62c82b9402010104e41069741f3c53980c82c8cb0d465e633f3798",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "CMazzolaNVISION/CERTAIN_T5_1_Breathing_Testbeds",
+      "source_url": "https://github.com/CMazzolaNVISION/CERTAIN_T5_1_Breathing_Testbeds",
+      "returned_tree_reference_sha": "57c49b249860f412353d9c9b8c6cbfd98a37940c",
+      "tree_entries": 1872,
+      "tree_truncated": false,
+      "status": "EXCLUDED_SYNTHETIC_RADAR_AND_INJECTED_EVENTS",
+      "finding": "Complete1872-entry tree and full README describe VAE-generated radar breathing with inserted apnea/hypopnea events and assumed demographic conditions. Signals are20Hz synthetic radar, not an acquired Flow/SpO2/Thor/Abdo quartet or human event annotations. No synthetic files counted.",
+      "verified_text_files": [
+        {
+          "repository": "CMazzolaNVISION/CERTAIN_T5_1_Breathing_Testbeds",
+          "path": "README.md",
+          "size_bytes": 17182,
+          "git_blob_sha1": "6e11ac9fb949c8a0c7ca861664e33924f2aa5df4",
+          "sha256": "14f54ea78562917419cfa42f82ddd5a562fe0613bf3f4dd2aa3ef606006499b2",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "sfu-mial/ForecastApnea",
+      "source_url": "https://github.com/sfu-mial/ForecastApnea",
+      "returned_tree_reference_sha": "3018722c2c6af0ebadaaae3b85baed731cc18169",
+      "tree_entries": 1,
+      "tree_truncated": false,
+      "status": "HOLD_PRIVATE_477_NIGHT_UBC_COHORT",
+      "finding": "Complete repository contains only its README. Although its opening release note is broad, the Dataset section explicitly identifies477 private UBC clinical PSG recordings unavailable under institutional sharing restrictions. No original public download established; no application or author contact.",
+      "verified_text_files": [
+        {
+          "repository": "sfu-mial/ForecastApnea",
+          "path": "README.md",
+          "size_bytes": 4856,
+          "git_blob_sha1": "685cc5ce2c39a4b29bd9f0988bef82c31ccefb33",
+          "sha256": "59a4fc0b582cb567a09cdaa6134bb0264ff0a93255512064c1baa6b45cc17240",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "UEF-SmartSleepLab/sleeplab-format",
+      "source_url": "https://github.com/UEF-SmartSleepLab/sleeplab-format",
+      "returned_tree_reference_sha": "266564e34f627c02d9c27c1af90464359a67d9f6",
+      "tree_entries": 68,
+      "tree_truncated": false,
+      "status": "EXCLUDED_FORMAT_LIBRARY_TOY_FIXTURES_AND_DREEM_ALIAS",
+      "finding": "Complete68-entry tree plus README, test fixtures and downloader inspected. Repository is an SLF format/reader library; toy annotation fixtures are not acquired patient records. The end-to-end example downloads the existing Dreem source. No independent native quartet supplied.",
+      "verified_text_files": [
+        {
+          "repository": "UEF-SmartSleepLab/sleeplab-format",
+          "path": "README.md",
+          "size_bytes": 2248,
+          "git_blob_sha1": "cb60920e8df6ba06d89802f4f5ac12665c9c76c8",
+          "sha256": "02abccc35f9921b3cfe4d87bf107186717d88edbb7957f0de6a19e0053eaab68",
+          "verified": true
+        },
+        {
+          "repository": "UEF-SmartSleepLab/sleeplab-format",
+          "path": "src/sleeplab_format/test_utils/fixtures.py",
+          "size_bytes": 4081,
+          "git_blob_sha1": "66c00f405285a659f5afb51730f038bc5d868b26",
+          "sha256": "354f5ebc35d6ae6f7a06842c88520cbfbdeb2b8cb4e713aa5b889248b0e34087",
+          "verified": true
+        },
+        {
+          "repository": "UEF-SmartSleepLab/sleeplab-format",
+          "path": "examples/dod_sleep_staging/download_data.py",
+          "size_bytes": 1680,
+          "git_blob_sha1": "9e61dcd00154db8fdb6ae879253feade02f210a9",
+          "sha256": "fed1def235f2c66cf4a9f67eb7b294ac4bdbb6e8fc4febb2c1ecc0d14d04591f",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "yang-ai-lab/OSF-Open-Sleep-FM",
+      "source_url": "https://github.com/yang-ai-lab/OSF-Open-Sleep-FM",
+      "returned_tree_reference_sha": "d7e4edbc77f2b72713402234036c72b98b9b83ca",
+      "tree_entries": 49,
+      "tree_truncated": false,
+      "status": "ALIAS_NSRR_FOUNDATION_MODEL_AND_SPLIT_METADATA",
+      "finding": "Complete49-entry tree and README identify model code, split CSVs and existing NSRR cohorts, with instructions to apply for dataset access. Split IDs and weights do not release the original PSG/manual event files or form new acquisitions.",
+      "verified_text_files": [
+        {
+          "repository": "yang-ai-lab/OSF-Open-Sleep-FM",
+          "path": "README.md",
+          "size_bytes": 9252,
+          "git_blob_sha1": "61f9e259f36bb15ed843e612dd6629bcaf39fb8f",
+          "sha256": "90267c608166aff214c4ddc6a1598d0fe97832ac5555dd2353a22cd21b070c7f",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "somnonetz/physiological-networks-tds",
+      "source_url": "https://github.com/somnonetz/physiological-networks-tds",
+      "returned_tree_reference_sha": "11904c0621d134a96bc2fd6f135ae6c805834fb8",
+      "tree_entries": 31,
+      "tree_truncated": false,
+      "status": "EXCLUDED_ANALYSIS_LIBRARY_REQUIRES_EXTERNAL_EDF",
+      "finding": "Complete31-entry tree and README provide Matlab time-delay-stability analysis routines and dependency submodules. Runtime input is an external EDF; no original sleep recording bundle is included in the inspected repository tree.",
+      "verified_text_files": [
+        {
+          "repository": "somnonetz/physiological-networks-tds",
+          "path": "README.md",
+          "size_bytes": 1002,
+          "git_blob_sha1": "fc2746044e78c0fc3a510faa28a94567ad67efd6",
+          "sha256": "febb32b3e48d9ae276e254617b23885e9f6e3318aa1c8f20bf43407f373aa095",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "honeysleep/sed",
+      "source_url": "https://github.com/honeysleep/sed",
+      "returned_tree_reference_sha": "af98c68f684d36dc2519b377c096273a00e68eae",
+      "tree_entries": 21,
+      "tree_truncated": false,
+      "status": "ALIAS_APSAA_SOUND_EVENT_MODEL",
+      "finding": "Complete21-entry tree and README explicitly use APSAA Zenodo14096541, already reviewed/admitted as32 records. The sound-event model does not publish a separate original quartet cohort.",
+      "verified_text_files": [
+        {
+          "repository": "honeysleep/sed",
+          "path": "README.md",
+          "size_bytes": 3948,
+          "git_blob_sha1": "ae2ed3ab315e4d6cd025664ac85733d7410b99e9",
+          "sha256": "5cdf23dedab8630f6a45fc574ba7d9ef897446fad23579f3f1bfae28df8b8d7d",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "liboyue/sleep_study",
+      "source_url": "https://github.com/liboyue/sleep_study",
+      "returned_tree_reference_sha": "8a9b2831d00f785ff353c03fbe8cc118ddb3934c",
+      "tree_entries": 26,
+      "tree_truncated": false,
+      "status": "ALIAS_CONTROLLED_NCH_WITH_LABEL_LISTS_AND_RESULTS",
+      "finding": "Complete26-entry tree, README, data loader and wavelet notebook inspected without execution. All3 bundled NPZ files fully downloaded and ZIP-CRC/Git-blob verified; all NPY headers parsed without pickle deserialization. study_lists contains19 object groups,3928 segment-count entries and3644305 integer labels; two other containers are object-typed results. Loader requires external NCH EDF/TSV files. These are not millions of original PSG recordings; original NCH event annotations exist but their access remains outside scope.",
+      "verified_text_files": [
+        {
+          "repository": "liboyue/sleep_study",
+          "path": "README.md",
+          "size_bytes": 1481,
+          "git_blob_sha1": "613765a51f1c7c0e9e71b0907dfc1a370b1f61f5",
+          "sha256": "6d85c50529b821cdbf1f4e7d2e8c2e4a239e106359531b328374237b0ec95470",
+          "verified": true
+        },
+        {
+          "repository": "liboyue/sleep_study",
+          "path": "examples/wavelet/run_wavelet.ipynb",
+          "size_bytes": 24054,
+          "git_blob_sha1": "682a81de1f7ff780ac5709026d4d58869c46b134",
+          "sha256": "584a09b640ecdb79820a4a3b558332d0048bf326a6f8db4c6213d79f3a5ce917",
+          "verified": true
+        },
+        {
+          "repository": "liboyue/sleep_study",
+          "path": "sleep_study/data.py",
+          "size_bytes": 6474,
+          "git_blob_sha1": "028f50e059a0ac7339b07b30b500635200ff1178",
+          "sha256": "adc6c25e833b7f4886de0d0db5287e40e7b52cacce3beebbcf8d05a01c249c14",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "katabigroup/radiosleep",
+      "source_url": "https://github.com/katabigroup/radiosleep",
+      "returned_tree_reference_sha": "bd1e37a9b6a34d1395afa3f67b47a973bf9e25cf",
+      "tree_entries": 153,
+      "tree_truncated": false,
+      "status": "EXCLUDED_AHI_RESULTS_NO_PUBLIC_NATIVE_SIGNALS",
+      "finding": "Complete153-entry tree and README identify plotting/results code and author-request additional data. Both complete MGH respiratory-results CSVs were hash-verified and parsed:848rows each with uid,gt_ahi,pred_ahi. These are per-record AHI results, not original waveforms or event onset/duration intervals;848 rows do not count as new usable records.",
+      "verified_text_files": [
+        {
+          "repository": "katabigroup/radiosleep",
+          "path": "README.md",
+          "size_bytes": 508,
+          "git_blob_sha1": "5af24f512ddc5c0190a3c36b5fcc27bfd9622de9",
+          "sha256": "a9773eb7bbc880151857b6fc4dabf656d75a6f2150c801c57051038cadc41306",
+          "verified": true
+        },
+        {
+          "repository": "katabigroup/radiosleep",
+          "path": "results/respiratory_events/mgh_full_new_rf.csv",
+          "size_bytes": 31822,
+          "git_blob_sha1": "876e8e95f5ef46a02b5cc35bd0cea53fc9c3a1b9",
+          "sha256": "549ce13d1902300e70aed1848d083c31e89be7d4689fc738ad95334863b9eccd",
+          "verified": true
+        },
+        {
+          "repository": "katabigroup/radiosleep",
+          "path": "results/respiratory_events/mgh_full_new_abdominal.csv",
+          "size_bytes": 32204,
+          "git_blob_sha1": "1ef08b5cd017ad64e682a65b8df9849eb60f2a19",
+          "sha256": "ba4dc3230e7013db41ff8e4a068d5c1561967fb32725e0f6f9bcf9923b260f28",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "stjude-biohackathon/KIDS26-Team14",
+      "source_url": "https://github.com/stjude-biohackathon/KIDS26-Team14",
+      "returned_tree_reference_sha": "db6e0b0830b29075be35f89034141ec08a15fa48",
+      "tree_entries": 28,
+      "tree_truncated": false,
+      "status": "ALIAS_PATS_PREPROCESSED_CHALLENGE_CODE_NO_ORIGINALS",
+      "finding": "Complete28-entry tree, README and loader inspected. README identifies494 preprocessed PATS baseline MAT recordings from NSRR; the loader requires external local MAT files. Repository bundles code and a validation-subject CSV, not those signals. The source reference does not establish a new application-free raw-data release.",
+      "verified_text_files": [
+        {
+          "repository": "stjude-biohackathon/KIDS26-Team14",
+          "path": "README.md",
+          "size_bytes": 8444,
+          "git_blob_sha1": "63d7967e19cf8fbe47229922898a8b8275660048",
+          "sha256": "6e2f009e555365d6a90ce998eab2ceb832e1f759f7c094e7cf853b56c0d2547e",
+          "verified": true
+        },
+        {
+          "repository": "stjude-biohackathon/KIDS26-Team14",
+          "path": "src/data_io.py",
+          "size_bytes": 7312,
+          "git_blob_sha1": "a9f4c3b3a351ce84c05a1e20ad294d639622bc47",
+          "sha256": "39b0b90a66c26beaaed5661ae993935f6d1d2beef96ab1de765d3bafc88ed83d",
+          "verified": true
+        },
+        {
+          "repository": "stjude-biohackathon/KIDS26-Team14",
+          "path": "docs/ai-guidance.md",
+          "size_bytes": 2007,
+          "git_blob_sha1": "6e8c6a6377a78c7de74b56ccddb13bc8a947a39e",
+          "sha256": "fb36547515799e06155e46bb48d4e8f5c213f4ae98f7a244402918056d7701b5",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "EdwardLee798/Data-Castle-JD-Detection-of-Sleep-Apnea-Syndrome",
+      "source_url": "https://github.com/EdwardLee798/Data-Castle-JD-Detection-of-Sleep-Apnea-Syndrome",
+      "returned_tree_reference_sha": "8610ba821d8d4e256971d7aeffb03e2d5d7e6b5c",
+      "tree_entries": 4,
+      "tree_truncated": false,
+      "status": "EXCLUDED_SPO2_HEART_RATE_COMPETITION_CODE",
+      "finding": "Complete4-entry repository, README and full final.py inspected statically. Competition inputs are blood-oxygen and heart-rate slices loaded from external NPY files; no native Flow/Thor/Abdo source provided. Code-derived features and sample classes do not establish original four-channel nights.",
+      "verified_text_files": [
+        {
+          "repository": "EdwardLee798/Data-Castle-JD-Detection-of-Sleep-Apnea-Syndrome",
+          "path": "README.md",
+          "size_bytes": 900,
+          "git_blob_sha1": "7b9a0eb89f34aa97c8394d13fb831d3044c71ee8",
+          "sha256": "fd2c89869cdb1639316d5b177ad07c404f624fefbb0fd8d1515d202cb1d43bcf",
+          "verified": true
+        },
+        {
+          "repository": "EdwardLee798/Data-Castle-JD-Detection-of-Sleep-Apnea-Syndrome",
+          "path": "final.py",
+          "size_bytes": 8039,
+          "git_blob_sha1": "efb61a4eaa3739bb046cc61c79fd7a289995623e",
+          "sha256": "099daa58589d873c0768b4fc0d02cea2a31cc90290b69344d508b7abe6b2edf9",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "RiceD2KLab/BCM_CSA_F23",
+      "source_url": "https://github.com/RiceD2KLab/BCM_CSA_F23",
+      "returned_tree_reference_sha": "d06e1eb7d5b0f6f98e43966aed03f77fdf4abef0",
+      "tree_entries": 18787,
+      "tree_truncated": false,
+      "status": "ALIAS_SHHS_CLINICAL_SUMMARY_TABLES_AND_MODELS",
+      "finding": "GitHub connector tree calls failed with Transport closed; ordinary public GitHub API recovered the complete18787-entry tree. Full README verified. The raw folder contains SHHS clinical/dictionary CSVs; the repository contains452CSV files plus model/log/config outputs, with no original EDF archive in the inspected tree. No clinical table payloads or model pickles downloaded/deserialized. SHHS remains excluded baseline, not a new cohort.",
+      "verified_text_files": [
+        {
+          "repository": "RiceD2KLab/BCM_CSA_F23",
+          "path": "README.md",
+          "size_bytes": 12043,
+          "git_blob_sha1": "b5f69e098c88cb327eb50edf3f6834ae19bc7348",
+          "sha256": "11d156c042d6419f6863cb7c293e156af9c39b37ee19f1eee9fa9a4ece7baa31",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "checked_UTC": "2026-12-01T07:18:00.949837+00:00",
+  "status": "SOURCE_REVIEWS_NOT_NEW_ADMISSIONS",
+  "repositories_reviewed": 8,
+  "full_text_files_retrieved": 10,
+  "all_full_text_git_blob_hashes_verified": true,
+  "reviews": [
+    {
+      "work_id": "GH147-TSH_ANONYMOUS",
+      "repo": "anomymousrainbow/tsh-repository-20260505",
+      "source_url": "https://github.com/anomymousrainbow/tsh-repository-20260505",
+      "status": "ALIAS_PHYSIONET2018_WINDOWED_QUESTION_BENCHMARK",
+      "finding": "Full sleep-specific README identifies the same 994 PhysioNet2018 source subjects. Thirteen-channel arrays are resampled/sliced into multiple context lengths; generated QA parquet contains lightweight metadata, not new acquisitions. Stage/arousal tasks and alternate windows cannot increase original-record count. Existing native PH2018 admissions/exclusions remain authoritative.",
+      "tree_complete": true,
+      "tree_entries": 432,
+      "returned_tree_reference_sha": "14c4c2caf01f0b58e2c8e0ef20aec518afd79775",
+      "tree_inventory_sha256": "0da39bcdb4e5f69c717d4bbbf16327b66b6ca682a32a8fa02eaa43b957c47408",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "anomymousrainbow/tsh-repository-20260505",
+          "source_path": "README.md",
+          "git_blob_sha": "739ab47a4dfddff8848b68796035abd5a4808d12",
+          "actual_git_blob_sha": "739ab47a4dfddff8848b68796035abd5a4808d12",
+          "expected_bytes": 7888,
+          "actual_sha256": "329b97241ce8ca562da1b10562c0f1e552b25d97adf30baa1b3b1a839812ce2e"
+        },
+        {
+          "repo": "anomymousrainbow/tsh-repository-20260505",
+          "source_path": "src/datasets/sleep_psg_haystack/README.md",
+          "git_blob_sha": "c11cbb67c589ffb13adfebf87c4d569c416a1d66",
+          "actual_git_blob_sha": "c11cbb67c589ffb13adfebf87c4d569c416a1d66",
+          "expected_bytes": 18239,
+          "actual_sha256": "aa7cf3794a5e07e44c1b6be37be8ae51f72c1564ce12ca6863cec6d35b26a3e8"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH147-ECG_REPURPOSING",
+      "repo": "ahmedfawaz879/ecg-apnea-repurposing",
+      "source_url": "https://github.com/ahmedfawaz879/ecg-apnea-repurposing",
+      "status": "ALIAS_APNEAECG_AND_SYNTHETIC_FALLBACK_SOFTWARE",
+      "finding": "Complete tree and README identify existing 70 Apnea-ECG originals via PhysioNet/Kaggle, single-lead ECG, minute labels and an explicit synthetic fallback. No new acquired native respiratory quartet or manual event interval release is provided; synthetic examples and HRV derivatives are not counted.",
+      "tree_complete": true,
+      "tree_entries": 41,
+      "returned_tree_reference_sha": "9df74eb38aa018dbc39c02667c9df4fecd7102aa",
+      "tree_inventory_sha256": "e5b97334b1de95f10bc38ff57ddf0d8b82f5c90825824621e2008969494a8981",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "ahmedfawaz879/ecg-apnea-repurposing",
+          "source_path": "README.md",
+          "git_blob_sha": "48302d7d2e4fc3055ce510efc8665fca5f78bdb5",
+          "actual_git_blob_sha": "48302d7d2e4fc3055ce510efc8665fca5f78bdb5",
+          "expected_bytes": 7755,
+          "actual_sha256": "2f029d2311cc2c6a17996789d975a06805f1115ab5fbfd35c176e0b902584637"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH147-SE_MSCNN",
+      "repo": "AviatorYan/SE-MSCNN-A-Lightweight-Multi-scaled-Fusion-Network-for-Sleep-Apnea-Detection-Using-ECG-Signals",
+      "source_url": "https://github.com/AviatorYan/SE-MSCNN-A-Lightweight-Multi-scaled-Fusion-Network-for-Sleep-Apnea-Detection-Using-ECG-Signals",
+      "status": "ALIAS_APNEAECG_PAPER_CODE",
+      "finding": "Paper-associated model repository explicitly downloads existing Apnea-ECG and converts it to a pickle representation. Complete 24-entry tree contains code/results/support figures, not a new original respiratory quartet cohort. No code or pickle was executed.",
+      "tree_complete": true,
+      "tree_entries": 24,
+      "returned_tree_reference_sha": "a4177a2230e99d8fc4e372867670991fba5bf6ea",
+      "tree_inventory_sha256": "2acc8723430e81d3a9f077063890a850eef098e11296e14940b2aff85af6a6f3",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "AviatorYan/SE-MSCNN-A-Lightweight-Multi-scaled-Fusion-Network-for-Sleep-Apnea-Detection-Using-ECG-Signals",
+          "source_path": "README.md",
+          "git_blob_sha": "3f4ee3fe852875e5dc581c774ae3c8aa099a1d3f",
+          "actual_git_blob_sha": "3f4ee3fe852875e5dc581c774ae3c8aa099a1d3f",
+          "expected_bytes": 3212,
+          "actual_sha256": "19abe082f659f548df747f762fc395e243673228fb9cfc987fde959009527a68"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH147-TSH_GEREMIA",
+      "repo": "GeremiaPompei/TS-Haystack",
+      "source_url": "https://github.com/GeremiaPompei/TS-Haystack",
+      "status": "ALIAS_PHYSIONET2018_QA_BENCHMARK_SECOND_REPOSITORY",
+      "finding": "Sleep-specific README has exactly the same Git blob as the anonymous TS-Haystack repository. It identifies the known PhysioNet2018 cohort and window-relative QA generation. This fork/representation does not establish any new original recording or rescue previously excluded source quality.",
+      "tree_complete": true,
+      "tree_entries": 416,
+      "returned_tree_reference_sha": "5e8d3162d47176e19fbd9c5f3d3cf9c6e0e9a7d4",
+      "tree_inventory_sha256": "5ec711f34adba85a778fb786b1c65e19d233d90e30c68f5dfb030fe8923013b0",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "GeremiaPompei/TS-Haystack",
+          "source_path": "README.md",
+          "git_blob_sha": "6d8b92c7f8513909b6b7b9a9e740326a0345a49c",
+          "actual_git_blob_sha": "6d8b92c7f8513909b6b7b9a9e740326a0345a49c",
+          "expected_bytes": 8189,
+          "actual_sha256": "abba208791460f40677647a5ba405bc37ed166750e48b95a144f8d08e685a54c"
+        },
+        {
+          "repo": "GeremiaPompei/TS-Haystack",
+          "source_path": "src/datasets/sleep_psg_haystack/README.md",
+          "git_blob_sha": "c11cbb67c589ffb13adfebf87c4d569c416a1d66",
+          "actual_git_blob_sha": "c11cbb67c589ffb13adfebf87c4d569c416a1d66",
+          "expected_bytes": 18239,
+          "actual_sha256": "aa7cf3794a5e07e44c1b6be37be8ae51f72c1564ce12ca6863cec6d35b26a3e8"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH147-SLEEPVLM_FORK",
+      "repo": "Scorpionkid/SleepVLM",
+      "source_url": "https://github.com/Scorpionkid/SleepVLM",
+      "status": "CONTROLLED_MASS_IMAGES_AND_STAGE_MODEL_SOFTWARE",
+      "finding": "Full README explicitly requires applying for MASS EDF access, then renders six-channel waveform images and trains sleep staging on MASS-EX annotations. Complete 52-entry tree and submodule reference do not supply an application-free new native quartet/manual respiratory-event release. Images/model weights are not original recordings.",
+      "tree_complete": true,
+      "tree_entries": 52,
+      "returned_tree_reference_sha": "258470191e6062115492b2f175d9efbdfee11256",
+      "tree_inventory_sha256": "4a621fb40ab869fabb9efee260345a522506115d6cd9fe1938d9203ff247e609",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "Scorpionkid/SleepVLM",
+          "source_path": "README.md",
+          "git_blob_sha": "f3daa4247e62ca5b628ca063964cd7033fd8947d",
+          "actual_git_blob_sha": "f3daa4247e62ca5b628ca063964cd7033fd8947d",
+          "expected_bytes": 16924,
+          "actual_sha256": "25dc46c83a9969daf80b31476ee2b1a7eb9ad6dafc69fa9499ca89574b890d71"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH147-SUPERLET_MAE",
+      "repo": "KU-BrainLab/Superlet-MAE",
+      "source_url": "https://github.com/KU-BrainLab/Superlet-MAE",
+      "status": "ALIAS_SLEEPEDF_SINGLE_EEG_SCALOGRAM_SOFTWARE",
+      "finding": "Complete 20-entry tree and author README identify Sleep-EDF Fpz-Cz EEG converted to scalograms for sleep staging. No new original respiratory quartet or respiratory truth is released.",
+      "tree_complete": true,
+      "tree_entries": 20,
+      "returned_tree_reference_sha": "f2fc59a23326924121661b17d9ebf708af6bb68a",
+      "tree_inventory_sha256": "b95a0a7fa58a23bd46b30364e89672550878f87c5625ff4a5916bc7105861465",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "KU-BrainLab/Superlet-MAE",
+          "source_path": "README.md",
+          "git_blob_sha": "abe1fe5e7c38ce4890d7536fc9c27f24230b2e96",
+          "actual_git_blob_sha": "abe1fe5e7c38ce4890d7536fc9c27f24230b2e96",
+          "expected_bytes": 5715,
+          "actual_sha256": "cf6b06d588ef0f91f62ecbe2d340230dc0e2b6697e7168051502ac65d79e5042"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH147-POSA",
+      "repo": "wincpv2/POSA",
+      "source_url": "https://github.com/wincpv2/POSA",
+      "status": "ECG_INFERENCE_APPLICATION_NO_NEW_RAW_COHORT",
+      "finding": "Complete 147-entry tree and README describe an ECG inference/report application trained on existing Apnea-ECG minute labels. Source explicitly says model-derived AHI is a proxy and private patient storage is access controlled. No patient links or private service were accessed; no independent original quartet is supplied.",
+      "tree_complete": true,
+      "tree_entries": 147,
+      "returned_tree_reference_sha": "4e20a67dd3b0d23dd35641340e64c10d835c8fc6",
+      "tree_inventory_sha256": "dbfa2d6bbe5fc79b292261629b6199a926112ea2354d2079d1eca5ca467fe44a",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "wincpv2/POSA",
+          "source_path": "README.md",
+          "git_blob_sha": "6ddd86357306212962dd4738936dbc153715d109",
+          "actual_git_blob_sha": "6ddd86357306212962dd4738936dbc153715d109",
+          "expected_bytes": 20153,
+          "actual_sha256": "b7282949bcde0b2ff17b3dc319f2675c2902585f05e118f7b2fe5674acc104bc"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH147-ACM_HEALTH",
+      "repo": "sustainability-lab/acm-health-notebooks",
+      "source_url": "https://github.com/sustainability-lab/acm-health-notebooks",
+      "status": "EDUCATIONAL_DEMOS_SYNTHETIC_EVENTS_AND_THERMAL_CLIP",
+      "finding": "Author source table distinguishes a real 72-second thermal front-end clip from synthetic event/AHI signals. Real overnight ApneaEye clinical recordings are explicitly access restricted. Seven-entry repository contains teaching notebooks, not a new original native four-channel/event release. No notebook was executed.",
+      "tree_complete": true,
+      "tree_entries": 7,
+      "returned_tree_reference_sha": "8254600d36093f9ee48a00f810a0d951ae719375",
+      "tree_inventory_sha256": "c094b267495c3ad69659a6358ce33a73c629094e068f26a54bec35b578699a30",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "sustainability-lab/acm-health-notebooks",
+          "source_path": "README.md",
+          "git_blob_sha": "9203ca9798ccf224ad034b7525bd978f6ddd6826",
+          "actual_git_blob_sha": "9203ca9798ccf224ad034b7525bd978f6ddd6826",
+          "expected_bytes": 4437,
+          "actual_sha256": "e136e52194fcd59238793b64950d773b07f0df920f5405d545cf27db0852a01d"
+        }
+      ],
+      "admitted_original_records": 0
+    }
+  ],
+  "new_event_admissions_from_repository_search": 0,
+  "untrusted_repository_code_executed": false
+}

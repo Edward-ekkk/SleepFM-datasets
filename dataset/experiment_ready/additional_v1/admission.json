@@ -1,0 +1,62 @@
+{
+  "status": "FINAL",
+  "protocol": "additional_native_window_v1",
+  "counts": {
+    "registry.jsonl": 10,
+    "inference_registry.jsonl": 102,
+    "all_records.jsonl": 102,
+    "held_from_supervision.jsonl": 92,
+    "signal_only_windows": 161215,
+    "event_records_by_dataset": {
+      "PSG_IPA": 10
+    },
+    "inference_records_by_dataset": {
+      "respiration_insomnia": 82,
+      "PSG_IPA": 20
+    },
+    "independent_scoring_views_are_not_extra_people": true,
+    "eligible_reference_views_not_people": 125,
+    "one_reference_per_record_supervised_windows_min": 9362,
+    "one_reference_per_record_supervised_windows_max": 9362,
+    "reference_view_window_sum_not_independent_windows": 97590
+  },
+  "registry_hashes": {
+    "experiment_ready/additional_v1/registry.jsonl": "1de76a5d2159a8a0b720eab5124395183d059087c36fb275d3d238975f02036b",
+    "experiment_ready/additional_v1/inference_registry.jsonl": "3bbbce73ed202f5edf7ee44f3e7951027e7345679c18251b529a2aec75e8a7ea",
+    "experiment_ready/additional_v1/all_records.jsonl": "3bbbce73ed202f5edf7ee44f3e7951027e7345679c18251b529a2aec75e8a7ea",
+    "experiment_ready/additional_v1/held_from_supervision.jsonl": "6be94b966147daab5af9fa41d5c9a9d90264cc2a7e734c162aabbf77f23e5a28"
+  },
+  "payload_manifest_path": "experiment_ready/additional_v1/payloads.jsonl",
+  "payload_manifest_sha256": "7817e613c5db0b4b95bfd144613db41e957d7f9912b8f30bd3cb8d819eecff16",
+  "admission_evidence": [
+    {
+      "path": "experiment_ready/additional_v1/source_records.jsonl",
+      "sha256": "bfede1ba8d857a2d26fe282cb3b6ed80652eaea23da5c4ed85e1149388fa0d06"
+    },
+    {
+      "path": "experiment_ready/additional_v1/evidence/source_summary.json",
+      "sha256": "ce916fc50753d7f52d82d450ce234d3389cb38abc0ca8ec55fd6ba79c3dce2ab"
+    },
+    {
+      "path": "experiment_ready/additional_v1/evidence/psg_scoring_audit.jsonl",
+      "sha256": "56f413fef14ab6e83f702c98c9787ae3b14436e5e074b1796fe8c3b9a80e9751"
+    },
+    {
+      "path": "experiment_ready/additional_v1/evidence/psg_exact_intervals.jsonl",
+      "sha256": "0c7e50c21718bb94a5c1a1ff4d26a9e43cbfcbbfb0b7ba1a751f386ff77e0eb1"
+    },
+    {
+      "path": "experiment_ready/additional_v1/evidence/duplicate_report.json",
+      "sha256": "272d60e7e4b0de6cda2da19de4c604300bd534adf8a7c342c25529ac30aabaa2"
+    },
+    {
+      "path": "experiment_ready/additional_v1/evidence/actual_current_math_validation.json",
+      "sha256": "84a650c6a34c03f966af64cd8789c028316d36be157bb0cf41a4e810f378ef34"
+    }
+  ],
+  "old_release_or_training_splits_modified": false,
+  "training_started": false,
+  "pressure_flow_requires_explicit_reader_opt_in": true,
+  "insomnia_precise_event_and_sleep_supervision": "HOLD_unanchored_MAT_clock",
+  "PSG_IPA_scoring": "explicit expert reference or fixed clinical context; automatic prefill not gold; no consensus chosen"
+}

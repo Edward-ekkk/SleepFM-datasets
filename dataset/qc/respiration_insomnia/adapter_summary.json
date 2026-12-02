@@ -1,0 +1,58 @@
+{
+  "source_records": 82,
+  "prepared_hdf5": 70,
+  "accepted_records": 70,
+  "held_records": 12,
+  "bytes": 630012303,
+  "eligible_30s_windows": 64440,
+  "acceptance_gates": {
+    "full_night_exact_value_fraction_min": 0.98,
+    "each_quarter_exact_value_fraction_min": 0.95,
+    "quarter_best_offset_range_max_s": 1.0,
+    "near_best_offset_range_max_s": 1.5,
+    "minimum_eligible_30s_epochs": 20,
+    "epoch_joint_valid_fraction_min": 0.8
+  },
+  "channels": [
+    "PressureFlow",
+    "Thorax",
+    "Abdom",
+    "SpO2"
+  ],
+  "sampling_hz": 32,
+  "clinical_ahi_validated": false,
+  "training_performed": false,
+  "important_note": "Same-signal offset estimates have explicit<=1s quarter consistency. Epoch means use source30s window semantics, while native SpO2 directly matches irregularTXT. Source event definitions retained; not asserted identical to currentAASM. All original archives retained.",
+  "context80s_windows": 187825,
+  "project_protocol": {
+    "context_seconds": 80,
+    "target_offset_seconds": [
+      40,
+      50
+    ],
+    "target_seconds": 10,
+    "stride_seconds": 10,
+    "sampling_hz": 32,
+    "context_joint_signal_valid_fraction_min": 0.8,
+    "target_usable_seconds_min": 8,
+    "sleepwake_second_label": "known only if all32 samples share the same mapped sleep/wake label; unknown/mixed transitions masked",
+    "event_second_label": "binary known only if all32samples agree event/noevent; subtype known only if all32samples have same source subtype; mixed boundaries masked",
+    "signal_second_valid": "at least80% of samples jointly valid across fourchannels",
+    "event_definition": "Original source labels; no claim of currentAASM equivalence or clinicalAHI validity"
+  },
+  "project_channel_order": [
+    "Flow",
+    "SpO2",
+    "Thor",
+    "Abdo"
+  ],
+  "project_supervised_context80s_windows": 176097,
+  "project_strict_inference_context80s_windows": 117792,
+  "normalization": "retained record[900,duration-900) signal-QC-only robust95; SpO2/100 clipped0..1",
+  "inference_coverage_warning": "Supervised window list uses source labels and must not be used to estimate inference coverage or TST. Strict inference list uses only signal QC.",
+  "strict_inference_usable_records": 69,
+  "masked_only_record_ids": [
+    "sleep_state_misperception_05"
+  ],
+  "frozen_hdf5_bytes": 630012303
+}

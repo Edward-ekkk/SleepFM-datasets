@@ -1,0 +1,47 @@
+{
+  "patients_decoded": 30,
+  "rows_decoded": 961357,
+  "array_columns": 9,
+  "source_numeric_values_checked": 365315660,
+  "source_nonfinite_samples": 13692800,
+  "nonmodal_finite_rows": 0,
+  "output_hdf5_files": 30,
+  "output_hdf5_bytes": 588218074,
+  "timestamp_non_1s_steps": 0,
+  "full_payload_decoded": true,
+  "raw_source_preserved": true,
+  "output_is_numeric_hdf5_not_pickle": true,
+  "source_code_executed": false,
+  "plain_pickle_load_used": false,
+  "sleep_stage_or_TST_available": false,
+  "clinical_ahi_validated": false,
+  "training_performed": false,
+  "elapsed_s": 126.32,
+  "limitations": [
+    "Source mixed integer/float cells are promoted to float64, preserving NaNs and validity masks. Fixed native lengths; no padding added.",
+    "Source respiratory and oximetry channels are directly present, but no sleep-stage/TST labels; event-only auxiliary use, not joint sleep training or clinical AHI.",
+    "SpO2 is native1Hz, Flow20Hz and belts10Hz; 32Hz output is resampling, not new temporal resolution.",
+    "Only nonfinite waveform values and invalid SpO2 percentage ranges are masked. Device-specific clipping/artifact rules are not independently established.",
+    "Retain original source event definitions; do not assume current AASM equivalence."
+  ],
+  "strict_inference_usable_records": 30,
+  "strict_inference_context80s_windows": 76685,
+  "masked_event_auxiliary_context80s_windows": 78213,
+  "source_event_counts": {
+    "NONE": 815917,
+    "HYPOPNEA": 78035,
+    "APNEA-CENTRAL": 10828,
+    "APNEA-OBSTRUCTIVE": 44217,
+    "APNEA-MIXED": 12360
+  },
+  "anomaly_event_label_disagreement_rows": 0,
+  "source_SpO2_nonfinite_or_outside_0_100_count": 132580,
+  "added_padding_samples": 0,
+  "native_rates_hz": {
+    "PSG_Flow": 20,
+    "PSG_Thorax": 10,
+    "PSG_Abdomen": 10,
+    "SpO2(%)": 1,
+    "ECG_PPG": 80
+  }
+}

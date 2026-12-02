@@ -1,0 +1,179 @@
+{
+  "checked_date": "2026-11-30",
+  "review_scope": "Author README and explicitly stated recursive trees; no third-party code or serialized model executed. No downloaded payload or record count assumed from repository names.",
+  "admitted_event_records": 0,
+  "records": [
+    {
+      "repository": "preraulab/Apnea_dynamics_toolbox",
+      "source_url": "https://github.com/preraulab/Apnea_dynamics_toolbox/blob/master/README.md",
+      "readme_git_blob_sha": "722f7d4dd69d7d84d4645caa82f332d5a4d007ed",
+      "status": "EXCLUDED_MESA_EVENT_POSITION_TABLES_NO_RAW_QUARTET",
+      "finding": "Both complete public MAT files were downloaded and Git-blob verified. All five structs contain only AHI, N, TST, event_info, hypnogram and rawposition. No Flow/SpO2/Thor/Abdo waveforms. README identifies the examples as MESA-related; no new cohort contribution."
+    },
+    {
+      "repository": "robvoe/apnea-detection",
+      "source_url": "https://github.com/robvoe/apnea-detection/blob/main/README.md",
+      "readme_git_blob_sha": "e081ed2939e147887f61db4d1cd9747c60592af4",
+      "status": "ALIAS_PHYSIONET_2018_NOT_ADDITIONAL_RECORDS",
+      "finding": "Author explicitly uses PhysioNet 2018. Recursive tree contains code and train/test IDs; no new original waveform export established."
+    },
+    {
+      "repository": "dslab-uniud/OSAS",
+      "source_url": "https://github.com/dslab-uniud/OSAS/blob/main/README.md",
+      "readme_git_blob_sha": "8dfdabb77464f03f733f499e0ce5af61334c0a1e",
+      "status": "ALIAS_PREVIOUSLY_ADMITTED_OSASUD",
+      "finding": "Author links the original OSASUD figshare collection already reviewed; repository is model code, not a new cohort."
+    },
+    {
+      "repository": "vinuni-vishc/MPCNN-Sleep-Apnea",
+      "source_url": "https://github.com/vinuni-vishc/MPCNN-Sleep-Apnea/blob/main/README.md",
+      "readme_git_blob_sha": "95cf4d0edc357f95de582ec74b96d137c6cffe65",
+      "status": "ALIAS_APNEA_ECG_NO_CURRENT_QUARTET",
+      "finding": "Single-lead ECG model; directs users to PhysioNet Apnea-ECG. Feature segments and model comparisons are not additional nights."
+    },
+    {
+      "repository": "seanf-abd/STAGES_sleeptiming",
+      "source_url": "https://github.com/seanf-abd/STAGES_sleeptiming/blob/main/README.md",
+      "readme_git_blob_sha": "9be080f30a2630e9e88d52198cddf3be499c6d4d",
+      "status": "EXCLUDED_APPLICATION_REQUIRED_STAGES_ANALYSIS",
+      "finding": "README explicitly requires an NSRR account and data request for STAGES. Analysis scripts do not establish an application-free waveform export."
+    },
+    {
+      "repository": "aurelia0029/sleep_apnea_shhs",
+      "source_url": "https://github.com/aurelia0029/sleep_apnea_shhs/blob/master/README.md",
+      "readme_git_blob_sha": "d448d0d4eed609fb991d1e09ca454b50d648aa32",
+      "status": "EXCLUDED_EXISTING_SHHS_BASELINE_CODE_ONLY",
+      "finding": "Author explicitly excludes raw data; SHHS requires a signed data-use agreement. Existing baseline cohort, no new source."
+    },
+    {
+      "repository": "EshanJayasundara/Sleep-Apnea-and-Pulse-Oximetry",
+      "source_url": "https://github.com/EshanJayasundara/Sleep-Apnea-and-Pulse-Oximetry/blob/main/README.md",
+      "readme_git_blob_sha": "8f159fb4d9946c589e3fdfb3af9febacd4d91307",
+      "status": "EXCLUDED_APPLICATION_REQUIRED_NSRR_DOWNLOADER",
+      "finding": "SpO2 feature pipeline requires a requested NSRR token. Public downloader code is not an application-free clinical dataset."
+    },
+    {
+      "repository": "TrondVQ/UncertaintyQuantification-SleepApnea-1DCNN",
+      "source_url": "https://github.com/TrondVQ/UncertaintyQuantification-SleepApnea-1DCNN/blob/main/README.md",
+      "readme_git_blob_sha": "e186fd5fd4384cc7ab3eef5b673c49eb38af66bd",
+      "status": "EXCLUDED_EXISTING_SHHS2_BASELINE_CODE_ONLY",
+      "finding": "README states no raw or processed patient data included; SHHS2 must be requested from NSRR."
+    },
+    {
+      "repository": "UmmayMaimonaChaman/ApneaSense-EnsembleXAI-for-Explainable-Sleep-Apnea-Risk-Detection",
+      "source_url": "https://github.com/UmmayMaimonaChaman/ApneaSense-EnsembleXAI-for-Explainable-Sleep-Apnea-Risk-Detection/blob/main/README.md",
+      "readme_git_blob_sha": "e1fb0a51e2508692a91ed0f1abe311461f139a78",
+      "status": "EXCLUDED_PATIENT_FEATURE_TABLES_NO_NATIVE_QUARTET",
+      "finding": "README describes 1374 rows with 21 health/lifestyle features and Kaggle table sources. Row counts are not original respiratory-event PSG recordings."
+    },
+    {
+      "repository": "chihab-gheraibia/sleep-stage-apnea-ml",
+      "source_url": "https://github.com/chihab-gheraibia/sleep-stage-apnea-ml/blob/main/README.md",
+      "readme_git_blob_sha": "093f9a0a5c0a865bd47051366bc7c3a278d2e069",
+      "status": "ALIAS_APNEA_ECG_AND_SLEEP_EDF_CODE_ONLY",
+      "finding": "Author declares no datasets or models committed; pipelines use Apnea-ECG minute segments and Sleep-EDF sleep-stage recordings."
+    },
+    {
+      "repository": "arlenejohn/multi-resolution_fusion_sleep-apnea",
+      "source_url": "https://github.com/arlenejohn/multi-resolution_fusion_sleep-apnea/blob/main/README.md",
+      "readme_git_blob_sha": "55d7e532161af0e9fc773c13f51126607254af18",
+      "status": "HOLD_AUTHOR_PRIVATE_RAW_DATA_EXPORT",
+      "finding": "Author states raw MAT and processed data are on private OneDrive requiring contact. No application-free raw export established."
+    }
+  ],
+  "complete_MAT_example_inspection": {
+    "status": "COMPLETE_PUBLIC_MAT_FIELD_INSPECTION",
+    "files": [
+      {
+        "name": "example1sub.mat",
+        "source_url": "https://raw.githubusercontent.com/preraulab/Apnea_dynamics_toolbox/1b785441506b45f40861b4754b3342bd2dcc6e96/Example_data/example1sub.mat",
+        "bytes": 7577,
+        "git_blob_sha_verified": "5d6c3e9e64969ac76fae49ad9dcd5076e2ac112f",
+        "sha256": "475aeed90e6f67cc99696071529071371ff3cca3a1c6a274363d137f624a99e1",
+        "MAT_variables": [
+          {
+            "shape": [
+              1,
+              1
+            ],
+            "struct_fields": [
+              "AHI",
+              "N",
+              "TST",
+              "event_info",
+              "hypnogram",
+              "rawposition"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "example4sub.mat",
+        "source_url": "https://raw.githubusercontent.com/preraulab/Apnea_dynamics_toolbox/1b785441506b45f40861b4754b3342bd2dcc6e96/Example_data/example4sub.mat",
+        "bytes": 32996,
+        "git_blob_sha_verified": "02d5f0757b6add2fb8ddd86a792d383bb4692250",
+        "sha256": "2355e1bbb69e51f636ddb22a36521b20cd8e4db7f2f470f55635a90da30643b3",
+        "MAT_variables": [
+          {
+            "shape": [
+              1,
+              1
+            ],
+            "struct_fields": [
+              "AHI",
+              "N",
+              "TST",
+              "event_info",
+              "hypnogram",
+              "rawposition"
+            ]
+          },
+          {
+            "shape": [
+              1,
+              1
+            ],
+            "struct_fields": [
+              "AHI",
+              "N",
+              "TST",
+              "event_info",
+              "hypnogram",
+              "rawposition"
+            ]
+          },
+          {
+            "shape": [
+              1,
+              1
+            ],
+            "struct_fields": [
+              "AHI",
+              "N",
+              "TST",
+              "event_info",
+              "hypnogram",
+              "rawposition"
+            ]
+          },
+          {
+            "shape": [
+              1,
+              1
+            ],
+            "struct_fields": [
+              "AHI",
+              "N",
+              "TST",
+              "event_info",
+              "hypnogram",
+              "rawposition"
+            ]
+          }
+        ]
+      }
+    ],
+    "admitted_event_records": 0,
+    "downloaded_code_or_pickle_executed": false
+  }
+}

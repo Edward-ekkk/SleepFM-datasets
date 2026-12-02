@@ -1,0 +1,173 @@
+{
+  "shape": [
+    961357,
+    18
+  ],
+  "schema": [
+    {
+      "column": "patient",
+      "kind": "text"
+    },
+    {
+      "column": "timestamp_datetime",
+      "kind": "datetime"
+    },
+    {
+      "column": "HR(bpm)",
+      "kind": "scalar",
+      "source_dtype": "float64"
+    },
+    {
+      "column": "SpO2(%)",
+      "kind": "scalar",
+      "source_dtype": "float64"
+    },
+    {
+      "column": "PI(%)",
+      "kind": "scalar",
+      "source_dtype": "float64"
+    },
+    {
+      "column": "RR(rpm)",
+      "kind": "scalar",
+      "source_dtype": "float64"
+    },
+    {
+      "column": "PVCs(/min)",
+      "kind": "scalar",
+      "source_dtype": "float64"
+    },
+    {
+      "column": "event",
+      "kind": "text"
+    },
+    {
+      "column": "anomaly",
+      "kind": "scalar",
+      "source_dtype": "boolean"
+    },
+    {
+      "column": "signal_pleth",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "80": 961357
+      },
+      "dtype_distribution": {
+        "<f8": 130309,
+        "<i8": 831048
+      },
+      "shape_distribution": {
+        "(80,)": 961357
+      }
+    },
+    {
+      "column": "signal_ecg_i",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "80": 961357
+      },
+      "dtype_distribution": {
+        "<i8": 957745,
+        "<f8": 3612
+      },
+      "shape_distribution": {
+        "(80,)": 961357
+      }
+    },
+    {
+      "column": "signal_ecg_ii",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "80": 961357
+      },
+      "dtype_distribution": {
+        "<i8": 954481,
+        "<f8": 6876
+      },
+      "shape_distribution": {
+        "(80,)": 961357
+      }
+    },
+    {
+      "column": "signal_ecg_iii",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "80": 961357
+      },
+      "dtype_distribution": {
+        "<i8": 930994,
+        "<f8": 30363
+      },
+      "shape_distribution": {
+        "(80,)": 961357
+      }
+    },
+    {
+      "column": "PSG_Abdomen",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "10": 961357
+      },
+      "dtype_distribution": {
+        "<f8": 961357
+      },
+      "shape_distribution": {
+        "(10,)": 961357
+      }
+    },
+    {
+      "column": "PSG_Flow",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "20": 961357
+      },
+      "dtype_distribution": {
+        "<f8": 961357
+      },
+      "shape_distribution": {
+        "(20,)": 961357
+      }
+    },
+    {
+      "column": "PSG_Position",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "10": 961357
+      },
+      "dtype_distribution": {
+        "<f8": 961357
+      },
+      "shape_distribution": {
+        "(10,)": 961357
+      }
+    },
+    {
+      "column": "PSG_Snore",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "10": 961357
+      },
+      "dtype_distribution": {
+        "<f8": 961357
+      },
+      "shape_distribution": {
+        "(10,)": 961357
+      }
+    },
+    {
+      "column": "PSG_Thorax",
+      "kind": "array",
+      "row_sample_count_distribution": {
+        "10": 961357
+      },
+      "dtype_distribution": {
+        "<f8": 961357
+      },
+      "shape_distribution": {
+        "(10,)": 961357
+      }
+    }
+  ],
+  "numeric_payload_bytes": 2978284074,
+  "checkpoint": "scratch/OSASUD/compact_index.h5"
+}

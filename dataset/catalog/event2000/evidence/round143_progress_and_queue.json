@@ -1,0 +1,135 @@
+{
+  "checked_UTC": "2026-12-01T06:00:51.328662+00:00",
+  "live_snapshot_checked_epoch": 1796104763.3058503,
+  "status": "ACTIVE_SOURCE_REVIEW_AND_NATIVE_ACQUISITION",
+  "event_records": 1471,
+  "remaining_to_2000": 529,
+  "inference_records_not_target": 1609,
+  "new_admitted_originals_this_round": 0,
+  "published_legacy_originals": 4,
+  "unadmitted_legacy_originals": 14,
+  "legacy_provenance_holds": [
+    "00001030-100507",
+    "00001032-100507",
+    "00001051-100507",
+    "00001184-100507"
+  ],
+  "legacy_manual_provenance_preflight_pass_not_final": 14,
+  "eligible_unadmitted_legacy_candidates": 10,
+  "provenance_evidence": "round143_legacy18_respiratory_provenance.json",
+  "vocabulary_clarification": "round143_full_CURRENT_event_vocabulary_reaudit.json",
+  "pending_GitHub_repositories": 286,
+  "github_next_queue": "github_round143_pending_candidates.json",
+  "native_download": {
+    "status": "RUNNING",
+    "selected_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507",
+      "00001012-100507",
+      "00001049-100507",
+      "00001496-100507"
+    ],
+    "planned_objects": 48,
+    "planned_bytes": 24869666909,
+    "verified_objects": 36,
+    "verified_bytes": 17775398136,
+    "complete_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507"
+    ],
+    "failures": [
+      {
+        "path": "/V1/APNEA_EDF/00001012-100507/00001012-100507[004].edf",
+        "error": "RuntimeError: PUBLIC_OBJECT_NOT_VERIFIED_AFTER_BOUNDED_RETRIES: HTTP Error 504: Gateway Time-out"
+      }
+    ]
+  },
+  "native_CURRENT_build": {
+    "status": "RUNNING",
+    "selected": 8,
+    "processed": 5,
+    "candidate_math_CPU_pass": 5,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "next7": {
+    "selected_records": [
+      "00000993-100507",
+      "00001002-100507",
+      "00001055-100507",
+      "00001075-100507",
+      "00001077-100507",
+      "00001165-100507",
+      "00001167-100507"
+    ],
+    "planned_objects": 45,
+    "planned_bytes": 24345826849,
+    "excluded_objects": 5,
+    "avoided_download_bytes": 2611317539,
+    "manifest_sha256": "38cb2681dc8eb88bb218f94c3b8e811f90652f600c23403a92265bab3e7d38e9",
+    "executed_scripts_sha256": {
+      "download_psgaudio_legacy.py": "d6a4296be919fd4393b0f9570543be5dc0e0724725a788e7d26849f7924e3f61",
+      "queue_psgaudio_legacy_after_download.py": "350a9954534dbe070c8ed17e17336ffc3c790e82b027d71bda1d8ab628538490",
+      "watch_psgaudio_legacy_candidates.py": "60ec58fa01f9e55573ee76bd38f73e28cd9d6fb19a7119ec6f1475e4b394e618",
+      "check_event2000_current_candidate.py": "7941a88e88455cec69cb52f5dc1b959aea5915b5bf5c5fbb3cff4bd2c746534f",
+      "build_psgaudio_legacy_candidate.py": "1c01c49f26f729713e04f1e5c5817d921b0f179d5b98fb77c3d113d888b06559",
+      "download_psgaudio_legacy_objects.py": "5d0824f5c1a7e669ef679b8bb2dc007a29ab5de311704528e2266bd1fd272038",
+      "audit_psgaudio_legacy_native.py": "00925c0f23efb3131ca9f6d21c50289d1417697f04901c2885f945f813a4491e"
+    },
+    "status": "WAITING_FOR_EXISTING_DOWNLOAD",
+    "reason_for_replacement": "Original1030haszero manually flagged respiratoryevents; UserStaging alone doesnot establishnegative respiratorytruth.",
+    "old_waiting_coordinator_verified_terminal": true,
+    "existing_first8_writers_unchanged": true
+  },
+  "failed_object_repair": {
+    "status": "RUNNING_SINGLE_CONFIRMED_FAILED_OBJECT_REPAIR",
+    "started_epoch": 1796104281.5311935,
+    "record_id": "00001012-100507",
+    "source_path": "/V1/APNEA_EDF/00001012-100507/00001012-100507[004].edf",
+    "source_md5": "74a23d5a985e58a3107c76e51bf4423e",
+    "bytes": 710738976,
+    "download_function_sha256": "5d0824f5c1a7e669ef679b8bb2dc007a29ab5de311704528e2266bd1fd272038",
+    "isolated_temporary_root": true,
+    "active_primary_progress_file_not_modified": true,
+    "experiment_ready": false
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": true
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "failed_object_repair",
+      "confirmed_live": true
+    }
+  ],
+  "candidate_math_PASS_does_not_establish_manual_truth": true,
+  "next_steps": [
+    "Retain first8live download/native/dedup writers and isolated failed-object retry. Repair success is a hash-verified object, not record admission.",
+    "Next7coordinator starts after actual primary downloader termination; do not restart running jobs on stale progress alone.",
+    "Use current1609published inference records in final dedup and revised manual-provenance stager.",
+    "Review286unverified repositories and primary paper supplements."
+  ],
+  "dedup_limits": "Published releases retain bounded MESA/MrOS and public comparisons.5542registered MESA/MrOS reference records; SHHS8020original-container hashes only, fullSHHS waveform comparison not done.",
+  "no_windows_versions_or_mirrors_counted": true,
+  "no_training_or_split_changes": true
+}

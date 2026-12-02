@@ -1,0 +1,53 @@
+{
+  "dataset_id": "pediatric_psg9",
+  "records": 9,
+  "people_reported": 9,
+  "edf_files_full_payload_decoded": 9,
+  "xdf_files_full_xml_parsed": 9,
+  "hours": 64.09916666666666,
+  "unique_canonical_signal_count": 9,
+  "label_counts": {
+    "Apnea": 1220,
+    "Hypopnea": 1019,
+    "Desaturation": 5210,
+    "Microarousal": 980,
+    "Snore": 12,
+    "LegMovement": 562
+  },
+  "standard_stage_counts": {
+    "EMPTY_STANDARD_FIELD": 4628,
+    "2": 1191,
+    "W": 1215,
+    "1": 240,
+    "R": 392,
+    "3": 254
+  },
+  "infant_stage_counts": {
+    "EMPTY_INFANT_FIELD": 3103,
+    "Q": 1756,
+    "IW": 1712,
+    "T": 133,
+    "A": 1213,
+    "M": 3
+  },
+  "records_with_standard_stage_labels": 4,
+  "records_with_infant_stage_labels": 6,
+  "out_of_signal_event_count": 174,
+  "partial_or_out_of_signal_stage_count": 233,
+  "joint_adult_ready": 0,
+  "pediatric_joint_ready": 0,
+  "status": "frozen native auxiliary packages; all9 exact joint HOLD due source clock correction uncertainty; four standard-stage and five infant-stage primary protocols",
+  "privacy_policy": "Raw EDF/XDF stay local. Only field names/nonempty/hash audit and relative labels exported; source staff/patient fields omitted.",
+  "native_protocol": "Polysmith default-scorer standard and infant stages retained separately; an empty standard field can coexist with a valid infant stage; never converted into adult AHI classes",
+  "source_url": "https://zenodo.org/records/23222498",
+  "format_evidence_url": "https://www.openxdf.org/specs/OpenXDF_Specification_1.5.pdf",
+  "native_numeric_packages": 9,
+  "native_numeric_package_bytes": 1384991051,
+  "native_package_directory": "derived/pediatric_psg9_native",
+  "mutually_exclusive_primary_stage_scheme_counts": {
+    "standard_W_N_REM": 4,
+    "native_InfStage_IW_A_Q_T_M": 5
+  },
+  "respiratory_events_inside_available_signals": 2228,
+  "stage_layer_overlap_note": "pediatric001 retains both standard and infant labels; counts of available layers are not independent patients"
+}

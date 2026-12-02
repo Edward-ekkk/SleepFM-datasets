@@ -1,0 +1,25 @@
+{
+  "schema": "PSG_IPA_project80s_validation_v1",
+  "records_checked": 5,
+  "scoring_views_checked": 125,
+  "distinct_signal_windows": 4026,
+  "window_scoring_views_checked": 100650,
+  "all_window_outputs_decoded_and_checked": true,
+  "all_source_npz_sha256_unchanged": true,
+  "reference_input_plan_exact_match": true,
+  "reference_robust95_exact_match": true,
+  "reference_module": "baseline_reproduction/timebase_window_delivery_v1/inputs.py",
+  "explicit_scoring_rejections_passed": true,
+  "synthetic_unknown_transition_and_boundary_checks_passed": true,
+  "normalization_and_window_selection_use_labels": false,
+  "manifest": "project80s_manifest.jsonl",
+  "loader": "load_psg_ipa_windows.py",
+  "loader_sha256": "067037460957727d834b07b67e843f65825ab688710b328771acfc2a4f5bd5dd",
+  "limitations": [
+    "Native event definition is not harmonized AHI3A.",
+    "Scorings are repeated views of five signal records, not 125 patients.",
+    "Fixed context hypnogram is shared across experts.",
+    "No default consensus, voting, or automatic gold standard.",
+    "Split by participant/record before windows; retain cross-source identity review."
+  ]
+}

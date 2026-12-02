@@ -1,0 +1,46 @@
+{
+  "checked_UTC": "2026-12-01T07:11:02.931322+00:00",
+  "status": "EXISTING_EVIDENCE_REVIEW_NO_FRESH_RAW_REAUDIT",
+  "source_evidence": [
+    {
+      "path": "experiment_ready/excluded_records.jsonl",
+      "sha256": "8a9ff37828739ace0506feb6119a688c3d9d47d20da7ab793a6806938c582ece"
+    },
+    {
+      "path": "experiment_ready/evidence/mesa_mros_duplicate_screen.json",
+      "sha256": "85a3797cba840b42da953ef1f3b5fd8b0010496ffdc9c90b39c2520d5fbb6c6f"
+    },
+    {
+      "path": "experiment_ready/evidence/new_candidate_signal_review.json",
+      "sha256": "b6facf82af06a050190bef4a2962843bf8328b83cb98ee20c4f85da1ed3037f5"
+    }
+  ],
+  "iSLEEPS_exclusions": {
+    "total": 12,
+    "constant_four_channels_and_SpO2_calibration": [
+      "SN1"
+    ],
+    "unresolved_SpO2_units": [
+      "SN2"
+    ],
+    "missing_native_abdomen": [
+      "SN11",
+      "SN14",
+      "SN18",
+      "SN19",
+      "SN20",
+      "SN27",
+      "SN89"
+    ],
+    "duplicate_of_SN15": [
+      "SN28"
+    ],
+    "source_quality_hold": [
+      "SN42",
+      "SN57"
+    ]
+  },
+  "finding": "SN42/SN57 paired duplicate candidates were already resolved as nonshared transients against all registered 5542 MESA/MrOS waveforms; source-quality holds remain. Existing held-value masking does not independently establish safe handling of single-channel rails/settling artifacts. No ad hoc threshold, label rewrite or admission was made.",
+  "next_step": "Recovery requires an explicit uniform quality protocol, full original validation, actual CURRENT and latest complete dedup/final-reader/publication gates.",
+  "new_admissions": 0
+}

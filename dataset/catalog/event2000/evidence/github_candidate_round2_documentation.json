@@ -1,0 +1,62 @@
+[
+  {
+    "repository": "simula-vias/Yolo4Apnea",
+    "status": "EXCLUDED_EXACT_EXISTING_SHHS1_SOURCE_DUPLICATE",
+    "evidence": "yolo_demo_exact_shhs_duplicate_review.json",
+    "finding": "Public demo EDF is byte-identical to an existing SHHS1 original-file hash. Two paths contain the same Git blob. No extra original record.",
+    "source_blob_sha": "6bfb852c9980f39b6cf9335f53b452f32fa482ae",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Full demo EDF and NPZ hashes verified; detailed scope in linked proof."
+  },
+  {
+    "repository": "arlenejohn/CNN_sleep_apnea",
+    "status": "HOLD_AUTHOR_PRIVATE_RAW_DATA_EXPORT",
+    "evidence": "github_candidate_round2_documentation.json",
+    "finding": "Author README states raw MAT and processed data reside on a private OneDrive and require an author access request. Models/notebooks do not establish publicly downloadable original records.",
+    "source_blob_sha": "9f7ed8fed9dcfab67a95a99773e0417ce3bda256",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Author documentation and selected source/tree only. No third-party code executed, no complete native waveform validation claimed."
+  },
+  {
+    "repository": "arlenejohn/Sleep_apnea_SpO2",
+    "status": "HOLD_AUTHOR_PRIVATE_RAW_DATA_EXPORT",
+    "evidence": "github_candidate_round2_documentation.json",
+    "finding": "Author README describes SpO2 modeling and requires requesting access to private OneDrive raw/processed data. No public quartet/native-event export established.",
+    "source_blob_sha": "d136fa560a4a71633dbcb8fe5f27aa5e4ee738f9",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Author documentation and selected source/tree only. No third-party code executed, no complete native waveform validation claimed."
+  },
+  {
+    "repository": "zmuzai/ApneaDetection_by_Breath",
+    "status": "HOLD_SHORT_AUDIO_ONLY_NO_PSG_QUARTET",
+    "evidence": "github_candidate_round2_documentation.json",
+    "finding": "Author README describes a tracheal sound detector and 30-second local audio examples. No native PSG quartet/manual respiratory interval release established.",
+    "source_blob_sha": "070cfb1e5e70958a58f4da37e707c7ca8a1919b2",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Author documentation and selected source/tree only. No third-party code executed, no complete native waveform validation claimed."
+  },
+  {
+    "repository": "KUC99/Apnea_data",
+    "status": "HOLD_MODELS_AND_DERIVATIVES_NO_ORIGINAL_EXPORT",
+    "evidence": "github_candidate_round2_documentation.json",
+    "finding": "Complete repository tree contains notebooks, models, logs and prediction/test-label arrays. Inspected notebook reads mel-spectrogram arrays from a local desktop directory and oversamples classes; these sample counts are not original nights.",
+    "source_blob_sha": "b22262674af6a34fe82c91faa8503f1ae71cd1af",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Author documentation and selected source/tree only. No third-party code executed, no complete native waveform validation claimed."
+  },
+  {
+    "repository": "moazhassan751/respiratory-abnormality-detection-physiological-signals",
+    "status": "ALIAS_BIDMC_PPG_RESP_NO_CURRENT_QUARTET",
+    "evidence": "github_candidate_round2_documentation.json",
+    "finding": "Included BIDMC README identifies 53 eight-minute MIMIC-II extracts with ECG,PPG,impedance respiration and SpO2 numerics plus individual-breath annotations. No nasal airflow/two separate effort belts or native apnea intervals; not a new cohort.",
+    "source_blob_sha": "944a48e64309026be3544234b78bf0bdc2b35fd6",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Author documentation and selected source/tree only. No third-party code executed, no complete native waveform validation claimed."
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "reviewed_at_utc": "2026-11-29T09:02:15.507858+00:00",
+  "review_scope": "Read-only snapshot scripts/catalog plus generated README/ATTRIBUTION. OSASUD/neonatal/pediatric final publication remained in progress. No payload changed.",
+  "snapshot": "SleepFM/dataset",
+  "checks": {
+    "README_UCDDB_example_passed": true,
+    "README_iSLEEPS_example_passed": true,
+    "README_respiration_strict_example_passed": true,
+    "python_scripts_ast_parsed": 35,
+    "payload_manifest_paths": 861,
+    "payload_unique_paths": 861,
+    "payload_size_or_missing_errors": 0,
+    "payload_total_bytes": 6796114275,
+    "catalog_qc_processed_absolute_local_path_matches": 0,
+    "download_plan_rows": 1885,
+    "download_plan_held_github_rows": 0,
+    "adult_record_total_184_is_25_plus_90_plus_69": true,
+    "PSG_5_records_separate_from_184": true
+  },
+  "checks_do_not_claim": "This review performed payload size/existence checks; full SHA validation belongs to source QC and verify_release, not a second complete hashing pass here.",
+  "findings_at_review": [
+    {
+      "id": "checksum_provenance",
+      "file": "scripts/download_public.py",
+      "severity": "P2",
+      "finding": "publisher_checksum_verified is set true for any plan sha256/md5, including local pinned download hashes. Expected checksum match is not evidence of publisher-provided checksum.",
+      "status": "reported_to_root_for_fix",
+      "file_sha256_at_review": "1c749062038e0ab63503258b50f36fbed52d6dfe67ebfc09513029e99de2f685"
+    },
+    {
+      "id": "empty_payload_manifest",
+      "file": "scripts/verify_release.py",
+      "severity": "P2",
+      "finding": "Empty manifest currently produces all_passed=True; require nonempty unique paths. Actual release manifest is nonempty with 861 unique paths.",
+      "status": "reported_to_root_for_fix",
+      "file_sha256_at_review": "8fbbda3e6fa86c1479d68d11367f02a23a828071ca33a706dcf8f43f1804776c"
+    }
+  ],
+  "resolved_before_review": [
+    "22 absolute local schema evidence paths removed.",
+    "RAR extractor hardcoded Windows path replaced by configurable/discovered executable."
+  ],
+  "PSG_project80s": {
+    "loader": "prepared/PSG_IPA/load_psg_ipa_windows.py",
+    "manifest": "prepared/PSG_IPA/project80s_manifest.jsonl",
+    "validation": "prepared/PSG_IPA/project80s_validation.json",
+    "records": 5,
+    "scoring_views": 125,
+    "distinct_signal_windows": 4026,
+    "window_scoring_views_checked": 100650,
+    "frozen_npz_unchanged": true
+  }
+}

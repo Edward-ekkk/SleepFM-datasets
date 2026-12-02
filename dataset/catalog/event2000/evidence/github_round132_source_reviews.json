@@ -1,0 +1,125 @@
+{
+  "checked_UTC": "2026-11-30T20:51:49.230086+00:00",
+  "author_repositories": 3,
+  "reference_feeds": 2,
+  "complete_text_files_verified": 7,
+  "irrelevant_username_match_excluded": "sleepylin/TASR is image super-resolution, not sleep data.",
+  "references_followed": 10,
+  "new_event_admissions": 0,
+  "author_reviews": [
+    {
+      "repository": "tcy21414/Smart-Garment-for-Sleep-Monitoring",
+      "source_url": "https://github.com/tcy21414/Smart-Garment-for-Sleep-Monitoring",
+      "returned_tree_reference_sha": "84543dbd998335866d55a246ef4017d03dac1e27",
+      "tree_entries": 5,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "tcy21414/Smart-Garment-for-Sleep-Monitoring",
+          "path": "README.md",
+          "bytes": 688,
+          "sha256": "198633c6080f5ea7da8bc579ac23eb069b3fe2c41d2bd0ef4773d282a25a44a6",
+          "git_blob_sha1": "f7ea79f303fa6661cf7bba6a98ac43ec9b460528",
+          "verified": true
+        },
+        {
+          "repo": "tcy21414/Smart-Garment-for-Sleep-Monitoring",
+          "path": "Source code",
+          "bytes": 10662,
+          "sha256": "b80638e93a7797b866124b9c29d2278726f248b6895c302a85caef5fa821279e",
+          "git_blob_sha1": "2249dc96ebb8c5ac69d55df37efb8dd73e01a576",
+          "verified": true
+        },
+        {
+          "repo": "tcy21414/Smart-Garment-for-Sleep-Monitoring",
+          "path": "LICENSE",
+          "bytes": 1065,
+          "sha256": "2c5035682fa26986002b02790f4b2e986416b5e27ed41ab21458da05db8cd70c",
+          "git_blob_sha1": "fcd66a2cc5ccf3a0e539d56075b5ebe3cdd9532d",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_SINGLE_STRAIN_10S_SEGMENTS_AND_SPO2_SUMMARIES",
+      "finding": "All five tree entries reconciled: README, source code, software license and two XLSX attachments. All seven text snapshots in this round and both workbooks passed Git blob integrity checks. The native data contract fails before model adaptation: one strain series per 10-second segment; no continuous oximetry, separate thoracic/abdominal channels, original-night identity or event clock. No source code executed.",
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "rikuhuttunen/psg-gan",
+      "source_url": "https://github.com/rikuhuttunen/psg-gan",
+      "returned_tree_reference_sha": "5e49f38733a458f3833d96da87c714ac450b7c18",
+      "tree_entries": 53,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "rikuhuttunen/psg-gan",
+          "path": "README.md",
+          "bytes": 5735,
+          "sha256": "7edcceb82e42b4d6f62f60a1fc318178e69ebdfeecaa486df66433fa3bce4fc0",
+          "git_blob_sha1": "5cd06438fa4164a978b12da621a4784b8f4aedc0",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_GENERATOR_CODE_AND_NOT_YET_PUBLIC_STAR_ORIGINALS",
+      "finding": "Complete 53-entry tree and full README verified. Provides model/analysis/configuration code; source data must be obtained separately. MESA/STAGES access remains controlled; STAR-SA/HV release is described as in preparation. Synthetic generation and automatic scoring are not manual-event originals. No generator executed.",
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "joncarter1/wav2sleep",
+      "source_url": "https://github.com/joncarter1/wav2sleep",
+      "returned_tree_reference_sha": "278e30463c8149c4e6899b8784da492fec695bd9",
+      "tree_entries": 153,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "joncarter1/wav2sleep",
+          "path": "README.md",
+          "bytes": 7440,
+          "sha256": "88b3d70713f284633ecd25042eda31fff3ad86eb76038dbb29fc5b927f942768",
+          "git_blob_sha1": "ff66027e8ea52ea6c2be5a71e0ac103da50f5297",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_NSrr_STAGING_PIPELINES_MODELS_AND_SPLIT_LISTS",
+      "finding": "Complete 153-entry tree and full README verified. Public files include pipeline/model code and split-ID text files; README expressly requires applications for the seven original NSRR cohorts. The repository is not a new application-free PSG data release. No participant split list contents were downloaded or republished.",
+      "admitted_event_records": 0
+    }
+  ],
+  "feed_reviews": [
+    {
+      "repository": "theneao/CV-SAR-Seg-arxiv-daily",
+      "source_url": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
+      "returned_tree_reference_sha": "d9c6293a6a95b4d45ae7fed0866c1a01fb14c22d",
+      "tree_entries": 25,
+      "tree_truncated": false,
+      "full_readme_proof": {
+        "repo": "theneao/CV-SAR-Seg-arxiv-daily",
+        "path": "README.md",
+        "bytes": 2390240,
+        "sha256": "6a889195fcee034683bc015c9bc08f8064cece92b8e74a3419e52456745d5f20",
+        "git_blob_sha1": "455f31878508de5d4df89a428987e1ffe763c6a4",
+        "verified": true
+      },
+      "sleep_keyword_matches": 9,
+      "status": "REFERENCE_INDEX_NOT_ORIGINAL_DATA",
+      "finding": "Full README inspected for sleep/PSG/apnea references. Relevant links were followed to primary papers; this index itself is not an original dataset."
+    },
+    {
+      "repository": "licurry30/CT-arxiv-daily",
+      "source_url": "https://github.com/licurry30/CT-arxiv-daily",
+      "returned_tree_reference_sha": "9e56a90931b176e05af0e0c44ed5575f19064786",
+      "tree_entries": 32,
+      "tree_truncated": false,
+      "full_readme_proof": {
+        "repo": "licurry30/CT-arxiv-daily",
+        "path": "README.md",
+        "bytes": 680989,
+        "sha256": "597385086170562fc7c38db9f1e9f670c347f933d2bf27a72d67dbfb8606c90d",
+        "git_blob_sha1": "cae4427623bdee4d5a870842636ab682a951d159",
+        "verified": true
+      },
+      "sleep_keyword_matches": 2,
+      "status": "REFERENCE_INDEX_NOT_ORIGINAL_DATA",
+      "finding": "Full README inspected for sleep/PSG/apnea references. Relevant links were followed to primary papers; this index itself is not an original dataset."
+    }
+  ]
+}

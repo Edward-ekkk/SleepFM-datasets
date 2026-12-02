@@ -1,0 +1,83 @@
+{
+  "status": "PRIMARY_RELEASE_REVIEW_NOT_ADMITTED",
+  "checked_date": "2026-11-30",
+  "records": [
+    {
+      "work_id": "DC-d74a27201595",
+      "dataset_id": "DISE_INSPIRATORY_DUTY_CYCLE",
+      "title": "Characterizing inspiratory duty cycle compensation to flow-limited breathing during drug-induced sleep endoscopy in obstructive sleep apnea",
+      "source_url": "https://dataverse.unc.edu/citation?persistentId=doi:10.15139/S3/YH0PNL",
+      "status": "EXCLUDED_BREATH_AND_PARTICIPANT_SUMMARY_NO_QUARTET",
+      "finding": "Official release has eight files. Both numeric CSVs were fully downloaded and passed publisher MD5: 1124 breath-statistic rows and82 participant rows. Columns describe tidal volume, CPAP, inspiratory timing and compensation slopes; no continuous four-channel signal plus respiratory-event reference is released. The82 participants are not82 usable overnight records.",
+      "official_metadata_sha256": "d08ec62ac4fa5e3bd13bcd6b944c9040d5445d6abfa37f6f8ac7924523339238"
+    },
+    {
+      "work_id": "DC-da22b4e2358a",
+      "dataset_id": "PHONE_OXIMETER_CHILDREN",
+      "title": "Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter",
+      "source_url": "https://figshare.com/articles/dataset/Development_of_a_Screening_Tool_for_Sleep_Disordered_Breathing_in_Children_Using_the_Phone_Oximeter/1209662/6",
+      "status": "EXCLUDED_PPG_SPO2_AND_AHI_NO_QUARTET_OR_EVENT_CLOCK",
+      "finding": "Official documentation and API describe146 subject CSVs containing62.5Hz pleth and1Hz SpO2, plus AHI.csv. No Flow, Thor, Abdo or event-onset/duration reference is supplied. File metadata inspected; no claim of full waveform download or146 usable records.",
+      "official_metadata_sha256": "496fe20a29460456aa03d393ca7f904c8751d7c9fc06a0d052e769388c45f4b8"
+    },
+    {
+      "work_id": "DC-e67439e58ab0",
+      "dataset_id": "CONCENTRATION_APNEA_HEALTHY",
+      "title": "Concentration apnea in healthy humans: breathing pattern and apnea data",
+      "source_url": "https://zenodo.org/records/23433280",
+      "status": "EXCLUDED_REQUEST_ONLY_NON_SLEEP_COGNITIVE_TASK_DATA",
+      "finding": "Official landing page states files are restricted and available by request to the lead contact. The25 healthy adults underwent cognitive tasks and inspiratory loading; this is not an application-free overnight PSG release."
+    },
+    {
+      "work_id": "DC-d2d175272151",
+      "dataset_id": "INPATIENT_VIDEO_EEG_SDB",
+      "title": "Data from: Sleep-disordered breathing among patients admitted for inpatient video-EEG monitoring",
+      "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.bn0nh65",
+      "status": "EXCLUDED_ONLY_SUPPLEMENTARY_DOCUMENT_RELEASED",
+      "finding": "Official release lists a single69.64KB supplementary DOCX. The370 study participants in the abstract are not a released collection of370 original PSGs. Full supplementary-document download was not completed; no waveform payload inspected."
+    },
+    {
+      "work_id": "DC-ee761ced101f",
+      "dataset_id": "LVAD_SLEEP_VENTILATION",
+      "title": "Comprehensive effects of LVAD speed changes on alveolar gas exchange, sleep ventilatory pattern, and exercise performance",
+      "source_url": "https://data.mendeley.com/datasets/z8wsncxg5b/2",
+      "status": "HOLD_FILE_INVENTORY_UNVERIFIED_PUBLIC_API403",
+      "finding": "Official article landing page describes33 LVAD patients and29 nocturnal cardiorespiratory assessments, but does not expose a usable file inventory to the text reader. The ordinary public metadata API returned403. No files or original-record counts are verified."
+    },
+    {
+      "work_id": "DC-335686979a4a",
+      "dataset_id": "AMBIENT_TEENS",
+      "title": "Feasibility Study of a Novel Method of Contactless Radar Sensing for Sleep Monitoring across Adolescence: Ambient-Teens, 2024",
+      "source_url": "http://reshare.ukdataservice.ac.uk/id/eprint/858384",
+      "status": "HOLD_OFFICIAL_RELEASE_CONTENT_UNVERIFIED",
+      "finding": "The repository page was unavailable to the text reader. Author protocol describes contactless radar, accelerometry and sleep diaries; it does not establish an original respiratory quartet and manual apnea event reference. No payload verified."
+    },
+    {
+      "work_id": "PRIMARY-SMART_MATTRESS_COVER",
+      "dataset_id": "SMART_MATTRESS_COVER",
+      "title": "SMART_MATTRESS_COVER",
+      "source_url": "https://zenodo.org/records/17176531",
+      "status": "EXCLUDED_SENSOR_VALIDATION_NO_QUARTET_OR_SLEEP_EVENTS",
+      "finding": "Official description:11 participants completed heart-rate, breathing-rate and movement/posture protocols with mattress pressure/accelerometers and Shimmer3 ECG reference. No full respiratory quartet or manually scored sleep-apnea intervals are documented. This review covers source documentation, not309MB archive integrity."
+    },
+    {
+      "work_id": "PRIMARY-PHYSIONET_CHALLENGE2026",
+      "dataset_id": "PHYSIONET_CHALLENGE2026",
+      "title": "PHYSIONET_CHALLENGE2026",
+      "source_url": "https://moody-challenge.physionet.org/2026/",
+      "status": "HOLD_BDSP_CREDENTIALED_LICENSE_QUALIFICATIONS_NOT_ESTABLISHED",
+      "finding": "Organizer links official Kaggle small/large releases and documents physiological EDFs plus human respiratory intervals. Both anonymous metadata requests succeeded, but both release descriptions carry the BDSP Credentialed Health Data License: qualified requestors, current human-subject/HIPAA certification, research-only use and no access sharing. A public landing page is not evidence that these conditions are met. No waveform files were downloaded and no application-free eligible count is claimed. Small is a subset of large; neither is independent of the parent HSP cohort.",
+      "metadata_files_sha256": {
+        "physionetchallenge2026data.json": "e6566e2541675dc2c00b234c327995c94eaa02d026bc2df4394331d6eb04739b",
+        "physionetchallenge2026datalargeversion.json": "e2848918bce0ea0fc21ca468c6ed0f8d54568be2ba521fd90535ed33ed56bc0c"
+      },
+      "official_download_landing_pages": [
+        "https://www.kaggle.com/datasets/physionet/physionetchallenge2026data",
+        "https://www.kaggle.com/datasets/physionet/physionetchallenge2026datalargeversion"
+      ]
+    }
+  ],
+  "admitted_event_records": 0,
+  "original_waveform_records_downloaded": 0,
+  "small_summary_CSV_files_fully_verified": 2
+}

@@ -1,0 +1,85 @@
+# 2,000条事件监督记录工作清单
+
+**目标尚未完成：1,475 / 2,000 条，缺 525 条。** 新增旧版 PSG-Audio 原始记录 00001077-100507：5 个分段 EDF 与原始 RML 完整校验，四通道、连续时间轴、人工事件、实际 CURRENT、全部登记 MESA/MrOS 与既有公开记录去重、最终 CPU 读取和 2 个 LFS 对象独立回读均通过。保留 1,020 个输入窗口、973 个监督窗口（58 阳性、915 阴性），47 个 unknown 不进入损失，只计 1 条原始采集。本轮另核查 8 个 GitHub 仓库和 10 份完整文本，无其他合格记录新增；模型、统计特征表、设备自动事件与既有队列重复入口均未计数。worklist 共 945 条来源或别名，余 253 个仓库待查；后续 6 条旧版候选继续下载和验证，4 条人工事件来源不足保持 HOLD。见[新实验批次](../../experiment_ready/event2000_psgaudio_legacy_b007/README.md)、[当前队列](evidence/round148_progress_and_queue.json)、[逐仓库核查](evidence/github_round148_source_reviews.json)。
+
+用户于2026-11-30明确目标为至少2,000条可做呼吸事件监督的原始记录。窗口、评分版本、镜像、重复容器及只有信号的记录均不计数。当前已发布并完成回读1475条，距目标还差525条；信号推理1613条另记。
+
+用户同日进一步明确：只计无需申请即可公开下载的数据。CFS、CHAT等需要申请或研究授权的来源即使服务器已有副本，也不计入目标。公开网页本身不证明原件公开，作者直接公开的原件仍须逐项检查可下载性、使用及发布条款和全部技术准入条件。见[范围确认](evidence/user_source_scope_confirmation.json)。
+
+最新正式增量：[event2000_psgaudio_legacy_b007](../../experiment_ready/event2000_psgaudio_legacy_b007/README.md)，1条原始记录、973个监督窗口，全部2个Git LFS对象独立回读SHA256通过。其余候选继续核验，下载或候选PASS不增加目标数。
+
+[state.json](state.json)统计已发布准入批次，[worklist.jsonl](worklist.jsonl)记录待审来源、优先级和处理状态。本目录的来源候选均不代表实验准入；新下载和暂存适配数据放在采集工作区，只有通过逐条核查的数据才进入 `experiment_ready`。
+
+执行顺序：当前官方来源/条款与文件清单 → 最小配对原件下载 → 四导和完整信号解码 → 原生标签时间轴 → CURRENT窗口和unknown规则 → 全记录扩展 → 文件/波形去重 → 实际模型接口验证 → 按许可发布及回读／独立重建。某来源不满足条件则记录具体证据和HOLD原因，继续下一个来源，不把候选规模写成已完成数量。
+
+PhysioNet2018、PSG-Audio和APSAA当前发布的原始记录已逐条核查完毕。COVISLEEP的37份含EDF注释通道原件已全部完整读取并独立复核，107,973条TAL只有计时信息，配套93份CSV仅含睡眠分期，因此没有事件准入。PhysioNet测试部分没有公开事件真值，不能用于凑监督数量；MESA/MrOS/SHHS既有训练来源不计新增。源访问或许可未解决时不绕过访问控制或发布受限数据。
+
+当前已验证数量为：此前172条 + PhysioNet2018的993条 + PSG-Audio的275条 + APSAA的32条 = **1,472条**，还需528条合格原始记录。PhysioNet2018与PSG-Audio另有13条质量或时间轴HOLD，不能计入。[当前数量核对](evidence/current_primary_source_count_bound.json)和[早期主力来源边界（历史快照）](evidence/selected_source_count_bound.json)均不代表已穷尽所有公开数据。公开网页、论文人数或处理后的表格不增加计数。
+
+使用 `python dataset/scripts/manage_event2000_worklist.py refresh` 从正式批次索引重算进度。达到计数后仍需确认完整性、去重边界和发布状态，不能只凭文件数宣称达标。
+
+恢复获取工作时更新`operational_status.json`为`ACTIVE`并记录新证据；重新执行上述刷新命令。阻塞快照仅在记录数和worklist内容哈希一致时生效，后续来源变更不会被旧状态覆盖。
+
+PhysioNet2018原件逐条通过官方SHA256、全部13导原生校验、呼吸事件区间检查及实际CURRENT数学/CPU验证，再进入去重和正式读取器检查。早期3条记录的[试点证据](evidence/physionet2018_pilot_proof.json)保留历史状态。994条训练原件已全部核查：993条准入，1条因没有合格四通道窗口保留HOLD，见[完整来源核对](evidence/completed_physionet_psgaudio_source_inventory.json)。另对989条测试记录的完整官方文件清单进行了[核查](evidence/physionet2018_test_manifest_audit.json)，未发现其原生事件标签文件，不计入事件监督目标。
+
+MAT与WFDB的睡眠分期导出存在一个200Hz采样点的边界差异；不移动任何原始事件，包含分歧或未定义样本的整秒均设为监督unknown。SpO2采用显式的(1,100]百分比可用范围，排除约0.496%的异常低平台，不插值、不把该值声称为已有文档确认的设备缺失编码。气流传感器类型和逐记录CPAP时段尚未确认，需要显式选择该队列域。
+
+PSG-Audio官方V3清单完成遍历和别名归一化：287个非空EDF记录目录，287个唯一原始RML文件名；2,833个源文件条目归并为2,022个路径/内容对象，811个别名不重复计数，其中93个仅为MD5十六进制大小写差异。287条原件已全部核查，270条事件准入、17条保留质量、时间轴或人工事件来源HOLD；275条信号推理另记。两个同名Flow Patient通道必须使用传感器字段区分；自动清理RML不能充当另一名人工评分者。
+
+APSAA的32条原始记录已全部准入，见[完整来源核对](evidence/completed_apsaa_source_inventory.json)。25条通过严格原生边界检查；7条仅在固定裁掉的尾段发生事件越界，保留原始时间并将截断前缀设为unknown，保留窗口未改变。全部96个私有缓存文件经官方源独立重建后SHA256一致，GitHub只公开清单、代码和证据。该队列是呼吸多导，没有完整PSG的EEG分期/TST参考。
+
+新增52项来源检查没有增加实验准入数，具体范围见[官方附件清单复核](evidence/primary_round57_manifest_reviews.json)和[后续来源复核](evidence/primary_round54_62_source_reviews.json)。其中MPD-DF的50条原始PSG EDF头已逐条读取，全部只有`E1-M2, E2-M2, ECG, Thor`，缺少Flow、SpO2和Abdo；未下载完整波形，也未把50个文件当作合格睡眠记录。论文配图、患者汇总表、问卷、已知队列的派生产品和需要申请的来源均未加入experiment_ready。
+
+Wesper的作者公开目录包含174个会话目录和348个CSV，另有3个notebook检查点目录，见[目录清单](evidence/wesper_author_drive_inventory.json)。这不是已确认的174条独立原始记录。两个完整信号/评分试点已通过匿名链接取得并计算SHA256，但只发布胸腹信号推导的`SUM_Flow`，不能直接等同于现有独立气流传感器。临床试点的104个评分区间还超出信号时间范围，缺少可证明的时钟偏移；没有通过拟合标签擅自平移。保留[原件检查证据](evidence/wesper_complete_original_pair_review.json)，全部174个信号CSV的表头及最初两行已逐项读取，初次5个网络失败均在原公开地址补查成功；均只有`SUM_Flow`，没有新增独立气流字段。见[174项结构检查](evidence/wesper_all174_csv_schema_review.json)。这不等于174条完整波形或评分文件已验证，未执行模型准入或波形去重。
+
+后续又完成[52项官方来源与小文件复核](evidence/primary_round68_source_reviews.json)及[DREAM目录链接的9项新来源复核](evidence/dream_linked_primary_source_reviews.json)，共新增60个worklist条目、更新1个已有条目，正式准入仍为1,472条。7个完整小文件通过发布者校验和；SNORES的1,560行是患者临床指标/结局，DREAM的3,646行是元数据，均不是原始波形记录。MASS-EX完整ZIP的62个CSV实际共59,317行分期解释标签，与元数据宣称的59,193行有差异；它依赖另行取得的MASS信号，不增加原始记录计数。未下载或仅检查元数据的文件均在证据中注明，未加入experiment_ready。
+
+最新[18项来源检查](evidence/primary_round82_source_reviews.json)使worklist达到439项来源条目，均不增加原始记录计数。OpenNeuro ds005530的21个睡眠通道表共享同一内容，全部为6路EEG、2路EOG、2路下颌EMG，缺少目标四通道；SleepyBrain1作者说明原始PSG需要提出请求。
+
+DREAMS的12条原始EDF四通道已完成全样本读取，4,058个手工事件区间均在记录内，见[原始信号与标签检查](evidence/dreams_all12_unmodified_native_QC.json)。作者[说明文件核对](evidence/dreams_native_time_definition_review.json)确认事件以EDF起点为零、单位为秒，分期每5秒一个值；9份分期文件多一个末端值，不能拉伸时轴。第8条腹带约55%样本位于ADC量程端点，仍须完整窗口QC。ND3.0许可限制保留，尚未生成CURRENT窗口或进行跨队列波形去重，0条加入experiment_ready。
+
+沿PILLOW目录又完成[10项来源复核](evidence/primary_round87_source_reviews.json)，worklist现为449项来源，正式准入仍为1,472条。三个OpenNeuro来源的全部1,157个通道表均缺少目标呼吸四通道；其中Siefert的39个文件包含34名受试者及5次系统重启产生的分段，不能当作39个独立夜晚。MWT一个完整MAT和Alpha Waves通道表通过发布者MD5，确认检查范围内为脑电/眼电或睁闭眼任务。原始波形、元数据、处理代码和实验记录数量分别记录。
+
+新一轮[16个GitHub来源检查](evidence/github_round100_101_source_reviews.json)使worklist达到465项来源，事件准入仍为1,472条。OpenPolysom全部7份EDF已完整下载并校验Git内容哈希，均缺少SpO₂；ZeitzerLab的3,164行CSV及PLPSG表格为汇总/行为数据，不增加原始记录数。BOAS的[全部128份原始EDF头](evidence/boas_all128_native_EDF_annotation_header_review.json)已逐条读取，均没有内嵌注释通道，769份既有通道/事件元数据内容未变；其分期标签不能充当呼吸事件阴性标签。
+
+新增[24个GitHub来源核查](evidence/github_round102_103_source_reviews.json)，worklist现有489项来源，准入仍为1,472条。重算完整原件哈希后确认3个改名EDF分别就是已计数的UCDDB003、010、022；另一仓库25份TXT与既有HealthSensing原件Git内容标识完全一致。完整读取的EEGLAB样例仅有7个神经电生理通道；1,750份加噪版本不能计为独立采集记录。未检查的搜索命中单独保存在[候选队列](github_discovery_queue.json)，没有加入experiment_ready。
+
+继续完成[13项GitHub来源核查](evidence/github_round104_source_reviews.json)，worklist达到502项来源，仍是1,472条事件准入记录。5份大CSV完整表头均为气流/胸带/SpO₂窗口向量，缺少腹带；另一个完整ZIP内3份pickle由同类三通道窗口构成，已静态检查但未执行。puddingss仓库与已查HealthSensing的整个Git树完全一致，镜像及滑窗行数不增加原始记录计数。
+
+完成[新12项来源检查](evidence/github_round105_source_reviews.json)，worklist共514项来源。PILLOWcase两份完整CSV已验证Git内容哈希：[目录142行实际包含47个顶层数据集条目](evidence/pillowcase_catalog_hierarchy_and_alias_review.json)，其中21个标为公开的来源全部对应既有已核查来源；分组统计行、改名及版本不增加记录数。当前仍为1,472条事件准入记录，尚差528条，未宣称达到目标。
+
+新增[18项候选核查](evidence/github_round106_source_reviews.json)，其中13项与已检查仓库的整个Git树及全部文件标识完全一致。完整读取的MAT附件包含10名受试者的8,415行EEG/ECG特征，缺少呼吸四通道，不按特征行或合成版本计原始记录。worklist现有532项来源，事件准入仍1,472条，待核查GitHub候选90项。
+
+又核查[15项来源](evidence/github_round107_source_reviews.json)：完整下载并验证的EDF示例仅61秒、64路EEG；其余来源为既有队列的分析代码、局部导出或没有原始记录的应用。worklist共547项来源，待核查候选75项；仍是1,472条事件准入原始记录，尚差528条。
+
+完成[16项新来源核查](evidence/github_round108_source_reviews.json)：18份TXT共10,197条注释与MIT-BIH官方ST原件逐条一致，仅为改名导出。其10,043行配套CSV与前17份文本的定位字段对应，但保留无列名附加字段后仍有108行Aux内容不同，[该CSV不能作为新增实验标签](evidence/github_round108_MITBIH_annotation_duplicate_review.json)。另一传感器原件缺胸/腹带，136行COVID/OSA表为临床汇总。worklist共563项来源，事件准入仍1,472条，差528条。
+
+完成[20项新来源核查](evidence/github_round109_source_reviews.json)：KISS的10,253条图像PSG需申请许可；另有Somnotate动物分期软件、既有SleepEDF/ISRUC/HSP/DREAMT别名、单路ECG ROM及传感器看板。逐一核对完整仓库清单和相关读取代码，不把ID列表、模型文件、窗口或局部ECG算作新原始记录。worklist共583项，待核仓库39项；事件准入仍1,472条，差528条。
+
+完成[20项新来源核查](evidence/github_round110_source_reviews.json)：9个仓库的374行生活方式表逐单元格一致；另一个3,000行表仅372种完整行，均无原始四通道和事件时间轴。OMT表实读126行，与文档87人的说法不一致，保留差异；另有合成汇总表、符号序列、授权队列代码和2个空仓库。worklist共603项，待核仓库19项；事件准入仍1,472条，差528条。
+
+完成[余下19个仓库及1个关联来源核查](evidence/github_round111_source_reviews.json)：8份CPAP原件是48.51–179.98秒的压力ADC片段，3份含无效行，缺原生四通道/人工事件；2个Glasgow代码镜像、OpenNeuro同版本树已确认重复。关联HF来源的1,063万行是HR/RR分期特征窗口。worklist共623项，本批待核仓库清零，不代表互联网来源穷尽；事件准入仍1,472条，差528条，COVISLEEP完整读取仍在继续。
+
+继续完成[6项论文、目录及关联发布核查](evidence/primary_round112_source_reviews.json)：婴儿EEG发布的130份通道表均无已建立的呼吸四通道映射；SSP公开仓库21份CSV全部读完，为汇总/特征数据，其完整设备数据需研究者批准；1,000例成人PSG论文需向作者申请。目录中的212人PSG指向已有PSG-Audio。worklist共629项，事件准入仍1,472条，差528条。
+
+[COVISLEEP独立原件复核](evidence/covisleep_independent_original_annotation_audit.json)已覆盖31/37份、12,537,817,642字节：重新验证SHA256/CRC及原生时轴，83,203条TAL只有计时信息。仍缺6份，完整性校验已实际拒绝将本批标为37份完成。独立读取脚本和来源元数据已保存，下载核查继续。另据[Ear-EEG原论文](evidence/ear_sleep_primary_protocol_followup.json)明确其参考为部分神经PSG，不能将未说明辅助通道认定为呼吸四通道。事件准入仍1,472条，差528条。
+
+[COVISLEEP原始注释流已完成全覆盖复核](evidence/covisleep_independent_original_annotation_audit.json)：37份含注释通道的EDF全部完整读取并独立重算SHA256/CRC，共16,252,775,914字节、107,973条TAL，均只有计时信息，没有事件文本。另56份EDF的原生头部无注释通道；配套93份CSV只有睡眠分期。缺少可用于事件监督的原始呼吸事件标签，因此未加入experiment_ready，也未把未标注区段当阴性。事件准入仍1,472条，差528条。
+
+新增排除项：PhysioNet2026挑战赛虽然提供公开Kaggle页面，但其BDSP许可仍含资质要求和禁止分享条款；DREAMT2.2同样要求项目DUA。两者仅记录来源核查，不抓取或向公开仓库重新发布受限原件。
+
+实现位于 `dataset/scripts/`：`download_physionet2018.py`、`audit_physionet2018.py`、`build_physionet2018_candidates.py`、`inventory_psgaudio_scidb.py`、`download_psgaudio_scidb.py`。候选适配器只向experiment_ready以外的路径输出，逐条保存校验回执；其PASS表示候选阶段通过，绝不等价于最终实验准入。
+
+最新运行快照见 [running_progress_snapshot.json](evidence/running_progress_snapshot.json)，这些下载量和候选PASS均不增加正式准入数。MESA/MrOS的5,542条四通道比较缓存已逐条对照原始HDF和既有完整指纹复核；这只说明比较源完整，新增波形去重仍需逐批完成。已有305条公开准入记录的比较包也已传入服务器并逐文件校验，包中只有信号和信号有效掩码，没有标签。新增批次使用不可变记录集合分配，避免后来下载完成的文件改变排序后导致重复计数。
+
+PSG-Audio首夜5个分段EDF与原始RML在绝对起点、每段长度和连续性上完全一致，官方MD5全部通过。热敏气流受原始ChannelFail和ADC饱和排除后最长连续有效段仅52秒，不能产生当前80秒输入窗，因此该通道视图HOLD。同夜鼻压视图已在正式批次准入，只有9个有效输入/监督窗口，并已通过普通Git LFS下载后的[本地正式读取器复核](evidence/local_psgaudio_reader_smoke.json)。热敏和鼻压视图永远只对应一条原始记录。早期[试点证据](evidence/psgaudio_pilot_proof.json)保留历史状态和质量限制；自动清理RML和标为Machine的事件不充当人工金标准。鼻压队列域必须显式选择，不能默认与MESA/MrOS的传感器域一致。
+
+ISRUC官方新下载页链接的原始Google Drive文件已可访问。对subgroupI记录1的REC头和两名评分者XLSX进行检查后，确认试点没有事件起止时刻/持续时间，只有30秒epoch内的事件存在标记；第二评分者表没有呼吸事件代码。它不能确定当前10秒中心窗内连续5秒的真值，不能把整个30秒填成阳性。[原件结构证据](evidence/isruc_original_pilot_schema.json)明确检查范围仅为这一记录。SleepBRL原始发布说明则只提供16路雷达I/Q和睡眠分期，不能当作四通道呼吸事件PSG。
+
+Dreem原始Zenodo ZIP中一个真实OSA HDF成员经完整解压、CRC和SHA256检查后，只含EEG/EOG/EMG-ECG等12路信号，events为空，缺少本项目四通道。此结论限于已检查成员；未校验整个36GB ZIP的官方MD5，也未将其余80个文件声明为已核查。相关HOLD证据见 [dreem_original_HDF_schema_probe.json](evidence/dreem_original_HDF_schema_probe.json)。
+
+完成[4项来源核查（3项新条目、1项既有来源别名）](evidence/primary_round114_source_reviews.json)：Hillyard研究经[DOI与既有证据去重](evidence/round114_rf_alias_reconciliation.json)，确认就是已检查的RF_PSG20；此前20份目录与README、19份信号前缀证明公开导出缺少SpO₂，本次403仅是访问回执；Respi.AI要求合作/DUA。另两项BCG数据为主动屏息实验或缺少PSG金标准的自然睡眠。后者[压缩包目录与代表性表头](evidence/bcg32_zip_inventory_review.json)实核212份BCG、42份心搏间期、53份单胸带数据，不能计为四通道事件记录。worklist现有633项来源，事件准入仍1,472条，尚差528条。
+
+完成[全部5组相同来源URL的条目核对](evidence/exact_source_url_alias_review.json)，包括RF_PSG20、DREAMT、主动屏息数据、深圳50人发布和Health Sensing。重复名称统一关联原来源，保留历史证据，不新增记录；本次为来源级别去重，不替代原始波形去重。事件准入仍1,472条。
+
+补齐[一个此前目录读取失败的候选](evidence/captain_docker_complete_source_followup.json)：完整26,167项Git目录主要是Google Cloud SDK，项目附带501行SpO₂/BPM监测值，只有488个不同时间戳，且存在倒退及143,002秒间断。4份相关原件Git哈希通过，但缺Flow、Thor、Abdo和人工事件真值；已明确排除，不增加事件记录数。

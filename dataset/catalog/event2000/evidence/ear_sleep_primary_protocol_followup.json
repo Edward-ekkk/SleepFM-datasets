@@ -1,0 +1,18 @@
+{
+  "checked_utc": "2026-11-30T17:04:21.555805+00:00",
+  "source_url": "https://openneuro.org/datasets/ds004348",
+  "primary_paper_DOI": "10.1186/s12938-017-0400-5",
+  "primary_full_text_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5606130/",
+    "https://link.springer.com/article/10.1186/s12938-017-0400-5"
+  ],
+  "inspected_sections": [
+    "Methods / Research subjects",
+    "Methods / EEG hardware",
+    "Methods / Sleep scoring / Manual scoring"
+  ],
+  "prior_complete_metadata_evidence": "ear_sleep_channel_metadata_review.json",
+  "finding": "The original 2017 author paper explicitly defines the reference PSG as scalp EEG, two EOG electrodes and two chin EMG electrodes, sampled at200Hz. Its manual reference is30-second W/REM/N1/N2/N3 staging. This primary acquisition protocol does not establish native Flow/SpO2/Thor/Abdo or manual respiratory-event supervision. Previously inspected OSAT/DIF/DC and Obs strings are retained as unmapped export fields, not assigned respiratory physiology or apnea meaning. No assertion that all auxiliary samples are empty; no raw-signal/QC admission claimed.",
+  "scope": "Primary acquisition/scoring protocol plus previously verified18channel maps and18event TSVs; not a new full physiological sample read",
+  "admitted_event_records": 0
+}

@@ -1,0 +1,185 @@
+{
+  "checked_UTC": "2026-12-01T02:55:20.018449+00:00",
+  "source_repositories_reviewed": 6,
+  "full_text_files_hash_verified": 13,
+  "no_third_party_code_executed": true,
+  "new_event_admissions": 0,
+  "reviews": [
+    {
+      "repository": "franksfc/Apnea-Detection-App",
+      "source_url": "https://github.com/franksfc/Apnea-Detection-App",
+      "returned_tree_reference_sha": "3990fbc0f9448f4a5b265dc1275ff92190debcd7",
+      "tree_entries": 118,
+      "tree_truncated": false,
+      "status": "ALIAS_PSG_AUDIO_SHORT_AUDIO_ARRAYS",
+      "finding": "Complete118-entry tree and full README checked. Repository supplies an application and model assets; referenced Kaggle inputs are10-second mono16kHz audio segments. This does not release independent full-night native Flow/SpO2/Thor/Abdo with anchored respiratory events. PSG-Audio source references are aliases, not new acquisitions.",
+      "verified_text_files": [
+        {
+          "repository": "franksfc/Apnea-Detection-App",
+          "path": "README.md",
+          "bytes": 32011,
+          "git_blob_sha1": "a6d0b51bddadcda1e826abd193b5fbf3c5d64714",
+          "sha256": "4d3eb8bd87b9c671f7e28e08770ef3b0b344337235fca75a17784e1567026fe5",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "abhicodes-here2001/ApneaFusion",
+      "source_url": "https://github.com/abhicodes-here2001/ApneaFusion",
+      "returned_tree_reference_sha": "4d3bc4311746e3ea2a110f38df2a848fe9b5ddbf",
+      "tree_entries": 150,
+      "tree_truncated": false,
+      "status": "ALIAS_PSG_AUDIO_PAPER_CODE_AND_RESULTS",
+      "finding": "Complete150-entry tree, README and complete28867-byte download script checked. Cohort276/subgroup262,20-second windows and2160 run records refer to PSG-Audio analyses, not new acquired nights. Claimed data/download_instructions.md and data/cohort_276.json are absent from the returned tree. Static downloader confirms the same public ScienceDB metadata and china.scidb.cn payload route; no alternative native release found.",
+      "verified_text_files": [
+        {
+          "repository": "abhicodes-here2001/ApneaFusion",
+          "path": "README.md",
+          "bytes": 8913,
+          "git_blob_sha1": "a5a83e309f5944e0dbced83efe56269ddc69e7ff",
+          "sha256": "7d4eadc6e91e63c997a840dcbd625166462c36d47401623121bb860c894f3961",
+          "verified": true
+        },
+        {
+          "repository": "abhicodes-here2001/ApneaFusion",
+          "path": "scripts/01_download_patient.py",
+          "bytes": 28867,
+          "git_blob_sha1": "25d3846af7335b5f5b25099868715f92fe10f1b2",
+          "sha256": "4c0d7cb9124ee9ebe8dc45cf90b9e9dccb9106d732a23c25de687d6c5474492c",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "brendonw1/WatsonLabCode",
+      "source_url": "https://github.com/brendonw1/WatsonLabCode",
+      "returned_tree_reference_sha": "6323dd12e4266536b899a2676fcf92aa49d605b6",
+      "tree_entries": 2804,
+      "tree_truncated": false,
+      "status": "HOLD_WATSON_REM_ORIGINAL_DOWNLOAD_AND_EVENT_REFERENCE",
+      "finding": "Complete2804-entry tree and4 full text/code files hash-verified. Author paper identifies9 healthy adult PSG recordings and separately mouse recordings; only9 human records are a potential source, not an admission. Inspected Matlab code imports external EDF and processes a respiratory belt for rate; no bundled native quartet/manual-apnea release was established. Linked Deep Blue landing returned403. Manual sleep stages are documented, but respiratory-event intervals and native quartet remain unverified. No third-party code executed.",
+      "verified_text_files": [
+        {
+          "repository": "brendonw1/WatsonLabCode",
+          "path": "README.md",
+          "bytes": 11,
+          "git_blob_sha1": "33cc411f1a8821e501bc1a2c42c73c08fb06eea7",
+          "sha256": "04fb416aedbc07344d1cb84977192048d759c825798d55f3e1dedc31eb397188",
+          "verified": true
+        },
+        {
+          "repository": "brendonw1/WatsonLabCode",
+          "path": "REMinfraslow/ReadMe.txt",
+          "bytes": 3349,
+          "git_blob_sha1": "8fd3805b9a93753e94b054b77e324c5a9e59895f",
+          "sha256": "e69b652db35e6931d08f1fb1b118b3585ae2399308b2ec215586094092a55f81",
+          "verified": true
+        },
+        {
+          "repository": "brendonw1/WatsonLabCode",
+          "path": "REMinfraslow/Preproc/REM_HumanEDFtoLFP.m",
+          "bytes": 2177,
+          "git_blob_sha1": "f0c43d722c6af13f586953f8f751e2eb9e209729",
+          "sha256": "97eb0d9985e22406dcc568539951900468a910caa344de0ef843e23d2f899538",
+          "verified": true
+        },
+        {
+          "repository": "brendonw1/WatsonLabCode",
+          "path": "HumanREMinfraslow/humanREMinfraslow_RespirData.m",
+          "bytes": 7649,
+          "git_blob_sha1": "ee72c5e618a5a7aec7e7fc3e16945f4b415ec3a7",
+          "sha256": "b0ad8a7bd3366546f9a9592988a035af78ad1a427961e89cb7fb9f0dd65f6b62",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "eth-siplab/Nightbeat",
+      "source_url": "https://github.com/eth-siplab/Nightbeat",
+      "returned_tree_reference_sha": "119dd8e818509ae49e7429879f9e4140bc2fb671",
+      "tree_entries": 56,
+      "tree_truncated": false,
+      "status": "EXCLUDED_ACCELEROMETER_ECG_HR_RELEASE_NO_NATIVE_QUARTET",
+      "finding": "Complete56-entry tree, README and loader hash-verified. Authors offer40 consenting participants from42 acquired nights via Polybox for scientific noncommercial use. Described release contains accelerometer, ECG and derived HR/HRV arrays;6 bundled NPZ attachments are labeled with those modalities. This does not establish native Flow/SpO2/Thor/Abdo or manual respiratory-event supervision. NPZ payloads were not decoded and no40-record admission is claimed.",
+      "verified_text_files": [
+        {
+          "repository": "eth-siplab/Nightbeat",
+          "path": "README.md",
+          "bytes": 10331,
+          "git_blob_sha1": "03636cf772033aabdc5e526f1c599d7e2574b9e1",
+          "sha256": "175cd07d3c1f4dfc1becdd8b383a05c57dde49ca95892d42c9c40a2b27948ef4",
+          "verified": true
+        },
+        {
+          "repository": "eth-siplab/Nightbeat",
+          "path": "helpers/data_loader.py",
+          "bytes": 2836,
+          "git_blob_sha1": "f950d9da42a706926118425f332d2fa05c191ea7",
+          "sha256": "8a0ea0821f8ae5fbfa26a616899bde3530a23244fde59bf9fa10577ec82846c6",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "mad-lab-fau/sleep_analysis",
+      "source_url": "https://github.com/mad-lab-fau/sleep_analysis",
+      "returned_tree_reference_sha": "af2334d343c0c753222ea4f060b5fae96f3f6e5a",
+      "tree_entries": 509,
+      "tree_truncated": false,
+      "status": "HOLD_EMPKINS_D04_UNRELEASED_WITH_MESA_ALIAS",
+      "finding": "Complete509-entry tree, README, study_data.json and D04 loader hash-verified. MESA remains an existing controlled baseline. EmpkinS D04 is explicitly to be published; loader requires local external PSG files. Author issue3 still discusses pending release; no public original download or new event reference established. ECG-derived respiration does not replace native quartet channels.",
+      "verified_text_files": [
+        {
+          "repository": "mad-lab-fau/sleep_analysis",
+          "path": "README.md",
+          "bytes": 14595,
+          "git_blob_sha1": "4e34a39c36a5080f6ba6050070f91e76f3833540",
+          "sha256": "47e528e889e7e462a42ee3cd7ecbdd5ab9499ba17d942b04ee0f4e8e533d292c",
+          "verified": true
+        },
+        {
+          "repository": "mad-lab-fau/sleep_analysis",
+          "path": "study_data.json",
+          "bytes": 1446,
+          "git_blob_sha1": "5bf910071a5e9f69d1d894765fe3e89f380e58d3",
+          "sha256": "fdd759e33376834dbdba5b3cab0a5c3c28daa5ac1938c88ee57400aaf34bcdde",
+          "verified": true
+        },
+        {
+          "repository": "mad-lab-fau/sleep_analysis",
+          "path": "sleep_analysis/datasets/d04_main_dataset_control.py",
+          "bytes": 15373,
+          "git_blob_sha1": "8cb6fcc67b4b554541c888673be110ea6fcca3ca",
+          "sha256": "94dbf41409ce8b96f7829ae03ffabc38c3939ededd0b969df0bdae3c4621179f",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "BIDSLabUMass/SLAMSS-IFS",
+      "source_url": "https://github.com/BIDSLabUMass/SLAMSS-IFS",
+      "returned_tree_reference_sha": "088e363873b4ac5b27bc23fb038abc052889698c",
+      "tree_entries": 6,
+      "tree_truncated": false,
+      "status": "EXCLUDED_IHR_ACCELEROMETRY_AND_SLEEP_STAGE_RELEASE",
+      "finding": "Complete6-entry tree and full README hash-verified. Author dataset reference is PhysioNet BIDSleep: Apple Watch instantaneous heart rate/accelerometry plus Dreem2-derived sleep stages. These are not a native four-channel respiratory-event PSG release; multi-night wearable counts are not added.",
+      "verified_text_files": [
+        {
+          "repository": "BIDSLabUMass/SLAMSS-IFS",
+          "path": "README.md",
+          "bytes": 2975,
+          "git_blob_sha1": "1ecb085fb68b7efc18654fe819c9f64125f72bd9",
+          "sha256": "4ea6fff100c47e98358efa0606f85adc5c343b29563b983dfacc7922a435daf2",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    }
+  ]
+}

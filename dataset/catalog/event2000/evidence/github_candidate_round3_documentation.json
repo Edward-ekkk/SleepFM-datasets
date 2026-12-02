@@ -1,0 +1,66 @@
+[
+  {
+    "repository": "mabartcz/ApnoeDetect",
+    "source_url": "https://github.com/mabartcz/ApnoeDetect",
+    "source_blob_sha": "073a51a090d02472a35dc94b4c5423b532d91ffa",
+    "status": "HOLD_SOFTWARE_MODELS_WITHOUT_ORIGINAL_EXPORT",
+    "finding": "Complete repository tree contains software, two trained H5 models, manuals and screenshots; no original EASYS2 .d records. README requires user-supplied Flow and SpO2 files. Prediction output is not manual event truth.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Selected primary documentation/tree; full archive hash checks only where explicitly stated. No native experimental admission.",
+    "repository_tree_sha": "4a9e5c4337249c852a5085cc019985f91622305d"
+  },
+  {
+    "repository": "HosnaGh/ApneaPack",
+    "source_url": "https://github.com/HosnaGh/ApneaPack",
+    "source_blob_sha": null,
+    "status": "EXCLUDED_ANDROID_SOFTWARE_ARCHIVES_NO_NATIVE_PSG",
+    "finding": "All three public archives were downloaded and matched exact Git blob hashes. Listed members are Android projects and APK/JAR/class artifacts. Inspected cpu.txt is a computer-hardware prediction example; Classic.java loads user-provided ARFF from external phone storage. No native PSG/event export established. No code executed.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Selected primary documentation/tree; full archive hash checks only where explicitly stated. No native experimental admission.",
+    "repository_tree_sha": "649194cdfd3848d6065c78266035ea34c13285c0",
+    "archive_evidence": "apneapack_archive_manifest_review.json"
+  },
+  {
+    "repository": "guilleminrosi/sleep_apnea_project",
+    "source_url": "https://github.com/guilleminrosi/sleep_apnea_project",
+    "source_blob_sha": "0a17618b40b51c05b0221b927b44b359959734dc",
+    "status": "EXCLUDED_AUTHOR_DESCRIBED_SYNTHETIC_RISK_TABLE",
+    "finding": "Author README explicitly identifies a synthetic smartwatch sleep-tracking risk dataset. Synthetic rows and risk scores cannot be original physiological acquisitions or native event intervals.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Selected primary documentation/tree; full archive hash checks only where explicitly stated. No native experimental admission."
+  },
+  {
+    "repository": "mo-gaafar/apnea-bcg-heartrate-detection",
+    "source_url": "https://github.com/mo-gaafar/apnea-bcg-heartrate-detection",
+    "source_blob_sha": "d04103b5699214dc68f08132ef4b57a244f700dc",
+    "status": "HOLD_BCG_ECG_HEART_RATE_TASK_NO_CURRENT_QUARTET_ESTABLISHED",
+    "finding": "Author README describes heart-rate comparison using ECG and bed BCG, referring to the IEEE bed-based dataset. Primary IEEE landing page was unavailable to this web client due to robots policy. No original quartet/event export validated; this is not a claim that unavailable content contains none.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Selected primary documentation/tree; full archive hash checks only where explicitly stated. No native experimental admission."
+  },
+  {
+    "repository": "peempat/homework-time-series-tutorial",
+    "source_url": "https://github.com/peempat/homework-time-series-tutorial",
+    "source_blob_sha": "09ffc76364720aff3d0585e847df374d99068f4c",
+    "status": "ALIAS_MEGawiz_HST_ALREADY_REVIEWED_MISSING_ABDO",
+    "finding": "Author README lists nine HST channels including nasal flow, thoracic effort and SaO2 but no abdominal effort. This is the previously reviewed Megawiz HST source, not a new cohort. No patient containers republished.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Selected primary documentation/tree; full archive hash checks only where explicitly stated. No native experimental admission."
+  },
+  {
+    "repository": "frigus03/sleep-apnea-detection-",
+    "source_url": "https://github.com/frigus03/sleep-apnea-detection-",
+    "source_blob_sha": "0f86297aa48142761594715dca3da70e7bc07f0d",
+    "status": "HOLD_ENGINEERED_FEATURE_ARRAYS_NO_NATIVE_QUARTET",
+    "finding": "Author README identifies preprocessed six-feature arrays with mean RR, HRV, mean/min SpO2 and video motion summaries. Full repository tree includes these arrays, models and audio, without a native quartet/event export. NPY/model payloads not loaded; pickle objects not executed.",
+    "checked_date": "2026-11-30",
+    "goal_count_contribution": 0,
+    "scope": "Selected primary documentation/tree; full archive hash checks only where explicitly stated. No native experimental admission.",
+    "repository_tree_sha": "258ac81e15afcc01be91ba75182ff4333f860d09"
+  }
+]

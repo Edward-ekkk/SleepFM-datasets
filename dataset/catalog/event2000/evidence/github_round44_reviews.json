@@ -1,0 +1,31 @@
+{
+  "status": "SOURCE_DOCUMENTATION_REVIEW_NOT_ADMITTED",
+  "checked_date": "2026-11-30",
+  "records": [
+    {
+      "work_id": "GITHUB-sykolabs/Neuro-Sleep-Dataset",
+      "dataset_id": "SOURCE_sykolabs_Neuro-Sleep-Dataset",
+      "title": "sykolabs/Neuro-Sleep-Dataset",
+      "source_url": "https://github.com/sykolabs/Neuro-Sleep-Dataset",
+      "status": "ALIAS_EXISTING_SLEEP_COHORT_EEG_FEATURE_PIPELINES",
+      "finding": "Author README describes single-EEG-channel feature conversion of Sleep-EDF, MIT-BIH PSG, UCDDB and ISRUC. These are established cohorts, not additional original recordings; no new quartet/event release is established.",
+      "evidence_path": "catalog/event2000/evidence/github_round44_reviews.json",
+      "retrieved_readme_utf8_sha256": "75bae50758f352dc303505e0964aa8b5264bd532d484e0aac32d658e989fc3fd"
+    },
+    {
+      "work_id": "GITHUB-MarianaAbreu/RESP-AE",
+      "dataset_id": "SOURCE_MarianaAbreu_RESP-AE",
+      "title": "MarianaAbreu/RESP-AE",
+      "source_url": "https://github.com/MarianaAbreu/RESP-AE",
+      "status": "HOLD_REUSED_APNEA_ECG_AND_AWAKE_BREATHING_EXERCISES_NO_NATIVE_QUARTET",
+      "finding": "Author describes Apnea-ECG and BrainAnswer breathing-exercise data. Complete repository tree and preprocessing source were read: RGBT loader reads a single BITalino respiration channel and exercise labels; no original sleep quartet plus native apnea interval reference is established. Binary serialized arrays and third-party code were not executed.",
+      "evidence_path": "catalog/event2000/evidence/github_round44_reviews.json",
+      "retrieved_readme_utf8_sha256": "900c92f118fdf11b0daeaebf7a126c2d0ae1ba7d1ad114038596b77ff16e2cb9",
+      "complete_tree_sha": "1bce8dec2a4572158362bfabf67c8949807ef4ae",
+      "tree_entries": 32,
+      "preprocessing_code_read_only_sha256": "9bbd99a10ecd8408ae82fbd14f98e6be5cbc2ecf6197b1b021dcf44705778f62"
+    }
+  ],
+  "third_party_code_or_serialized_arrays_executed": false,
+  "admitted_event_records": 0
+}

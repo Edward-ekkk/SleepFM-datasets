@@ -1,0 +1,227 @@
+{
+  "checked_UTC": "2026-12-01T06:43:51.771395+00:00",
+  "status": "SOURCE_REVIEWS_NOT_NEW_ADMISSIONS",
+  "repositories_reviewed": 8,
+  "full_text_files_retrieved": 12,
+  "all_full_text_git_blob_hashes_verified": true,
+  "reviews": [
+    {
+      "work_id": "GH145-SOMNIBEAT",
+      "repo": "handue/somnibeat",
+      "source_url": "https://github.com/handue/somnibeat",
+      "status": "ALIAS_EXISTING_PHYSIONET_COHORTS_AND_RR_DEMOS",
+      "finding": "Author README and SOURCES.md identify UCDDB, CAP, MIT-BIH PSG, Apnea-ECG and HMC. Four shipped RR demos are named derivatives of existing UCDDB/Apnea-ECG acquisitions; predictions, feature exports and model versions are not additional original nights.",
+      "tree_complete": true,
+      "tree_entries": 174,
+      "returned_tree_reference_sha": "e2d86a0d22a89532fcc9c2a6b8b3f1af2f2bed53",
+      "tree_inventory_sha256": "6233167bb1beddb35ce9db56e92ed47e98e3c5d97e294a16ea80df46804f391b",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "handue/somnibeat",
+          "source_path": "README.md",
+          "git_blob_sha": "026021d2086f680c35ce32462dd11a9d542e23d5",
+          "expected_bytes": 15393,
+          "actual_sha256": "2dd6f3ea00c57b5b9b10a201dafafdfa78fb2f3f59f719935b200b1a6d5f8a27",
+          "actual_git_blob_sha": "026021d2086f680c35ce32462dd11a9d542e23d5"
+        },
+        {
+          "repo": "handue/somnibeat",
+          "source_path": "SOURCES.md",
+          "git_blob_sha": "b50cbb9036d7171d0116813a5ad6c25fc9de30cf",
+          "expected_bytes": 9513,
+          "actual_sha256": "3b466bb8bd7798c46a1b1271c1677f84de825e3f97218586157896fe57fe7953",
+          "actual_git_blob_sha": "b50cbb9036d7171d0116813a5ad6c25fc9de30cf"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH145-UCDDB_SCREENING",
+      "repo": "nfjvwri/sleep_apnea_screening_tool",
+      "source_url": "https://github.com/nfjvwri/sleep_apnea_screening_tool",
+      "status": "ALIAS_EXISTING_UCDDB25_SOFTWARE",
+      "finding": "Complete nine-file tree contains software and documentation. README explicitly uses existing 25 UCDDB nights, ECG and SpO2, with raw PSG downloaded separately. No new original four-channel/manual-event release.",
+      "tree_complete": true,
+      "tree_entries": 9,
+      "returned_tree_reference_sha": "fb35487ebecac0eaff4778c1c4d1806b30a16831",
+      "tree_inventory_sha256": "35f200c931ab5c4abd77ad14cf1208cd34a0d554525317ff78319a3a0cab02e3",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "nfjvwri/sleep_apnea_screening_tool",
+          "source_path": "README.md",
+          "git_blob_sha": "4f619976868e8c3871dfa1aaab7ab5ca7355ad47",
+          "expected_bytes": 8040,
+          "actual_sha256": "b6ba04099a79cad2fc7501d01959789b9c27e61d560e0b55485dfd158198327a",
+          "actual_git_blob_sha": "4f619976868e8c3871dfa1aaab7ab5ca7355ad47"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH145-SLEEP_WAKE_CONTROLLER",
+      "repo": "drh-bme/Sleep-Wake_State_Controller",
+      "source_url": "https://github.com/drh-bme/Sleep-Wake_State_Controller",
+      "status": "ALIAS_SLEEPEDF_EEG_SIMULATOR",
+      "finding": "Eight-file software tree simulates streaming existing Sleep-EDF EEG and predicts sleep stages. Author describes five training subjects and MNE automatic download; no new PSG acquisitions or respiratory truth.",
+      "tree_complete": true,
+      "tree_entries": 8,
+      "returned_tree_reference_sha": "f2fa9ef8c60054648a6a023bb6e6e7519a84499a",
+      "tree_inventory_sha256": "94fe57ed8c58386d7b4f7bf7ef16c98f0249c24a0a34388c5dcdbf45544d80b7",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "drh-bme/Sleep-Wake_State_Controller",
+          "source_path": "README.md",
+          "git_blob_sha": "14ec05a320e695ec3c4637313a60214eed1e7035",
+          "expected_bytes": 9592,
+          "actual_sha256": "34d305422dd3f1c3d2a7c3922ca9aba1f1af4cab23354069bd9ce1b55bcab96d",
+          "actual_git_blob_sha": "14ec05a320e695ec3c4637313a60214eed1e7035"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH145-PPG_PREP",
+      "repo": "LadyTequila/PPG_PrepAblation",
+      "source_url": "https://github.com/LadyTequila/PPG_PrepAblation",
+      "status": "CONTROLLED_MESA_SUBSET_ABLATION_CODE",
+      "finding": "Explicitly reuses the same 276 MESA quality-7 subjects as PPG_DSepMIL, requiring NSRR registration/research approval. Original and intermediate data excluded. PPG/SpO2/Flow exports lack Thor/Abdo; relabeling/ablation outputs are not native new records.",
+      "tree_complete": true,
+      "tree_entries": 21,
+      "returned_tree_reference_sha": "a9b93603ec858d4ed9c0b823f390074c640a5b6a",
+      "tree_inventory_sha256": "87e30fd2227fe5f9996ce110d3a817a67856e3f569b52c7685bb57506c020452",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "LadyTequila/PPG_PrepAblation",
+          "source_path": "README.md",
+          "git_blob_sha": "4309121989ab74a4617e75ee2806b95d558f4ceb",
+          "expected_bytes": 10828,
+          "actual_sha256": "64a9eda03851aa34191730853246580bf5a610f95cc5fcba49b960da9f84aa3b",
+          "actual_git_blob_sha": "4309121989ab74a4617e75ee2806b95d558f4ceb"
+        },
+        {
+          "repo": "LadyTequila/PPG_PrepAblation",
+          "source_path": "preprocessing_components/label.py",
+          "git_blob_sha": "4817c6724e2be75c260c195a5269645127d9f904",
+          "expected_bytes": 5748,
+          "actual_sha256": "2e155ddf954b54e74e1d2ca7420906c02602f390b3fe7b877d81aac30e6249e7",
+          "actual_git_blob_sha": "4817c6724e2be75c260c195a5269645127d9f904"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH145-CHALLENGE2026",
+      "repo": "ikhandokar/physionet2026-submission",
+      "source_url": "https://github.com/ikhandokar/physionet2026-submission",
+      "status": "CONTROLLED_CHALLENGE_MODEL_NO_RECORDINGS",
+      "finding": "Complete 27-entry tree contains software/configuration. README explicitly excludes the dataset and expects external PhysioNet 2026 training_set; no application-free original release is supplied by this repository.",
+      "tree_complete": true,
+      "tree_entries": 27,
+      "returned_tree_reference_sha": "da22623618b59de78219c927a29c6bde8fbb3b8b",
+      "tree_inventory_sha256": "3752a65685af8268177b43de6dbd338ba7d29f3cf821e87d44ddf787f2db5b98",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "ikhandokar/physionet2026-submission",
+          "source_path": "README.md",
+          "git_blob_sha": "4a4ba9bb92a2e2c62e5c6859c182d474e1a792b4",
+          "expected_bytes": 4719,
+          "actual_sha256": "91389f894059cc0097bfca4d41982d1eb591e1dbce9de0ab0e7e713ec567e45b",
+          "actual_git_blob_sha": "4a4ba9bb92a2e2c62e5c6859c182d474e1a792b4"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH145-ELM_SCREENING",
+      "repo": "Thaer83/metaheuristic-elm-sdb-screening",
+      "source_url": "https://github.com/Thaer83/metaheuristic-elm-sdb-screening",
+      "status": "PATIENT_FEATURE_TABLES_AND_RESTRICTED_CLINICAL_COHORT",
+      "finding": "Paper-linked repository includes 500 rows of ten structured SDB predictors and a diagnosis label, derived from Kaggle. Its separate 274-person clinical OSA cohort is withheld and available only upon request. Neither establishes native four-channel time series with event intervals; patient tables were not downloaded.",
+      "tree_complete": true,
+      "tree_entries": 79,
+      "returned_tree_reference_sha": "268b00fcb2a83d8b50b798f617c93b3237c20105",
+      "tree_inventory_sha256": "fc5cdf3d736557ba24ba86afa67df6574878fc570af8069cc9294c5e70ddc46a",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "Thaer83/metaheuristic-elm-sdb-screening",
+          "source_path": "README.md",
+          "git_blob_sha": "b42616dcf234a68ca96032c6cb83f33326cbdd9e",
+          "expected_bytes": 8015,
+          "actual_sha256": "a0072a21461d2e62e734c5c0d3ab79782e749c686ec344cb65f1f705d8c5e646",
+          "actual_git_blob_sha": "b42616dcf234a68ca96032c6cb83f33326cbdd9e"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH145-ECG_VISUAL_COMPUTER",
+      "repo": "DejunZhang-Online/Sleep-apnea-detection",
+      "source_url": "https://github.com/DejunZhang-Online/Sleep-apnea-detection",
+      "status": "ALIAS_UCDDB_APNEAECG_PAPER_CODE",
+      "finding": "Paper-linked source and metadata reuse existing Apnea-ECG and UCDDB. Author links original PhysioNet downloads; complete 29-entry tree contains code, figures and known Apnea-ECG answers, not a new original four-channel cohort.",
+      "tree_complete": true,
+      "tree_entries": 29,
+      "returned_tree_reference_sha": "a5a6087fa132cda2d07424af9faeddb13b242bb5",
+      "tree_inventory_sha256": "073fd072f7b8e24e847211e73ed9fc950296816afed739133150f4ca858066a1",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "DejunZhang-Online/Sleep-apnea-detection",
+          "source_path": "README.md",
+          "git_blob_sha": "c6029fc0e9ce74d9e1b66ce683cf517e43a1c07a",
+          "expected_bytes": 5151,
+          "actual_sha256": "f9c435bd6b55e8a6d085e6f04af8dbd4a2f085af5b4258132e57c4e02c0695e7",
+          "actual_git_blob_sha": "c6029fc0e9ce74d9e1b66ce683cf517e43a1c07a"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH145-CARDIOBREATH",
+      "repo": "Hackeddog/CardioBreath_AI_for_medicine_hackathon",
+      "source_url": "https://github.com/Hackeddog/CardioBreath_AI_for_medicine_hackathon",
+      "status": "ALIAS_APNEAECG_ECG_DERIVED_DEMO",
+      "finding": "README, exact downloader and demo manifest identify existing Apnea-ECG, with x04/x08/x09/x21 demos and minute-level answers. EDR/RRI features and 8 existing belt recordings do not constitute new native respiratory quartets or new interval truth. Binary demos/models were not downloaded.",
+      "tree_complete": true,
+      "tree_entries": 148,
+      "returned_tree_reference_sha": "5c99f6fb75abfc57b8b8c2c229c796070f587bdf",
+      "tree_inventory_sha256": "eed40ad790b7eeaa416733b624dd7738595afb3b089f9d74a29430254ec9990b",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "Hackeddog/CardioBreath_AI_for_medicine_hackathon",
+          "source_path": "README.md",
+          "git_blob_sha": "3a601149feb2a84590ea8c17750c871a0014c6ba",
+          "expected_bytes": 11200,
+          "actual_sha256": "1b8bef087811731901a94ff14d137654bf9a96c1e14acd0dec1664fd8e1bae9f",
+          "actual_git_blob_sha": "3a601149feb2a84590ea8c17750c871a0014c6ba"
+        },
+        {
+          "repo": "Hackeddog/CardioBreath_AI_for_medicine_hackathon",
+          "source_path": "demo_data/manifest.json",
+          "git_blob_sha": "a5655f4ad558a79bf518ef50f3d58d044c1cd0b9",
+          "expected_bytes": 698,
+          "actual_sha256": "08d1651074d07779d57443bcadc85f09614d30912c2cb17526b453797699d7e6",
+          "actual_git_blob_sha": "a5655f4ad558a79bf518ef50f3d58d044c1cd0b9"
+        },
+        {
+          "repo": "Hackeddog/CardioBreath_AI_for_medicine_hackathon",
+          "source_path": "scripts/download_data.py",
+          "git_blob_sha": "f2b743a2ad07f7f1a7f7491df585f3fc0747bff3",
+          "expected_bytes": 6082,
+          "actual_sha256": "9fe12849173c2702cde4b38da14a75e3c75be7f51643b1f1b14c376438e8bfc0",
+          "actual_git_blob_sha": "f2b743a2ad07f7f1a7f7491df585f3fc0747bff3"
+        }
+      ],
+      "admitted_original_records": 0
+    }
+  ],
+  "new_event_admissions_from_repository_search": 0,
+  "untrusted_repository_code_executed": false
+}

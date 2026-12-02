@@ -1,0 +1,125 @@
+# 已通过验收的实验记录
+
+协议：`native_current_window_v1`。本表仅包含可由新读取器直接返回当前TimeBase四导输入与标量事件标签的记录。
+
+事件定义保留来源原生标准，未声称与AHI3A等价；下表“手工睡眠”仅指已知有效观察区间，不能当作完整整夜TST或官方AHI。
+
+| 来源 | 记录 | 人组 | 监督窗 | 阴性 / 阳性 | 信号有效推理窗 | 手工睡眠参考 |
+|---|---|---|---:|---:|---:|---|
+| UCDDB | ucddb002 | `UCDDB:ucddb002` | 2060 | 1803 / 257 | 2060 | HOLD：起点未证实 |
+| UCDDB | ucddb003 | `UCDDB:ucddb003` | 2458 | 1910 / 548 | 2460 | HOLD：起点未证实 |
+| UCDDB | ucddb005 | `UCDDB:ucddb005` | 2264 | 2152 / 112 | 2264 | HOLD：起点未证实 |
+| UCDDB | ucddb006 | `UCDDB:ucddb006` | 2083 | 1822 / 261 | 2160 | HOLD：起点未证实 |
+| UCDDB | ucddb007 | `UCDDB:ucddb007` | 2251 | 2109 / 142 | 2253 | HOLD：起点未证实 |
+| UCDDB | ucddb008 | `UCDDB:ucddb008` | 1981 | 1960 / 21 | 1983 | HOLD：起点未证实 |
+| UCDDB | ucddb009 | `UCDDB:ucddb009` | 2587 | 2456 / 131 | 2588 | HOLD：起点未证实 |
+| UCDDB | ucddb010 | `UCDDB:ucddb010` | 2532 | 2170 / 362 | 2534 | HOLD：起点未证实 |
+| UCDDB | ucddb011 | `UCDDB:ucddb011` | 2516 | 2451 / 65 | 2516 | HOLD：起点未证实 |
+| UCDDB | ucddb012 | `UCDDB:ucddb012` | 2402 | 2049 / 353 | 2407 | HOLD：起点未证实 |
+| UCDDB | ucddb013 | `UCDDB:ucddb013` | 2246 | 2117 / 129 | 2246 | HOLD：起点未证实 |
+| UCDDB | ucddb014 | `UCDDB:ucddb014` | 2134 | 1687 / 447 | 2136 | HOLD：起点未证实 |
+| UCDDB | ucddb015 | `UCDDB:ucddb015` | 2506 | 2441 / 65 | 2506 | HOLD：起点未证实 |
+| UCDDB | ucddb017 | `UCDDB:ucddb017` | 2181 | 2064 / 117 | 2181 | HOLD：起点未证实 |
+| UCDDB | ucddb018 | `UCDDB:ucddb018` | 2281 | 2261 / 20 | 2281 | HOLD：起点未证实 |
+| UCDDB | ucddb019 | `UCDDB:ucddb019` | 2368 | 2209 / 159 | 2370 | HOLD：起点未证实 |
+| UCDDB | ucddb020 | `UCDDB:ucddb020` | 2071 | 1934 / 137 | 2071 | HOLD：起点未证实 |
+| UCDDB | ucddb021 | `UCDDB:ucddb021` | 2512 | 2387 / 125 | 2512 | HOLD：起点未证实 |
+| UCDDB | ucddb022 | `UCDDB:ucddb022` | 2173 | 2129 / 44 | 2177 | HOLD：起点未证实 |
+| UCDDB | ucddb023 | `UCDDB:ucddb023` | 2356 | 2037 / 319 | 2357 | HOLD：起点未证实 |
+| UCDDB | ucddb024 | `UCDDB:ucddb024` | 2528 | 2238 / 290 | 2529 | HOLD：起点未证实 |
+| UCDDB | ucddb025 | `UCDDB:ucddb025` | 1943 | 991 / 952 | 1948 | HOLD：起点未证实 |
+| UCDDB | ucddb026 | `UCDDB:ucddb026` | 2328 | 2178 / 150 | 2329 | HOLD：起点未证实 |
+| UCDDB | ucddb027 | `UCDDB:ucddb027` | 2355 | 1776 / 579 | 2492 | HOLD：起点未证实 |
+| UCDDB | ucddb028 | `UCDDB:ucddb028` | 1977 | 1566 / 411 | 1979 | HOLD：起点未证实 |
+| isleeps_combined | SN3 | `iSLEEPS:SN3` | 2382 | 1863 / 519 | 2701 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN4 | `iSLEEPS:SN4` | 2696 | 1954 / 742 | 2890 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN5 | `iSLEEPS:SN5` | 1826 | 1811 / 15 | 1834 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN6 | `iSLEEPS:SN6` | 1705 | 1650 / 55 | 2529 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN7 | `iSLEEPS:SN7` | 2243 | 2134 / 109 | 2582 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN8 | `iSLEEPS:SN8` | 1615 | 1357 / 258 | 1840 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN9 | `iSLEEPS:SN9` | 1494 | 1375 / 119 | 2336 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN10 | `iSLEEPS:SN10` | 579 | 518 / 61 | 720 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN12 | `iSLEEPS:SN12` | 2349 | 2242 / 107 | 2451 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN13 | `iSLEEPS:SN13` | 1964 | 1523 / 441 | 2348 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN15 | `iSLEEPS:SN15` | 1237 | 1190 / 47 | 1885 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN16 | `iSLEEPS:SN16` | 1751 | 1559 / 192 | 1871 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN17 | `iSLEEPS:SN17` | 2245 | 2096 / 149 | 2453 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN21 | `iSLEEPS:SN21` | 1172 | 749 / 423 | 2481 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN22 | `iSLEEPS:SN22` | 1436 | 1045 / 391 | 2121 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN23 | `iSLEEPS:SN23` | 1635 | 1451 / 184 | 2646 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN24 | `iSLEEPS:SN24` | 2107 | 1624 / 483 | 2421 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN25 | `iSLEEPS:SN25` | 1757 | 1536 / 221 | 2893 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN26 | `iSLEEPS:SN26` | 2362 | 1417 / 945 | 2521 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN29 | `iSLEEPS:SN29` | 1499 | 884 / 615 | 2706 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN30 | `iSLEEPS:SN30` | 2610 | 2482 / 128 | 2715 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN31 | `iSLEEPS:SN31` | 1571 | 1386 / 185 | 2057 | 部分已知；42秒未知，观察区间TST不可用 |
+| isleeps_combined | SN32 | `iSLEEPS:SN32` | 1518 | 1299 / 219 | 2398 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN33 | `iSLEEPS:SN33` | 1371 | 1209 / 162 | 2302 | 部分已知；360秒未知，观察区间TST不可用 |
+| isleeps_combined | SN34 | `iSLEEPS:SN34` | 2672 | 1648 / 1024 | 2672 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN35 | `iSLEEPS:SN35` | 2137 | 1823 / 314 | 2474 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN36 | `iSLEEPS:SN36` | 1609 | 1477 / 132 | 2063 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN37 | `iSLEEPS:SN37` | 770 | 532 / 238 | 1161 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN38 | `iSLEEPS:SN38` | 2366 | 2328 / 38 | 2602 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN39 | `iSLEEPS:SN39` | 1164 | 860 / 304 | 1438 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN40 | `iSLEEPS:SN40` | 2259 | 1880 / 379 | 2799 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN41 | `iSLEEPS:SN41` | 1798 | 1789 / 9 | 2113 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN43 | `iSLEEPS:SN43` | 1309 | 659 / 650 | 2656 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN44 | `iSLEEPS:SN44` | 1454 | 869 / 585 | 2514 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN45 | `iSLEEPS:SN45` | 2117 | 2063 / 54 | 2909 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN46 | `iSLEEPS:SN46` | 911 | 299 / 612 | 2301 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN47 | `iSLEEPS:SN47` | 2385 | 2113 / 272 | 2551 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN48 | `iSLEEPS:SN48` | 1088 | 931 / 157 | 1363 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN49 | `iSLEEPS:SN49` | 620 | 374 / 246 | 864 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN50 | `iSLEEPS:SN50` | 1670 | 1444 / 226 | 1837 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN51 | `iSLEEPS:SN51` | 1811 | 1678 / 133 | 2982 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN52 | `iSLEEPS:SN52` | 1996 | 1870 / 126 | 2107 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN53 | `iSLEEPS:SN53` | 1328 | 1328 / 0 | 2404 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN54 | `iSLEEPS:SN54` | 2119 | 1426 / 693 | 2416 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN55 | `iSLEEPS:SN55` | 1356 | 1071 / 285 | 1934 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN56 | `iSLEEPS:SN56` | 2338 | 2152 / 186 | 2654 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN58 | `iSLEEPS:SN58` | 1327 | 1127 / 200 | 2282 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN59 | `iSLEEPS:SN59` | 1383 | 1129 / 254 | 1479 | 部分已知；100秒未知，观察区间TST不可用 |
+| isleeps_combined | SN60 | `iSLEEPS:SN60` | 2344 | 2265 / 79 | 2718 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN61 | `iSLEEPS:SN61` | 1416 | 1281 / 135 | 3037 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN62 | `iSLEEPS:SN62` | 1162 | 1095 / 67 | 1269 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN63 | `iSLEEPS:SN63` | 2049 | 2026 / 23 | 2473 | 部分已知；30秒未知，观察区间TST不可用 |
+| isleeps_combined | SN64 | `iSLEEPS:SN64` | 1687 | 1330 / 357 | 2732 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN65 | `iSLEEPS:SN65` | 583 | 292 / 291 | 755 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN66 | `iSLEEPS:SN66` | 1850 | 1306 / 544 | 2328 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN67 | `iSLEEPS:SN67` | 1793 | 1307 / 486 | 2008 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN68 | `iSLEEPS:SN68` | 2029 | 1757 / 272 | 2560 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN69 | `iSLEEPS:SN69` | 1056 | 873 / 183 | 1320 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN70 | `iSLEEPS:SN70` | 1804 | 1191 / 613 | 2278 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN71 | `iSLEEPS:SN71` | 489 | 341 / 148 | 662 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN72 | `iSLEEPS:SN72` | 2700 | 1869 / 831 | 3007 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN73 | `iSLEEPS:SN73` | 1298 | 1096 / 202 | 1593 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN74 | `iSLEEPS:SN74` | 2216 | 2000 / 216 | 2513 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN75 | `iSLEEPS:SN75` | 2581 | 2337 / 244 | 3149 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN76 | `iSLEEPS:SN76` | 1196 | 894 / 302 | 1331 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN77 | `iSLEEPS:SN77` | 2349 | 1422 / 927 | 2412 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN78 | `iSLEEPS:SN78` | 785 | 755 / 30 | 1021 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN79 | `iSLEEPS:SN79` | 1094 | 950 / 144 | 2276 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN80 | `iSLEEPS:SN80` | 2134 | 1379 / 755 | 2356 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN81 | `iSLEEPS:SN81` | 2363 | 1243 / 1120 | 2872 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN82 | `iSLEEPS:SN82` | 1800 | 1737 / 63 | 2756 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN83 | `iSLEEPS:SN83` | 3084 | 3011 / 73 | 3143 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN84 | `iSLEEPS:SN84` | 1853 | 1646 / 207 | 2623 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN85 | `iSLEEPS:SN85` | 1887 | 1818 / 69 | 2317 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN86 | `iSLEEPS:SN86` | 1885 | 1545 / 340 | 2041 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN87 | `iSLEEPS:SN87` | 2581 | 2522 / 59 | 2888 | 部分已知；60秒未知，观察区间TST不可用 |
+| isleeps_combined | SN88 | `iSLEEPS:SN88` | 1524 | 1255 / 269 | 2421 | 部分已知；90秒未知，观察区间TST不可用 |
+| isleeps_combined | SN90 | `iSLEEPS:SN90` | 629 | 459 / 170 | 651 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN91 | `iSLEEPS:SN91` | 1167 | 1012 / 155 | 1816 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN92 | `iSLEEPS:SN92` | 1947 | 1305 / 642 | 1998 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN93 | `iSLEEPS:SN93` | 2575 | 1387 / 1188 | 2844 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN94 | `iSLEEPS:SN94` | 2381 | 1507 / 874 | 2560 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN95 | `iSLEEPS:SN95` | 1984 | 1685 / 299 | 2607 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN96 | `iSLEEPS:SN96` | 1264 | 833 / 431 | 2186 | 部分已知；30秒未知，观察区间TST不可用 |
+| isleeps_combined | SN97 | `iSLEEPS:SN97` | 2016 | 1750 / 266 | 2565 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN98 | `iSLEEPS:SN98` | 2096 | 1466 / 630 | 2687 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN99 | `iSLEEPS:SN99` | 1659 | 1610 / 49 | 1829 | 所有有效目标区间已知；仅该范围TST可核算 |
+| isleeps_combined | SN100 | `iSLEEPS:SN100` | 959 | 855 / 104 | 1102 | 所有有效目标区间已知；仅该范围TST可核算 |
+
+合计：113条记录，210473个完整已知中心的监督窗口。
+
+读取时必须显式选择人组；相邻窗口、同人资料和重复别名不得跨训练/验证拆分。未准入记录及原因见 [excluded_records.jsonl](excluded_records.jsonl)，完整证据绑定见 [admission.json](admission.json)。

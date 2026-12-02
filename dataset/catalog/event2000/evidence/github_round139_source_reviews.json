@@ -1,0 +1,219 @@
+{
+  "checked_UTC": "2026-12-01T04:20:18.412588+00:00",
+  "repositories_reviewed": 6,
+  "records": [
+    {
+      "work_id": "GH139-CH32_SNORE",
+      "dataset_id": "GH139-CH32_SNORE",
+      "repo": "mushrooommm/-CH32V417-ai-sd-",
+      "source_url": "https://github.com/mushrooommm/-CH32V417-ai-sd-",
+      "status": "NO_VERIFIED_NATIVE_QUARTET",
+      "finding": "Microphone snore-classification device project. Complete2052-entry13.29MBZIP inventory contains SDK/firmware/build artifacts;3BIN files are named compiled device images. RootREADME and report code use snore logs; no original PSG quartet and manual respiratory-event reference established.",
+      "returned_tree_reference_sha": "dbe9bfa2f80cd5a9723b02f1c60b398f0826e13b",
+      "tree_entries": 10,
+      "tree_complete": true,
+      "tree_sha256": "b654a0d840376dc138218054e444853bb38321a2de6f9993a51d927291982b7c",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH139-NATI_UCDDB",
+      "dataset_id": "GH139-NATI_UCDDB",
+      "repo": "Nati-1995/Detecting-Obstructive-Sleep-Apnea-from-Respiratory-Audio-Signals.",
+      "source_url": "https://github.com/Nati-1995/Detecting-Obstructive-Sleep-Apnea-from-Respiratory-Audio-Signals.",
+      "status": "CONFIRMED_EXISTING_UCDDB_MIRROR",
+      "finding": "Entire33895680-byte ucddb003.rec matches the already verified officialUCDDB source SHA256. Respiratory-event text is identical afterCRLF/LF normalization; raw byte hashes differ only because of line endings. DerivedWAV and notebook are not additional original acquisitions.",
+      "returned_tree_reference_sha": "d92afe57baf5a2e58314d282cffff12ca78a20ee",
+      "tree_entries": 8,
+      "tree_complete": true,
+      "tree_sha256": "524182bf7cb646696c54e03bb306c33bf35bcc06f3e0d1e8d1af12ed2f98db4f",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH139-RIP_LUNG_VOLUME",
+      "dataset_id": "GH139-RIP_LUNG_VOLUME",
+      "repo": "nqayyum/Wearable_Respiratory_Sensor_Lung_Volume_Estimation",
+      "source_url": "https://github.com/nqayyum/Wearable_Respiratory_Sensor_Lung_Volume_Estimation",
+      "status": "CODE_ONLY_INPUT_PSG_NOT_DISTRIBUTED",
+      "finding": "Complete repository tree containsMATLAB code andREADME files. OSA analysis asks the operator to select externalEDF and demographicXLSX and load external parameterMAT files. No original waveform or annotations are released in this repository.",
+      "returned_tree_reference_sha": "ee13da356bca1c23e85cda6aeafa173bd307bd55",
+      "tree_entries": 27,
+      "tree_complete": true,
+      "tree_sha256": "babb6e0e31eca8ab142cdaf5456fab2604828e13fa83e4beeaf0e7d2ed1e3967",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH139-VITASYNC",
+      "dataset_id": "GH139-VITASYNC",
+      "repo": "ThennakoonUID/System_for_Detecting_and_Monitoring_Respiratory_System_Related_Diseases_in-Infants_and_Elders-",
+      "source_url": "https://github.com/ThennakoonUID/System_for_Detecting_and_Monitoring_Respiratory_System_Related_Diseases_in-Infants_and_Elders-",
+      "status": "BIDMC_SUMMARY_FEATURES_RULE_LABELS_NO_QUARTET",
+      "finding": "Decoded53rows for53BIDMC patients:SpO2/RR/HR summary statistics and demographics. README defines risk_label by oxygen/respiratory-rate thresholds over5minute windows; these are not manually scored respiratory events or a new sleep cohort. NativeFlow/Thor/Abdo unavailable in published features.",
+      "returned_tree_reference_sha": "06a279d62d5e781596632d7804fd1f0c7289bd9a",
+      "tree_entries": 69,
+      "tree_complete": true,
+      "tree_sha256": "1ee5cb05563d62f27800adb4c6f4d26832d492bc7508c78e1371f6a0b3dea792",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH139-SABICUN",
+      "dataset_id": "GH139-SABICUN",
+      "repo": "Sabicun/S_A-detection",
+      "source_url": "https://github.com/Sabicun/S_A-detection",
+      "status": "DEVICE_CODE_NO_ORIGINAL_RECORDINGS",
+      "finding": "Complete tree has3files:README,device sketch and presentation. Sketch reads hardware signals; there is no released original PSG/respiratory-event file. Hardware monitoring capability is not evidence of a downloadable four-channel dataset.",
+      "returned_tree_reference_sha": "905ae4959d905bfcc50346607ada51eb97dc1caf",
+      "tree_entries": 3,
+      "tree_complete": true,
+      "tree_sha256": "3e026048b5f313f82d495cac0577e45e15d560fcfbb16404f4d75e2e6d47b570",
+      "new_event_admissions": 0
+    },
+    {
+      "work_id": "GH139-BCG_SENSOR",
+      "dataset_id": "GH139-BCG_SENSOR",
+      "repo": "yashbakka/bcg-sleep-sensor",
+      "source_url": "https://github.com/yashbakka/bcg-sleep-sensor",
+      "status": "SINGLE_CHANNEL_SHORT_CAPTURE_NO_EVENT_REFERENCE",
+      "finding": "Fully decoded49798sample rows in the publicCSV:Time[s],Channel0;39.8376seconds at1250Hz. OneBCG signal, no nativeFlow/SpO2/Thor/Abdo and no manual respiratory-event reference. README explicitly describes unvalidated sleep staging; synthetic evaluations cannot provide original human PSG records.",
+      "returned_tree_reference_sha": "0a99dc8b3f8dc9bc10aef807f894a3c1a7589513",
+      "tree_entries": 22,
+      "tree_complete": true,
+      "tree_sha256": "b597359c4e822d923ef4e797e7fdb6f007e4b55f935876f063ba473c0c6beff4",
+      "new_event_admissions": 0
+    }
+  ],
+  "full_text_files_verified": 11,
+  "text_evidence": [
+    {
+      "repo": "mushrooommm/-CH32V417-ai-sd-",
+      "source_path": "README.md",
+      "local_name": "github_text_0.md",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "f04ffa4fb72930a732b1b6c80de1f3f66ed056f8779f24ead802117d3f4d44df",
+      "review_text_bytes": 776
+    },
+    {
+      "repo": "mushrooommm/-CH32V417-ai-sd-",
+      "source_path": "XENON 睡眠监测/snore.py",
+      "local_name": "github_text_1.py",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "56eebc226507508ce22aa3093585c03782290f4a948a92eceb729ff93f791394",
+      "review_text_bytes": 12341
+    },
+    {
+      "repo": "nqayyum/Wearable_Respiratory_Sensor_Lung_Volume_Estimation",
+      "source_path": "README.md",
+      "local_name": "github_text_2.md",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "bd2a6308af67bb6f36e4be77b5bd41c993b3b0a9a29c8834a7dc7a37e831b49c",
+      "review_text_bytes": 184
+    },
+    {
+      "repo": "nqayyum/Wearable_Respiratory_Sensor_Lung_Volume_Estimation",
+      "source_path": "OSA_Patient_Analysis/ReadME.md",
+      "local_name": "github_text_3.md",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "f06546c6f3fc0be576097996d79ac99a89c971035edd8b85fc78d4d047ca5ff3",
+      "review_text_bytes": 369
+    },
+    {
+      "repo": "nqayyum/Wearable_Respiratory_Sensor_Lung_Volume_Estimation",
+      "source_path": "Breathing_Experiments/README.md",
+      "local_name": "github_text_4.md",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "ee3840868bf8f5cfce40a57fe8ad7f7d884c10d351a6566d9cd01c3c31ae4a93",
+      "review_text_bytes": 684
+    },
+    {
+      "repo": "nqayyum/Wearable_Respiratory_Sensor_Lung_Volume_Estimation",
+      "source_path": "OSA_Patient_Analysis/RIP_Signal_Analysis_OSA.m",
+      "local_name": "github_text_5.m",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "c4e03cbdfa3dfa13157c012f54808216c2383292b2c0d5c067e986eed021c352",
+      "review_text_bytes": 48451
+    },
+    {
+      "repo": "ThennakoonUID/System_for_Detecting_and_Monitoring_Respiratory_System_Related_Diseases_in-Infants_and_Elders-",
+      "source_path": "respiratory_ml/README.md",
+      "local_name": "github_text_6.md",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "25cd1830dc9bdad5ec956ea02a739eecf2713edd711c8c11605ed7a2491ec45e",
+      "review_text_bytes": 1569
+    },
+    {
+      "repo": "ThennakoonUID/System_for_Detecting_and_Monitoring_Respiratory_System_Related_Diseases_in-Infants_and_Elders-",
+      "source_path": "respiratory_ml/data/features.csv",
+      "local_name": "github_text_7.csv",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "e92594336d02db408b1079d6b22928074c5a838782cb990e638503f7915168cd",
+      "review_text_bytes": 9314
+    },
+    {
+      "repo": "Sabicun/S_A-detection",
+      "source_path": "README.md",
+      "local_name": "github_text_8.md",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "3cf7f6079aae8a08f560884024e9c8d5c737a1e59504a852867410c0211e8f32",
+      "review_text_bytes": 381
+    },
+    {
+      "repo": "Sabicun/S_A-detection",
+      "source_path": "sleep.ino",
+      "local_name": "github_text_9.ino",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "67939d4a6078c3b55507f42ba4b0b9fec6518d81e3040481a4cf03b2f219530e",
+      "review_text_bytes": 2310
+    },
+    {
+      "repo": "yashbakka/bcg-sleep-sensor",
+      "source_path": "README.md",
+      "local_name": "github_text_10.md",
+      "source_full_text_read": true,
+      "source_line_endings_normalized_for_review": true,
+      "review_text_sha256": "80a05317f987743eb4cd0503bd8df84ccb3580fef7b05a8e11b3763ab9769439",
+      "review_text_bytes": 5699
+    }
+  ],
+  "downloaded_source_files": [
+    {
+      "name": "ucddb003_mirror.rec",
+      "url": "https://raw.githubusercontent.com/Nati-1995/Detecting-Obstructive-Sleep-Apnea-from-Respiratory-Audio-Signals./d92afe57baf5a2e58314d282cffff12ca78a20ee/dataset/ucddb003.rec",
+      "status": 200,
+      "bytes": 33895680,
+      "sha256": "0a71fc60275c78d3917730cc23c2b87d81b44373945121530bd866b00542c406"
+    },
+    {
+      "name": "ucddb003_mirror_respevt.txt",
+      "url": "https://raw.githubusercontent.com/Nati-1995/Detecting-Obstructive-Sleep-Apnea-from-Respiratory-Audio-Signals./d92afe57baf5a2e58314d282cffff12ca78a20ee/dataset/ucddb003_respevt.txt",
+      "status": 200,
+      "bytes": 24139,
+      "sha256": "823870aa534924d2cfafc706a0ca5423ef41713840a8aa77315fcf11a8b43f08"
+    },
+    {
+      "name": "bcg_sample_capture.csv",
+      "url": "https://raw.githubusercontent.com/yashbakka/bcg-sleep-sensor/0a99dc8b3f8dc9bc10aef807f894a3c1a7589513/sample-data/sample_capture.csv",
+      "status": 200,
+      "bytes": 933681,
+      "sha256": "128112d4b33fce29c625a0e891ad80295ec75de2e55e34b9a737bb339a014d08"
+    },
+    {
+      "name": "CH32_source.zip",
+      "url": "https://raw.githubusercontent.com/mushrooommm/-CH32V417-ai-sd-/dbe9bfa2f80cd5a9723b02f1c60b398f0826e13b/CH32H417QEUsaishi2.zip",
+      "status": 200,
+      "bytes": 13292436,
+      "sha256": "3711b943ba743cc1b46d6feb2c0d3737727f7f24d6f520bdb3e947290f539453"
+    }
+  ],
+  "payload_review_evidence": "round139_small_source_payload_review.json",
+  "new_event_admissions_from_new_repository_search": 0,
+  "repository_results_or_archive_members_are_not_dataset_or_record_counts": true
+}

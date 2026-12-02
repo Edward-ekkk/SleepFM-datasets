@@ -1,0 +1,1677 @@
+{
+  "status": "PASS",
+  "method_version": "coarse_then_common_lag_32Hz_v2",
+  "method": "Real source waveforms; all coarse-passing peaks enter +/-12s32Hz FFT without1Hz rejection. At least2 respiratory channels must exceed.995 at ONE shared lag. Correct known37.375s offset required; separated windows checked.",
+  "inputs": {
+    "source_manifest_sha256": "b50dde317bc58d5312561600fad798ceacf7ef2a1b754f67740adfcd33f194df",
+    "template_file_sha256": "e3b400e28d4b78cd7556f79d35ee7431bec254af262520b3e6dda9e6800f168b",
+    "control_script_sha256": "00ae096d99336ffe28d10e68f3be51f32e20c59714224e317595ca094bd84103"
+  },
+  "synthetic_affine_shift_controls": [
+    {
+      "record": "UCDDB:ucddb002",
+      "end_to_end_detected_at_correct_offset": true,
+      "at_least_two_separated_correct_windows": true,
+      "correct_hit_count": 6,
+      "candidate_checks": [
+        {
+          "template_id": 0,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 5340,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 5340,
+          "expected_existing_start_sample32": 170880,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 170880,
+            "candidate_start_seconds": 5340.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999992,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999973,
+              "Thor": 0.9999999999999992,
+              "Abdo": 1.0
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.9999999999999973,
+              "Thor": 0.9999999999999992,
+              "Abdo": 1.0
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 1,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 10980,
+          "coarse_correlation": 0.999998577767327,
+          "coarse_offset_seconds": 10980,
+          "expected_existing_start_sample32": 351360,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 351360,
+            "candidate_start_seconds": 10980.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999992,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999992,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999966
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.9999999999999992,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999966
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 2,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 17160,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 17160,
+          "expected_existing_start_sample32": 549120,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 549120,
+            "candidate_start_seconds": 17160.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999994,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999994,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999976
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.9999999999999994,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999976
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 3,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 4440,
+          "coarse_correlation": 0.9999999599464003,
+          "coarse_offset_seconds": 4440,
+          "expected_existing_start_sample32": 142080,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 142080,
+            "candidate_start_seconds": 4440.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 1.0,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999992
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999992
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 4,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 12480,
+          "coarse_correlation": 0.9999999844456225,
+          "coarse_offset_seconds": 12480,
+          "expected_existing_start_sample32": 399360,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 399360,
+            "candidate_start_seconds": 12480.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 1.0,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.999999999999998,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.999999999999998,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 5,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 17160,
+          "coarse_correlation": 0.999999935664419,
+          "coarse_offset_seconds": 17160,
+          "expected_existing_start_sample32": 549120,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 549120,
+            "candidate_start_seconds": 17160.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999994,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999994,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999976
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.9999999999999994,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999976
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        }
+      ],
+      "shift_seconds": 0.0,
+      "gain": 1.0,
+      "constant_offset": 0.0
+    },
+    {
+      "record": "UCDDB:ucddb002",
+      "end_to_end_detected_at_correct_offset": true,
+      "at_least_two_separated_correct_windows": true,
+      "correct_hit_count": 3,
+      "candidate_checks": [
+        {
+          "template_id": 0,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 5340,
+          "coarse_correlation": 0.948356758548024,
+          "coarse_offset_seconds": 5380,
+          "expected_existing_start_sample32": 172076,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 172076,
+            "candidate_start_seconds": 5377.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999906793,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999997167,
+              "Thor": 0.9999999999906793,
+              "Abdo": 0.9999999999901057
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999997167,
+              "Thor": -0.9999999999906793,
+              "Abdo": -0.9999999999901057
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 1,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 10980,
+          "coarse_correlation": 0.9574993618775973,
+          "coarse_offset_seconds": 11020,
+          "expected_existing_start_sample32": 352556,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 352556,
+            "candidate_start_seconds": 11017.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999926374,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999997623,
+              "Thor": 0.9999999999875351,
+              "Abdo": 0.9999999999926374
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999997623,
+              "Thor": -0.9999999999875351,
+              "Abdo": -0.9999999999926374
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 2,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 17160,
+          "coarse_correlation": 0.9634613422040865,
+          "coarse_offset_seconds": 17200,
+          "expected_existing_start_sample32": 550316,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 550316,
+            "candidate_start_seconds": 17197.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999945809,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999992744,
+              "Thor": 0.9999999999945809,
+              "Abdo": 0.999999999992561
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999992744,
+              "Thor": -0.9999999999945809,
+              "Abdo": -0.999999999992561
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        }
+      ],
+      "shift_seconds": 37.375,
+      "gain": -2.37,
+      "constant_offset": 500.0
+    },
+    {
+      "record": "isleeps_combined:SN15",
+      "end_to_end_detected_at_correct_offset": true,
+      "at_least_two_separated_correct_windows": true,
+      "correct_hit_count": 3,
+      "candidate_checks": [
+        {
+          "template_id": 228,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 3960,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 24880,
+          "expected_existing_start_sample32": 126720,
+          "correct_offset_error_samples": 669622,
+          "correct_multichannel_hit": false,
+          "native32": {
+            "passes_multirespiratory_gate": false,
+            "candidate_start_sample32": 796342,
+            "candidate_start_seconds": 24885.6875,
+            "search_relative_lag_samples": 566,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.23132364618510773,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.2465522080303105,
+              "Thor": 0.15373189857214864,
+              "Abdo": 0.23132364618510773
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.2465522080303105,
+              "Thor": 0.15373189857214864,
+              "Abdo": 0.23132364618510773
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 229,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 16380,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 24930,
+          "expected_existing_start_sample32": 524160,
+          "correct_offset_error_samples": 273396,
+          "correct_multichannel_hit": false,
+          "native32": {
+            "passes_multirespiratory_gate": false,
+            "candidate_start_sample32": 797556,
+            "candidate_start_seconds": 24923.625,
+            "search_relative_lag_samples": 180,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.10598876615074367,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.10598876615074367,
+              "Thor": 0.002920146910028662,
+              "Abdo": 0.10733830419051256
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.10598876615074367,
+              "Thor": -0.002920146910028662,
+              "Abdo": 0.10733830419051256
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 230,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 21660,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 24870,
+          "expected_existing_start_sample32": 693120,
+          "correct_offset_error_samples": 103018,
+          "correct_multichannel_hit": false,
+          "native32": {
+            "passes_multirespiratory_gate": false,
+            "candidate_start_sample32": 796138,
+            "candidate_start_seconds": 24879.3125,
+            "search_relative_lag_samples": 682,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.0792145183842252,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.0792145183842252,
+              "Thor": 0.005649093540742735,
+              "Abdo": 0.08035394447187169
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.0792145183842252,
+              "Thor": -0.005649093540742735,
+              "Abdo": 0.08035394447187169
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 231,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 7140,
+          "coarse_correlation": 0.9999998879120131,
+          "coarse_offset_seconds": 7140,
+          "expected_existing_start_sample32": 228480,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 228480,
+            "candidate_start_seconds": 7140.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 1.0,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.9999999999999987,
+              "Abdo": 1.0
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.9999999999999987,
+              "Abdo": 1.0
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 232,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 9840,
+          "coarse_correlation": 0.9999999201258428,
+          "coarse_offset_seconds": 9840,
+          "expected_existing_start_sample32": 314880,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 314880,
+            "candidate_start_seconds": 9840.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999974,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.999999999999982,
+              "Abdo": 0.9999999999999974
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.999999999999982,
+              "Abdo": 0.9999999999999974
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 233,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 23160,
+          "coarse_correlation": 0.99999945714684,
+          "coarse_offset_seconds": 23160,
+          "expected_existing_start_sample32": 741120,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 741120,
+            "candidate_start_seconds": 23160.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999953,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999953,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999941
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.9999999999999953,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999999941
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        }
+      ],
+      "shift_seconds": 0.0,
+      "gain": 1.0,
+      "constant_offset": 0.0
+    },
+    {
+      "record": "isleeps_combined:SN15",
+      "end_to_end_detected_at_correct_offset": true,
+      "at_least_two_separated_correct_windows": true,
+      "correct_hit_count": 4,
+      "candidate_checks": [
+        {
+          "template_id": 228,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 3960,
+          "coarse_correlation": 0.967113845125284,
+          "coarse_offset_seconds": 4000,
+          "expected_existing_start_sample32": 127916,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 127916,
+            "candidate_start_seconds": 3997.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999998296,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999964,
+              "Thor": 0.9999999999991332,
+              "Abdo": 0.9999999999998296
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999999964,
+              "Thor": -0.9999999999991332,
+              "Abdo": -0.9999999999998296
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 229,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 16380,
+          "coarse_correlation": 0.9974816071792492,
+          "coarse_offset_seconds": 16420,
+          "expected_existing_start_sample32": 525356,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 525356,
+            "candidate_start_seconds": 16417.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999998028,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999862,
+              "Thor": 0.9999999999994886,
+              "Abdo": 0.9999999999998028
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999999862,
+              "Thor": -0.9999999999994886,
+              "Abdo": -0.9999999999998028
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 230,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 21660,
+          "coarse_correlation": 0.9957709380530662,
+          "coarse_offset_seconds": 21700,
+          "expected_existing_start_sample32": 694316,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 694316,
+            "candidate_start_seconds": 21697.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999515,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999875,
+              "Thor": 0.9999999999996197,
+              "Abdo": 0.9999999999999515
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999999875,
+              "Thor": -0.9999999999996197,
+              "Abdo": -0.9999999999999515
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 232,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 9840,
+          "coarse_correlation": 0.9506620650360937,
+          "coarse_offset_seconds": 9880,
+          "expected_existing_start_sample32": 316076,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 316076,
+            "candidate_start_seconds": 9877.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999937,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999937,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999997953
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999999937,
+              "Thor": -1.0,
+              "Abdo": -0.9999999999997953
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        }
+      ],
+      "shift_seconds": 37.375,
+      "gain": -2.37,
+      "constant_offset": 500.0
+    },
+    {
+      "record": "isleeps_combined:SN37",
+      "end_to_end_detected_at_correct_offset": true,
+      "at_least_two_separated_correct_windows": true,
+      "correct_hit_count": 6,
+      "candidate_checks": [
+        {
+          "template_id": 360,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 2820,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 2820,
+          "expected_existing_start_sample32": 90240,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 90240,
+            "candidate_start_seconds": 2820.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999978,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999993,
+              "Thor": 0.9999999999999978,
+              "Abdo": 0.9999999999999963
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.9999999999999993,
+              "Thor": 0.9999999999999978,
+              "Abdo": 0.9999999999999963
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 361,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 6180,
+          "coarse_correlation": 0.9999971838204631,
+          "coarse_offset_seconds": 6180,
+          "expected_existing_start_sample32": 197760,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 197760,
+            "candidate_start_seconds": 6180.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 1.0,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.9999999999999956,
+              "Abdo": 1.0
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.9999999999999956,
+              "Abdo": 1.0
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 362,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 10200,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 10200,
+          "expected_existing_start_sample32": 326400,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 326400,
+            "candidate_start_seconds": 10200.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 1.0,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 363,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 4320,
+          "coarse_correlation": 0.9999999339134917,
+          "coarse_offset_seconds": 4320,
+          "expected_existing_start_sample32": 138240,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 138240,
+            "candidate_start_seconds": 4320.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999433,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999997937,
+              "Thor": 0.9999999999999705,
+              "Abdo": 0.9999999999999433
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.9999999999997937,
+              "Thor": 0.9999999999999705,
+              "Abdo": 0.9999999999999433
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 364,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 7620,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 7620,
+          "expected_existing_start_sample32": 243840,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 243840,
+            "candidate_start_seconds": 7620.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 1.0,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.9999999999999903,
+              "Abdo": 1.0
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.9999999999999903,
+              "Abdo": 1.0
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 365,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 10320,
+          "coarse_correlation": 1.0,
+          "coarse_offset_seconds": 10320,
+          "expected_existing_start_sample32": 330240,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 330240,
+            "candidate_start_seconds": 10320.0,
+            "search_relative_lag_samples": 384,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 1.0,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.9999999999999958,
+              "Abdo": 1.0
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 0.9999999999999958,
+              "Abdo": 1.0
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        }
+      ],
+      "shift_seconds": 0.0,
+      "gain": 1.0,
+      "constant_offset": 0.0
+    },
+    {
+      "record": "isleeps_combined:SN37",
+      "end_to_end_detected_at_correct_offset": true,
+      "at_least_two_separated_correct_windows": true,
+      "correct_hit_count": 4,
+      "candidate_checks": [
+        {
+          "template_id": 360,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 2820,
+          "coarse_correlation": 0.9666369848895168,
+          "coarse_offset_seconds": 2860,
+          "expected_existing_start_sample32": 91436,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 91436,
+            "candidate_start_seconds": 2857.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999998935,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999998935,
+              "Thor": 0.9999999999999372,
+              "Abdo": 0.9999999999996785
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999998935,
+              "Thor": -0.9999999999999372,
+              "Abdo": -0.9999999999996785
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 361,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 6180,
+          "coarse_correlation": 0.949773651513436,
+          "coarse_offset_seconds": 6220,
+          "expected_existing_start_sample32": 198956,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 198956,
+            "candidate_start_seconds": 6217.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999998536,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999998536,
+              "Thor": 0.999999999999986,
+              "Abdo": 0.9999999999992077
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999998536,
+              "Thor": -0.999999999999986,
+              "Abdo": -0.9999999999992077
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 362,
+          "feature": "SpO2_mean",
+          "source_template_start_seconds": 10200,
+          "coarse_correlation": 0.9449271974881573,
+          "coarse_offset_seconds": 4040,
+          "expected_existing_start_sample32": 327596,
+          "correct_offset_error_samples": -197962,
+          "correct_multichannel_hit": false,
+          "native32": {
+            "passes_multirespiratory_gate": false,
+            "candidate_start_sample32": 129634,
+            "candidate_start_seconds": 4051.0625,
+            "search_relative_lag_samples": 738,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.123467972322615,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.010004268702229606,
+              "Thor": 0.123467972322615,
+              "Abdo": 0.14648566018638498
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": 0.010004268702229606,
+              "Thor": 0.123467972322615,
+              "Abdo": 0.14648566018638498
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 363,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 4320,
+          "coarse_correlation": 0.9879460528803641,
+          "coarse_offset_seconds": 4360,
+          "expected_existing_start_sample32": 139436,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 139436,
+            "candidate_start_seconds": 4357.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999997398,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999997398,
+              "Thor": 1.0,
+              "Abdo": 0.9999999999996766
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999997398,
+              "Thor": -1.0,
+              "Abdo": -0.9999999999996766
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        },
+        {
+          "template_id": 365,
+          "feature": "Thor_abs_derivative_envelope",
+          "source_template_start_seconds": 10320,
+          "coarse_correlation": 0.9682029235996683,
+          "coarse_offset_seconds": 10360,
+          "expected_existing_start_sample32": 331436,
+          "correct_offset_error_samples": 0,
+          "correct_multichannel_hit": true,
+          "native32": {
+            "passes_multirespiratory_gate": true,
+            "candidate_start_sample32": 331436,
+            "candidate_start_seconds": 10357.375,
+            "search_relative_lag_samples": 300,
+            "reference_samples": 19200,
+            "search_samples": 19968,
+            "correlation_threshold": 0.995,
+            "minimum_channels": 2,
+            "minimum_pairwise_valid_fraction": 0.99,
+            "shared_lag_score": 0.9999999999999551,
+            "channel_absolute_correlations_at_common_lag": {
+              "Flow": 0.9999999999999941,
+              "Thor": 0.9999999999999551,
+              "Abdo": 0.9999999999998086
+            },
+            "channel_signed_correlations_at_common_lag": {
+              "Flow": -0.9999999999999941,
+              "Thor": -0.9999999999999551,
+              "Abdo": -0.9999999999998086
+            },
+            "channel_pairwise_valid_fraction_at_common_lag": {
+              "Flow": 1.0,
+              "Thor": 1.0,
+              "Abdo": 1.0
+            },
+            "channels_passing_at_common_lag": [
+              "Flow",
+              "Thor",
+              "Abdo"
+            ],
+            "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+          }
+        }
+      ],
+      "shift_seconds": 37.375,
+      "gain": -2.37,
+      "constant_offset": 500.0
+    }
+  ],
+  "real_SN15_SN28_alias": {
+    "record": "isleeps_combined:SN28",
+    "end_to_end_detected_at_correct_offset": true,
+    "at_least_two_separated_correct_windows": true,
+    "correct_hit_count": 3,
+    "candidate_checks": [
+      {
+        "template_id": 306,
+        "feature": "SpO2_mean",
+        "source_template_start_seconds": 3960,
+        "coarse_correlation": 1.0,
+        "coarse_offset_seconds": 24880,
+        "expected_existing_start_sample32": 126720,
+        "correct_offset_error_samples": 669622,
+        "correct_multichannel_hit": false,
+        "native32": {
+          "passes_multirespiratory_gate": false,
+          "candidate_start_sample32": 796342,
+          "candidate_start_seconds": 24885.6875,
+          "search_relative_lag_samples": 566,
+          "reference_samples": 19200,
+          "search_samples": 19968,
+          "correlation_threshold": 0.995,
+          "minimum_channels": 2,
+          "minimum_pairwise_valid_fraction": 0.99,
+          "shared_lag_score": 0.23132364618510773,
+          "channel_absolute_correlations_at_common_lag": {
+            "Flow": 0.2465522080303105,
+            "Thor": 0.15373189857214864,
+            "Abdo": 0.23132364618510773
+          },
+          "channel_signed_correlations_at_common_lag": {
+            "Flow": 0.2465522080303105,
+            "Thor": 0.15373189857214864,
+            "Abdo": 0.23132364618510773
+          },
+          "channel_pairwise_valid_fraction_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 1.0,
+            "Abdo": 1.0
+          },
+          "channels_passing_at_common_lag": [],
+          "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+        }
+      },
+      {
+        "template_id": 307,
+        "feature": "SpO2_mean",
+        "source_template_start_seconds": 16380,
+        "coarse_correlation": 1.0,
+        "coarse_offset_seconds": 24930,
+        "expected_existing_start_sample32": 524160,
+        "correct_offset_error_samples": 273396,
+        "correct_multichannel_hit": false,
+        "native32": {
+          "passes_multirespiratory_gate": false,
+          "candidate_start_sample32": 797556,
+          "candidate_start_seconds": 24923.625,
+          "search_relative_lag_samples": 180,
+          "reference_samples": 19200,
+          "search_samples": 19968,
+          "correlation_threshold": 0.995,
+          "minimum_channels": 2,
+          "minimum_pairwise_valid_fraction": 0.99,
+          "shared_lag_score": 0.10598876615074367,
+          "channel_absolute_correlations_at_common_lag": {
+            "Flow": 0.10598876615074367,
+            "Thor": 0.002920146910028662,
+            "Abdo": 0.10733830419051256
+          },
+          "channel_signed_correlations_at_common_lag": {
+            "Flow": 0.10598876615074367,
+            "Thor": -0.002920146910028662,
+            "Abdo": 0.10733830419051256
+          },
+          "channel_pairwise_valid_fraction_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 1.0,
+            "Abdo": 1.0
+          },
+          "channels_passing_at_common_lag": [],
+          "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+        }
+      },
+      {
+        "template_id": 308,
+        "feature": "SpO2_mean",
+        "source_template_start_seconds": 21660,
+        "coarse_correlation": 1.0,
+        "coarse_offset_seconds": 24870,
+        "expected_existing_start_sample32": 693120,
+        "correct_offset_error_samples": 103018,
+        "correct_multichannel_hit": false,
+        "native32": {
+          "passes_multirespiratory_gate": false,
+          "candidate_start_sample32": 796138,
+          "candidate_start_seconds": 24879.3125,
+          "search_relative_lag_samples": 682,
+          "reference_samples": 19200,
+          "search_samples": 19968,
+          "correlation_threshold": 0.995,
+          "minimum_channels": 2,
+          "minimum_pairwise_valid_fraction": 0.99,
+          "shared_lag_score": 0.0792145183842252,
+          "channel_absolute_correlations_at_common_lag": {
+            "Flow": 0.0792145183842252,
+            "Thor": 0.005649093540742735,
+            "Abdo": 0.08035394447187169
+          },
+          "channel_signed_correlations_at_common_lag": {
+            "Flow": 0.0792145183842252,
+            "Thor": -0.005649093540742735,
+            "Abdo": 0.08035394447187169
+          },
+          "channel_pairwise_valid_fraction_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 1.0,
+            "Abdo": 1.0
+          },
+          "channels_passing_at_common_lag": [],
+          "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+        }
+      },
+      {
+        "template_id": 309,
+        "feature": "Thor_abs_derivative_envelope",
+        "source_template_start_seconds": 7140,
+        "coarse_correlation": 0.9999998879120131,
+        "coarse_offset_seconds": 7140,
+        "expected_existing_start_sample32": 228480,
+        "correct_offset_error_samples": 0,
+        "correct_multichannel_hit": true,
+        "native32": {
+          "passes_multirespiratory_gate": true,
+          "candidate_start_sample32": 228480,
+          "candidate_start_seconds": 7140.0,
+          "search_relative_lag_samples": 384,
+          "reference_samples": 19200,
+          "search_samples": 19968,
+          "correlation_threshold": 0.995,
+          "minimum_channels": 2,
+          "minimum_pairwise_valid_fraction": 0.99,
+          "shared_lag_score": 1.0,
+          "channel_absolute_correlations_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 0.9999999999999987,
+            "Abdo": 1.0
+          },
+          "channel_signed_correlations_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 0.9999999999999987,
+            "Abdo": 1.0
+          },
+          "channel_pairwise_valid_fraction_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 1.0,
+            "Abdo": 1.0
+          },
+          "channels_passing_at_common_lag": [
+            "Flow",
+            "Thor",
+            "Abdo"
+          ],
+          "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+        }
+      },
+      {
+        "template_id": 310,
+        "feature": "Thor_abs_derivative_envelope",
+        "source_template_start_seconds": 9840,
+        "coarse_correlation": 0.9999999201258428,
+        "coarse_offset_seconds": 9840,
+        "expected_existing_start_sample32": 314880,
+        "correct_offset_error_samples": 0,
+        "correct_multichannel_hit": true,
+        "native32": {
+          "passes_multirespiratory_gate": true,
+          "candidate_start_sample32": 314880,
+          "candidate_start_seconds": 9840.0,
+          "search_relative_lag_samples": 384,
+          "reference_samples": 19200,
+          "search_samples": 19968,
+          "correlation_threshold": 0.995,
+          "minimum_channels": 2,
+          "minimum_pairwise_valid_fraction": 0.99,
+          "shared_lag_score": 0.9999999999999974,
+          "channel_absolute_correlations_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 0.999999999999982,
+            "Abdo": 0.9999999999999974
+          },
+          "channel_signed_correlations_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 0.999999999999982,
+            "Abdo": 0.9999999999999974
+          },
+          "channel_pairwise_valid_fraction_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 1.0,
+            "Abdo": 1.0
+          },
+          "channels_passing_at_common_lag": [
+            "Flow",
+            "Thor",
+            "Abdo"
+          ],
+          "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+        }
+      },
+      {
+        "template_id": 311,
+        "feature": "Thor_abs_derivative_envelope",
+        "source_template_start_seconds": 23160,
+        "coarse_correlation": 0.99999945714684,
+        "coarse_offset_seconds": 23160,
+        "expected_existing_start_sample32": 741120,
+        "correct_offset_error_samples": 0,
+        "correct_multichannel_hit": true,
+        "native32": {
+          "passes_multirespiratory_gate": true,
+          "candidate_start_sample32": 741120,
+          "candidate_start_seconds": 23160.0,
+          "search_relative_lag_samples": 384,
+          "reference_samples": 19200,
+          "search_samples": 19968,
+          "correlation_threshold": 0.995,
+          "minimum_channels": 2,
+          "minimum_pairwise_valid_fraction": 0.99,
+          "shared_lag_score": 0.9999999999999953,
+          "channel_absolute_correlations_at_common_lag": {
+            "Flow": 0.9999999999999953,
+            "Thor": 1.0,
+            "Abdo": 0.9999999999999941
+          },
+          "channel_signed_correlations_at_common_lag": {
+            "Flow": 0.9999999999999953,
+            "Thor": 1.0,
+            "Abdo": 0.9999999999999941
+          },
+          "channel_pairwise_valid_fraction_at_common_lag": {
+            "Flow": 1.0,
+            "Thor": 1.0,
+            "Abdo": 1.0
+          },
+          "channels_passing_at_common_lag": [
+            "Flow",
+            "Thor",
+            "Abdo"
+          ],
+          "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+        }
+      }
+    ],
+    "all_four_full_physical32_signal_arrays_equal": true
+  },
+  "shared_SpO2_step_independent_respiration_rejected": true,
+  "constant_multichannel_rejected": true,
+  "negative_controls": {
+    "shared_oxygen_only": {
+      "passes_multirespiratory_gate": false,
+      "candidate_start_sample32": 579,
+      "candidate_start_seconds": 18.09375,
+      "search_relative_lag_samples": 579,
+      "reference_samples": 19200,
+      "search_samples": 19968,
+      "correlation_threshold": 0.995,
+      "minimum_channels": 2,
+      "minimum_pairwise_valid_fraction": 0.99,
+      "shared_lag_score": 0.021997038226098217,
+      "channel_absolute_correlations_at_common_lag": {
+        "Flow": 0.008394525396494342,
+        "Thor": 0.021997038226098217,
+        "Abdo": 0.024824804761294263
+      },
+      "channel_signed_correlations_at_common_lag": {
+        "Flow": -0.008394525396494342,
+        "Thor": -0.021997038226098217,
+        "Abdo": 0.024824804761294263
+      },
+      "channel_pairwise_valid_fraction_at_common_lag": {
+        "Flow": 1.0,
+        "Thor": 1.0,
+        "Abdo": 1.0
+      },
+      "channels_passing_at_common_lag": [],
+      "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+    },
+    "all_constant": {
+      "passes_multirespiratory_gate": false,
+      "candidate_start_sample32": 0,
+      "candidate_start_seconds": 0.0,
+      "search_relative_lag_samples": 0,
+      "reference_samples": 19200,
+      "search_samples": 19968,
+      "correlation_threshold": 0.995,
+      "minimum_channels": 2,
+      "minimum_pairwise_valid_fraction": 0.99,
+      "shared_lag_score": 0.0,
+      "channel_absolute_correlations_at_common_lag": {
+        "Flow": 0.0,
+        "Thor": 0.0,
+        "Abdo": 0.0
+      },
+      "channel_signed_correlations_at_common_lag": {
+        "Flow": 0.0,
+        "Thor": 0.0,
+        "Abdo": 0.0
+      },
+      "channel_pairwise_valid_fraction_at_common_lag": {
+        "Flow": 1.0,
+        "Thor": 1.0,
+        "Abdo": 1.0
+      },
+      "channels_passing_at_common_lag": [],
+      "decision_scope": "Candidate confirmation only; full duplicate determination also needs consistent offsets across separated windows or full waveform identity."
+    }
+  },
+  "limitations": [
+    "Controls cover these records/transforms, not every partial crop or nonlinear preprocessing.",
+    "Production screening should retain all qualifying local peaks; this control uses the existing coarse maximum per template.",
+    "A native32 candidate is not a final duplicate assertion; confirm separated consistent offsets/full waveform identity."
+  ],
+  "source_waveforms_modified": false,
+  "source_labels_or_outcomes_read": false,
+  "models_or_training_run": false
+}

@@ -1,0 +1,107 @@
+{
+  "checked_UTC": "2026-12-01T07:18:00.949837+00:00",
+  "live_snapshot_checked_epoch": 1796109305.8826044,
+  "status": "ACTIVE_NEXT7_ACQUISITION_AND_SOURCE_DISCOVERY",
+  "event_records": 1474,
+  "remaining_to_2000": 526,
+  "inference_records_not_target": 1612,
+  "new_admitted_originals_this_round": 0,
+  "published_legacy_originals": 7,
+  "unadmitted_legacy_originals": 11,
+  "eligible_unadmitted_legacy_candidates": 7,
+  "manual_provenance_holds": 4,
+  "required_next_public_admission_count": 1612,
+  "pending_GitHub_repositories": 258,
+  "github_next_queue": "github_round147_pending_candidates.json",
+  "next7_download": {
+    "status": "RUNNING",
+    "selected_version": "V1",
+    "selected_records": [
+      "00001077-100507",
+      "00001167-100507",
+      "00001075-100507",
+      "00001165-100507",
+      "00001002-100507",
+      "00001055-100507",
+      "00000993-100507"
+    ],
+    "planned_objects": 45,
+    "planned_bytes": 24345826849,
+    "verified_objects": 6,
+    "verified_bytes": 2150499540,
+    "complete_records": [],
+    "failures": [],
+    "elapsed_seconds": 1492.343266248703,
+    "experiment_ready": false
+  },
+  "next7_build": {
+    "status": "RUNNING",
+    "selected": 7,
+    "processed": 0,
+    "candidate_math_CPU_pass": 0,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "next7_screen": {
+    "status": "NEXT7_DUPLICATE_SCREEN_QUEUE_RUNNING",
+    "prefix": "psgaudio_legacy_next7_batch",
+    "script_sha256": "fd7cf15657058e37db011869a3e6cc6d8ca1af74496c4c61be8b6b7764d98d5f",
+    "required_public_admissions_count": 1611,
+    "required_public_admissions_sha256": "7404b4775b429a60679c5dc8a3de2081f181c3ac77d23af50582b490ed49f685",
+    "candidate_code_proof_sha256": "f5785c01b42b6f3dc5059456f66ff2730016aff8a76f70acb40dfca9413441ce",
+    "extra_candidate_roots": 8,
+    "alias_is_not_an_additional_dataset": true
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": false
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": false
+    },
+    {
+      "role": "next7_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": false
+    },
+    {
+      "role": "failed_object_repair1012",
+      "confirmed_live": false
+    },
+    {
+      "role": "failed_object_repair1049",
+      "confirmed_live": false
+    },
+    {
+      "role": "next7_download",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_dedup_coordinator",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_screen_queue",
+      "confirmed_live": true
+    }
+  ],
+  "known_task_jobs_running": 5,
+  "comparison_scope_note": "Queue launched with1611 registry, but first8 comparison root includes newly admitted1496. Final release must prove complete latest1612 registry coverage and any later admissions. Eight complete first8 candidates yield7 admissions;1184 remains manual-provenance HOLD.",
+  "next_steps": [
+    "Continue live next7 original download and native/CURRENT/dedup validation; no admission based on process liveness or candidate math alone.",
+    "Continue primary paper attachments and unreviewed repositories.",
+    "Keep all current baseline/private-cohort and public-registry dedup gates; no duplicate versions or windows counted."
+  ],
+  "experiment_ready_modified": false,
+  "no_training_or_split_changes": true
+}

@@ -1,0 +1,84 @@
+{
+  "status": "COMPLETE_DUPLICATE_REVIEW_NOT_FINAL_ADMISSION",
+  "query_records": 1,
+  "query_templates": 6,
+  "baseline_records": 5542,
+  "baseline_cohort_counts": {
+    "mesa": 1874,
+    "mros1": 2738,
+    "mros2": 930
+  },
+  "public_waveform_target_records": 1608,
+  "public_target_groups": {
+    "previous_public": 305,
+    "new_candidates": 1303
+  },
+  "previous_public_exact_source_records": 317,
+  "labels_used_for_templates": false,
+  "coarse_peaks": 28119,
+  "native_peaks_checked": 28113,
+  "native32_candidates": 0,
+  "strong_candidates": 0,
+  "peak_cap": null,
+  "method": "three600s_regions_two_features_all_coarse_peaks_all_native32_lags",
+  "coarse_thresholds": {
+    "SpO2_mean": 0.9,
+    "Thor_abs_derivative": 0.85
+  },
+  "single_resp_review_threshold": 0.95,
+  "two_resp_shared_lag_strong_threshold": 0.995,
+  "record_decisions": [
+    {
+      "dataset_id": "PSG_AUDIO",
+      "record_id": "00001004-100507",
+      "candidate_receipt_sha256": "633de677d64c205358224531a1e287b3217ea0965c24fdd65ba3db44b7f76f88",
+      "all_three_temporal_regions_screened": true,
+      "template_count": 6,
+      "native32_candidate_count": 0,
+      "strong_candidate_count": 0,
+      "exact_signal_identity_hits": 0,
+      "unresolved_candidate": false,
+      "duplicate_review": "PASS",
+      "reason": "No exact identity or qualifying native32 candidate in the complete bounded screen."
+    }
+  ],
+  "controls": {
+    "status": "PASS",
+    "batch_sha256": "6e9f4b17ae2590775025330065dbd3a0bf26c30992aafe55f4b91258cf0c3395",
+    "positive_controls": [
+      {
+        "record_id": "00001004-100507",
+        "shift_seconds": 0,
+        "gain": 1,
+        "offset": 0,
+        "separated_hits": 6
+      },
+      {
+        "record_id": "00001004-100507",
+        "shift_seconds": 37.375,
+        "gain": -2.37,
+        "offset": 500,
+        "separated_hits": 6
+      }
+    ],
+    "shared_oxygen_only_not_duplicate": true,
+    "constant_not_duplicate": true
+  },
+  "experiment_ready": false,
+  "evidence_sha256": {
+    "batch.json": "6e9f4b17ae2590775025330065dbd3a0bf26c30992aafe55f4b91258cf0c3395",
+    "baseline_progress.json": "be52aa3884c98ec3334f9d00c8a6f8381cc2736de31b71ce50e12f9a664e8e7d",
+    "public_progress.json": "77ccb1c2840f97782ba89a68c676b2f61c63ad8d793aae6c69469ff5c9c38391",
+    "public_targets.json": "e604bbe362fb03831b672f2394e85a55821a6876a0178d6795b0c7c56e885408",
+    "controls.json": "f58226fcbe680b6c7363c156b907965f881f3de970e271ce649a1f1a107c9a90"
+  },
+  "previous_public_exact_manifest_sha256": "364b975d90423a4b02758440f100de02ec5e6caf72e2afc4a8cc9c023b5efd33",
+  "review_script_sha256": "99a8a25139cfee1f9c2ad1c6737d1746a3846918b92467d5208cc6f8fa5501a0",
+  "protected_target_identifiers_paths_fingerprint_lists_published": false,
+  "limitations": [
+    "Only selected600s query regions, not proof against arbitrary short crops, nonlinear time warps or different-night same-person overlap.",
+    "Full waveform comparison covers the5542current registered MESA/MrOS sources; full SHHS waveform screening has not been performed.",
+    "Native file hashes are compared only where a source signal container fingerprint exists; HDF/WFDB versus EDF identity requires waveform comparisons.",
+    "All candidate hits stay HOLD until independent resolution; this review does not itself authorize experiment-ready admission."
+  ]
+}

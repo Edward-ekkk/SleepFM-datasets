@@ -1,0 +1,70 @@
+{
+  "schema": "native_current_window_admission_v1",
+  "protocol": "native_current_window_v1",
+  "status": "FINAL",
+  "registry_hashes": {
+    "experiment_ready/registry.jsonl": "94f0333997b9ce9de496b11bb5da8353023d0cffc24dbfb08daea0717de2b9df",
+    "experiment_ready/inference_registry.jsonl": "94f0333997b9ce9de496b11bb5da8353023d0cffc24dbfb08daea0717de2b9df",
+    "experiment_ready/all_records.jsonl": "4aa3f7f21eea8aa7333069e9151590df90d26e89119ee2c74e601e779ba4ff9d",
+    "experiment_ready/excluded_records.jsonl": "8a9ff37828739ace0506feb6119a688c3d9d47d20da7ab793a6806938c582ece"
+  },
+  "payload_manifest_path": "experiment_ready/payloads.jsonl",
+  "payload_manifest_sha256": "6c1dbe3270a8be9179e8e1092228c6c51f364c302a7cc535ca4e33a7ad63587b",
+  "counts": {
+    "registry.jsonl": 113,
+    "inference_registry.jsonl": 113,
+    "all_records.jsonl": 125,
+    "excluded_records.jsonl": 12,
+    "manual_sleep_reference_records": 88,
+    "manual_sleep_fully_known_observed_records": 81,
+    "manual_sleep_partially_known_observed_records": 7,
+    "event_supervised_windows": 210473,
+    "signal_only_inference_windows": 253319,
+    "class_counts": [
+      176533,
+      33940
+    ],
+    "by_dataset": {
+      "UCDDB": {
+        "event_ready_records": 25,
+        "excluded_records": 0,
+        "supervised_windows": 57093,
+        "class_counts": [
+          50897,
+          6196
+        ]
+      },
+      "isleeps_combined": {
+        "event_ready_records": 88,
+        "excluded_records": 12,
+        "supervised_windows": 153380,
+        "class_counts": [
+          125636,
+          27744
+        ]
+      }
+    }
+  },
+  "admission_evidence": [
+    {
+      "kind": "source_clock",
+      "path": "experiment_ready/evidence/source_records.jsonl",
+      "sha256": "c63e5648f9442b3abae0dba1a0abf527c87e91130cfcaafc24492c9d437b9f9e"
+    },
+    {
+      "kind": "duplicate_screen",
+      "path": "experiment_ready/evidence/mesa_mros_duplicate_screen.json",
+      "sha256": "85a3797cba840b42da953ef1f3b5fd8b0010496ffdc9c90b39c2520d5fbb6c6f"
+    },
+    {
+      "kind": "additional_source_signal_quality",
+      "path": "experiment_ready/evidence/new_candidate_signal_review.json",
+      "sha256": "b6facf82af06a050190bef4a2962843bf8328b83cb98ee20c4f85da1ed3037f5"
+    }
+  ],
+  "clinical_ahi3a_equivalence_confirmed": false,
+  "whole_night_official_AHI_verified": false,
+  "existing_frozen_splits_changed": false,
+  "training_started": false,
+  "scope": "Source-native respiratory-window experiment with CURRENT TimeBase tensor/target geometry. Separately admitted manual sleep applies only to matched known observation intervals."
+}

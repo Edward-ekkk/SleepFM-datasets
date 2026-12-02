@@ -1,0 +1,852 @@
+{
+  "dataset_id": "APNEA_ECG",
+  "source_url": "https://physionet.org/content/apnea-ecg/1.0.0/",
+  "downloaded_files": 421,
+  "downloaded_bytes": 608943081,
+  "all_expected_files_size_verified": true,
+  "official_sha256_checked_files": 383,
+  "files_absent_from_older_official_checksum_list": [
+    "SHA256SUMS.txt",
+    "annotations.html",
+    "test-dataset-annos.txt",
+    "x01.apn",
+    "x02.apn",
+    "x03.apn",
+    "x04.apn",
+    "x05.apn",
+    "x06.apn",
+    "x07.apn",
+    "x08.apn",
+    "x09.apn",
+    "x10.apn",
+    "x11.apn",
+    "x12.apn",
+    "x13.apn",
+    "x14.apn",
+    "x15.apn",
+    "x16.apn",
+    "x17.apn",
+    "x18.apn",
+    "x19.apn",
+    "x20.apn",
+    "x21.apn",
+    "x22.apn",
+    "x23.apn",
+    "x24.apn",
+    "x25.apn",
+    "x26.apn",
+    "x27.apn",
+    "x28.apn",
+    "x29.apn",
+    "x30.apn",
+    "x31.apn",
+    "x32.apn",
+    "x33.apn",
+    "x34.apn",
+    "x35.apn"
+  ],
+  "official_sha256_failures": [],
+  "unique_ecg_recordings": 70,
+  "learning_recordings": 35,
+  "test_recordings": 35,
+  "respiration_companion_records": 8,
+  "wfdb_header_views": 86,
+  "unique_dat_payloads": 78,
+  "all_78_signal_payloads_fully_decoded": true,
+  "decoded_apnea_annotation_files": 86,
+  "decoded_qrs_annotation_files": 78,
+  "decoded_text_files": 179,
+  "minute_labels_public_recordings": 70,
+  "all_35_test_binary_labels_match_public_text": true,
+  "minute_annotations_total": 34313,
+  "label_counts": {
+    "N": 21249,
+    "A": 13064
+  },
+  "total_ecg_hours": 573.6777777777778,
+  "all_native_signal_checksums_match": true,
+  "source_provided_ahi_records": 70,
+  "person_count_verified": false,
+  "exact_full_ecg_duplicates": [],
+  "known_overlapping_duplicate": {
+    "records": [
+      "c05",
+      "c06"
+    ],
+    "c05_start_seconds_relative_to_c06": 80,
+    "samples_compared": 2793000,
+    "fraction_identical_digital_samples": 1.0,
+    "entire_overlap_identical": true,
+    "source_reported_same_original_recording": true
+  },
+  "potential_same_person_groups_from_matching_demographics": [
+    [
+      "a01",
+      "a14"
+    ],
+    [
+      "a02",
+      "x14"
+    ],
+    [
+      "a03",
+      "x19"
+    ],
+    [
+      "a04",
+      "a12"
+    ],
+    [
+      "a05",
+      "a10",
+      "a20",
+      "x07"
+    ],
+    [
+      "a06",
+      "x15"
+    ],
+    [
+      "a07",
+      "a16",
+      "x01",
+      "x30"
+    ],
+    [
+      "a08",
+      "a13",
+      "x20"
+    ],
+    [
+      "a09",
+      "a18"
+    ],
+    [
+      "a15",
+      "x27",
+      "x28"
+    ],
+    [
+      "a17",
+      "x12"
+    ],
+    [
+      "a19",
+      "x05",
+      "x08",
+      "x25"
+    ],
+    [
+      "b01",
+      "x03"
+    ],
+    [
+      "b02",
+      "b03",
+      "x16",
+      "x21"
+    ],
+    [
+      "b04",
+      "c08"
+    ],
+    [
+      "b05",
+      "x11"
+    ],
+    [
+      "c01",
+      "x35"
+    ],
+    [
+      "c02",
+      "c09"
+    ],
+    [
+      "c03",
+      "x04"
+    ],
+    [
+      "c04",
+      "x29"
+    ],
+    [
+      "c05",
+      "x33"
+    ],
+    [
+      "c07",
+      "x34"
+    ],
+    [
+      "c10",
+      "x18"
+    ],
+    [
+      "x06",
+      "x24"
+    ],
+    [
+      "x09",
+      "x23"
+    ],
+    [
+      "x13",
+      "x26"
+    ],
+    [
+      "x17",
+      "x22"
+    ],
+    [
+      "x31",
+      "x32"
+    ]
+  ],
+  "potential_groups_are_not_verified_identity": true,
+  "conservative_split_components": [
+    [
+      "a01",
+      "a14"
+    ],
+    [
+      "a02",
+      "x14"
+    ],
+    [
+      "a03",
+      "x19"
+    ],
+    [
+      "a04",
+      "a12"
+    ],
+    [
+      "a05",
+      "a10",
+      "a20",
+      "x07"
+    ],
+    [
+      "a06",
+      "x15"
+    ],
+    [
+      "a07",
+      "a16",
+      "x01",
+      "x30"
+    ],
+    [
+      "a08",
+      "a13",
+      "x20"
+    ],
+    [
+      "a09",
+      "a18"
+    ],
+    [
+      "a15",
+      "x27",
+      "x28"
+    ],
+    [
+      "a17",
+      "x12"
+    ],
+    [
+      "a19",
+      "x05",
+      "x08",
+      "x25"
+    ],
+    [
+      "b01",
+      "x03"
+    ],
+    [
+      "b02",
+      "b03",
+      "x16",
+      "x21"
+    ],
+    [
+      "b04",
+      "c08"
+    ],
+    [
+      "b05",
+      "x11"
+    ],
+    [
+      "c01",
+      "x35"
+    ],
+    [
+      "c02",
+      "c09"
+    ],
+    [
+      "c03",
+      "x04"
+    ],
+    [
+      "c04",
+      "x29"
+    ],
+    [
+      "c05",
+      "c06",
+      "x33"
+    ],
+    [
+      "c07",
+      "x34"
+    ],
+    [
+      "c10",
+      "x18"
+    ],
+    [
+      "x06",
+      "x24"
+    ],
+    [
+      "x09",
+      "x23"
+    ],
+    [
+      "x13",
+      "x26"
+    ],
+    [
+      "x17",
+      "x22"
+    ],
+    [
+      "x31",
+      "x32"
+    ]
+  ],
+  "cross_challenge_split_components": [
+    [
+      "a02",
+      "x14"
+    ],
+    [
+      "a03",
+      "x19"
+    ],
+    [
+      "a05",
+      "a10",
+      "a20",
+      "x07"
+    ],
+    [
+      "a06",
+      "x15"
+    ],
+    [
+      "a07",
+      "a16",
+      "x01",
+      "x30"
+    ],
+    [
+      "a08",
+      "a13",
+      "x20"
+    ],
+    [
+      "a15",
+      "x27",
+      "x28"
+    ],
+    [
+      "a17",
+      "x12"
+    ],
+    [
+      "a19",
+      "x05",
+      "x08",
+      "x25"
+    ],
+    [
+      "b01",
+      "x03"
+    ],
+    [
+      "b02",
+      "b03",
+      "x16",
+      "x21"
+    ],
+    [
+      "b05",
+      "x11"
+    ],
+    [
+      "c01",
+      "x35"
+    ],
+    [
+      "c03",
+      "x04"
+    ],
+    [
+      "c04",
+      "x29"
+    ],
+    [
+      "c05",
+      "c06",
+      "x33"
+    ],
+    [
+      "c07",
+      "x34"
+    ],
+    [
+      "c10",
+      "x18"
+    ]
+  ],
+  "current_joint_ahi_training_ready": false,
+  "minute_ecg_auxiliary_parser_pass_records": 70,
+  "license": "ODC-By-1.0",
+  "limitations": [
+    "Minute labels mark presence, not number/duration of events; apnea-positive minutes/hour is not AHI",
+    "Machine QRS labels are unaudited",
+    "Eight respiration payloads are companion signals, not eight new patients",
+    "Subject IDs absent; c05/c06 overlap is verified and demographic-match clusters flag potential leakage",
+    "ECG and companion respiratory lengths differ slightly; trim/mask rather than silently pad"
+  ],
+  "downloaded_code_executed": false,
+  "raw_files_modified": false,
+  "records_with_summary_table_count_mismatch": 70,
+  "table_count_differences": [
+    {
+      "record_id": "a01",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a02",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a03",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a04",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a05",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a06",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a07",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a08",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a09",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a10",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a11",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a12",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a13",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a14",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a15",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a16",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a17",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a18",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a19",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "a20",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "b01",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "b02",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "b03",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "b04",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "b05",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "c01",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "c02",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "c03",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "c04",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "c05",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "c06",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "c07",
+      "total": 25,
+      "N": 25,
+      "A": 0
+    },
+    {
+      "record_id": "c08",
+      "total": 22,
+      "N": 22,
+      "A": 0
+    },
+    {
+      "record_id": "c09",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "c10",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x01",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x02",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x03",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x04",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x05",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x06",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x07",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x08",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x09",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x10",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x11",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x12",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x13",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x14",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x15",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x16",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x17",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x18",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x19",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x20",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x21",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x22",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x23",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x24",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x25",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x26",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x27",
+      "total": 1,
+      "N": 0,
+      "A": 1
+    },
+    {
+      "record_id": "x28",
+      "total": 1,
+      "N": 0,
+      "A": 1
+    },
+    {
+      "record_id": "x29",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x30",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x31",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x32",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x33",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x34",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    },
+    {
+      "record_id": "x35",
+      "total": 1,
+      "N": 1,
+      "A": 0
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "checked_epoch": 1796093842.7805982,
+  "live_tasks": [
+    {
+      "phase": "launch_pass8",
+      "process_state": "S"
+    },
+    {
+      "phase": "launch_watcher",
+      "process_state": "S"
+    },
+    {
+      "phase": "launch_alias_recovery",
+      "process_state": "S"
+    }
+  ],
+  "native_download": {
+    "status": "RUNNING",
+    "selected_version": "V1",
+    "selected_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507",
+      "00001012-100507",
+      "00001049-100507",
+      "00001496-100507"
+    ],
+    "planned_objects": 48,
+    "planned_bytes": 24869666909,
+    "verified_objects": 3,
+    "verified_bytes": 362438362,
+    "complete_records": [],
+    "failures": [
+      {
+        "path": "/V1/APNEA_EDF/00001079-100507/00001079-100507[002].edf",
+        "error": "HTTPError: HTTP Error 504: Gateway Time-out"
+      }
+    ],
+    "elapsed_seconds": 805.8694515228271,
+    "experiment_ready": false
+  },
+  "additional_original_annotation_download": {
+    "status": "DONE",
+    "verified": 5,
+    "verified_paths": [
+      "/V1/APNEA_RML/00000993-100507.rml",
+      "/V1/APNEA_RML/00001002-100507.rml",
+      "/V1/APNEA_RML/00001055-100507.rml",
+      "/V1/APNEA_RML/00001077-100507.rml",
+      "/V1/APNEA_RML/00001165-100507.rml"
+    ],
+    "failures": [
+      {
+        "path": "/V1/APNEA_RML/00001167-100507.rml",
+        "error": "HTTP Error 504: Gateway Time-out"
+      }
+    ]
+  },
+  "official_equal_MD5_alias_recovery": {
+    "status": "RUNNING",
+    "verified": 1,
+    "verified_paths": [
+      "/V1/APNEA_RML/00001167-100507.rml"
+    ],
+    "failures": []
+  },
+  "partial_native_objects": 2,
+  "partial_native_bytes": 901775360,
+  "scope": "Full original annotation coverage is now18of18. The original1167RML failure remains historical evidence; it was recovered via the official equal-MD5 V2 counterpart. Native1079chunk002 recovery is still running. Partial signal bytes do not count as verified objects or original-record admissions."
+}

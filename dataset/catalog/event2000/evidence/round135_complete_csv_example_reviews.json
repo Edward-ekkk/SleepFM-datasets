@@ -1,0 +1,76 @@
+{
+  "checked_UTC": "2026-11-30T21:29:33.153094+00:00",
+  "files": [
+    {
+      "repository": "AhmedImtiazPrio/ASSC",
+      "path": "data/dummy.csv",
+      "bytes": 2268212,
+      "git_blob_sha1": "569b306a51f8a72c2d1a22da6049fe89ab550765",
+      "sha256": "758128d951e34f314191e754c0fb938a491ac308d871e61c1558290c111682b4",
+      "verified": true,
+      "all_rows_parsed": true,
+      "rows_including_possible_header": 61,
+      "row_width_counts": {
+        "3003": 61
+      },
+      "header_assumed": false,
+      "schema_from_readme": "3000 EEG samples + hypnogram label + epoch ID + recording ID; epochs, not original nights.",
+      "column_count": 3003,
+      "sample_values_not_published": true,
+      "header_is_sequential_column_index": false,
+      "data_rows": 61,
+      "first_row_numeric_and_contains_record_id": true,
+      "distinct_source_record_ids": 61,
+      "record_ids_all_sleep_edf": true
+    },
+    {
+      "repository": "Deng-GuiFeng/MASS-EX",
+      "path": "annotations/coarse/01-03-0006.csv",
+      "bytes": 32417,
+      "git_blob_sha1": "740270f68a9fe8a59299f916b6af75e6383b2826",
+      "sha256": "c0eb371f4506da5570999e1b25a858a528561528de43da27ae58400c2f636d67",
+      "verified": true,
+      "all_rows_parsed": true,
+      "rows_including_possible_header": 804,
+      "row_width_counts": {
+        "5": 804
+      },
+      "header": [
+        "custom_id",
+        "Subject",
+        "N",
+        "Stage",
+        "applicable_rules"
+      ],
+      "data_rows": 803
+    },
+    {
+      "repository": "Deng-GuiFeng/MASS-EX",
+      "path": "annotations/fine/01-03-0001.csv",
+      "bytes": 1491813,
+      "git_blob_sha1": "49afaeb283eedf305112331f752d22dd57b6439a",
+      "sha256": "ded60275d257e02d1addcf06410af6a20d7febf30f810c1375cf5e17a62988ad",
+      "verified": true,
+      "all_rows_parsed": true,
+      "rows_including_possible_header": 1009,
+      "row_width_counts": {
+        "6": 1009
+      },
+      "header": [
+        "custom_id",
+        "Subject",
+        "N",
+        "Stage",
+        "reasoning_text",
+        "applicable_rules"
+      ],
+      "data_rows": 1008
+    }
+  ],
+  "original_record_count_contribution": 0,
+  "notes": [
+    "MASS-EX: two complete example CSVs parsed; not every annotation file.",
+    "ASSC: all61 rows are data; waveform origin is not validated merely by recording identifiers.",
+    "No raw patient waveform or annotation rows republished."
+  ]
+}

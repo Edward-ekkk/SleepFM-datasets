@@ -1,0 +1,124 @@
+{
+  "checked_UTC": "2026-12-01T04:20:18.412588+00:00",
+  "live_snapshot_checked_epoch": 1796098675.1657407,
+  "status": "ACTIVE_TWO_LEGACY_ORIGINALS_PUBLISHED",
+  "event_records": 1474,
+  "remaining_to_2000": 526,
+  "inference_records_not_target": 1607,
+  "new_admitted_originals_this_round": 1,
+  "published_legacy_record_ids": [
+    "00001079-100507",
+    "00001141-100507"
+  ],
+  "latest_release": "../../experiment_ready/event2000_psgaudio_legacy_b001/publication_verification.json",
+  "latest_release_coverage": {
+    "original_records": 1,
+    "inference_windows": 13,
+    "supervised_windows": 13,
+    "negative_windows": 13,
+    "positive_windows": 0,
+    "note": "Only retained known-negative windows; cannot independently assess positive detection or derive whole-nightAHI. Native original files remain complete."
+  },
+  "source_annotations_verified": 18,
+  "annotation_metadata_pass": 16,
+  "annotation_holds": 2,
+  "annotation_hold_record_ids": [
+    "00001032-100507",
+    "00001051-100507"
+  ],
+  "native_download": {
+    "status": "RUNNING",
+    "selected_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507",
+      "00001012-100507",
+      "00001049-100507",
+      "00001496-100507"
+    ],
+    "planned_objects": 48,
+    "planned_bytes": 24869666909,
+    "verified_objects": 18,
+    "verified_bytes": 8232677770,
+    "complete_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507"
+    ],
+    "failures": []
+  },
+  "native_CURRENT_build": {
+    "status": "RUNNING",
+    "selected": 8,
+    "processed": 3,
+    "candidate_math_CPU_pass": 3,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "next8": {
+    "status": "WAITING_FOR_EXISTING_DOWNLOAD",
+    "selected_records": [
+      "00000993-100507",
+      "00001002-100507",
+      "00001030-100507",
+      "00001055-100507",
+      "00001075-100507",
+      "00001077-100507",
+      "00001165-100507",
+      "00001167-100507"
+    ],
+    "manifest_sha256": "aac208932bfdf22d5cb816637906ab067a7a9eef79a4a0a726cbaa13b77185c0",
+    "objects": 50,
+    "bytes": 26957144388,
+    "parent_process_confirmed_live": true
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": true
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next8_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": true
+    }
+  ],
+  "pending_GitHub_repositories": 11,
+  "github_next_queue": "github_round139_pending_candidates.json",
+  "next_steps": [
+    "00001004-100507native/CURRENTpassed,10input/9supervisedwindows(6negative,3positive). Bothscreenphasescomplete; duplicate reviewPASS/nohits. SHHScontainercheck,latest1607snapshotgate,finalreaderandpublicationstillrequired.",
+    "Every subsequent release must check required_public_admissions_1607.json against frozen public_targets, including both newly published legacy nights.",
+    "First8download/native code remains frozen; next8has separate code and outputs. Do not overwrite or restart live writers.",
+    "When next8native candidates appear, create its separate dedup queue including first8legacy candidate roots and the latest published snapshot.",
+    "Review11remainingGitHub metadata hits; keep predictions, short single-channel captures, controlled sources and mirrors out of target counts."
+  ],
+  "no_windows_versions_or_mirrors_counted": true,
+  "no_training_or_split_changes": true,
+  "latest_candidate_check_UTC": "2026-12-01T04:22:14.526768+00:00",
+  "third_record_after_snapshot": {
+    "record_id": "00001004-100507",
+    "native_CURRENT_status": "CANDIDATE_MATH_CPU_PASS_NOT_ADMITTED",
+    "inference_windows": 10,
+    "supervised_windows": 9,
+    "class_counts": [
+      6,
+      3
+    ],
+    "baseline_screen_complete": 5542,
+    "public_screen_complete": 1608,
+    "experiment_ready": false,
+    "duplicate_review": "PASS",
+    "native32_candidates": 0,
+    "remote_review_relative_path": "public_evidence/psgaudio_legacy_batch002_duplicate_review.json"
+  }
+}

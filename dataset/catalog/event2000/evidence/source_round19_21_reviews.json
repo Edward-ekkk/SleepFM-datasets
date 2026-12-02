@@ -1,0 +1,146 @@
+{
+  "checked_date": "2026-11-30",
+  "status": "SOURCE_REVIEW_NOT_RECORD_ADMISSION",
+  "records": [
+    {
+      "work_id": "GITHUB-stuartfogel/CountingSheepPSG",
+      "dataset_id": "SOURCE_stuartfogel_CountingSheepPSG",
+      "title": "stuartfogel/CountingSheepPSG",
+      "source_url": "https://github.com/stuartfogel/CountingSheepPSG",
+      "status": "EXCLUDED_COMPLETE_SAMPLE_MISSING_RESPIRATORY_QUARTET",
+      "finding": "Author README identifies an EEG sleep-scoring tool. Complete bundled SampleSetUnscored.set verified against Git blob SHA and decoded: 7 channels LEOG/REOG/Fz/Cz/Pz/Oz/EMG, 931 seconds at 100 Hz; no respiratory quartet. See bounded payload proof.",
+      "readme_blob_sha": "9c24f57f06c3ac99bbea552174240e2b8a618c13"
+    },
+    {
+      "work_id": "GITHUB-jabungaa/Sleep-Dataset",
+      "dataset_id": "SOURCE_jabungaa_Sleep-Dataset",
+      "title": "jabungaa/Sleep-Dataset",
+      "source_url": "https://github.com/jabungaa/Sleep-Dataset",
+      "status": "HOLD_PARTIAL_MULTIVOLUME_ARCHIVE_PROVENANCE_UNESTABLISHED",
+      "finding": "Complete repository tree lists 100 equal-size 24 MiB RAR volumes named sub-03.part001..100, not 100 nights. First volume Git-hash verified; partial listing shows MRI anatomy/BOLD and sleep-stage files. Whole archive, quartet, respiratory reference and source license remain unverified; repository has no README content or license. No admitted count.",
+      "readme_blob_sha": null
+    },
+    {
+      "work_id": "GITHUB-CANDYlaboratory/Trimodal_sleep_healthy_dataset",
+      "dataset_id": "SOURCE_CANDYlaboratory_Trimodal_sleep_healthy_dataset",
+      "title": "CANDYlaboratory/Trimodal_sleep_healthy_dataset",
+      "source_url": "https://github.com/CANDYlaboratory/Trimodal_sleep_healthy_dataset",
+      "status": "EXCLUDED_DOCUMENTED_FMRI_PET_PARCELLATIONS",
+      "finding": "Author documentation describes parcellated fMRI/FDG-PET brain data and EEG-derived sleep-stage scores. No original respiratory quartet or respiratory-event reference is documented.",
+      "readme_blob_sha": "4307050de13fc3390a857176cca0a49e503aaf5d"
+    },
+    {
+      "work_id": "GITHUB-joshuabmoore/somnodex",
+      "dataset_id": "SOURCE_joshuabmoore_somnodex",
+      "title": "joshuabmoore/somnodex",
+      "source_url": "https://github.com/joshuabmoore/somnodex",
+      "status": "CATALOG_REVIEW_NO_NEW_ORIGINAL_COHORT",
+      "finding": "Current README indexes 23 familiar sleep data sources. It is a source catalogue, not a new acquisition cohort. Dataset access labels and recording counts do not supersede our native-file and annotation checks; PhysioNet training/test split remains explicit.",
+      "readme_blob_sha": "a13e286a840354ac73b71a01cf69b43f03bd3eb9"
+    },
+    {
+      "work_id": "GITHUB-lijinyang439-arch/PSGPrep",
+      "dataset_id": "SOURCE_lijinyang439-arch_PSGPrep",
+      "title": "lijinyang439-arch/PSGPrep",
+      "source_url": "https://github.com/lijinyang439-arch/PSGPrep",
+      "status": "EXCLUDED_SOFTWARE_AND_GENERATED_DEMO",
+      "finding": "Author README describes sleep-staging preprocessing software. Demo data are generated locally; real-data validation is limited to one-record smoke tests for source profiles. These are not new original event-supervised records.",
+      "readme_blob_sha": "3eb6639281722a3974d67c1e62e0bbfb5d854624"
+    },
+    {
+      "work_id": "DC-b99ac5acc053",
+      "dataset_id": "FIGSHARE_OSA_26503255",
+      "title": "OSA (Huifu Li)",
+      "source_url": "https://figshare.com/articles/dataset/OSA/26503255/1",
+      "status": "HOLD_PUBLISHER_LINK_REQUIRES_UNPUBLISHED_EXTRACTION_CODE",
+      "finding": "Official Figshare API lists only a zero-byte link-only object to Baidu, not an EDF payload. Ordinary public GET redirects to a page titled '百度网盘 请输入提取码'. No extraction code appears in publisher metadata and none was found in bounded source search. No attempts to guess or bypass the code. Channels, events and record count unverified."
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_RADAR_9691544",
+      "dataset_id": "FIGSHARE_RADAR_9691544",
+      "title": "Radar-recorded heart sounds and vital signs",
+      "source_url": "https://figshare.com/articles/dataset/9691544",
+      "status": "EXCLUDED_DOCUMENTED_RADAR_ECG_VOLUNTARY_PROTOCOL",
+      "finding": "Official description lists 11 subjects and about 223 minutes of radar, digital stethoscope, ECG and a respiration sensor during speaking, exercise and breath-holding protocols. No overnight Flow/SpO2/Thor/Abdo quartet with native sleep respiratory events is documented. Archive body not downloaded."
+    },
+    {
+      "work_id": "DC-fddff3404d69",
+      "dataset_id": "SCIDB_19070",
+      "title": "Shenzhen multimodal sleep-apnea audio dataset",
+      "source_url": "https://doi.org/10.57760/sciencedb.19070",
+      "status": "EXCLUDED_DOCUMENTED_RELEASE_MISSING_THOR_ABDO",
+      "finding": "Primary paper Data Records describes 50 patients with audio, stages, HR, SpO2 and annotations, and airflow for 36. Released PSG-derived physiological data are limited to oxygen, airflow and heart rate; chest/abdominal effort are not retained. Raw acquisition via full PSG does not establish a released respiratory quartet.",
+      "primary_paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12274427/"
+    },
+    {
+      "work_id": "DC-c42c17a9fa8d",
+      "dataset_id": "CARDIORESPIRATORY_DB_V3",
+      "title": "Cardiorespiratory DB v3",
+      "source_url": "https://data.mendeley.com/datasets/y7vs4yby9y/3",
+      "status": "EXCLUDED_DOCUMENTED_ECG_CONTROLLED_BREATHING_PROTOCOL",
+      "finding": "Official v3 describes 50 healthy volunteers with Holter ECG and a BioHarness chest strap during controlled breathing, plus 1500 portable electrode-placement ECG recordings from 30 subjects. Those 1500 acquisitions lack the required PSG quartet/event references and do not count toward the goal."
+    },
+    {
+      "work_id": "DC-3cd742183351",
+      "dataset_id": "HDN_SLEEP_LAB",
+      "title": "Comprehensive Sleep Laboratory Data: August–October 2024",
+      "source_url": "https://healthdatanexus.ai/content/sleeplab/1.0/",
+      "status": "EXCLUDED_SCOPE_CREDENTIALED_TRAINING_DUA_REQUIRED",
+      "finding": "Official access section requires credentialing, training and a project DUA before downloading. Excluded from the user-confirmed application-free scope regardless of clinical PSG modality."
+    }
+  ],
+  "admitted_event_records": 0,
+  "official_metadata": [
+    {
+      "article_id": "26503255",
+      "metadata_sha256": "dcac58cd47c728bf93aac7fefe81cc3fe00e97c25013665905c2b2bc3b2a025f",
+      "title": "OSA",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        {
+          "id": 48203662,
+          "name": "1mXqsccrOHwoRzNa0hXfooQ",
+          "size": 0,
+          "is_link_only": true,
+          "download_url": "https://pan.baidu.com/s/1mXqsccrOHwoRzNa0hXfooQ",
+          "supplied_md5": "",
+          "computed_md5": "",
+          "mimetype": "undefined"
+        }
+      ]
+    },
+    {
+      "article_id": "9691544",
+      "metadata_sha256": "54e5af0df2f9689e95edf12ba09441ca9f68f1fcee144215596b1f55aaad357a",
+      "title": "A dataset of radar-recorded heart sounds and vital signs including synchronised reference sensor signals",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        {
+          "id": 17357702,
+          "name": "datasets_scidata_vsmdb.zip",
+          "size": 583572264,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/17357702",
+          "supplied_md5": "801c13ae6daef54584ee4ba8fbabed19",
+          "computed_md5": "801c13ae6daef54584ee4ba8fbabed19",
+          "mimetype": "application/zip"
+        }
+      ]
+    }
+  ],
+  "baidu_landing": {
+    "status": 200,
+    "final_url": "https://pan.baidu.com/share/init?surl=mXqsccrOHwoRzNa0hXfooQ",
+    "sha256": "ab3a4766986c8eead9d26f90c66bfe132bb2832fe057259a49b6be760751722f",
+    "title": "百度网盘 请输入提取码",
+    "no_payload_accessed": true
+  }
+}

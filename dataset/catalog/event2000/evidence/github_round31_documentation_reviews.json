@@ -1,0 +1,45 @@
+{
+  "status": "AUTHOR_REPOSITORY_CONTENT_REVIEW_NOT_ADMITTED",
+  "checked_date": "2026-11-30",
+  "records": [
+    {
+      "repository": "XianhuiChen/Toward-Sleep-Apnea-Detection-with-Lightweight-Multi-scaled-Fusion-Network",
+      "source_url": "https://github.com/XianhuiChen/Toward-Sleep-Apnea-Detection-with-Lightweight-Multi-scaled-Fusion-Network",
+      "README_sha256": "fc4674e198a56f13d7e4c283b8d9a28b4886b6446ca8dc34955d4ee622f6034c",
+      "README_git_blob_sha": "b9b290fd010ef346d0a2d75b890311717d89aa08",
+      "status": "EXCLUDED_CODE_REUSING_APNEA_ECG",
+      "finding": "Author describes a single-lead ECG method and explicitly links the existing PhysioNet Apnea-ECG cohort. Preprocessing-generated pickle files do not establish new original records."
+    },
+    {
+      "repository": "KayNyunt/Multimodal_Machine_Learning_for_Obstructive_Sleep_Apnoea_Severity_Classification",
+      "source_url": "https://github.com/KayNyunt/Multimodal_Machine_Learning_for_Obstructive_Sleep_Apnoea_Severity_Classification",
+      "README_sha256": "1cdaa4e1b59528a704f12798c9d156fbb44c461ac268f1a0871395b6856b3598",
+      "README_git_blob_sha": "ec3bcbbb08fccdb33ffe644b2354a922c92c5ddc",
+      "status": "EXCLUDED_CODE_ONLY_HOMEPAP_RAW_NOT_UPLOADED",
+      "finding": "Author explicitly states that the HomePAP input datasets are not uploaded. Feature extraction and AHI classification code are not an application-free original waveform release."
+    },
+    {
+      "repository": "sansansiki/JD-Detection-of-Sleep-Apnea-and-Hypopnea",
+      "source_url": "https://github.com/sansansiki/JD-Detection-of-Sleep-Apnea-and-Hypopnea",
+      "README_sha256": "023a67fed96e76c05a8685f6373ffef33d51c4e3b755b8c22f3bc9500cc66e78",
+      "README_git_blob_sha": "0b42db9513c35d9932f12025196f325538b3680e",
+      "status": "HOLD_COMPETITION_SOURCE_AND_NATIVE_RECORD_IDENTITY_UNVERIFIED",
+      "finding": "Repository has only README and two notebooks; notebook expects train_x.npy/train_y.npy/test_x_A.npy but none is released in the complete tree. The linked official competition page requires JavaScript; source channel inventory, original-night IDs, clock and license remain unverified.",
+      "complete_tree_sha": "2a33dba398b18a7298f4215ae5dbf53a34870eda",
+      "complete_tree_entries": 3,
+      "inspected_notebook_git_blob_sha": "b289e35d06651a721206deb6532ce7111ea263ab",
+      "official_competition_url": "https://challenge.datacastle.cn/v3/cmptDetail.html?id=909"
+    },
+    {
+      "repository": "VivekhaShreeK/EEG-HNAT-Sleep-Apnea-Detection-using-DeepLearning",
+      "source_url": "https://github.com/VivekhaShreeK/EEG-HNAT-Sleep-Apnea-Detection-using-DeepLearning",
+      "README_sha256": "fc472d4875969a673cf395cab7d0d3b17e31b77277991fdd9d44548477e1bda0",
+      "README_git_blob_sha": "c82e4bad9797f9dd08895724512359e6a10db287",
+      "status": "EXCLUDED_APPLICATION_WITH_REUSED_BENCHMARKS_NO_NEW_COHORT",
+      "finding": "Author describes an EEG processing web app and names existing Sleep-EDF, Apnea-ECG and UCDDB record IDs. The documentation does not establish a distinct public quartet plus original event annotations. Claimed model performance was not evaluated."
+    }
+  ],
+  "third_party_code_executed": false,
+  "pickle_or_model_loaded": false,
+  "admitted_event_records": 0
+}

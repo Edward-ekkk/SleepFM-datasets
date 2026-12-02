@@ -1,0 +1,602 @@
+{
+  "record_id": "SN3_Respiration",
+  "experiment": "PSG_IPA_Respiration_32Hz_4channel_multirater",
+  "derived": true,
+  "source_edf_sha256": "1d50b306a4dc9766aa7878538df760dbd2e5945f49ea057341e6c279eb7dddb7",
+  "file": "respiration_32hz/SN3_Respiration.npz",
+  "sha256": "9bdaadd179fadd3204b3613c735db1dcb5b31d9f3599ae27ce439db1df5b6de6",
+  "size_bytes": 7547001,
+  "duration_seconds": 23648.0,
+  "signal_shape": [
+    4,
+    756736
+  ],
+  "signal_dtype": "float32 physical units; no model normalization fitted",
+  "channels": [
+    {
+      "name": "Flow",
+      "source_channel": "Resp nasal",
+      "source_sampling_hz": 256.0,
+      "sampling_hz": 32,
+      "unit": "",
+      "resampling": "polyphase anti-alias FIR (Kaiser beta5), downsample 256/32",
+      "valid_samples": 691598,
+      "total_samples": 756736,
+      "invalid_policy": "SpO2 nonfinite/zero/>100; other signals nonfinite or exact ADC rails. Exact constant runs are retained. Downsample mask conservatively expands bad input over FIR support."
+    },
+    {
+      "name": "SpO2",
+      "source_channel": "SaO2",
+      "source_sampling_hz": 4.0,
+      "sampling_hz": 32,
+      "unit": "%",
+      "resampling": "zero-order hold from 4 to 32 Hz",
+      "valid_samples": 755904,
+      "total_samples": 756736,
+      "invalid_policy": "SpO2 nonfinite/zero/>100; other signals nonfinite or exact ADC rails. Exact constant runs are retained. Downsample mask conservatively expands bad input over FIR support."
+    },
+    {
+      "name": "Thor",
+      "source_channel": "Resp chest",
+      "source_sampling_hz": 32.0,
+      "sampling_hz": 32,
+      "unit": "",
+      "resampling": "native 32 Hz; no resampling",
+      "valid_samples": 754390,
+      "total_samples": 756736,
+      "invalid_policy": "SpO2 nonfinite/zero/>100; other signals nonfinite or exact ADC rails. Exact constant runs are retained. Downsample mask conservatively expands bad input over FIR support."
+    },
+    {
+      "name": "Abdo",
+      "source_channel": "Resp abdomen",
+      "source_sampling_hz": 32.0,
+      "sampling_hz": 32,
+      "unit": "",
+      "resampling": "native 32 Hz; no resampling",
+      "valid_samples": 733207,
+      "total_samples": 756736,
+      "invalid_policy": "SpO2 nonfinite/zero/>100; other signals nonfinite or exact ADC rails. Exact constant runs are retained. Downsample mask conservatively expands bad input over FIR support."
+    }
+  ],
+  "signal_valid_shape": [
+    4,
+    756736
+  ],
+  "expert_settings": [
+    {
+      "setting": "manual",
+      "scorer_id": 1,
+      "source_scoring_id": "SN3_Respiration_manual_scorer1",
+      "event_counts_by_source_label": {
+        "Central apnea": 107,
+        "Obstructive apnea": 152,
+        "Mixed apnea": 59,
+        "Hypopnea": 21,
+        "RERA": 2
+      },
+      "native_apnea_hypopnea_count": 339,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 55.95598349381018,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 2,
+      "source_scoring_id": "SN3_Respiration_manual_scorer2",
+      "event_counts_by_source_label": {
+        "Obstructive apnea": 164,
+        "Hypopnea": 17,
+        "Mixed apnea": 51,
+        "Central apnea": 81
+      },
+      "native_apnea_hypopnea_count": 313,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 51.66437414030261,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 3,
+      "source_scoring_id": "SN3_Respiration_manual_scorer3",
+      "event_counts_by_source_label": {
+        "Central apnea": 82,
+        "Obstructive apnea": 174,
+        "Hypopnea": 16,
+        "Mixed apnea": 58
+      },
+      "native_apnea_hypopnea_count": 330,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 54.47042640990371,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 4,
+      "source_scoring_id": "SN3_Respiration_manual_scorer4",
+      "event_counts_by_source_label": {
+        "Obstructive apnea": 163,
+        "Hypopnea": 11,
+        "Mixed apnea": 23,
+        "Central apnea": 117
+      },
+      "native_apnea_hypopnea_count": 314,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 51.829436038514444,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 5,
+      "source_scoring_id": "SN3_Respiration_manual_scorer5",
+      "event_counts_by_source_label": {
+        "Central apnea": 84,
+        "Obstructive apnea": 133,
+        "Hypopnea": 14,
+        "Mixed apnea": 97
+      },
+      "native_apnea_hypopnea_count": 328,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 54.14030261348005,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 6,
+      "source_scoring_id": "SN3_Respiration_manual_scorer6",
+      "event_counts_by_source_label": {
+        "Obstructive apnea": 190,
+        "Hypopnea": 23,
+        "Mixed apnea": 43,
+        "Central apnea": 71
+      },
+      "native_apnea_hypopnea_count": 327,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 53.97524071526822,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 7,
+      "source_scoring_id": "SN3_Respiration_manual_scorer7",
+      "event_counts_by_source_label": {
+        "Obstructive apnea": 169,
+        "Hypopnea": 29,
+        "Mixed apnea": 44,
+        "Central apnea": 73,
+        "Central hypopnea": 6
+      },
+      "native_apnea_hypopnea_count": 321,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 52.984869325997245,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 8,
+      "source_scoring_id": "SN3_Respiration_manual_scorer8",
+      "event_counts_by_source_label": {
+        "Central apnea": 102,
+        "Obstructive apnea": 150,
+        "Hypopnea": 17,
+        "Mixed apnea": 58
+      },
+      "native_apnea_hypopnea_count": 327,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 53.97524071526822,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 9,
+      "source_scoring_id": "SN3_Respiration_manual_scorer9",
+      "event_counts_by_source_label": {
+        "Obstructive apnea": 176,
+        "Hypopnea": 17,
+        "Mixed apnea": 44,
+        "Central apnea": 99
+      },
+      "native_apnea_hypopnea_count": 336,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 55.460797799174685,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 10,
+      "source_scoring_id": "SN3_Respiration_manual_scorer10",
+      "event_counts_by_source_label": {
+        "Obstructive apnea": 183,
+        "Hypopnea": 12,
+        "Mixed apnea": 28,
+        "Central apnea": 49,
+        "Central hypopnea": 1
+      },
+      "native_apnea_hypopnea_count": 273,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 45.06189821182944,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 11,
+      "source_scoring_id": "SN3_Respiration_manual_scorer11",
+      "event_counts_by_source_label": {
+        "Central apnea": 124,
+        "Obstructive apnea": 138,
+        "Hypopnea": 15,
+        "Mixed apnea": 44
+      },
+      "native_apnea_hypopnea_count": 321,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 52.984869325997245,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "manual",
+      "scorer_id": 12,
+      "source_scoring_id": "SN3_Respiration_manual_scorer12",
+      "event_counts_by_source_label": {
+        "Obstructive apnea": 210,
+        "Hypopnea": 14,
+        "Mixed apnea": 24,
+        "Central apnea": 83
+      },
+      "native_apnea_hypopnea_count": 331,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 54.63548830811554,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 1,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer1",
+      "event_counts_by_source_label": {
+        "Central apnea": 95,
+        "Mixed apnea": 57,
+        "Obstructive apnea": 173,
+        "Hypopnea": 22
+      },
+      "native_apnea_hypopnea_count": 347,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 57.27647867950481,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 2,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer2",
+      "event_counts_by_source_label": {
+        "Central apnea": 71,
+        "Obstructive apnea": 174,
+        "Hypopnea": 41,
+        "Mixed apnea": 53
+      },
+      "native_apnea_hypopnea_count": 339,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 55.95598349381018,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 3,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer3",
+      "event_counts_by_source_label": {
+        "Central apnea": 93,
+        "Obstructive apnea": 176,
+        "Hypopnea": 23,
+        "Mixed apnea": 55
+      },
+      "native_apnea_hypopnea_count": 347,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 57.27647867950481,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 4,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer4",
+      "event_counts_by_source_label": {
+        "Central apnea": 129,
+        "Obstructive apnea": 161,
+        "Hypopnea": 22,
+        "Mixed apnea": 40
+      },
+      "native_apnea_hypopnea_count": 352,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 58.10178817056396,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 5,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer5",
+      "event_counts_by_source_label": {
+        "Central apnea": 76,
+        "Obstructive apnea": 187,
+        "Hypopnea": 29,
+        "Mixed apnea": 45
+      },
+      "native_apnea_hypopnea_count": 337,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 55.62585969738652,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 6,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer6",
+      "event_counts_by_source_label": {
+        "Central apnea": 64,
+        "Obstructive apnea": 193,
+        "Hypopnea": 36,
+        "Mixed apnea": 44
+      },
+      "native_apnea_hypopnea_count": 337,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 55.62585969738652,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 7,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer7",
+      "event_counts_by_source_label": {
+        "Obstructive apnea": 190,
+        "Hypopnea": 31,
+        "Mixed apnea": 39,
+        "Central apnea": 70,
+        "Central hypopnea": 10
+      },
+      "native_apnea_hypopnea_count": 340,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 56.121045392022005,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 8,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer8",
+      "event_counts_by_source_label": {
+        "Central apnea": 115,
+        "Obstructive apnea": 140,
+        "Hypopnea": 14,
+        "Mixed apnea": 60
+      },
+      "native_apnea_hypopnea_count": 329,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 54.305364511691884,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 9,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer9",
+      "event_counts_by_source_label": {
+        "Central apnea": 97,
+        "Obstructive apnea": 175,
+        "Hypopnea": 23,
+        "Mixed apnea": 41
+      },
+      "native_apnea_hypopnea_count": 336,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 55.460797799174685,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 10,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer10",
+      "event_counts_by_source_label": {
+        "Central apnea": 72,
+        "Obstructive apnea": 190,
+        "Hypopnea": 38,
+        "Mixed apnea": 46
+      },
+      "native_apnea_hypopnea_count": 346,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 57.11141678129298,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 11,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer11",
+      "event_counts_by_source_label": {
+        "Central apnea": 94,
+        "Obstructive apnea": 184,
+        "Hypopnea": 33,
+        "Mixed apnea": 44
+      },
+      "native_apnea_hypopnea_count": 355,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 58.596973865199445,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "semiauto",
+      "scorer_id": 12,
+      "source_scoring_id": "SN3_Respiration_semiauto_scorer12",
+      "event_counts_by_source_label": {
+        "Central apnea": 89,
+        "Obstructive apnea": 210,
+        "Hypopnea": 28,
+        "Mixed apnea": 30
+      },
+      "native_apnea_hypopnea_count": 357,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 58.92709766162311,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    },
+    {
+      "setting": "auto",
+      "scorer_id": null,
+      "source_scoring_id": "SN3_Respiration_auto",
+      "event_counts_by_source_label": {
+        "Central apnea": 53,
+        "Obstructive apnea": 223,
+        "Hypopnea": 42,
+        "Mixed apnea": 46
+      },
+      "native_apnea_hypopnea_count": 364,
+      "tst_seconds_from_prefilled_clinical_hypnogram": 21810.0,
+      "native_count_div_tst_hour": 60.082530949105916,
+      "clinical_ahi3a_validated": false,
+      "sample_tst_seconds": 21810.0,
+      "scored_tib_seconds": 23499.78125,
+      "signal_and_tib_valid_samples": 675882,
+      "hypnogram_is_expert_repeated_scoring": false,
+      "auto_output_is_reference_gold": false
+    }
+  ],
+  "event_bit_mapping": {
+    "obstructive apnea": 1,
+    "central apnea": 2,
+    "mixed apnea": 4,
+    "hypopnea": 8,
+    "central hypopnea": 8,
+    "obstructive hypopnea": 8,
+    "apnea": 16,
+    "rera": 32,
+    "desaturation": 64
+  },
+  "apnea_hypopnea_bit_mask": 31,
+  "stage_mapping": {
+    "-1": "unknown/unscored",
+    "0": "Wake",
+    "1": "N1",
+    "2": "N2",
+    "3": "N3",
+    "4": "REM"
+  },
+  "label_rasterization": "Sample timestamp i/32 belongs to [onset,onset+duration); overlapping event types preserved as bitwise OR.",
+  "label_valid_scope": "Inside that scorer lights-off/on TIB and all four signal masks valid; unknown stage remains -1 separately.",
+  "sampling_rate_adapted": true,
+  "full_npz_roundtrip_verified": true,
+  "gold_standard_strategy": "No vote/consensus selected; caller must choose setting and scorer explicitly.",
+  "current_joint_ahi_training_ready": false,
+  "remaining_protocol_work": [
+    "Native event definitions and TST denominator must be harmonized to the project LABEL_PROTOCOL before pooled training",
+    "Subject/cohort overlap with other HMC data requires group-aware experiment design",
+    "TIB mask is not a claim of perfectly scored artifact-free ground truth"
+  ]
+}

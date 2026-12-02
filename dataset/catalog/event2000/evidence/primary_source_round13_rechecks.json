@@ -1,0 +1,41 @@
+{
+  "checked_date": "2026-11-30",
+  "status": "PRIMARY_SOURCE_RECHECK_NOT_ADMISSION",
+  "records": [
+    {
+      "repository": "RuudeResearch/ABED",
+      "source_url": "https://github.com/RuudeResearch/ABED",
+      "status": "HOLD_PREPROCESSED_EXAMPLE_NATIVE_SOURCE_UNRESOLVED",
+      "finding": "Complete five binary examples Git-blob verified. Seven preprocessed channels at 8 Hz; no original acquisition identity/native clocks/source provenance or data license established. Not directly compatible with current native-signal validation and not an admitted original record."
+    },
+    {
+      "repository": "Hypnodyne/official_PSG_comparison_sample",
+      "source_url": "https://hypnodynecorp.com/sampledatafiles.php",
+      "status": "EXCLUDED_ORIGINAL_PSG_SAMPLE_MISSING_FLOW_THOR_ABDO",
+      "finding": "Complete archive CRC verified. Gold-standard EDF header has LOC,ROC,C3,C4,F4,O2,Chin,ECG,UBATT,SpO2,HR only; lacks Flow/Thor/Abdo. No event annotation payload in this archive. Header inspection is not full waveform QC."
+    },
+    {
+      "repository": "Zenodo/19598218_OSA_TONGUE",
+      "source_url": "https://zenodo.org/records/19598218",
+      "status": "HOLD_DOCUMENTED_TONGUE_YOLO_ARCHIVE_NO_PSG_ESTABLISHED",
+      "finding": "Official April 2026 landing lists only OSA_TONGUE.v7-more-data.yolov8.zip (32.5 MB, MD5 19e9fadee009d601e65d49d125d094cf). No PSG quartet/event release established; archive body not downloaded."
+    },
+    {
+      "repository": "nemarDatasets/nm000225",
+      "source_url": "https://github.com/nemarDatasets/nm000225",
+      "status": "ALIAS_PHYSIONET_2018_TRAIN_AND_UNLABELED_TEST",
+      "finding": "Author README blob 635583d873d1ab54541effe01cee864740ecb393 explicitly separates 994 annotated training records and 989 test records without annotations. Mirror adds zero distinct labeled acquisitions."
+    }
+  ],
+  "DREEM": {
+    "source_url": "https://github.com/Dreem-Organization/dreem-learning-open",
+    "README_blob_sha": "041dc4d5b2a87c8116bea667b5fd16cc241a2ca9",
+    "paper_url": "https://www.nature.com/articles/s41467-026-69163-z_reference.pdf",
+    "finding": "ABED paper links Zenodo 15900394, same DOD release already probed. Author README describes staging HDF format and 56 DOD-O H5 files, with one no-consensus extra recording. Prior complete DOD-O pilot has no respiratory quartet and empty events; paper-level data availability does not establish the released files contain the required respiratory-event reference. Remaining HDF bodies not inspected.",
+    "prior_evidence": "catalog/event2000/evidence/dreem_original_HDF_schema_probe.json"
+  },
+  "Wearanize_OA_recheck": {
+    "README_blob_sha": "c7ac210a247733dbf86067325f3c6aa7103e1bfc",
+    "finding": "Official Hypnodyne more-PSG link resolves to already-reviewed Wearanize+. Complete current channel table still lacks respiratory quartet, has sleep-stage labels. No new cohort."
+  }
+}

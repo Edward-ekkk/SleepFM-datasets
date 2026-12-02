@@ -1,0 +1,338 @@
+{
+  "checked_UTC": "2026-11-30T21:22:39.921187+00:00",
+  "scope": "14 selected previously unreviewed repositories from the saved search results; not an exhaustive review of every GitHub search hit.",
+  "repositories_reviewed": 14,
+  "full_text_files_hash_verified": 20,
+  "original_device_payload_files_downloaded_and_parsed": 72,
+  "new_event_admissions": 0,
+  "reviews": [
+    {
+      "repository": "dslaborg/Sleep-Datasets",
+      "source_url": "https://github.com/dslaborg/Sleep-Datasets",
+      "returned_tree_reference_sha": "7eb09c6a1da5c9b1c04f8bcb2f5ccf51fd39c34e",
+      "tree_entries": 470,
+      "tree_truncated": false,
+      "status": "ALIAS_EXISTING_SLEEP_DATASET_PREPROCESSING_CODE",
+      "finding": "Complete 470-entry tree has preprocessing/configuration/log files, no original signal payload. README explicitly lists source providers and which datasets require permission. These are previously reviewed NSRR, DCSM, DREEM, ISRUC, MASS, PH2018, Sleep-EDF and UCDDB sources; converted files and alternate cohort names do not create new acquisitions.",
+      "verified_text_files": [
+        {
+          "repo": "dslaborg/Sleep-Datasets",
+          "path": "README.md",
+          "bytes": 17833,
+          "git_blob_sha1": "e64daae738b13ecb319768c91c4ddd8faa169114",
+          "sha256": "97470601056c249f028c876defb78381bdf2234bfd4815e2af0f55d9c414a3a0",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "dslaborg/AnySleep",
+      "source_url": "https://github.com/dslaborg/AnySleep",
+      "returned_tree_reference_sha": "88e13e31b3fa02482b650a844f6665f2cbbdb82c",
+      "tree_entries": 193,
+      "tree_truncated": false,
+      "status": "ALIAS_MODELS_AND_PREDICTIONS_OF_EXISTING_COHORTS",
+      "finding": "Complete 193-entry tree and README verified. This is a sleep-staging model/results repository, with original data obtained separately through Sleep-Datasets. The separately checked Zenodo archive explicitly excludes original EEG datasets and contains code, checkpoints and predictions. ANPHY/AnyPHY in the paper is the already-worklisted OSF R26FH release, not a new cohort.",
+      "verified_text_files": [
+        {
+          "repo": "dslaborg/AnySleep",
+          "path": "README.md",
+          "bytes": 13746,
+          "git_blob_sha1": "66e1d84f63c124f08fdd17f85302acd46feb9738",
+          "sha256": "351ef923b88ad2f187ece7b79148e22f238022adffa546a98202a193dd254d08",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "NielsRLorenzen/AcceleRest",
+      "source_url": "https://github.com/NielsRLorenzen/AcceleRest",
+      "returned_tree_reference_sha": "9c57771e016141792b27bcf718b4b83885bbe6a0",
+      "tree_entries": 257,
+      "tree_truncated": false,
+      "status": "EXCLUDED_ACCELEROMETRY_MODEL_NO_NEW_PUBLIC_PSG",
+      "finding": "Complete 257-entry tree and README describe an accelerometry-input model with predicted sleep/respiratory outputs. No original PSG quartet is bundled. The author preprint DOI10.64898/2026.01.28.26345056 identifies application-required UK Biobank and request-only remaining cohorts, plus already-reviewed Newcastle and DREAMT links; Newcastle/SleepAccel lack apnea annotations. Model outputs cannot substitute for manual truth.",
+      "verified_text_files": [
+        {
+          "repo": "NielsRLorenzen/AcceleRest",
+          "path": "README.md",
+          "bytes": 4202,
+          "git_blob_sha1": "dcb21dfee5e23ef793c8c309b37e6cae4a1b9f2a",
+          "sha256": "adc83bf7618ba4f5de43f8d1972d713bfa40e291514a0b0ad7a8e93b9237130c",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "AidenKim2028/SMC-AD-SRI",
+      "source_url": "https://github.com/AidenKim2028/SMC-AD-SRI",
+      "returned_tree_reference_sha": "8d80a0917139c03fa1d9e1289ced4712fdf2769e",
+      "tree_entries": 32,
+      "tree_truncated": false,
+      "status": "EXCLUDED_ACTIGRAPHY_AND_OXIMETRY_EXAMPLES_NO_QUARTET",
+      "finding": "Complete 32-entry tree, README, SRI README and CSV parser verified. The SRI samples are Philips Actiwatch activity/light/sleep exports. Other example assets are SpO2 text, event text, clinical reports and summary tables, without a native Flow/Thor/Abdo payload. Clinical sample contents and identifying filenames were not copied into this public evidence. No whole-record QC or baseline waveform deduplication is claimed.",
+      "verified_text_files": [
+        {
+          "repo": "AidenKim2028/SMC-AD-SRI",
+          "path": "README.md",
+          "bytes": 3497,
+          "git_blob_sha1": "d8c6b009e9f3ed6bcfddb869941e7ba5e303b88f",
+          "sha256": "c00a7dcb88ad4ee5f161c9a9da8bfa2682de2068e9b3917ceeb40e04dcb474ee",
+          "verified": true
+        },
+        {
+          "repo": "AidenKim2028/SMC-AD-SRI",
+          "path": "SRI/readme.md",
+          "bytes": 1905,
+          "git_blob_sha1": "b189ac1ad1fe6d2a882847f883380863ed438bbd",
+          "sha256": "be68a25402ec34206c1df8a3d843e155b05cfcaed16d31459988d9fc9a13576d",
+          "verified": true
+        },
+        {
+          "repo": "AidenKim2028/SMC-AD-SRI",
+          "path": "SRI/csv_read.py",
+          "bytes": 8981,
+          "git_blob_sha1": "035276ba5c333ca0af34e2deb6baed47ddae593a",
+          "sha256": "94b5208037d2b8747ff20d4443f80462587fa6d702d39cdcd1eee62d45396cb1",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "sidshas03/psg-ipa-disagreement",
+      "source_url": "https://github.com/sidshas03/psg-ipa-disagreement",
+      "returned_tree_reference_sha": "d361b8128f38d34e84bf27df846e71e07cff69a6",
+      "tree_entries": 43,
+      "tree_truncated": false,
+      "status": "ALIAS_24_IDENTICAL_ANNOTATIONS_AND_TWO_TRUNCATED_PSG_FILES",
+      "finding": "All26 EDF blobs compared against already-acquired official PSG-IPA files using Git blob SHA-1 and lengths. All24 annotation files are exact whole-file matches. Two signal blobs are exact prefixes of official originals:29,360,128 of128,290,832 bytes and11,534,336 of103,954,112 bytes. They are incomplete mirrors, not new nights. The stage-scoring example does not add respiratory-event originals.",
+      "verified_text_files": [
+        {
+          "repo": "sidshas03/psg-ipa-disagreement",
+          "path": "README.md",
+          "bytes": 1158,
+          "git_blob_sha1": "2130495b9e9f5fb8d568f8cba10d760805cba7a3",
+          "sha256": "04e6ad866d0324ec29dd7325cc2d31d0c51610965644cd1f294e1998c639520d",
+          "verified": true
+        },
+        {
+          "repo": "sidshas03/psg-ipa-disagreement",
+          "path": "DATASET_LINKS.md",
+          "bytes": 625,
+          "git_blob_sha1": "9377ad09ed2d7ecd265919f148c1665fe38a16b6",
+          "sha256": "9d0e3c959b181afad65c079cbc0fa001b0c6dc6efa8d00d08cffd0774aea307d",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "Psy66/PSG",
+      "source_url": "https://github.com/Psy66/PSG",
+      "returned_tree_reference_sha": "7516b9beaa25ef89ee95165bf16a92de44e0de23",
+      "tree_entries": 11,
+      "tree_truncated": false,
+      "status": "EXCLUDED_ANALYSIS_CODE_NO_ORIGINAL_PAYLOAD",
+      "finding": "Complete 11-entry tree and README provide an EDF analysis/database pipeline with user-supplied input files; no original quartet or event dataset is bundled. Claimed code capabilities are not a data release.",
+      "verified_text_files": [
+        {
+          "repo": "Psy66/PSG",
+          "path": "README.md",
+          "bytes": 14072,
+          "git_blob_sha1": "8195fa26544f9e79e3e1b6882db86db2d0f1f440",
+          "sha256": "adcfcb39c482e9de8212a2e66a9e41f453d64be55664b8bf8018186ee99d521f",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "nyu-kr/dipdepth",
+      "source_url": "https://github.com/nyu-kr/dipdepth",
+      "returned_tree_reference_sha": "4fa69ad4cee1b1bf48d28b18ff0b5fa47cd01fba",
+      "tree_entries": 33,
+      "tree_truncated": false,
+      "status": "ALIAS_SIX_EXISTING_COHORTS_AND_ONE_DERIVED_EXAMPLE",
+      "finding": "Complete 33-entry tree and README identify PH2018, PSG-Audio, UCDDB, APSAA, iSLEEPS and OSASUD. Per-night CSVs are results, and the single NPZ example is derived SpO2/events/model output from an existing PH2018 record. Provenance exclusion, not a new independent physiological deduplication pass; no third-party pickle/code executed.",
+      "verified_text_files": [
+        {
+          "repo": "nyu-kr/dipdepth",
+          "path": "README.md",
+          "bytes": 5979,
+          "git_blob_sha1": "9ef5383e011171d16266e40e708ed7f6e1506abf",
+          "sha256": "7bd7b57788ffa462039a0f1f494a341f7b926efb5af0a3effb27ebca1bfa6093",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "06-aakash-06/sudosleep",
+      "source_url": "https://github.com/06-aakash-06/sudosleep",
+      "returned_tree_reference_sha": "e63b9fe281ca52682e9a22505b72e80654cfae91",
+      "tree_entries": 45,
+      "tree_truncated": false,
+      "status": "ALIAS_AUTHORIZATION_REQUIRED_DREAMT_CODE_NO_DATA",
+      "finding": "Complete 45-entry tree, README and setup guide verified. Author explicitly excludes DREAMT, feature caches and weights from this checkout and requires each user to obtain dataset access. Wearable proxies and provisional blank-event interpretation do not provide independent native Flow/SpO2/Thor/Abdo originals.",
+      "verified_text_files": [
+        {
+          "repo": "06-aakash-06/sudosleep",
+          "path": "README.md",
+          "bytes": 6034,
+          "git_blob_sha1": "30d847b65de7a2b8f75bc37f341571e5143cb56d",
+          "sha256": "8b070a671c7f0869d2d6d69234788ce7a6d2ccddad69dcd1bf48c5dc7f81a8a0",
+          "verified": true
+        },
+        {
+          "repo": "06-aakash-06/sudosleep",
+          "path": "docs/DATASET_SETUP.md",
+          "bytes": 4363,
+          "git_blob_sha1": "22c403ac7e28bfbd65388af0a1f2d3cbb261fdec",
+          "sha256": "0c8743a5225f4fb099816d234cad7cb5fded6ce14d4adf2fc12af05f2195c189",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "AI-X-Labs/TS-Haystack",
+      "source_url": "https://github.com/AI-X-Labs/TS-Haystack",
+      "returned_tree_reference_sha": "5e8d3162d47176e19fbd9c5f3d3cf9c6e0e9a7d4",
+      "tree_entries": 416,
+      "tree_truncated": false,
+      "status": "ALIAS_PH2018_NATURAL_WINDOWS_AND_QA_METADATA",
+      "finding": "Complete 416-entry tree plus root/domain READMEs and download script verified. The sleep source is explicitly PH2018 training data. HF NPY files are conversions of those same994 originals; benchmark parquet contains window/question metadata. Sleep windows use natural segments, not the synthetic insertion used by other domains. Neither994 duplicate records nor1300 QA samples contribute new nights.",
+      "verified_text_files": [
+        {
+          "repo": "AI-X-Labs/TS-Haystack",
+          "path": "README.md",
+          "bytes": 8189,
+          "git_blob_sha1": "6d8b92c7f8513909b6b7b9a9e740326a0345a49c",
+          "sha256": "abba208791460f40677647a5ba405bc37ed166750e48b95a144f8d08e685a54c",
+          "verified": true
+        },
+        {
+          "repo": "AI-X-Labs/TS-Haystack",
+          "path": "src/datasets/sleep_psg_haystack/README.md",
+          "bytes": 18239,
+          "git_blob_sha1": "c11cbb67c589ffb13adfebf87c4d569c416a1d66",
+          "sha256": "aa7cf3794a5e07e44c1b6be37be8ae51f72c1564ce12ca6863cec6d35b26a3e8",
+          "verified": true
+        },
+        {
+          "repo": "AI-X-Labs/TS-Haystack",
+          "path": "src/datasets/sleep_psg_haystack/scripts/download_sleep_psg.py",
+          "bytes": 3683,
+          "git_blob_sha1": "359178d49f299a25959be421753735a02580229b",
+          "sha256": "2050df81a73e3dc733993606b8a371732cc2cb2af72d5536a10954b7c3f7a19b",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "GioVeronelli/BREATH",
+      "source_url": "https://github.com/GioVeronelli/BREATH",
+      "returned_tree_reference_sha": "2b8228a01a70129f6c09f4872edd1eb2aab86c68",
+      "tree_entries": 858,
+      "tree_truncated": false,
+      "status": "EXCLUDED_69_SINGLE_AXIS_ACCELEROMETER_FILES",
+      "finding": "All69 CSVs downloaded, Git blob and SHA256 checked, and all796225 data rows parsed. Every file has one Raw Data column. Source documentation describes a LIS3DH accelerometer used at chest or abdomen in standing/sitting protocols. No synchronized native quartet, overnight acquisition clock or manual apnea-hypopnea intervals is supplied. Different CSV hashes do not establish distinct PSG nights.",
+      "verified_text_files": [
+        {
+          "repo": "GioVeronelli/BREATH",
+          "path": "README.md",
+          "bytes": 62407,
+          "git_blob_sha1": "509fbe634b6286f3e5eef0f6f9371e1bdda17e42",
+          "sha256": "f5a97f9a79efc283a77244d4d6ff3da93e67030334cb795c38ac2e71760bc524",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "GuanLab/DeepSleep",
+      "source_url": "https://github.com/GuanLab/DeepSleep",
+      "returned_tree_reference_sha": "f779e050e4ad1ba7b96ddf0c9aef421770bbbd53",
+      "tree_entries": 159,
+      "tree_truncated": false,
+      "status": "ALIAS_PH2018_TWO_TRAINING_EXAMPLES",
+      "finding": "Complete 159-entry tree and README verified. The two bundled training ZIPs are explicitly PH2018 tr03-0078 andtr03-0079 examples, not new acquisitions. Other archives/model weights support arousal-model reproduction. No model weights or archive code were executed.",
+      "verified_text_files": [
+        {
+          "repo": "GuanLab/DeepSleep",
+          "path": "README.md",
+          "bytes": 3902,
+          "git_blob_sha1": "1fd6c6710f1195fb0823c70aa198245386341d82",
+          "sha256": "fd56f79a7b72167b7ce1fc9663a9a1bfd3b2f952b2b2eb4c9eb7ddb6e8682c50",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "hzt196/Transformer-based-deep-learning-model",
+      "source_url": "https://github.com/hzt196/Transformer-based-deep-learning-model",
+      "returned_tree_reference_sha": "db8a08e69f2695c0374ea8d5b2493450a18a0f77",
+      "tree_entries": 17,
+      "tree_truncated": false,
+      "status": "EXCLUDED_122_SECOND_RESPIRATORY_PHASE_DATA_NO_SPO2",
+      "finding": "All3 CSV/XLSX assets downloaded and verified:2 complete CSVs plus4 workbook sheets. Main CSV has94195 rows across122.038 seconds and56628 repeated timestamp steps. Documented modalities are airflow, tension belts, IMU and diaphragm EMG; no SpO2 channel is established. Labels are respiratory phase nodes/countdown, not manual apnea-hypopnea event intervals. Duration alone leaves zero CURRENT windows after900-second trims; no arbitrary time stretching or surrogate labels used.",
+      "verified_text_files": [
+        {
+          "repo": "hzt196/Transformer-based-deep-learning-model",
+          "path": "README.md",
+          "bytes": 13147,
+          "git_blob_sha1": "07f8025cdc3e34d4ec2990a2a2b55110c8eb9465",
+          "sha256": "4ab05e8db6c4327faa63411266ace7a1ecac75afe02c5805657a6f0d8ec9ddac",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "PoorvaTi/MDSS",
+      "source_url": "https://github.com/PoorvaTi/MDSS",
+      "returned_tree_reference_sha": "f779e050e4ad1ba7b96ddf0c9aef421770bbbd53",
+      "tree_entries": 159,
+      "tree_truncated": false,
+      "status": "ALIAS_ENTIRE_DEEPSLEEP_REPOSITORY_TREE_IDENTICAL",
+      "finding": "All159 path/type/Git-SHA/size entries equal the GuanLab/DeepSleep source tree, including both PH2018 training ZIPs, ref555.zip and model weights. This is a source-tree identity proof, not additional original recordings.",
+      "verified_text_files": [
+        {
+          "repo": "PoorvaTi/MDSS",
+          "path": "README.md",
+          "bytes": 3902,
+          "git_blob_sha1": "1fd6c6710f1195fb0823c70aa198245386341d82",
+          "sha256": "fd56f79a7b72167b7ce1fc9663a9a1bfd3b2f952b2b2eb4c9eb7ddb6e8682c50",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "rajeevhv1989/Sleep-Apnea",
+      "source_url": "https://github.com/rajeevhv1989/Sleep-Apnea",
+      "returned_tree_reference_sha": "2cc3ddf8d7ee7765c10fa48fe384c1ffd81aff42",
+      "tree_entries": 3,
+      "tree_truncated": false,
+      "status": "ALIAS_APNEA_ECG_MINUTE_LABEL_CODE",
+      "finding": "Complete three-entry tree and README identify an Apnea-ECG feature/model pipeline. No new original dataset is bundled. Existing eight respiratory records and minute labels remain subject to the original admission decision; repository performance claims do not upgrade label resolution.",
+      "verified_text_files": [
+        {
+          "repo": "rajeevhv1989/Sleep-Apnea",
+          "path": "README.md",
+          "bytes": 3053,
+          "git_blob_sha1": "0a36ce81c1edbb7857f65a2c04f89fd39aa2eb7f",
+          "sha256": "88d1de095a005e4a40aca47ce33c170c7889d499d217c4e483823ee0b9414fd4",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    }
+  ]
+}

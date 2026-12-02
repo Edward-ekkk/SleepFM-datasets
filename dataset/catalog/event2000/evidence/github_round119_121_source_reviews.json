@@ -1,0 +1,372 @@
+{
+  "checked_UTC": "2026-11-30T19:14:01.683530+00:00",
+  "reviewed_repositories": 14,
+  "new_event_admissions": 0,
+  "scope": "Primary source identity, availability and released schema gates. No new quartet/event pair progressed to CURRENT or native waveform duplicate validation.",
+  "reviews": [
+    {
+      "repository": "michaelwayman/edfplus",
+      "source_url": "https://github.com/michaelwayman/edfplus",
+      "returned_tree_reference_sha": "969aff55067bc801743c457866b0541ee60b391e",
+      "tree_entries": 58,
+      "blob_entries": 46,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "2691af24fb48b21b161fb466f4d10744ecd83f6b",
+          "sha256": "3148e0ebacba94ddd8a5b512ea142be439527e81114a44296e53908a03804dd1",
+          "verified_bytes": 15720
+        },
+        {
+          "path": "tests/conftest.py",
+          "git_blob_sha1": "2dc61b97c50213497ad5693a5fd65449106c006a",
+          "sha256": "ccb860daa4de0261e30a890e3527bad196c051fde47a9aaa8e7261893d77080b",
+          "verified_bytes": 10239
+        }
+      ],
+      "status": "EXCLUDED_SYNTHETIC_EDF_TEST_GENERATOR",
+      "finding": "The complete tree contains no native PSG originals. tests/conftest.py generates synthetic EDF bytes for library testing; these are not original clinical acquisitions.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "ananyac9/SomnoPy",
+      "source_url": "https://github.com/ananyac9/SomnoPy",
+      "returned_tree_reference_sha": "955d60b089027ddadf8756ec21313e991463b86c",
+      "tree_entries": 37,
+      "blob_entries": 32,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "d26bcd2affcf85dd5e9236f2cd620907adf81df7",
+          "sha256": "67771f3d89725443641e782a381655284117115fa8d7bad1f60b219fdf5048d2",
+          "verified_bytes": 6111
+        },
+        {
+          "path": "demo.ipynb",
+          "git_blob_sha1": "78b7dba857e622605c599d88175546204684c1ae",
+          "sha256": "83a4097180f61b66b81d15e2025f9cb347104c41ee9e3a52f73faaee5a50f6c7",
+          "verified_bytes": 1096566
+        }
+      ],
+      "status": "HOLD_DEMO_REQUIRES_LOCAL_DATA",
+      "finding": "The complete tree and demo notebook contain examples/plots and instructions to supply local polysomnography. A random-data fallback is not a new clinical recording; no downloadable native quartet/event pair is established.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "parksu111/psg-classification",
+      "source_url": "https://github.com/parksu111/psg-classification",
+      "returned_tree_reference_sha": "b74ce7189664ee764c0ec6663cb69459e3c311b6",
+      "tree_entries": 19,
+      "blob_entries": 15,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "bb868f573ed20b498b9df6b62efd9bf334116e76",
+          "sha256": "3f568847c467a94f9c8ff1f8d2ace9f54348cfbb18605360b4ae64ee54875bc5",
+          "verified_bytes": 3304
+        },
+        {
+          "path": "data_prep.ipynb",
+          "git_blob_sha1": "db6796f95f50c109f15aedddd2a515305ded9673",
+          "sha256": "ddc6a5bdd2182b132d3102326c4e78f36f642f0b68c49091ce34583b3872120f",
+          "verified_bytes": 198408
+        }
+      ],
+      "status": "ALIAS_NCH_STAGE_CLASSIFICATION_DEMO",
+      "finding": "The complete tree and full data-preparation notebook identify NCH_PSG_STANDARD and 90-second EEG stage-classification segments. A linked third-party Drive sample was not used to bypass the canonical NCH access conditions. No new independently released original cohort is established.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "davidsong78th/SleepApnea",
+      "source_url": "https://github.com/davidsong78th/SleepApnea",
+      "returned_tree_reference_sha": "73d77444db444d93c4b99f2a0c02144924a42265",
+      "tree_entries": 103,
+      "blob_entries": 81,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "5dbd287794c5b576e29ce61cf043f5356489395a",
+          "sha256": "6336212b7ea4e9c46be9be6f92e0879038594e91305529684104380030d56bf6",
+          "verified_bytes": 1977
+        },
+        {
+          "path": "assets/data.json",
+          "git_blob_sha1": "d28fdff8162cff8c022d77f24c545beafd5149fe",
+          "sha256": "f5f89436ced3754a8b6432aaabe2da3c373b07a0155cf2b3bc1111b6ee3e9236",
+          "verified_bytes": 449
+        }
+      ],
+      "status": "EXCLUDED_DEVICE_DEMO_NINE_POINTS",
+      "finding": "The complete tree and assets/data.json were inspected. The JSON contains nine x/y demonstration points, with no four native respiratory signals, acquisition clock or manual respiratory-event intervals.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "hubandad/eeg-dataset",
+      "source_url": "https://github.com/hubandad/eeg-dataset",
+      "returned_tree_reference_sha": "145b771cf14221f54fb7393796697e2beb9dccc2",
+      "tree_entries": 1,
+      "blob_entries": 1,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "6276e442061db61d12527fb5fa04387da189785b",
+          "sha256": "b6a386e0b3de4d1ff11d5769458c856be7bb6fc375ad062fe26727ef17540f72",
+          "verified_bytes": 15298
+        }
+      ],
+      "status": "ALIAS_CATALOG_NCH_SLEEPEDF",
+      "finding": "The one-file repository is a dataset catalog. Sleep entries point to existing NCH and Sleep-EDF sources; it does not supply new original recordings.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "nemarDatasets/nm000111",
+      "source_url": "https://github.com/nemarDatasets/nm000111",
+      "returned_tree_reference_sha": "c690e85473b20f020eddbf5632599fb08b244990",
+      "tree_entries": 1033,
+      "blob_entries": 769,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "a07a5385d1eb0b7bf4ada99b59a8865add1ba6ec",
+          "sha256": "8a37fd50d72566ee0ab90e7808ae2ebc635f9c20c9da44b1b0e1e16c82e06bbd",
+          "verified_bytes": 3404
+        },
+        {
+          "path": "sub-I001/eeg/sub-I001_task-sleep_events.tsv",
+          "git_blob_sha1": "03c8f73c6ad0ef18120f9b4813a555f65ae3c237",
+          "sha256": "f160f28d6c069d630026eb9ac757e88f358eb6338f76895124d1bff333a13b2a",
+          "verified_bytes": 30026
+        },
+        {
+          "path": "sub-I001/eeg/sub-I001_task-sleep_events.json",
+          "git_blob_sha1": "6f2a4b0023377eabb995a9b873338ae9e88f5427",
+          "sha256": "13d4e36ddc6018575ecbca3eca903363bf218e5b7d733a3302b8ca06c4c8089b",
+          "verified_bytes": 991
+        },
+        {
+          "path": "sub-I001/eeg/sub-I001_task-sleep_channels.tsv",
+          "git_blob_sha1": "a0050a340d3e95c438bd2ec12ee52df8cfd33b65",
+          "sha256": "29d00eab5b0a63dd958e0741edc10c033c605bd07c05b0572e294be6a5a49d33",
+          "verified_bytes": 1212
+        },
+        {
+          "path": "code/isruc-sleep.py",
+          "git_blob_sha1": "02807f4179afad268260a121793108a2a4326e2b",
+          "sha256": "aa4194bdc821c9feacf4c951abf807ec073a74a5d021b3a20f3f910c38c3df51",
+          "verified_bytes": 24888
+        }
+      ],
+      "status": "ALIAS_ISRUC_STAGE_ONLY_BIDS_CONVERSION",
+      "finding": "The complete tree, converter, one channel table and all 126 event TSVs were read. All 112373 rows are sleep-stage events, including 14 zero-duration rows and two shortened tail rows. No native respiratory-event reference is supplied by this conversion. The channel table assigns EEG/200 Hz to all channels including SaO2; these converted metadata are not proof of native sensor roles/rates. Original REC waveform dedup was not performed in this review.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "Sleep-and-Brain-Plasticity-Centre/TFPeak",
+      "source_url": "https://github.com/Sleep-and-Brain-Plasticity-Centre/TFPeak",
+      "returned_tree_reference_sha": "131e02413fbf0a350a4e4683b82f6458fd789c89",
+      "tree_entries": 4,
+      "blob_entries": 4,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "929d9f8cd7d3e5cd8a7fb167c8a3a3432e9c6c6a",
+          "sha256": "4e52261dfc3ca7d8525a1df9e916f1c39aad022df8ed12d37e8072214e7f751b",
+          "verified_bytes": 4483
+        }
+      ],
+      "status": "EXCLUDED_OSCILLATION_FEATURES_AND_SIMULATION",
+      "finding": "The complete four-file tree and author README describe neural-oscillation features/simulation and explicitly exclude raw PSG/EEG. No native respiratory quartet/event pair is released.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "zarpafantasma/corpus_rythmos",
+      "source_url": "https://github.com/zarpafantasma/corpus_rythmos",
+      "returned_tree_reference_sha": "f1976593bfe593d2dcc5c0b5b192803ba3c63c46",
+      "tree_entries": 2276,
+      "blob_entries": 1982,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "02a86c3018a78b9100d5ad476e5635fcc73ee35f",
+          "sha256": "690484f004d1eab0d84cf98666ddc626cfad7895db0a621a51637f0cfaac21c4",
+          "verified_bytes": 25155
+        },
+        {
+          "path": "VI-Computational Simulations/010-Rhythmic Neuroscience/README.md",
+          "git_blob_sha1": "8b43a0ff32b761d2d1db213a772ce90412e7acbc",
+          "sha256": "6d48ad1397c8e0dac31c1dff82f1bea68626b26b79f7bddb0f8902075ae6adf3",
+          "verified_bytes": 4268
+        },
+        {
+          "path": "VII-Empirical and Heuristic Validations/Phase 1- Heuristic Validations/010-Rhythmic Neuroscience/RTM_Neuro_Integrated_Validation/sleep_data.csv",
+          "git_blob_sha1": "f1b82fbaf2a016f1e8ed48fd19ec19b429e060e2",
+          "sha256": "e8b5f99b58a01d72c96e3fe76c49971fc16e7387d265d88bb67910c789da4515",
+          "verified_bytes": 225
+        },
+        {
+          "path": "VII-Empirical and Heuristic Validations/Phase 1- Heuristic Validations/010-Rhythmic Neuroscience/RTM_Neuro_Integrated_Validation/sleep_large_data.csv",
+          "git_blob_sha1": "938d79fb6afd9f6702fd550efffe4a621ada3bc3",
+          "sha256": "664ee30b449d3ec14def6a66d07ed4aa17de002ae5e71b979020954d6d1629d6",
+          "verified_bytes": 119
+        },
+        {
+          "path": "VII-Empirical and Heuristic Validations/Phase 1- Heuristic Validations/010-Rhythmic Neuroscience/RTM_Neuro_Integrated_Validation/README.md",
+          "git_blob_sha1": "8958cb842304959600dc913489543ce9b033c243",
+          "sha256": "5e72ec75478c1146a4a4282c0964a325d479e19a0754efcd4453f0240489692b",
+          "verified_bytes": 7304
+        }
+      ],
+      "status": "EXCLUDED_HEURISTIC_SLEEP_AGGREGATES",
+      "finding": "The complete tree, neuroscience README and two sleep CSVs were read. The CSVs have five and three summary rows of state/spectral slope and reported sample sizes, not per-person or original PSG waveforms. Other simulation/science archives were not fully decoded; no eligible sleep originals were established.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "OwenHan10/embc2026-supplementary-material",
+      "source_url": "https://github.com/OwenHan10/embc2026-supplementary-material",
+      "returned_tree_reference_sha": "0bb3cacbe549e54dca7dae401faee180428a8078",
+      "tree_entries": 4,
+      "blob_entries": 4,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "53d11e7ac91f6d5020cf9ff42ad395f95971bdd5",
+          "sha256": "9ba1c552da28e832e6b61d290bb6da69d3dbc099f78198fce05622748e2f321b",
+          "verified_bytes": 1042
+        }
+      ],
+      "status": "ALIAS_MROS_SUBJECT_SPLITS_ONLY",
+      "finding": "The complete four-file tree and author README identify 476 selected MrOS subjects and cross-validation splits only. Existing MrOS records and split-table rows cannot add original acquisitions.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "wubird192/comisa-phenotyping",
+      "source_url": "https://github.com/wubird192/comisa-phenotyping",
+      "returned_tree_reference_sha": "1f88f558b7c9899262b1b5ffa5e2b718ce119819",
+      "tree_entries": 73,
+      "blob_entries": 70,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3b18812fb5db5ac035ddc0710d798a357ed593e6",
+          "sha256": "12bd30389c646dcd3d99d5681bf41ccb1f2bc7ce4319efc492278e4ed22fe86e",
+          "verified_bytes": 24693
+        },
+        {
+          "path": "data/synthetic_comisa.csv",
+          "git_blob_sha1": "06dd4e8efc03617ad4c390ad54ba333590d2a6ac",
+          "sha256": "ee13825c16fe132dda5793ffe39f4942015147fb5cbb074e33598a634bd3c951",
+          "verified_bytes": 70260
+        }
+      ],
+      "status": "EXCLUDED_SYNTHETIC_TABLE_RESTRICTED_ORIGINALS",
+      "finding": "The complete tree, author README and full synthetic_comisa.csv were read. The public 599-row table is explicitly synthetic clinical summary data; original patient data require custodian approval and a DUA. Neither synthetic rows nor questionnaire/AHI summaries satisfy native signals/event supervision.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "Adil186/chin-emg-osa-severity",
+      "source_url": "https://github.com/Adil186/chin-emg-osa-severity",
+      "returned_tree_reference_sha": "2d62885fd910131dd70bcb5169578712ddd937e2",
+      "tree_entries": 73,
+      "blob_entries": 62,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "faf347a86ba06dfa1b7d187bf2694db56d8219e3",
+          "sha256": "6958d63f56771c9fee1d9fc628c60e3ca7c2f3753a8aa2ec7a74575909c91172",
+          "verified_bytes": 6716
+        },
+        {
+          "path": "docs/DATA_ACCESS.md",
+          "git_blob_sha1": "11816edf2e1a448246d5e2129efe0452987ce32d",
+          "sha256": "43e2f2eec1659de8591a582c05c84c516f42c82637ca6eb58ef3bb22296279d8",
+          "verified_bytes": 836
+        }
+      ],
+      "status": "HOLD_ACPN_RESTRICTED_UCDDB_ALIAS",
+      "finding": "The complete tree, README and docs/DATA_ACCESS.md explicitly exclude ACPN recordings and feature matrices and require originating-institution authorization. UCDDB is separately sourced and already worklisted; the release supplies code and synthetic manifests, not new originals.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "wshuv-o/isleeps-sleep-staging",
+      "source_url": "https://github.com/wshuv-o/isleeps-sleep-staging",
+      "returned_tree_reference_sha": "525f4f5b893f15a08718d50ae1eabbb3e6827a90",
+      "tree_entries": 900,
+      "blob_entries": 839,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "cfbb8a40c6004c007c8f3333905cbb907184c140",
+          "sha256": "cf724a25b29f1e636636c1fb5c838d99c94b55db3d05efbec544aa096d0c9836",
+          "verified_bytes": 12333
+        }
+      ],
+      "status": "ALIAS_ISLEEPS_ANALYSIS_CODE",
+      "finding": "The complete tree and author README identify the existing iSLEEPS cohort; recordings are not redistributed and data/ is ignored. Model tracks, stage outputs and alternate preprocessing do not create new acquisitions or resolve the already documented missing-channel cases.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "samlyme/hacktech",
+      "source_url": "https://github.com/samlyme/hacktech",
+      "returned_tree_reference_sha": "bacff37ce13a08486b1a76f9f5e563ef78ae9b8c",
+      "tree_entries": 198,
+      "blob_entries": 174,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "56835b7ec743aa50cabb7ebd213ba44da83195a9",
+          "sha256": "f3ae1148f74d236ce654ea25bae91323e65955fb60a1369ffd81b18882e22abe",
+          "verified_bytes": 8158
+        }
+      ],
+      "status": "ALIAS_PSG_AUDIO_DEMONSTRATION",
+      "finding": "The complete tree and README cite the original PSG-Audio paper as their PSG/audio source. The repository is a demonstration application with processed/audio assets; no new native quartet/manual-event acquisition release is established. Large audio/model assets were not decoded or executed.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "reblocke/NHPI-OSA-Burden",
+      "source_url": "https://github.com/reblocke/NHPI-OSA-Burden",
+      "returned_tree_reference_sha": "8db02de321fa0f8a89ebc7f489aef905c5bc59f1",
+      "tree_entries": 20,
+      "blob_entries": 20,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "5d3bdf84964987fdb4bc1b51799c6e20aafca537",
+          "sha256": "7e4b4f96c1e363646198c3f33d608d844becb8801b2ba90a4db0379aa97625c2",
+          "verified_bytes": 7068
+        }
+      ],
+      "status": "EXCLUDED_RESTRICTED_CHART_REVIEW_AGGREGATES",
+      "finding": "The complete tree and author README describe Stata code and historical aggregate results from a restricted chart-review workbook. The patient-level workbook is explicitly not public, and the tree has no released original four-channel/event recordings.",
+      "new_waveform_dedup_pass": false,
+      "admitted_event_records": 0
+    }
+  ]
+}

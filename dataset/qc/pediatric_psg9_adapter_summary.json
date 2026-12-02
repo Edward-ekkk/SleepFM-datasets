@@ -1,0 +1,52 @@
+{
+  "dataset_id": "pediatric_psg9",
+  "status": "frozen_verified_native_auxiliary_exact_joint_HOLD",
+  "records": 9,
+  "total_bytes": 1384991051,
+  "primary_stage_scheme_counts": {
+    "standard_W_N_REM": 4,
+    "native_InfStage_IW_A_Q_T_M": 5
+  },
+  "event_type_codes": {
+    "Apnea": 0,
+    "Desaturation": 1,
+    "Hypopnea": 2,
+    "LegMovement": 3,
+    "Microarousal": 4,
+    "Snore": 5
+  },
+  "event_class_codes": {
+    "": 0,
+    "central": 1,
+    "mixed": 2,
+    "obstructive": 3
+  },
+  "standard_stage_native_codes": {
+    "": -1,
+    "W": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "R": 5
+  },
+  "infant_stage_native_codes": {
+    "": -1,
+    "IW": 0,
+    "A": 1,
+    "Q": 2,
+    "T": 3,
+    "M": 4
+  },
+  "infant_stage_mapping_note": "Source codes kept as five distinct labels; M is retained as native code, not automatically treated as sleep. No adult stage equivalence imposed.",
+  "all_numeric_roundtrip_verified": true,
+  "all_source_digital_samples_preserved": true,
+  "exact_joint_training_ready_records": 0,
+  "missing_second_session_record": "pediatric146",
+  "out_of_signal_labels_preserved_but_masked": true,
+  "maximum_observed_sync_delta_seconds": 0.502,
+  "clock_warning": "Max0.502s is the observed source SyncDelta, not a proven total-error bound. EDF exporter correction status is unconfirmed; relative event timestamps are XDF clock values, unwarped.",
+  "clock_format_evidence_url": "https://www.openxdf.org/specs/OpenXDF_Specification_1.5.pdf",
+  "calibration_rule": "(digital-dmin)*(pmax-pmin)/(dmax-dmin)+pmin; then multiply physical_to_display_factor. SAO2 factor100 is explicitly supported by all source XDF montage mappings. Invalid calibration channels remain digital-only.",
+  "privacy": "Pure numeric NPZ; no patient/staff names, contact details, absolute dates, source headers or free-text annotations."
+}

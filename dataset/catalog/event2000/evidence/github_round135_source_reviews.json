@@ -1,0 +1,250 @@
+{
+  "checked_UTC": "2026-11-30T21:29:33.153094+00:00",
+  "source_repositories_reviewed": 9,
+  "previous_queue_entries_resolved": 8,
+  "new_paper_linked_repository": 1,
+  "full_text_files_hash_verified": 16,
+  "complete_csv_examples_parsed": 3,
+  "no_source_code_or_notebook_executed": true,
+  "new_event_admissions": 0,
+  "scope_limit": "Source/provenance and schema exclusion gates only. No new full-quartet candidate survived for CURRENT CPU validation or baseline waveform deduplication.",
+  "reviews": [
+    {
+      "repository": "cdslabamotong/dataset_description",
+      "source_url": "https://github.com/cdslabamotong/dataset_description",
+      "returned_tree_reference_sha": "aedd15cf1c48b4871c9f955441c85db7090de243",
+      "tree_entries": 2,
+      "tree_truncated": false,
+      "status": "EXCLUDED_CATALOG_REFERENCE_NO_ORIGINAL_RELEASE",
+      "finding": "Complete two-entry repository and README are a mixed-domain dataset catalog. Its sole relevant entry describes day00 of an RF/PSG20-day study, consistent with the already-reviewed RF respiration source. It supplies no original payload or new download manifest. No record equivalence or physiological deduplication is claimed from this description alone.",
+      "verified_text_files": [
+        {
+          "repository": "cdslabamotong/dataset_description",
+          "path": "README.md",
+          "bytes": 11325,
+          "git_blob_sha1": "2be354604c4f17d2a9324f936e7fb05e4956799c",
+          "sha256": "d2d8e4072a466986104786cc41c4d0198beee7acfdedcfeadcd8fd6ed17fef96",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "Deng-GuiFeng/MASS-EX",
+      "source_url": "https://github.com/Deng-GuiFeng/MASS-EX",
+      "returned_tree_reference_sha": "20b97f1066c391833ef27495e2b71f4205d80842",
+      "tree_entries": 79,
+      "tree_truncated": false,
+      "status": "EXCLUDED_STAGE_RATIONALE_ANNOTATIONS_ONLY_CONTROLLED_MASS_SIGNALS",
+      "finding": "Complete79-entry tree and README explicitly release annotations only; original MASS signals require separate MASS data-use access. Two complete example CSVs were downloaded/hash-verified:803 coarse stage/rule rows and1008 fine stage/rationale/rule rows. These are not manual respiratory-event intervals or new raw recordings. Other annotation CSV payloads were not decoded in this round.",
+      "verified_text_files": [
+        {
+          "repository": "Deng-GuiFeng/MASS-EX",
+          "path": "README.md",
+          "bytes": 11396,
+          "git_blob_sha1": "b61316d09be6cd3d87d9ad6919f0edcc578d7af3",
+          "sha256": "66c664b203e25a1d12f750843f9a0dfc265a3e26b19f8167ad64e9d4472c0407",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "sauravpandey123/PedSleepMAE",
+      "source_url": "https://github.com/sauravpandey123/PedSleepMAE",
+      "returned_tree_reference_sha": "7b6bd4d2fa539b315316f582155a7c2c83c53a59",
+      "tree_entries": 64,
+      "tree_truncated": false,
+      "status": "ALIAS_CONTROLLED_NCH_GENERATIVE_MODEL_CODE",
+      "finding": "Complete64-entry tree and README identify NCH Sleep DataBank and its download requirements. HDF5 conversion, generated reconstructions and imputed channels are model operations, not a new publicly downloadable original cohort. The age CSV does not contain PSG waveforms. Original NCH manual event annotations are not asserted absent; access scope is the exclusion.",
+      "verified_text_files": [
+        {
+          "repository": "sauravpandey123/PedSleepMAE",
+          "path": "README.md",
+          "bytes": 6408,
+          "git_blob_sha1": "a3c23feb49573c07b741f5dda8b4da5e8e0a47e3",
+          "sha256": "2957f2d310d16a24d8a43876474ed89d3894567fab105c25d8d85c2ad73d9f39",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "dals2539/VOSA",
+      "source_url": "https://github.com/dals2539/VOSA",
+      "returned_tree_reference_sha": "24b4ca6b379ebf2b12d733381dbd0f1371032460",
+      "tree_entries": 19,
+      "tree_truncated": false,
+      "status": "ALIAS_KISS_NSRR_IMAGE_MODEL_NO_PUBLIC_ORIGINALS",
+      "finding": "Complete19-entry tree and README identify restricted-environment KISS plus SHHS and MrOS. The linked Drive is described as pretrained weights and split files, not original waveform data; its payload was not independently downloaded. 30-second PNG epochs and code do not create new acquisitions or independent native channels.",
+      "verified_text_files": [
+        {
+          "repository": "dals2539/VOSA",
+          "path": "README.md",
+          "bytes": 8395,
+          "git_blob_sha1": "8a344c453d6ab60d7568cd20f7b770b41c7fd32f",
+          "sha256": "27e97aa6748e3d44a6d67052595a2aca1c6e862ab4be01dae07382e34228ffe8",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "umang-bit/Health-Sensing-Umang-IITGN",
+      "source_url": "https://github.com/umang-bit/Health-Sensing-Umang-IITGN",
+      "returned_tree_reference_sha": "e5f00c10d83d716d0d3bcc3f1c4780040f93746e",
+      "tree_entries": 96,
+      "tree_truncated": false,
+      "status": "EXCLUDED_TWO_SIGNAL_WINDOW_PIPELINE_RAW_DATA_NOT_BUNDLED",
+      "finding": "Complete96-entry tree and README contain code/results/metrics rather than original Data files. Full dataset-construction code was inspected statically and consumes already-cleaned Flow and Thoracic columns plus external event text. It creates overlapping30-second windows, using a label policy different from CURRENT. Neither code nor output metrics establish a native four-channel release.",
+      "verified_text_files": [
+        {
+          "repository": "umang-bit/Health-Sensing-Umang-IITGN",
+          "path": "README.md",
+          "bytes": 5959,
+          "git_blob_sha1": "d2d6b1aba0b79c130c1b21739fe45fc1f9a31732",
+          "sha256": "ee8a124d9da2d047a1de429f5691fafdc67e126f449ec367fbb90caab4d961b5",
+          "verified": true
+        },
+        {
+          "repository": "umang-bit/Health-Sensing-Umang-IITGN",
+          "path": "scripts/create_dataset.py",
+          "bytes": 5433,
+          "git_blob_sha1": "02289ffefd94da8f8c7b4b9753ba38c04701cf4c",
+          "sha256": "d1b56348e3183bd5ea9c3648b0409e86759cf0ac24026753f5f5966f7a74612d",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "jimmylihui/biosignalAgent",
+      "source_url": "https://github.com/jimmylihui/biosignalAgent",
+      "returned_tree_reference_sha": "239698bae57fa3acff2e49b0279a3e48991e9bb7",
+      "tree_entries": 301,
+      "tree_truncated": false,
+      "status": "ALIAS_UCDDB_AND_EXISTING_BIOSIGNAL_CONNECTORS",
+      "finding": "Complete301-entry tree, full README and PSG preparation script verified. The sleep connector downloads existing UCDDB records and exports EEG/Flow/SpO2 epochs; other modalities use separate established databases or synthetic fixtures. Combining separate modalities or case-runs cannot form a synchronized new PSG original. No third-party agent or preparation code was executed.",
+      "verified_text_files": [
+        {
+          "repository": "jimmylihui/biosignalAgent",
+          "path": "README.md",
+          "bytes": 41795,
+          "git_blob_sha1": "bc082933f9b0ab3506876e63e39e7ffa2be87b48",
+          "sha256": "de851e2f904ac7c4d24bdf2a7065dfaaeb0e7ed4d1d6986f5c0343e2a72afb8e",
+          "verified": true
+        },
+        {
+          "repository": "jimmylihui/biosignalAgent",
+          "path": "scripts/prepare_psg_sleep_dataset.py",
+          "bytes": 6163,
+          "git_blob_sha1": "df02fdb6893afc43c8acbc999bc4718a2df20e19",
+          "sha256": "6b8c85e1a9ee99cc440f2a9e8eaa761478684696f965902c0a440a49eb6b391b",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "AhmedImtiazPrio/ASSC",
+      "source_url": "https://github.com/AhmedImtiazPrio/ASSC",
+      "returned_tree_reference_sha": "59f33ebba269b8eba6197f57cb0ae424285370ad",
+      "tree_entries": 22,
+      "tree_truncated": false,
+      "status": "EXCLUDED_SINGLE_EEG_FORMAT_FRAGMENTS_OF_SLEEP_EDF",
+      "finding": "Complete22-entry tree and README identify Sleep-EDF single-channel staging. Entire dummy.csv was verified and parsed:61 rows, each3003 columns (3000 numeric sample fields plus hypnogram, epoch and record fields), with61 Sleep-EDF-style recording IDs. The first row is data, not a header. These EEG-format examples do not establish61 original recordings or a native respiratory quartet; real-versus-synthetic waveform provenance was not inferred from the dummy filename.",
+      "verified_text_files": [
+        {
+          "repository": "AhmedImtiazPrio/ASSC",
+          "path": "README.md",
+          "bytes": 2318,
+          "git_blob_sha1": "325ab272368f17ba2fe69c31a6879aa10df63504",
+          "sha256": "641cb338094122422a4c98c4085bf6c45a6bace8759b74cab42eca1f657a5c80",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "AmbiqAI/sleepkit",
+      "source_url": "https://github.com/AmbiqAI/sleepkit",
+      "returned_tree_reference_sha": "abf49ea640385633144801a2d2c7c3d39a96b18c",
+      "tree_entries": 402,
+      "tree_truncated": false,
+      "status": "ALIAS_EXISTING_COHORT_ADAPTERS_AND_WRIST_ACTIVITY_TARGETS",
+      "finding": "Complete402-entry tree plus dataset/index/target documentation and CMIDSS adapter verified. CMIDSS provides ENMO and wrist z-angle at5-second intervals with onset/wakeup events, expressly not apnea or stage truth. Other adapters reference existing MESA, STAGES and YSYW/PH2018; synthetic fixtures remain synthetic. Prepared archives and annotated-period membership labels do not upgrade these to new manual respiratory-event originals.",
+      "verified_text_files": [
+        {
+          "repository": "AmbiqAI/sleepkit",
+          "path": "README.md",
+          "bytes": 9761,
+          "git_blob_sha1": "c814a9086b68a07fb353acba427aafd94fa72108",
+          "sha256": "8bb9059f92efae76ad7a0c19b27d2b8b36e21495612a61205dd10e4b084c17f9",
+          "verified": true
+        },
+        {
+          "repository": "AmbiqAI/sleepkit",
+          "path": "astro-site/src/content/docs/datasets/index.mdx",
+          "bytes": 2843,
+          "git_blob_sha1": "6788e235816d628b780353e4c27382b89929f64e",
+          "sha256": "1d97d60b2bb7b56e16e514a947a420e38d8317814c7670938e672b6938dc90e0",
+          "verified": true
+        },
+        {
+          "repository": "AmbiqAI/sleepkit",
+          "path": "astro-site/src/content/docs/datasets/cmidss.mdx",
+          "bytes": 2518,
+          "git_blob_sha1": "7c38c730f81fc2208a657c88f5798a200e83526e",
+          "sha256": "ff5c778f559df26b16d440f3253f0e90d39dad73a762a26f29fbf99d4cc5d50f",
+          "verified": true
+        },
+        {
+          "repository": "AmbiqAI/sleepkit",
+          "path": "astro-site/src/content/docs/detection-annotated-dataset.mdx",
+          "bytes": 5602,
+          "git_blob_sha1": "a3a5c600ae19291f0039112b04d22c034a9c09fa",
+          "sha256": "2a2e64be292dafb1e5858938a973557c2886ce28879351c83699954f9c078d2e",
+          "verified": true
+        },
+        {
+          "repository": "AmbiqAI/sleepkit",
+          "path": "sleepkit/datasets/cmidss.py",
+          "bytes": 10164,
+          "git_blob_sha1": "e97269a054f7813d2cae1a5dc212acb80bc39b14",
+          "sha256": "fcbef0b1f2a77d00140ea664fe561c7be22a01063449ed0be2b2a5d984ee00f4",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0
+    },
+    {
+      "repository": "duyayun/LMA_sleep",
+      "source_url": "https://github.com/duyayun/LMA_sleep",
+      "returned_tree_reference_sha": "812cf536f02b15fd6da2a0d4da4421289ce24e62",
+      "tree_entries": 33,
+      "tree_truncated": false,
+      "status": "HOLD_CLINICAL_ORIGINALS_UPON_REQUEST_CODE_ONLY",
+      "finding": "Full33-entry tree, README and data-loading notebook verified; notebook parsed statically, not executed. It references local rawdata EDF/CSV paths that are absent from the repository and exposes no download link for those originals. The primary PNAS paper DOI10.1073/pnas.2501220122 describes43 nights from35 adults and clinical PSG, but additional supporting data require author review upon request. No43-night public release was established; none counted.",
+      "verified_text_files": [
+        {
+          "repository": "duyayun/LMA_sleep",
+          "path": "README.md",
+          "bytes": 1336,
+          "git_blob_sha1": "4e68877065aebc6db44371301b1e7c78a219196a",
+          "sha256": "0eb2d85ef9cae7b6edc26281dbd7d5b9157ba45cade19eb68f921331ef32c3a1",
+          "verified": true
+        },
+        {
+          "repository": "duyayun/LMA_sleep",
+          "path": "dataloading.ipynb",
+          "bytes": 457738,
+          "git_blob_sha1": "4a17371ba4fc7770d4d073893d039ec4468f8f11",
+          "sha256": "ce4604ca1796df5f3ff53ceda6f13a7151d608208cc76e18e391f47edfbc7d4b",
+          "verified": true
+        }
+      ],
+      "new_event_admissions": 0,
+      "primary_paper_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12168010/"
+    }
+  ]
+}

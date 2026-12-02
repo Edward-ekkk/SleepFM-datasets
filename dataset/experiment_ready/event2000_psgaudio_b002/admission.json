@@ -1,0 +1,59 @@
+{
+  "status": "FINAL",
+  "protocol": "event2000_native_window_v1",
+  "counts": {
+    "event_records": 47,
+    "inference_records": 50,
+    "by_dataset": {
+      "PSG_AUDIO": 47
+    },
+    "inference_windows": 20852,
+    "supervised_windows": 20038,
+    "class_counts": [
+      17261,
+      2777
+    ],
+    "inference_by_dataset": {
+      "PSG_AUDIO": 50
+    }
+  },
+  "registry_hashes": {
+    "experiment_ready/event2000_psgaudio_b002/registry.jsonl": "d69c10528a3b7a0ee24191137da97d56983887c8be578178a2ca929cb685f15d",
+    "experiment_ready/event2000_psgaudio_b002/inference_registry.jsonl": "b4337f5601565435a7974efdd8e554bc2981d9e1d6762027f307a6761e64f08f"
+  },
+  "admission_evidence": [
+    {
+      "path": "experiment_ready/event2000_psgaudio_b002/duplicate_review.json",
+      "sha256": "56f8e5bf7f463f503348c2853753b74a28bf963097ae523fcb9a86f3db9bf5a5"
+    },
+    {
+      "path": "experiment_ready/event2000_psgaudio_b002/native_source_validation.jsonl",
+      "sha256": "8755d486394cc52a9d9487a91c2efee9568ed880e4b1db874eeb3f0359e22489"
+    },
+    {
+      "path": "experiment_ready/event2000_psgaudio_b002/actual_CURRENT_candidate_validation.jsonl",
+      "sha256": "c5832e518ee4d5e0fe2dd49f4b4f202ced69e9018165daa14f7fcb1650484034"
+    },
+    {
+      "path": "experiment_ready/event2000_psgaudio_b002/executed_build_code.json",
+      "sha256": "27af248dda16dd0026db0f68bb9832a8585b7f9dd19fd4e7de1caa75bed7ef00"
+    },
+    {
+      "path": "experiment_ready/event2000_psgaudio_b002/source_identity_grouping.json",
+      "sha256": "0470f754139d358f1039a4509b411a50d7a53f0eb89fbb7aed8b9079c3e150ab"
+    }
+  ],
+  "payload_manifest_path": "experiment_ready/event2000_psgaudio_b002/payloads.jsonl",
+  "payload_manifest_sha256": "9f5b9c35d3fdd4de06ad3f4e23aee115daf178d875fa3eba5977fb5a953ceecd",
+  "reader_sha256": "9d53956eba07a895ec37b2b890f81ca643a82c25cbec2f3a868df6eac89daa8b",
+  "source_acquisition_records_not_people_or_windows": true,
+  "manual_sleep_TST_AHI_reference_available": false,
+  "cohort_domain_and_native_reference_explicitly_required": true,
+  "existing_training_splits_changed": false,
+  "training_started": false,
+  "supervision_correction": {
+    "path": "catalog/event2000/evidence/round142_psgaudio_supervision_correction.json",
+    "sha256": "8574d1c8d8e6d78952806864d473c99db0367647be8d78f4a1194ebf117ca628"
+  },
+  "historical_CPU_validation_scope": "Signal/window math remains verified; old validation counts predate supervision withdrawal. See supervision_revision_reader_validation.json."
+}

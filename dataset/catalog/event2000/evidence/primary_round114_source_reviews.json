@@ -1,0 +1,121 @@
+{
+  "reviewed_at_UTC": "2026-11-30T17:32:00.628502+00:00",
+  "source_reviews": [
+    {
+      "work_id": "PRIMARY-HILLYARD_RF_PSG20",
+      "dataset_id": "HILLYARD_RF_PSG20",
+      "title": "RF Respiration Monitoring Sleep-Wake Dataset, twenty day releases",
+      "source_url": "https://doi.org/10.7910/DVN/BIISSK",
+      "status": "ALIAS_RF_PSG20_PREVIOUSLY_VERIFIED_MISSING_SPO2",
+      "source_record_claim_not_verified_count": "20 overnight studies, not20 separately verified files",
+      "primary_urls": [
+        "https://span.ece.utah.edu/pub/mobicom2018hillyard.pdf",
+        "https://span.engineering.wustl.edu/products.html",
+        "https://doi.org/10.7910/DVN/BIISSK"
+      ],
+      "current_verified_conclusion": "Exact DOI identity reconciles this author-name lead with PRIMARY-RF_PSG20, which was already reviewed. Previously saved checksummedREADMEs and all20officialmanifests establish19five-column poly exports: chestRIP, abdomenRIP, thermocouple, nasal cannula and timestamp, without a published SpO2/fullEDF stream; day13has no poly export. The new ordinary403access attempt is retained as a current access observation and does not erase earlier source evidence. No new canonical cohort or qualifying night was found; no full-waveform or event-clock verification is claimed.",
+      "access_attempt": {
+        "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/BIISSK",
+        "method": "ordinary unauthenticated urllibGET",
+        "http_status": 403,
+        "attempts": 1,
+        "successful_original_downloads": 0,
+        "retry_or_bypass_performed": false
+      },
+      "next_step": "No admission; revisit only if original required signals or respiratory event reference are released.",
+      "priority": 994,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "verified_payload_records": 0,
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round114_source_reviews.json",
+          "meaning": "Author paper sections3/4 describes twenty overnight studies, EDF/ASCII respiratory belt/nasal/thermistor recordings and technician annotations including apnea/hypopnea onset/duration. The25Hz four-sensor research vector is two effort belts plus thermistor plus nasal pressure, not the required quartet including SpO2. The lab links public Harvard releases. One ordinary nativeAPI request for day08 returnedHTTP403; no manifest or originals acquired. Current SpO2 availability, native clocks, license terms and full event streams remain unverified. No alternate route or access workaround attempted."
+        },
+        {
+          "path": "catalog/event2000/evidence/rf_psg20_published_channel_audit.json",
+          "meaning": "Exact DOI identity reconciles this author-name lead with PRIMARY-RF_PSG20, which was already reviewed. Previously saved checksummedREADMEs and all20officialmanifests establish19five-column poly exports: chestRIP, abdomenRIP, thermocouple, nasal cannula and timestamp, without a published SpO2/fullEDF stream; day13has no poly export. The new ordinary403access attempt is retained as a current access observation and does not erase earlier source evidence. No new canonical cohort or qualifying night was found; no full-waveform or event-clock verification is claimed."
+        }
+      ],
+      "canonical_work_id": "PRIMARY-RF_PSG20"
+    },
+    {
+      "work_id": "PRIMARY-RESPIAI_COOPERATION",
+      "dataset_id": "RESPIAI_COOPERATION",
+      "title": "Respi.AI abdominal patch with clinical PSG reference",
+      "source_url": "https://www.respiai.com/data",
+      "status": "EXCLUDED_PROVIDER_REQUIRES_RESEARCH_COOPERATION_OR_DUA",
+      "primary_urls": [
+        "https://www.respiai.com/data"
+      ],
+      "current_verified_conclusion": "Provider describes abdominal patch signals and PSG reference comparisons, but states authorized researcher access, institutional cooperation and agreements for dataset subsets. No application-free original download is offered on the reviewed data page. Marketing sample/performance claims were not independently verified and are not record counts.",
+      "next_step": "Excluded by the user-confirmed application-free source scope; do not contact the provider or apply for access.",
+      "priority": 994,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "verified_payload_records": 0,
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round114_source_reviews.json",
+          "meaning": "Provider describes abdominal patch signals and PSG reference comparisons, but states authorized researcher access, institutional cooperation and agreements for dataset subsets. No application-free original download is offered on the reviewed data page. Marketing sample/performance claims were not independently verified and are not record counts."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_BCG_BREATH_HOLD20",
+      "dataset_id": "MENDELEY_BCG_BREATH_HOLD20",
+      "title": "Ballistocardiography with breathing disorderes",
+      "source_url": "https://data.mendeley.com/datasets/9fmfn6kfn7/1",
+      "status": "EXCLUDED_PRIMARY_PROTOCOL_BCG_ECG_VOLUNTARY_BREATH_HOLDS",
+      "primary_urls": [
+        "https://data.mendeley.com/datasets/9fmfn6kfn7/1"
+      ],
+      "current_verified_conclusion": "The author release describes twenty individuals performing approximately30s voluntary breath holds, with twelve bed-force signals and ECG at1kHz. It does not provide the required Flow/SpO2/Thor/Abdo PSG event-supervision protocol. This is a primary protocol review, not full waveform parsing, dedup or model validation. Existing BCG analysis repositories do not make these controlled trials additional qualifying sleep nights.",
+      "next_step": "Exclude from the current quartet/clinical-event task; do not turn breath-hold protocol segments into overnight PSG records.",
+      "priority": 994,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "verified_payload_records": 0,
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round114_source_reviews.json",
+          "meaning": "The author release describes twenty individuals performing approximately30s voluntary breath holds, with twelve bed-force signals and ECG at1kHz. It does not provide the required Flow/SpO2/Thor/Abdo PSG event-supervision protocol. This is a primary protocol review, not full waveform parsing, dedup or model validation. Existing BCG analysis repositories do not make these controlled trials additional qualifying sleep nights."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_BCG32_212NIGHTS",
+      "dataset_id": "FIGSHARE_BCG32_212NIGHTS",
+      "title": "A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments",
+      "source_url": "https://doi.org/10.6084/m9.figshare.26013157.v1",
+      "status": "EXCLUDED_NATIVE_BCG_RR_OR_CHEST_ONLY_NO_PSG_REFERENCE",
+      "primary_urls": [
+        "https://api.figshare.com/v2/articles/26013157",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11455873/"
+      ],
+      "current_verified_conclusion": "The complete officialZIP central directory contains212BCG,42RR and53resp waveform/interval CSVs plus one subject table, oneXLSX and fourMATLAB files. Representative headers were read for all3signal categories, with strictHTTP206/ETag evidence. Author methods identifies PolarH9 interbeat reference or a single capacitive chest belt and explicitly noPSGgold-standard recording. It lacks the required native quartet/manual clinical respiratory-event supervision. ZIP entries are not additional canonical event-ready records; only partial member prefixes were decoded and no full archive checksum, signalQC or model/dedup validation is claimed.",
+      "inventory_evidence": "catalog/event2000/evidence/bcg32_zip_inventory_review.json",
+      "official_metadata_SHA256": "a30888adbbbe26b2654763bb3c6c83ee26acdeab75ecf33d05dc3eb1ab4cde46",
+      "next_step": "Exclude under the current four-channel event task; reconsider only a distinct primary release containing the missing sensors and clinical-event truth.",
+      "priority": 994,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "verified_payload_records": 0,
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round114_source_reviews.json",
+          "meaning": "The complete officialZIP central directory contains212BCG,42RR and53resp waveform/interval CSVs plus one subject table, oneXLSX and fourMATLAB files. Representative headers were read for all3signal categories, with strictHTTP206/ETag evidence. Author methods identifies PolarH9 interbeat reference or a single capacitive chest belt and explicitly noPSGgold-standard recording. It lacks the required native quartet/manual clinical respiratory-event supervision. ZIP entries are not additional canonical event-ready records; only partial member prefixes were decoded and no full archive checksum, signalQC or model/dedup validation is claimed."
+        }
+      ]
+    }
+  ],
+  "added_admitted_event_records": 0,
+  "scope": "Four primary-source reviews; no unverified original added to experiment_ready.",
+  "exact_existing_cohort_aliases": 1,
+  "new_source_entries_excluding_this_alias": 3,
+  "alias_reconciliation": "catalog/event2000/evidence/round114_rf_alias_reconciliation.json"
+}

@@ -1,0 +1,72 @@
+{
+  "status": "PINNED_PRIMARY_METADATA_REVIEW_NOT_ADMITTED",
+  "source_url": "https://openneuro.org/datasets/ds008108/versions/1.0.0",
+  "tree_sha": "d1f03aeb5ac33ce49d5e3025f66183e0e3f27610",
+  "tree_complete": true,
+  "tree_entries": 7421,
+  "original_EDF_pointers": 142,
+  "channel_sidecar_groups": [
+    {
+      "sha": "406cd7058b69514602c4ba903f9372ba92ad1f43",
+      "path": "sub-001/ses-nightSleep/eeg/sub-001_ses-nightSleep_task-sleep_eeg.json",
+      "count": 86
+    },
+    {
+      "sha": "bb1603bb48beb3b84d1d11f19458ea365eda4f9b",
+      "path": "sub-003/ses-nightSleep/eeg/sub-003_ses-nightSleep_task-sleep_eeg.json",
+      "count": 56
+    }
+  ],
+  "all_channel_names": [
+    "E1:M2",
+    "E2:M2",
+    "F3:M2",
+    "F4:M1",
+    "C3:M2",
+    "C4:M1",
+    "O1:M2",
+    "O2:M1",
+    "ECG",
+    "Chin",
+    "SPO2",
+    "Pulse"
+  ],
+  "event_schemas_unique": 1,
+  "event_schema": {
+    "onset": {
+      "LongName": "Event onset",
+      "Description": "Time in seconds from the beginning of the first stored EEG data point to the start of the event.",
+      "Units": "s"
+    },
+    "duration": {
+      "LongName": "Event duration",
+      "Description": "Duration of the event measured from onset in seconds.",
+      "Units": "s"
+    },
+    "trial_type": {
+      "LongName": "Sleep stage label",
+      "Description": "Sleep-stage annotation for each epoch.",
+      "Levels": {
+        "Wake": "Wakefulness.",
+        "N1": "NREM stage 1.",
+        "N2": "NREM stage 2.",
+        "N3": "NREM stage 3.",
+        "REM": "Rapid eye movement sleep.",
+        "A": "Invalid/unknown label or artifact epoch."
+      }
+    }
+  },
+  "first_event_table_rows": 1051,
+  "first_event_table_counts": {
+    "Wake": 93,
+    "N1": 125,
+    "N2": 400,
+    "N3": 157,
+    "REM": 276
+  },
+  "primary_metadata_input_sha256": "9d0dd88454d0c6f97251319510e10fab72fd52d948add101146d28a6754a5ee9",
+  "source_metadata_license": "CC0",
+  "full_original_waveform_records_downloaded": 0,
+  "admitted_event_records": 0,
+  "finding": "Pinned OpenNeuro1.0.0 complete Git tree has142EDF pointers and142sleep-event tables. All142channel sidecars belong to two content-identical groups except128/256Hz sampling: both list EEG/EOG/EMG/ECG/SPO2/Pulse and omit Flow/Thor/Abdo. Every event schema is the same sleep-stage-only schema. First full event TSV contains only30s stages. No respiratory quartet/event reference is established;142recordings do not add to the event goal. Source EDF bodies were not downloaded."
+}

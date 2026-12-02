@@ -1,0 +1,231 @@
+{
+  "dataset_id": "respiration_insomnia",
+  "source_url": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+  "doi": "10.17632/zt4rgyf5yf.2",
+  "files_expected": 11,
+  "files_complete_size_and_official_sha256": 11,
+  "download_bytes": 4430985701,
+  "subjects_decoded": 82,
+  "group_counts": {
+    "normal": 41,
+    "psychophysiological": 11,
+    "sleep_state_misperception": 30
+  },
+  "channel_subject_counts": {
+    "SpO2": 82,
+    "Abdom": 82,
+    "FlowTh": 82,
+    "Thorax": 82,
+    "PressureFlow": 82
+  },
+  "mat_groups_decoded": 16,
+  "label_summary": {
+    "stages": {
+      "files_decoded": 82,
+      "values": {
+        "A": 89,
+        "Wake": 10253,
+        "N2": 14464,
+        "Movement": 1582,
+        "N1": 26149,
+        "N3": 16725,
+        "Rem": 7462,
+        "Stage 2": 672,
+        "Stage 3": 763,
+        "Stage 1": 645,
+        "N4": 149,
+        "Stage 4": 2
+      }
+    },
+    "flow_events": {
+      "files_decoded": 82,
+      "values": {
+        "Flow Limitation": 2327,
+        "Hypopnea": 2028,
+        "Body event": 763,
+        "Hypopnoea": 52,
+        "Central Apnea": 28,
+        "Obstructive Apnea": 24,
+        "Mixed Apnea": 3
+      }
+    },
+    "spo2_events": {
+      "files_decoded": 82,
+      "values": {
+        "Desaturation": 1950,
+        "Body Position Desaturation": 11
+      }
+    },
+    "spo2_text_export": {
+      "files_decoded": 82,
+      "values": {
+        "94": 22568,
+        "93": 15296,
+        "95": 23993,
+        "96": 16785,
+        "92": 10618,
+        "91": 6211,
+        "90": 3883,
+        "97": 6340,
+        "89": 3116,
+        "88": 2252,
+        "87": 793,
+        "86": 199,
+        "85": 75,
+        "98": 1949,
+        "A": 5520,
+        "99": 371,
+        "84": 22,
+        "83": 8,
+        "100": 289,
+        "82": 4,
+        "81": 3,
+        "74": 46,
+        "75": 109,
+        "76": 214,
+        "77": 235,
+        "78": 104,
+        "79": 6,
+        "73": 70,
+        "71": 32,
+        "72": 105,
+        "70": 6,
+        "69": 17,
+        "68": 14,
+        "67": 4,
+        "80": 1
+      }
+    },
+    "stage_reliability": {
+      "files_decoded": 82,
+      "values": {
+        "A": 88,
+        "70%-35% Reliability": 21494,
+        "<35% Reliability": 15208,
+        "100%-70% Reliability": 42189
+      }
+    }
+  },
+  "subjects_with_four_core_channels_and_all_five_label_exports": 82,
+  "subjects_with_warnings": 82,
+  "warning_counts": {
+    "hypnogram and signal length differ by more than one30s epoch; alignment unresolved": 73,
+    "SpO2 contains zero or values above100; invalid/sentinel samples require masking": 82,
+    "respiratory channel reaches exported +/-1000 limits; inspect clipping and source scaling": 82,
+    "source StartTime is date-only; midnight origin assumed, check alignment": 1
+  },
+  "all_signal_finite": true,
+  "complete_waveform_payloads_decoded": true,
+  "full_time_alignment_validated": false,
+  "clinical_ahi_validated": false,
+  "training_performed": false,
+  "known_limitations": [
+    "Clock origin of MAT arrays is not encoded with each vector; compare original TXT start clocks and length consistency before training.",
+    "A/Movement stages remain masked; explicit mapping Stage1/2/3/4 toN1/N2/N3/N3 and N4toN3 retained.",
+    "SpO2_txt mixes30s resampled exports and irregular value-change exports; do not assign one sampling rate to all TXT. SpO2.mat has native4Hz vectors.",
+    "Clinical AHI requires annotation/scoring provenance and TST validation; exploratory event index is not validatedAHI.",
+    "Data from the same authors/lab may overlap the separate EEG-insomnia60 release; patient independence not established."
+  ],
+  "integrity": [
+    {
+      "file": "Abdom.rar",
+      "exists": true,
+      "expected_size": 449215786,
+      "size_match": true,
+      "sha256": "8d9230219d85e4fc55b865c158d39ca0cd260304a573dcdd15b879bf20731ffe",
+      "official_sha256": "8d9230219d85e4fc55b865c158d39ca0cd260304a573dcdd15b879bf20731ffe",
+      "official_sha256_match": true
+    },
+    {
+      "file": "Demographics_Subjective_Objective information.xlsx",
+      "exists": true,
+      "expected_size": 36034,
+      "size_match": true,
+      "sha256": "d49383d8f6d05283e3566ca7e54cb1b8689a5e2c80ccaa449828aae1bcb67a9b",
+      "official_sha256": "d49383d8f6d05283e3566ca7e54cb1b8689a5e2c80ccaa449828aae1bcb67a9b",
+      "official_sha256_match": true
+    },
+    {
+      "file": "Flow Events_txt.rar",
+      "exists": true,
+      "expected_size": 76293,
+      "size_match": true,
+      "sha256": "ebdab77439222bc225c3ccb8d36eae65e28e00dceb627d67dbea00abee845850",
+      "official_sha256": "ebdab77439222bc225c3ccb8d36eae65e28e00dceb627d67dbea00abee845850",
+      "official_sha256_match": true
+    },
+    {
+      "file": "FlowTh.rar",
+      "exists": true,
+      "expected_size": 379615675,
+      "size_match": true,
+      "sha256": "abf0ccd059ea6c6a62461be5063edb28e805a55bbb830fbc54b75cb78169f7fb",
+      "official_sha256": "abf0ccd059ea6c6a62461be5063edb28e805a55bbb830fbc54b75cb78169f7fb",
+      "official_sha256_match": true
+    },
+    {
+      "file": "PressureFlow.rar",
+      "exists": true,
+      "expected_size": 3173197322,
+      "size_match": true,
+      "sha256": "64695b0e581f56051a322c82e26cada0c5e867809c31f7d2667878328bbf90cb",
+      "official_sha256": "64695b0e581f56051a322c82e26cada0c5e867809c31f7d2667878328bbf90cb",
+      "official_sha256_match": true
+    },
+    {
+      "file": "Sleep Profile Reliability_txt.rar",
+      "exists": true,
+      "expected_size": 238141,
+      "size_match": true,
+      "sha256": "08fdeaf1e7a8d15cf5dab05c5c09f3915b3b40d474b3aaf21fd745ee26ddf5d8",
+      "official_sha256": "08fdeaf1e7a8d15cf5dab05c5c09f3915b3b40d474b3aaf21fd745ee26ddf5d8",
+      "official_sha256_match": true
+    },
+    {
+      "file": "Sleep profile_txt.rar",
+      "exists": true,
+      "expected_size": 177611,
+      "size_match": true,
+      "sha256": "75f977aca12f8f9a3337a28ff9d5982bdc3f0c727e54896d4e6b0dfa10af3ab4",
+      "official_sha256": "75f977aca12f8f9a3337a28ff9d5982bdc3f0c727e54896d4e6b0dfa10af3ab4",
+      "official_sha256_match": true
+    },
+    {
+      "file": "SpO2 Events_txt.rar",
+      "exists": true,
+      "expected_size": 40160,
+      "size_match": true,
+      "sha256": "43b7f7bd22b8e447e23c442aef33870bff573e31dc7842506ab794a7c51987da",
+      "official_sha256": "43b7f7bd22b8e447e23c442aef33870bff573e31dc7842506ab794a7c51987da",
+      "official_sha256_match": true
+    },
+    {
+      "file": "SpO2_txt.rar",
+      "exists": true,
+      "expected_size": 366616,
+      "size_match": true,
+      "sha256": "dc8327b190d4c630c5e5fb78dc2d5d0979f20275f4347eed1f7c104f729b1810",
+      "official_sha256": "dc8327b190d4c630c5e5fb78dc2d5d0979f20275f4347eed1f7c104f729b1810",
+      "official_sha256_match": true
+    },
+    {
+      "file": "SpO2.rar",
+      "exists": true,
+      "expected_size": 396739,
+      "size_match": true,
+      "sha256": "983f96c27b1a8fa343e9bdbb1da6a01ff064e8fc306d97bbd3ab940d850b1601",
+      "official_sha256": "983f96c27b1a8fa343e9bdbb1da6a01ff064e8fc306d97bbd3ab940d850b1601",
+      "official_sha256_match": true
+    },
+    {
+      "file": "Thorax.rar",
+      "exists": true,
+      "expected_size": 427625324,
+      "size_match": true,
+      "sha256": "f51dc7e42f3635a43d50ff6a7cbb66b6e3c92621e2017efa3e95d743ee1ea5b7",
+      "official_sha256": "f51dc7e42f3635a43d50ff6a7cbb66b6e3c92621e2017efa3e95d743ee1ea5b7",
+      "official_sha256_match": true
+    }
+  ],
+  "checked_date": "2026-11-29"
+}

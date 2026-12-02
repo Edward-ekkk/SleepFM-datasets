@@ -1,0 +1,39 @@
+*.py text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv -text
+raw/** filter=lfs diff=lfs merge=lfs -text
+derived/** filter=lfs diff=lfs merge=lfs -text
+processed/**/*.h5 filter=lfs diff=lfs merge=lfs -text
+processed/**/*.hdf5 filter=lfs diff=lfs merge=lfs -text
+prepared/**/*.edf filter=lfs diff=lfs merge=lfs -text
+prepared/**/*.npz filter=lfs diff=lfs merge=lfs -text
+experiment_ready/plans/**/*.npz filter=lfs diff=lfs merge=lfs -text
+experiment_ready/evidence/source_events.jsonl filter=lfs diff=lfs merge=lfs -text
+experiment_ready/evidence/source_stages.jsonl filter=lfs diff=lfs merge=lfs -text
+experiment_ready/additional_v1/signals/**/*.npz filter=lfs diff=lfs merge=lfs -text
+experiment_ready/additional_v1/plans/**/*.npz filter=lfs diff=lfs merge=lfs -text
+experiment_ready/additional_v1/evidence/psg_exact_intervals.jsonl filter=lfs diff=lfs merge=lfs -text
+experiment_ready/remaining_v1/signals/**/*.npz filter=lfs diff=lfs merge=lfs -text
+experiment_ready/remaining_v1/plans/**/*.npz filter=lfs diff=lfs merge=lfs -text
+experiment_ready/event2000_*/signals/**/*.npz filter=lfs diff=lfs merge=lfs -text
+experiment_ready/event2000_*/plans/**/*.npz filter=lfs diff=lfs merge=lfs -text
+experiment_ready/event2000_*/reader.py -text
+catalog/event2000/evidence/executed_code/** -text
+experiment_ready/event2000_psgaudio_legacy_b004/SHHS_exact_container_review.json -text
+experiment_ready/event2000_psgaudio_legacy_b004/grouping_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b004/selected_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b005/SHHS_exact_container_review.json -text
+experiment_ready/event2000_psgaudio_legacy_b005/grouping_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b005/selected_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b006/SHHS_exact_container_review.json -text
+experiment_ready/event2000_psgaudio_legacy_b006/grouping_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b006/selected_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b007/SHHS_exact_container_review.json -text
+experiment_ready/event2000_psgaudio_legacy_b007/grouping_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b007/selected_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b008/SHHS_exact_container_review.json -text
+experiment_ready/event2000_psgaudio_legacy_b008/grouping_official_source_manifest.jsonl -text
+experiment_ready/event2000_psgaudio_legacy_b008/selected_official_source_manifest.jsonl -text

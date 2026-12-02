@@ -1,0 +1,529 @@
+{
+  "schema": "cross_dataset_duplicate_audit_v1",
+  "status": "completed_with_explicit_partial_NSrr_coverage",
+  "source_libraries": 14,
+  "registry_units_total_not_people": 1510,
+  "source_inventory": [
+    {
+      "dataset_id": "APNEA_ECG",
+      "catalog_units": 70,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_APNEA_ECG.jsonl",
+      "records_with_comparable_native_signal_digest": 70,
+      "native_channel_digest_count": 0,
+      "hash_rows_from_registry": 70,
+      "available_hash_rows_by_family": {
+        "WFDB_full_digital_matrix_v1": 70,
+        "file_sha256": 421
+      },
+      "unique_file_hashes": 396,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "APNIWAVE",
+      "catalog_units": 1011,
+      "unit": "10-second radar segment; subject unknown",
+      "registry_evidence": "catalog/records_APNIWAVE.jsonl",
+      "records_with_comparable_native_signal_digest": 1011,
+      "native_channel_digest_count": 0,
+      "hash_rows_from_registry": 1011,
+      "available_hash_rows_by_family": {
+        "radar_170x5_float64_le_v1": 1011,
+        "file_sha256": 2
+      },
+      "unique_file_hashes": 2,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "MITBIH_PSG",
+      "catalog_units": 18,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_MITBIH_PSG.jsonl",
+      "records_with_comparable_native_signal_digest": 18,
+      "native_channel_digest_count": 101,
+      "hash_rows_from_registry": 119,
+      "available_hash_rows_by_family": {
+        "channel_physical_float64_le_v1": 101,
+        "file_sha256": 133
+      },
+      "unique_file_hashes": 115,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "UCDDB",
+      "catalog_units": 25,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_UCDDB.jsonl",
+      "records_with_comparable_native_signal_digest": 25,
+      "native_channel_digest_count": 352,
+      "hash_rows_from_registry": 377,
+      "available_hash_rows_by_family": {
+        "channel_physical_float64_le_v1": 427,
+        "file_sha256": 153
+      },
+      "unique_file_hashes": 103,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "RICHSLEEP",
+      "catalog_units": 24,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_RICHSLEEP.jsonl",
+      "records_with_comparable_native_signal_digest": 24,
+      "native_channel_digest_count": 432,
+      "hash_rows_from_registry": 456,
+      "available_hash_rows_by_family": {
+        "canonical_EDF_signals_v1": 24,
+        "channel_signed_int32_le_v1": 432,
+        "file_sha256": 25
+      },
+      "unique_file_hashes": 25,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "PSG_IPA",
+      "catalog_units": 20,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_PSG_IPA.jsonl",
+      "records_with_comparable_native_signal_digest": 20,
+      "native_channel_digest_count": 260,
+      "hash_rows_from_registry": 300,
+      "available_hash_rows_by_family": {
+        "canonical_EDF_signals_v1": 20,
+        "channel_signed_int32_le_v1": 260,
+        "file_sha256": 1046
+      },
+      "unique_file_hashes": 1024,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "catalog_units": 100,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_isleeps_combined.jsonl",
+      "records_with_comparable_native_signal_digest": 100,
+      "native_channel_digest_count": 2692,
+      "hash_rows_from_registry": 2892,
+      "available_hash_rows_by_family": {
+        "canonical_EDF_signals_v1": 100,
+        "channel_signed_int32_le_v1": 2692,
+        "file_sha256": 301
+      },
+      "unique_file_hashes": 201,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "neonatal_robin",
+      "catalog_units": 19,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_neonatal_robin.jsonl",
+      "records_with_comparable_native_signal_digest": 19,
+      "native_channel_digest_count": 209,
+      "hash_rows_from_registry": 247,
+      "available_hash_rows_by_family": {
+        "canonical_EDF_signals_v1": 19,
+        "channel_signed_int32_le_v1": 209,
+        "file_sha256": 20
+      },
+      "unique_file_hashes": 20,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "pediatric_psg9",
+      "catalog_units": 9,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_pediatric_psg9.jsonl",
+      "records_with_comparable_native_signal_digest": 9,
+      "native_channel_digest_count": 269,
+      "hash_rows_from_registry": 287,
+      "available_hash_rows_by_family": {
+        "canonical_EDF_signals_v1": 9,
+        "channel_signed_int32_le_v1": 269,
+        "file_sha256": 10
+      },
+      "unique_file_hashes": 10,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "hugcdn2014_oxi",
+      "catalog_units": 83,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_hugcdn2014_oxi.jsonl",
+      "records_with_comparable_native_signal_digest": 83,
+      "native_channel_digest_count": 0,
+      "hash_rows_from_registry": 83,
+      "available_hash_rows_by_family": {
+        "HuG_RR_SpO2_cells_full_digest_v1": 83,
+        "file_sha256": 1
+      },
+      "unique_file_hashes": 1,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "github_megawiz_hst_15",
+      "catalog_units": 15,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_github_megawiz_hst_15.jsonl",
+      "records_with_comparable_native_signal_digest": 0,
+      "native_channel_digest_count": 0,
+      "hash_rows_from_registry": 0,
+      "available_hash_rows_by_family": {
+        "file_sha256": 117
+      },
+      "unique_file_hashes": 58,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "github_wearable_ppg_sleep_2p",
+      "catalog_units": 4,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "catalog/records_github_wearable_ppg_sleep_2p.jsonl",
+      "records_with_comparable_native_signal_digest": 0,
+      "native_channel_digest_count": 0,
+      "hash_rows_from_registry": 0,
+      "available_hash_rows_by_family": {
+        "file_sha256": 64
+      },
+      "unique_file_hashes": 32,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "respiration_insomnia",
+      "catalog_units": 82,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "qc/respiration_insomnia/subject_signal_label_qc.jsonl",
+      "records_with_comparable_native_signal_digest": 0,
+      "native_channel_digest_count": 0,
+      "hash_rows_from_registry": 0,
+      "available_hash_rows_by_family": {
+        "file_sha256": 11
+      },
+      "unique_file_hashes": 11,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    },
+    {
+      "dataset_id": "OSASUD",
+      "catalog_units": 30,
+      "unit": "recording/subject registry entry; not automatically independent person",
+      "registry_evidence": "qc/OSASUD/patient_signal_label_qc.jsonl",
+      "records_with_comparable_native_signal_digest": 0,
+      "native_channel_digest_count": 0,
+      "hash_rows_from_registry": 30,
+      "available_hash_rows_by_family": {
+        "file_sha256": 32
+      },
+      "unique_file_hashes": 32,
+      "source_relationship_to_NSrr": "No declared NSRR derivative relation identified in current source registry. This is not proof of participant independence; compare only within available hash coverage."
+    }
+  ],
+  "hash_evidence_rows": 8062,
+  "hash_inventory": "catalog/unified_waveform_hash_inventory.jsonl",
+  "unified_groups": "catalog/unified_duplicate_groups.jsonl",
+  "exact_comparable_signal_digest_cross_dataset_matches": [],
+  "existing_NSrr_comparison": {
+    "registered_record_counts": {
+      "mesa": 1874,
+      "mros1": 2738,
+      "mros2": 930,
+      "shhs1": 5534,
+      "shhs2": 2546
+    },
+    "distinct_original_EDF_hash_records_compared": 8020,
+    "original_EDF_hash_coverage_by_cohort": {
+      "shhs1": 5474,
+      "shhs2": 2546
+    },
+    "matches_with_new_downloaded_or_source_EDF_file_hashes": [],
+    "mesa_original_EDF_hash_coverage": 0,
+    "mros1_original_EDF_hash_coverage": 0,
+    "mros2_original_EDF_hash_coverage": 0,
+    "sealed_signals_or_labels_opened": false,
+    "remote_files_modified": false,
+    "existing_hashes_recomputed_from_raw": false,
+    "scope": "Existing original EDF hash fields from bounded manifests only. Normalization-cache keys, registry hashes, NPZ/plan hashes and manifest hashes were excluded as unlike evidence.",
+    "incomplete_coverage_statement": "No full comparison against all current MESA/MrOS/SHHS raw waveforms was performed. MESA/MrOS have metadata-level registration but no per-EDF hash in the searched manifests. Negative exact-file matches cannot exclude cropped, re-encoded or same-person different-night data.",
+    "existing_original_EDF_hash_records_source_scope": "Union of current remote provenance manifest and older local frozen source manifests; not an assertion that every historical record remains in the current split.",
+    "existing_hash_evidence_sha256": "8627b7d7e23311bd82f2b79c8a12d4380e2ab742c623ce843b90ace873923b7b",
+    "existing_hash_list_publication_policy": "LOCAL AUDIT ONLY: do not publish full NSRR record IDs, hash rows, or server paths.",
+    "local_SHHS_four_view_digest_records": 5131,
+    "local_SHHS_native_spo2_digest_records": 5215,
+    "local_four_case_evidence_bound_sha256": "16d49e17ccb374bbde9a5d990000e3d98d67cae49809db87c25ec2d00630190d",
+    "same_existing_record_conflicting_hashes": 0,
+    "new_side_comparison_scope": "Native source EDF/REC/BDF signal files, including decoded MMRX signal fragments and UCD Holter companions; counts are unique file digests, not people or nights. Excludes archive ZIP, WFDB DAT, derived HDF/NPZ, PSG_IPA annotation-only EDF, PPG trend EDF, other labels, and plans.",
+    "new_side_native_file_unique_hashes": 265,
+    "new_side_native_file_unique_hashes_by_source": {
+      "UCDDB": 50,
+      "RICHSLEEP": 24,
+      "PSG_IPA": 20,
+      "isleeps_combined": 100,
+      "neonatal_robin": 19,
+      "pediatric_psg9": 9,
+      "github_megawiz_hst_15": 27,
+      "github_wearable_ppg_sleep_2p": 16
+    },
+    "new_side_native_file_hash_evidence_rows": 479,
+    "new_side_libraries_without_native_EDF_comparison": [
+      "APNEA_ECG",
+      "APNIWAVE",
+      "MITBIH_PSG",
+      "hugcdn2014_oxi",
+      "respiration_insomnia",
+      "OSASUD"
+    ],
+    "local_four_view_evidence_bound_sha256": "343de07a059067201f69769cf89397f77c46551a15985f98365a0008c8f54c47"
+  },
+  "MITBIH_vs_APNEA_ECG": {
+    "record_pairs_screened": 1260,
+    "full_offset_template_searches": 3780,
+    "all_pair_result_rows_saved": 1260,
+    "all_template_result_rows_saved": 3780,
+    "strong_overlap_candidates": 0,
+    "largest_pair_ecg_abs_correlation": 0.18425744090496537,
+    "evidence_file": "qc/MITBIH_APNEA_ECG_waveform_overlap_audit.json",
+    "source_sites": "MIT-BIH PSG:Boston Beth Israel; ApneaECG:Philipps-University Marburg, according to official primary pages",
+    "interpretation": "No waveform reuse detected by this bounded offset/gain/polarity-tolerant screen; not proof of different people or absence of all possible shorter/reprocessed overlaps.",
+    "primary_urls": [
+      "https://physionet.org/content/slpdb/1.0.0/",
+      "https://physionet.org/content/apnea-ecg/1.0.0/"
+    ]
+  },
+  "known_overlap_summary": {
+    "isleeps_full_record_alias": [
+      "SN15",
+      "SN28"
+    ],
+    "APNI_exact_duplicate_groups": [
+      [
+        "segment_0153",
+        "segment_0327"
+      ],
+      [
+        "segment_0366",
+        "segment_0606"
+      ]
+    ],
+    "APNEA_c05_c06": {
+      "records": [
+        "APNEA_ECG:c05",
+        "APNEA_ECG:c06"
+      ],
+      "offset_seconds": 80,
+      "compared_samples": 2793000,
+      "identical_samples": 2793000,
+      "all_overlap_identical": true,
+      "normalized_template_control_offset_seconds": 80.0,
+      "normalized_template_control_correlation": 0.9999999999999855
+    },
+    "HST_embedded_external_pairs": 15,
+    "HST_pairs_same_waveform": 8,
+    "HuG_adjacent_window_overlap_checks": 33284,
+    "HuG_adjacent_240s_overlap_matches": 33284,
+    "HuG_split_rule": "Keep overlapping cells within each original record/person; cells are not independent examples for split assignment.",
+    "ApneaECG_demographic_candidate_groups": [
+      [
+        "a01",
+        "a14"
+      ],
+      [
+        "a02",
+        "x14"
+      ],
+      [
+        "a03",
+        "x19"
+      ],
+      [
+        "a04",
+        "a12"
+      ],
+      [
+        "a05",
+        "a10",
+        "a20",
+        "x07"
+      ],
+      [
+        "a06",
+        "x15"
+      ],
+      [
+        "a07",
+        "a16",
+        "x01",
+        "x30"
+      ],
+      [
+        "a08",
+        "a13",
+        "x20"
+      ],
+      [
+        "a09",
+        "a18"
+      ],
+      [
+        "a15",
+        "x27",
+        "x28"
+      ],
+      [
+        "a17",
+        "x12"
+      ],
+      [
+        "a19",
+        "x05",
+        "x08",
+        "x25"
+      ],
+      [
+        "b01",
+        "x03"
+      ],
+      [
+        "b02",
+        "b03",
+        "x16",
+        "x21"
+      ],
+      [
+        "b04",
+        "c08"
+      ],
+      [
+        "b05",
+        "x11"
+      ],
+      [
+        "c01",
+        "x35"
+      ],
+      [
+        "c02",
+        "c09"
+      ],
+      [
+        "c03",
+        "x04"
+      ],
+      [
+        "c04",
+        "x29"
+      ],
+      [
+        "c05",
+        "x33"
+      ],
+      [
+        "c07",
+        "x34"
+      ],
+      [
+        "c10",
+        "x18"
+      ],
+      [
+        "x06",
+        "x24"
+      ],
+      [
+        "x09",
+        "x23"
+      ],
+      [
+        "x13",
+        "x26"
+      ],
+      [
+        "x17",
+        "x22"
+      ],
+      [
+        "x31",
+        "x32"
+      ]
+    ],
+    "demographic_candidate_groups_are_not_identity_proof": true,
+    "HST_pairs_all_decoded_physical_channels_match": 8,
+    "HST_waveform_equivalence_unresolved_records": [
+      "patient_005",
+      "patient_007",
+      "patient_008",
+      "patient_011",
+      "patient_013",
+      "patient_014",
+      "patient_015"
+    ],
+    "HST_interpretation": "All15 containers were fully decoded:8 have confirmed external/embedded waveform equality;7 remain unresolved after physical-sample checks at header offsets. Source-folder association is not proof of waveform equality.",
+    "UCD_Holter_companions_same_people": 25,
+    "UCD_Holter_channel_hashes_compared": 75,
+    "wearable_PPG_PSG_recordings": 2,
+    "wearable_PPG_explicit_PSG_people": 2,
+    "wearable_PPG_condition_recordings_unknown_identity": 2
+  },
+  "longitudinal_cohort_grouping": {
+    "SHHS1_SHHS2": "Same SHHS participant identifier across visits must remain one person group; visits are not independent cohorts of people.",
+    "MrOS_visit1_visit2": "Same MrOS participant identifier across visits must remain one person group.",
+    "split_files_modified": false
+  },
+  "evidence_file_sha256": {
+    "catalog/records_APNEA_ECG.jsonl": "bf805ba23d75c4dca207150648682b72b5a9f57ee7f7bdfb139ce16c29c00c7a",
+    "catalog/records_APNIWAVE.jsonl": "c05fc0624ff1ca14b342a4a3a150d01a740835324c416bd0b8da37d6996cf8db",
+    "catalog/records_MITBIH_PSG.jsonl": "ef5fd8e36185f6594817a9e05d55c0082ea37f65dbfce4ca7763f7cde55c2004",
+    "catalog/records_UCDDB.jsonl": "1549b93807a2a74d297b4e06635e38d0ece5854ad0c6cf3e0fc2662b83af9009",
+    "catalog/records_RICHSLEEP.jsonl": "294128ccddc42bcb532498fb2b60f341750b4916fa6c63845a02b6491948bb2e",
+    "catalog/records_PSG_IPA.jsonl": "06f910144c5b662c960f127a56b874410f4198ae5b8215f7cc3d31752a1a842c",
+    "catalog/records_isleeps_combined.jsonl": "010d4569014ccb4b321a66c525dc2736e29d96b0a20dad29eb7c4ea86b252639",
+    "catalog/records_neonatal_robin.jsonl": "803fcb4ae4b15fa78222970d27eb2021093409798be5a81d01014624d333b2c0",
+    "catalog/records_pediatric_psg9.jsonl": "c2ea2a23df8425f3fc5e0d9c173d349f28189038bf99446ed797b7788204b428",
+    "catalog/records_hugcdn2014_oxi.jsonl": "99c691fbf2864d09e9b5e427d12ffa4fc6aa17e7b7e1899f93f9bae8ed290122",
+    "catalog/records_github_megawiz_hst_15.jsonl": "c03da750be1ea9f0827a5a3ea1bb0b00b731cfc7c1fb67f8757fc0287b2167c4",
+    "catalog/records_github_wearable_ppg_sleep_2p.jsonl": "d91fdd99b3311c23a47e3d3cdd224d4ff4e60aef477ea1e3b1011e5f52ff8047",
+    "qc/respiration_insomnia/subject_signal_label_qc.jsonl": "90f75dec61e3db1bac794af8c63f6cca7ed2668e1371fc5f65649d438988c37a",
+    "qc/OSASUD/patient_signal_label_qc.jsonl": "ba5cb57b9266f82e83d05361ec34cc216f391c15835b7dfc1483754ae1bed5ed",
+    "catalog/download_receipts_additional_task_plan.jsonl": "829e26d8c00f61e7cf2f8337f81f69732beafcfa4a680c24b2c070e77c9ab2a1",
+    "catalog/download_receipts_core_isleeps_100_paired.jsonl": "13b286a6dd91c298d6d8e0745287be68e9bec4e9d3a9659b0add56afc2fb110e",
+    "catalog/download_receipts_core_respiration_insomnia.jsonl": "3469ac114d961e76e1faf881b9f26c5c05027124d4ef802ddc345105d6703941",
+    "catalog/download_receipts_github_sleep_two_download_plan.jsonl": "b418f20ee40b3edf1b6935772c24d4998fbe698d65a16e682946592e41fe8635",
+    "catalog/download_receipts_seed_plan.jsonl": "8057f435df02465ead503ef96ffb6b9151b5ce915765bea8256d21c73c494545",
+    "catalog/download_receipts_small_respiratory_extension.jsonl": "0611b2ba05ef0575227d483c2a609986b3bb60e54ea301016725ecfc13fc0e8a",
+    "qc/github_sleep_file_checks.jsonl": "b4f6bfe3e31e4d9e89ba68cab226a367b19d616191d136e8c325b47448d815af",
+    "catalog/holter_UCDDB.jsonl": "d31d4159dd3406405b2538c5f80b738d8f501279a4c7c7fa6c2f8e600fc8539a",
+    "qc/RICHSLEEP_source_edf_file_hashes.jsonl": "c988727cd325598fd77ca63ef23c465d92800b9fdb2ad61c79e2c7c28087fa48",
+    "qc/github_hst_mmrx_full_decode.jsonl": "6b64605bb985acf2ece364d787c76cf9526303ed32768163c8d9aed21cf00a96",
+    "qc/github_sleep_combined_summary.json": "826e841b7165e2caff68f5126a4ff7f36309ae99ec868203b8d23a09ca85cfb5",
+    "qc/APNIWAVE_duplicate_revalidation.json": "e144a45c649882c07f8d98bb2a1d00f56acba0618a670cfec30799f4fc3a0650",
+    "qc/MITBIH_APNEA_ECG_waveform_overlap_audit.json": "0543fb2a4568000a47ffc691e8771e437690c703b1c9b246cd3b4433f7cad304",
+    "qc/isleeps_duplicate_resolution.json": "addf3c5e824e7ee9273456eb6e0fc7a48a8e3216a950c3524259a2588016bd24",
+    "qc/github_hst_mmrx_payload_comparison.json": "d130ecb0273e74b1f5b4b7a3df4222c12d8dacd9cf113b41b4eab47893144953"
+  },
+  "scientific_conclusions": [
+    "14 source libraries are not14 independent cohorts and registry rows are not participant counts.",
+    "Confirmed source aliases, overlapping segments, companion modalities and container duplicates must stay in the same group.",
+    "No new cross-library exact full-channel match was found in compatible digest families; available families and missing coverage are listed per source.",
+    "8,020 distinct existing SHHS EDF digests support exact-file screening only; no MESA/MrOS whole-waveform comparison was achieved.",
+    "Same-person different visits/nights cannot be ruled out by file or waveform hash differences.",
+    "No original signals, labels, model weights, or existing split assignments were modified."
+  ],
+  "hash_inventory_publication_scope": "LOCAL EVIDENCE ONLY: detailed source-file hash inventory is not included in the publication; summary and anonymous relationships are shared.",
+  "source_level_pending_issues": [
+    {
+      "dataset": "MrOS_visit1",
+      "issue": "Official March2025 replacement of incorrectly duplicated EDFs and Profusion XML; NSRR XML removed for three affected records.",
+      "official_affected_record_ids": [
+        "aa1510",
+        "aa1876",
+        "aa3545"
+      ],
+      "official_source": "https://raw.githubusercontent.com/nsrr/mros-documentation/master/pages/polysomnography-introduction.md",
+      "official_source_checked": "2026-11-29",
+      "status": "pending_local_version_or_hash_validation",
+      "local_version_fixed_status": "not established by this audit",
+      "required_action": "Verify actual local files/version against the corrected publisher release before claiming this known duplication issue is resolved.",
+      "replacement_downloaded_or_remote_data_modified": false
+    }
+  ],
+  "unified_duplicate_relationship_group_count": 55,
+  "evidence_file_sha256_scope": "Original local acquisition metadata, before publication cleanup/LF normalization; same-name published catalogs can have different byte hashes.",
+  "published_source_audit_sha256": "51e044247b37aa44c46dc64ed23d881237a44157934e83607f1813d7d5d38da2"
+}

@@ -1,0 +1,270 @@
+{
+  "status": "SUPERVISION_WITHDRAWN_INFERENCE_RETAINED",
+  "checked_UTC": "2026-12-01T05:27:27.555556+00:00",
+  "original_RML_reaudit": {
+    "path": "catalog/event2000/evidence/round142_original_RML_provenance.json",
+    "sha256": "852afd97842f4163ff34333921d146ca6a2df8e5f5497e938bcf631b3f8c5044",
+    "records": 280
+  },
+  "source_paper": "https://www.nature.com/articles/s41597-021-00977-w",
+  "interpretation": "The paper describes expert respiratory scoring, but these six original files expose only Machine=true respiratory events. No per-record evidence was found establishing human review of the remaining respiratory-negative intervals. UserStaging alone cannot establish it. Conservatively hold event supervision; this does not assert that no expert ever viewed the recordings.",
+  "policy": "This is a provenance gate, not a required positive-window count. A genuinely manually reviewed zero-event record would need explicit independent review-coverage evidence. Positive native manual events with zero retained positive windows remain admissible under existing window rules.",
+  "withdrawn_event_record_ids": [
+    "00001086-100507",
+    "00001155-100507",
+    "00001292-100507",
+    "00001374-100507",
+    "00001376-100507"
+  ],
+  "unadmitted_legacy_record_id": "00001184-100507",
+  "unchanged_inference_records": 1609,
+  "previous_event_records": 1476,
+  "corrected_event_records": 1471,
+  "remaining_to_2000": 529,
+  "withdrawn_supervised_windows": 819,
+  "records": [
+    {
+      "batch": "event2000_psgaudio_b000",
+      "record_id": "00001086-100507",
+      "rml_sha256": "b9ab81f0982a6784b2007cd808862b6b9f4078d078f92c6b10ed07792ea2d6ab",
+      "rml_bytes": 498500,
+      "respiratory_events": 305,
+      "manual_apnea_hypopnea_events": 0,
+      "machine_flag_counts": {
+        "true": 305
+      },
+      "event_type_machine_counts": [
+        {
+          "type": "CentralApnea",
+          "machine": "true",
+          "count": 33
+        },
+        {
+          "type": "Hypopnea",
+          "machine": "true",
+          "count": 167
+        },
+        {
+          "type": "MixedApnea",
+          "machine": "true",
+          "count": 14
+        },
+        {
+          "type": "ObstructiveApnea",
+          "machine": "true",
+          "count": 89
+        },
+        {
+          "type": "PeriodicRespiration",
+          "machine": "true",
+          "count": 2
+        }
+      ],
+      "user_stage_changes": 52,
+      "decision": "HOLD_RESPIRATORY_REVIEW_NOT_ESTABLISHED"
+    },
+    {
+      "batch": "event2000_psgaudio_b000",
+      "record_id": "00001155-100507",
+      "rml_sha256": "551740c31ed6e96aaac962c559431b3ea1f5649c7ac3f0a866bb2b39540567ea",
+      "rml_bytes": 465348,
+      "respiratory_events": 357,
+      "manual_apnea_hypopnea_events": 0,
+      "machine_flag_counts": {
+        "true": 357
+      },
+      "event_type_machine_counts": [
+        {
+          "type": "CentralApnea",
+          "machine": "true",
+          "count": 86
+        },
+        {
+          "type": "Hypopnea",
+          "machine": "true",
+          "count": 142
+        },
+        {
+          "type": "MixedApnea",
+          "machine": "true",
+          "count": 72
+        },
+        {
+          "type": "ObstructiveApnea",
+          "machine": "true",
+          "count": 49
+        },
+        {
+          "type": "PeriodicRespiration",
+          "machine": "true",
+          "count": 8
+        }
+      ],
+      "user_stage_changes": 44,
+      "decision": "HOLD_RESPIRATORY_REVIEW_NOT_ESTABLISHED"
+    },
+    {
+      "batch": "event2000_psgaudio_b002",
+      "record_id": "00001292-100507",
+      "rml_sha256": "a60eae68701e4593a547db2f0233d152f40f88199667a24b3076d1070992e0c6",
+      "rml_bytes": 582442,
+      "respiratory_events": 199,
+      "manual_apnea_hypopnea_events": 0,
+      "machine_flag_counts": {
+        "true": 199
+      },
+      "event_type_machine_counts": [
+        {
+          "type": "CentralApnea",
+          "machine": "true",
+          "count": 71
+        },
+        {
+          "type": "Hypopnea",
+          "machine": "true",
+          "count": 105
+        },
+        {
+          "type": "MixedApnea",
+          "machine": "true",
+          "count": 1
+        },
+        {
+          "type": "ObstructiveApnea",
+          "machine": "true",
+          "count": 19
+        },
+        {
+          "type": "PeriodicRespiration",
+          "machine": "true",
+          "count": 3
+        }
+      ],
+      "user_stage_changes": 53,
+      "decision": "HOLD_RESPIRATORY_REVIEW_NOT_ESTABLISHED"
+    },
+    {
+      "batch": "event2000_psgaudio_b002",
+      "record_id": "00001374-100507",
+      "rml_sha256": "3b334a71d0ee4f56f7573b328888ee88b37115afbcf8ac6076da47df6d79e87c",
+      "rml_bytes": 679623,
+      "respiratory_events": 349,
+      "manual_apnea_hypopnea_events": 0,
+      "machine_flag_counts": {
+        "true": 349
+      },
+      "event_type_machine_counts": [
+        {
+          "type": "CentralApnea",
+          "machine": "true",
+          "count": 19
+        },
+        {
+          "type": "Hypopnea",
+          "machine": "true",
+          "count": 214
+        },
+        {
+          "type": "MixedApnea",
+          "machine": "true",
+          "count": 15
+        },
+        {
+          "type": "ObstructiveApnea",
+          "machine": "true",
+          "count": 100
+        },
+        {
+          "type": "PeriodicRespiration",
+          "machine": "true",
+          "count": 1
+        }
+      ],
+      "user_stage_changes": 59,
+      "decision": "HOLD_RESPIRATORY_REVIEW_NOT_ESTABLISHED"
+    },
+    {
+      "batch": "event2000_psgaudio_b002",
+      "record_id": "00001376-100507",
+      "rml_sha256": "d3ed87064a2a82c3074daa1abea9d97a1cb3bab183ce3de8825d6eaf5c3605d1",
+      "rml_bytes": 340852,
+      "respiratory_events": 212,
+      "manual_apnea_hypopnea_events": 0,
+      "machine_flag_counts": {
+        "true": 212
+      },
+      "event_type_machine_counts": [
+        {
+          "type": "CentralApnea",
+          "machine": "true",
+          "count": 14
+        },
+        {
+          "type": "Hypopnea",
+          "machine": "true",
+          "count": 159
+        },
+        {
+          "type": "MixedApnea",
+          "machine": "true",
+          "count": 2
+        },
+        {
+          "type": "ObstructiveApnea",
+          "machine": "true",
+          "count": 36
+        },
+        {
+          "type": "PeriodicRespiration",
+          "machine": "true",
+          "count": 1
+        }
+      ],
+      "user_stage_changes": 50,
+      "decision": "HOLD_RESPIRATORY_REVIEW_NOT_ESTABLISHED"
+    },
+    {
+      "batch": "UNADMITTED_LEGACY",
+      "record_id": "00001184-100507",
+      "rml_sha256": "26c6daade16d5a419a7013a689915e2bd528367a4229ee8b1ce5c8862eae2aa6",
+      "rml_bytes": 497583,
+      "respiratory_events": 214,
+      "manual_apnea_hypopnea_events": 0,
+      "machine_flag_counts": {
+        "true": 214
+      },
+      "event_type_machine_counts": [
+        {
+          "type": "CentralApnea",
+          "machine": "true",
+          "count": 26
+        },
+        {
+          "type": "Hypopnea",
+          "machine": "true",
+          "count": 126
+        },
+        {
+          "type": "MixedApnea",
+          "machine": "true",
+          "count": 14
+        },
+        {
+          "type": "ObstructiveApnea",
+          "machine": "true",
+          "count": 47
+        },
+        {
+          "type": "PeriodicRespiration",
+          "machine": "true",
+          "count": 1
+        }
+      ],
+      "user_stage_changes": 55,
+      "decision": "HOLD_RESPIRATORY_REVIEW_NOT_ESTABLISHED"
+    }
+  ],
+  "historical_plan_labels": "Preserved for reproducibility only. Withdrawn records are absent from event registries; inference entries have event_training_ready=false and all references disabled. Existing reader rejects supervision from either registry.",
+  "original_math_and_waveforms_changed": false,
+  "training_started": false
+}

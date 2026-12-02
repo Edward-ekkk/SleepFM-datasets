@@ -1,0 +1,12 @@
+{
+  "checked_date": "2026-11-29",
+  "independent_review": "github_release_independent_review.json",
+  "resolved": [
+    {"finding": "Local download hashes were described as publisher checksums", "resolution": "Downloader separates expected_checksum_verified from publisher_checksum_verified; explicit checksum_provenance is required for publisher attribution. Recovery plan tags fixed hashes as local_download."},
+    {"finding": "Empty payload manifest passed verification", "resolution": "Verifier rejects empty manifests, duplicate paths and paths escaping dataset root."},
+    {"finding": "Absolute source dates in original OSASUD numeric export", "resolution": "Only newly serialized publication copies are shipped, with record-relative nanoseconds and unchanged other arrays. Published catalog hashes bind to these copies."},
+    {"finding": "Local discovery evidence paths are not portable", "resolution": "Unpublished schema-probe paths removed; acquisition paths made relative."}
+  ],
+  "verification_evidence": ["release_regression_checks.json", "portable_release_validation.json", "OSASUD/publication_privacy_validation.json"],
+  "unresolved_release_blockers": []
+}

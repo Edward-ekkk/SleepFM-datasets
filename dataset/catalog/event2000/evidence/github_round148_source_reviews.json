@@ -1,0 +1,222 @@
+{
+  "checked_UTC": "2026-12-01T07:34:16.734989+00:00",
+  "status": "SOURCE_REVIEWS_NOT_NEW_ADMISSIONS",
+  "repositories_reviewed": 8,
+  "full_text_files_retrieved": 10,
+  "full_READMEs": 7,
+  "additional_files": 3,
+  "all_full_text_git_blob_hashes_verified": true,
+  "reviews": [
+    {
+      "work_id": "GH148-APNOE_RAW",
+      "repo": "mabartcz/ApnoeDetectRaw",
+      "source_url": "https://github.com/mabartcz/ApnoeDetectRaw",
+      "status": "SOFTWARE_AND_MODELS_NO_ORIGINAL_SIGNALS",
+      "finding": "Seven-entry complete tree contains two trained H5 models, scripts, diagram and README. Author requires a user-supplied two-row numpy Flow/SpO2 array. Clinical study size is not a downloadable cohort; model predictions are not manual respiratory labels and Thor/Abdo are not supplied.",
+      "tree_complete": true,
+      "tree_entries": 7,
+      "returned_tree_reference_sha": "bf82fd5f72210e8fd63162f0fac09e478681c7e8",
+      "tree_inventory_sha256": "f41faadacc3b85961807dbcf34af26b1ec9413b705d438b2ecf2d589643db364",
+      "root_readme_present": true,
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "mabartcz/ApnoeDetectRaw",
+          "source_path": "README.md",
+          "git_blob_sha": "754665b1697f3caccd0cd66766b21f1e1c939f09",
+          "actual_git_blob_sha": "754665b1697f3caccd0cd66766b21f1e1c939f09",
+          "expected_bytes": 1522,
+          "actual_sha256": "29a0b8fa47715733a66a0d1af357cefa3fc3e3af5de7bb4b09afd0244036753d"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH148-SOMNOFUSE",
+      "repo": "Arun-Seb/SomnoFuse-",
+      "source_url": "https://github.com/Arun-Seb/SomnoFuse-",
+      "status": "ALIAS_CREDENTIALLED_CPS_CODE",
+      "finding": "Complete39-entry tree contains software/configuration/tests. README explicitly links the existing113-record CPS release and requires PhysioNet credentials and signed DUA under its credentialed health-data license. No alternative application-free original release is supplied.",
+      "tree_complete": true,
+      "tree_entries": 39,
+      "returned_tree_reference_sha": "3988827931dc01dedf51c90868c5897f7ffe6b99",
+      "tree_inventory_sha256": "58dc2cfa4c0fb3f6096f3d6961d248c057ea91e30bb424388380bc7645424bec",
+      "root_readme_present": true,
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "Arun-Seb/SomnoFuse-",
+          "source_path": "README.md",
+          "git_blob_sha": "6cac8dcb061675bfdf2e52125ebb3e658a6e7705",
+          "actual_git_blob_sha": "6cac8dcb061675bfdf2e52125ebb3e658a6e7705",
+          "expected_bytes": 6442,
+          "actual_sha256": "04d1f175078b7137933bbcaed7c17efbbb5e3132507cc61c3ecc6acd2a469704"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH148-OSA_PHENOTYPING",
+      "repo": "Mathbiomed/OSA-phenotyping",
+      "source_url": "https://github.com/Mathbiomed/OSA-phenotyping",
+      "status": "PATIENT_FEATURE_DEMO_NO_WAVEFORMS",
+      "finding": "Complete10-entry tree has models, inference scripts and summary-feature tables; no README. Both sample CSVs were fully retrieved and parsed:44columns including index, each one data row; one is a blank input template and the other an example feature vector. Age/BMI/AHI/sleep-stage fractions and mean/minSpO2 are not time-resolved native signals or event intervals. Prediction source reads these tables; pickle/R models were not executed. Primary paper states full study data cannot be publicized for legal reasons.",
+      "tree_complete": true,
+      "tree_entries": 10,
+      "returned_tree_reference_sha": "827efee88a8c7665e2e6ff8af5cd9620f20db8cf",
+      "tree_inventory_sha256": "2b84cd058c6bcee4f54a9ea9665b00f7bd9e4af524fbd5df95ef0b215a26f897",
+      "root_readme_present": false,
+      "full_readme_retrieved": false,
+      "text_evidence": [
+        {
+          "repo": "Mathbiomed/OSA-phenotyping",
+          "source_path": "test_input.csv",
+          "git_blob_sha": "2db29f1d30146e6c441fac193618935332836eae",
+          "actual_git_blob_sha": "2db29f1d30146e6c441fac193618935332836eae",
+          "expected_bytes": 981,
+          "actual_sha256": "790a9fa366c81160550e0250440fc92115cce9053c80ee929b5417b994255813"
+        },
+        {
+          "repo": "Mathbiomed/OSA-phenotyping",
+          "source_path": "random_testset.csv",
+          "git_blob_sha": "4604db8ee0cff049d2d499fd5f215a0998157495",
+          "actual_git_blob_sha": "4604db8ee0cff049d2d499fd5f215a0998157495",
+          "expected_bytes": 1133,
+          "actual_sha256": "c35a03bdb0c1ed04b7506d3952de339081232fe53b2de9be3133aae363fb5a61"
+        },
+        {
+          "repo": "Mathbiomed/OSA-phenotyping",
+          "source_path": "predict_DPGMM.py",
+          "git_blob_sha": "15b0faea4d322c25aed76c0e42e05794fb26528f",
+          "actual_git_blob_sha": "15b0faea4d322c25aed76c0e42e05794fb26528f",
+          "expected_bytes": 1825,
+          "actual_sha256": "a9381602f69720cfa17b6ffafda8e0bb70946847a20ffdaa7767bc68f60b025f"
+        }
+      ],
+      "admitted_original_records": 0,
+      "primary_paper_url": "https://www.nature.com/articles/s41598-021-84003-4"
+    },
+    {
+      "work_id": "GH148-SLEEPMAPPER",
+      "repo": "sudo-stvk/SleepMapper",
+      "source_url": "https://github.com/sudo-stvk/SleepMapper",
+      "status": "ALIAS_SHENZHEN50_AUDIO_SPO2_SOFTWARE",
+      "finding": "Full README identifies Tao2025 ScienceDB19070, the previously reviewed Shenzhen50 source missing retained Thor/Abdo, rather than an independent cohort. Complete24-entry tree contains code; patient data are explicitly not committed. Audio/SpO2 windows and predictions do not add original recordings.",
+      "tree_complete": true,
+      "tree_entries": 24,
+      "returned_tree_reference_sha": "98c9d6e51b45552c0ebaeba000760100b787afa6",
+      "tree_inventory_sha256": "215f6bb025c8c86c7ff365959d30a85199649305c1d59eea709641464ff4fdaa",
+      "root_readme_present": true,
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "sudo-stvk/SleepMapper",
+          "source_path": "README.md",
+          "git_blob_sha": "b0f690d6c833af9928994c91ec6088e6df64ebe1",
+          "actual_git_blob_sha": "b0f690d6c833af9928994c91ec6088e6df64ebe1",
+          "expected_bytes": 9292,
+          "actual_sha256": "fc1d1f9f0b8b5cb005fcdb63d60a7b2f689ceadcc8f2e0f624412e5abc15940f"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH148-CPAP_FORK",
+      "repo": "DovarFalcone/cpap",
+      "source_url": "https://github.com/DovarFalcone/cpap",
+      "status": "PAP_DEVICE_PARSER_NO_NATIVE_PSG_RELEASE",
+      "finding": "Complete16-entry tree and README describe the same Resvent iBreeze parser as its source repository. User must supply local SD-card/database data. Pressure/flow/device-estimated metrics and event logs do not establish independent Thor/Abdo channels or manual PSG event reference. No original signal files are tracked; notebooks were not executed.",
+      "tree_complete": true,
+      "tree_entries": 16,
+      "returned_tree_reference_sha": "ff12e9c84fd3dc9858bb5486ee20748aa84cd99a",
+      "tree_inventory_sha256": "3bd85e93265c9bd358c2b3d2a12affc4d7dafc9016c9ebff0c8abe91b84b6acb",
+      "root_readme_present": true,
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "DovarFalcone/cpap",
+          "source_path": "README.md",
+          "git_blob_sha": "99e4082dc37c88d66bbf2a9cdb8d1a9185036d18",
+          "actual_git_blob_sha": "99e4082dc37c88d66bbf2a9cdb8d1a9185036d18",
+          "expected_bytes": 3504,
+          "actual_sha256": "26e11ea5cdd09c46d18f2570e11552f58a2a660a5683dde0990282f71e3f3531"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH148-IBREEZE",
+      "repo": "Ryush806/Resvent_iBreeze_Data_Puller",
+      "source_url": "https://github.com/Ryush806/Resvent_iBreeze_Data_Puller",
+      "status": "PAP_DEVICE_PARSER_REQUIRES_USER_DATA",
+      "finding": "Seven-entry complete repository contains code/license/README only. It expects user-owned iMatrix/SD-card data, with25Hzpressure/flow and PAP-generated event histories. Author has no SpO2/PR on the described machine. No original acquired quartet or manual respiratory-event release is supplied.",
+      "tree_complete": true,
+      "tree_entries": 7,
+      "returned_tree_reference_sha": "a63af9fd39c99ce7d6b3e7b5ecae1b3eef40de9c",
+      "tree_inventory_sha256": "5871b6b49c4be41aa3978d88961e4f508e2cc014d2196fd50b94ae845f731cd9",
+      "root_readme_present": true,
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "Ryush806/Resvent_iBreeze_Data_Puller",
+          "source_path": "README.md",
+          "git_blob_sha": "99e4082dc37c88d66bbf2a9cdb8d1a9185036d18",
+          "actual_git_blob_sha": "99e4082dc37c88d66bbf2a9cdb8d1a9185036d18",
+          "expected_bytes": 3504,
+          "actual_sha256": "26e11ea5cdd09c46d18f2570e11552f58a2a660a5683dde0990282f71e3f3531"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH148-DREAMT_ANALYSIS",
+      "repo": "MustafaBerkPolat/DREAMT-analysis",
+      "source_url": "https://github.com/MustafaBerkPolat/DREAMT-analysis",
+      "status": "ALIAS_RESTRICTED_DREAMT_NO_ORIGINALS",
+      "finding": "Full README explicitly identifies DREAMT2.0 and excludes both raw and cleaned files because of access restrictions. Complete20-entry tree contains notebooks, visualizations and documentation/checksums, not original PSG.100study participants are not additional public recordings.",
+      "tree_complete": true,
+      "tree_entries": 20,
+      "returned_tree_reference_sha": "f8f601b8e85b4510becdca02e624f4c594b60a7c",
+      "tree_inventory_sha256": "5d8e53a823728e13ec776d5b03bf0193102666765cb66810c877c4f887cde5b6",
+      "root_readme_present": true,
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "MustafaBerkPolat/DREAMT-analysis",
+          "source_path": "README.md",
+          "git_blob_sha": "911300e126dacd6b414361b9a0b35213cf30990c",
+          "actual_git_blob_sha": "911300e126dacd6b414361b9a0b35213cf30990c",
+          "expected_bytes": 15582,
+          "actual_sha256": "bfc4023ed8a341916f36a437dc388eee2d5747c32ea4c67dc65a114746e30c92"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH148-SLEEPSENSE3",
+      "repo": "MehulMathur2411/sleep_sense_3",
+      "source_url": "https://github.com/MehulMathur2411/sleep_sense_3",
+      "status": "DASHBOARD_RULE_OUTPUTS_NOT_MANUAL_RAW_COHORT",
+      "finding": "Complete98-entry tree and README describe a dashboard requiring uploaded SMF files, fixed10Hzindex-derived time and rule-generated apnea labels. Current tracked data artifacts are small application databases/analysis exports; no native SMF/EDF waveform release or manual event source is established. Database contents were not downloaded; generated event exports are not treated as truth or independent nights.",
+      "tree_complete": true,
+      "tree_entries": 98,
+      "returned_tree_reference_sha": "4a86fe04a2b3c87f9044025268f83de7e376832b",
+      "tree_inventory_sha256": "45fa5911a6bcb490df000c2544253a54cb16d7628439d065c1514867a66fe5bf",
+      "root_readme_present": true,
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "MehulMathur2411/sleep_sense_3",
+          "source_path": "README.md",
+          "git_blob_sha": "2e2d18c8a13f7ef8526b2ab4b688a157202fb511",
+          "actual_git_blob_sha": "2e2d18c8a13f7ef8526b2ab4b688a157202fb511",
+          "expected_bytes": 4278,
+          "actual_sha256": "0864701ecb742561986c7aab969366849d6ad10eb884bc6d17908dff5bf58150"
+        }
+      ],
+      "admitted_original_records": 0
+    }
+  ],
+  "new_event_admissions_from_repository_search": 0,
+  "untrusted_repository_code_executed": false
+}

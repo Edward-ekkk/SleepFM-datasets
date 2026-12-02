@@ -1,0 +1,139 @@
+{
+  "checked_UTC": "2026-11-30T20:27:38.959902+00:00",
+  "reviewed_repositories": 3,
+  "new_event_admissions": 0,
+  "queries": [
+    {
+      "query": "hypopnea dataset",
+      "returned_count": 1,
+      "returned_repositories": [
+        "sriramkv3010/Breathing-Anamoly-Detection"
+      ]
+    },
+    {
+      "query": "polysomnography data edf",
+      "returned_count": 3,
+      "returned_repositories": [
+        "AyomideAlimi/rlzc-consciousness-monitor",
+        "kva99kva-eng/Sleep-Staging-Fragmentation-Detection",
+        "CaufieldZ/resmed-sd-monitor"
+      ]
+    },
+    {
+      "query": "sleep apnea dataset created:>=2026-01-01",
+      "returned_count": 20,
+      "returned_repositories": [
+        "OpenNeuroDatasets/ds008108",
+        "sadia-marzia/Sleep_Apnea_Dectection_using_ECG_Signal_CNN-LSTM_model",
+        "UmmayMaimonaChaman/ApneaSense-EnsembleXAI-for-Explainable-Sleep-Apnea-Risk-Detection",
+        "Zylus08/SleepApnea",
+        "priyanshu026922/Sleep-Apnea-Detection",
+        "javisan17/sleep_machine_learning",
+        "Vinay-chowdary-08/Sleep-Disorder-Prediction-Risk-Classification-Insomnia-vs-Sleep-Apnea-",
+        "VivekhaShreeK/EEG-HNAT-Sleep-Apnea-Detection-using-DeepLearning",
+        "sanjog-manoj/FPGA-ECG-Apnea-Detection",
+        "mMaRuf1998/Dream-Sleep-Apnea",
+        "praisyuthuppan/Sleep-Disorder-Analysis-Dashboard",
+        "fatima-binta/sleep-disorder-analysis",
+        "Inneumo/ST-OSA-PS-OMT-Theraphy-Data",
+        "krishnapriyab08062004/Sleep_Disorder_Classification_Using_ML",
+        "OpenNeuroDatasets-JSONLD/ds008108",
+        "Jaiprakashkura/Sleep-and-Life-Style-Analysis",
+        "Karthik-yadav-22/Ai-for-health-monitoring",
+        "hamidrazabajwa49/sleep-disorder-prediction",
+        "diyavij/DREAMT-project",
+        "sriramkv3010/Breathing-Anamoly-Detection"
+      ]
+    },
+    {
+      "query": "sleep-disordered breathing data",
+      "returned_count": 4,
+      "returned_repositories": [
+        "OUaR-LaB/Refining_Sleep-Disordered-_Breathing_Annotations_Across_Multiple_Public_Sleep_Study_Datasets",
+        "pmathiva/Data-mining---Sleep-disordered-breathing-in-children",
+        "simsonthebest/Refining_Sleep-Disordered-_Breathing_Annotations_Across_Multiple_Public_Sleep_Study_Datasets",
+        "cosm1cc740/SleepX"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "repository": "AyomideAlimi/rlzc-consciousness-monitor",
+      "source_url": "https://github.com/AyomideAlimi/rlzc-consciousness-monitor",
+      "returned_tree_reference_sha": "6891f86c2d6d20166b5bf3bc8b89f857ef4366c8",
+      "tree_entries": 3,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repository": "AyomideAlimi/rlzc-consciousness-monitor",
+          "path": "README.md",
+          "git_blob_sha1": "1ddd5bebefafaf33fd662f22dc1e662b21403d61",
+          "sha256": "a2430f8fe7eb685203fe49db9cf7ba86a2b84ff87f8afa49edcfda5c45b698f0",
+          "bytes": 157
+        },
+        {
+          "repository": "AyomideAlimi/rlzc-consciousness-monitor",
+          "path": "index.html",
+          "git_blob_sha1": "28d3fcf8496c43dc8a644b41a9e735d7c69199a6",
+          "sha256": "ac212ad59c1419b57c147f9d59e64d5d8ec773475ec05f51728188357e62018d",
+          "bytes": 21730
+        }
+      ],
+      "status": "ALIAS_SLEEP_EDF_BROWSER_EEG_ANALYZER",
+      "finding": "Complete 3-entry tree, full README and HTML verified. Single-page EEG complexity app accepts user-supplied EDF/hypnogram files and cites Sleep-EDF; no original PSG data is released. Static code read only, no third-party script execution.",
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "kva99kva-eng/Sleep-Staging-Fragmentation-Detection",
+      "source_url": "https://github.com/kva99kva-eng/Sleep-Staging-Fragmentation-Detection",
+      "returned_tree_reference_sha": "b6bd03b8d1fb8b556c14f0f52897ebd6ec76d1de",
+      "tree_entries": 42,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repository": "kva99kva-eng/Sleep-Staging-Fragmentation-Detection",
+          "path": "README.md",
+          "git_blob_sha1": "850d2cd11b8bbaf0dc1e49054bf53cfb45f86f85",
+          "sha256": "00938a23f7de3f47105eb80c604dc3d82ce1745f902dd804487c835c55280a70",
+          "bytes": 8585
+        }
+      ],
+      "status": "ALIAS_FOUR_EXACT_SLEEP_EDF_HYPNOGRAM_COPIES",
+      "finding": "Complete 42-entry tree and README verified. All four committed EDFs were downloaded in full and verified against their Git blob hashes, then compared byte-for-byte with official PhysioNet originals. All match exactly; their sole channel is EDF Annotations. Other CSVs are derived stages/features/predictions, and raw PSG signals are explicitly not bundled. Four annotation files are not four new waveform acquisitions.",
+      "admitted_event_records": 0
+    },
+    {
+      "repository": "CaufieldZ/resmed-sd-monitor",
+      "source_url": "https://github.com/CaufieldZ/resmed-sd-monitor",
+      "returned_tree_reference_sha": "4970d766c30de51b0448dc0f4faf0d5ea4d78fbe",
+      "tree_entries": 48,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repository": "CaufieldZ/resmed-sd-monitor",
+          "path": "README.md",
+          "git_blob_sha1": "d34c6508a2f5e50c2b6ed3b76fdf7768dac54275",
+          "sha256": "d36a1d54a183bd75700c350516cdda0fe877c7356dcd02576cdf73775d10e4ee",
+          "bytes": 11993
+        },
+        {
+          "repository": "CaufieldZ/resmed-sd-monitor",
+          "path": "examples/generate_demo_data.py",
+          "git_blob_sha1": "9b3af7ce85c0a0ae38ce6b1d0ae9104f29d2a3f8",
+          "sha256": "d836e1e660b177814493457c849bca69042925e5dc2d94e0653f526630f96a88",
+          "bytes": 10832
+        },
+        {
+          "repository": "CaufieldZ/resmed-sd-monitor",
+          "path": "docs/data-format.md",
+          "git_blob_sha1": "ad44c89dd95fbf6ae886e216e507528720a4a959",
+          "sha256": "061ba57b85549fa31a7b53adb134092e8d7d5ad04960f110a79f1f6ef2885152",
+          "bytes": 3654
+        }
+      ],
+      "status": "EXCLUDED_SYNTHETIC_CPAP_DEMO_AND_DEVICE_EVENT_ESTIMATES",
+      "finding": "Complete 48-entry tree, README, data-format document and generator verified and inspected statically. Repository supplies a deterministic synthetic 10-night demo generator plus reports; real SD-card data must be supplied by the user. Documented device inputs lack independent thoracic/abdominal effort, and machine event estimates are not manual PSG event truth. No generator execution or synthetic record admission.",
+      "admitted_event_records": 0
+    }
+  ]
+}

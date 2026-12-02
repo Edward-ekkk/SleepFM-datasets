@@ -1,0 +1,96 @@
+{
+  "checked_UTC": "2026-12-01T05:31:01.479520+00:00",
+  "status": "ACTIVE_SUPERVISION_CORRECTION_AND_DISCOVERY",
+  "event_records": 1471,
+  "remaining_to_2000": 529,
+  "inference_records_not_target": 1609,
+  "new_admitted_originals_this_round": 0,
+  "withdrawn_event_admissions": 5,
+  "published_legacy_originals": 4,
+  "provenance_correction": "round142_psgaudio_supervision_correction.json",
+  "pending_GitHub_repositories": 293,
+  "github_next_queue": "github_round142_pending_candidates.json",
+  "native_download": {
+    "status": "RUNNING",
+    "selected_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507",
+      "00001012-100507",
+      "00001049-100507",
+      "00001496-100507"
+    ],
+    "planned_objects": 48,
+    "planned_bytes": 24869666909,
+    "verified_objects": 30,
+    "verified_bytes": 14371811211,
+    "complete_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507"
+    ],
+    "failures": []
+  },
+  "native_CURRENT_build": {
+    "status": "RUNNING",
+    "selected": 8,
+    "processed": 5,
+    "candidate_math_CPU_pass": 5,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "candidate_math_PASS_does_not_establish_manual_truth": true,
+  "legacy1184_event_status": "HOLD_MANUAL_RESPIRATORY_REVIEW_NOT_ESTABLISHED",
+  "next8": {
+    "status": "WAITING_FOR_EXISTING_DOWNLOAD",
+    "selected_records": [
+      "00000993-100507",
+      "00001002-100507",
+      "00001030-100507",
+      "00001055-100507",
+      "00001075-100507",
+      "00001077-100507",
+      "00001165-100507",
+      "00001167-100507"
+    ],
+    "manifest_sha256": "aac208932bfdf22d5cb816637906ab067a7a9eef79a4a0a726cbaa13b77185c0",
+    "objects": 50,
+    "bytes": 26957144388,
+    "parent_process_confirmed_live": true
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": true
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next8_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": true
+    }
+  ],
+  "next_steps": [
+    "Keep existing first8native acquisition andnext8coordinator, no restart of livewriters.",
+    "Do not publish1184fromprevious candidatePASS; original respiratory provenance is on HOLD.",
+    "Next manual release must use revised stage_psgaudio_event2000_release.py and all1609inference records fordedup; fiveeventwithdrawals remain signalcomparison references.",
+    "Continue293unverifiedGitHub repositories and primary paper supplements."
+  ],
+  "dedup_limits": "Existing admitted releases retain documented bounded MESA/MrOS and public comparisons. Latest legacy release covers5542MESA/MrOS and1608previouspublic. SHHS8020original-container hashes only; fullSHHSwaveformcomparison notdone.",
+  "no_windows_versions_or_mirrors_counted": true,
+  "no_training_or_split_changes": true,
+  "real_final_admission_gate_probe": "round142_real_final_gate_probe.json",
+  "legacy1184_container_only_SHHS_review": "round142_legacy1184_SHHS_container_review.json",
+  "future_stage_script_sha256": "6ed0258e1d2b15b5910c4cd7de66a6f59b55f38a722f691927038e371af1e77d"
+}

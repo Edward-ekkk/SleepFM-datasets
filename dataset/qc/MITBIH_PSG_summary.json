@@ -1,0 +1,54 @@
+{
+  "dataset_id": "MITBIH_PSG",
+  "source_url": "https://physionet.org/content/slpdb/1.0.0/",
+  "record_count": 18,
+  "decoded_record_count": 18,
+  "person_groups": 16,
+  "multiple_record_person_groups": {
+    "slp01": [
+      "slp01a",
+      "slp01b"
+    ],
+    "slp02": [
+      "slp02a",
+      "slp02b"
+    ]
+  },
+  "file_integrity_checked": 114,
+  "file_integrity_failures": [
+    "slpdb.shtml"
+  ],
+  "total_signal_hours": 85.61666666666666,
+  "current_four_channel_eligible_records": 0,
+  "current_joint_ahi_training_ready_records": 0,
+  "all_signal_checksums_match": false,
+  "full_decoded_signal_duplicates": [],
+  "decision": "仅改通道分期/30秒呼吸辅助；当前四通道联合AHI不可直接用。",
+  "required_protocol_changes": [
+    "依据每记录实际通道另设输入协议，不能零填冒充缺失胸腹/SpO2",
+    "30秒事件码不能改造成精确秒级事件起止",
+    "slp01a/b、slp02a/b按同人分区",
+    "R&K3/4合N3，缺评分前段保留unknown",
+    "CPAP/干预信息与人群局限明确报告"
+  ],
+  "flat_run_caveat": "精确恒值段只报告，不自动认定坏信号；8-bit/12-bit量化、暂停和SpO2平台本身都可产生恒值。",
+  "decoder_version": "5.6.0",
+  "raw_files_modified": false,
+  "missing_auxiliary_document": [
+    "slpdb.shtml"
+  ],
+  "waveform_or_label_sha256_failures": [],
+  "legacy_header_checksum_mismatch_records": [
+    "slp02b"
+  ],
+  "checksum_mismatch_evidence": "MITBIH_PSG_slp02b_checksum_crosscheck.json: independent full format212 decoding equals WFDB, official SHA256 passes; source header fields are inconsistent.",
+  "source_file_integrity_note": "The checksum manifest references an unavailable auxiliary HTML page; all waveform/header/label files used here match official SHA256.",
+  "sleep_annotation_epoch_count": 10197,
+  "direct_identifier_header_review": {
+    "reviewed_files": 18,
+    "raw_name_birthdate_values_exported": false,
+    "edf_identification_fields_all_blank": null,
+    "mit_nonidentifying_comment_template_all_recognized": true,
+    "scope_limit": "Header patient/recording fields and WFDB comments; not a claim of comprehensive re-identification risk elimination."
+  }
+}

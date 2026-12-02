@@ -1,0 +1,126 @@
+{
+  "checked_UTC": "2026-12-01T04:01:15.071615+00:00",
+  "live_snapshot_checked_epoch": 1796097521.378391,
+  "status": "ACTIVE_ONE_LEGACY_ORIGINAL_PUBLISHED_MORE_CANDIDATES_RUNNING",
+  "event_records": 1473,
+  "remaining_to_2000": 527,
+  "inference_records_not_target": 1606,
+  "new_admitted_originals": 1,
+  "published_record_ids": [
+    "00001079-100507"
+  ],
+  "publication_evidence": "../../experiment_ready/event2000_psgaudio_legacy_b000/publication_verification.json",
+  "source_annotations_verified": 18,
+  "annotation_metadata_pass": 16,
+  "annotation_holds": 2,
+  "annotation_hold_record_ids": [
+    "00001032-100507",
+    "00001051-100507"
+  ],
+  "native_download": {
+    "status": "RUNNING",
+    "selected_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507",
+      "00001012-100507",
+      "00001049-100507",
+      "00001496-100507"
+    ],
+    "verified_objects": 13,
+    "verified_bytes": 6057458872,
+    "complete_records": [
+      "00001079-100507",
+      "00001141-100507"
+    ],
+    "failures": [],
+    "planned_objects": 48,
+    "planned_bytes": 24869666909
+  },
+  "native_CURRENT_build": {
+    "status": "RUNNING",
+    "selected": 8,
+    "processed": 2,
+    "candidate_math_CPU_pass": 2,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "next8": {
+    "status": "WAITING_FOR_EXISTING_DOWNLOAD",
+    "selected_records": [
+      "00000993-100507",
+      "00001002-100507",
+      "00001030-100507",
+      "00001055-100507",
+      "00001075-100507",
+      "00001077-100507",
+      "00001165-100507",
+      "00001167-100507"
+    ],
+    "manifest_sha256": "aac208932bfdf22d5cb816637906ab067a7a9eef79a4a0a726cbaa13b77185c0",
+    "objects": 50,
+    "bytes": 26957144388,
+    "parent_process_confirmed_live": true
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": true
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next8_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": true
+    }
+  ],
+  "next_steps": [
+    "Review completed psgaudio_legacy_batch001 native waveform screen for00001141-100507; then SHHS container check, final reader, immutable source archive, LFS roundtrip and publication gates. Screen plan contains1607records including latest1606published originals.",
+    "Use required_public_admissions_1606.json for all subsequent final-stage gates; never rely on an older required-registry count.",
+    "Keep first8download/native code provenance frozen. Its executed native adapter differs from the conservative metadata extension deployed only to the disjoint next8 queue.",
+    "Next8coordinator starts only after the existing downloader terminates. Establish a separate dedup queue including first8legacy candidates and latest admitted snapshot once native outputs exist.",
+    "Continue primary paper attachments and GitHub repositories; only public-without-application original quartet plus anchored manual events can enter the validation queue."
+  ],
+  "completed_screen_phases": {
+    "psgaudio_legacy_batch000": {
+      "baseline_progress.json": {
+        "status": "COMPLETE",
+        "complete": 5542,
+        "expected": 5542,
+        "errors": []
+      },
+      "public_progress.json": {
+        "status": "COMPLETE",
+        "complete": 1606,
+        "expected": 1606,
+        "errors": []
+      }
+    },
+    "psgaudio_legacy_batch001": {
+      "baseline_progress.json": {
+        "status": "COMPLETE",
+        "complete": 5542,
+        "expected": 5542,
+        "errors": []
+      },
+      "public_progress.json": {
+        "status": "COMPLETE",
+        "complete": 1607,
+        "expected": 1607,
+        "errors": []
+      }
+    }
+  },
+  "source_identity_group_audit": "../../experiment_ready/event2000_psgaudio_legacy_b000/source_identity_grouping.json",
+  "no_windows_versions_or_mirrors_counted": true,
+  "no_training_or_split_changes": true
+}

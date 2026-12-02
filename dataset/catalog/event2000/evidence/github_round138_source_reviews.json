@@ -1,0 +1,85 @@
+{
+  "checked_UTC": "2026-12-01T04:01:15.071615+00:00",
+  "repositories_reviewed": 3,
+  "records": [
+    {
+      "repo": "aryanmodi9-source/SleepIntelligencePlatform",
+      "source_url": "https://github.com/aryanmodi9-source/SleepIntelligencePlatform",
+      "status": "CODE_ONLY_NO_ORIGINALS",
+      "finding": "Only one322-byte README in the complete public tree; PPG monitoring framework description, no waveform files or linked original dataset.",
+      "returned_tree_reference_sha": "35e9c5eedfa37249531c83fd3e1c634ac62160e9",
+      "tree_entries": 1,
+      "tree_complete": true,
+      "tree_sha256": "5ca2d373cbde18734061926b9674e212857cc3ca9e279e20c6c5e6da88b878f9",
+      "admitted_event_records": 0,
+      "new_original_records": 0
+    },
+    {
+      "repo": "JKA098/-HRV-Comparison-Across-Meditation-Breathing-Techniques",
+      "source_url": "https://github.com/JKA098/-HRV-Comparison-Across-Meditation-Breathing-Techniques",
+      "status": "HEART_RATE_RR_DERIVATIVES_NO_QUARTET",
+      "finding": "Downloaded8831170-byte dataset ZIP; all161CSV files decoded. Only Time,HeartRate or RR_Interval,Subject,Group,State columns. These are PhysioNet meditation heart-rate derivatives, not native Flow/SpO2/Thor/Abdo or apnea/hypopnea event truth.",
+      "returned_tree_reference_sha": "3cfdd34e7de82fe59326c1c03aa831b2ae8710f2",
+      "tree_entries": 42,
+      "tree_complete": true,
+      "tree_sha256": "b160859daf009c8ed1c4fe82a0ae8a85ce1b43ec650ab385f3bbab277c9d43a9",
+      "admitted_event_records": 0,
+      "new_original_records": 0
+    },
+    {
+      "repo": "benedikthth/BreathFinder",
+      "source_url": "https://github.com/benedikthth/BreathFinder",
+      "status": "ALGORITHM_ONLY_NO_ORIGINALS",
+      "finding": "Primary paper describes31PSGs, but the complete repository tree contains only algorithm/package/configuration files. README takes a supplied single thoracic RIP array; no source PSG or manual respiratory-event release is supplied. Algorithm breath predictions cannot replace event truth.",
+      "returned_tree_reference_sha": "23f904c7d83b03b01885b47527ad48cc9cd17c44",
+      "tree_entries": 9,
+      "tree_complete": true,
+      "tree_sha256": "bd32a42a7702bc5ca6192c65d0822fd48787cb4404daad1d6daa62c4b8a369b7",
+      "admitted_event_records": 0,
+      "new_original_records": 0
+    }
+  ],
+  "full_text_files": [
+    {
+      "name": "sleepintelligence_README.md",
+      "bytes": 322,
+      "sha256": "4686e20c0281a73f9d795e4661562add0da5adb63285a3e25e8581c66a11370a"
+    },
+    {
+      "name": "hrv_Readme.md",
+      "bytes": 8682,
+      "sha256": "b1c340fba6cba437a8b355761ee5a228557ea214db24b0ada1bbb390e6daad4b"
+    },
+    {
+      "name": "breathfinder_README.md",
+      "bytes": 4006,
+      "sha256": "b69e213da8f62e0ab5ff60329d9e49ce109e373778f24131e376fd5b7c69253a"
+    }
+  ],
+  "downloaded_HRV_archive": {
+    "bytes": 8831170,
+    "sha256": "415b303c66fe4755ec9e612ef38ef25961ae1df12cba660bd84ba9e7ecbb575a",
+    "members": 182,
+    "csv_files": 161,
+    "all_csv_files_decoded": true,
+    "unique_headers": [
+      [
+        "Time",
+        "HeartRate",
+        "Subject",
+        "Group",
+        "State"
+      ],
+      [
+        "Time",
+        "RR_Interval",
+        "Subject",
+        "Group",
+        "State"
+      ]
+    ],
+    "full_csv_review_sha256": "2d810956ea7f8cf158409d97d73f4e85142bd4bc62fe23a2a49d120e94f201bd"
+  },
+  "new_event_admissions_from_new_repository_search": 0,
+  "repository_results_are_not_dataset_or_record_counts": true
+}

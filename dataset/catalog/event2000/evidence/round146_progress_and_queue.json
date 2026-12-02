@@ -1,0 +1,168 @@
+{
+  "checked_UTC": "2026-12-01T07:11:02.931322+00:00",
+  "live_snapshot_checked_epoch": 1796108954.14623,
+  "status": "ACTIVE_SEVENTH_LEGACY_ORIGINAL_PUBLISHED",
+  "event_records": 1474,
+  "remaining_to_2000": 526,
+  "inference_records_not_target": 1612,
+  "new_admitted_originals_this_round": 1,
+  "published_legacy_originals": 7,
+  "unadmitted_legacy_originals": 11,
+  "eligible_unadmitted_legacy_candidates": 7,
+  "manual_provenance_hold_record_ids": [
+    "00001030-100507",
+    "00001032-100507",
+    "00001051-100507",
+    "00001184-100507"
+  ],
+  "latest_release": "../../experiment_ready/event2000_psgaudio_legacy_b006/publication_verification.json",
+  "latest_release_coverage": {
+    "original_records": 1,
+    "inference_windows": 1069,
+    "supervised_windows": 1069,
+    "positive_windows": 325,
+    "negative_windows": 744,
+    "unknown_windows": 0,
+    "native_manual_positive_events": 321,
+    "native_thor_invalid_samples": 261000,
+    "native_thor_total_samples": 1858100,
+    "registered_MESA_MrOS_waveforms": 5542,
+    "public_target_records": 1613,
+    "all_previous_published_inference_records_covered": 1611,
+    "SHHS_exact_EDF_containers": 8020,
+    "SHHS_full_waveform_comparison": false
+  },
+  "required_next_public_admission_count": 1612,
+  "pending_GitHub_repositories": 266,
+  "github_next_queue": "github_round146_pending_candidates.json",
+  "first8_native_CURRENT_build": {
+    "status": "COMPLETE_CANDIDATES_NOT_ADMITTED",
+    "selected": 8,
+    "processed": 8,
+    "candidate_math_CPU_pass": 8,
+    "held": 0,
+    "download_state": "HAS_DOWNLOAD_FAILURES",
+    "experiment_ready": false
+  },
+  "primary_download_progress_caveat": "Historical failed attempts for 1012/1049 remain in first8 primary progress. Independent repaired-object hash receipts and final admission proofs establish completion; historical progress was not rewritten. Eight native candidates complete does not mean eight admissions:1184 remains held.",
+  "next7": {
+    "next_queue": {
+      "status": "DOWNLOAD_AND_NATIVE_CURRENT_RUNNING",
+      "selected_records": [
+        "00000993-100507",
+        "00001002-100507",
+        "00001055-100507",
+        "00001075-100507",
+        "00001077-100507",
+        "00001165-100507",
+        "00001167-100507"
+      ],
+      "manifest_sha256": "38cb2681dc8eb88bb218f94c3b8e811f90652f600c23403a92265bab3e7d38e9",
+      "experiment_ready": false,
+      "parent_live_now": false,
+      "checked_epoch": 1796107635.4165676
+    },
+    "next_download": {
+      "status": "RUNNING",
+      "selected_version": "V1",
+      "selected_records": [
+        "00001077-100507",
+        "00001167-100507",
+        "00001075-100507",
+        "00001165-100507",
+        "00001002-100507",
+        "00001055-100507",
+        "00000993-100507"
+      ],
+      "planned_objects": 45,
+      "planned_bytes": 24345826849,
+      "verified_objects": 5,
+      "verified_bytes": 2132725824,
+      "complete_records": [],
+      "failures": [],
+      "elapsed_seconds": 1211.703165769577,
+      "experiment_ready": false
+    },
+    "next_build": {
+      "status": "RUNNING",
+      "selected": 7,
+      "processed": 0,
+      "candidate_math_CPU_pass": 0,
+      "held": 0,
+      "download_state": "RUNNING",
+      "experiment_ready": false
+    },
+    "next_screen": {
+      "status": "NEXT7_DUPLICATE_SCREEN_QUEUE_RUNNING",
+      "prefix": "psgaudio_legacy_next7_batch",
+      "script_sha256": "fd7cf15657058e37db011869a3e6cc6d8ca1af74496c4c61be8b6b7764d98d5f",
+      "experiment_ready": false,
+      "required_public_admissions_count": 1611,
+      "required_public_admissions_sha256": "7404b4775b429a60679c5dc8a3de2081f181c3ac77d23af50582b490ed49f685",
+      "candidate_code_proof_sha256": "f5785c01b42b6f3dc5059456f66ff2730016aff8a76f70acb40dfca9413441ce",
+      "alias_is_not_an_additional_dataset": true,
+      "checked_epoch": 1796107979.8052282
+    }
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": false
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": false
+    },
+    {
+      "role": "next7_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": false
+    },
+    {
+      "role": "failed_object_repair1012",
+      "confirmed_live": false
+    },
+    {
+      "role": "failed_object_repair1049",
+      "confirmed_live": false
+    },
+    {
+      "role": "next7_download",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_dedup_coordinator",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_screen_queue",
+      "confirmed_live": true
+    }
+  ],
+  "known_task_jobs_running": 5,
+  "next7_dedup_first8_alias_note": "First8 root is included through a unique named symlink to avoid candidate-root proof-key collision. This is one comparison source, never an additional dataset or acquisition.",
+  "documentation_correction": {
+    "batch": "event2000_psgaudio_legacy_b005",
+    "old_prose_previous_records": "1,184",
+    "correct_previous_records": 1610,
+    "actual_original_dedup_already_covered_all_1610": true,
+    "signals_labels_and_admission_unchanged": true,
+    "corrected_README_manifest_proof_and_index_read_back": true,
+    "evidence_sha256": "09ff1da1354b8ad265056c296dc912f8f7fe9644f0cd13e017d08a27f343d8aa",
+    "published_correction_commit": "fd8d52569cf5cdac21fe3e00860251637f55c121"
+  },
+  "next_steps": [
+    "Continue live next7 acquisition/native/CURRENT/dedup and inspect true process liveness before any resume.",
+    "Every future final release must prove coverage of latest1612 published inference IDs and any later admissions.",
+    "Continue pending GitHub and paper attachment search. Keep manual-provenance and source-quality holds excluded."
+  ],
+  "no_windows_versions_or_mirrors_counted": true,
+  "no_training_or_split_changes": true
+}

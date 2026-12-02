@@ -1,0 +1,163 @@
+{
+  "checked_UTC": "2026-12-01T06:43:51.771395+00:00",
+  "live_snapshot_checked_epoch": 1796107314.3512144,
+  "status": "ACTIVE_SIXTH_LEGACY_ORIGINAL_PUBLISHED",
+  "event_records": 1473,
+  "remaining_to_2000": 527,
+  "inference_records_not_target": 1611,
+  "new_admitted_originals_this_round": 1,
+  "published_legacy_originals": 6,
+  "unadmitted_legacy_originals": 12,
+  "eligible_unadmitted_legacy_candidates": 8,
+  "manual_provenance_hold_record_ids": [
+    "00001030-100507",
+    "00001032-100507",
+    "00001051-100507",
+    "00001184-100507"
+  ],
+  "latest_release": "../../experiment_ready/event2000_psgaudio_legacy_b005/publication_verification.json",
+  "latest_release_coverage": {
+    "original_records": 1,
+    "inference_windows": 184,
+    "supervised_windows": 154,
+    "positive_windows": 3,
+    "negative_windows": 151,
+    "unknown_windows": 30,
+    "native_manual_positive_events": 105,
+    "native_thor_invalid_samples": 780026,
+    "native_thor_total_samples": 1735100,
+    "registered_MESA_MrOS_waveforms": 5542,
+    "public_target_records": 1612,
+    "all_previous_published_inference_records_covered": 1610,
+    "SHHS_exact_EDF_containers": 8020,
+    "SHHS_full_waveform_comparison": false
+  },
+  "required_next_public_admission_count": 1611,
+  "pending_GitHub_repositories": 274,
+  "github_next_queue": "github_round145_pending_candidates.json",
+  "native_download": {
+    "status": "RUNNING",
+    "selected_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507",
+      "00001012-100507",
+      "00001049-100507",
+      "00001496-100507"
+    ],
+    "planned_objects": 48,
+    "planned_bytes": 24869666909,
+    "verified_objects": 42,
+    "verified_bytes": 21201262147,
+    "complete_records": [
+      "00001079-100507",
+      "00001141-100507",
+      "00001004-100507",
+      "00001053-100507",
+      "00001184-100507"
+    ],
+    "failures": [
+      {
+        "path": "/V1/APNEA_EDF/00001012-100507/00001012-100507[004].edf",
+        "error": "RuntimeError: PUBLIC_OBJECT_NOT_VERIFIED_AFTER_BOUNDED_RETRIES: HTTP Error 504: Gateway Time-out"
+      },
+      {
+        "path": "/V1/APNEA_EDF/00001049-100507/00001049-100507[004].edf",
+        "error": "RuntimeError: PUBLIC_OBJECT_NOT_VERIFIED_AFTER_BOUNDED_RETRIES: HTTP Error 504: Gateway Time-out"
+      }
+    ]
+  },
+  "native_CURRENT_build": {
+    "status": "RUNNING",
+    "selected": 8,
+    "processed": 7,
+    "candidate_math_CPU_pass": 7,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "isolated_repairs": {
+    "1012": {
+      "status": "COMPLETE_OBJECT_HASH_VERIFIED_NOT_ADMITTED",
+      "started_epoch": 1796104281.5311935,
+      "record_id": "00001012-100507",
+      "source_path": "/V1/APNEA_EDF/00001012-100507/00001012-100507[004].edf",
+      "source_md5": "74a23d5a985e58a3107c76e51bf4423e",
+      "bytes": 710738976,
+      "download_function_sha256": "5d0824f5c1a7e669ef679b8bb2dc007a29ab5de311704528e2266bd1fd272038",
+      "isolated_temporary_root": true,
+      "active_primary_progress_file_not_modified": true,
+      "experiment_ready": false,
+      "sha256": "b0d54a5e558cd064403e90c456690412ea65bec7bec3c3e33eb96cacd4663aa8",
+      "finished_epoch": 1796105443.0826752,
+      "native_watcher_can_now_detect_original": true
+    },
+    "1049": {
+      "status": "COMPLETE_OBJECT_HASH_VERIFIED_NOT_ADMITTED",
+      "started_epoch": 1796105377.9212127,
+      "record_id": "00001049-100507",
+      "source_path": "/V1/APNEA_EDF/00001049-100507/00001049-100507[004].edf",
+      "source_md5": "08c45e5c07620bb0d8a350d7e84ff591",
+      "bytes": 710738976,
+      "download_function_sha256": "5d0824f5c1a7e669ef679b8bb2dc007a29ab5de311704528e2266bd1fd272038",
+      "isolated_temporary_root": true,
+      "active_primary_progress_file_not_modified": true,
+      "experiment_ready": false,
+      "sha256": "dc821a1d14df01c9c6e602977cd67581056d6aa2875cb16dbb82b4ea678dc1a7",
+      "finished_epoch": 1796106570.2066674,
+      "native_watcher_can_now_detect_original": true
+    }
+  },
+  "primary_download_progress_caveat": "Primary progress retains historical failed attempts for 1012 and 1049. Separate full hash receipts and final releases establish repair; live primary progress was not rewritten.",
+  "next7": {
+    "status": "WAITING_FOR_EXISTING_DOWNLOAD",
+    "selected_records": [
+      "00000993-100507",
+      "00001002-100507",
+      "00001055-100507",
+      "00001075-100507",
+      "00001077-100507",
+      "00001165-100507",
+      "00001167-100507"
+    ],
+    "manifest_sha256": "38cb2681dc8eb88bb218f94c3b8e811f90652f600c23403a92265bab3e7d38e9",
+    "parent_live_now": true
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": true
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "failed_object_repair1012",
+      "confirmed_live": false
+    },
+    {
+      "role": "failed_object_repair1049",
+      "confirmed_live": false
+    }
+  ],
+  "known_task_jobs_running": 4,
+  "next_steps": [
+    "Continue live 1496 acquisition and next7 coordinator; check actual process liveness before any resume.",
+    "Start a distinct next7 dedup queue once its native build proof exists, with first8 candidate root and all seven older roots included.",
+    "Every future final release must cover latest1611 published inference IDs and any subsequent admissions. Five V3 supervision withdrawals remain excluded from event count and retained as waveform references.",
+    "Continue unreviewed GitHub and paper attachments; only fully verified originals enter experiment_ready."
+  ],
+  "no_windows_versions_or_mirrors_counted": true,
+  "no_training_or_split_changes": true
+}

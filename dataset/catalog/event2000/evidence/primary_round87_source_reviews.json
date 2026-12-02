@@ -1,0 +1,1349 @@
+{
+  "checked_utc": "2026-11-30T15:25:08.554225+00:00",
+  "status": "PRIMARY_SOURCE_AND_SMALL_PAYLOAD_REVIEW_NOT_ADMITTED",
+  "new_source_reviews": 10,
+  "sources": [
+    {
+      "work_id": "GITHUB-mtec-TUB/pillow",
+      "dataset_id": "PILLOW",
+      "title": "PILLOW harmonization software and source directory",
+      "source_url": "https://github.com/mtec-TUB/pillow",
+      "status": "EXCLUDED_HARMONIZER_NOT_ADDITIONAL_ORIGINAL_DATA",
+      "current_verified_conclusion": "Pinned tree128b6f7420d0d63a50cec5f9ed4f92259efee131 and READMEc8ee7063d1e50a14efd4bd211fd9ad3b6b6a8436 read. The README explicitly provides software only and points to original repositories. Source rows, conversions, channels and scorers are not new original acquisitions.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "Pinned tree128b6f7420d0d63a50cec5f9ed4f92259efee131 and READMEc8ee7063d1e50a14efd4bd211fd9ad3b6b6a8436 read. The README explicitly provides software only and points to original repositories. Source rows, conversions, channels and scorers are not new original acquisitions."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-OPENNEURO_DS004148",
+      "dataset_id": "RCEEG",
+      "title": "Resting and cognitive state EEG recordings",
+      "source_url": "https://openneuro.org/datasets/ds004148",
+      "status": "EXCLUDED_ALL900_CHANNEL_TABLES_EEG_ONLY",
+      "current_verified_conclusion": "All900 channel TSVs in complete tree0c740d838a2c33feeec0b6e514aea323d0e65ca4 share one verified61-EEG-channel blob at500Hz. README describes60participants in3sessions and5tasks. No quartet;900task files are not900sleep nights. No waveform bodies read.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "All900 channel TSVs in complete tree0c740d838a2c33feeec0b6e514aea323d0e65ca4 share one verified61-EEG-channel blob at500Hz. README describes60participants in3sessions and5tasks. No quartet;900task files are not900sleep nights. No waveform bodies read."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-OPENNEURO_DS004902",
+      "dataset_id": "REDSD",
+      "title": "Resting-state EEG dataset for sleep deprivation",
+      "source_url": "https://openneuro.org/datasets/ds004902",
+      "status": "EXCLUDED_ALL218_CHANNEL_TABLES_EEG_ONLY",
+      "current_verified_conclusion": "All218 channel TSVs in complete treefd8c444dc1c1945b2d5add4d858e68df1c925854 share the same61-EEG-channel blob. README describes71participants under normal-sleep/sleep-deprivation conditions, not overnight respiratory PSG. Identical channel metadata across datasets are not waveform duplicate proof.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "All218 channel TSVs in complete treefd8c444dc1c1945b2d5add4d858e68df1c925854 share the same61-EEG-channel blob. README describes71participants under normal-sleep/sleep-deprivation conditions, not overnight respiratory PSG. Identical channel metadata across datasets are not waveform duplicate proof."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-OPENNEURO_DS005121",
+      "dataset_id": "SIEFERT2024",
+      "title": "Sleep EEG during targeted memory reactivation",
+      "source_url": "https://openneuro.org/datasets/ds005121",
+      "status": "EXCLUDED_ALL39_CHANNEL_TABLES_LACK_QUARTET",
+      "current_verified_conclusion": "All39 channel TSVs in complete tree0d0cd58c3d06ea725c463725dfc3d539fb6ab9ca share65channels:EEG/EOG/chinEMG/mastoid/filtered slow-wave, no target respiratory quartet. README reports34participants and5system restarts producing split files.39containers are not39original nights. Event descriptions concern memory cues. No waveform/event bodies read.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "All39 channel TSVs in complete tree0d0cd58c3d06ea725c463725dfc3d539fb6ab9ca share65channels:EEG/EOG/chinEMG/mastoid/filtered slow-wave, no target respiratory quartet. README reports34participants and5system restarts producing split files.39containers are not39original nights. Event descriptions concern memory cues. No waveform/event bodies read."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-PHYSIONET_MMASH",
+      "dataset_id": "MMASH",
+      "title": "Multilevel Monitoring of Activity and Sleep in Healthy People",
+      "source_url": "https://physionet.org/content/mmash/1.0.0/",
+      "status": "EXCLUDED_WEARABLE_ACTIVITY_RR_AND_SUMMARY_DATA",
+      "current_verified_conclusion": "Primary methods and data dictionary read:22healthy males wore PolarH7 and Actigraph for24hours. SevenCSV categories cover activity,actigraphy,RR intervals,sleep summaries,questionnaires,saliva biomarkers and participant metadata. No native respiratory quartet or manual respiratory-event intervals documented. No payload downloaded.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "Primary methods and data dictionary read:22healthy males wore PolarH7 and Actigraph for24hours. SevenCSV categories cover activity,actigraphy,RR intervals,sleep summaries,questionnaires,saliva biomarkers and participant metadata. No native respiratory quartet or manual respiratory-event intervals documented. No payload downloaded."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-ZENODO_MWT3251716",
+      "dataset_id": "MWT",
+      "title": "Maintenance of Wakefulness Test recordings",
+      "source_url": "https://zenodo.org/records/3251716",
+      "status": "EXCLUDED_MWT_EEG_EOG_MICROSLEEP_SCOPE",
+      "current_verified_conclusion": "Complete official76-file manifest and source schema read. One complete3,532,129byte RfL0.mat verifies publisherMD5 andSHA256; decodedData struct has2EEG/2EOG arrays and2microsleep-label arrays,114000samples at200Hz,570seconds. Other75MAT bodies were not decoded; trials are not overnight respiratory records.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "Complete official76-file manifest and source schema read. One complete3,532,129byte RfL0.mat verifies publisherMD5 andSHA256; decodedData struct has2EEG/2EOG arrays and2microsleep-label arrays,114000samples at200Hz,570seconds. Other75MAT bodies were not decoded; trials are not overnight respiratory records."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-ZENODO_ALPHA2605110",
+      "dataset_id": "RODRIGUES2017",
+      "title": "Alpha Waves Dataset ALPHA.EEG.2017-GIPSA",
+      "source_url": "https://zenodo.org/records/2605110",
+      "status": "EXCLUDED_16_EEG_EYES_OPEN_CLOSED_SCOPE",
+      "current_verified_conclusion": "Requested Zenodo2348891 resolves to release2605110. Full46file manifest read, source describes20participants in eyes-open/closed resting task with16EEG electrodes. Complete79byte header.csv publisherMD5 verified:time,16EEG channels,andEyesClosed/EyesOpened indicators. No waveform bodies read; MAT/CSV versions are not new acquisitions.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "Requested Zenodo2348891 resolves to release2605110. Full46file manifest read, source describes20participants in eyes-open/closed resting task with16EEG electrodes. Complete79byte header.csv publisherMD5 verified:time,16EEG channels,andEyesClosed/EyesOpened indicators. No waveform bodies read; MAT/CSV versions are not new acquisitions."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-NSRR_APOE",
+      "dataset_id": "APOE",
+      "title": "APOE sleep dataset linked from PILLOW",
+      "source_url": "https://sleepdata.org/datasets/apoe",
+      "status": "HOLD_PRIMARY_ACCESS_PAGE_UNAVAILABLE",
+      "current_verified_conclusion": "PILLOW lists DOI10.25822/6ssj-2157. Ordinary primary dataset landing returned502through web tool; no original manifest, application-free access or new original count established. No restricted payload requested.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "PILLOW lists DOI10.25822/6ssj-2157. Ordinary primary dataset landing returned502through web tool; no original manifest, application-free access or new original count established. No restricted payload requested."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-NSRR_FDCSR",
+      "dataset_id": "FDCSR",
+      "title": "FDCSR sleep dataset linked from PILLOW",
+      "source_url": "https://sleepdata.org/datasets/fdcsr",
+      "status": "HOLD_PRIMARY_ACCESS_PAGE_UNAVAILABLE",
+      "current_verified_conclusion": "PILLOW lists DOI10.25822/cxjt-6585. Ordinary primary dataset landing returned502through web tool; no original manifest, application-free access or new original count established. No restricted payload requested.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "PILLOW lists DOI10.25822/cxjt-6585. Ordinary primary dataset landing returned502through web tool; no original manifest, application-free access or new original count established. No restricted payload requested."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-SPLIT_COMORBID144",
+      "dataset_id": "SPLIT_COMORBID144",
+      "title": "Identification of Comorbidities in OSA using diverse data and1D-CNN",
+      "source_url": "https://www.mdpi.com/1424-8220/26/3/1056",
+      "status": "EXCLUDED_AUTHOR_STATES_RAW_DATA_NOT_PUBLIC",
+      "current_verified_conclusion": "Primary paper describes144patients from SleepLab KBC Split and explicitly states rawPSG/clinical data are not publicly available due to privacy/ethical restrictions. Published subject totals do not establish downloadable originals. No author contact or payload acquisition.",
+      "priority": 920,
+      "current_review_date": "2026-11-30",
+      "admitted_event_records": 0,
+      "goal_count_contribution_new": 0,
+      "next_step": "Retain the bounded source review; revisit only if new native public quartet/event evidence changes the conclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "Primary paper describes144patients from SleepLab KBC Split and explicitly states rawPSG/clinical data are not publicly available due to privacy/ethical restrictions. Published subject totals do not establish downloadable originals. No author contact or payload acquisition."
+        }
+      ]
+    }
+  ],
+  "pillow_tree_sha": "128b6f7420d0d63a50cec5f9ed4f92259efee131",
+  "pillow_readme_blob_sha": "c8ee7063d1e50a14efd4bd211fd9ad3b6b6a8436",
+  "pillow_source_table": [
+    {
+      "name": "ABC",
+      "version": "0.4.0",
+      "source_url": "https://doi.org/10.25822/nx52-bc11"
+    },
+    {
+      "name": "ANPHY",
+      "version": "Mar 19, 2025",
+      "source_url": "https://doi.org/10.17605/OSF.IO/R26FH"
+    },
+    {
+      "name": "APOE",
+      "version": "0.2.1",
+      "source_url": "https://doi.org/10.25822/6ssj-2157"
+    },
+    {
+      "name": "APPLES",
+      "version": "0.1.0",
+      "source_url": "https://doi.org/10.25822/63pr-a591"
+    },
+    {
+      "name": "BESTAIR",
+      "version": "0.6.1",
+      "source_url": "https://doi.org/10.25822/f656-yg39"
+    },
+    {
+      "name": "BOAS",
+      "version": "1.1.1",
+      "source_url": "https://doi.org/10.18112/openneuro.ds005555.v1.1.1"
+    },
+    {
+      "name": "CAP",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/C2VC79"
+    },
+    {
+      "name": "CCSHS",
+      "version": "0.8.0",
+      "source_url": "https://doi.org/10.25822/cg2n-4y91"
+    },
+    {
+      "name": "CFS",
+      "version": "0.7.0",
+      "source_url": "https://doi.org/10.25822/jmyx-mz90"
+    },
+    {
+      "name": "CHAT",
+      "version": "0.14.0",
+      "source_url": "https://doi.org/10.25822/d68d-8g03"
+    },
+    {
+      "name": "CPS",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/sxs0-h317"
+    },
+    {
+      "name": "DCSM",
+      "version": "Mar 15, 2021",
+      "source_url": "https://doi.org/10.17894/ucph.282d3c1e-9b98-4c1e-886e-704afdfa9179"
+    },
+    {
+      "name": "DOD-H",
+      "version": "v1",
+      "source_url": "https://doi.org/10.5281/zenodo.15900394"
+    },
+    {
+      "name": "DOD-O",
+      "version": "v1",
+      "source_url": "https://doi.org/10.5281/zenodo.15900394"
+    },
+    {
+      "name": "DREAMT",
+      "version": "2.1.0",
+      "source_url": "https://doi.org/10.13026/dztc-dv77"
+    },
+    {
+      "name": "EESM17",
+      "version": "1.0.5",
+      "source_url": "https://doi.org/10.18112/openneuro.ds004348.v1.0.5"
+    },
+    {
+      "name": "EESM19",
+      "version": "1.0.2",
+      "source_url": "https://doi.org/10.18112/openneuro.ds005185.v1.0.2"
+    },
+    {
+      "name": "EESM23",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.18112/openneuro.ds005178.v1.0.0"
+    },
+    {
+      "name": "FDCSR",
+      "version": "0.1.0",
+      "source_url": "https://doi.org/10.25822/cxjt-6585"
+    },
+    {
+      "name": "HEARTBEAT",
+      "version": "0.5.0",
+      "source_url": "https://doi.org/10.25822/njzh-dk37"
+    },
+    {
+      "name": "HMC",
+      "version": "1.1",
+      "source_url": "https://doi.org/10.13026/t4w7-3k21"
+    },
+    {
+      "name": "HOMEPAP",
+      "version": "0.2.0",
+      "source_url": "https://doi.org/10.25822/xmwv-yz91"
+    },
+    {
+      "name": "ISRUC",
+      "version": "(accessed May 3, 2024)",
+      "source_url": "https://sleeptight.isr.uc.pt/"
+    },
+    {
+      "name": "MESA",
+      "version": "0.7.0",
+      "source_url": "https://doi.org/10.25822/n7hq-c406"
+    },
+    {
+      "name": "MHRW",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/hmhs-py35"
+    },
+    {
+      "name": "MIT-BIH",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/C23K5S"
+    },
+    {
+      "name": "MMASH",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/cerq-fc86"
+    },
+    {
+      "name": "MNC",
+      "version": "Jan 22, 2021",
+      "source_url": "https://doi.org/10.25822/00tc-zz78"
+    },
+    {
+      "name": "MrOS",
+      "version": "0.6.0",
+      "source_url": "https://doi.org/10.25822/kc27-0425"
+    },
+    {
+      "name": "MSP",
+      "version": "0.1.1",
+      "source_url": "https://doi.org/10.25822/gc7q-g526"
+    },
+    {
+      "name": "MWT",
+      "version": "v1",
+      "source_url": "https://doi.org/10.5281/zenodo.3251716"
+    },
+    {
+      "name": "NCHSDB",
+      "version": "0.3.0",
+      "source_url": "https://doi.org/10.25822/jpdr-vz50"
+    },
+    {
+      "name": "Physio2018",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/1q9b-ge17"
+    },
+    {
+      "name": "Physio2026",
+      "version": "LargeVersion",
+      "source_url": "https://moody-challenge.physionet.org/2026/"
+    },
+    {
+      "name": "PSG-IPA",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/esx0-nw71"
+    },
+    {
+      "name": "RCEEG",
+      "version": "1.0.1",
+      "source_url": "https://doi.org/10.18112/openneuro.ds004148.v1.0.1"
+    },
+    {
+      "name": "REDSD",
+      "version": "1.0.8",
+      "source_url": "https://doi.org/10.18112/openneuro.ds004902.v1.0.8"
+    },
+    {
+      "name": "Rodrigues2017",
+      "version": "v3",
+      "source_url": "https://doi.org/10.5281/zenodo.2348891"
+    },
+    {
+      "name": "SEF",
+      "version": "1.0.13",
+      "source_url": "https://openneuro.org/datasets/ds003768/versions/1.0.13"
+    },
+    {
+      "name": "SIEFERT",
+      "version": "1.0.2",
+      "source_url": "https://doi.org/10.18112/openneuro.ds005121.v1.0.2"
+    },
+    {
+      "name": "SHHS",
+      "version": "0.21.0",
+      "source_url": "https://doi.org/10.25822/ghy8-ks59"
+    },
+    {
+      "name": "SLEEPBRL",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/C29H4K"
+    },
+    {
+      "name": "Sleep-EDF",
+      "version": "1.0.0",
+      "source_url": "https://doi.org/10.13026/C2X676"
+    },
+    {
+      "name": "SOF",
+      "version": "0.8.0",
+      "source_url": "https://doi.org/10.25822/e1cf-rx65"
+    },
+    {
+      "name": "STAGES",
+      "version": "0.3.0",
+      "source_url": "https://doi.org/10.25822/me0d-xs45"
+    },
+    {
+      "name": "UCDDB",
+      "version": "1.0.1",
+      "source_url": "https://doi.org/10.13026/C26C7D"
+    },
+    {
+      "name": "UCSD",
+      "version": "1.0.2",
+      "source_url": "https://doi.org/10.18112/openneuro.ds006695.v1.0.2"
+    },
+    {
+      "name": "WSC",
+      "version": "0.7.0",
+      "source_url": "https://doi.org/10.25822/js0k-yh52"
+    }
+  ],
+  "three_openneuro_channel_evidence": "pillow_three_openneuro_channel_reviews.json",
+  "official_metadata_manifests": [
+    {
+      "source": "MWT",
+      "requested_metadata_url": "https://zenodo.org/api/records/3251716",
+      "resolved_record_id": 3251716,
+      "title": "Maintenance of Wakefulness Test (MWT) recordings",
+      "metadata_sha256": "bb631976573afd8ea1ee6d6bfe50969104da2f58482abbe153c3641251885d79",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "access_right": "open",
+      "files": [
+        {
+          "name": "ipxV.mat",
+          "bytes": 14862195,
+          "checksum": "md5:d220e5745ef6e53ef3bc99646229ba11",
+          "download_url": "https://zenodo.org/api/records/3251716/files/ipxV.mat/content"
+        },
+        {
+          "name": "ZYFG.mat",
+          "bytes": 14849875,
+          "checksum": "md5:8248f30f8dc92619ada888f9393fb161",
+          "download_url": "https://zenodo.org/api/records/3251716/files/ZYFG.mat/content"
+        },
+        {
+          "name": "Zpwh.mat",
+          "bytes": 14889562,
+          "checksum": "md5:a49b57c059bb08ad046ec91550348f7f",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Zpwh.mat/content"
+        },
+        {
+          "name": "zaca.mat",
+          "bytes": 14831769,
+          "checksum": "md5:16a9a43d94a135a99a8388f88ab21405",
+          "download_url": "https://zenodo.org/api/records/3251716/files/zaca.mat/content"
+        },
+        {
+          "name": "YOh8.mat",
+          "bytes": 14881710,
+          "checksum": "md5:72a67b5be1093fafdfb7d28a97d381ea",
+          "download_url": "https://zenodo.org/api/records/3251716/files/YOh8.mat/content"
+        },
+        {
+          "name": "YHLr.mat",
+          "bytes": 14857428,
+          "checksum": "md5:e3fe8fc6b70b4447fbcfe345e34683d9",
+          "download_url": "https://zenodo.org/api/records/3251716/files/YHLr.mat/content"
+        },
+        {
+          "name": "y5We.mat",
+          "bytes": 12093586,
+          "checksum": "md5:3ed11ce8699af839997f2a9abc5ed0b2",
+          "download_url": "https://zenodo.org/api/records/3251716/files/y5We.mat/content"
+        },
+        {
+          "name": "Y4FK.mat",
+          "bytes": 14871430,
+          "checksum": "md5:2a085ce9cc03f802af8f8bfcbfd17fef",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Y4FK.mat/content"
+        },
+        {
+          "name": "Xii6.mat",
+          "bytes": 14854222,
+          "checksum": "md5:0ec8cc3924998b7f99df87362a901a22",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Xii6.mat/content"
+        },
+        {
+          "name": "Xg1l.mat",
+          "bytes": 7064853,
+          "checksum": "md5:3f9060596475e1e6e3982c775ca497fd",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Xg1l.mat/content"
+        },
+        {
+          "name": "X7s0.mat",
+          "bytes": 14849533,
+          "checksum": "md5:d4011dd0476f714a9bb5e6856a9fcfd3",
+          "download_url": "https://zenodo.org/api/records/3251716/files/X7s0.mat/content"
+        },
+        {
+          "name": "uXdB.mat",
+          "bytes": 14871678,
+          "checksum": "md5:d7127599a3049abf0a51e85c0eeafc77",
+          "download_url": "https://zenodo.org/api/records/3251716/files/uXdB.mat/content"
+        },
+        {
+          "name": "UwK6.mat",
+          "bytes": 14840106,
+          "checksum": "md5:4da32000607d05ef0429d4dda777bdc1",
+          "download_url": "https://zenodo.org/api/records/3251716/files/UwK6.mat/content"
+        },
+        {
+          "name": "UsSz.mat",
+          "bytes": 14831361,
+          "checksum": "md5:53c3711f2c47c075fc78624339158112",
+          "download_url": "https://zenodo.org/api/records/3251716/files/UsSz.mat/content"
+        },
+        {
+          "name": "tG6i.mat",
+          "bytes": 14851583,
+          "checksum": "md5:7c00411d6a51f6a764cda2188a8cb63d",
+          "download_url": "https://zenodo.org/api/records/3251716/files/tG6i.mat/content"
+        },
+        {
+          "name": "svlu.mat",
+          "bytes": 4840312,
+          "checksum": "md5:981c9b001d55246aef51431fc9059365",
+          "download_url": "https://zenodo.org/api/records/3251716/files/svlu.mat/content"
+        },
+        {
+          "name": "0ncr.mat",
+          "bytes": 14860277,
+          "checksum": "md5:636c9bd098b7458b8f8c871659ad6735",
+          "download_url": "https://zenodo.org/api/records/3251716/files/0ncr.mat/content"
+        },
+        {
+          "name": "0pai.mat",
+          "bytes": 14832635,
+          "checksum": "md5:4976540a7b856becf90c0f81075452ea",
+          "download_url": "https://zenodo.org/api/records/3251716/files/0pai.mat/content"
+        },
+        {
+          "name": "SOZ3.mat",
+          "bytes": 14859819,
+          "checksum": "md5:0349e572d841300defeb5b3347a2671d",
+          "download_url": "https://zenodo.org/api/records/3251716/files/SOZ3.mat/content"
+        },
+        {
+          "name": "sNMf.mat",
+          "bytes": 14883755,
+          "checksum": "md5:832e1a50d9eb3191eb0ef7bcbc823233",
+          "download_url": "https://zenodo.org/api/records/3251716/files/sNMf.mat/content"
+        },
+        {
+          "name": "RM1S.mat",
+          "bytes": 14810594,
+          "checksum": "md5:919a15c6e6eb8f5b571d97359a6ed30e",
+          "download_url": "https://zenodo.org/api/records/3251716/files/RM1S.mat/content"
+        },
+        {
+          "name": "RfL0.mat",
+          "bytes": 3532129,
+          "checksum": "md5:202ae0e5ddf89d289bb34b239b3ec3a6",
+          "download_url": "https://zenodo.org/api/records/3251716/files/RfL0.mat/content"
+        },
+        {
+          "name": "R2f3.mat",
+          "bytes": 14903625,
+          "checksum": "md5:879c78b459e5b448a4b6055becd74344",
+          "download_url": "https://zenodo.org/api/records/3251716/files/R2f3.mat/content"
+        },
+        {
+          "name": "QDsa.mat",
+          "bytes": 14874335,
+          "checksum": "md5:bb2e4a181c4392ca6251f00de4e3ffd6",
+          "download_url": "https://zenodo.org/api/records/3251716/files/QDsa.mat/content"
+        },
+        {
+          "name": "puoa.mat",
+          "bytes": 14856096,
+          "checksum": "md5:0f50f13fecde3b872205062a70c530bc",
+          "download_url": "https://zenodo.org/api/records/3251716/files/puoa.mat/content"
+        },
+        {
+          "name": "3J4W.mat",
+          "bytes": 14826477,
+          "checksum": "md5:bcfcf80b7fd37cb786bc113e05e0ac28",
+          "download_url": "https://zenodo.org/api/records/3251716/files/3J4W.mat/content"
+        },
+        {
+          "name": "3P0D.mat",
+          "bytes": 14886995,
+          "checksum": "md5:ec799c3d47c25d197c099089a65cbc93",
+          "download_url": "https://zenodo.org/api/records/3251716/files/3P0D.mat/content"
+        },
+        {
+          "name": "40kO.mat",
+          "bytes": 14855395,
+          "checksum": "md5:67762c373ca5ab401deb559620b3bc76",
+          "download_url": "https://zenodo.org/api/records/3251716/files/40kO.mat/content"
+        },
+        {
+          "name": "pPpj.mat",
+          "bytes": 14884343,
+          "checksum": "md5:f207a65edfafc870bfa6b90ca8cbfe03",
+          "download_url": "https://zenodo.org/api/records/3251716/files/pPpj.mat/content"
+        },
+        {
+          "name": "Otq3.mat",
+          "bytes": 11900485,
+          "checksum": "md5:96edcd06d7578838413b341c95bd43a3",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Otq3.mat/content"
+        },
+        {
+          "name": "oOMR.mat",
+          "bytes": 12799979,
+          "checksum": "md5:ec5c3d7035d5387b3156828eac0e04f5",
+          "download_url": "https://zenodo.org/api/records/3251716/files/oOMR.mat/content"
+        },
+        {
+          "name": "Nzhl.mat",
+          "bytes": 14843887,
+          "checksum": "md5:0701ee17ee1bbac75965e0d3079b4326",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Nzhl.mat/content"
+        },
+        {
+          "name": "N1nM.mat",
+          "bytes": 5386994,
+          "checksum": "md5:8824e8058cc9adab37143ff0b39c8ccf",
+          "download_url": "https://zenodo.org/api/records/3251716/files/N1nM.mat/content"
+        },
+        {
+          "name": "mZje.mat",
+          "bytes": 14809586,
+          "checksum": "md5:429490c96bef66a1bf3def1929b69730",
+          "download_url": "https://zenodo.org/api/records/3251716/files/mZje.mat/content"
+        },
+        {
+          "name": "muls.mat",
+          "bytes": 14863563,
+          "checksum": "md5:e20e1570e84ea929ed52725336c81b19",
+          "download_url": "https://zenodo.org/api/records/3251716/files/muls.mat/content"
+        },
+        {
+          "name": "Msy4.mat",
+          "bytes": 12290584,
+          "checksum": "md5:f9b625a1b8b49e1740538fff4794bfa3",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Msy4.mat/content"
+        },
+        {
+          "name": "5bSg.mat",
+          "bytes": 14127866,
+          "checksum": "md5:577feb57ccad6044057c66a46fc4571a",
+          "download_url": "https://zenodo.org/api/records/3251716/files/5bSg.mat/content"
+        },
+        {
+          "name": "6iwd.mat",
+          "bytes": 10045396,
+          "checksum": "md5:ab67d296fb5c218eb3730fb6271432a7",
+          "download_url": "https://zenodo.org/api/records/3251716/files/6iwd.mat/content"
+        },
+        {
+          "name": "6JVj.mat",
+          "bytes": 14837273,
+          "checksum": "md5:011417edcbcb757eab2d05b61464291c",
+          "download_url": "https://zenodo.org/api/records/3251716/files/6JVj.mat/content"
+        },
+        {
+          "name": "9098.mat",
+          "bytes": 14855737,
+          "checksum": "md5:0bb15b0b94718a771a308189ecca86b1",
+          "download_url": "https://zenodo.org/api/records/3251716/files/9098.mat/content"
+        },
+        {
+          "name": "MS6u.mat",
+          "bytes": 14829926,
+          "checksum": "md5:7653fded0c07e362737af7ec4dcd37dd",
+          "download_url": "https://zenodo.org/api/records/3251716/files/MS6u.mat/content"
+        },
+        {
+          "name": "9JQY.mat",
+          "bytes": 14865608,
+          "checksum": "md5:b05717ce51f6bdbdf3a3293ec71dc704",
+          "download_url": "https://zenodo.org/api/records/3251716/files/9JQY.mat/content"
+        },
+        {
+          "name": "Af8a.mat",
+          "bytes": 14843797,
+          "checksum": "md5:60f752c9541785ba38f904b97dba426a",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Af8a.mat/content"
+        },
+        {
+          "name": "AsLD.mat",
+          "bytes": 14837710,
+          "checksum": "md5:e8e3ccf3892205c092c7467ee012365b",
+          "download_url": "https://zenodo.org/api/records/3251716/files/AsLD.mat/content"
+        },
+        {
+          "name": "AXbm.mat",
+          "bytes": 14822046,
+          "checksum": "md5:2d7a160a97fd254f7cb96d08be434690",
+          "download_url": "https://zenodo.org/api/records/3251716/files/AXbm.mat/content"
+        },
+        {
+          "name": "mBks.mat",
+          "bytes": 14845405,
+          "checksum": "md5:b5424ecf9ece454515439c61718fe567",
+          "download_url": "https://zenodo.org/api/records/3251716/files/mBks.mat/content"
+        },
+        {
+          "name": "bkx9.mat",
+          "bytes": 7251648,
+          "checksum": "md5:310250f70ed018366934f063e6c0bf3c",
+          "download_url": "https://zenodo.org/api/records/3251716/files/bkx9.mat/content"
+        },
+        {
+          "name": "LR2s.mat",
+          "bytes": 14846519,
+          "checksum": "md5:e250254107159920761e8031c4fad98d",
+          "download_url": "https://zenodo.org/api/records/3251716/files/LR2s.mat/content"
+        },
+        {
+          "name": "Kn9O.mat",
+          "bytes": 14803555,
+          "checksum": "md5:da6014dbbb40aeff41b9873c0bc5642c",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Kn9O.mat/content"
+        },
+        {
+          "name": "BSvO.mat",
+          "bytes": 14850673,
+          "checksum": "md5:4cd178024347204095ae6ceea9f444b1",
+          "download_url": "https://zenodo.org/api/records/3251716/files/BSvO.mat/content"
+        },
+        {
+          "name": "C1Wu.mat",
+          "bytes": 10600215,
+          "checksum": "md5:6808b89125266744a3981850f07631b3",
+          "download_url": "https://zenodo.org/api/records/3251716/files/C1Wu.mat/content"
+        },
+        {
+          "name": "cblr.mat",
+          "bytes": 14875574,
+          "checksum": "md5:e300fc0834ea96e8b53ab327b4a5cd01",
+          "download_url": "https://zenodo.org/api/records/3251716/files/cblr.mat/content"
+        },
+        {
+          "name": "csxQ.mat",
+          "bytes": 14881852,
+          "checksum": "md5:53b302166e30b52287fad8d0f819b93a",
+          "download_url": "https://zenodo.org/api/records/3251716/files/csxQ.mat/content"
+        },
+        {
+          "name": "d3ET.mat",
+          "bytes": 14824567,
+          "checksum": "md5:7e4310f32adf6fac96b415e68e5b872b",
+          "download_url": "https://zenodo.org/api/records/3251716/files/d3ET.mat/content"
+        },
+        {
+          "name": "ddTG.mat",
+          "bytes": 14831624,
+          "checksum": "md5:253ba87447bdc50ca3631910402acdf8",
+          "download_url": "https://zenodo.org/api/records/3251716/files/ddTG.mat/content"
+        },
+        {
+          "name": "DjrT.mat",
+          "bytes": 7255177,
+          "checksum": "md5:5ed94eae1f95a4844240b39e6573b74f",
+          "download_url": "https://zenodo.org/api/records/3251716/files/DjrT.mat/content"
+        },
+        {
+          "name": "Dr51.mat",
+          "bytes": 14837027,
+          "checksum": "md5:3d2155ab5223bc6c7391a758a1daba5c",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Dr51.mat/content"
+        },
+        {
+          "name": "kj2l.mat",
+          "bytes": 14846236,
+          "checksum": "md5:df980d77ad4eaf5c38011f69dabddee6",
+          "download_url": "https://zenodo.org/api/records/3251716/files/kj2l.mat/content"
+        },
+        {
+          "name": "JCpz.mat",
+          "bytes": 6311712,
+          "checksum": "md5:90ed5357c6f5af4ee2047c054df7df74",
+          "download_url": "https://zenodo.org/api/records/3251716/files/JCpz.mat/content"
+        },
+        {
+          "name": "Ivfn.mat",
+          "bytes": 7059948,
+          "checksum": "md5:6d7241c8d73b6956f95af956dd262bb6",
+          "download_url": "https://zenodo.org/api/records/3251716/files/Ivfn.mat/content"
+        },
+        {
+          "name": "DSfb.mat",
+          "bytes": 14867181,
+          "checksum": "md5:1df5e2ea8cd2609e1adc643f93235556",
+          "download_url": "https://zenodo.org/api/records/3251716/files/DSfb.mat/content"
+        },
+        {
+          "name": "DYYI.mat",
+          "bytes": 14815994,
+          "checksum": "md5:24d3abbe733eacbae15a20018cb35f35",
+          "download_url": "https://zenodo.org/api/records/3251716/files/DYYI.mat/content"
+        },
+        {
+          "name": "EHED.mat",
+          "bytes": 14897076,
+          "checksum": "md5:5282cf46bb140dc3a31fb5ab41417a4f",
+          "download_url": "https://zenodo.org/api/records/3251716/files/EHED.mat/content"
+        },
+        {
+          "name": "EMcQ.mat",
+          "bytes": 8549740,
+          "checksum": "md5:b5ec5ee514443a37a4e95455653b252c",
+          "download_url": "https://zenodo.org/api/records/3251716/files/EMcQ.mat/content"
+        },
+        {
+          "name": "EyTS.mat",
+          "bytes": 14876611,
+          "checksum": "md5:de969c04efa9b435f79bbcba67d43e81",
+          "download_url": "https://zenodo.org/api/records/3251716/files/EyTS.mat/content"
+        },
+        {
+          "name": "f8H5.mat",
+          "bytes": 14835183,
+          "checksum": "md5:1c0355b877a39ddc89019a96b0447da9",
+          "download_url": "https://zenodo.org/api/records/3251716/files/f8H5.mat/content"
+        },
+        {
+          "name": "fNe4.mat",
+          "bytes": 14893891,
+          "checksum": "md5:d2fe39ca639084ca627f0fb8f23404b2",
+          "download_url": "https://zenodo.org/api/records/3251716/files/fNe4.mat/content"
+        },
+        {
+          "name": "fT68.mat",
+          "bytes": 14877097,
+          "checksum": "md5:055c93df1c40047b9eacbb5e6d84ff76",
+          "download_url": "https://zenodo.org/api/records/3251716/files/fT68.mat/content"
+        },
+        {
+          "name": "G7PJ.mat",
+          "bytes": 14891111,
+          "checksum": "md5:9eb1f6da5bb179bdd697875b14122502",
+          "download_url": "https://zenodo.org/api/records/3251716/files/G7PJ.mat/content"
+        },
+        {
+          "name": "go56.mat",
+          "bytes": 14829715,
+          "checksum": "md5:9b009a47b1f3d76f812907f05bb88f2a",
+          "download_url": "https://zenodo.org/api/records/3251716/files/go56.mat/content"
+        },
+        {
+          "name": "hcml.mat",
+          "bytes": 14835144,
+          "checksum": "md5:c8cc9476a92e02b8bb7b72f9edacde48",
+          "download_url": "https://zenodo.org/api/records/3251716/files/hcml.mat/content"
+        },
+        {
+          "name": "iSqw.mat",
+          "bytes": 14855092,
+          "checksum": "md5:7d640aca66b53a33c67686208e2b8890",
+          "download_url": "https://zenodo.org/api/records/3251716/files/iSqw.mat/content"
+        },
+        {
+          "name": "hRMy.mat",
+          "bytes": 14875558,
+          "checksum": "md5:052e021155a57e8f965788f9d19e6c88",
+          "download_url": "https://zenodo.org/api/records/3251716/files/hRMy.mat/content"
+        },
+        {
+          "name": "hT38.mat",
+          "bytes": 14853007,
+          "checksum": "md5:5c38c50bddf57706cc67164bf97f84af",
+          "download_url": "https://zenodo.org/api/records/3251716/files/hT38.mat/content"
+        },
+        {
+          "name": "ibbz.mat",
+          "bytes": 14884798,
+          "checksum": "md5:082772be01d922ca9722f7805bd382f4",
+          "download_url": "https://zenodo.org/api/records/3251716/files/ibbz.mat/content"
+        },
+        {
+          "name": "IhpU.mat",
+          "bytes": 12270933,
+          "checksum": "md5:1d83e045b1d101381fdad87aa2e89819",
+          "download_url": "https://zenodo.org/api/records/3251716/files/IhpU.mat/content"
+        }
+      ]
+    },
+    {
+      "source": "RODRIGUES2017",
+      "requested_metadata_url": "https://zenodo.org/api/records/2348891",
+      "resolved_record_id": 2605110,
+      "title": "EEG Alpha Waves dataset",
+      "metadata_sha256": "701f316d3a16888ba5d39775b4603843e3f7aa94c44a6f638c2b94c921892a02",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "access_right": "open",
+      "files": [
+        {
+          "name": "header.csv",
+          "bytes": 79,
+          "checksum": "md5:2b039ba5523ccf156e852a19fb9edec5",
+          "download_url": "https://zenodo.org/api/records/2605110/files/header.csv/content"
+        },
+        {
+          "name": "subject_12.mat",
+          "bytes": 4841124,
+          "checksum": "md5:591976e7f78b156ada4ee94355a49d20",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_12.mat/content"
+        },
+        {
+          "name": "subject_13.csv",
+          "bytes": 9997497,
+          "checksum": "md5:9d6fc8028ea9682670b417cdef39a8ee",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_13.csv/content"
+        },
+        {
+          "name": "subject_10.csv",
+          "bytes": 9710827,
+          "checksum": "md5:cef4ebcba2bf5be2315c2673016982c1",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_10.csv/content"
+        },
+        {
+          "name": "subject_09.mat",
+          "bytes": 4330459,
+          "checksum": "md5:d18ccb296f88a22374472a54c25c3945",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_09.mat/content"
+        },
+        {
+          "name": "subject_09.csv",
+          "bytes": 8681528,
+          "checksum": "md5:09a28328c96b5ba082049e0f2431658f",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_09.csv/content"
+        },
+        {
+          "name": "subject_08.mat",
+          "bytes": 4642383,
+          "checksum": "md5:a4ef3ff942903157b62b37bbd5ef4791",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_08.mat/content"
+        },
+        {
+          "name": "header.mat",
+          "bytes": 308,
+          "checksum": "md5:cd5dd4f0160c41d09582237b0f4042cf",
+          "download_url": "https://zenodo.org/api/records/2605110/files/header.mat/content"
+        },
+        {
+          "name": "subject_01.csv",
+          "bytes": 14938294,
+          "checksum": "md5:1c07ecc7c6fc1228fcc95e385a319149",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_01.csv/content"
+        },
+        {
+          "name": "subject_14.mat",
+          "bytes": 4517057,
+          "checksum": "md5:91051f534126b3cff668604ed34a0ee4",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_14.mat/content"
+        },
+        {
+          "name": "subject_07.csv",
+          "bytes": 8179250,
+          "checksum": "md5:4896266c580889baa29b820a7e0ee9a4",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_07.csv/content"
+        },
+        {
+          "name": "subject_14.csv",
+          "bytes": 9085559,
+          "checksum": "md5:909a5eee748ee5ac2557b5a7a5d700c7",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_14.csv/content"
+        },
+        {
+          "name": "subject_20.csv",
+          "bytes": 10117760,
+          "checksum": "md5:4cdd2f9fd780e5c36348912374c84435",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_20.csv/content"
+        },
+        {
+          "name": "subject_13.mat",
+          "bytes": 4776328,
+          "checksum": "md5:4f534b96e0d56fc53dbee8566d36a6ff",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_13.mat/content"
+        },
+        {
+          "name": "subject_07.mat",
+          "bytes": 3974794,
+          "checksum": "md5:e5cac3da3085c9e08c32b83b7f80e0ec",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_07.mat/content"
+        },
+        {
+          "name": "subject_04.csv",
+          "bytes": 12583281,
+          "checksum": "md5:561f11fee9c98c1cd2436e8bf822a62c",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_04.csv/content"
+        },
+        {
+          "name": "subject_03.mat",
+          "bytes": 4938563,
+          "checksum": "md5:6c2f39092f872b98b77310d56a8df4b5",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_03.mat/content"
+        },
+        {
+          "name": "subject_03.csv",
+          "bytes": 10180607,
+          "checksum": "md5:96a22aeebec7ae23d7a993f31ab300e2",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_03.csv/content"
+        },
+        {
+          "name": "subject_06.mat",
+          "bytes": 5312449,
+          "checksum": "md5:a6fda66d9c082d225dd931fa635c27fb",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_06.mat/content"
+        },
+        {
+          "name": "subject_04.mat",
+          "bytes": 6140547,
+          "checksum": "md5:7f6193a6ddc18bcc6606f3d51d8a7070",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_04.mat/content"
+        },
+        {
+          "name": "subject_02.mat",
+          "bytes": 10171861,
+          "checksum": "md5:21ec549e184c6a89bfb85494c5ca9cd4",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_02.mat/content"
+        },
+        {
+          "name": "subject_02.csv",
+          "bytes": 23265748,
+          "checksum": "md5:d77339e2d8625b4d79886cad8ef0b089",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_02.csv/content"
+        },
+        {
+          "name": "subject_01.mat",
+          "bytes": 7145990,
+          "checksum": "md5:73e962e2818450cf9235405313f1bd71",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_01.mat/content"
+        },
+        {
+          "name": "subject_20.mat",
+          "bytes": 5052300,
+          "checksum": "md5:c9fa6da5c993b6d9033cd1a5fc01264e",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_20.mat/content"
+        },
+        {
+          "name": "subject_08.csv",
+          "bytes": 10368834,
+          "checksum": "md5:346988245e4a89157cf06c77ca413ee6",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_08.csv/content"
+        },
+        {
+          "name": "subject_05.csv",
+          "bytes": 10985547,
+          "checksum": "md5:17daa28e916f0da93da96c2a06ed76f9",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_05.csv/content"
+        },
+        {
+          "name": "subject_19.mat",
+          "bytes": 4188911,
+          "checksum": "md5:e44b9dea51cd8a47eeaea97e4e9ec55f",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_19.mat/content"
+        },
+        {
+          "name": "subject_05.mat",
+          "bytes": 5121218,
+          "checksum": "md5:8f8e04099eac28304123d9c7a09d3bda",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_05.mat/content"
+        },
+        {
+          "name": "subject_06.csv",
+          "bytes": 11255638,
+          "checksum": "md5:846177ba6497e8187fc444fa41a6d471",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_06.csv/content"
+        },
+        {
+          "name": "subject_19.csv",
+          "bytes": 16827733,
+          "checksum": "md5:46a7c1e288a0ff03acd5160b8c785e76",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_19.csv/content"
+        },
+        {
+          "name": "subject_18.mat",
+          "bytes": 5592100,
+          "checksum": "md5:2438cba9b070cf3e0041e7544b89979b",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_18.mat/content"
+        },
+        {
+          "name": "subject_18.csv",
+          "bytes": 11689395,
+          "checksum": "md5:52460fd973b03bea8453cc9779fec1ef",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_18.csv/content"
+        },
+        {
+          "name": "subject_17.mat",
+          "bytes": 5149333,
+          "checksum": "md5:d4021a380664332485f91f76a50fbaf3",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_17.mat/content"
+        },
+        {
+          "name": "subject_17.csv",
+          "bytes": 10426440,
+          "checksum": "md5:9f84e349fd6486d0ead2926d6457db5e",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_17.csv/content"
+        },
+        {
+          "name": "subject_16.mat",
+          "bytes": 5330619,
+          "checksum": "md5:462bdd5f3dbd324e66cfb512da727dad",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_16.mat/content"
+        },
+        {
+          "name": "subject_16.csv",
+          "bytes": 10700517,
+          "checksum": "md5:e96da2ba4abf10c6cf5cf44a5843915e",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_16.csv/content"
+        },
+        {
+          "name": "subject_15.mat",
+          "bytes": 4380724,
+          "checksum": "md5:71faeb50dcc301ab8401b6f38ea927bd",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_15.mat/content"
+        },
+        {
+          "name": "subject_15.csv",
+          "bytes": 9309431,
+          "checksum": "md5:c691768c4950b9e3129109427718e1ca",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_15.csv/content"
+        },
+        {
+          "name": "subject_11.mat",
+          "bytes": 4809101,
+          "checksum": "md5:eee92082bf0afbe259deff140bc618ec",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_11.mat/content"
+        },
+        {
+          "name": "subject_11.csv",
+          "bytes": 11492426,
+          "checksum": "md5:ec1ce758d9dee2a8225eb91135c2d0c2",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_11.csv/content"
+        },
+        {
+          "name": "subject_12.csv",
+          "bytes": 10001809,
+          "checksum": "md5:913f91c4e4ce76f4fd91eee4a05f8224",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_12.csv/content"
+        },
+        {
+          "name": "demographic.mat",
+          "bytes": 254,
+          "checksum": "md5:a1157d771bee4519672accf925d7a544",
+          "download_url": "https://zenodo.org/api/records/2605110/files/demographic.mat/content"
+        },
+        {
+          "name": "demographic_header.mat",
+          "bytes": 246,
+          "checksum": "md5:b0d9716f1b70a5885b3918fca59cc360",
+          "download_url": "https://zenodo.org/api/records/2605110/files/demographic_header.mat/content"
+        },
+        {
+          "name": "demographic_header.csv",
+          "bytes": 25,
+          "checksum": "md5:08b594b33fa302da9c1472f32e9278db",
+          "download_url": "https://zenodo.org/api/records/2605110/files/demographic_header.csv/content"
+        },
+        {
+          "name": "demographic.csv",
+          "bytes": 191,
+          "checksum": "md5:912b5acf29ecce17419f6d38fb4e5a9c",
+          "download_url": "https://zenodo.org/api/records/2605110/files/demographic.csv/content"
+        },
+        {
+          "name": "subject_10.mat",
+          "bytes": 4849197,
+          "checksum": "md5:61bf74387325ef7320d93d3eab03bffa",
+          "download_url": "https://zenodo.org/api/records/2605110/files/subject_10.mat/content"
+        }
+      ]
+    }
+  ],
+  "complete_small_file_reviews": {
+    "checked_utc": "2026-11-30T15:23:06.496226+00:00",
+    "files": [
+      {
+        "source": "MWT",
+        "file": "RfL0.mat",
+        "source_url": "https://zenodo.org/api/records/3251716/files/RfL0.mat/content",
+        "expected_bytes": 3532129,
+        "expected_checksum": "md5:202ae0e5ddf89d289bb34b239b3ec3a6",
+        "full_file_bytes_verified": true,
+        "official_md5_verified": true,
+        "sha256": "c5d3ce11a99b55e189a52bd67e981ca86b2a7d9ef9c5797bf6adcf1e14144914",
+        "MAT_variables": [
+          {
+            "name": "Data",
+            "shape": [
+              1,
+              1
+            ],
+            "dtype": "struct"
+          }
+        ],
+        "Data_struct_fields": [
+          {
+            "name": "fs",
+            "shape": [],
+            "dtype": "int"
+          },
+          {
+            "name": "eeg_O1",
+            "shape": [
+              114000
+            ],
+            "dtype": "float64"
+          },
+          {
+            "name": "eeg_O2",
+            "shape": [
+              114000
+            ],
+            "dtype": "float64"
+          },
+          {
+            "name": "E1",
+            "shape": [
+              114000
+            ],
+            "dtype": "float64"
+          },
+          {
+            "name": "E2",
+            "shape": [
+              114000
+            ],
+            "dtype": "float64"
+          },
+          {
+            "name": "labels_O1",
+            "shape": [
+              114000
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "name": "labels_O2",
+            "shape": [
+              114000
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "name": "prec",
+            "shape": [],
+            "dtype": "int"
+          },
+          {
+            "name": "half_prec",
+            "shape": [],
+            "dtype": "float"
+          },
+          {
+            "name": "num_Labels",
+            "shape": [],
+            "dtype": "int"
+          }
+        ],
+        "scalar_metadata": {
+          "fs": 200,
+          "prec": 1,
+          "half_prec": 0.5,
+          "num_Labels": 114000
+        },
+        "status": "COMPLETE_SMALL_SOURCE_FILE_INSPECTED_NOT_ADMITTED",
+        "admitted_event_records": 0
+      },
+      {
+        "source": "RODRIGUES2017",
+        "file": "header.csv",
+        "source_url": "https://zenodo.org/api/records/2605110/files/header.csv/content",
+        "expected_bytes": 79,
+        "expected_checksum": "md5:2b039ba5523ccf156e852a19fb9edec5",
+        "full_file_bytes_verified": true,
+        "official_md5_verified": true,
+        "sha256": "445f21cea4fd5f4733fbb36856e2c307cc03ea60c9c17bad329b694be22403f9",
+        "header_columns": [
+          "Time",
+          "Fp1",
+          "Fp2",
+          "Fc5",
+          "Fz",
+          "Fc6",
+          "T7",
+          "Cz",
+          "T8",
+          "P7",
+          "P3",
+          "Pz",
+          "P4",
+          "P8",
+          "O1",
+          "Oz",
+          "O2",
+          "EyesClosed",
+          "EyesOpened"
+        ],
+        "status": "COMPLETE_SMALL_SOURCE_FILE_INSPECTED_NOT_ADMITTED",
+        "admitted_event_records": 0
+      }
+    ],
+    "admitted_event_records": 0
+  },
+  "related_existing_sources": [
+    {
+      "work_id": "DC-fb0df40aa766",
+      "source": "doi:10.58132/DCQYO1",
+      "finding": "Current official API identifies PSGWatch with125files,43PSGpairs37hypnograms plusactigraphyZIP/metadata. This is the already-reviewed43channel-map cohort; no new source row or acquisition count.",
+      "metadata_sha256": "ee6d709eb7b9d008d785a52f71b452891c617eb6e554e5974d84b0bf9622afd6"
+    },
+    {
+      "work_id": "DC-96e18052730a",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5606130/",
+      "finding": "Original2017paper describes2EOG,2chinEMG and8scalp electrodes at200Hz with30second sleep staging. PILLOW adapter mapsOSAT toSpO2 but leavesDIF/DC without respiratory sensor identities; it adds no manual apnea interval provenance. ExistingHOLD remains.",
+      "adapter_blob_sha": "bc4f3c9dae0b44b4968c88db616c74059cb8009a"
+    }
+  ],
+  "original_waveform_dedup_or_CURRENT_validation_performed": false,
+  "admitted_event_records": 0
+}

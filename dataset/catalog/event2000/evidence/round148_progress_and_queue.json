@@ -1,0 +1,124 @@
+{
+  "checked_UTC": "2026-12-01T07:34:16.734989+00:00",
+  "live_snapshot_checked_epoch": 1796109783.0073051,
+  "status": "ACTIVE_EIGHTH_LEGACY_ORIGINAL_PUBLISHED",
+  "event_records": 1475,
+  "remaining_to_2000": 525,
+  "inference_records_not_target": 1613,
+  "new_admitted_originals_this_round": 1,
+  "published_legacy_originals": 8,
+  "unadmitted_legacy_originals": 10,
+  "eligible_unadmitted_legacy_candidates": 6,
+  "manual_provenance_holds": 4,
+  "required_next_public_admission_count": 1613,
+  "pending_GitHub_repositories": 253,
+  "github_next_queue": "github_round148_pending_candidates.json",
+  "latest_release": "../../experiment_ready/event2000_psgaudio_legacy_b007/publication_verification.json",
+  "latest_release_coverage": {
+    "original_records": 1,
+    "inference_windows": 1020,
+    "supervised_windows": 973,
+    "positive_windows": 58,
+    "negative_windows": 915,
+    "unknown_windows": 47,
+    "native_manual_positive_events": 66,
+    "registered_MESA_MrOS_waveforms": 5542,
+    "public_target_records": 1614,
+    "all_previous_published_inference_records_covered": 1612,
+    "SHHS_exact_EDF_containers": 8020,
+    "SHHS_full_waveform_comparison": false
+  },
+  "next7_download": {
+    "status": "RUNNING",
+    "selected_version": "V1",
+    "selected_records": [
+      "00001077-100507",
+      "00001167-100507",
+      "00001075-100507",
+      "00001165-100507",
+      "00001002-100507",
+      "00001055-100507",
+      "00000993-100507"
+    ],
+    "planned_objects": 45,
+    "planned_bytes": 24345826849,
+    "verified_objects": 7,
+    "verified_bytes": 2861238516,
+    "complete_records": [
+      "00001077-100507"
+    ],
+    "failures": [],
+    "elapsed_seconds": 1785.869473695755,
+    "experiment_ready": false
+  },
+  "next7_build": {
+    "status": "RUNNING",
+    "selected": 7,
+    "processed": 1,
+    "candidate_math_CPU_pass": 1,
+    "held": 0,
+    "download_state": "RUNNING",
+    "experiment_ready": false
+  },
+  "next7_screen": {
+    "status": "NEXT7_DUPLICATE_SCREEN_QUEUE_RUNNING",
+    "prefix": "psgaudio_legacy_next7_batch",
+    "script_sha256": "fd7cf15657058e37db011869a3e6cc6d8ca1af74496c4c61be8b6b7764d98d5f",
+    "required_public_admissions_count": 1611,
+    "required_public_admissions_sha256": "7404b4775b429a60679c5dc8a3de2081f181c3ac77d23af50582b490ed49f685",
+    "candidate_code_proof_sha256": "f5785c01b42b6f3dc5059456f66ff2730016aff8a76f70acb40dfca9413441ce",
+    "extra_candidate_roots": 8,
+    "alias_is_not_an_additional_dataset": true
+  },
+  "jobs": [
+    {
+      "role": "download",
+      "confirmed_live": false
+    },
+    {
+      "role": "native_watcher",
+      "confirmed_live": false
+    },
+    {
+      "role": "next7_queue",
+      "confirmed_live": true
+    },
+    {
+      "role": "screen_queue",
+      "confirmed_live": false
+    },
+    {
+      "role": "failed_object_repair1012",
+      "confirmed_live": false
+    },
+    {
+      "role": "failed_object_repair1049",
+      "confirmed_live": false
+    },
+    {
+      "role": "next7_download",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_native_watcher",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_dedup_coordinator",
+      "confirmed_live": true
+    },
+    {
+      "role": "next7_screen_queue",
+      "confirmed_live": true
+    }
+  ],
+  "known_task_jobs_running": 5,
+  "comparison_scope_note": "Queue launch1611registry is supplemented by first8 root including1496 and all completed next7 candidates.1077finalstage proved all1612 priorpublished inference IDs covered. Future releases must use latest1613 registry plus later admissions.",
+  "next_steps": [
+    "Continue remaining6 public originals with live acquisition/native/CURRENT/dedup.",
+    "Run independent duplicate review and final latest-registry/reader/CPU/LFS gates before each admission.",
+    "Continue pending GitHub and primary paper searches; preserve provenance/quality holds."
+  ],
+  "experiment_ready_modified": true,
+  "no_training_or_split_changes": true
+}

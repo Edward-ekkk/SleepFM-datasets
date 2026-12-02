@@ -1,0 +1,120 @@
+[
+  {
+    "dataset_id": "DUALSLEEP",
+    "status": "EXCLUDED_ACCELERATION_TEMPERATURE_STAGE_LABELS",
+    "source_url": "https://dataverse.no/dataset.xhtml?persistentId=doi:10.18710/UGNIFE",
+    "finding": "Official metadata, also retrieved with the system TLS trust store, lists 29 acceleration/temperature CSV recordings and a README. PSG provided stage references; native respiratory PSG channels are not part of the documented release.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0,
+    "local_response_sha256": "b8280e2e924bf69c193f07e2a5c19cb72543c6c47ca148881fdbcf3d3d5750aa"
+  },
+  {
+    "dataset_id": "DC-9129f71dbff4",
+    "status": "EXCLUDED_DOCUMENTED_SLEEP_ECG_ONLY",
+    "source_url": "https://repod.icm.edu.pl/dataset.xhtml?persistentId=doi:10.18150/O7QQNQ",
+    "finding": "Official landing page describes six healthy-volunteer eight-hour single ECG recordings at 256 Hz. Local API fetch encountered a bot-check page; no four-channel waveform or respiratory event validation is claimed.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0,
+    "local_response_sha256": "3852160c839229d7f31916f121653628e45cad60910a843fe59e9cb2af129698"
+  },
+  {
+    "dataset_id": "DC-fb0df40aa766",
+    "status": "NATIVE_CHANNEL_AND_LABEL_METADATA_REVIEW_RUNNING",
+    "source_url": "https://danebadawcze.uw.edu.pl/dataset.xhtml?persistentId=doi:10.58132/DCQYO1",
+    "finding": "Official PSGWatch manifest retrieved using the system TLS trust store. It lists 43 RAW/XML pairs and 37 stage TAG files. Small XML/TAG files are being downloaded with official MD5 verification; raw signals have not been downloaded or admitted.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0,
+    "local_response_sha256": "ee6d709eb7b9d008d785a52f71b452891c617eb6e554e5974d84b0bf9622afd6"
+  },
+  {
+    "dataset_id": "NCHSDB",
+    "status": "HOLD_CREDENTIALED_DUA_TRAINING_REQUIRED",
+    "source_url": "https://physionet.org/content/nch-sleep/3.1.0/",
+    "finding": "Current official access section requires credentialed user status, CITI training and a signed project DUA. No restricted payload was fetched or added to public experiment_ready.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0
+  },
+  {
+    "dataset_id": "BCH_SLEEP",
+    "status": "HOLD_CREDENTIALED_ACCESS",
+    "source_url": "https://bdsp.io/content/l8c86mgywuneuy74ae71/1.0.1/",
+    "finding": "Current official dataset page identifies credentialed access. Published study/session counts are not verified/downloaded records for this goal.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0
+  },
+  {
+    "dataset_id": "DREAMT",
+    "status": "ALIAS_OF_DREAMT_2_2_ACCESS_HOLD",
+    "source_url": "https://physionet.org/content/dreamt/2.2.0/",
+    "finding": "This worklist entry points to the same current release as DREAMT_2_2. Do not count the alias or previous-version code repositories as an independent cohort.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0
+  },
+  {
+    "dataset_id": "SOMNIA1000",
+    "status": "HOLD_DATA_ACCESS_REQUEST_REQUIRED",
+    "source_url": "https://www.kempenhaeghe.nl/begrippenlijst/somnia1000",
+    "finding": "The institution offers PSG/wearable data from 1000 participants by academic research request. Access has not been established; no records downloaded or counted.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0
+  },
+  {
+    "dataset_id": "DRYAD_D45GS",
+    "status": "ALIAS_DERIVED_APNEA_ECG_UCDDB",
+    "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.d45gs",
+    "finding": "Official Usage Notes identify two deposited sets drawn from Apnea-ECG and UCDDB. These are existing source records, not additional canonical acquisition nights.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0
+  },
+  {
+    "dataset_id": "DRYAD_BENCH_NOX1",
+    "status": "PENDING_OFFICIAL_DOWNLOAD_AND_EVENT_REFERENCE",
+    "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.55nc054",
+    "finding": "Official manifest lists one 24 MB archive with native demonstration-night nasal pressure, SpO2, thoracic and abdominal channels plus simulated bench signals. Do not count simulated trials; full original event-reference availability remains unverified.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0
+  },
+  {
+    "dataset_id": "MENDELEY_DMS8VYW4J9",
+    "status": "EXCLUDED_PATIENT_FEATURE_TABLES",
+    "source_url": "https://data.mendeley.com/datasets/dms8vyw4j9/1",
+    "finding": "Official description identifies 10044 rows of 47 engineered patient-level features in CSV. It does not provide original four-channel time series or event start-stop references; patient table rows do not satisfy this goal.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0
+  },
+  {
+    "dataset_id": "GH_NUMEDIART_XAAENET",
+    "status": "HOLD_ORIGINAL_RECORD_EXPORT_NOT_ESTABLISHED",
+    "source_url": "https://github.com/numediart/xAAEnet",
+    "finding": "Official README describes 6992 preprocessed 60-second event trials from 60 patients, with per-channel z-score and clamping. It configures a local Zarr input path rather than establishing a full original-record download. Trials do not meet the 80-second context/original-record contract.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0,
+    "README_blob_sha": "85c0fa01d75ad2fac49558235928c25ef8b43f90"
+  },
+  {
+    "dataset_id": "GH_ERDOS_SLEEP2026",
+    "status": "ALIAS_DREAMT_ANALYSIS_CODE",
+    "source_url": "https://github.com/Erdos-Projects/spring-2026-real-time-sleep-stage-estimation",
+    "finding": "Official README uses DREAMT rather than a new acquisition cohort. Its 5-second feature/label exports and model results are not new records.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0,
+    "README_blob_sha": "6c372ab29bf8dbc1e2237f0bbd67a3be01a41808"
+  },
+  {
+    "dataset_id": "GH_SEBASTS15_AUDIO",
+    "status": "ALIAS_PSG_AUDIO_SEGMENT_EXPORT",
+    "source_url": "https://github.com/SebasTS15/Sleep-Apnea-Detection-Model",
+    "finding": "Official README points to segmented PSG-Audio audio on Kaggle. The related Mendeley deposit wrf77nvb8z describes processed acoustic features, weights and logs. Neither is an independent original four-channel cohort.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0,
+    "README_blob_sha": "a00bc6ba72667d04a2c00f05c0da4c9e995cc6ea"
+  },
+  {
+    "dataset_id": "WEST_ROMANIA_LRIA",
+    "status": "HOLD_RESTRICTED_CLINICAL_ACCESS",
+    "source_url": "https://www.nature.com/articles/s41467-026-76274-0",
+    "finding": "The primary paper states that individual-level West Romanian PSG data are restricted under the consent/ethics agreements and require an academic access request. The other paper cohorts reuse SHHS, MESA, MrOS and MGH. No new public payload admitted.",
+    "review_date": "2026-11-30",
+    "admitted_event_records": 0
+  }
+]

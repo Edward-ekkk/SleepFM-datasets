@@ -1,0 +1,973 @@
+{
+  "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+  "reviewed_repository_entries": 32,
+  "new_admitted_event_records": 0,
+  "method": "Complete recursive repository trees; pinned Git blob verification for text evidence; scope-limitednativefileaudits. Repositories, paperparticipants, table rows and EDFfilecounts are not admission counts.",
+  "primary_paper_checks": [
+    {
+      "url": "https://arxiv.org/html/2407.11936v2",
+      "finding": "10participantstudy/code release; original cohort download not established from checkedpaperandreadmes."
+    },
+    {
+      "url": "https://bmcmedinformdecismak.biomedcentral.com/counter/pdf/10.1186/s12911-023-02292-3",
+      "finding": "Data availability identifiesPhysioNetChallenge2018."
+    },
+    {
+      "url": "https://www.medrxiv.org/content/10.1101/2023.02.15.23285988v2.full",
+      "finding": "DRIVENusesSHHS,MESA,MrOSexistingcohorts."
+    }
+  ],
+  "reviews": [
+    {
+      "repository": "erwindamsma/somnoscreen-dtx",
+      "source_url": "https://github.com/erwindamsma/somnoscreen-dtx",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "1600f76016267441521ec93c1531930411a1faab",
+      "tree_truncated": false,
+      "tree_entries": 41,
+      "blob_entries": 34,
+      "tree_manifest_sha256": "ef95fcabe1204e3958dceab15f797c646213045c80147eca01e3b92d81a5df3f",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "6968676f4348af301cb1b81c231d8ca0d51086aa",
+          "sha256": "ee26da9fde68f45ddb6e024e2cf1872cfce405051873f38902c3c934285c8e26",
+          "verified_bytes": 5315
+        }
+      ],
+      "status": "EXCLUDED_SYNTHETIC_TESTS_NO_REAL_RECORDING",
+      "finding": "Reader supports the requested montage, but README explicitly states no real recording is included; tests synthesize recordings. Complete tree checked.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "sergio-gimenez/apnea-detector",
+      "source_url": "https://github.com/sergio-gimenez/apnea-detector",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "efa0f7eef12d8b9c33abd355137e35d388bf9818",
+      "tree_truncated": false,
+      "tree_entries": 79,
+      "blob_entries": 58,
+      "tree_manifest_sha256": "11a1156b3130055e7b7e1f5c14f7bd3fc017f2851eda4a6ceb9b6eeb43716883",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "5683a07b779ea4100fd25dc0e2133334d14129f9",
+          "sha256": "303258302cbc0ebef10ae0d46e57039c7101d8e1e4ab491dc2f2547e4b9803e5",
+          "verified_bytes": 6639
+        }
+      ],
+      "status": "EXCLUDED_AUDIO_GARMIN_APPLICATION_NO_PUBLIC_QUARTET",
+      "finding": "Complete tree and README describe a phone-audio/Garmin screening application; no released original Flow/SpO2/Thor/Abdo recording paired with manual respiratory truth established.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "wpfleger96/SNORE",
+      "source_url": "https://github.com/wpfleger96/SNORE",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "db1c4d95b0aa6927dd65965d0835511f0bb9b34c",
+      "tree_truncated": false,
+      "tree_entries": 1367,
+      "blob_entries": 1246,
+      "tree_manifest_sha256": "cf2d438cfcc77bdea829e307d4fb7d62f8107bf36929ed5e443d04fdcd6facea",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "d6e5553196432e68262927c2ba82655f7683c489",
+          "sha256": "365a1ec9e65eba20de2e7859bf261f4680a4d5ab1cfe8ff8ce21a1d9fed71e54",
+          "verified_bytes": 12515
+        },
+        {
+          "path": "src/snore/services/demo_service.py",
+          "git_blob_sha1": "c2de5b346f61119dc9be6e69a1888a1a9b720eef",
+          "sha256": "613eec0901c7ed07545be5b6f165cdb1612be02e0e343de0bff253e4a5a31ca2",
+          "verified_bytes": 10046
+        }
+      ],
+      "status": "EXCLUDED_INSPECTED_CPAP_DEMO_MISSING_BELTS",
+      "finding": "Complete tree lists251EDF fixture files.24complete downloaded files pass pinned Git blob hash and declared EDF length; their combined native labels have CPAP Flow,Pressure,SpO2,Pulse and device annotations, withoutThor/Abdo. README describes CPAP/machine-event analysis. Only24files inspected natively, not all251; no manual-event PSG admission or waveform dedup claimed.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "rikuhuttunen/psg-simultscoring-models",
+      "source_url": "https://github.com/rikuhuttunen/psg-simultscoring-models",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "7d1e595ce42d7e030090431fa994c63ea2e2ea02",
+      "tree_truncated": false,
+      "tree_entries": 12,
+      "blob_entries": 9,
+      "tree_manifest_sha256": "770b523718fc7a6a82ea6a8b63c9f1b7fe8a7b9015c427a490bbb8d30e65ef90",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "72416eae821fb1f95508d77be1e8d9f8cd111072",
+          "sha256": "bd79fdca3f43165961c9ff71926a09c8f221ddd73c1f9dd935ea674e1cd93e62",
+          "verified_bytes": 975
+        }
+      ],
+      "status": "HOLD_MODEL_ARCHITECTURE_ONLY_NO_ORIGINAL_EXPORT",
+      "finding": "Complete12-entry tree contains model architecture/package and example notebook. README cites the simultaneous scoring paper and sensitive patient data; no original record download established.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "jhuwit/rester",
+      "source_url": "https://github.com/jhuwit/rester",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "91c940056051814e8183c324dc33a1c8d3991e12",
+      "tree_truncated": false,
+      "tree_entries": 50,
+      "blob_entries": 41,
+      "tree_manifest_sha256": "1952d369c2ade42b8b6ef036d4379207fd81d9933edc096e302cad05d5974f22",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "c3568c4a372aa2476aef50e47d86d3592e6eb92a",
+          "sha256": "06cdff2c49b749f82374b3fc389a760fcfe699979e0553cc1df914124a98f6b2",
+          "verified_bytes": 4387
+        },
+        {
+          "path": "man/ar_example_data.Rd",
+          "git_blob_sha1": "70c80f1d0495816c72cb086837076f15c18f072b",
+          "sha256": "f4582c1adf116c3580f0def393bbd544bc503959d981783e0b8fbc3d7a610133",
+          "verified_bytes": 759
+        }
+      ],
+      "status": "EXCLUDED_DOCUMENTED_ACCELEROMETRY_EXAMPLE",
+      "finding": "Complete tree includes one3,601,010-byte example_data.csv.gz. README and native package documentation describe12hours of30Hz wrist accelerometry with time/X/Y/Z; no respiratory quartet or manual-event reference. Compressed sample not fully decoded in this round.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "JudyTrangNg/Sleep-related-Respiratory-Events-Classification",
+      "source_url": "https://github.com/JudyTrangNg/Sleep-related-Respiratory-Events-Classification",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "ea011250a41982175fb614b3a2b5093cceb7abaa",
+      "tree_truncated": false,
+      "tree_entries": 53,
+      "blob_entries": 47,
+      "tree_manifest_sha256": "fee9b7570fc54f23c4855381ddd1e9ef1df5de78de631bfeae2738e933faad05",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "9e460e7ad88c0a3e7cb02fc95f6d84428e0c23ce",
+          "sha256": "72409d5afdf2aae477fafa980fd5edf3196fd9cddd328766d01cf72726802a2f",
+          "verified_bytes": 2131
+        }
+      ],
+      "status": "HOLD_UMC201_CODE_ONLY_NO_PUBLIC_ORIGINALS",
+      "finding": "README reports201UMCPSGs but inputs areEEG/ECG; complete tree containsMATLABcode and no PSG waveform/paired annotation release.201is a study claim, not acquired records.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "vinibfranc/mysleep_app",
+      "source_url": "https://github.com/vinibfranc/mysleep_app",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "3e71507e58eec090a7d707d3625907372370a3ae",
+      "tree_truncated": false,
+      "tree_entries": 234,
+      "blob_entries": 184,
+      "tree_manifest_sha256": "df17dcf5dfa3355bfcbe62fdc18597dd8172287eebbc5e85224e6660357fefdd",
+      "verified_text_files": [
+        {
+          "path": "app/src/main/java/br/edu/ufcspa/snorlax_angelo/ViewMetricsFragment.java",
+          "git_blob_sha1": "60d2864a272d3b78e27df8ba67f0dae35f9db4fa",
+          "sha256": "3c55a84c9fc6a052fbab9a3fea3742ddc4558885ff71a646bb817e44474846b3",
+          "verified_bytes": 10679
+        },
+        {
+          "path": "app/src/main/java/br/edu/ufcspa/snorlax_angelo/database/DataBase.java",
+          "git_blob_sha1": "abcb3368507525e79a0aeeb2ff6d1352791f9dcf",
+          "sha256": "0e0baa24f20d3ea365ca1bb747da885a515f8200cfee0daccf52938969410543",
+          "verified_bytes": 5473
+        },
+        {
+          "path": "app/src/main/java/br/edu/ufcspa/snorlax_angelo/model/Recording.java",
+          "git_blob_sha1": "8c7001fff8cc25ed6208136f51ca38662282797c",
+          "sha256": "f54f298f8fddd21a54041d9f078f6f8fb734d663073ff8a99651726ec4b5f4a1",
+          "verified_bytes": 1740
+        },
+        {
+          "path": "app/src/main/java/br/edu/ufcspa/snorlax_angelo/model/SendRecording.java",
+          "git_blob_sha1": "096b41e117a3b2593e659ba73ea68e79870354a5",
+          "sha256": "546549f8cea2c5c8c33c0ef2de53b205a1f09f86dd55440dec39e383856bb839",
+          "verified_bytes": 2220
+        },
+        {
+          "path": "app/src/main/res/layout/activity_audio_recorder.xml",
+          "git_blob_sha1": "2763f013f615139f0ad87087d55aaec4bc0db58e",
+          "sha256": "85fbdb988ccc1ae2fef057250721c783e62b0914dbbf03f81daf8c4a9eed0542",
+          "verified_bytes": 1009
+        }
+      ],
+      "status": "HOLD_APP_CODE_NO_PSG_EXPORT_ESTABLISHED",
+      "finding": "Complete tree and static recording/database/metrics code reviewed. Android application assets include a9,216-byteSQLitefile andAPKfiles; no native waveform quartet paired with manual events established. SQLiteasset not decoded, so no claim that every embedded asset was audited.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "wshuv-o/MM-Net",
+      "source_url": "https://github.com/wshuv-o/MM-Net",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "ddf6929ba177a5996d0e1a078ff530a137fcc562",
+      "tree_truncated": false,
+      "tree_entries": 365,
+      "blob_entries": 338,
+      "tree_manifest_sha256": "2973b8ec18fe28f7520c84be3a16cbe62059bc09360c2cf6f973e45c55f9d8af",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "29b87a2ae420cac40fea69e7030cbf64a32321b9",
+          "sha256": "7ebc42cd3a798ece4f84f1c68af2b2e774aa0fc7e46ad0894222d151a807e674",
+          "verified_bytes": 6172
+        }
+      ],
+      "status": "ALIAS_ISLEEPS_MODEL_RESULTS_NOT_NEW_RECORDS",
+      "finding": "README explicitly identifiesiSLEEPS, emptydata/directory and existing duplicate pair. Full repository tree contains code/results; source cohort is already accounted for.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "shrutibharat01/SleepPulse_AI",
+      "source_url": "https://github.com/shrutibharat01/SleepPulse_AI",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "37f11ab35390c5bfe54e0fed33d720772d2afddc",
+      "tree_truncated": false,
+      "tree_entries": 1,
+      "blob_entries": 1,
+      "tree_manifest_sha256": "26cd6d19badc24b580c44d27fe0e270e15ae8e2bdf2938949a463be738ee83cc",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "ab15cfd095f69ccd54b5bc2088afd7ca441b4ae6",
+          "sha256": "7a5b21d738739da3d114337e0fcb3f686d211dbb869146644f6d3fb2de68bfdf",
+          "verified_bytes": 16
+        }
+      ],
+      "status": "EXCLUDED_README_ONLY_EMPTY_PROJECT",
+      "finding": "Complete tree contains only a16-byteREADME title; no signal or annotation files.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "NishantOmhare/Sleep-disordered-breathing-epoch-classification",
+      "source_url": "https://github.com/NishantOmhare/Sleep-disordered-breathing-epoch-classification",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "87f6db36104dd8dbf0cfc8e3671a9395dbde745b",
+      "tree_truncated": false,
+      "tree_entries": 40,
+      "blob_entries": 37,
+      "tree_manifest_sha256": "dc02f44292f6b1d3a938ad206a2caae631bfa7ac465f15f496cb525cdb77b183",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "b124d920b4028057c1debb368b6ed9ce4a28941d",
+          "sha256": "3d9c63061f7e541286a7883c55a48ec94c34b4ec62511cc4fe5d683bc13cd4b1",
+          "verified_bytes": 17566
+        }
+      ],
+      "status": "ALIAS_ISLEEPS_EPOCH_RESULTS_NOT_NEW_RECORDS",
+      "finding": "README explicitly usesiSLEEPS and excludes raw data from the repository. Its30-second any-overlap epoch labels differ fromCURRENTcenter10-second continuous-positive rule;89reported analysis subjects are not new acquisitions.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "NiloofarTa/psg-simultscoring-models",
+      "source_url": "https://github.com/NiloofarTa/psg-simultscoring-models",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "7d1e595ce42d7e030090431fa994c63ea2e2ea02",
+      "tree_truncated": false,
+      "tree_entries": 12,
+      "blob_entries": 9,
+      "tree_manifest_sha256": "a46d7b772e78108d5fd5d424e441a75051dfc7e417f419645d855d05b6e21af0",
+      "verified_text_files": [],
+      "status": "ALIAS_IDENTICAL_PSG_SIMULTSCORING_TREE",
+      "finding": "Full recursive tree has the same returnedSHAand identicalpath/type/blobSHA/size manifest asrikuhuttunen/psg-simultscoring-models; no new dataset.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "cran/rester",
+      "source_url": "https://github.com/cran/rester",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "47b906daafbc2008c3080624a8869ac1d323e773",
+      "tree_truncated": false,
+      "tree_entries": 41,
+      "blob_entries": 33,
+      "tree_manifest_sha256": "fef7681d58bcc4ce8881266307f1566f73f8e39fbd2ceb9f150a557c8e116adb",
+      "verified_text_files": [],
+      "status": "ALIAS_RESTER_IDENTICAL_ACCELEROMETRY_ATTACHMENT",
+      "finding": "Package mirror shares30of31common file blobs, including identical3,601,010-byteexample_data.csv.gz blob22c34937a4893574e59c00696f58de9f43d6c322. DESCRIPTIONdiffers. This proves attachment identity, not clinical waveform screening.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "UCLA-VMG/NonContactApneaDetection",
+      "source_url": "https://github.com/UCLA-VMG/NonContactApneaDetection",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "45420ce0b1c40d32d71c4cb670dbfd3b6b7cbcf2",
+      "tree_truncated": false,
+      "tree_entries": 340,
+      "blob_entries": 264,
+      "tree_manifest_sha256": "968223d560cd21445bff8d1c87c25bde353ffa946b8bfa87ac745a926174dd4f",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "74b5ea205fb96dec6568b3536b6ca89fcda09cf5",
+          "sha256": "937f718ccb74c22d3318d40a93aef489d455536a22f9b4cd80e765aa3fa1dad1",
+          "verified_bytes": 3060
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "74b5ea205fb96dec6568b3536b6ca89fcda09cf5",
+          "sha256": "937f718ccb74c22d3318d40a93aef489d455536a22f9b4cd80e765aa3fa1dad1",
+          "verified_bytes": 3060
+        },
+        {
+          "path": "data_collection/radar_thermal_capture/config/VSCaptureMP-master-copy/VSCaptureMP/VSCaptureMP/bin/Debug/MPDataExport.csv",
+          "git_blob_sha1": "958f010ef1f14feb0801912f28e0187fb0773bc0",
+          "sha256": "3ed9e7d467ef9b579fd95a9c5a34de0735720ac9c04a6faef2fefacbc732dfa5",
+          "verified_bytes": 3036,
+          "csv_schema": {
+            "columns": [
+              "﻿Time",
+              "RelativeTime",
+              "SystemLocalTime",
+              "NOM_ECG_CARD_BEAT_RATE",
+              "NOM_RESP_RATE",
+              "NOM_ECG_AMPL_ST_I",
+              "NOM_ECG_AMPL_ST_II",
+              "NOM_ECG_AMPL_ST_III",
+              "NOM_ECG_AMPL_ST_AVR",
+              "NOM_ECG_AMPL_ST_AVL",
+              "NOM_ECG_AMPL_ST_AVF",
+              "NOM_ECG_AMPL_ST_V",
+              "NOM_ECG_AMPL_ST_MCL",
+              "NOM_PULS_OXIM_SAT_O2",
+              "NOM_PLETH_PULS_RATE",
+              "NOM_PULS_OXIM_PERF_REL",
+              "NOM_PRESS_BLD_NONINV_SYS",
+              "NOM_PRESS_BLD_NONINV_DIA",
+              "NOM_PRESS_BLD_NONINV_MEAN"
+            ],
+            "data_rows": 25,
+            "row_width_counts": {
+              "19": 18,
+              "16": 7
+            }
+          }
+        },
+        {
+          "path": "inference/Apnea_Detection_Code/README.md",
+          "git_blob_sha1": "d7faa9652c6bb3181a9fcd0de0265d5ef03a745e",
+          "sha256": "425876f8cf8aa133b56a29ec4ce0194ece14393bccb8fe290e9c9f1ae629b176",
+          "verified_bytes": 373
+        },
+        {
+          "path": "preprocessing/edf_proc/edf_proc/README.md",
+          "git_blob_sha1": "e4622c88ac6007c90314c3f829498b7f3dc4a14c",
+          "sha256": "63ab747b091f30b34df4464cc7f2727d0e0f99da733c047a23ee97ec5ba323d1",
+          "verified_bytes": 203
+        },
+        {
+          "path": "preprocessing/mmProc/README.md",
+          "git_blob_sha1": "0b3b59fe51678ff9b5ff1efb497f5fa44dc901ae",
+          "sha256": "d76c744eb3c172157e9662456d5b2f0d1d792b304990a01268e0d52da9ff88bb",
+          "verified_bytes": 3781
+        }
+      ],
+      "status": "HOLD_PAPER10_ORIGINAL_DOWNLOAD_NOT_ESTABLISHED",
+      "finding": "AuthorREADME/paper report10sleeping participants; complete340-entry repository tree and all relevant preprocessingREADMEs reviewed. Small embeddedVSCaptureMPexampleCSVcontains monitor variables andECG/PLETH/RESPexports, not a verified10-person quartet/manual-event release. No original cohort download link established from checked material.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "Dreem-Organization/dosed",
+      "source_url": "https://github.com/Dreem-Organization/dosed",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "faa2fc7ef24db62a5518564d6da71792e2c8cbd7",
+      "tree_truncated": false,
+      "tree_entries": 67,
+      "blob_entries": 55,
+      "tree_manifest_sha256": "af860a8cbd3c9131229c79a178a1e7a08a60fdb8aa98db8de7af6487858887cf",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "76fcd2fffcb3e19b736413adadc7ad7015616a97",
+          "sha256": "3d9bebac30effe57909657dcc1c794ad9025c842a228287b3714c24773a6b861",
+          "verified_bytes": 4383
+        },
+        {
+          "path": "minimum_example/download_data.py",
+          "git_blob_sha1": "44a97585f39d2b2b44222f8dc318b7e804fca411",
+          "sha256": "a0937f361b53e4cd2618484387d29d9159d9d5164e7a703d426e9168f00c9ae7",
+          "verified_bytes": 713
+        }
+      ],
+      "status": "EXCLUDED_DOCUMENTED_TWO_EEG_SPINDLE_RELEASE",
+      "finding": "README describes21recordings with two64HzcentralEEGchannels and spindle annotations. Author download script namesdreem-dosed-minimum-exampleS3bucket; ordinary public bucket list returned404. No original EDF downloaded, no respiratory quartet/event admission.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "psharma15/RF-Vital-Sensing",
+      "source_url": "https://github.com/psharma15/RF-Vital-Sensing",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "34a8c804afd2484909fc89b70af4edf0785ce2ca",
+      "tree_truncated": false,
+      "tree_entries": 274,
+      "blob_entries": 236,
+      "tree_manifest_sha256": "97a2064cb3b7bcdb4b16e2af0bd7c594741aed6aec2275cc379e66282d2265ff",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "11bc1836ea88c9e06111fbf5907eb3362804a035",
+          "sha256": "1e53e67f3aebd1d6dd9b8e2ac93ba9af31cf002d7deb873f3441dcce19b0a940",
+          "verified_bytes": 8387
+        },
+        {
+          "path": "MassStudy2019/MassStudyReadme.md",
+          "git_blob_sha1": "bb72dd787873334be7e97ba3f52fe45c829ee278",
+          "sha256": "7da9128d40b92e6b871ac49b2e8edc201846255ebb6f9ba344ecc60c42663ce7",
+          "verified_bytes": 6805
+        },
+        {
+          "path": "EcgNcsCorrelation/Code/ReadME.txt",
+          "git_blob_sha1": "46df87aa839e1153706df1c4373196877c2b1134",
+          "sha256": "c3567bee4bcb3e0653f920245979e95bca8e54740cd66304993ca32282e81049",
+          "verified_bytes": 183
+        }
+      ],
+      "status": "HOLD_RF_CODE_REFERENCE_NOT_PUBLIC_PSG_RELEASE",
+      "finding": "Complete tree and studyREADME describeNCS/BIOPACcode, simulated breathing routines, ECG/chest/abdomen/pneumotach/PPGreferences. PPGis not calibratedSpO2. RepositoryECG.matnot decoded; no application-free original sleeping quartet/manual-event cohort established.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "skjerns/AutoSleepScorer",
+      "source_url": "https://github.com/skjerns/AutoSleepScorer",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "41b022cfb6c02d240461c3899d6aa837b255f09b",
+      "tree_truncated": false,
+      "tree_entries": 16,
+      "blob_entries": 14,
+      "tree_manifest_sha256": "ee2aeb88890ec9e718297cc6091a4f5ca2cde837d0e8ff7a3dbb4ad1ceb199f2",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "78686b46fa95149950cec33437720e33c8901b6e",
+          "sha256": "d7b345471ccef45c1e9dc1b70a70402ed05405ab80511f6c03a0b8df2b17a8e1",
+          "verified_bytes": 9042
+        }
+      ],
+      "status": "CATALOG_AND_SCORER_EXISTING_SOURCE_LINKS",
+      "finding": "Complete16-entry tree,READMEand its direct dataset links reviewed:Sleep-EDF,CCSHS,UCDDB,PhysioNet2018andMendeley3hx58k232n/4all alreadyworklisted. LocalXLSXcatalogue not parsed in this round. Repository is a staging scorer, not a newly acquired cohort.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "fdu-harry/Apnea-Interact-Xplainer",
+      "source_url": "https://github.com/fdu-harry/Apnea-Interact-Xplainer",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "ef1544ffa04c5719fd4803d0591bd988b3b6899f",
+      "tree_truncated": false,
+      "tree_entries": 139,
+      "blob_entries": 136,
+      "tree_manifest_sha256": "56826b7a58090740ca7970a7c1f0818aa22297773cca76a69d2e7342a0486b98",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "6cd6cf59691bfa05af06cca02f30da76b920aa31",
+          "sha256": "a7197b78f00f30e6916b5db00258415a63d97fc8787ec5473722b087b33c8dd4",
+          "verified_bytes": 5606
+        },
+        {
+          "path": "cfs.csv",
+          "git_blob_sha1": "212c45c05940602295c9ec28915a6d622069760f",
+          "sha256": "3b6ee5f4800a668a3a4b586f05cfd6077898c075f05b230001d84caa3aea15d1",
+          "verified_bytes": 81600,
+          "csv_schema": {
+            "columns": [
+              "nsrrid",
+              "rectype",
+              "nsrr_age",
+              "nsrr_age_gt89",
+              "nsrr_sex",
+              "nsrr_race",
+              "nsrr_ethnicity",
+              "nsrr_bmi",
+              "nsrr_bp_systolic",
+              "nsrr_bp_diastolic",
+              "nsrr_current_smoker",
+              "nsrr_ever_smoker",
+              "nsrr_ahi_hp3u",
+              "nsrr_ahi_hp3r_aasm15",
+              "nsrr_ahi_hp4u_aasm15",
+              "nsrr_ahi_hp4r",
+              "nsrr_ttldursp_f1",
+              "nsrr_phrnumar_f1",
+              "nsrr_flag_spsw"
+            ],
+            "data_rows": 576,
+            "row_width_counts": {
+              "19": 576
+            }
+          }
+        },
+        {
+          "path": "pred_results.csv",
+          "git_blob_sha1": "7d2da97cf2a86288abc4a5fad71c33518938713c",
+          "sha256": "2f8bd5f5ae1913711129bc719e559324291bc2ad542bd4dbd15ca5ada4edf0cd",
+          "verified_bytes": 2177,
+          "csv_schema": {
+            "columns": [
+              "true_values",
+              "pred_values",
+              "pred_risk"
+            ],
+            "data_rows": 60,
+            "row_width_counts": {
+              "3": 60
+            }
+          }
+        }
+      ],
+      "status": "ALIAS_NSRR_CODE_AND_SUMMARY_TABLES",
+      "finding": "README points toSHHS/MESA/MrOS/CFS. Complete tree and bothCSVfiles read with pinned blob verification:clinicalCFSsummary and predictionresults, not original waveforms/manual event intervals. Model/appdownload links are not new cohort downloads.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "dlaskalab/bench-xecg",
+      "source_url": "https://github.com/dlaskalab/bench-xecg",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "38cebe17e6b250d3ea8127d2bf57cf61b37c87ec",
+      "tree_truncated": false,
+      "tree_entries": 441,
+      "blob_entries": 400,
+      "tree_manifest_sha256": "51646edd677b96cf462ccc64ffb2ced8a6ef0c3bfb707555b6eed2ba3cd9ba28",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "8253eefa679a1be241c23c9eb98606010a1a7c64",
+          "sha256": "e9d52bc89c2d028358e565d1039d364088c5bfdee877ddd73a09fcdd94d74471",
+          "verified_bytes": 5183
+        },
+        {
+          "path": "docs/sleep_apnea.md",
+          "git_blob_sha1": "b9935b6f08ab10dabb41e76b9bd7076d05b6bcc7",
+          "sha256": "1f4dd67e4b2bd8849404fbedc8803b33c86a570d01d4cc61365214105e271b2d",
+          "verified_bytes": 1175
+        }
+      ],
+      "status": "ALIAS_APNEA_ECG_BENCHMARK",
+      "finding": "Complete tree andsleep_apnea.mdverified. Instructions point to the alreadyreviewedApnea-ECG1.0.0with minute annotations; selectable smaller windows do not create native event truth or new nights.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "omiya2106/DeepSAC",
+      "source_url": "https://github.com/omiya2106/DeepSAC",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "a99000f172c0ace0de5105857badf1550effb2b1",
+      "tree_truncated": false,
+      "tree_entries": 89,
+      "blob_entries": 83,
+      "tree_manifest_sha256": "0d00bd61d7978b1f733072d917bde289054002d4e57e9a05f756ef73d750e74e",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3eda3d35af99ef9fdf1c50f51b501b50210df65d",
+          "sha256": "721aff6b10897a74d11110c53cd0af95f3c8575334663463fc41fa08e32a0dcf",
+          "verified_bytes": 2519
+        }
+      ],
+      "status": "EXCLUDED_FPGA_CODE_NO_ORIGINAL_PSG",
+      "finding": "Complete89-entry tree containsVHDL/hardware build files, paper andREADME; no original PSG quartet/manual-event dataset supplied. No model or hardware code executed.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "hbumjj/SelANet",
+      "source_url": "https://github.com/hbumjj/SelANet",
+      "round": 116,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "5d289681778c75f25d0b28011ebea470cb8f573e",
+      "tree_truncated": false,
+      "tree_entries": 12,
+      "blob_entries": 8,
+      "tree_manifest_sha256": "42150e176756bfbb767aaf14eb7b26e4c4f252c038955f485904ec71947fc223",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "ff95bd1c853ffb61f84067da4c03174b8a15235a",
+          "sha256": "0543d14e5ecb41f13fc83e23ea1d3a89fad362f1400829bc6e53625858966ffc",
+          "verified_bytes": 2595
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "ff95bd1c853ffb61f84067da4c03174b8a15235a",
+          "sha256": "0543d14e5ecb41f13fc83e23ea1d3a89fad362f1400829bc6e53625858966ffc",
+          "verified_bytes": 2595
+        }
+      ],
+      "status": "ALIAS_PHYSIONET2018_MODEL_STUDY",
+      "finding": "Complete12-entry tree contains training/model/evaluation code andpaper. Primary paper data-availability statement points toPhysioNetChallenge2018alreadyfully inventoried;994MGHsubjects are not another cohort.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "bdsp-core/BCH-PSG-dataset",
+      "source_url": "https://github.com/bdsp-core/BCH-PSG-dataset",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "495ea62c6b687a3af76495dbdd61ea1dd919d51e",
+      "tree_truncated": false,
+      "tree_entries": 21,
+      "blob_entries": 21,
+      "tree_manifest_sha256": "a101bb8e4bf533b9257508658b01386f43443e3ba65ec02940bb564091d5ba02",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "4c70f52c9bed8ad5a4ba17afb1c2b6ca6624cd8d",
+          "sha256": "f32828847fe31f9ea90d6f5b0a0c97bba7dad166669c147600eda5bae013e3f5",
+          "verified_bytes": 1026
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "4c70f52c9bed8ad5a4ba17afb1c2b6ca6624cd8d",
+          "sha256": "f32828847fe31f9ea90d6f5b0a0c97bba7dad166669c147600eda5bae013e3f5",
+          "verified_bytes": 1026
+        },
+        {
+          "path": "AHI_metadata.csv",
+          "git_blob_sha1": "cc7b90818570008150b20c00cecbc9eb2a6349d9",
+          "sha256": "a5d48deecfd3ce2bd68df8c88d062786fdeb3279e533624b53dfe23e047fe014",
+          "verified_bytes": 510001,
+          "csv_schema": {
+            "columns": [
+              "ID",
+              "Session",
+              "AHI"
+            ],
+            "data_rows": 15695,
+            "row_width_counts": {
+              "3": 15695
+            }
+          }
+        }
+      ],
+      "status": "ALIAS_BCH_CREDENTIALED_SOURCE_AND_AHI_SUMMARY",
+      "finding": "README links to the existingBCHSleepCorpusBDSPsource requiringcredentialedaccess. Complete tree andAHI_metadata.csvread:ID,Session,AHIcolumns, not time-series or interval truth.15,695claimedPSGs are not acquired records.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "bdsp-core/CAISR-App",
+      "source_url": "https://github.com/bdsp-core/CAISR-App",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "6631e3c7d42be5e5872343b25d2af74c742755fe",
+      "tree_truncated": false,
+      "tree_entries": 161,
+      "blob_entries": 126,
+      "tree_manifest_sha256": "30d2870504b79e0427550c81f4ac6f338b37f7af5e2dfea89d141cddde0260a3",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "638d8e96f8ed5ae8f344ea6111effcb728b9912c",
+          "sha256": "4f14da07c0ead9334760b316943f82002f76e7c8594c07bfeb757e9a6f2c57df",
+          "verified_bytes": 25402
+        }
+      ],
+      "status": "EXCLUDED_MODEL_PACKAGE_EMPTY_RAW_DATA_DIRECTORY",
+      "finding": "Complete161-entry tree andREADME reviewed. data/raw/.emptyis a placeholder;H5files under model folders areweights, not native records. Software expects externalEDF/H5input. No new quartet/eventoriginals established.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "CSchmickl/SNOOzzzE_Endocluster_LPA_Pipeline",
+      "source_url": "https://github.com/CSchmickl/SNOOzzzE_Endocluster_LPA_Pipeline",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "640c7ca79793424610326530b4e82931757706bd",
+      "tree_truncated": false,
+      "tree_entries": 7,
+      "blob_entries": 6,
+      "tree_manifest_sha256": "659cb421468d68079d7a86e788d59f64f1923fd5edc9c5d0aebf60ffe4ed5b20",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "c7883ec2f708b60312c74934b76f7811d202fc2f",
+          "sha256": "976eb13afedae467680585adae02c918036c6b757546ecea797a58ce89cf0879",
+          "verified_bytes": 2011
+        },
+        {
+          "path": "example_data/sample_data.csv",
+          "git_blob_sha1": "bc79b122ed0440f4a142f20eeff39038b7a2c25c",
+          "sha256": "96f8e1c4fb0b1a8737e977ecee0434df883e1dc6b5eb670cb122bb56a70ed292",
+          "verified_bytes": 6071,
+          "csv_schema": {
+            "columns": [
+              "study_id",
+              "vpassivet",
+              "lgn",
+              "artht",
+              "vcomp",
+              "vra"
+            ],
+            "data_rows": 99,
+            "row_width_counts": {
+              "6": 99
+            }
+          }
+        }
+      ],
+      "status": "EXCLUDED_ENDOTYPE_TRAIT_TABLE_NOT_ORIGINAL_SIGNALS",
+      "finding": "Complete7-entry tree andentireexample_data/sample_data.csvread. Columns study_id,vpassivet,lgn,artht,vcomp,vraare per-observation traits forlatent-profileassignment, not original waveforms or manual event intervals.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "bryceag11/OSA",
+      "source_url": "https://github.com/bryceag11/OSA",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "24c126636cdf420f034eeaf901fd30eaf41b0cf2",
+      "tree_truncated": false,
+      "tree_entries": 48,
+      "blob_entries": 40,
+      "tree_manifest_sha256": "d548bded1b203afda34ad5d49fa21a9d77fa17e78be08d004ed506eacb37b838",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "e0cd2aac8082ec602d2e8bfdc91a9e8740836f8e",
+          "sha256": "23c318017b0d020d035af86d3430f092204da036d2ef2c65a64a7ebc8dc29268",
+          "verified_bytes": 3759
+        }
+      ],
+      "status": "ALIAS_MESA_MROS_SHHS_MODEL_PIPELINE",
+      "finding": "README namesSHHS1/2,MrOS,MESAand asks user to place externalrawfiles indata/raw/. Complete48-entry tree does not establish a new publicoriginal release.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "CCS-NIMHANS/CCS_SleepStudio",
+      "source_url": "https://github.com/CCS-NIMHANS/CCS_SleepStudio",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "4893371e8890f363f72c180cafba9253239c426d",
+      "tree_truncated": false,
+      "tree_entries": 1273,
+      "blob_entries": 1031,
+      "tree_manifest_sha256": "6a1f520db8217ae7451275fbae095631eea32814cbc7a572c30fb46e73a20795",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "040b8d5022c11f9333e19cf52fe1213e934540c9",
+          "sha256": "dc06227cfcbec17a6bca055ebf34cad31a3fdb793c00b0cb5a841f56f2cd5ce5",
+          "verified_bytes": 32976
+        },
+        {
+          "path": "SamplePSGData/README.md",
+          "git_blob_sha1": "e7857f0ea894808e32854e68094f3bdaf8abee32",
+          "sha256": "9058cf903ee20bbd49318a131e37f4370e8e5c84d54dd7c21e5c199dfcbd9f4e",
+          "verified_bytes": 2677
+        },
+        {
+          "path": "SamplePSGData/Template_config.json",
+          "git_blob_sha1": "08d624519c0095436fbe9d2cc359fe5dbcfea8ec",
+          "sha256": "00c5ac6621ec5528750b48762b0721931e7ace7c9a51e589aea68b1ce6b64344",
+          "verified_bytes": 10254
+        }
+      ],
+      "status": "EXCLUDED_ALL_FOUR_SAMPLE_HEADERS_NO_RESPIRATORY_QUARTET",
+      "finding": "All4native signalEDFheaders at pinned commit show12neurophysiologicalchannels plusEDFAnnotations; noFlow/SpO2/Thor/Abdo. All4paired scoringEDFs fully downloaded withGitblobSHAand lengthverification; parsed labels are stages/body movement/EEGarousal, no respiratory events. Four nights/twopeople are not admitted; fullsignal waveforms were not downloaded after montage failure.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "wansiriwora/apsense-benchmark",
+      "source_url": "https://github.com/wansiriwora/apsense-benchmark",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "bb12e53f25367d8db802a3406ba489e808ead2c6",
+      "tree_truncated": false,
+      "tree_entries": 54,
+      "blob_entries": 46,
+      "tree_manifest_sha256": "7d913e6a0778a127ec04d2eee3ca1ef6fe81efd1e2fe505b8c47eac56fab8acc",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "69fc2e4bbe189fb3c003849467e8a00abcf5a4d6",
+          "sha256": "b78718cdb52c944f007beb477d2477b9afa862003223bebaf4bd57fa3dda9998",
+          "verified_bytes": 18108
+        }
+      ],
+      "status": "ALIAS_MESA_HEARTBEAT_ACCESS_REQUIRED",
+      "finding": "Full54-entry tree andREADME explicitly require access requests toMESAandHeartBEAT; no separate originalPSGrelease or usable four-channel public sample established.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "LCSB-SCG/DRIVEN",
+      "source_url": "https://github.com/LCSB-SCG/DRIVEN",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "dce8bfadd05d249ca7b55fa5d2d1974b52ba35ec",
+      "tree_truncated": false,
+      "tree_entries": 43,
+      "blob_entries": 32,
+      "tree_manifest_sha256": "39168f598953904df50e90068da3bb69a1e18b4231d3d5c48d1a3143296cd0ed",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3742cd2b5c4f864b9e4ae106fe2630031b505ccc",
+          "sha256": "7e50ed3492399770205ae1b45c0c3240d260f5265b864ff9643a4d38f2698243",
+          "verified_bytes": 7283
+        }
+      ],
+      "status": "ALIAS_EXISTING_NSRR_COHORT_PIPELINE",
+      "finding": "Full43-entry tree andREADME are preprocessing/classificationcode. Primary paper namesSHHSfortraining andMESA/MrOSforexternalvalidation; no new original cohort release established.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "Deng-GuiFeng/LPSGM",
+      "source_url": "https://github.com/Deng-GuiFeng/LPSGM",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "0d620096dc3929833088c7c27c49b2a70d1ef4b2",
+      "tree_truncated": false,
+      "tree_entries": 144,
+      "blob_entries": 126,
+      "tree_manifest_sha256": "ed86160ca738c70f9b841fcd4abe4babdaf46a348a853f523cfda010b44aac0f",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "b739d7e4fc86ff28b39c7c790a1e31ca20a9aecc",
+          "sha256": "4a5d021ff516d312f0756396571047bf92d60a9fa0ce9de7770d7025f6fa3fe1",
+          "verified_bytes": 14319
+        }
+      ],
+      "status": "CATALOG_MODEL_WITH_EXISTING_SOURCES",
+      "finding": "Full144-entry tree andREADMEdata table reviewed. ExistingNSRRcohorts,PhysioNet2018,UCDDB,HMC,CAP,ISRUC,DREEMalreadyworklisted. DownloadableDrivefolder is pretrainedweights;HANG/SYSUremain data-use-agreement sources in primary paper.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "KristofBalint/ppke_sleep_analysis",
+      "source_url": "https://github.com/KristofBalint/ppke_sleep_analysis",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "10e14d5064a532b86595ccee1750ae296090f3f0",
+      "tree_truncated": false,
+      "tree_entries": 34,
+      "blob_entries": 28,
+      "tree_manifest_sha256": "7ae02b8b1d1c0942c29f69d5d3fb6555517b5ea3693f67ec7e4868ab7207ee48",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "f9db267ab5870c5f64c7fc6a85033f02e1312535",
+          "sha256": "bb5989367ff32d70c9f399c4c4fde683fc423ea6ecdac44ad83fb2570a297aec",
+          "verified_bytes": 7857
+        }
+      ],
+      "status": "ALIAS_PHYSIONET2026_ACCESS_REQUIREMENTS",
+      "finding": "README explicitly states rawChallenge2026data are not included and access is subject tochallenge requirements. Complete34-entry tree containscode/checkpoints, not publicoriginal cohort.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "JinZr/PSG_Pipeline",
+      "source_url": "https://github.com/JinZr/PSG_Pipeline",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "316d1504606eb6c159653a585945cb19b835c8c6",
+      "tree_truncated": false,
+      "tree_entries": 90,
+      "blob_entries": 74,
+      "tree_manifest_sha256": "5e61f99e12416f32c86fa88e2705eca619678b5a5e46438306f019a752152d5c",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "132097824d7e64f76d52ee48e5167aa04f690cdf",
+          "sha256": "0a3fef8d8eb3d6c54d8f45fa9d86ed49618a87d94e2da9903ad6dc4abac7227b",
+          "verified_bytes": 7050
+        }
+      ],
+      "status": "EXCLUDED_PIPELINE_EXTERNAL_DATA_ONLY",
+      "finding": "Complete90-entry tree andREADME explicitly saydatasets are local and external toGit. Exampledirectorynames andoutputCSV/H5paths do not establish downloadable originals.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "OpenNeuroDatasets/ds004733",
+      "source_url": "https://github.com/OpenNeuroDatasets/ds004733",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "badd0108199e5b9f85451d317e472e5ee6105464",
+      "tree_truncated": false,
+      "tree_entries": 10662,
+      "blob_entries": 9918,
+      "tree_manifest_sha256": "60d89ffa184c5f2e79555dd79c4aae30d6f04aac434e52d64d81673418216cbe",
+      "verified_text_files": [
+        {
+          "path": "README",
+          "git_blob_sha1": "743259a6824d758c3f778c5aa773db3ab41459cb",
+          "sha256": "dbbdf67a698e1915029638a45d55ea80a338366e8fadee6cd2375ee7b577e3f7",
+          "verified_bytes": 4954
+        }
+      ],
+      "status": "EXCLUDED_PET_MRI_RELEASE_NO_PSG_WAVEFORMS_ESTABLISHED",
+      "finding": "Complete10,662-entry recursive tree andREADME reviewed. Study mentionssimultaneousPSGbut publishedcontentsdescribePET/MRI/blood/derivatives. NoEDF/REC/BDF/EEGraw respiratory release established; no imaging payloads downloaded.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    },
+    {
+      "repository": "SalmanResearchAI/Phyisiological-Wellness-Dataset",
+      "source_url": "https://github.com/SalmanResearchAI/Phyisiological-Wellness-Dataset",
+      "round": 117,
+      "checked_UTC": "2026-11-30T18:43:00.745209+00:00",
+      "returned_tree_reference_sha": "3a48c194664029ba657214691961811ac55b2210",
+      "tree_truncated": false,
+      "tree_entries": 3,
+      "blob_entries": 3,
+      "tree_manifest_sha256": "f2d352589f6e29e4773e05b2ae6052478641802c6592a9ba5decd45c65e7eba7",
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "e5ab6303d5053ac490aa9ce5a13f494563c3ae86",
+          "sha256": "7c1af28703df339b4d3ae618ee309e376ee836718b2d4aa86ebd64a76850fefc",
+          "verified_bytes": 2859
+        }
+      ],
+      "status": "EXCLUDED_DOCUMENTED_MINUTE_WEARABLE_TABLE",
+      "finding": "Complete3-entry tree andREADME describe28adults with901,440minute rows/24variables fromEmpaticaEmbracePlus. Longitudinal wrist features are not original four-channelPSG/manualrespiratoryintervals. RARnot decoded; rowcount remainsauthorclaim.",
+      "admitted_event_records": 0,
+      "native_quality_timeline_CURRENT_and_baseline_waveform_dedup_pass": false
+    }
+  ]
+}

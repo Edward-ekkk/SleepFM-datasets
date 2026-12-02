@@ -1,0 +1,74 @@
+{
+  "files": 78,
+  "bytes": 598168989,
+  "exact_duplicate_file_groups": 0,
+  "deidentified_derived_files": 28,
+  "datasets": {
+    "github_wearable_ppg_sleep_2p": {
+      "dataset_id": "github_wearable_ppg_sleep_2p",
+      "files_downloaded": 32,
+      "downloaded_bytes": 399774060,
+      "overnight_psg_recordings": 2,
+      "distinct_subject_identifiers": 2,
+      "physiological_tests": 2,
+      "physiological_test_person_overlap_unknown": true,
+      "primary_psg_waveform_files": 16,
+      "derived_trend_edf_files": 2,
+      "psg_complete_30s_epochs": 1882,
+      "all_registered_files_parsed": true,
+      "all_sizes_and_git_blobs_verified": true,
+      "raw_direct_identifiers_detected": true,
+      "raw_publish_allowed": false,
+      "deidentified_derivatives_created": true,
+      "training_ready": false,
+      "restrictions": [
+        "Data-specific rights/consent scope not confirmed despite repository MIT",
+        "PPG/PSG hardware synchronization not verified",
+        "CSV labels checked against explicit RML rather than assumed",
+        "No apnea/hypopnea labels present"
+      ],
+      "scientific_note": "2 PSG records are a single candidate cohort, not 16 independent datasets or 16 nights.",
+      "deidentified_files": 28,
+      "deidentified_all_files_decoded": true,
+      "deidentified_edf_files_strict_reader_passed": 18,
+      "csv_four_class_mapping_verified_against_rml": true
+    },
+    "github_megawiz_hst_15": {
+      "dataset_id": "github_megawiz_hst_15",
+      "files_downloaded": 46,
+      "downloaded_bytes": 198394929,
+      "recordings": 15,
+      "subject_folder_ids": 15,
+      "person_uniqueness_verified": false,
+      "all_registered_files_parsed": true,
+      "all_sizes_and_git_blobs_verified": true,
+      "edf_total_duration_hours": 117.63888888888889,
+      "all_mmrx_crc_passed": true,
+      "mmrx_signal_exact_duplicates_of_external_edf": 8,
+      "event_intervals_invalid_or_outside_recording": 0,
+      "raw_publish_allowed": false,
+      "training_ready": false,
+      "license": "absent/unconfirmed",
+      "restrictions": [
+        "Permission unresolved",
+        "MMRX includes patient/serial metadata; raw files remain local",
+        "Scorer qualification and human confirmation not established",
+        "No TST: recording-hour event rates must not be called AHI"
+      ],
+      "all_embedded_mmrx_edf_files_fully_decoded": true,
+      "embedded_edf_files": 50,
+      "containers_all_physical_channels_match_external_at_header_offsets": 8,
+      "container_vs_external_unresolved_records": [
+        "patient_005",
+        "patient_007",
+        "patient_008",
+        "patient_011",
+        "patient_013",
+        "patient_014",
+        "patient_015"
+      ]
+    }
+  },
+  "notebooks_executed": false,
+  "original_files_published": false
+}

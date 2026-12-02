@@ -1,0 +1,182 @@
+{
+  "created_utc": "2026-11-29T14:26:25.394310+00:00",
+  "scope": "Independent per-record original source / thermal four-input / native event and stage clock admission. Source-ready still requires strict80s window availability and final cross-source duplicate manifest. Not frozen model-campaign admission or measured model performance.",
+  "counts": {
+    "UCDDB": {
+      "source_records": 25,
+      "event_training_source_ready": 25,
+      "manual_tst_clock_ready": 0,
+      "ahi_native_reference_ready": 0,
+      "hold_records": []
+    },
+    "isleeps_combined": {
+      "source_records": 100,
+      "event_training_source_ready": 90,
+      "manual_tst_clock_ready": 100,
+      "ahi_native_reference_ready": 90,
+      "hold_records": [
+        {
+          "record_id": "SN1",
+          "issues": [
+            "entire_required_channel_constant:Flow",
+            "entire_required_channel_constant:SpO2",
+            "entire_required_channel_constant:Thor",
+            "entire_required_channel_constant:Abdo",
+            "SpO2_unit_not_percentage"
+          ]
+        },
+        {
+          "record_id": "SN2",
+          "issues": [
+            "SpO2_unit_not_percentage"
+          ]
+        },
+        {
+          "record_id": "SN11",
+          "issues": [
+            "missing_or_ambiguous_channel:Abdo"
+          ]
+        },
+        {
+          "record_id": "SN14",
+          "issues": [
+            "missing_or_ambiguous_channel:Abdo"
+          ]
+        },
+        {
+          "record_id": "SN18",
+          "issues": [
+            "missing_or_ambiguous_channel:Abdo"
+          ]
+        },
+        {
+          "record_id": "SN19",
+          "issues": [
+            "missing_or_ambiguous_channel:Abdo"
+          ]
+        },
+        {
+          "record_id": "SN20",
+          "issues": [
+            "missing_or_ambiguous_channel:Abdo"
+          ]
+        },
+        {
+          "record_id": "SN27",
+          "issues": [
+            "missing_or_ambiguous_channel:Abdo"
+          ]
+        },
+        {
+          "record_id": "SN28",
+          "issues": [
+            "duplicate_alias_of_SN15"
+          ]
+        },
+        {
+          "record_id": "SN89",
+          "issues": [
+            "missing_or_ambiguous_channel:Abdo"
+          ]
+        }
+      ]
+    }
+  },
+  "all_125_original_signal_files_sha256_recomputed_and_matched_previous_full_QC": true,
+  "all_selected_native_channel_payloads_read": true,
+  "all100_EDFplus_TAL_timekeepers_checked": true,
+  "all_original_annotation_rows_reread": true,
+  "existing_event_interval_clock_corrections_required": 0,
+  "event_positive_mapping_corrections": 10,
+  "corrected_event_records": {
+    "SN72": 6,
+    "SN75": 1,
+    "SN83": 3
+  },
+  "source_sleep_start_not_directly_established_UCD_records": 25,
+  "event_training_independent_of_manual_TST_admission": true,
+  "native_event_definitions_not_asserted_AHI3A": true,
+  "source_event_fields": [
+    "onset_seconds",
+    "end_seconds",
+    "duration_seconds",
+    "event_name",
+    "apnea_hypopnea_positive",
+    "source_label_sha256",
+    "source_raw_row_sha256"
+  ],
+  "unknown_policy": "UCD POSSIBLE/PB and undefined sleep codes remain unknown. iSLEEPS Body event and source A/Artefact/Movement, absent stage coverage and invalid signal remain unknown; existing conservative sleep-only event known mask retained. No unknown/awake to negative filling.",
+  "manual_TST_policy": "Never use model-estimated sleep. iSLEEPS explicit source stage timestamps admitted, clipped to actual EDF and matched analysis masks; UCD stage origin lacks direct source declaration and remains hold even though event clock is admitted. Trust is only within known valid intervals, not a complete whole-night denominator. TST_if_fully_known returns None if any evaluated sleep sample is unknown.",
+  "person_group_policy": "UCD released subject IDs; iSLEEPS release SN IDs except SN28 alias SN15. Reset anonymous EDF labels do not merge distinct recordings; independent real-person IDs not proved. Clinical-table rows not guessed.",
+  "primary_sources": [
+    {
+      "url": "https://physionet.org/content/ucddb/1.0.0/",
+      "accessed_utc_date": "2026-11-29",
+      "finding": "Official page confirms respiratory event time-of-day and R&K codes; no direct row0 clock convention for scalar stage files."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004959/",
+      "accessed_utc_date": "2026-11-29",
+      "finding": "Author paper describes30s staging,AASM2017 and Flow Events hypopnea/apnea subtypes; not a claim that every event satisfies the current AHI3A filter."
+    }
+  ],
+  "inputs_sha256": {
+    "catalog/records_UCDDB.jsonl": "1549b93807a2a74d297b4e06635e38d0ece5854ad0c6cf3e0fc2662b83af9009",
+    "catalog/events_UCDDB.jsonl": "0a847a4f72de18a34188513c2ba148cd160fbb4287a21727e4799d986eda510b",
+    "catalog/records_isleeps_combined.jsonl": "010d4569014ccb4b321a66c525dc2736e29d96b0a20dad29eb7c4ea86b252639",
+    "catalog/events_isleeps_combined.jsonl": "65d81183cd53899bade6d0bfc90ce4dee8342a1021b6c83de9e06e06e54d8ebe"
+  },
+  "outputs": {
+    "registry": {
+      "path": "experiment_ready/evidence/source_records.jsonl",
+      "sha256": "c63e5648f9442b3abae0dba1a0abf527c87e91130cfcaafc24492c9d437b9f9e",
+      "rows": 125
+    },
+    "events": {
+      "path": "experiment_ready/evidence/source_events.jsonl",
+      "sha256": "0309c9ac7d4bb3324e7b045d81215bcc71569fef76fe6638871f9be442212dcc",
+      "rows": 18880
+    },
+    "stages": {
+      "path": "experiment_ready/evidence/source_stages.jsonl",
+      "sha256": "b84dfb617a192be7cfa1ec9584d294d9d286fc42c5e6faee35712cb8fb6f9732",
+      "rows": 116294
+    }
+  },
+  "frozen_files_modified": false,
+  "models_or_training_run": false,
+  "timestamp_precision": {
+    "rule": "Exact Decimal XML serial arithmetic; snap only within2us of nearest1/32s grid, then ceil(t*32) for half-open sample-time intervals. No2ms integer-second snap; no physiological clock shift.",
+    "nearest_grid_tolerance_seconds": 2e-06,
+    "source_stage_timestamp_resolution_evidence": "Every source Sleep profile row is explicitly30s; Decimal values across100files differ from integral seconds by at most the recorded residual.2us is a fixed numerical encoding tolerance, not fitted to a model or event waveform.",
+    "all100_source_stage_max_integer_residual_seconds": 1.0752e-06,
+    "counts": {
+      "all100_source_records": {
+        "event_rows": 15452,
+        "endpoints": 30904,
+        "grid_snapped_endpoints": 230,
+        "endpoints_with32Hz_integer_bound_changed": 128,
+        "records_with32Hz_bound_changed": 40,
+        "legacy_integer_snap_larger_than5us_restored_endpoints": 18,
+        "corrected_positive_event_rows": 10
+      },
+      "ready90_source_records": {
+        "event_rows": 14830,
+        "endpoints": 29660,
+        "grid_snapped_endpoints": 220,
+        "endpoints_with32Hz_integer_bound_changed": 124,
+        "records_with32Hz_bound_changed": 37,
+        "legacy_integer_snap_larger_than5us_restored_endpoints": 17,
+        "corrected_positive_event_rows": 10
+      }
+    },
+    "timestamp_corrections_path": "experiment_ready/evidence/source_timestamp_corrections.jsonl",
+    "timestamp_corrections_sha256": "a9bded32805791740af36f0b7a3dffb1461444d9958d793cbf9d3a454dcc2a19",
+    "model_reader_requirement": "Read explicit start_sample32/end_sample32; do not repeat float ceil or old2ms snapping. Sources retain original relative Decimal values and row hashes."
+  },
+  "all_new_text_outputs_LF_only": true,
+  "source_file_sha_and_official_UCD_annotation_sha_validated": true,
+  "publication_evidence_relative_time_only": true,
+  "inputs_sha256_scope": "Local acquisition metadata originals, before publication sanitization. The reader separately pins published catalogs.",
+  "publication_source_audit_sha256": "d9c7541c5692ae9a5ec1232ad9d8069e56c052e5b0892db1d8eb389c39c99e92"
+}

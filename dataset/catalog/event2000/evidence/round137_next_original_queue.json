@@ -1,0 +1,104 @@
+{
+  "checked_UTC": "2026-12-01T02:58:43.258122+00:00",
+  "pending_candidate_original_records": 18,
+  "source": "PSG-Audio official V1/V2 byte-identical aliases",
+  "event_admissions": 0,
+  "record_ids": [
+    "00000993-100507",
+    "00001002-100507",
+    "00001004-100507",
+    "00001012-100507",
+    "00001030-100507",
+    "00001032-100507",
+    "00001049-100507",
+    "00001051-100507",
+    "00001053-100507",
+    "00001055-100507",
+    "00001075-100507",
+    "00001077-100507",
+    "00001079-100507",
+    "00001141-100507",
+    "00001165-100507",
+    "00001167-100507",
+    "00001184-100507",
+    "00001496-100507"
+  ],
+  "original_manual_references_fully_downloaded_and_MD5_verified": 18,
+  "original_manual_references_pending": [],
+  "annotation_metadata_pass": [
+    "00000993-100507",
+    "00001002-100507",
+    "00001004-100507",
+    "00001012-100507",
+    "00001049-100507",
+    "00001053-100507",
+    "00001055-100507",
+    "00001077-100507",
+    "00001079-100507",
+    "00001141-100507",
+    "00001165-100507",
+    "00001167-100507",
+    "00001184-100507",
+    "00001496-100507"
+  ],
+  "annotation_metadata_hold": [
+    {
+      "record_id": "00001030-100507",
+      "failure_reasons": [
+        "CHANNEL_FAILURE_METADATA_GATE_FAILED"
+      ]
+    },
+    {
+      "record_id": "00001032-100507",
+      "failure_reasons": [
+        "NO_ORIGINAL_USER_STAGE_CHANGES",
+        "ORIGINAL_USER_STAGING_MISSING_OR_AMBIGUOUS"
+      ]
+    },
+    {
+      "record_id": "00001051-100507",
+      "failure_reasons": [
+        "NO_ORIGINAL_USER_STAGE_CHANGES",
+        "ORIGINAL_USER_STAGING_MISSING_OR_AMBIGUOUS"
+      ]
+    },
+    {
+      "record_id": "00001075-100507",
+      "failure_reasons": [
+        "UNSUPPORTED_ORIGINAL_USER_STAGE_TYPE"
+      ]
+    }
+  ],
+  "native_download_selected": [
+    "00001079-100507",
+    "00001141-100507",
+    "00001004-100507",
+    "00001053-100507",
+    "00001184-100507",
+    "00001012-100507",
+    "00001049-100507",
+    "00001496-100507"
+  ],
+  "native_download_planned_objects": 48,
+  "native_download_planned_bytes": 24869666909,
+  "next_native_manifest_candidates": [
+    "00000993-100507",
+    "00001002-100507",
+    "00001055-100507",
+    "00001077-100507",
+    "00001165-100507",
+    "00001167-100507"
+  ],
+  "native_header_verified_record": "00001079-100507",
+  "native_header_verified_chunks": 1,
+  "full_native_records_verified": 0,
+  "known_acquisition_jobs_running": 2,
+  "known_validation_jobs_running": 1,
+  "next_actions": [
+    "Follow the existing8-record download and legacy CURRENT watcher; do not start duplicate writers.",
+    "Finish recovery of1079chunk002 through an official equal-MD5 V2 alias;1167original RML has now been recovered and preflighted. No version increment.",
+    "Download the6additional metadata-pass nights in a separate immutable queue, respecting existing worker tasks and byte verification.",
+    "After complete native/CURRENT candidates exist, compare every candidate against all5542registered MESA/MrOS waveform baselines, SHHS source hashes, all1605previous public admissions and within-new originals, then run final reader/rebuild gates before admission."
+  ],
+  "limitations": "14annotation metadata passes do not imply13ready records.00001184has zero manual-positive intervals in its original reference; negative supervision eligibility still requires all native/clock/coverage gates.4annotation holds are unchanged; unsupported NotScored vocabulary needs explicit adapter review, not guessed labels."
+}

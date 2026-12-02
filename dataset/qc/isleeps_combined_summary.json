@@ -1,0 +1,61 @@
+{
+  "dataset_id": "isleeps_combined",
+  "expected_record_count": 100,
+  "processed_records": 100,
+  "full_signal_decoded_records": 100,
+  "native_label_experiment_ready_records": 90,
+  "four_channel_npz_records": 90,
+  "unique_full_signal_fingerprints": 99,
+  "canonical_ready_supervised_windows": 201031,
+  "missing_or_pending_records": [],
+  "issues": {
+    "entire_required_channel_constant:Flow,SpO2,Thor,Abdo": 1,
+    "SpO2_physical_unit_not_percentage_requires_calibration_review": 2,
+    "missing_required_channels:Abdo": 7,
+    "excluded_duplicate_of:SN15": 1
+  },
+  "mutually_exclusive_primary_status_counts": {
+    "hold_entire_required_signal_constant": 1,
+    "hold_SpO2_calibration": 1,
+    "ready_native_label_joint": 90,
+    "hold_missing_required_channel": 7,
+    "excluded_duplicate_alias": 1
+  },
+  "task_evidence_counts_not_additive": {
+    "staging_signal_and_labels_available": 100,
+    "apnea_hypopnea_labels_available": 100,
+    "four_channel_native_label_experiment_ready": 90
+  },
+  "duplicate_signal_groups": [
+    [
+      "SN15",
+      "SN28"
+    ]
+  ],
+  "anonymous_header_code_filename_mismatch": [
+    "SN11",
+    "SN12",
+    "SN13",
+    "SN14",
+    "SN15",
+    "SN16",
+    "SN17",
+    "SN18",
+    "SN19",
+    "SN20"
+  ],
+  "total_signal_hours": 795.9547222222222,
+  "apnea_hypopnea_events": 15199,
+  "canonical_apnea_hypopnea_events_excluding_duplicate_aliases": 15173,
+  "canonical_signal_hours_excluding_duplicate_aliases": 788.62,
+  "derived_bytes": 495585824,
+  "source_records": "Figshare97EDF + Zenodo3 missing EDF; 100 matched SN workbooks; same cohort, not140people",
+  "dataset_subject_independence_not_verified": true,
+  "ahi3a_definition_confirmed": false,
+  "frozen_existing_campaign_modified": false,
+  "publisher_checksums_verified_files": 201,
+  "all_source_publisher_md5_match": true,
+  "record_pairs_bound_to_publisher_verified_source_sha256": 100,
+  "admission_scope": "new native-label experiment, explicit source clocks and masks; may need protocol changes before combining cohorts",
+  "no_source_identity_values_exported": true
+}

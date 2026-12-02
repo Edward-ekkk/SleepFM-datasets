@@ -1,0 +1,39 @@
+{
+  "notebook_path": "raw/OSASUD/preprocess_dataset.ipynb",
+  "execution": false,
+  "source_row_duration_s": 1,
+  "source_event_rate_issue": "The author notebook labels event-run count/recording hours asAHI. No sleep-stage/TST field is listed; output names thisevent rateperrecordinghour and does not claimclinicalAHI.",
+  "schema_from_static_tail": [
+    "patient",
+    "timestamp_datetime",
+    "HR(bpm)",
+    "SpO2(%)",
+    "PI(%)",
+    "RR(rpm)",
+    "PVCs(/min)",
+    "event",
+    "anomaly",
+    "signal_pleth",
+    "signal_ecg_i",
+    "signal_ecg_ii",
+    "signal_ecg_iii",
+    "PSG_Abdomen",
+    "PSG_Flow",
+    "PSG_Position",
+    "PSG_Snore",
+    "PSG_Thorax"
+  ],
+  "notes": "Original notebook read only. Complete numeric decode confirmed 961357 one-second rows across30patients; all per-patient timestamps advance exactly1second and each native waveform column has a fixed row length. No source code or notebook execution.",
+  "decoded_native_rates_hz": {
+    "signal_pleth": 80,
+    "signal_ecg_i": 80,
+    "signal_ecg_ii": 80,
+    "signal_ecg_iii": 80,
+    "PSG_Flow": 20,
+    "PSG_Abdomen": 10,
+    "PSG_Thorax": 10,
+    "PSG_Position": 10,
+    "PSG_Snore": 10,
+    "SpO2(%)": 1
+  }
+}

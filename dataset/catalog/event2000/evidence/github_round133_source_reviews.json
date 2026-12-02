@@ -1,0 +1,823 @@
+{
+  "checked_UTC": "2026-11-30T21:03:43.972826+00:00",
+  "discovery_query": "\"polysomnography\" \"dataset\" \"airflow\" \"SpO2\" in:readme -topic:awesome-list",
+  "search_results": 49,
+  "previously_worklisted": 13,
+  "new_source_reviews": 36,
+  "full_text_files_hash_verified": 43,
+  "new_event_admissions": 0,
+  "reviews": [
+    {
+      "repository": "Visper22/Sleep-Disorders-Datasets",
+      "source_url": "https://github.com/Visper22/Sleep-Disorders-Datasets",
+      "returned_tree_reference_sha": "ee79d9c3e7fcdfe3ffa6add785d99a7ddd552587",
+      "tree_entries": 7,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Visper22/Sleep-Disorders-Datasets",
+          "path": "README.md",
+          "bytes": 44877,
+          "git_blob_sha1": "6b84c2fadc2c561b37f15103be3a3ea2197c2a08",
+          "sha256": "0d9d074a6f45b2204bf62304b46b6db04d9057423d9415899b04e34e47a30733",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_NINE_PREVIOUSLY_REVIEWED_DATASET_REFERENCES",
+      "finding": "Complete 7-entry tree and full README are a nine-source catalog plus illustrations. Sources are Apnea-ECG, CAP, UCDDB, MIT-BIH PSG, Sleep-EDF, ISRUC, SHHS, NCHSDB and the already reviewed Sleep Disorder Research Centre. Catalog counts/channel claims do not override the existing native-source checks; no new recordings are bundled.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "youssef-Araby/ahi-spo2-clinical-ner",
+      "source_url": "https://github.com/youssef-Araby/ahi-spo2-clinical-ner",
+      "returned_tree_reference_sha": "d2ec55a754d035d1c0ee005171572b0538c8cb1b",
+      "tree_entries": 12,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "youssef-Araby/ahi-spo2-clinical-ner",
+          "path": "README.md",
+          "bytes": 8058,
+          "git_blob_sha1": "bc1ea5e9cce553b6d42e7342a5b91a6c9941ac01",
+          "sha256": "8f7576903aeb60e5804cce88b899ae70749494613ef7b0825a1b2522a9e3db26",
+          "verified": true
+        },
+        {
+          "repo": "youssef-Araby/ahi-spo2-clinical-ner",
+          "path": "report/methodology_dataset.md",
+          "bytes": 6190,
+          "git_blob_sha1": "885220b63b841f1de184a5eb174b3745fb3a7d94",
+          "sha256": "71ee345b097b4d96490a83840c8f8831c0a27cea338702ddc2e11cdcf1fcda62",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_SYNTHETIC_CLINICAL_TEXT_AND_TABULAR_NER_LABELS",
+      "finding": "Full README and methodology verified. Builds synthetic clinical notes and named-entity labels around a Kaggle table. No native waveform or manual respiratory interval payload is present. The author assertion that underlying values are measured was not independently validated and is not an admission basis.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Avgohil/sleep-breathing-analysis",
+      "source_url": "https://github.com/Avgohil/sleep-breathing-analysis",
+      "returned_tree_reference_sha": "660652013bd179829a9ad94d686ae2c195c75b02",
+      "tree_entries": 6,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Avgohil/sleep-breathing-analysis",
+          "path": "README.md",
+          "bytes": 2976,
+          "git_blob_sha1": "22fbcf782b51530b78578f14ec17f04204015b73",
+          "sha256": "42cf9ffe3c923ce00c6a4c423613f25e71a3a4e4c0b50d53f50193a230dd49e2",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_CODE_ONLY_THREE_SIGNAL_PIPELINE",
+      "finding": "Complete tree contains code/docs only. README expects user-supplied airflow, thoracic movement and SpO2 files plus event files; no independent abdominal channel or original payload is released.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "MR-ROGUE01/sleep-disordered-breathing-detection",
+      "source_url": "https://github.com/MR-ROGUE01/sleep-disordered-breathing-detection",
+      "returned_tree_reference_sha": "bcd1587d143ba0fa2792bc2727399a203c5c064f",
+      "tree_entries": 8,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "MR-ROGUE01/sleep-disordered-breathing-detection",
+          "path": "README.md",
+          "bytes": 4507,
+          "git_blob_sha1": "209295324adf7184104818351703a18f05fc5133",
+          "sha256": "c9259281cd119d47552f4a52d8961d67735f0f64cbd7c07b101a16c5b76d8dc5",
+          "verified": true
+        },
+        {
+          "repo": "MR-ROGUE01/sleep-disordered-breathing-detection",
+          "path": "sleep_breathing_dataset.csv",
+          "bytes": 582200,
+          "git_blob_sha1": "dae7cfc426a06f9695b2586ece3ff6fb4d3d91c0",
+          "sha256": "bdbf12702317a058ebf8fff8bfe252b801201a9bad298709c5f5ce054850c2f7",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_6000_FEATURE_ROWS_AND_DUPLICATE_CSV",
+      "finding": "All 6000 rows and 18 columns parsed from the complete hash-verified CSV. Values are demographics and summarized physiological features, not continuous native channels. The cleaned and input CSV names have the same Git blob hash and size. Window/participant identifiers alone do not establish original PSG acquisition/event clocks.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "MeAbhishek09/Breathing-Irregularity-Detection",
+      "source_url": "https://github.com/MeAbhishek09/Breathing-Irregularity-Detection",
+      "returned_tree_reference_sha": "da9346aa2f469ab23648061197a1caeefc804607",
+      "tree_entries": 59,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "MeAbhishek09/Breathing-Irregularity-Detection",
+          "path": "README.md",
+          "bytes": 5616,
+          "git_blob_sha1": "68184ca3a52e73df010f3b52d65bbc4f9c5fac20",
+          "sha256": "42bf789c6e877c39e7f71968257412a655f1b3df04e588c5150121756216e3a1",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_ALL25_COURSE_FILE_BLOBS_EXACT_MATCH",
+      "finding": "All 25 signal/event/stage text blobs have exactly the same Git blob hash and byte size as the previously reviewed five-record teaching source, despite some filename changes. This is source-content identity, not new waveform QC. The existing source lacks independent abdominal effort; copies of its originals are not additional records.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Quantamaster/Health-Sensing",
+      "source_url": "https://github.com/Quantamaster/Health-Sensing",
+      "returned_tree_reference_sha": "463e72e174c76ef212b07b0543d0cb0b0f0650e7",
+      "tree_entries": 11,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Quantamaster/Health-Sensing",
+          "path": "Readme.md",
+          "bytes": 9785,
+          "git_blob_sha1": "87ffac53a8bd3a53db0606d67cf12316fc4ca66f",
+          "sha256": "2e56d01a200108e14981739f93d4112339886886430c9d7a1c07add844eade6c",
+          "verified": true
+        },
+        {
+          "repo": "Quantamaster/Health-Sensing",
+          "path": "create dataset-.py",
+          "bytes": 14685,
+          "git_blob_sha1": "9caa5c04fa27700f5520488ae7eeb467915c0e7f",
+          "sha256": "d2185fb3793d838ae48d175c97d6171dd1c5be5c841e4028b966976b3fe42630",
+          "verified": true
+        }
+      ],
+      "status": "HOLD_PUBLIC_DRIVE_LINK_404_AND_THREE_SIGNAL_CODE",
+      "finding": "Complete README and dataset-construction code verified. Expected inputs are airflow, thoracic movement and SpO2 only. No native payload is bundled. The exact linked Drive folder returned connector 404 and ordinary public GET 404; no manifest or originals were obtained. No access request, authentication change or bypass was attempted.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "kusal630/srip-health-2026",
+      "source_url": "https://github.com/kusal630/srip-health-2026",
+      "returned_tree_reference_sha": "72071b9729b03b906575525cfa7f0af1540d7ab9",
+      "tree_entries": 47,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "kusal630/srip-health-2026",
+          "path": "README.md",
+          "bytes": 4312,
+          "git_blob_sha1": "8d67ff72272acde066fa38d9324d69deaa341ee7",
+          "sha256": "85a5b2ef2ffe39be2259a3eb9a228a617aa1a99da537b3ec69a0bf2ce7b2c0b8",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_ALL25_COURSE_FILE_BLOBS_EXACT_MATCH",
+      "finding": "All 25 signal/event/stage text blobs have exactly the same Git blob hash and byte size as the previously reviewed five-record teaching source, despite some filename changes. This is source-content identity, not new waveform QC. The existing source lacks independent abdominal effort; copies of its originals are not additional records.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "akshh229/SRIP-2026-AI-FOR-HEALTH",
+      "source_url": "https://github.com/akshh229/SRIP-2026-AI-FOR-HEALTH",
+      "returned_tree_reference_sha": "821169ecdac92b96d390deb189249dd8f59e4b8f",
+      "tree_entries": 10,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "akshh229/SRIP-2026-AI-FOR-HEALTH",
+          "path": "README.md",
+          "bytes": 3507,
+          "git_blob_sha1": "9be10065f1933eb447f2c2f5f1b2049ac2bbbcd2",
+          "sha256": "d864db5ba555ccceb12bd41244de1aa2518f495d8a6340f4bd38b689b571034a",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_USER_SUPPLIED_DATA_CODE_ONLY",
+      "finding": "Full tree and README verified. README explicitly omits data for privacy and instructs the user to supply their own PSG. Code and figures are not a new original acquisition release.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Adithya-Sirigiri/Agentic_AI_Healthcare",
+      "source_url": "https://github.com/Adithya-Sirigiri/Agentic_AI_Healthcare",
+      "returned_tree_reference_sha": "3ff7cc67390fac90344b3a25f10113337e6946d2",
+      "tree_entries": 17,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Adithya-Sirigiri/Agentic_AI_Healthcare",
+          "path": "Readme.md",
+          "bytes": 17010,
+          "git_blob_sha1": "1a420bf596cea3f622769f58fd35b0d549c27745",
+          "sha256": "1d6f2ccfadbcbdaca3dc9a0b94ebaa18f3c9bbcf66d9a478adcf468a52a01c6b",
+          "verified": true
+        },
+        {
+          "repo": "Adithya-Sirigiri/Agentic_AI_Healthcare",
+          "path": "data/sleep_apnea_dataset.csv",
+          "bytes": 5057,
+          "git_blob_sha1": "701c63a67cfcb3b4aa4f2b46196cf83e48b60276",
+          "sha256": "36a8145b9545ea340d1402d10e619fbc8a9cf5815d33a213d81b2bc4e9f203fd",
+          "verified": true
+        },
+        {
+          "repo": "Adithya-Sirigiri/Agentic_AI_Healthcare",
+          "path": "src/dataset.py",
+          "bytes": 2602,
+          "git_blob_sha1": "24a28df5955735193c9bd3a579f4b9b327161605",
+          "sha256": "79ba0649db6b5370ce023bf3636119e89bc38513f8250a9da29e861734d5b1bd",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_100_SYNTHETIC_PATIENT_SUMMARY_ROWS",
+      "finding": "Complete 100-row, 10-column CSV and generator verified. Static source confirms random seed 42 and random demographic/physiological values. These are synthetic patient summaries, not recorded time series or manual event labels. Generator was not executed.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Akshay-Honnavalli/Analysis-of-sensor-data-using-Physiological-data-monitoring",
+      "source_url": "https://github.com/Akshay-Honnavalli/Analysis-of-sensor-data-using-Physiological-data-monitoring",
+      "returned_tree_reference_sha": "1c538ab3892c561bdc99e675d855f12028685766",
+      "tree_entries": 6,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Akshay-Honnavalli/Analysis-of-sensor-data-using-Physiological-data-monitoring",
+          "path": "README.md",
+          "bytes": 5334,
+          "git_blob_sha1": "ae2ebb8b312412215dd018b92b2f24a550e1fc89",
+          "sha256": "d3754a7cb98af841b59427a481024512919832012f5ccc86f53d8ef1cc2870e8",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CONTROLLED_NCH_CODE_NO_DATA",
+      "finding": "Full README explicitly identifies NCH Sleep DataBank and its required data-use agreement, and states originals are not bundled. Complete tree contains scripts, docs and requirements.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "yazanus94-dot/SleepPSG-CI",
+      "source_url": "https://github.com/yazanus94-dot/SleepPSG-CI",
+      "returned_tree_reference_sha": "935051f8be3e5377def1a472de0a0d2908902129",
+      "tree_entries": 84,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "yazanus94-dot/SleepPSG-CI",
+          "path": "README.md",
+          "bytes": 19630,
+          "git_blob_sha1": "e0f7fd46e4ac910bf573dba7e3a46a9f7f71cfb7",
+          "sha256": "c59a01224ab53d279628f5dd3f0780d4289ce35fc60afc096e39b39c4e43521e",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_SYNTHETIC_FIXTURES_AND_NO_REAL_DATA_DOWNLOAD",
+      "finding": "Complete tree and README identify a PhysioNet 2026 inspired pipeline. README expressly says no labeled CSV or EDF was downloaded and tests use synthetic fixtures. No real public original data release is established; fixture generation was not run.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Rakibrahman016/printocent",
+      "source_url": "https://github.com/Rakibrahman016/printocent",
+      "returned_tree_reference_sha": "9d1fbcf21bd3387e4dba931b2b134f9ff71e10bf",
+      "tree_entries": 4,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Rakibrahman016/printocent",
+          "path": "README.md",
+          "bytes": 14121,
+          "git_blob_sha1": "7cd1596a1e6557a3a9e114c492dee5793abfe803",
+          "sha256": "0262eac2a1f1c43cb2a213928e238a15d48a7a080ac3a8ff1e34f1db9aae12fe",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_HARDWARE_DESIGN_AND_EXISTING_DATASET_REFERENCES",
+      "finding": "Complete four-entry tree and full README are a device-design/validation proposal. References point to existing MESA, SHHS and Apnea-ECG sources; no synchronized device-versus-PSG original acquisition is bundled. Claims about reference datasets were not substituted for their native-source audits.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "upendra-dasari/Biodesign_project",
+      "source_url": "https://github.com/upendra-dasari/Biodesign_project",
+      "returned_tree_reference_sha": "2f9183b078855d6479045fd8f89b79d84a0fc175",
+      "tree_entries": 2,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "upendra-dasari/Biodesign_project",
+          "path": "README.md",
+          "bytes": 9883,
+          "git_blob_sha1": "2bf0a144421875a75ac2486f8a6cdd0ba5898f51",
+          "sha256": "a386c5ee81598adeb34550d5161213397419c507e4dcbb7ed956b73be3257d3f",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_AUDIO_VIDEO_APPLICATION_NO_ORIGINAL_RECORDINGS",
+      "finding": "Complete two-entry tree is README plus notebook. It consumes user-uploaded audio/video and AudioSet-derived sound models; no original PSG quartet or event supervision release is included. Notebook was not executed.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "PranavShukla2/sleep-signal-visualizer",
+      "source_url": "https://github.com/PranavShukla2/sleep-signal-visualizer",
+      "returned_tree_reference_sha": "becefe88751b87a0d210751266b57c1b0068c37b",
+      "tree_entries": 21,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "PranavShukla2/sleep-signal-visualizer",
+          "path": "README.md",
+          "bytes": 7898,
+          "git_blob_sha1": "658244825e55ae2bec5b78ce2d32c1e93a598e1f",
+          "sha256": "b1b63eb99cc53ddd1ce26d11dae3e8d229e96e1c2af57a8d63ff10c03860bb90",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_RAW_RECORDINGS_EXPLICITLY_OMITTED",
+      "finding": "Complete tree and full README verified. Raw recordings are explicitly omitted for privacy/size; processed data is also ignored. A visualization/windowing implementation does not constitute public original data.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "chronopsychiatry/Ambient-BD-WP1-DMP",
+      "source_url": "https://github.com/chronopsychiatry/Ambient-BD-WP1-DMP",
+      "returned_tree_reference_sha": "03e2a3b3cc9cf20096b9f18881a7265682da510b",
+      "tree_entries": 33,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "chronopsychiatry/Ambient-BD-WP1-DMP",
+          "path": "README.md",
+          "bytes": 11491,
+          "git_blob_sha1": "c76c6d99710613b66c5693f6b05db32d45ce2a43",
+          "sha256": "e04c7246c00a178e2600a7514e15e288b5ce8daca3d80b2445f9ec854531ff3c",
+          "verified": true
+        }
+      ],
+      "status": "HOLD_DATA_MANAGEMENT_PLAN_NO_PUBLIC_ORIGINAL_RELEASE",
+      "finding": "Complete 33-entry tree and README provide a study data-management plan, questionnaires, dictionaries and acquisition-device documentation. Described radar/actigraphy/PSG originals are stored on institutional servers, not bundled here. No public native quartet/manual-event manifest is established.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Mateo-Martin11/sleep-apnea-detection",
+      "source_url": "https://github.com/Mateo-Martin11/sleep-apnea-detection",
+      "returned_tree_reference_sha": "e5163cd6f0fdae7b2227e9d8a226fbfe9a84a22d",
+      "tree_entries": 42,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Mateo-Martin11/sleep-apnea-detection",
+          "path": "README.md",
+          "bytes": 5996,
+          "git_blob_sha1": "368f7cdf78f91a26503aceb859c1ac574a044b0c",
+          "sha256": "2bb9860445b833ec4bb1c1c8ee3ed5dc851c8839e3aee04c94da26860c6c34ce",
+          "verified": true
+        },
+        {
+          "repo": "Mateo-Martin11/sleep-apnea-detection",
+          "path": "data/X_train_h7ipJUo.csv",
+          "bytes": 49704,
+          "git_blob_sha1": "81989cced733fc3e00bebbbe41fb273a55971f9e",
+          "sha256": "6b22f2b57d5d8dbcc5af1e91112ead692213233e2a62fc1243517d473dfd2c43",
+          "verified": true
+        },
+        {
+          "repo": "Mateo-Martin11/sleep-apnea-detection",
+          "path": "data/X_test_PN3J7aD.csv",
+          "bytes": 52814,
+          "git_blob_sha1": "875e92ea7f41f0dc2ad2c61fd7154b77134087b1",
+          "sha256": "03da56913a98f510dcf9ad01683a47204e3c1f0944e9526b4a084661bcf726fa",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_DREEM_CHALLENGE_WINDOWS_WITHOUT_ORIGINAL_OFFSETS",
+      "finding": "README identifies ENS Challenge 45, already reviewed as sampled 90-second DREEM windows. Both complete 4400-row metadata CSVs were parsed: columns are ID and Subject_ID only, without original acquisition offsets. H5 signal files are not bundled. Label/prediction CSVs cannot establish original chronology; windows do not count as new nights.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "sujal-ece28/AI-for-Health-SRIP-IITGN",
+      "source_url": "https://github.com/sujal-ece28/AI-for-Health-SRIP-IITGN",
+      "returned_tree_reference_sha": "c9e16538ae34aa2269a58c407f2ce173ceb06c2f",
+      "tree_entries": 51,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "sujal-ece28/AI-for-Health-SRIP-IITGN",
+          "path": "README.md",
+          "bytes": 7380,
+          "git_blob_sha1": "2c2c2b9eb23dd7f370065ec2a15140bd73f0c323",
+          "sha256": "671349c7d6ec483b411e4fd542bca8eda2d737eacbe7ee3e7f22260e84820d73",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_ALL25_COURSE_FILE_BLOBS_EXACT_MATCH",
+      "finding": "All 25 signal/event/stage text blobs have exactly the same Git blob hash and byte size as the previously reviewed five-record teaching source, despite some filename changes. This is source-content identity, not new waveform QC. The existing source lacks independent abdominal effort; copies of its originals are not additional records.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "ItzKadr/sleepfm-biosignal-classifier",
+      "source_url": "https://github.com/ItzKadr/sleepfm-biosignal-classifier",
+      "returned_tree_reference_sha": "ba825f895e7e122e4319a26c06ef3aecb3b5b57c",
+      "tree_entries": 36,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "ItzKadr/sleepfm-biosignal-classifier",
+          "path": "README.md",
+          "bytes": 16467,
+          "git_blob_sha1": "fb31e8c687f6a4bcc1d4e8fba9a6901fdf48e9a3",
+          "sha256": "01504e80dba65a421be1af5d5ba08ccfd92e8d498f9cdaf80cb69de5f9e08889",
+          "verified": true
+        }
+      ],
+      "status": "EXCLUDED_RUNTIME_SYNTHETIC_BIOSIGNAL_COHORT",
+      "finding": "Complete 36-entry tree and full README verified. Author explicitly states all signals/data are generated synthetically at runtime. Software resemblance to SleepFM is not a real original cohort. No generator or training code was run.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "UtsavBhalani-101/Sleep-apnea-detection",
+      "source_url": "https://github.com/UtsavBhalani-101/Sleep-apnea-detection",
+      "returned_tree_reference_sha": "2a9dd319a8ccfd202f40069019b5823ad28281c3",
+      "tree_entries": 28,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "UtsavBhalani-101/Sleep-apnea-detection",
+          "path": "README.md",
+          "bytes": 10562,
+          "git_blob_sha1": "a1325e31f16dc0b7a19dc0660740017f48394e7c",
+          "sha256": "7395a2305d2e1e6313e7c08a0045c7eb791d85047d947747a3ae2a2491acae48",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_ALREADY_ADMITTED_UCDDB_PIPELINE",
+      "finding": "Complete tree and README identify UCDDB as the source, with raw data excluded from the repository. UCDDB originals are already reconciled and admitted; a new model/window pipeline creates no additional acquisition count.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "PiranitaGomez/LRIA",
+      "source_url": "https://github.com/PiranitaGomez/LRIA",
+      "returned_tree_reference_sha": "d9e4a3f68c521f64755bc2ef44527506dd3faf02",
+      "tree_entries": 17,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "PiranitaGomez/LRIA",
+          "path": "README.md",
+          "bytes": 6312,
+          "git_blob_sha1": "e4b9f868f385767cd59b66a699e45c0317cbfc3b",
+          "sha256": "a1d7c72b34acf4a77c7dc6d9491ca617c0fa6effb4fe179fce880fb70217fb51",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_EXISTING_BASELINES_AND_REQUEST_ONLY_WEST_ROMANIA",
+      "finding": "Complete tree and full README verified. External sample link is described as a SHHS subset, and full sources are SHHS/MESA/MrOS plus a West Romania cohort available upon request. No independent application-free original release is established; baseline mirrors are not downloaded or counted as new.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Sanjana-Nambiar/Bioengineering-Case-Study",
+      "source_url": "https://github.com/Sanjana-Nambiar/Bioengineering-Case-Study",
+      "returned_tree_reference_sha": "824066e9e7677e7981c088ee3ff93fb8a1c52cb7",
+      "tree_entries": 2,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Sanjana-Nambiar/Bioengineering-Case-Study",
+          "path": "README.md",
+          "bytes": 5189,
+          "git_blob_sha1": "b8d4db52e9dddabd8020cc2114a3497080219bcf",
+          "sha256": "7e44c232f3cddb957d6319dc54b30709dbb2f0d557c508121bad30c369b47ff2",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_APNEA_ECG_CASE_STUDY",
+      "finding": "Complete two-entry tree and full README identify a case study using PhysioNet Apnea-ECG. It does not release a new native quartet/manual-event original.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "vanshpandey804/Sleep-apnea",
+      "source_url": "https://github.com/vanshpandey804/Sleep-apnea",
+      "returned_tree_reference_sha": "c52effb3370ba1eab2c096685977ce34aa6ab498",
+      "tree_entries": 270,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "vanshpandey804/Sleep-apnea",
+          "path": "README.md",
+          "bytes": 18125,
+          "git_blob_sha1": "7ac07227b7ef5e00893ee921ca9376d2e3095258",
+          "sha256": "e316a2ccbd46fffab0740ad580db735f4986b9564732c92eb8501698e0a56c48",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_APNEA_ECG_DERIVED_RESPIRATION_AND_RESULTS",
+      "finding": "Complete 270-entry tree and full README identify the known Apnea-ECG source. Bundled peak arrays, ECG-derived respiration, feature tables and evaluation results are derivatives, not new original quartet acquisitions; minute labels were not promoted to new native intervals.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "gutendzx/DRIVEN",
+      "source_url": "https://github.com/gutendzx/DRIVEN",
+      "returned_tree_reference_sha": "87245992dad804f05a9827317d9e75b43f681d95",
+      "tree_entries": 42,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "gutendzx/DRIVEN",
+          "path": "README.md",
+          "bytes": 7283,
+          "git_blob_sha1": "3742cd2b5c4f864b9e4ae106fe2630031b505ccc",
+          "sha256": "7e50ed3492399770205ae1b45c0c3240d260f5265b864ff9643a4d38f2698243",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_DRIVEN_EXISTING_NSrr_COHORT_CODE",
+      "finding": "Complete tree and full README compared with LCSB-SCG/DRIVEN. This is the already reviewed SHHS/MESA/MrOS processing/model pipeline. Blob-match counts and any differing paths are recorded separately. No native raw signal payload is present.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "dayday-ya/DRIVEN",
+      "source_url": "https://github.com/dayday-ya/DRIVEN",
+      "returned_tree_reference_sha": "dce8bfadd05d249ca7b55fa5d2d1974b52ba35ec",
+      "tree_entries": 43,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "dayday-ya/DRIVEN",
+          "path": "README.md",
+          "bytes": 7283,
+          "git_blob_sha1": "3742cd2b5c4f864b9e4ae106fe2630031b505ccc",
+          "sha256": "7e50ed3492399770205ae1b45c0c3240d260f5265b864ff9643a4d38f2698243",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_DRIVEN_EXISTING_NSrr_COHORT_CODE",
+      "finding": "Complete tree and full README compared with LCSB-SCG/DRIVEN. This is the already reviewed SHHS/MESA/MrOS processing/model pipeline. Blob-match counts and any differing paths are recorded separately. No native raw signal payload is present.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Rochesterzcc/DRIVEN",
+      "source_url": "https://github.com/Rochesterzcc/DRIVEN",
+      "returned_tree_reference_sha": "dce8bfadd05d249ca7b55fa5d2d1974b52ba35ec",
+      "tree_entries": 43,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Rochesterzcc/DRIVEN",
+          "path": "README.md",
+          "bytes": 7283,
+          "git_blob_sha1": "3742cd2b5c4f864b9e4ae106fe2630031b505ccc",
+          "sha256": "7e50ed3492399770205ae1b45c0c3240d260f5265b864ff9643a4d38f2698243",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_DRIVEN_EXISTING_NSrr_COHORT_CODE",
+      "finding": "Complete tree and full README compared with LCSB-SCG/DRIVEN. This is the already reviewed SHHS/MESA/MrOS processing/model pipeline. Blob-match counts and any differing paths are recorded separately. No native raw signal payload is present.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "RishiKarumanchi/PLM-Detection",
+      "source_url": "https://github.com/RishiKarumanchi/PLM-Detection",
+      "returned_tree_reference_sha": "884f9ba16740d0dabb2e6615db25a8195a0070f6",
+      "tree_entries": 157,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "RishiKarumanchi/PLM-Detection",
+          "path": "README.md",
+          "bytes": 11273,
+          "git_blob_sha1": "e6975c75c944bf496fe61c06afd7902b4d4ce0a1",
+          "sha256": "fda10da9895674eb838bb857181ad4fd856b41bd58c6cee21a499d26c17b2226",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CAISR_SEVEN_MODEL_WEIGHTS_AND_EMPTY_RAW_FOLDER",
+      "finding": "Complete tree and full README checked. All seven H5 model-weight blob hashes/sizes and data/raw/.empty match bdsp-core/CAISR-App. Raw data directory is empty; the app expects external recordings. Model weights are not physiological recordings and were not deserialized.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "mayorhao/CAISR-App",
+      "source_url": "https://github.com/mayorhao/CAISR-App",
+      "returned_tree_reference_sha": "884f9ba16740d0dabb2e6615db25a8195a0070f6",
+      "tree_entries": 157,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "mayorhao/CAISR-App",
+          "path": "README.md",
+          "bytes": 11273,
+          "git_blob_sha1": "e6975c75c944bf496fe61c06afd7902b4d4ce0a1",
+          "sha256": "fda10da9895674eb838bb857181ad4fd856b41bd58c6cee21a499d26c17b2226",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CAISR_SEVEN_MODEL_WEIGHTS_AND_EMPTY_RAW_FOLDER",
+      "finding": "Complete tree and full README checked. All seven H5 model-weight blob hashes/sizes and data/raw/.empty match bdsp-core/CAISR-App. Raw data directory is empty; the app expects external recordings. Model weights are not physiological recordings and were not deserialized.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "hengley/CAISR-App",
+      "source_url": "https://github.com/hengley/CAISR-App",
+      "returned_tree_reference_sha": "3977c90b514b93bbb20abdc6746a7453afcb1fbc",
+      "tree_entries": 157,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "hengley/CAISR-App",
+          "path": "README.md",
+          "bytes": 11613,
+          "git_blob_sha1": "71ed0788cc6db9752b442d443bdccd74b276b0f9",
+          "sha256": "8b11ed0d15de0d2117e778ef40375bf16a2e2f916ccda0a4fd432b20d1097077",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CAISR_SEVEN_MODEL_WEIGHTS_AND_EMPTY_RAW_FOLDER",
+      "finding": "Complete tree and full README checked. All seven H5 model-weight blob hashes/sizes and data/raw/.empty match bdsp-core/CAISR-App. Raw data directory is empty; the app expects external recordings. Model weights are not physiological recordings and were not deserialized.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "redareda9/CAISR-App",
+      "source_url": "https://github.com/redareda9/CAISR-App",
+      "returned_tree_reference_sha": "45ef4def814ab24d0e922c6a6df2ddc262cc1d8f",
+      "tree_entries": 157,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "redareda9/CAISR-App",
+          "path": "README.md",
+          "bytes": 14965,
+          "git_blob_sha1": "d02bcf2df71e676242c8f05a49042172147b0520",
+          "sha256": "37b46bb1c9928e0297a70f8e80260725559efa4d0c7973e7da45b5d6a7948938",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CAISR_SEVEN_MODEL_WEIGHTS_AND_EMPTY_RAW_FOLDER",
+      "finding": "Complete tree and full README checked. All seven H5 model-weight blob hashes/sizes and data/raw/.empty match bdsp-core/CAISR-App. Raw data directory is empty; the app expects external recordings. Model weights are not physiological recordings and were not deserialized.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "kaustubhgole06/Somno-Scan",
+      "source_url": "https://github.com/kaustubhgole06/Somno-Scan",
+      "returned_tree_reference_sha": "56f8182eac70cde2404050d328ba6c2c15a97024",
+      "tree_entries": 50,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "kaustubhgole06/Somno-Scan",
+          "path": "README.md",
+          "bytes": 18357,
+          "git_blob_sha1": "6cf0d422f12369e759ed837aed86a9a8242de836",
+          "sha256": "6e796a3ff637a96d10e0e17bd58c7ff58c3d653188731ae108d88dcec90d7d46",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_APNEA_ECG_FEATURE_TABLES_AND_MODEL_REPORTS",
+      "finding": "Complete 50-entry tree and full README verified. Native Apnea-ECG data is explicitly excluded; committed CSVs are processed features, patient summaries and model reports. Neither row counts nor model outputs add original records.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "RyanWen229/CAISR-App",
+      "source_url": "https://github.com/RyanWen229/CAISR-App",
+      "returned_tree_reference_sha": "2d858be6e9f29c1b28f1096a1bca21d562659e34",
+      "tree_entries": 160,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "RyanWen229/CAISR-App",
+          "path": "README.md",
+          "bytes": 18586,
+          "git_blob_sha1": "6ae28b7c7f623a7dad347f8e17889048231823b0",
+          "sha256": "aa713c76ae7c8cfa6d80cd56f593349f810ece057c2ec0ce34024e7d92fe194a",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CAISR_SEVEN_MODEL_WEIGHTS_AND_EMPTY_RAW_FOLDER",
+      "finding": "Complete tree and full README checked. All seven H5 model-weight blob hashes/sizes and data/raw/.empty match bdsp-core/CAISR-App. Raw data directory is empty; the app expects external recordings. Model weights are not physiological recordings and were not deserialized.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "yisenz/CAISR-App",
+      "source_url": "https://github.com/yisenz/CAISR-App",
+      "returned_tree_reference_sha": "09f61aebe6ac291d65ca14a7d0fdba365fd92f78",
+      "tree_entries": 160,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "yisenz/CAISR-App",
+          "path": "README.md",
+          "bytes": 24393,
+          "git_blob_sha1": "78cc2b947e528b949e1ab34120dd99dce3a2fa82",
+          "sha256": "a4333622dea66a21ead38c595285310e50839451a8df39c523e366e6d7557ba5",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CAISR_SEVEN_MODEL_WEIGHTS_AND_EMPTY_RAW_FOLDER",
+      "finding": "Complete tree and full README checked. All seven H5 model-weight blob hashes/sizes and data/raw/.empty match bdsp-core/CAISR-App. Raw data directory is empty; the app expects external recordings. Model weights are not physiological recordings and were not deserialized.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "gutendzx/CAISR-App",
+      "source_url": "https://github.com/gutendzx/CAISR-App",
+      "returned_tree_reference_sha": "09f61aebe6ac291d65ca14a7d0fdba365fd92f78",
+      "tree_entries": 160,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "gutendzx/CAISR-App",
+          "path": "README.md",
+          "bytes": 24393,
+          "git_blob_sha1": "78cc2b947e528b949e1ab34120dd99dce3a2fa82",
+          "sha256": "a4333622dea66a21ead38c595285310e50839451a8df39c523e366e6d7557ba5",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CAISR_SEVEN_MODEL_WEIGHTS_AND_EMPTY_RAW_FOLDER",
+      "finding": "Complete tree and full README checked. All seven H5 model-weight blob hashes/sizes and data/raw/.empty match bdsp-core/CAISR-App. Raw data directory is empty; the app expects external recordings. Model weights are not physiological recordings and were not deserialized.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "Pengqiaoni/CAISR-App",
+      "source_url": "https://github.com/Pengqiaoni/CAISR-App",
+      "returned_tree_reference_sha": "09f61aebe6ac291d65ca14a7d0fdba365fd92f78",
+      "tree_entries": 160,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "Pengqiaoni/CAISR-App",
+          "path": "README.md",
+          "bytes": 24393,
+          "git_blob_sha1": "78cc2b947e528b949e1ab34120dd99dce3a2fa82",
+          "sha256": "a4333622dea66a21ead38c595285310e50839451a8df39c523e366e6d7557ba5",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_CAISR_SEVEN_MODEL_WEIGHTS_AND_EMPTY_RAW_FOLDER",
+      "finding": "Complete tree and full README checked. All seven H5 model-weight blob hashes/sizes and data/raw/.empty match bdsp-core/CAISR-App. Raw data directory is empty; the app expects external recordings. Model weights are not physiological recordings and were not deserialized.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "mvaliadis/psg-age-estimation",
+      "source_url": "https://github.com/mvaliadis/psg-age-estimation",
+      "returned_tree_reference_sha": "62bec4a285b9fb37b5411cb3d4bf2c26b334a3fc",
+      "tree_entries": 151,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "mvaliadis/psg-age-estimation",
+          "path": "readme.md",
+          "bytes": 19477,
+          "git_blob_sha1": "3d8563200390ccb5ba77a84425e444bc52a6e392",
+          "sha256": "3659700547b41b9f6d800bcb96c3447f20e297ac689ae133580d8034ec87712f",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_AGE_MODEL_WEIGHTS_NO_ORIGINAL_RECORDINGS",
+      "finding": "Complete 151-entry tree and README describe age-estimation code and model checkpoints. The two discovered repositories have identical path/type/Git-hash/size manifests. Included TAR files are model checkpoints and small MAT files are index utilities; no original PSG quartet/manual-event payload is bundled. Checkpoints were not loaded.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    },
+    {
+      "repository": "somnyfit-website/psg-age-estimation",
+      "source_url": "https://github.com/somnyfit-website/psg-age-estimation",
+      "returned_tree_reference_sha": "62bec4a285b9fb37b5411cb3d4bf2c26b334a3fc",
+      "tree_entries": 151,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repo": "somnyfit-website/psg-age-estimation",
+          "path": "readme.md",
+          "bytes": 19477,
+          "git_blob_sha1": "3d8563200390ccb5ba77a84425e444bc52a6e392",
+          "sha256": "3659700547b41b9f6d800bcb96c3447f20e297ac689ae133580d8034ec87712f",
+          "verified": true
+        }
+      ],
+      "status": "ALIAS_AGE_MODEL_WEIGHTS_NO_ORIGINAL_RECORDINGS",
+      "finding": "Complete 151-entry tree and README describe age-estimation code and model checkpoints. The two discovered repositories have identical path/type/Git-hash/size manifests. Included TAR files are model checkpoints and small MAT files are index utilities; no original PSG quartet/manual-event payload is bundled. Checkpoints were not loaded.",
+      "event_admissions": 0,
+      "native_waveform_qc_performed_this_round": false
+    }
+  ]
+}

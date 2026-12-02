@@ -1,0 +1,754 @@
+{
+  "audit_time_utc": "2026-11-29T12:43:00.455342+00:00",
+  "scope": "Read-only CPU forward and existing loss functions on new public datasets only",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.1.2",
+  "h5py": "3.14.0",
+  "gpu_used": false,
+  "training_performed": false,
+  "optimizer_created": false,
+  "checkpoint_loaded": false,
+  "sealed_cohort_signal_or_label_files_opened": false,
+  "models": {
+    "CURRENT_window_classifier": {
+      "parameters": 84082,
+      "output": "main_logits [B,2]"
+    },
+    "context_dense_multitask": {
+      "variant": "multitask",
+      "architecture_revision": "context_connected_dense_v1",
+      "total": 85626,
+      "trainable": 85626,
+      "event_encoder": 1968,
+      "event_context_mlp": 81984,
+      "original_anchor_output_only": 130,
+      "dense_event_head": 386,
+      "dense_sleep_head": 386,
+      "sleep_encoder": 0,
+      "independent_sleep_context_mlp": 0,
+      "boundary_heads": 772,
+      "event_prediction_path_parameters": 84338,
+      "sleep_prediction_path_parameters": 84338,
+      "ahi_prediction_path_unique_parameters": 84724,
+      "path_parameter_counts_overlap_for_shared_encoder": true,
+      "parameter_budget_matched": false,
+      "inactive_trainable_parameters": 0
+    },
+    "context_dense_independent_pair": {
+      "variant": "single_task_pair",
+      "architecture_revision": "context_connected_dense_v1",
+      "total": 168806,
+      "trainable": 168806,
+      "event_encoder": 1968,
+      "event_context_mlp": 81984,
+      "original_anchor_output_only": 130,
+      "dense_event_head": 386,
+      "dense_sleep_head": 386,
+      "sleep_encoder": 1968,
+      "independent_sleep_context_mlp": 81984,
+      "boundary_heads": 0,
+      "event_prediction_path_parameters": 84338,
+      "sleep_prediction_path_parameters": 84338,
+      "ahi_prediction_path_unique_parameters": 168676,
+      "path_parameter_counts_overlap_for_shared_encoder": false,
+      "parameter_budget_matched": false,
+      "inactive_trainable_parameters": 0
+    }
+  },
+  "fresh_initialization_warning": "Finite forward/loss establishes software transport only, not diagnostic accuracy, domain equivalence, trained-checkpoint validity or AHI validation.",
+  "per_dataset": [
+    {
+      "dataset": "UCDDB",
+      "record": "ucddb002",
+      "payload": "derived/UCDDB_32Hz/ucddb002.npz",
+      "payload_sha256": "a70f288c1811a0fde007340e3849f0a3e48a23d5015d702b955181571f3f6342",
+      "tested_windows": 3,
+      "native_loader_keys": [
+        "anchor",
+        "available_windows",
+        "event",
+        "mode",
+        "offset",
+        "onset",
+        "person_id",
+        "protocol",
+        "record_id",
+        "sleep",
+        "window_start_seconds",
+        "x"
+      ],
+      "native_signal_dtype": "float32",
+      "native_feature_forward_without_dtype_conversion": {
+        "accepted": true
+      },
+      "current_predict_dataset_accepts_unmodified_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "dense_existing_loss_accepts_unmodified_loader": {
+        "accepted": true
+      },
+      "current_window_after_explicit_transport_adapter": {
+        "target_protocol": "native 1Hz dense-anchor transport probe; NOT asserted equal to frozen CURRENT sample-level labels",
+        "known": 3,
+        "unknown_omitted": 0,
+        "existing_focal_loss": 0.05826343595981598,
+        "actual_current_predict_dataset_with_explicit_tuple_adapter_passed": true
+      },
+      "dense_after_explicit_transport_adapter": {
+        "multitask": {
+          "loss": 1.7291052341461182,
+          "terms": {
+            "event": 0.5873956084251404,
+            "sleep": 0.7074204087257385,
+            "anchor": 0.05826343595981598,
+            "onset": 1.0068024396896362,
+            "offset": 0.6720911264419556
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ],
+            "onset_logits": [
+              3,
+              10,
+              2
+            ],
+            "offset_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        },
+        "single_task_pair": {
+          "loss": 1.3093818426132202,
+          "terms": {
+            "event": 0.5873956084251404,
+            "sleep": 0.7074204087257385,
+            "anchor": 0.05826343595981598
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        }
+      },
+      "known_label_counts_in_probe": {
+        "event": 30,
+        "sleep": 30,
+        "anchor": 3,
+        "onset": 30,
+        "offset": 30
+      },
+      "frozen_payload_sha256_unchanged": true
+    },
+    {
+      "dataset": "iSLEEPS",
+      "record": "SN3",
+      "payload": "derived/isleeps_combined/SN3.npz",
+      "payload_sha256": "40bc405ac68fc07e526eca06740ff56c787655b4948212ffee931ea32944e5e0",
+      "tested_windows": 3,
+      "native_loader_keys": [
+        "anchor",
+        "event",
+        "offset",
+        "onset",
+        "person_id",
+        "record_id",
+        "sleep",
+        "window_start_seconds",
+        "x"
+      ],
+      "native_signal_dtype": "float32",
+      "native_feature_forward_without_dtype_conversion": {
+        "accepted": true
+      },
+      "current_predict_dataset_accepts_unmodified_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "dense_existing_loss_accepts_unmodified_loader": {
+        "accepted": true
+      },
+      "current_window_after_explicit_transport_adapter": {
+        "target_protocol": "native 1Hz dense-anchor transport probe; NOT asserted equal to frozen CURRENT sample-level labels",
+        "known": 3,
+        "unknown_omitted": 0,
+        "existing_focal_loss": 0.10148190706968307,
+        "actual_current_predict_dataset_with_explicit_tuple_adapter_passed": true
+      },
+      "dense_after_explicit_transport_adapter": {
+        "multitask": {
+          "loss": 1.6668301820755005,
+          "terms": {
+            "event": 0.6044981479644775,
+            "sleep": 0.6447039246559143,
+            "anchor": 0.10148190706968307,
+            "onset": 0.9970995187759399,
+            "offset": 0.5719314813613892
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ],
+            "onset_logits": [
+              3,
+              10,
+              2
+            ],
+            "offset_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        },
+        "single_task_pair": {
+          "loss": 1.274572491645813,
+          "terms": {
+            "event": 0.6044981479644775,
+            "sleep": 0.6447039246559143,
+            "anchor": 0.10148190706968307
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        }
+      },
+      "known_label_counts_in_probe": {
+        "event": 30,
+        "sleep": 30,
+        "anchor": 3,
+        "onset": 30,
+        "offset": 30
+      },
+      "frozen_payload_sha256_unchanged": true
+    },
+    {
+      "dataset": "Respiration_insomnia",
+      "record": "normal_01",
+      "payload": "processed/respiration_insomnia_32hz/normal_01.h5",
+      "payload_sha256": "04cb3f26dd9b0c81133e388c0f9001c0d47b7a9dca2f9ef30918fb4a9302f1dc",
+      "tested_windows": 3,
+      "native_loader_keys": [
+        "channel_names",
+        "clinical_ahi_validated",
+        "context_start_seconds",
+        "invalid_reason_mask",
+        "normalization",
+        "profile",
+        "protocol",
+        "sampling_hz",
+        "signals",
+        "subject_id",
+        "target_event_binary",
+        "target_event_binary_mask",
+        "target_event_subtype",
+        "target_event_subtype_mask",
+        "target_joint_mask",
+        "target_seconds_in_mat",
+        "target_sleepwake",
+        "target_sleepwake_mask",
+        "valid_mask"
+      ],
+      "native_signal_dtype": "float32",
+      "native_feature_forward_without_dtype_conversion": {
+        "accepted": true
+      },
+      "current_predict_dataset_accepts_unmodified_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "dense_existing_loss_accepts_unmodified_loader": {
+        "accepted": false,
+        "exception": "KeyError",
+        "reason": "'x'"
+      },
+      "current_window_after_explicit_transport_adapter": {
+        "target_protocol": "native 1Hz dense-anchor transport probe; NOT asserted equal to frozen CURRENT sample-level labels",
+        "known": 3,
+        "unknown_omitted": 0,
+        "existing_focal_loss": 0.0981745719909668,
+        "actual_current_predict_dataset_with_explicit_tuple_adapter_passed": true
+      },
+      "dense_after_explicit_transport_adapter": {
+        "multitask": {
+          "loss": 1.3376556634902954,
+          "terms": {
+            "event": 0.6457980871200562,
+            "sleep": 0.6673139929771423,
+            "anchor": 0.0981745719909668
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ],
+            "onset_logits": [
+              3,
+              10,
+              2
+            ],
+            "offset_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        },
+        "single_task_pair": {
+          "loss": 1.3376556634902954,
+          "terms": {
+            "event": 0.6457980871200562,
+            "sleep": 0.6673139929771423,
+            "anchor": 0.0981745719909668
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        }
+      },
+      "known_label_counts_in_probe": {
+        "event": 30,
+        "sleep": 30,
+        "anchor": 3,
+        "onset": 0,
+        "offset": 0
+      },
+      "frozen_payload_sha256_unchanged": true
+    },
+    {
+      "dataset": "PSG_IPA",
+      "record": "SN2_Respiration_manual1",
+      "payload": "prepared/PSG_IPA/respiration_32hz/SN2_Respiration.npz",
+      "payload_sha256": "13cc90f62313744b7a306d01f0da2e977f13b2b2784251ec280c04a2a1d66204",
+      "tested_windows": 3,
+      "native_loader_keys": [
+        "anchor",
+        "anchor_mask",
+        "automatic_is_gold",
+        "event",
+        "event_mask",
+        "offset",
+        "offset_mask",
+        "onset",
+        "onset_mask",
+        "person_group_id",
+        "record_id",
+        "scorer_id",
+        "setting",
+        "sleep",
+        "sleep_mask",
+        "source_event",
+        "source_event_bits",
+        "source_event_mask",
+        "source_label_valid",
+        "stage5",
+        "stage5_mask",
+        "target_start_seconds",
+        "window_start_seconds",
+        "x"
+      ],
+      "native_signal_dtype": "float32",
+      "native_feature_forward_without_dtype_conversion": {
+        "accepted": true
+      },
+      "current_predict_dataset_accepts_unmodified_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "dense_existing_loss_accepts_unmodified_loader": {
+        "accepted": true
+      },
+      "current_window_after_explicit_transport_adapter": {
+        "target_protocol": "native 1Hz dense-anchor transport probe; NOT asserted equal to frozen CURRENT sample-level labels",
+        "known": 3,
+        "unknown_omitted": 0,
+        "existing_focal_loss": 0.09754983335733414,
+        "actual_current_predict_dataset_with_explicit_tuple_adapter_passed": true
+      },
+      "dense_after_explicit_transport_adapter": {
+        "multitask": {
+          "loss": 1.6180477142333984,
+          "terms": {
+            "event": 0.5943235158920288,
+            "sleep": 0.5952097773551941,
+            "anchor": 0.09754983335733414,
+            "onset": 1.0183542966842651,
+            "offset": 0.5981533527374268
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ],
+            "onset_logits": [
+              3,
+              10,
+              2
+            ],
+            "offset_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        },
+        "single_task_pair": {
+          "loss": 1.2139207124710083,
+          "terms": {
+            "event": 0.5943235158920288,
+            "sleep": 0.5952097773551941,
+            "anchor": 0.09754983335733414
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        }
+      },
+      "known_label_counts_in_probe": {
+        "event": 30,
+        "sleep": 30,
+        "anchor": 3,
+        "onset": 30,
+        "offset": 30
+      },
+      "frozen_payload_sha256_unchanged": true
+    },
+    {
+      "dataset": "OSASUD",
+      "record": "patient_1",
+      "payload": "processed/OSASUD_native/patient_1.h5",
+      "payload_sha256": "07e8b8ff12edb9f2ad0e968def95ff342c700694130316dabb95cc25649b6171",
+      "tested_windows": 3,
+      "native_loader_keys": [
+        "channel_names",
+        "clinical_ahi_validated",
+        "context_start_seconds",
+        "normalization",
+        "patient_id",
+        "profile",
+        "sampling_hz",
+        "signals",
+        "sleep_stage_or_TST_available",
+        "target_event_binary",
+        "target_event_binary_mask",
+        "target_event_subtype",
+        "target_event_subtype_mask",
+        "target_joint_mask",
+        "target_seconds",
+        "target_sleepwake",
+        "target_sleepwake_mask",
+        "valid_mask"
+      ],
+      "native_signal_dtype": "float64",
+      "native_feature_forward_without_dtype_conversion": {
+        "accepted": false,
+        "exception": "RuntimeError",
+        "reason": "expected m1 and m2 to have the same dtype, but got: double != float"
+      },
+      "current_predict_dataset_accepts_unmodified_loader": {
+        "accepted": false,
+        "exception": "ValueError",
+        "reason": "too many values to unpack (expected 2)"
+      },
+      "dense_existing_loss_accepts_unmodified_loader": {
+        "accepted": false,
+        "exception": "KeyError",
+        "reason": "'x'"
+      },
+      "current_window_after_explicit_transport_adapter": {
+        "target_protocol": "native 1Hz dense-anchor transport probe; NOT asserted equal to frozen CURRENT sample-level labels",
+        "known": 3,
+        "unknown_omitted": 0,
+        "existing_focal_loss": 0.07593446224927902,
+        "actual_current_predict_dataset_with_explicit_tuple_adapter_passed": true
+      },
+      "dense_after_explicit_transport_adapter": {
+        "multitask": {
+          "loss": 0.5931448340415955,
+          "terms": {
+            "event": 0.5741612315177917,
+            "anchor": 0.07593446224927902
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ],
+            "onset_logits": [
+              3,
+              10,
+              2
+            ],
+            "offset_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        },
+        "single_task_pair": {
+          "loss": 0.5931448340415955,
+          "terms": {
+            "event": 0.5741612315177917,
+            "anchor": 0.07593446224927902
+          },
+          "output_shapes": {
+            "main_logits": [
+              3,
+              2
+            ],
+            "anchor_logits": [
+              3,
+              2
+            ],
+            "event_logits": [
+              3,
+              10,
+              2
+            ],
+            "sleep_logits": [
+              3,
+              10,
+              2
+            ]
+          },
+          "perturbing_unknown_logits_leaves_loss_exactly_unchanged": true
+        }
+      },
+      "known_label_counts_in_probe": {
+        "event": 30,
+        "sleep": 0,
+        "anchor": 3,
+        "onset": 0,
+        "offset": 0
+      },
+      "frozen_payload_sha256_unchanged": true
+    }
+  ],
+  "exact_current_target_comparison": {
+    "record": "SN2_Respiration",
+    "scoring": "manual1",
+    "windows": 1377,
+    "fully_source_label_known_windows": 1377,
+    "same_source_event_known_windows_with_different_scalar_target": 2,
+    "examples": [
+      {
+        "window_start_seconds": 9240,
+        "exact_160_samples": 0,
+        "one_second_overlap_5_bins": 1
+      },
+      {
+        "window_start_seconds": 9720,
+        "exact_160_samples": 0,
+        "one_second_overlap_5_bins": 1
+      }
+    ],
+    "synthetic_4p5sec_target": {
+      "exact_32hz": 0,
+      "1hz_overlap": 1
+    },
+    "real_current_forward_and_focal_using_exact_native_32hz_targets": {
+      "windows_checked": 5,
+      "loss": 0.11408407986164093,
+      "passed": true,
+      "source_qualification": "PSG native apnea/hypopnea bits, not relabelled SHHS/AHI3A"
+    },
+    "conclusion": "Dense one-second anchor is not automatically the frozen CURRENT 160-consecutive-sample target; native event raster and explicit unknown handling are required."
+  },
+  "current_focal_unknown_label_behavior": {
+    "accepted": false,
+    "exception": "IndexError",
+    "reason": "Target -1 is out of bounds."
+  },
+  "current_registered_dataset_rejects_unregistered_public_catalog_row": {
+    "accepted": false,
+    "exception": "ValueError",
+    "reason": "FIT_PATIENT_PERMISSION_REQUIRED_BEFORE_SOURCE_ACCESS"
+  },
+  "published_hdf_direct_delivery_schema_checks": {
+    "normal_01": {
+      "accepted": false,
+      "exception": "ValueError",
+      "reason": "ORIGINAL_HDF_INFO_REQUIRED"
+    },
+    "OSASUD_1": {
+      "accepted": false,
+      "exception": "ValueError",
+      "reason": "ORIGINAL_HDF_INFO_REQUIRED"
+    }
+  },
+  "current_raw_edf_pressure_sensor_declaration": {
+    "accepted": false,
+    "exception": "ValueError",
+    "reason": "EXPLICIT_THERMAL_ORONASAL_FLOW_REQUIRED"
+  },
+  "source_pins": {
+    "timebase/context_model.py": "da8905aa89a4544aa07e6b357f7ecf206d881d926306b97f7a1ee0127b189313",
+    "timebase/CONTEXT_MODEL.md": "5ef374badeae235a2baefefad138837d61b5f938498d4ca7c9c802e4184c942d",
+    "baseline_reproduction/timebase_window_current_v1/vendor_timebase.py": "8e7213f425dce62eecd00f73f280c47fd2f4206bf39c2240c47068e28e6dc7a3",
+    "baseline_reproduction/timebase_window_current_v1/data.py": "c184289f01b33098e3726fec721871ee0e536bc370fdc3fe5851a8db591194de",
+    "baseline_reproduction/timebase_window_current_v1/train.py": "9976b5b0b764f8894a66ea11d10608ad5d0f89e272bf136071cc14ccb04ee275",
+    "baseline_reproduction/timebase_window_current_v1/prepare.py": "a0a0b85d245ae690c5a12cb5179fee4bd0b7161bb3cf56a21b997351c2652778",
+    "baseline_reproduction/timebase_window_delivery_v1/inputs.py": "b8ffb8483dd6209f684ff3aa036195fd0d0b8993d49866f9f7e07c13d929d232",
+    "baseline_reproduction/timebase_window_delivery_v1/edf_input.py": "6c595d6890a8b6dacbba26df40271e43109058151bb49db4df155c7eb553269c",
+    "baseline_reproduction/timebase_multitask_v1/train.py": "6bcc3fd83baa4e514743c330794daf04aa2cd9da7023bba5b26de468146c0e02",
+    "baseline_reproduction/reviews/20261129_active_scope_v1/ACTIVE_METHOD_POLICY.json": "5ac8c1245b267e6b3511d819f48e1965f9f955ac7591007f7751868f85518387",
+    "baseline_reproduction/reviews/20261129_baseline_selection/FINAL_PAPER_BASELINE_LIST_20261129.txt": "ec000b5d8090c9693684700b3d9a3217066bef168c3859edbed0d26b5e56c701"
+  }
+}

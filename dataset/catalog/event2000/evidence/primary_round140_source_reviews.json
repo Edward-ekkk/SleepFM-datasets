@@ -1,0 +1,63 @@
+{
+  "checked_UTC": "2026-12-01T04:46:53.963831+00:00",
+  "new_primary_sources": [
+    {
+      "work_id": "PRIMARY-LIFESNAPS-6826682",
+      "dataset_id": "LIFESNAPS",
+      "title": "LifeSnaps Fitbit longitudinal dataset",
+      "source_url": "https://doi.org/10.5281/zenodo.6826682",
+      "status": "OPEN_WEARABLE_DATA_NO_PSG_QUARTET_OR_MANUAL_RESP_EVENTS",
+      "finding": "Official API reports open CC-BY-4.0 Fitbit/EMA/survey data from 71 participants. The public three-person daily subset was fully decoded. Official modality description and subset do not supply the native respiratory quartet or manual apnea/hypopnea timing. The 615037493-byte original ZIP was not downloaded or claimed validated.",
+      "metadata_sha256": "39b52fba1830d53fff298a78c4a01cf5e44767f0b9a3078668eddb92cfb22ded"
+    },
+    {
+      "work_id": "PRIMARY-MCPHASES-1_0_1",
+      "dataset_id": "MCPHASES",
+      "title": "mcPHASES wearable menstrual-health data",
+      "source_url": "https://physionet.org/content/mcphases/1.0.1/",
+      "status": "EXCLUDED_CREDENTIALED_TRAINING_DUA_AND_NO_RESP_QUARTET",
+      "finding": "Latest 1.0.1 official page requires credentialed users, CITI training and a signed DUA. Fitbit, menstrual hormone, glucose and self-report modalities do not establish the required respiratory quartet/manual respiratory events. No login, training, application, DUA or restricted-file download performed.",
+      "metadata_sha256": "5e8527ca6662dcb1bb3ec1aeb38dfb41c3201dde3c0fb23d4fcc374c3696b780"
+    }
+  ],
+  "revalidated_existing_sources": [
+    {
+      "work_id": "GITHUB-DLabAMC/Harmonized-PSG-Schema",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361116",
+      "finding": "Rechecked the complete 29-entry tree and both root/examples README files: schema workbooks and code for eight existing NSRR cohorts; original EDF/CSV data must be supplied by users. Same already-worklisted project, zero new acquisitions.",
+      "tree_sha": "5036b11a0b12522ddbfde53ac323501a41dd2c56",
+      "tree_review_sha256": "28b2d4364402e839c4aa1d5c3b091401d695d35137329e4b579e30a12e622497",
+      "readme_review_sha256": "3839b793d814fcc7bf869afef856cc2cb891d430f152b70775083fb81ace393b"
+    },
+    {
+      "work_id": "SOURCE-7604e69db5b9",
+      "source_url": "https://www.nature.com/articles/s41467-026-76274-0",
+      "finding": "Primary paper reconfirms West Romania recordings require an institution-reviewed research request and DUA. Other cohorts are existing NSRR/BDSP sources. No application or new public original admission."
+    }
+  ],
+  "official_metadata_fetches": [
+    {
+      "name": "lifesnaps_official_metadata.json",
+      "url": "https://zenodo.org/api/records/6826682",
+      "status": 200,
+      "bytes": 27827,
+      "sha256": "39b52fba1830d53fff298a78c4a01cf5e44767f0b9a3078668eddb92cfb22ded"
+    },
+    {
+      "name": "mcphases_primary.html",
+      "url": "https://www.physionet.org/content/mcphases/1.0.0/",
+      "status": 200,
+      "bytes": 61379,
+      "sha256": "4cbf09b644a452785feca712fb9e5bed9787895486d94dd3ba1231ad6370fe43"
+    },
+    {
+      "name": "mcphases_latest_primary.html",
+      "url": "https://physionet.org/content/mcphases/1.0.1/",
+      "status": 200,
+      "bytes": 62534,
+      "sha256": "5e8527ca6662dcb1bb3ec1aeb38dfb41c3201dde3c0fb23d4fcc374c3696b780"
+    }
+  ],
+  "knuh_code_metadata_sha256": "16f1b2dd30c18380b2e006a78a17ed132a00f1e396f4835c9b36556840792832",
+  "new_event_admissions": 0
+}

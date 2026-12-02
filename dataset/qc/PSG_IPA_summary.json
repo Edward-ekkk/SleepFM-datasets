@@ -1,0 +1,67 @@
+{
+  "dataset_id": "PSG_IPA",
+  "source_url": "https://physionet.org/content/psg-ipa/1.0.0/",
+  "license": "CC-BY-4.0",
+  "expected_files": 1026,
+  "completed_files": 1026,
+  "all_expected_files_complete": true,
+  "downloaded_bytes_checked": 2749550640,
+  "source_reported_psg_recordings": 20,
+  "decoded_signal_files": 20,
+  "unique_canonical_signal_fingerprints": 20,
+  "within_dataset_exact_signal_duplicate_groups": [],
+  "task_record_counts": {
+    "EEG_arousals": 5,
+    "Limb_movements": 5,
+    "Resp_events": 5,
+    "Sleep_stages": 5
+  },
+  "scorers": 12,
+  "scorers_are_not_patients": true,
+  "annotation_edf_txt_pairs_checked": 500,
+  "annotation_setting_counts": {
+    "auto": 20,
+    "manual": 240,
+    "semiauto": 240
+  },
+  "annotation_pairs_differ": 238,
+  "csv_numeric_onset_rounding_rows": 92962,
+  "csv_numeric_onset_max_rounding_seconds": 0.05000000000291038,
+  "annotation_pairs_differ_beyond_export_precision": 0,
+  "csv_date_time_vs_edf_clock_disagreements": 0,
+  "annotation_deidentified_copies": 125,
+  "annotation_headers_not_matching_psg": 0,
+  "annotation_intervals_outside_signal": 0,
+  "official_sha256_checked": 1025,
+  "official_sha256_mismatches": [],
+  "privacy_hold_records": [
+    "SN1_EEGarousals",
+    "SN2_EEGarousals",
+    "SN3_EEGarousals",
+    "SN4_EEGarousals",
+    "SN5_EEGarousals"
+  ],
+  "joint_signal_and_reference_candidate_records": [
+    "SN1_LimbMovements",
+    "SN1_Respiration",
+    "SN2_LimbMovements",
+    "SN2_Respiration",
+    "SN3_LimbMovements",
+    "SN3_Respiration",
+    "SN4_LimbMovements",
+    "SN4_Respiration",
+    "SN5_LimbMovements",
+    "SN5_Respiration"
+  ],
+  "current_joint_ahi_training_ready": false,
+  "automatic_is_gold_standard": false,
+  "isleeps_completed_records_compared": 100,
+  "isleeps_matches": [],
+  "limitations": [
+    "Context hypnograms/events are prefilled and must not be counted as 12 independent expert rescoring votes",
+    "Algorithm-prefill and human-assisted labels remain separate from manual labels",
+    "Native event/TST index is not yet validated against current AHI3A label protocol",
+    "Exact hash nonmatches cannot exclude cropped/source-patient overlap with iSLEEPS or HMC",
+    "SN numbering restarts per task; 500 scoring sets are 20 recordings, not 500 patients"
+  ]
+}

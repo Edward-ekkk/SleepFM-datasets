@@ -1,0 +1,272 @@
+{
+  "checked_UTC": "2026-11-30T18:48:31.443165+00:00",
+  "reviewed_repositories": 12,
+  "admitted_event_records_added": 0,
+  "scope": "Source identity and availability gates; no original quartet/event pairs eligible for CURRENT adaptation or waveform dedup.",
+  "reviews": [
+    {
+      "repository": "DigitalHealthcareLab/2026_ContactlessSleepAI",
+      "source_url": "https://github.com/DigitalHealthcareLab/2026_ContactlessSleepAI",
+      "tree_reference_sha": "d24d47e632bc286b7bd623ff052b7bc5fbefbeec",
+      "tree_entries": 85,
+      "blob_entries": 71,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3d4bdb406821925e5fe576d42c70a1456f5a4a61",
+          "sha256": "bc2e2486b5429aa47de4da3788d4679bca3c9261e39b41c350913b4a4c6bd1e8",
+          "verified_bytes": 4724
+        }
+      ],
+      "status": "HOLD_AUTHOR_EXPLICITLY_EXCLUDES_PATIENT_DATA",
+      "finding": "Complete 85-entry tree and author README checked. The reported 1,402 development, 156 internal-test and 402 external-test patients do not establish downloadable records. README explicitly excludes patient videos, audio, PSG reports and scoring exports; local PSG_DATA paths are required.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "prajitham/NocturNet",
+      "source_url": "https://github.com/prajitham/NocturNet",
+      "tree_reference_sha": "9e15b2d25220a844e5297784e451922f27f186f3",
+      "tree_entries": 60,
+      "blob_entries": 56,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "8efcb18c64eb2d0d2928614e484aa74b8bda0622",
+          "sha256": "16ea90a429ddc3231975a1309123e58ec968a094974958f179dfa8ca0d369e0b",
+          "verified_bytes": 4895
+        },
+        {
+          "path": "docs/DATASETS.md",
+          "git_blob_sha1": "e9eafe208e95bda1ec723d51975d4957fe2cca99",
+          "sha256": "26710f8beb00874a813661d33027e911a038df9c88ced967c5ec4caed907b165",
+          "verified_bytes": 1610
+        }
+      ],
+      "status": "ALIAS_PHYSIONET2018_UCDDB_MITBIH",
+      "finding": "Complete 60-entry tree, README and docs/DATASETS.md checked. The study uses 200 PhysioNet2018 subjects, 25 UCDDB subjects and 18 MIT-BIH PSG records; all source cohorts already worklisted. Processed epochs and new model experiments do not create new acquisitions.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "EsmeAbha/iSleep_experiments",
+      "source_url": "https://github.com/EsmeAbha/iSleep_experiments",
+      "tree_reference_sha": "1afc40d15017e4a4cef909f7f684f17fd51aa8cd",
+      "tree_entries": 92,
+      "blob_entries": 82,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "60e5a46cee61244c1d799f0766e3ab3210f92d83",
+          "sha256": "090a7643047fc8892673c7b2d70d23c4508c8b9bbb196dddd715aaa11ba8f6dd",
+          "verified_bytes": 12806
+        }
+      ],
+      "status": "ALIAS_ISLEEPS_CODE_AND_MANUSCRIPT",
+      "finding": "Complete 92-entry tree and README identify iSLEEPS and the SN15/SN28 duplicate; README says recordings and data/ are not distributed. FINAL_SUBMISSION.zip is described as manuscript submission material and was not unpacked; no new original release established. Repository wording about access does not override the already-verified primary iSLEEPS public release.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "NAIL-NeurologyAILab/RLC_CrossSectional",
+      "source_url": "https://github.com/NAIL-NeurologyAILab/RLC_CrossSectional",
+      "tree_reference_sha": "07a9717d48c4e9e67ec0fe6d541e46b4f1ede166",
+      "tree_entries": 91,
+      "blob_entries": 79,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "d3d50277ce119f9c9191fd2eedcc9a3ce7074d40",
+          "sha256": "e97d5de25005aa84907b80be0a966f9a5e80e488547ca5b09f28b688eda00ce4",
+          "verified_bytes": 6543
+        },
+        {
+          "path": "data/README.md",
+          "git_blob_sha1": "0cf0c28648aaa2cd2669e6269ad379efa90fb646",
+          "sha256": "4b786d28bb304e77af9a2797cee5735d7033d526f57b190eef15f245be41d7db",
+          "verified_bytes": 1237
+        }
+      ],
+      "status": "EXCLUDED_DERIVED_COHORT_TABLES_NO_RAW_PSG",
+      "finding": "Complete 91-entry tree and data/README.md explicitly identify analysis-ready RLCI, QC, BMI and race tables. Raw HDF5 PSG, sample-level annotations and protected registry data are not distributed. No derived table rows counted as originals.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "quocvietnguyen75/psg-assisted-scoring-bias",
+      "source_url": "https://github.com/quocvietnguyen75/psg-assisted-scoring-bias",
+      "tree_reference_sha": "7054d27764ceb5f2911136f81fc203f8a968caa7",
+      "tree_entries": 207,
+      "blob_entries": 175,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3c56fa1ae1c9d04c6061972d2ed2cd0601936ff2",
+          "sha256": "cdecf1fdfca301ef1f0fa42509b987305657512424c0ef56bf1ad73529d707eb",
+          "verified_bytes": 9902
+        }
+      ],
+      "status": "ALIAS_PSG_IPA_RESCORED_ANALYSIS",
+      "finding": "Complete 207-entry tree and README point to PSG-IPA 1.0.0, already validated in this project. Multiple independent stagers, amended analyses and scorer-specific labels do not create new source nights.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "xusiyuan-hub/SOMNIS",
+      "source_url": "https://github.com/xusiyuan-hub/SOMNIS",
+      "tree_reference_sha": "9fc26cee492e2a7eff293521ee3cc7ba67aa8de5",
+      "tree_entries": 29,
+      "blob_entries": 23,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "d56c795b112d3e97bfe3cd752942381bf7492485",
+          "sha256": "ea6d1cceab6411734119307a8828dffe0c6ff86b72a6a4da163f3249d187af2d",
+          "verified_bytes": 16183
+        }
+      ],
+      "status": "HOLD_RESTRICTED_PRIVATE_PSG_NOT_INCLUDED",
+      "finding": "Complete 29-entry tree and README explicitly exclude patient PSG and subject splits. The 202-person study uses selected/cropped EEGLAB recordings; software requires authorized study data. No public raw quartet and respiratory-interval release established.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "xdl1216/Holter-to-Sleep",
+      "source_url": "https://github.com/xdl1216/Holter-to-Sleep",
+      "tree_reference_sha": "e6d51a8c8a4f12b9a6cbefd5711ba17655a6b5ed",
+      "tree_entries": 33,
+      "blob_entries": 27,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "440d21e1166a1aa94e159ce0928d10ed99ac35c5",
+          "sha256": "7b07088feabc4e22bbe43b211fcbaf821d72783ea81802894de88167d97d2403",
+          "verified_bytes": 7045
+        }
+      ],
+      "status": "HOLD_ECG_PIPELINE_EXTERNAL_DATA_ONLY",
+      "finding": "Complete 33-entry tree and README state datasets, checkpoints and raw EDF preprocessing code are not included. Sliding ECG-feature windows and respiratory classification code are not released native quartet/event recordings.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "numediart/xVAEnet",
+      "source_url": "https://github.com/numediart/xVAEnet",
+      "tree_reference_sha": "ce2fb15a4f5cede7b7d4e4cec0cc321772ac2da2",
+      "tree_entries": 9,
+      "blob_entries": 8,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "2020e3845210817842c2405361f9f6083b17c72a",
+          "sha256": "6c6fa1ba7cdf717e87faac1f2d373218fd010eb428bbf5dad1927996d9572e21",
+          "verified_bytes": 18207
+        }
+      ],
+      "status": "ALIAS_XAAENET_NONDISCLOSED_TRIAL_DATA",
+      "finding": "Complete 9-entry tree and README explicitly restrict disclosure to model code and point to xAAEnet as the updated version. The described 6,992 processed 60-second trials from 60 patients are the previously reviewed source, not new complete nights.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "whiteblaze143/cNVAE-PSG",
+      "source_url": "https://github.com/whiteblaze143/cNVAE-PSG",
+      "tree_reference_sha": "53ec826e9d071f48fbe9589eb87fa9f9409f08c9",
+      "tree_entries": 71,
+      "blob_entries": 56,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "2dc98c004dd9b2d0a7e4106ad22a105aece04a57",
+          "sha256": "30bba08f42fcfc53291d56dfe0d644b37dd8b816a7ae328175f6a1f237588af0",
+          "verified_bytes": 8612
+        },
+        {
+          "path": "docs/data_guide.md",
+          "git_blob_sha1": "41d0a01d54774f5bac84701c0c92bd34202dbd16",
+          "sha256": "10acf343e35f393e38b52fb9526d9610101c8ddc0320e038055f990792ff9360",
+          "verified_bytes": 8951
+        }
+      ],
+      "status": "ALIAS_HDN_SUNNYBROOK_APPLICATION_REQUIRED",
+      "finding": "Complete 71-entry tree and docs/data_guide.md point to Health Data Nexus DOI 10.57764/tvsv-y363, already worklisted as HDN_SLEEP_LAB. Its access path requires institutional verification, training, an access request and DUA; no application-free original release is established.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "ebhebh/psg-audio-benchmark",
+      "source_url": "https://github.com/ebhebh/psg-audio-benchmark",
+      "tree_reference_sha": "dbc039dad5470fbdb736a5e2f0d3b08885788add",
+      "tree_entries": 314,
+      "blob_entries": 284,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "15840f048cef7e5594644418689c031ac89e019d",
+          "sha256": "c9b39dd2a3641c9ce690bf1f681f489f3e1fb01b87dade50f759ea8693cb8cff",
+          "verified_bytes": 16543
+        },
+        {
+          "path": "data/README.md",
+          "git_blob_sha1": "f02563a51eab962bd068fef9da6c7ec13e7b7744",
+          "sha256": "8976617c8614ddcca28b7517bbdfb15fba1ab67a1e846d49090cdd83d19f5ebf",
+          "verified_bytes": 1957
+        }
+      ],
+      "status": "ALIAS_SHENZHEN50_NOT_PSG_AUDIO287",
+      "finding": "Complete 314-entry tree and data/README.md identify Tao 2025, DOI 10.57760/sciencedb.19070, V5, 50 patients. This is the previously held Shenzhen cohort missing Thor/Abdo, not the different 287-record PSG-Audio source. Repository data/ is empty; no new original records.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "bartromb/psgscoring",
+      "source_url": "https://github.com/bartromb/psgscoring",
+      "tree_reference_sha": "d7c348b398f49f4831be3cf46cd82f9145655ef0",
+      "tree_entries": 866,
+      "blob_entries": 827,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "8b916ef159ac557a32541e2106b5b61d0f8fa874",
+          "sha256": "842ff87dacf10d788ed65c3169aaeeefd44999f6c069dcf88398abc67b369274",
+          "verified_bytes": 40645
+        }
+      ],
+      "status": "ALIAS_PSG_IPA_MESA_VALIDATION_OUTPUTS",
+      "finding": "Complete 866-entry tree and README inspected. Clinical scoring software and validation prediction/reference CSVs use PSG-IPA and MESA; no EDF/REC/H5/MAT waveform originals in the current tree. Derived predictions are not manual event truth or new acquisitions.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    },
+    {
+      "repository": "JindrichA/pat_prv",
+      "source_url": "https://github.com/JindrichA/pat_prv",
+      "tree_reference_sha": "c9f353d093c8fb19124fbf390306582c9709c1c3",
+      "tree_entries": 91,
+      "blob_entries": 82,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "a620757f42d07189daec72d3612b9a0bc505d63f",
+          "sha256": "44b3f47e10258d4997e299cbbf47d7db31da7612639bd441b77dbce4dc0bcbe9",
+          "verified_bytes": 22718
+        }
+      ],
+      "status": "HOLD_PAT_TOOLBOX_LOCAL_INPUTS_ONLY",
+      "finding": "Complete 91-entry tree and README inspected. VIEW_PAT physiological inputs and synchronized CSV annotations are read from locally configured EDF_FOLDER; no native EDF/REC/H5/MAT/NPY/NPZ waveform or CSV record payload appears in the current tree. Case identifiers in figure instructions do not establish public original downloads.",
+      "admitted_event_records": 0,
+      "new_waveform_dedup_pass": false
+    }
+  ]
+}

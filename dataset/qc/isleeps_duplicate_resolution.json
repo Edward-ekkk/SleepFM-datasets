@@ -1,0 +1,29 @@
+{
+  "groups": [
+    {
+      "canonical": "SN15",
+      "aliases": [
+        "SN28"
+      ],
+      "canonical_signal_sha256": "9a93fca73a8effee0073798aa04a43ab166ca8bdb94c1194b5525a3c65c0e806",
+      "source_edf_sha256": {
+        "SN15": "e4e4aacc6c3f9f0b5ba573049cb0f92497c2f6e8b221694ea87444817d2234fb",
+        "SN28": "6f20743b96e2c382d90d5482f39e1f958771abc3c912c508f8ff03051aaaab06"
+      },
+      "whole_EDF_file_hashes_equal": false,
+      "all_original_channels_canonical_fingerprint_equal": true,
+      "normalized_model_input_and_targets_identical": true,
+      "full_array_comparisons": {
+        "x": true,
+        "stage5": true,
+        "sleep": true,
+        "event": true,
+        "onset": true,
+        "offset": true,
+        "signal_valid_1s": true
+      },
+      "decision": "Retain SN15 and make SN28 an alias in the same subject group. Differing file headers/workbook metadata do not create another patient or recording.",
+      "source_original_dates_or_names_exported": false
+    }
+  ]
+}

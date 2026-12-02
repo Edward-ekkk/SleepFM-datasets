@@ -1,0 +1,176 @@
+{
+  "checked_UTC": "2026-11-30T20:05:06.401279+00:00",
+  "reviewed_repositories": 6,
+  "new_event_admissions": 0,
+  "scope": "Source and payload-schema gates only. Five complete one-signal respiratory TXT files verified; no new candidate passed to full quartet quality, label timing, CURRENT reader or baseline waveform dedup.",
+  "reviews": [
+    {
+      "repository": "PAI-CUHK/SLEEPJEV",
+      "source_url": "https://github.com/PAI-CUHK/SLEEPJEV",
+      "returned_tree_reference_sha": "505a7658847cd51aa9e254f6ee5b4e241b4af46c",
+      "tree_entries": 97,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "274df26cec524a1b7a5b28962e7878996f58afc6",
+          "sha256": "6e3c64cf9504442c095f6dfad18c25fedf98551b0c852b9d3944aa77360c5240",
+          "verified_bytes": 17653
+        },
+        {
+          "path": "benchmarks/README.md",
+          "git_blob_sha1": "3e3b5553a9a698220c2abf63a2666eec0cd6ae4e",
+          "sha256": "0450cff562ddee9ef0fdfb51dc71655deeeaece9c1fff7c44716ecdcb8e99b66",
+          "verified_bytes": 989
+        },
+        {
+          "path": "demo/README.md",
+          "git_blob_sha1": "2e96c6f6571eb4f6ac2ff86a969e8502353eb474",
+          "sha256": "c7042e6b103dd6c424a3590aaa3740c30ea317f0aa1380ff22b139acc96dac23",
+          "verified_bytes": 3287
+        },
+        {
+          "path": "docs/data.md",
+          "git_blob_sha1": "2b12ac2751a86baa14760cb06bd501c3ffb8453a",
+          "sha256": "84e016ec2242f3a700a176c0cb041a3e0c7df3d70622a054b8b7a6f339dee2c2",
+          "verified_bytes": 1075
+        }
+      ],
+      "status": "EXCLUDED_SYNTHETIC_DEMO_AND_SHHS_FEATURE_REPLAY",
+      "finding": "Complete 97-entry tree, root README, benchmark/demo READMEs and data contract read. Public examples use synthetic nights and a replay of model output from an existing SHHS feature cache. Author states datasets, restricted caches and checkpoints are not bundled. Feature-level outputs and synthetic examples are not new original PSG or human respiratory labels.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "charantanuj/Sleep-apea-detection-using-ML-and-DL-algs",
+      "source_url": "https://github.com/charantanuj/Sleep-apea-detection-using-ML-and-DL-algs",
+      "returned_tree_reference_sha": "bf144d7d54f8c0443787833a9d220c91fc9ae5e2",
+      "tree_entries": 72,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "19a318f98b31393555c44d0166e82e8d93002aa3",
+          "sha256": "12861f77783e69cbd046fd10bee034b07c75f03da80bfb42213889de8a2773a5",
+          "verified_bytes": 1284
+        }
+      ],
+      "status": "ALIAS_APNEA_ECG_CLASSIFICATION_CODE",
+      "finding": "Complete 72-entry tree and README checked. The work describes PhysioNet Apnea-ECG-derived ECG and ECG-image classification; the current repository contains application/notebook/code/report assets rather than a new native PSG release. Its stated 50-person experiment is not 50 newly acquired or verified quartet recordings.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "somnisense/audio-sleep-cnn-baselines",
+      "source_url": "https://github.com/somnisense/audio-sleep-cnn-baselines",
+      "returned_tree_reference_sha": "82b565f247d4232a55fcfaf0fed79ce3a42a71c2",
+      "tree_entries": 8,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "dcb05c7d6d71c2c7f84fe4f611e4e85a4cc432d1",
+          "sha256": "cdc5d7976a058486349710f78a4773df6561fcab7e130cd3825ded0908d8b836",
+          "verified_bytes": 7264
+        },
+        {
+          "path": "code/run_experiments.py",
+          "git_blob_sha1": "e3a49569faaa241dd794dbcf4e305d75026cf37a",
+          "sha256": "6d7e997afa3ab314b26a41ad4f210f6f25198ac04e3ba005e81984be3fde8487",
+          "verified_bytes": 10962
+        }
+      ],
+      "status": "EXCLUDED_AUTHOR_WITHHOLDS_80_NIGHT_AUDIO_COHORT",
+      "finding": "Complete 8-entry tree, README and experiment loader read. The author describes 40 participants / 80 person-nights, but explicitly states consent does not cover public release of audio recordings or derived feature matrices. No data is distributed; loaders require external MFCC/acoustic feature inputs. Study counts and its related preprint DOI 10.5281/zenodo.20662374 are not public native quartet/event recordings.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "GellaNagaSaiKrishna/Summer-Research-Intern--Sustainability_labs",
+      "source_url": "https://github.com/GellaNagaSaiKrishna/Summer-Research-Intern--Sustainability_labs",
+      "returned_tree_reference_sha": "0a7f162ea5e0d6fb0f881d3ec5fc2a4d47caae4f",
+      "tree_entries": 158,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "8b858dceef473bb8f6b23150ae4102ed6f7e0163",
+          "sha256": "1be918ad5d54c060e9846430968e99c6ae7bdee3ad49abae247e071ddacee239",
+          "verified_bytes": 4644
+        },
+        {
+          "path": "Self_supervised_learning/Readme.md",
+          "git_blob_sha1": "e3e8ec0529e34b949ac83aea89f9c069fa66c1db",
+          "sha256": "c810452e7deccd6199e54ff711e7306e844849cb0c2082cb0c77c215fec1abd3",
+          "verified_bytes": 3768
+        },
+        {
+          "path": "Sleep_edf/README.md",
+          "git_blob_sha1": "bce98d741f3d7978aa8038b084e79e86227603fc",
+          "sha256": "7e113dcb9cdea0c963c30bbdc2e882058e6aaf93a03a6c8af255cdebba0831a1",
+          "verified_bytes": 2014
+        }
+      ],
+      "status": "ALIAS_SLEEP_EDF_STAGING_AND_NONPSG_BENCHMARKS",
+      "finding": "Complete 158-entry tree and three relevant READMEs read. The sleep work uses Sleep-EDF EEG/EMG staging; other experiments use MNIST/CIFAR/UCI-HAR. Respiratory modality expansion is proposed work, not a released new native respiratory cohort. Model artifacts and results do not supply new originals.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "Adithya-Sirigiri/sleep_apnea_detection_general",
+      "source_url": "https://github.com/Adithya-Sirigiri/sleep_apnea_detection_general",
+      "returned_tree_reference_sha": "910a4f3c5457c47b2bbcfe3bcf2abebc5ddc8565",
+      "tree_entries": 52,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "Readme.md",
+          "git_blob_sha1": "e53847676a36164266dc6a26fbfe425b2b8846c8",
+          "sha256": "9ccf0bf96a6ff4d04f1dc6da40f733e13a0b03f5a0b25962f20d6ab69b91c88c",
+          "verified_bytes": 6877
+        },
+        {
+          "path": "scripts/create_dataset.py",
+          "git_blob_sha1": "483508a845cd1e80daed7bf42c6cee98575c8913",
+          "sha256": "27833d214effd93ebcdbad9a59da68742c971e2a138537a29b2cd78c2d723db0",
+          "verified_bytes": 9484
+        }
+      ],
+      "status": "EXCLUDED_ALL_FIVE_MOVEMENT_EXPORTS_ONE_SIGNAL_NO_ABDO",
+      "finding": "Complete 52-entry tree, README and reader code checked. Downloaded all five thoracic_movement TXT files from pinned commit 910a4f3c5457c47b2bbcfe3bcf2abebc5ddc8565: all Git blob SHA1s and declared lengths match. Their 120400842 bytes contain 4227209 data rows, every row timestamp plus one numeric signal. Despite the README phrase referring to thoracic and abdominal movement, no independent abdominal series is released. The three-channel model and source parser confirm only Flow/movement/SpO2 inputs. No new quartet/event admission or waveform dedup pass.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    },
+    {
+      "repository": "Mandeep-codes/SRIP_AI_Health",
+      "source_url": "https://github.com/Mandeep-codes/SRIP_AI_Health",
+      "returned_tree_reference_sha": "f6f7b7d8cde350b36e02d8f3893c76bd47cfe56f",
+      "tree_entries": 75,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "b9c0d4fb7272cc9331ac85c0e5b67f4d2ddf1507",
+          "sha256": "6eb7ffd69fbd4d8c75c23fda787b6f6bbdd6f9c4926bb60392b0f5537f4b306d",
+          "verified_bytes": 4235
+        },
+        {
+          "path": "Data/AP01/flow_events.csv",
+          "git_blob_sha1": "3017431bd8222852dcc449ad9712f0c0ce21a642",
+          "sha256": "95dabceebde21641ae8877e957680098b8a5ef865b5469c0eab5adfc7f23530d",
+          "verified_bytes": 3649
+        },
+        {
+          "path": "scripts/generate_data.py",
+          "git_blob_sha1": "0549a488ee7d2a80926bc14395695ccfc64fca76",
+          "sha256": "7f8923b2b6ceda42cf6260a70cef666eba5ddf574b85223a1a60c9d57fefe35d",
+          "verified_bytes": 5694
+        }
+      ],
+      "status": "EXCLUDED_FIVE_SYNTHETIC_RECORDS_AND_GENERATED_LABELS",
+      "finding": "Complete 75-entry tree, README, generator and one event CSV read statically. Author explicitly identifies Data/AP01-AP05 as synthetic. The generator uses seeded random sine/noise signals and generated event times/types to manufacture respiratory/SpO2 values and labels. These are not five human acquisitions or manual respiratory annotations. Generator/models were not executed.",
+      "admitted_event_records": 0,
+      "new_native_waveform_dedup_pass": false
+    }
+  ]
+}

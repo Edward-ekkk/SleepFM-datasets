@@ -1,0 +1,91 @@
+{
+  "checked_UTC": "2026-11-30T20:40:48.847315+00:00",
+  "reviewed_repositories": 2,
+  "new_event_admissions": 0,
+  "discovery_queries": [
+    "polysomnography dataset \"airflow\" \"annotations\" in:readme pushed:>=2026-11-20",
+    "sleep apnea dataset \"thoracic\" \"abdominal\" in:readme pushed:>=2026-11-20"
+  ],
+  "repository_search_result_rows": 5,
+  "already_worklisted_pregnancy_repository": 1,
+  "other_results_note": "Two general arXiv aggregation repositories were not classified as original data releases. They were not counted among the two full source reviews or among admitted data.",
+  "reviews": [
+    {
+      "repository": "pocketgull-app/pocketgull-submissions",
+      "source_url": "https://github.com/pocketgull-app/pocketgull-submissions",
+      "returned_tree_reference_sha": "cf96f50c7db9f8e09de43d4bc763bc797fd5f497",
+      "tree_entries": 90,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repository": "pocketgull-app/pocketgull-submissions",
+          "path": "README.md",
+          "bytes": 13087,
+          "git_blob_sha1": "9efacb9802997e1ce7df325c71b7e7ea8cd0b330",
+          "sha256": "ab029bafe80fbbf079a8d38bdde256ffe294f5cfc2adfea6313959f5a65c98e8",
+          "full_file_verified": true
+        },
+        {
+          "repository": "pocketgull-app/pocketgull-submissions",
+          "path": "create_synthetic_psg_edf.py",
+          "bytes": 6140,
+          "git_blob_sha1": "25910e2fab63c6c2b85af68434ef674f8da99b06",
+          "sha256": "c6480d165ef5fa0811ae8ce2c003a8605021061841ea628e604bba4d2cd60b51",
+          "full_file_verified": true
+        },
+        {
+          "repository": "pocketgull-app/pocketgull-submissions",
+          "path": "channel_table.csv",
+          "bytes": 2575,
+          "git_blob_sha1": "c42b4e0a27c94ab72d9fcecd9b18a7f1abea3d95",
+          "sha256": "b0aa1507e0119dfcd52b214077a471c4c84f15723d26fb3869de9459e1d1862f",
+          "full_file_verified": true
+        }
+      ],
+      "status": "EXCLUDED_SYNTHETIC_PSG_GENERATOR_AND_CHALLENGE_CODE",
+      "finding": "Complete 90-entry repository tree, full README, generator and channel table inspected. The only CSV is a channel-alias mapping, not acquired samples. The demo generator uses seed 2026 and mathematical/noise waveforms, including respiratory channels. No original human PSG waveforms or paired manual event payloads are bundled. PhysioNet 2026 references refer to the already known controlled source; code availability does not change its access terms. No generator, notebook or training code was executed.",
+      "admitted_event_records": 0,
+      "native_signal_qc_performed": false,
+      "waveform_dedup_performed": false
+    },
+    {
+      "repository": "roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+      "source_url": "https://github.com/roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+      "returned_tree_reference_sha": "f272897ed5d0e7dbbecac74c0fedfa353ebcde4a",
+      "tree_entries": 8,
+      "tree_truncated": false,
+      "verified_text_files": [
+        {
+          "repository": "roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+          "path": "README.md",
+          "bytes": 14245,
+          "git_blob_sha1": "7788166d2d384aeb389e7abbd45fa3a37c118bba",
+          "sha256": "0940b1c7728b066eb16dba433615d3ecc84f243acde9e93e10f59faf05e06380",
+          "full_file_verified": true
+        },
+        {
+          "repository": "roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+          "path": "preprocessing.py",
+          "bytes": 5127,
+          "git_blob_sha1": "4ad4f7e578b3dd9fdc8cadaa15a231c1164b54e8",
+          "sha256": "72d0aa63eeca5979b86823f8158f622cb31fa730686f9d76dfd6458e576241da",
+          "full_file_verified": true
+        },
+        {
+          "repository": "roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+          "path": "proposed_ssl.py",
+          "bytes": 28020,
+          "git_blob_sha1": "f15a0aaa3d0b09479389cc092bc5eb4cc1cc1b9b",
+          "sha256": "b1cf290aa87ff0a517e99bf0cd3148dac27fb4a2535d14f2a504afaf12317714",
+          "full_file_verified": true
+        }
+      ],
+      "status": "EXCLUDED_NCH_CODE_WITH_SIGNAL_THRESHOLD_SURROGATE_LABELS",
+      "finding": "Complete 8-entry repository tree contains README and code only. README explicitly states that NCH source data is not distributed. Full preprocessing and model files verified: preprocessing selects EEG/EOG/EMG, while the OSA target in the model is generated from assumed channel indices using amplitude, saturation and variance thresholds. These are surrogate labels, not manual respiratory-event annotations. No raw originals are available from this repository. This finding concerns this repository and does not assert that all NCH releases lack human annotations. No third-party code was executed.",
+      "admitted_event_records": 0,
+      "native_signal_qc_performed": false,
+      "waveform_dedup_performed": false
+    }
+  ],
+  "no_native_payloads_or_model_changes": true
+}

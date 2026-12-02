@@ -1,0 +1,75 @@
+{
+  "status": "COMPLETE_EDF_INTEGRITY_AND_NATIVE_PAYLOAD_PARSED",
+  "source_url": "https://raw.githubusercontent.com/SixArm/european-data-format-rust-crate/2dd16e50d1933b72f9a4916a944ff640dcfbe623/examples/example.edf",
+  "git_blob_sha1": "4bcc50fcd1655b797cc2df54eabd7ee75cd4514d",
+  "sha256": "1de1956bed0b54877b9442d2e55d0abbce286543d0d647f2569b984bdce34c54",
+  "bytes": 5008,
+  "signals": 2,
+  "records": 2,
+  "data_record_duration_s": 0.05,
+  "fields": {
+    "labels": [
+      "R APB",
+      "EDF Annotations"
+    ],
+    "transducers": [
+      "AgAgCl electrodes",
+      ""
+    ],
+    "units": [
+      "mV",
+      ""
+    ],
+    "physical_min": [
+      "-100",
+      "-1"
+    ],
+    "physical_max": [
+      "100",
+      "1"
+    ],
+    "digital_min": [
+      "-2048",
+      "-32768"
+    ],
+    "digital_max": [
+      "2047",
+      "32767"
+    ],
+    "prefilters": [
+      "HP:3Hz LP:20kHz",
+      ""
+    ],
+    "samples_per_record": [
+      "1000",
+      "60"
+    ],
+    "reserved": [
+      "",
+      ""
+    ]
+  },
+  "decoded_digital_samples": 2120,
+  "minimum": -429,
+  "maximum": 30061,
+  "admitted_event_records": 0,
+  "finding": "Author identifies motor nerve conduction example. No full native respiratory quartet or manual sleep respiratory events. No CURRENT preprocessing or waveform baseline dedup applied.",
+  "physiological_digital_samples": 2000,
+  "physiological_minimum": -429,
+  "physiological_maximum": 429,
+  "annotation_TAL_strings": [
+    "+0\u0014",
+    "+0\u0014Stimulus right wrist 0.2ms x 8.2mA at 6.5cm from recording site\u0014Response 7.2mV at 3.8ms\u0014",
+    "+10\u0014",
+    "+10\u0014Stimulus right elbow 0.2ms x 15.3mA at 28.5cm from recording site\u0014Response 7.2mV at 7.8ms (55.0m/s)\u0014"
+  ],
+  "annotation_samples_are_not_physiological_data": true,
+  "sampled_duration_s": 0.1,
+  "edf_reserved": "EDF+D",
+  "TAL_record_starts_s": [
+    0.0,
+    10.0
+  ],
+  "TAL_recording_span_s": 10.05,
+  "time_axis_finding": "Two 0.05-second nerve-test blocks at TAL onset0 and10 seconds;0.1seconds is sampled duration, not contiguous recording span. No sleep record inferred."
+}

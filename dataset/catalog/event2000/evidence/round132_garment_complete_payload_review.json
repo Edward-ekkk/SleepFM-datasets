@@ -1,0 +1,73 @@
+{
+  "checked_UTC": "2026-11-30T20:51:49.230086+00:00",
+  "primary_article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11848432/",
+  "payloads": [
+    {
+      "file": "Aux_SpO2_OSA.xlsx",
+      "url": "https://raw.githubusercontent.com/tcy21414/Smart-Garment-for-Sleep-Monitoring/84543dbd998335866d55a246ef4017d03dac1e27/Aux_SpO2_OSA.xlsx",
+      "bytes": 13115,
+      "git_blob_sha1": "b72ad77a0d63781d226edcef42c1bda2c24db899",
+      "git_blob_verified": true,
+      "sha256": "4e767f2ca7065986f879d6a462964ecb9c51f575e1d7b010a0f0c5bae10260d4",
+      "all_zip_members_crc_pass": true,
+      "sheet_names": [
+        "Sheet1"
+      ]
+    },
+    {
+      "file": "SleepNet Dataset.xlsx",
+      "url": "https://raw.githubusercontent.com/tcy21414/Smart-Garment-for-Sleep-Monitoring/84543dbd998335866d55a246ef4017d03dac1e27/SleepNet%20Dataset.xlsx",
+      "bytes": 19453675,
+      "git_blob_sha1": "2bf812ef833e2f85fe5cefbcdb49b5509d603b24",
+      "git_blob_verified": true,
+      "sha256": "03ee776b8103cefba830b8db242875aab1bfd0638aefe0ba31890c1554de7fb2",
+      "all_zip_members_crc_pass": true,
+      "sheet_names": [
+        "Sheet1"
+      ]
+    }
+  ],
+  "all_public_workbooks_completely_parsed": true,
+  "main_workbook": {
+    "data_segments": 2119,
+    "header_rows": 1,
+    "columns": 1001,
+    "signal_values_per_segment": 1000,
+    "sampling_hz_from_author": 100,
+    "duration_seconds_from_author": 10,
+    "signal_type": "Single selected normalized laryngeal strain sensor",
+    "class_counts": {
+      "nasal_breath": 728,
+      "oral_breath": 701,
+      "snoring": 262,
+      "bruxism": 180,
+      "CSA": 102,
+      "OSA": 146
+    },
+    "nonempty_cells_scanned": 2122120,
+    "nonfinite_numeric_cells": 0,
+    "formula_cells": 0
+  },
+  "auxiliary_workbook": {
+    "osa_simulation_trial_rows": 146,
+    "header_rows": 1,
+    "explanatory_note_rows": 1,
+    "columns": [
+      "corresponding sample",
+      "SpO2_baseline (%)",
+      "SpO2_min (%)",
+      "SpO2_max (%)"
+    ],
+    "continuous_synchronized_spo2": false,
+    "note": "Author note explicitly defines baseline/min/max values at simulation-trial level, not a synchronized time series."
+  },
+  "original_night_count_verified": 0,
+  "admitted_event_records": 0,
+  "native_quartet_available": false,
+  "anchored_original_event_intervals_available": false,
+  "original_acquisition_dedup_performed": false,
+  "physical_psg_qc_performed": false,
+  "current_reader_adaptation_performed": false,
+  "reason": "Acquisition/modality/clock contract fails before physiological QC and cross-cohort waveform dedup. File integrity and complete XML parsing do not establish experiment readiness.",
+  "license_note": "Repository MIT file describes software; no broader raw-data redistribution permission inferred. Public evidence contains hashes and aggregate schema only."
+}

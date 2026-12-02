@@ -1,0 +1,1896 @@
+{
+  "protocol": "native_current_window_v1",
+  "time_utc": "2026-11-29T15:40:38.580994+00:00",
+  "status": "PASSED",
+  "parameters": 84082,
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.1.2",
+  "actual_interfaces": [
+    "timebase_window_current_v1.train.build",
+    "train.loader",
+    "train.predict_dataset",
+    "train.original_weights",
+    "train.focal"
+  ],
+  "current_project_source_pins": {
+    "baseline_reproduction/timebase_window_current_v1/data.py": "c184289f01b33098e3726fec721871ee0e536bc370fdc3fe5851a8db591194de",
+    "baseline_reproduction/timebase_window_current_v1/train.py": "9976b5b0b764f8894a66ea11d10608ad5d0f89e272bf136071cc14ccb04ee275",
+    "baseline_reproduction/timebase_window_current_v1/vendor_timebase.py": "8e7213f425dce62eecd00f73f280c47fd2f4206bf39c2240c47068e28e6dc7a3",
+    "baseline_reproduction/timebase_window_delivery_v1/inputs.py": "b8ffb8483dd6209f684ff3aa036195fd0d0b8993d49866f9f7e07c13d929d232",
+    "timebase/context_model.py": "da8905aa89a4544aa07e6b357f7ecf206d881d926306b97f7a1ee0127b189313"
+  },
+  "published_source_pins": {
+    "experiment_ready/common.py": "c1e455001e530b3150d2fe094ecf2b483537e9a4345843125a7f70279869fb89",
+    "experiment_ready/reader.py": "616f20ee5a2b71e59af66c5dcab11bbc527c0abcffed7eec7d216207c50991df",
+    "experiment_ready/prepare.py": "d999aaee3acc6c99295c8b6e242cb0fcfd3236075ccedd45fcff51528412b7c6",
+    "experiment_ready/test_contract.py": "16179084e44a06176ed2196cc575d961e72ba38e6a57fc29c91cc2813d3ed529",
+    "experiment_ready/__init__.py": "fe277bdcdd06b5c3c033530526fa8242a23c4dcf8c06b81e5561fc1643939d37",
+    "experiment_ready/provisional_registry.jsonl": "85832c9f10293d75b5298ef6ef840ceaa55434d1469cf4a5cdaed4558a6616dc",
+    "experiment_ready/evidence/source_events.jsonl": "0309c9ac7d4bb3324e7b045d81215bcc71569fef76fe6638871f9be442212dcc",
+    "experiment_ready/evidence/source_records.jsonl": "c63e5648f9442b3abae0dba1a0abf527c87e91130cfcaafc24492c9d437b9f9e"
+  },
+  "admission_sha256": "476d0c23cdeb142d76b7f0f85270f251e80bff9bf1906ef8002c2ac2ef49e596",
+  "registry_sha256": "94f0333997b9ce9de496b11bb5da8353023d0cffc24dbfb08daea0717de2b9df",
+  "admission_evidence": [
+    {
+      "kind": "source_clock",
+      "path": "experiment_ready/evidence/source_records.jsonl",
+      "sha256": "c63e5648f9442b3abae0dba1a0abf527c87e91130cfcaafc24492c9d437b9f9e"
+    },
+    {
+      "kind": "duplicate_screen",
+      "path": "experiment_ready/evidence/mesa_mros_duplicate_screen.json",
+      "sha256": "85a3797cba840b42da953ef1f3b5fd8b0010496ffdc9c90b39c2520d5fbb6c6f"
+    },
+    {
+      "kind": "additional_source_signal_quality",
+      "path": "experiment_ready/evidence/new_candidate_signal_review.json",
+      "sha256": "b6facf82af06a050190bef4a2962843bf8328b83cb98ee20c4f85da1ed3037f5"
+    }
+  ],
+  "gpu_used": false,
+  "training_performed": false,
+  "optimizer_created": false,
+  "checkpoint_loaded": false,
+  "sealed_cohort_signals_or_labels_read": false,
+  "model_initialization": "Fresh seed42; finite outputs are software compatibility, not performance",
+  "scope": "All finally admitted records: first/middle/last supervised windows plus one of each available class; inference first/last. Full-window mathematical audit is separate.",
+  "records": [
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb002",
+      "supervised_windows_available": 2060,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1483795940876007,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb003",
+      "supervised_windows_available": 2458,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "focal_loss": 0.34885576367378235,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb005",
+      "supervised_windows_available": 2264,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.17434529960155487,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb006",
+      "supervised_windows_available": 2083,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.16396482288837433,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb007",
+      "supervised_windows_available": 2251,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.16592176258563995,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb008",
+      "supervised_windows_available": 1981,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.13763853907585144,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb009",
+      "supervised_windows_available": 2587,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1139153391122818,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb010",
+      "supervised_windows_available": 2532,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15510649979114532,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb011",
+      "supervised_windows_available": 2516,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.11475436389446259,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb012",
+      "supervised_windows_available": 2402,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15301856398582458,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb013",
+      "supervised_windows_available": 2246,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.18776759505271912,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb014",
+      "supervised_windows_available": 2134,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.135279580950737,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb015",
+      "supervised_windows_available": 2506,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.09660933166742325,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb017",
+      "supervised_windows_available": 2181,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15283599495887756,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb018",
+      "supervised_windows_available": 2281,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "focal_loss": 0.10360390692949295,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb019",
+      "supervised_windows_available": 2368,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.24200376868247986,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb020",
+      "supervised_windows_available": 2071,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.12271323055028915,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb021",
+      "supervised_windows_available": 2512,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.18177740275859833,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb022",
+      "supervised_windows_available": 2173,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.22599735856056213,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb023",
+      "supervised_windows_available": 2356,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.10809154808521271,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb024",
+      "supervised_windows_available": 2528,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1552809327840805,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb025",
+      "supervised_windows_available": 1943,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "focal_loss": 0.28399068117141724,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb026",
+      "supervised_windows_available": 2328,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.3223884701728821,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb027",
+      "supervised_windows_available": 2355,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.21282543241977692,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "UCDDB",
+      "record_id": "ucddb028",
+      "supervised_windows_available": 1977,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.16015629470348358,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN3",
+      "supervised_windows_available": 2382,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1557009518146515,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN4",
+      "supervised_windows_available": 2696,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "focal_loss": 0.40095585584640503,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN5",
+      "supervised_windows_available": 1826,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.14863410592079163,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN6",
+      "supervised_windows_available": 1705,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.14895696938037872,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN7",
+      "supervised_windows_available": 2243,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.12427771836519241,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN8",
+      "supervised_windows_available": 1615,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.25657060742378235,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN9",
+      "supervised_windows_available": 1494,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.14614371955394745,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN10",
+      "supervised_windows_available": 579,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.11481384187936783,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN12",
+      "supervised_windows_available": 2349,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15228824317455292,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN13",
+      "supervised_windows_available": 1964,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "focal_loss": 5.466909408569336,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN15",
+      "supervised_windows_available": 1237,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.1546616405248642,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN16",
+      "supervised_windows_available": 1751,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.132024347782135,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN17",
+      "supervised_windows_available": 2245,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "focal_loss": 0.29633116722106934,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN21",
+      "supervised_windows_available": 1172,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.12667357921600342,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN22",
+      "supervised_windows_available": 1436,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.11682653427124023,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN23",
+      "supervised_windows_available": 1635,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.14009130001068115,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN24",
+      "supervised_windows_available": 2107,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "focal_loss": 0.4520062208175659,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN25",
+      "supervised_windows_available": 1757,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "focal_loss": 0.28659945726394653,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN26",
+      "supervised_windows_available": 2362,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "focal_loss": 0.1820795089006424,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN29",
+      "supervised_windows_available": 1499,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "focal_loss": 0.2319404035806656,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN30",
+      "supervised_windows_available": 2610,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1822718232870102,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN31",
+      "supervised_windows_available": 1571,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.12421214580535889,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN32",
+      "supervised_windows_available": 1518,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.13309361040592194,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN33",
+      "supervised_windows_available": 1371,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15809482336044312,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN34",
+      "supervised_windows_available": 2672,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.18205063045024872,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN35",
+      "supervised_windows_available": 2137,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.11968573927879333,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN36",
+      "supervised_windows_available": 1609,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.13567230105400085,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN37",
+      "supervised_windows_available": 770,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "focal_loss": 0.21166640520095825,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN38",
+      "supervised_windows_available": 2366,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.14459168910980225,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN39",
+      "supervised_windows_available": 1164,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "focal_loss": 0.1858399361371994,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN40",
+      "supervised_windows_available": 2259,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "focal_loss": 0.3210534453392029,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN41",
+      "supervised_windows_available": 1798,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.33596107363700867,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN43",
+      "supervised_windows_available": 1309,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.12980516254901886,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN44",
+      "supervised_windows_available": 1454,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.18430684506893158,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN45",
+      "supervised_windows_available": 2117,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.19294893741607666,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN46",
+      "supervised_windows_available": 911,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.2848227918148041,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN47",
+      "supervised_windows_available": 2385,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.13613712787628174,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN48",
+      "supervised_windows_available": 1088,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.14930179715156555,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN49",
+      "supervised_windows_available": 620,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.2570208013057709,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN50",
+      "supervised_windows_available": 1670,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.13297252357006073,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN51",
+      "supervised_windows_available": 1811,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.11949747800827026,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN52",
+      "supervised_windows_available": 1996,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1339905560016632,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN53",
+      "supervised_windows_available": 1328,
+      "selected_supervised_windows_forwarded": 3,
+      "tested_targets": [
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.06653784215450287,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN54",
+      "supervised_windows_available": 2119,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1236732006072998,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN55",
+      "supervised_windows_available": 1356,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15032386779785156,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN56",
+      "supervised_windows_available": 2338,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.13913196325302124,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN58",
+      "supervised_windows_available": 1327,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.14615415036678314,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN59",
+      "supervised_windows_available": 1383,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.11798126250505447,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN60",
+      "supervised_windows_available": 2344,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.16599103808403015,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN61",
+      "supervised_windows_available": 1416,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "focal_loss": 0.26742634177207947,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN62",
+      "supervised_windows_available": 1162,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "focal_loss": 0.18104209005832672,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN63",
+      "supervised_windows_available": 2049,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.11812708526849747,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN64",
+      "supervised_windows_available": 1687,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.21582353115081787,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN65",
+      "supervised_windows_available": 583,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.22646185755729675,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN66",
+      "supervised_windows_available": 1850,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.2591322660446167,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN67",
+      "supervised_windows_available": 1793,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.2966967821121216,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN68",
+      "supervised_windows_available": 2029,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.1958925873041153,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN69",
+      "supervised_windows_available": 1056,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.2348150908946991,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN70",
+      "supervised_windows_available": 1804,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.12300928682088852,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN71",
+      "supervised_windows_available": 489,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.18301190435886383,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN72",
+      "supervised_windows_available": 2700,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.1307014673948288,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN73",
+      "supervised_windows_available": 1298,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.10965004563331604,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN74",
+      "supervised_windows_available": 2216,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.1331864297389984,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN75",
+      "supervised_windows_available": 2581,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1138540655374527,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN76",
+      "supervised_windows_available": 1196,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.11046960204839706,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN77",
+      "supervised_windows_available": 2349,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.18697644770145416,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN78",
+      "supervised_windows_available": 785,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.09893885999917984,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN79",
+      "supervised_windows_available": 1094,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "focal_loss": 0.18442100286483765,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN80",
+      "supervised_windows_available": 2134,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "focal_loss": 0.2418467104434967,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN81",
+      "supervised_windows_available": 2363,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "focal_loss": 0.20021021366119385,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN82",
+      "supervised_windows_available": 1800,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1501035988330841,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN83",
+      "supervised_windows_available": 3084,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.11249209940433502,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN84",
+      "supervised_windows_available": 1853,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.1116936057806015,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN85",
+      "supervised_windows_available": 1887,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.13375705480575562,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN86",
+      "supervised_windows_available": 1885,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15404018759727478,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN87",
+      "supervised_windows_available": 2581,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.18137910962104797,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN88",
+      "supervised_windows_available": 1524,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15784476697444916,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN90",
+      "supervised_windows_available": 629,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "focal_loss": 0.1982075273990631,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN91",
+      "supervised_windows_available": 1167,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.15364475548267365,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN92",
+      "supervised_windows_available": 1947,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "focal_loss": 0.21633975207805634,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN93",
+      "supervised_windows_available": 2575,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "focal_loss": 0.28718137741088867,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN94",
+      "supervised_windows_available": 2381,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "focal_loss": 0.19275681674480438,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN95",
+      "supervised_windows_available": 1984,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.12001774460077286,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN96",
+      "supervised_windows_available": 1264,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.1652088165283203,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN97",
+      "supervised_windows_available": 2016,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.17268408834934235,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN98",
+      "supervised_windows_available": 2096,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.14815226197242737,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN99",
+      "supervised_windows_available": 1659,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "focal_loss": 0.12704426050186157,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    },
+    {
+      "dataset_id": "isleeps_combined",
+      "record_id": "SN100",
+      "supervised_windows_available": 959,
+      "selected_supervised_windows_forwarded": 4,
+      "tested_targets": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "focal_loss": 0.08907436579465866,
+      "inference_windows_forwarded": 2,
+      "actual_predict_dataset_passed": true,
+      "signal_npz_unchanged": true
+    }
+  ],
+  "admitted_records_tested": 113,
+  "supervised_windows_forwarded": 451,
+  "inference_windows_forwarded": 226,
+  "alias_SN28_rejected": "SELECTED_PERSON_MISSING_FROM_REGISTRY",
+  "canonical_SN15_accepted": true,
+  "source_signal_quality_HOLD_records_rejected": {
+    "SN42": {
+      "registry.jsonl:supervised": "SELECTED_PERSON_MISSING_FROM_REGISTRY",
+      "inference_registry.jsonl:inference": "SELECTED_PERSON_MISSING_FROM_REGISTRY",
+      "all_records.jsonl:supervised": "SELECTED_RECORD_ON_HOLD:SN42",
+      "all_records.jsonl:inference": "SELECTED_RECORD_ON_HOLD:SN42"
+    },
+    "SN57": {
+      "registry.jsonl:supervised": "SELECTED_PERSON_MISSING_FROM_REGISTRY",
+      "inference_registry.jsonl:inference": "SELECTED_PERSON_MISSING_FROM_REGISTRY",
+      "all_records.jsonl:supervised": "SELECTED_RECORD_ON_HOLD:SN57",
+      "all_records.jsonl:inference": "SELECTED_RECORD_ON_HOLD:SN57"
+    }
+  },
+  "UCD_manual_sleep_AHI_hold_enforced": "MANUAL_SLEEP_CLOCK_OR_AHI_REFERENCE_ON_HOLD",
+  "actual_inference_label_array_guard_passed": true,
+  "scientific_limitations": [
+    "Native apnea/hypopnea qualification is not asserted equivalent to AHI3A.",
+    "iSLEEPS known supervision is sleep restricted; wake and unknown are not negative.",
+    "Manual sleep coverage uses all inference targets, not supervised-window counts.",
+    "The old frozen run wrapper and existing split are untouched; use this independent dataset with explicit people.",
+    "No model accuracy, calibrated threshold, complete-night AHI, or cross-cohort independence is established."
+  ]
+}

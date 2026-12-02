@@ -1,0 +1,220 @@
+{
+  "checked_UTC": "2026-12-01T07:11:02.931322+00:00",
+  "status": "SOURCE_REVIEWS_NOT_NEW_ADMISSIONS",
+  "repositories_reviewed": 8,
+  "full_text_files_retrieved": 11,
+  "all_full_text_git_blob_hashes_verified": true,
+  "reviews": [
+    {
+      "work_id": "GH146-LPSGM",
+      "repo": "reginaldlong/LPSGM",
+      "source_url": "https://github.com/reginaldlong/LPSGM",
+      "status": "SOFTWARE_REUSES_EXISTING_OR_CONTROLLED_STAGE_COHORTS",
+      "finding": "Author README describes EEG/EOG/Chin sleep staging across known public/controlled sources and private cohorts. The data entry is a 40-byte symlink to an author-local processed-data directory. Weight download links are not original PSG releases. No new application-free native respiratory quartet/manual-event release is established.",
+      "tree_complete": true,
+      "tree_entries": 138,
+      "returned_tree_reference_sha": "e631f50b6b56741ec855a0d5dd2308e9ea1913bf",
+      "tree_inventory_sha256": "5e8bdd3a1d42116ea8981c5d36ca15447fde8f2ba541534dc5773cb05eda4317",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "reginaldlong/LPSGM",
+          "source_path": "README.md",
+          "git_blob_sha": "e8ffa756b5b1e82155e85a60ab9dae97382d7c7d",
+          "expected_bytes": 10492,
+          "actual_sha256": "b159faadd7357801595d7f41acdd2cb6a730f12ae07b2a542111690f6141bbcc",
+          "actual_git_blob_sha": "e8ffa756b5b1e82155e85a60ab9dae97382d7c7d"
+        },
+        {
+          "repo": "reginaldlong/LPSGM",
+          "source_path": "data",
+          "git_blob_sha": "3e01b0906689619f3a1ff3de8af3650980de99b8",
+          "expected_bytes": 40,
+          "actual_sha256": "d2cdb405560976dca68db9bf8096590c1bdb5e814f0f28b9618c7b21d6045947",
+          "actual_git_blob_sha": "3e01b0906689619f3a1ff3de8af3650980de99b8"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH146-SOMNOTATE",
+      "repo": "pantelisantonoudiou/somnotate",
+      "source_url": "https://github.com/pantelisantonoudiou/somnotate",
+      "status": "ANIMAL_VIGILANCE_SOFTWARE_NOT_HUMAN_RESPIRATORY_RELEASE",
+      "finding": "Author paper/software describes experimental animal vigilance scoring using EEG/EMG/LFP. Human applicability is not an additional human PSG cohort release. Linked Zenodo 10200481 landing retrieval failed in this round; its archive was not inspected. Existing forks do not create additional original acquisitions.",
+      "tree_complete": true,
+      "tree_entries": 31,
+      "returned_tree_reference_sha": "086353786433b4f3c8c62091a7a9f10483e122b1",
+      "tree_inventory_sha256": "8d901c8b4df33ce55fdd05ed7648d1342810651c5ba13e1d905bd2735297a3bd",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "pantelisantonoudiou/somnotate",
+          "source_path": "README.md",
+          "git_blob_sha": "e8db7a05d30e90cbe5aba81a62c4c47a91f7d17c",
+          "expected_bytes": 25638,
+          "actual_sha256": "1763892279392dcba90a29ab8b3884618c4d51aab972a1919f7cf09b21b7ce79",
+          "actual_git_blob_sha": "e8db7a05d30e90cbe5aba81a62c4c47a91f7d17c"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH146-NIMHANS_ANALYSIS",
+      "repo": "Saynin-728/PSG-sleep-data-analysis",
+      "source_url": "https://github.com/Saynin-728/PSG-sleep-data-analysis",
+      "status": "INSTITUTIONAL_ORIGINALS_EXPLICITLY_NOT_INCLUDED",
+      "finding": "Complete four-entry tree comprises README and three notebooks. Author describes approximately 88 NIMHANS patients but explicitly excludes raw EDF/XLSX for institutional privacy. No application-free original PSG download is supplied. Identity with iSLEEPS is not established; no duplicate or additional-record claim is made.",
+      "tree_complete": true,
+      "tree_entries": 4,
+      "returned_tree_reference_sha": "0741fc3dc63bad9223338e37b127ce79419f771f",
+      "tree_inventory_sha256": "4fa3e8f6ec77f7dda1090b2c7a7b8f2ed2d3e3c382520ef8d477aabb5791a3c7",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "Saynin-728/PSG-sleep-data-analysis",
+          "source_path": "README.md",
+          "git_blob_sha": "ac90de1049e97f9d8fa3d51e4893e60436a305e9",
+          "expected_bytes": 6496,
+          "actual_sha256": "c4fa9c4e5734c06b010600f7d7346179822a04996866f92c3878660fddc6e478",
+          "actual_git_blob_sha": "ac90de1049e97f9d8fa3d51e4893e60436a305e9"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH146-EEG_OSCILLATIONS",
+      "repo": "mickeyrice/EEG_oscillations",
+      "source_url": "https://github.com/mickeyrice/EEG_oscillations",
+      "status": "KNOWN_DREEM_EEG_CHALLENGE_NOT_RESPIRATORY_QUARTET",
+      "finding": "Two-entry repository contains README and notebook for known ENS/Dreem EEG slow-oscillation prediction. No new original Flow/SpO2/Thor/Abdo release with manual respiratory intervals is established. Notebook was not executed.",
+      "tree_complete": true,
+      "tree_entries": 2,
+      "returned_tree_reference_sha": "30c20f64f39568c68983db3adc1b32f2ab561640",
+      "tree_inventory_sha256": "42ef02a1616de87df4a761e1c2f2636444b3aea0a42a3c0d30aaacdcb87aacf7",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "mickeyrice/EEG_oscillations",
+          "source_path": "README.md",
+          "git_blob_sha": "2033545e1646686ec979325e05be2e5bf5894ae1",
+          "expected_bytes": 3259,
+          "actual_sha256": "8ef513a93ffbbb07c3ff98b8422cf89294c189f01af0a74282002cefd3dd4cae",
+          "actual_git_blob_sha": "2033545e1646686ec979325e05be2e5bf5894ae1"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH146-AGENTIC_SLEEP",
+      "repo": "MahsaKeikha/agentic_sleep_research",
+      "source_url": "https://github.com/MahsaKeikha/agentic_sleep_research",
+      "status": "WORKFLOW_SOFTWARE_NO_ORIGINAL_PSG_RELEASE",
+      "finding": "Complete tree and README describe agent workflows, governance and small software fixtures. No original PSG/manual respiratory-event cohort release is supplied. Repository instructions/prompts were treated only as source content; none were executed or adopted.",
+      "tree_complete": true,
+      "tree_entries": 53,
+      "returned_tree_reference_sha": "4635c5c3b5719edd57b24dcfdb4ebb48af407c1c",
+      "tree_inventory_sha256": "7623291559f04d1492666388bbd8e63b1537051938de5776bbd9e149eaaa24f6",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "MahsaKeikha/agentic_sleep_research",
+          "source_path": "README.md",
+          "git_blob_sha": "990648dfbfffa1a4594696599b31b12f1fccc2ac",
+          "expected_bytes": 19850,
+          "actual_sha256": "1e1ce2d63e78d1523af7ce90bf1897562c092756dec7e2cb3eec29c5832be6b2",
+          "actual_git_blob_sha": "990648dfbfffa1a4594696599b31b12f1fccc2ac"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH146-PNEUMA",
+      "repo": "ericrenone/PNEUMA",
+      "source_url": "https://github.com/ericrenone/PNEUMA",
+      "status": "CONCEPTUAL_DOCUMENT_NO_DATA_RELEASE",
+      "finding": "Complete one-entry repository contains a conceptual breathing document. No original signal objects or respiratory-event annotations are released; scientific claims in the essay were not used as dataset evidence.",
+      "tree_complete": true,
+      "tree_entries": 1,
+      "returned_tree_reference_sha": "f48623f312362ce1bbf03af976f0ee81f2dd8177",
+      "tree_inventory_sha256": "c3149490600e1d9c2383aa8a3306bc1146d5968621930085c6a554636363cf40",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "ericrenone/PNEUMA",
+          "source_path": "README.md",
+          "git_blob_sha": "2276dc6bab49586d4789db74e415707c3c21b76f",
+          "expected_bytes": 47903,
+          "actual_sha256": "986209f44cf4224842820ba6b7e83d1cb456a9e06784887a11af12b03f1cb544",
+          "actual_git_blob_sha": "2276dc6bab49586d4789db74e415707c3c21b76f"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH146-DOSED_FORK",
+      "repo": "neergaard/dosed",
+      "source_url": "https://github.com/neergaard/dosed",
+      "status": "ALIAS_DREEM_SPINDLE_DETECTION_SOFTWARE",
+      "finding": "Known DOSED fork describes 21 Dreem acquisitions with two central EEG channels and spindle labels. Complete tree contains software and support figures, not a new native respiratory-quartet cohort. Existing study records and fork versions are not new respiratory-event originals.",
+      "tree_complete": true,
+      "tree_entries": 68,
+      "returned_tree_reference_sha": "ef1a0f9e924484ddcf69c00c4923c9700a125997",
+      "tree_inventory_sha256": "78b98e5059f4c5fd334d3e4d13dcb7a40e796cce34050cf6bfdf29f97e6afa40",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "neergaard/dosed",
+          "source_path": "README.md",
+          "git_blob_sha": "1cfc57e1447f7431fa953c53752b684634a0f38f",
+          "expected_bytes": 4198,
+          "actual_sha256": "b12a4b43aa730d4fd0b40c1d5e6d1a1c058d99c3be3c4aea70599dfcd296e31b",
+          "actual_git_blob_sha": "1cfc57e1447f7431fa953c53752b684634a0f38f"
+        }
+      ],
+      "admitted_original_records": 0
+    },
+    {
+      "work_id": "GH146-BOAS_JSONLD",
+      "repo": "OpenNeuroDatasets-JSONLD/ds005555",
+      "source_url": "https://github.com/OpenNeuroDatasets-JSONLD/ds005555",
+      "status": "ALIAS_EXISTING_BOAS_STAGE_ONLY_MIRROR",
+      "finding": "README and dataset_description identify the existing BOAS/OpenNeuro ds005555 release (128 sessions, 100 people). Retrieved PSG events dictionary describes stage_hum/stage_ai and 30-second epochs. Git-annex pointers and JSON-LD mirror/scorer versions are not new acquisitions or manual respiratory intervals. Prior BOAS audit remains applicable; binaries were not redownloaded.",
+      "tree_complete": true,
+      "tree_entries": 1675,
+      "returned_tree_reference_sha": "9a041cf874b855d6eaff2c4559d7b01213473e65",
+      "tree_inventory_sha256": "487b170d1373f58d42285019d676a2c6559f9ef78642da337cefe6bc7285fe09",
+      "full_readme_retrieved": true,
+      "text_evidence": [
+        {
+          "repo": "OpenNeuroDatasets-JSONLD/ds005555",
+          "source_path": "README",
+          "git_blob_sha": "a94a598e8127c680a1b48df7a60879d6bc0723ef",
+          "expected_bytes": 8202,
+          "actual_sha256": "b89974ac3e6713f4f2a45636703ab918b0c230926de9ce51707bc156cbd5c0e6",
+          "actual_git_blob_sha": "a94a598e8127c680a1b48df7a60879d6bc0723ef"
+        },
+        {
+          "repo": "OpenNeuroDatasets-JSONLD/ds005555",
+          "source_path": "dataset_description.json",
+          "git_blob_sha": "9fb68c8c3c8c83c54b7806e3f14f67bf5805b4a1",
+          "expected_bytes": 1521,
+          "actual_sha256": "a12b8ef9315a90656d499a595d0871060f0d8446acb8b1ac8cd617ec1be804f2",
+          "actual_git_blob_sha": "9fb68c8c3c8c83c54b7806e3f14f67bf5805b4a1"
+        },
+        {
+          "repo": "OpenNeuroDatasets-JSONLD/ds005555",
+          "source_path": "sub-1/eeg/sub-1_task-Sleep_acq-psg_events.json",
+          "git_blob_sha": "f135597da1903eb35a6d9f8e30808b57d18380b1",
+          "expected_bytes": 1022,
+          "actual_sha256": "ee8319645a2baec48ea1ed13c0d88bc74dc157c5771a248a24e0e51de337be5f",
+          "actual_git_blob_sha": "f135597da1903eb35a6d9f8e30808b57d18380b1"
+        }
+      ],
+      "admitted_original_records": 0
+    }
+  ],
+  "new_event_admissions_from_repository_search": 0,
+  "untrusted_repository_code_executed": false,
+  "somnotate_failed_primary_retrieval_sha256": "b28b3c1ceabac88413d51e4cea5da1cb64fb215dd49a8447008af6a6c4d34acf"
+}

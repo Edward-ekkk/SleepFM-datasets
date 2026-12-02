@@ -1,0 +1,117 @@
+{
+  "dataset_id": "UCDDB",
+  "source_url": "https://physionet.org/content/ucddb/1.0.0/",
+  "record_count": 25,
+  "decoded_psg_count": 25,
+  "decoded_holter_count": 25,
+  "participant_groups": 25,
+  "file_integrity_checked": 102,
+  "file_integrity_failures": [],
+  "total_psg_hours": 173.36055555555555,
+  "four_channel_signal_compatible_records": 25,
+  "raw_pair_parser_pass_records": 23,
+  "exact_stage_duration_match_records": 0,
+  "out_of_range_event_count": 0,
+  "unparsed_event_count": 0,
+  "native_apnea_hypopnea_event_count": 3318,
+  "full_decoded_psg_duplicates": [],
+  "current_joint_ahi_training_ready_records": 0,
+  "decision": "四导和双任务原始资料候选可解析；经8→32Hz适配、质量mask、旧事件定义与评分时间对齐审计后方可进入新的联合AHI实验。",
+  "critical_mapping": "0 Wake,1 REM,2 N1,3 N2,4 N3,5 N4,6 Artifact,7 Indeterminate；不是常用0W/1N1/2N2/3N3/4R编码。",
+  "event_clock": "事件是钟表时间；须减去每夜EDF起始时间并处理跨午夜。",
+  "holter_caveat": "官方说明真实时间不可用；ucddb002第二第三Holter导重复。全部Holter只算同25人的配对模态。",
+  "raw_files_modified": false,
+  "resampling_performed": false,
+  "source_evidence_urls": [
+    "https://physionet.org/content/ucddb/1.0.0/"
+  ],
+  "raw_pair_readable_with_unknown_label_mask_records": 25,
+  "undocumented_stage_code8_records": [
+    "ucddb008",
+    "ucddb024"
+  ],
+  "undocumented_stage_code8_epochs": 15,
+  "incomplete_sleep_label_tail_seconds_range": [
+    1.0,
+    30.0
+  ],
+  "synchronous_four_channel_constant_records": {
+    "ucddb005": [
+      {
+        "onset_seconds": 11771.0,
+        "duration_seconds": 162.0,
+        "spo2_is_zero": true
+      }
+    ],
+    "ucddb006": [
+      {
+        "onset_seconds": 9564.0,
+        "duration_seconds": 355.0,
+        "spo2_is_zero": true
+      },
+      {
+        "onset_seconds": 17475.0,
+        "duration_seconds": 276.0,
+        "spo2_is_zero": true
+      }
+    ],
+    "ucddb008": [
+      {
+        "onset_seconds": 7732.0,
+        "duration_seconds": 315.0,
+        "spo2_is_zero": true
+      },
+      {
+        "onset_seconds": 13072.0,
+        "duration_seconds": 325.0,
+        "spo2_is_zero": true
+      },
+      {
+        "onset_seconds": 16554.0,
+        "duration_seconds": 472.0,
+        "spo2_is_zero": true
+      }
+    ],
+    "ucddb015": [
+      {
+        "onset_seconds": 18038.0,
+        "duration_seconds": 471.0,
+        "spo2_is_zero": true
+      }
+    ],
+    "ucddb021": [
+      {
+        "onset_seconds": 21518.0,
+        "duration_seconds": 270.0,
+        "spo2_is_zero": true
+      }
+    ],
+    "ucddb023": [
+      {
+        "onset_seconds": 10138.0,
+        "duration_seconds": 327.0,
+        "spo2_is_zero": true
+      }
+    ],
+    "ucddb024": [
+      {
+        "onset_seconds": 25664.0,
+        "duration_seconds": 10.0,
+        "spo2_is_zero": true
+      }
+    ]
+  },
+  "proposed_signal_invalid_seconds": 3173,
+  "proposed_signal_valid_seconds": 620925,
+  "stage_epoch_count": 20789,
+  "label_origin_caveat": "The text hypnograms have no explicit timestamps; alignment at PSG start remains a documented source convention assumption. Final1–30s kept unknown.",
+  "quality_masks_saved": true,
+  "quality_masks_are_proposed_not_existing_frozen_pipeline_outputs": true,
+  "direct_identifier_header_review": {
+    "reviewed_files": 50,
+    "raw_name_birthdate_values_exported": false,
+    "edf_identification_fields_all_blank": true,
+    "mit_nonidentifying_comment_template_all_recognized": null,
+    "scope_limit": "Header patient/recording fields and WFDB comments; not a claim of comprehensive re-identification risk elimination."
+  }
+}
