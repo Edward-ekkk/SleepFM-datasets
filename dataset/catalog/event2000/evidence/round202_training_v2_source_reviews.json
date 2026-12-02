@@ -1,0 +1,80 @@
+{
+  "round": 202,
+  "checked_UTC": "2026-12-02T21:59:18.357429+00:00",
+  "new_worklist_entries": 5,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-ROMERO_HSAT103",
+      "dataset_id": "ROMERO_HSAT103",
+      "title": "Obstructive sleep apnea screening with breathing sounds and respiratory effort: a multimodal deep learning approach",
+      "source_url": "https://www.isca-archive.org/interspeech_2023/romero23_interspeech.html",
+      "doi": "10.21437/Interspeech.2023-209",
+      "status": "HOLD_PAPERS_ONLY_NO_PUBLIC_ORIGINAL_MANIFEST",
+      "finding": "Complete2023 five-page paper and2022 eleven-page accepted paper both describe103 participants/157 HSAT nights with SOMNOtouch RESP and synchronized smartphone sound. University repositories supply papers, not native signal/event files. Matching cohort summaries and cited prior method suggest related use, but individual recording identity is unverified without originals. Neither study size nor30-second segments count toward admission.",
+      "next_step": "Consider only an official original signal/manual-event release. Prior2022 paper is related provenance evidence; no record-level equivalence or additional collection count inferred.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-FAH_CMH_OSASS2021",
+      "dataset_id": "FAH_CMH_OSASS2021",
+      "title": "Deep Learning for Diagnosis and Classification of Obstructive Sleep Apnea: A Nasal Airflow-Based Multi-Resolution Residual Network",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7966385/",
+      "doi": "10.2147/NSS.S297856",
+      "status": "HOLD_NO_PUBLIC_ORIGINAL_MANIFEST_CODE_MODEL_ON_REQUEST",
+      "finding": "Complete official PMC article describes405 FAH and45 CMH clinical PSGs acquired with Embla N7000, including the required physiological modalities and manual scoring. Its sharing statement offers code/model by author request; it does not provide a public original recording/event manifest. No raw signals, clocks, quality or participant dedup verified. Publisher403 avoided by reading the independently open PMC article, not restricted originals.",
+      "next_step": "Follow only a public native waveform/manual-event release; no author application or study-count admission.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-SOOMIRANG2025",
+      "dataset_id": "SOOMIRANG2025",
+      "title": "An Automated Algorithm for Obstructive Sleep Apnea Detection Using a Wireless Abdomen-Worn Sensor",
+      "source_url": "https://www.mdpi.com/1424-8220/25/8/2412",
+      "doi": "10.3390/s25082412",
+      "status": "HOLD_AUTHOR_REQUEST_ORIGINALS_MANUAL_TRUTH_UNVERIFIED",
+      "finding": "Complete publisher HTML describes37 monitored subjects using ApneaLink Air plus Soomirang under UNISTIRB-24-006-A. Data explicitly require author request. Labels are extracted from ApneaLink software; independent manual event supervision is not established. Same protocol, device and subject count as the previously reviewed2026 JMIR study suggest overlap, but person/record identity is unverified; no original count added.",
+      "next_step": "Related to PRIMARY-JMIR_93351 by device/protocol/IRB; do not assume a second independent cohort or verified identity. No request without a changed public release.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "PRIMARY-RADAR_111334",
+      "dataset_id": "RADAR_111334",
+      "title": "Development of a long-term AI-enabled monitoring device using reliable non-contact sensors for sleep apnea",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S1746809426018884",
+      "doi": "10.1016/j.bspc.2026.111334",
+      "status": "EXCLUDED_PUBLISHER_IDENTIFIES_CONFIDENTIAL_ORIGINALS",
+      "finding": "Indexed primary publisher article describes82 adults with simultaneous PSG and60GHz radar. Publisher availability statement explicitly identifies the underlying data as confidential. A methods/figures supplement is described, but its body was not fetched or verified. Direct article retrieval returned403. No application-free original manifest or native-file validation established.",
+      "next_step": "Outside public-original scope; reopen only on an official release change. No restricted originals or repeated endpoint retry.",
+      "known_source_aliases": []
+    },
+    {
+      "work_id": "GITHUB-FatihBerkeInan/BreathABear",
+      "dataset_id": "GITHUB-FatihBerkeInan/BreathABear",
+      "title": "BreathaBear surface EMG respiratory-effort feasibility study",
+      "source_url": "https://github.com/FatihBerkeInan/BreathABear",
+      "doi": "",
+      "status": "EXCLUDED_AWAKE_EMG_GROUP_SUMMARIES_PRIVATE_ORIGINALS",
+      "finding": "Complete24-entry/17-blob tree and six text blobs verified. Actual CSVs contain ten group-summary rows and an eight-row example manifest. Four-participant/eight-recording awake SCM surface-EMG protocol lasts about five minutes; private source recordings explicitly omitted. No native sleep quartet or manual respiratory event files supplied; no code executed.",
+      "next_step": "No admission from example manifests, group summary rows, short awake EMG protocols or private recordings.",
+      "known_source_aliases": []
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "DC-8a4d5d520925",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567477/",
+      "doi": "10.3390/s25206282",
+      "scope": "Article explicitly reuses PSG-Audio and links the existing official ScienceDB dataset identifier778740145531650048, stating no additional unpublished data. Its reported287 subjects and derived respiratory-cycle predictions are not a new original-file manifest or manual event truth. No extra record count or new waveform dedup claimed.",
+      "canonical_dataset_id": "PSG_AUDIO",
+      "new_original_records": 0
+    }
+  ],
+  "primary_content_evidence": "round202_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Four new native EDFs independently verified. Two complete PDFs/five complete primary HTML documents and one complete GitHub tree/six bound text blobs inspected. Existing PSG-Audio paper reuse identified. Possible related-study overlap retained as unverified identity, not treated as confirmed record dedup.",
+  "not_a_global_exhaustion_claim": true
+}

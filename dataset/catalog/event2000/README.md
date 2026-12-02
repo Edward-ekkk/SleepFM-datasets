@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1361项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1366项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -115,6 +115,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第200轮新增核查5份DCSM完整EDF，累计137/255份；新增680段标注均为睡眠分期，不能充当呼吸事件监督。Dreem保持55/81份，固定下载前缀中暂无新的完整成员。论文原文确认23例分析来自既有UCDDB的25例子集，不增加独立采集记录；另一篇完整Word附件只有方法和汇总表，无原始波形与事件文件。207例Medicair研究需向作者申请，另一项临床决策研究未提供公开原始数据清单。严格准入仍1,108条，差892条。[原始EDF核查](evidence/round200_dcsm_native_body_scope.json)、[论文与附件核查](evidence/round200_primary_content_scope.json)、[来源结论](evidence/round200_training_v2_source_reviews.json)、[候选队列](evidence/round200_metadata_family_routing_scope.json)、[下载状态](evidence/round200_acquisition_scope.json)、[后续步骤](evidence/round200_progress_and_queue.json)。
 
 第201轮新增核查4份DCSM完整EDF和1份DOD-O完整HDF，累计141/255与56/81份；前者新增522段标注均为睡眠分期，后者缺少所需四通道且事件组为空。另完整读取8份公开论文附件：手术研究提供汇总表、报告清单与流程图；腹部传感器研究的原始数据需向作者申请，附件仅有汇总统计和文字修改记录；牙科实验为清醒短时测量；印尼学位论文的公开章节没有原始数据清单，具体队列仍待证实。严格准入仍1,108条，差892条。[原始EDF](evidence/round201_dcsm_native_body_scope.json)、[原始HDF](evidence/round201_dreem_native_body_scope.json)、[附件核查](evidence/round201_primary_content_scope.json)、[来源结论](evidence/round201_training_v2_source_reviews.json)、[候选队列](evidence/round201_metadata_family_routing_scope.json)、[下载状态](evidence/round201_acquisition_scope.json)、[后续步骤](evidence/round201_progress_and_queue.json)。
+
+第202轮新增核查4份DCSM完整EDF，累计145/255份；新增439段标注均为睡眠分期，不能充当呼吸事件监督。Dreem保持56/81份。追查了整夜呼吸声音、临床气流、腹部传感器和雷达研究，以及一个GitHub肌电项目：已公开的材料未提供可直接纳入的原始四通道与事件文件。另确认一篇新论文复用已有PSG-Audio；两组论文的队列相似性仅标为疑似关联，未冒充记录级去重。严格准入仍1,108条，差892条。[原始EDF](evidence/round202_dcsm_native_body_scope.json)、[GitHub文件核查](evidence/round202_github_native_content_scope.json)、[论文及来源关联](evidence/round202_primary_content_scope.json)、[来源结论](evidence/round202_training_v2_source_reviews.json)、[候选队列](evidence/round202_metadata_family_routing_scope.json)、[下载状态](evidence/round202_acquisition_scope.json)、[后续步骤](evidence/round202_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
