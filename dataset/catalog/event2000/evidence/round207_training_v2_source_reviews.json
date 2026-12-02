@@ -1,0 +1,70 @@
+{
+  "round": 207,
+  "checked_UTC": "2026-12-02T23:14:17.689759+00:00",
+  "new_worklist_entries": 4,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-VIGO_CLINICAL_00455",
+      "dataset_id": "VIGO_CLINICAL_SA_DECISION_SUPPORT",
+      "title": "AI-driven clinical decision support for early diagnosis and treatment planning in patients with suspected sleep apnea using clinical and demographic data before sleep studies",
+      "doi": "10.1038/s41533-025-00455-5",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635113/",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_PRIMARY_STUDY_PRIVATE_DATA_NOT_RELEASED",
+      "finding": "Full218187-byte primary HTML reviewed. Hospital-based clinical/demographic clustering uses polygraphy-derived diagnostic indices; Data Availability explicitly says the dataset is private and cannot currently be shared. No public native recording/event manifest found in this article. Published clinical observations are not public PSG originals.",
+      "next_step": "Revisit only an actual application-free original quartet/manual-event release; no author contact or access application."
+    },
+    {
+      "work_id": "PRIMARY-MASOS_03619",
+      "dataset_id": "MASOS_MARTINIQUE_SCREENING",
+      "title": "Screening for obstructive sleep apnea in an Afro-Caribbean Population: The MASOS Study",
+      "doi": "10.1007/s11325-026-03619-w",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999587/",
+      "known_source_aliases": [
+        {
+          "source_url": "https://link.springer.com/article/10.1007/s11325-026-03619-w",
+          "scope": "Publisher/PMC article copies share this exact DOI; not separate cohorts."
+        }
+      ],
+      "status": "EXCLUDED_AUTHOR_REQUEST_REQUIRED_NO_PUBLIC_ORIGINALS",
+      "finding": "Full218289-byte PMC article reviewed after the ordinary publisher response returned a3038-byte client-challenge page. Adult Martinique study compares screening questionnaires against home respiratory polygraphy. Data Availability offers data through the corresponding author on reasonable request, not an immediate original-file download. No native waveform/time/event/quality validation or participant/baseline dedup.",
+      "next_step": "Do not count134 published study participants as downloaded records. Revisit a changed official original-file release; no challenge workaround or author application."
+    },
+    {
+      "work_id": "PRIMARY-BERN_SLEEP_WAKE_REGISTRY",
+      "dataset_id": "BERN_SLEEP_WAKE_REGISTRY",
+      "title": "The Bern Sleep-Wake Registry: A 25-year multimodal resource for data-driven sleep medicine",
+      "doi": "10.64898/2026.10.09.26364965",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.10.09.26364965v1.full",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_REQUEST_AND_DATA_TRANSFER_AGREEMENT_REQUIRED",
+      "finding": "Full331433-byte primary HTML plus current supplement/data-code pages reviewed. Authors require a reasonable request and data transfer agreement for external sharing. Complete185131-byte public supplementary PDF read across all4pages: seven parameter/schema tables, no embedded originals. Event-level diagnosis describes visit-level clinical classification, not timed apnea labels. Registry totals and variable names do not establish publicly downloadable PSG originals.",
+      "next_step": "Keep public schema documentation separate from original acquisition counts. Revisit only application-free native quartet and manual event release; no access request."
+    },
+    {
+      "work_id": "PRIMARY-AF_POLYGRAPHY_758548",
+      "dataset_id": "AF_POLYGRAPHY_DEVICE_COMPARISON",
+      "title": "Cardiorespiratory Polygraphy for Detection of Obstructive Sleep Apnea in Patients With Atrial Fibrillation",
+      "doi": "10.3389/fcvm.2021.758548",
+      "source_url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2021.758548/full",
+      "known_source_aliases": [
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8669303/",
+          "scope": "Exact same DOI/primary article; not an additional cohort."
+        }
+      ],
+      "status": "HOLD_AUTHOR_MEDIATED_DATA_NO_DIRECT_NATIVE_RELEASE",
+      "finding": "Full775373-byte journal HTML and198844-byte PMC copy reviewed as one study. Study compares three PG devices with PSG and repeated home measurements in100 AF patients. Availability text promises sharing by authors, without an application-free native download. Linked Data_Sheet_1.docx returned1817-byte proof-of-work HTML, not a DOCX; it was not executed, bypassed or counted as an inspected attachment. Article labels its supplements as tables/figure/annex, but actual supplement content remains unverified. No native channels/clocks/events/quality or person/baseline dedup performed.",
+      "next_step": "Retain as nonadmitted author-mediated lead. Do not count100participants, repeated PG tests or two article copies as verified samples. Revisit changed public original-file evidence."
+    }
+  ],
+  "existing_source_alias_updates": [],
+  "primary_content_evidence": "round207_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Six new full EDFs and one HDF independently checked; explicit complete-EDF hash union adds separate pilot to168-file comparison. Four new primary studies reviewed through five full articles plus a four-page native supplement. Clinical cohorts require author-mediated access or are private; no publicly downloaded original quartets/events.",
+  "not_a_global_exhaustion_claim": true
+}
