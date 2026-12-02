@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1149项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1170项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -45,6 +45,8 @@
 第165轮补查Sentec全部110份完整XLSX：107份含时间样本、3份只有表头，共3,583,358行；逐行时间为1Hz，但均缺Flow/Thor/Abdo和呼吸事件标注，零准入。另核查一篇新预印本，公开的是既有队列的衍生结果。DCSM剩余254份完整EDF已启动下载和内嵌注释检查，复用了此前1份完整试点；Dreem两包也继续下载。未完成的文件尚不计数，当前仍为1,108/2,000条。见[来源结论](evidence/round165_training_v2_source_reviews.json)、[110文件和完整时间列证据](evidence/round165_sentec_all110_schema_time_review.json)、[DCSM实际任务](evidence/round165_dcsm_full_edf_acquisition.json)、[Dreem状态](evidence/round165_dreem_live_snapshot.json)与[后续清单](evidence/round165_progress_and_queue.json)。
 
 第166轮核查20个GitHub仓库和3份论文配套发布：125份AP导出文件与既有版本完全相同；另检查52个文件路径（含重复CSV、2份LFS指针和1份编码修复README）及3份完整官方附件，未发现新的合格原始记录。DCSM新增4份完整EDF的603条注释均为睡眠分期，与对应时间轴一致；加上既有试点，目前完整注释检查覆盖5/255份，不能据此外推剩余文件。Dreem及DCSM下载继续运行，当前计数仍为1,108/2,000。见[逐来源结论](evidence/round166_training_v2_source_reviews.json)、[哈希和重复证据](evidence/round166_github_integrity_and_duplicate_review.json)、[文件结构](evidence/round166_github_payload_review.json)、[论文附件](evidence/round166_primary_payload_review.json)、[完整EDF范围](evidence/round166_acquisition_scope.json)及[后续清单](evidence/round166_progress_and_queue.json)。
+
+第167轮核查20个GitHub来源及1个Hugging Face发布：DOSED两个完整HDF5试点各为6分钟双通道EEG与纺锤波标注，六个分支的12条路径重复这两个文件；Hugging Face全部32个数据JSON和README已校验，实际为既有队列衍生统计与3条合成演示信号，没有新原始PSG。DCSM又完成4份完整EDF注释检查，当前覆盖9/255份，仍只有睡眠分期；剩余246份继续下载检查，不能据试点外推。当前严格准入1,108/2,000条不变。见[来源结论](evidence/round167_training_v2_source_reviews.json)、[完整文件与去重证据](evidence/round167_github_integrity_and_fixture_review.json)、[Hugging Face文件核查](evidence/round167_huggingface_snapshot_review.json)、[完整EDF范围](evidence/round167_acquisition_scope.json)和[后续清单](evidence/round167_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

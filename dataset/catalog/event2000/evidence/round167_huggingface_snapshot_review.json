@@ -1,0 +1,1110 @@
+{
+  "checked_UTC": "2026-12-02T11:02:30.183892+00:00",
+  "repo": "Hastika06/soma-lab",
+  "source_commit_sha": "7a26a82da1a3acd9b9e6c763bee1f455947b8106",
+  "complete_tree_entries": 55,
+  "complete_tree_files": 48,
+  "all_data_and_README_paths": 33,
+  "bytes": 2471733,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5110,
+      "git_blob_sha": "429a4f97bbc15da65edb49db9519cb45bb98306b",
+      "sha256": "3c5e3d3d9f1e4f700a1d2c8205705c833379d61a43dc8ea88711ade43f008a1f",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/README.md"
+    },
+    {
+      "path": "data/datasets.json",
+      "bytes": 15251,
+      "git_blob_sha": "bc750645b7b2b3ab9fd4b82dc93dd120730cab5b",
+      "sha256": "30986dbd9279c9a271b477160976bc4ace74aace9531cb107eb6bd4277cbe68d",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets.json",
+      "type": "list",
+      "length": 13,
+      "entry_keys": [
+        "id",
+        "name",
+        "tier",
+        "category",
+        "version",
+        "license",
+        "access",
+        "recordings",
+        "participants",
+        "demographics",
+        "modalities",
+        "verification",
+        "local",
+        "validation",
+        "recorded_hours",
+        "listed_bytes",
+        "explorable"
+      ],
+      "ids": [
+        "capslpdb",
+        "sleep_edf",
+        "slpdb",
+        "bidmc",
+        "fantasia",
+        "ucddb",
+        "hmc_sleep_staging",
+        "mimic3wdb_matched",
+        "mimic4wdb",
+        "openneuro_ds004582",
+        "openneuro_ds005555",
+        "wesad",
+        "synthetic"
+      ]
+    },
+    {
+      "path": "data/datasets/bidmc.json",
+      "bytes": 60384,
+      "git_blob_sha": "074f52251256130cdb54dbc49608b7e3154aa18e",
+      "sha256": "df84801653da4c7b50ef8413a74b71f7beb676907f9ddf7d36acd9ca1dd07c58",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/bidmc.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "bidmc",
+        "name": "BIDMC PPG and Respiration Dataset",
+        "permitted_use": "Any use conforming to ODC-By v1.0 (attribution).",
+        "url": "https://physionet.org/content/bidmc/1.0.0/",
+        "doi": "10.13026/C2208R"
+      },
+      "array_lengths": {
+        "documented_channels": 4,
+        "annotations": 2,
+        "limitations": 9,
+        "citations": 2
+      }
+    },
+    {
+      "path": "data/datasets/capslpdb.json",
+      "bytes": 12991,
+      "git_blob_sha": "c42cef09cdb796002e57c676c106fc507e9d0407",
+      "sha256": "6d8c6fa6d11fa1c62f6094ead7104a99b99634d6e245c47031a6051a604228a0",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/capslpdb.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "capslpdb",
+        "name": "CAP Sleep Database",
+        "permitted_use": "Any use conforming to ODC-By v1.0 (attribution).",
+        "url": "https://physionet.org/content/capslpdb/1.0.0/",
+        "doi": "10.13026/C2VC79"
+      },
+      "array_lengths": {
+        "documented_channels": 6,
+        "annotations": 2,
+        "limitations": 8,
+        "citations": 2
+      }
+    },
+    {
+      "path": "data/datasets/fantasia.json",
+      "bytes": 26217,
+      "git_blob_sha": "1f6da5dbda16db9199dcfefb5f3ec681c555e92f",
+      "sha256": "ad73a5ef9944d1e036d667de4dccc3c7a28ed7df914a20cd5bbbe9885d9da30e",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/fantasia.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "fantasia",
+        "name": "Fantasia Database",
+        "synchronization": "ECG, RESP (and BP) share one signal file per record.",
+        "permitted_use": "Any use conforming to ODC-By v1.0 (attribution).",
+        "url": "https://physionet.org/content/fantasia/1.0.0/",
+        "doi": "10.13026/C2RG61"
+      },
+      "array_lengths": {
+        "documented_channels": 3,
+        "annotations": 1,
+        "limitations": 7,
+        "citations": 2
+      }
+    },
+    {
+      "path": "data/datasets/hmc_sleep_staging.json",
+      "bytes": 2751,
+      "git_blob_sha": "c387e4183052435e9e8ae5dad4924ae5a1f49ffa",
+      "sha256": "98970f5ed912f62dd218aa635c9003d581119cbd583b33847e5303e48d3e64ee",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/hmc_sleep_staging.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "hmc_sleep_staging",
+        "name": "Haaglanden Medisch Centrum sleep staging database",
+        "permitted_use": "Any use conforming to CC BY 4.0 (attribution).",
+        "url": "https://physionet.org/content/hmc-sleep-staging/1.1/",
+        "doi": "10.13026/t79q-fr32",
+        "validation": null
+      },
+      "array_lengths": {
+        "documented_channels": 4,
+        "annotations": 1,
+        "limitations": 5,
+        "citations": 3
+      }
+    },
+    {
+      "path": "data/datasets/mimic3wdb_matched.json",
+      "bytes": 1082,
+      "git_blob_sha": "876e091690a6ac8bf3752cd2b18108abc5d75689",
+      "sha256": "cde9a59701bdd7a043bb6f123ab59c3543bec802b2c0731a7c097a5b919629d7",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/mimic3wdb_matched.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "mimic3wdb_matched",
+        "name": "MIMIC-III Waveform Database Matched Subset",
+        "synchronization": "",
+        "permitted_use": "ODbL v1.0 (attribution + share-alike on shared derived databases).",
+        "url": "https://physionet.org/content/mimic3wdb-matched/1.0/",
+        "doi": "10.13026/c2294b",
+        "header_inventory": null,
+        "validation": null
+      },
+      "array_lengths": {
+        "documented_channels": 0,
+        "annotations": 0,
+        "limitations": 2,
+        "citations": 3
+      }
+    },
+    {
+      "path": "data/datasets/mimic4wdb.json",
+      "bytes": 1376,
+      "git_blob_sha": "88c53737a10c02fb5f51983314bec36ee52cd68e",
+      "sha256": "160cc139115ff8ad5325dbda2be0279629c994650d9312cad26f36c382ed5ed2",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/mimic4wdb.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "mimic4wdb",
+        "name": "MIMIC-IV Waveform Database",
+        "synchronization": "",
+        "permitted_use": "ODbL v1.0 (attribution + share-alike on shared derived databases).",
+        "url": "https://physionet.org/content/mimic4wdb/0.1.0/",
+        "doi": "10.13026/a2mw-f949",
+        "header_inventory": null,
+        "validation": null
+      },
+      "array_lengths": {
+        "documented_channels": 1,
+        "annotations": 1,
+        "limitations": 4,
+        "citations": 3
+      }
+    },
+    {
+      "path": "data/datasets/openneuro_ds004582.json",
+      "bytes": 949,
+      "git_blob_sha": "492344ca2795a9161248af2d2c1a8782c8fd5bef",
+      "sha256": "09b7bc8e115fcb4120e51ec4de06a320e6720591debe3385ea0d91322dc53d4a",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/openneuro_ds004582.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "openneuro_ds004582",
+        "name": "FakeFaceEmo_data (OpenNeuro ds004582)",
+        "synchronization": "",
+        "permitted_use": "CC0.",
+        "url": "https://openneuro.org/datasets/ds004582",
+        "doi": "10.18112/openneuro.ds004582.v1.0.0",
+        "header_inventory": null,
+        "validation": null
+      },
+      "array_lengths": {
+        "documented_channels": 2,
+        "annotations": 0,
+        "limitations": 3,
+        "citations": 1
+      }
+    },
+    {
+      "path": "data/datasets/openneuro_ds005555.json",
+      "bytes": 1085,
+      "git_blob_sha": "097050aa8b12a1fcc2fa27d3405fba9f0a37b1af",
+      "sha256": "20201d61086c54971f865c229ff2a942d34e8bd263c19a5f31c0a3a8bf14b6f2",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/openneuro_ds005555.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "openneuro_ds005555",
+        "name": "Bitbrain Open Access Sleep (BOAS) dataset (OpenNeuro ds005555)",
+        "synchronization": "",
+        "permitted_use": "CC0.",
+        "url": "https://openneuro.org/datasets/ds005555",
+        "doi": "10.18112/openneuro.ds005555.v1.1.3",
+        "header_inventory": null,
+        "validation": null
+      },
+      "array_lengths": {
+        "documented_channels": 3,
+        "annotations": 1,
+        "limitations": 2,
+        "citations": 1
+      }
+    },
+    {
+      "path": "data/datasets/sleep_edf.json",
+      "bytes": 29250,
+      "git_blob_sha": "4734e1c09b538ce5232ba36b1ef04e2e92c15b52",
+      "sha256": "ebc21dacdbe2df79a79b13b3f5e1711ffa67bafa92faebe3ed3fcb15e9609834",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/sleep_edf.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "sleep_edf",
+        "name": "Sleep-EDF Database Expanded (sleep-edfx)",
+        "permitted_use": "Any use conforming to ODC-By v1.0 (attribution).",
+        "url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+        "doi": "10.13026/C2X676"
+      },
+      "array_lengths": {
+        "documented_channels": 6,
+        "annotations": 1,
+        "limitations": 10,
+        "citations": 2
+      }
+    },
+    {
+      "path": "data/datasets/slpdb.json",
+      "bytes": 27020,
+      "git_blob_sha": "56be1fccfa7ebb1188b3a14df2b50398f9d48e8f",
+      "sha256": "1b95538f759a998a85bcca4fff9debb5271a551ed0c3f0ca141cb7dbe2fe9127",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/slpdb.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "slpdb",
+        "name": "MIT-BIH Polysomnographic Database",
+        "permitted_use": "Any use conforming to ODC-By v1.0 (attribution).",
+        "url": "https://physionet.org/content/slpdb/1.0.0/",
+        "doi": "10.13026/C23K5S"
+      },
+      "array_lengths": {
+        "documented_channels": 6,
+        "annotations": 2,
+        "limitations": 8,
+        "citations": 3
+      }
+    },
+    {
+      "path": "data/datasets/synthetic.json",
+      "bytes": 457,
+      "git_blob_sha": "1b6f77ed396e05b4aa8f95f33f4968e817f81760",
+      "sha256": "517c1bde255a99c1d43975d241cd5c744cd8cefc700a4ea18e849ab26cb814bc",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/synthetic.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "limitations",
+        "annotations",
+        "synchronization",
+        "citations",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "synthetic",
+        "name": "SOMA synthetic physiological signals (known ground truth)",
+        "synchronization": "All channels share one clock by construction.",
+        "header_inventory": null,
+        "validation": null
+      },
+      "array_lengths": {
+        "documented_channels": 0,
+        "limitations": 2,
+        "annotations": 0,
+        "citations": 0
+      }
+    },
+    {
+      "path": "data/datasets/ucddb.json",
+      "bytes": 62657,
+      "git_blob_sha": "06e3a761982b07f8a3f81d63c7e0948393c86d43",
+      "sha256": "79d023616273cecb999b6a0579ae6eef6dfbd7670c5418655e52046fa2da761c",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/ucddb.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "ucddb",
+        "name": "St. Vincent's University Hospital / UCD Sleep Apnea Database",
+        "synchronization": "PSG channels share an EDF timeline; the Holter ECG is an independent device with its own clock.",
+        "permitted_use": "Any use conforming to ODC-By v1.0 (attribution).",
+        "url": "https://physionet.org/content/ucddb/1.0.0/",
+        "doi": "10.13026/C26C7D"
+      },
+      "array_lengths": {
+        "documented_channels": 7,
+        "annotations": 1,
+        "limitations": 9,
+        "citations": 1
+      }
+    },
+    {
+      "path": "data/datasets/wesad.json",
+      "bytes": 1196,
+      "git_blob_sha": "c6e261e7524250f3f51b6dbb82e176174d61a87c",
+      "sha256": "df6214b922a645a610f873cba93026ca69cf6e5b29fb224aa1a8f2f9f5fc309b",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/datasets/wesad.json",
+      "type": "dict",
+      "top_keys": [
+        "id",
+        "name",
+        "documented_channels",
+        "annotations",
+        "synchronization",
+        "limitations",
+        "citations",
+        "permitted_use",
+        "url",
+        "doi",
+        "header_inventory",
+        "validation"
+      ],
+      "top_scalars": {
+        "id": "wesad",
+        "name": "WESAD: Wearable Stress and Affect Detection",
+        "synchronization": "",
+        "url": "https://archive.ics.uci.edu/dataset/465/wesad+wearable+stress+and+affect+detection",
+        "doi": "10.24432/C57K5T",
+        "header_inventory": null,
+        "validation": null
+      },
+      "array_lengths": {
+        "documented_channels": 2,
+        "annotations": 0,
+        "limitations": 3,
+        "citations": 1
+      }
+    },
+    {
+      "path": "data/experiments.json",
+      "bytes": 7929,
+      "git_blob_sha": "887a3193c5553b23d116b8bee4b11e57e461ce44",
+      "sha256": "6e4b69225245c5385b663aa750df03e59b462fa39f86f82ba77f9903d826da1e",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments.json",
+      "type": "list",
+      "length": 8,
+      "entry_keys": [
+        "dir",
+        "name",
+        "version",
+        "kind",
+        "dataset",
+        "outcome",
+        "outcome_detail",
+        "question",
+        "n_qualifying",
+        "n_subjects_total",
+        "effect",
+        "effect_ci95",
+        "p_one_sided",
+        "control_rate",
+        "control_tolerance",
+        "spec_file_sha256",
+        "spec_sha256",
+        "mtime",
+        "first_run_mtime",
+        "n_runs",
+        "runs_identical"
+      ],
+      "ids": []
+    },
+    {
+      "path": "data/experiments/fantasia_cardioresp_rr_resp_coherence-v1-27001d16.json",
+      "bytes": 33047,
+      "git_blob_sha": "69949cf88cfc637db4bf3285a56e955e774230aa",
+      "sha256": "1940d454c8e6c9a98cada87c9f3cb4309338526b5820585a8e34f8f675e43d33",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments/fantasia_cardioresp_rr_resp_coherence-v1-27001d16.json",
+      "type": "dict",
+      "top_keys": [
+        "data",
+        "environment",
+        "result",
+        "spec",
+        "spec_file_sha256",
+        "spec_sha256",
+        "dir"
+      ],
+      "top_scalars": {
+        "spec_file_sha256": "27001d162f3e54e9f1ab0020d36295c49bcadc57b188c4bd49ce68c7a556ce5f",
+        "spec_sha256": "7068c90e6a43ce590a84128006c3a41e3ee44182088ff630aae664cd9d6529a3",
+        "dir": "fantasia_cardioresp_rr_resp_coherence-v1-27001d16"
+      },
+      "array_lengths": {}
+    },
+    {
+      "path": "data/experiments/slpdb_cardioresp_deep_vs_rem_coherence-v1-378b4115.json",
+      "bytes": 22346,
+      "git_blob_sha": "9069f69f506383d72d9c34111202ee1a7ae7964c",
+      "sha256": "6da5a49a538ef3047f707eb6149acc15714fb0f52f1f24fd221572fa40c0f2ac",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments/slpdb_cardioresp_deep_vs_rem_coherence-v1-378b4115.json",
+      "type": "dict",
+      "top_keys": [
+        "data",
+        "environment",
+        "result",
+        "spec",
+        "spec_file_sha256",
+        "spec_sha256",
+        "dir"
+      ],
+      "top_scalars": {
+        "spec_file_sha256": "378b41153083c45ba1f1c976848815eea7d4bca71e3919d01c2eac4ba62ce6aa",
+        "spec_sha256": "2e8a34630003f778f251f86cc9360d5960240bab28731077646ead4549154e70",
+        "dir": "slpdb_cardioresp_deep_vs_rem_coherence-v1-378b4115"
+      },
+      "array_lengths": {}
+    },
+    {
+      "path": "data/experiments/slpdb_cardioresp_n2_vs_wake_coherence-v1-0ed2b409.json",
+      "bytes": 23524,
+      "git_blob_sha": "a55e5db71db525d1c6a6eca14ce8ad82a80697ca",
+      "sha256": "cd86c0337dd67a3fff09ada05d42281bf834da98d873dbd5802d7510880d2102",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments/slpdb_cardioresp_n2_vs_wake_coherence-v1-0ed2b409.json",
+      "type": "dict",
+      "top_keys": [
+        "data",
+        "environment",
+        "result",
+        "spec",
+        "spec_file_sha256",
+        "spec_sha256",
+        "dir"
+      ],
+      "top_scalars": {
+        "spec_file_sha256": "0ed2b40931db8ae80b8f5a2636d221a5cf42f5cf585f6bf18c5df151e5af571f",
+        "spec_sha256": "8071c0530b1c1f4600eb00be1d9725af220dfe29abfd7eb5e9257589aa96ac26",
+        "dir": "slpdb_cardioresp_n2_vs_wake_coherence-v1-0ed2b409"
+      },
+      "array_lengths": {}
+    },
+    {
+      "path": "data/experiments/slpdb_cardioresp_rr_resp_coherence-v1-c0bc963f.json",
+      "bytes": 19481,
+      "git_blob_sha": "d323a586f7d54162a93c135d2458ff5c24ca6163",
+      "sha256": "7ed03a29af4d3fa52f40c2db27b6c4d10a2a303f6b2dea04a56456e2285bbc20",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments/slpdb_cardioresp_rr_resp_coherence-v1-c0bc963f.json",
+      "type": "dict",
+      "top_keys": [
+        "data",
+        "environment",
+        "result",
+        "spec",
+        "spec_file_sha256",
+        "spec_sha256",
+        "dir"
+      ],
+      "top_scalars": {
+        "spec_file_sha256": "c0bc963fe1fd71a8f88d358a981ca80b3c263ba50278c9ef8314ca6520afe874",
+        "spec_sha256": "4a8984cc96a7b2b7b6c0c287ab605e8d176a8716978b1b797cb30cb9415a50ee",
+        "dir": "slpdb_cardioresp_rr_resp_coherence-v1-c0bc963f"
+      },
+      "array_lengths": {}
+    },
+    {
+      "path": "data/experiments/slpdb_eeg_resp_envelope_coherence-v1-b02975c7.json",
+      "bytes": 61450,
+      "git_blob_sha": "cee88b29d4b8e917ac548780c1708a9f5fd4ebbc",
+      "sha256": "186f4e0382ef546d862f115873d5960485d3b53310386d683a1b00f0b7dd24e8",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments/slpdb_eeg_resp_envelope_coherence-v1-b02975c7.json",
+      "type": "dict",
+      "top_keys": [
+        "data",
+        "environment",
+        "result",
+        "spec",
+        "spec_file_sha256",
+        "spec_sha256",
+        "dir"
+      ],
+      "top_scalars": {
+        "spec_file_sha256": "b02975c7f1ec3593ce4b2eb35b5113b2c004d243cb45ae576686c7b87eeaa2de",
+        "spec_sha256": "83c8f2e25e809c47851abd3cd1153789ea5c0846b8099f5a79c14682c8219cc1",
+        "dir": "slpdb_eeg_resp_envelope_coherence-v1-b02975c7"
+      },
+      "array_lengths": {}
+    },
+    {
+      "path": "data/experiments/slpdb_eeg_slow_wave_positive_control-v1-162c20b1.json",
+      "bytes": 19043,
+      "git_blob_sha": "55688b498bbc6667319ad8ce9643e2a12f286a9c",
+      "sha256": "2f16a3f696c6a049f137ef51e97c1e00cd4e83a7415cfc355dcce1a82b403e01",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments/slpdb_eeg_slow_wave_positive_control-v1-162c20b1.json",
+      "type": "dict",
+      "top_keys": [
+        "data",
+        "environment",
+        "result",
+        "spec",
+        "spec_file_sha256",
+        "spec_sha256",
+        "dir"
+      ],
+      "top_scalars": {
+        "spec_file_sha256": "162c20b1fd4e8c29a831c092b2a71ce3caab48670d3328298ffac67ba2fb82a7",
+        "spec_sha256": "0bd4935e7061931fdbb726aa53b706ae7f58a3c869fda8a54bb7cbf0df555fa1",
+        "dir": "slpdb_eeg_slow_wave_positive_control-v1-162c20b1"
+      },
+      "array_lengths": {}
+    },
+    {
+      "path": "data/experiments/slpdb_eeg_slow_wave_positive_control-v2-2acf1dce.json",
+      "bytes": 19087,
+      "git_blob_sha": "d5d53594c4b4ed63c8f61ef123982562a9e6eb8c",
+      "sha256": "3ade81e69f15261491d5017b21ac31de2190287c484c3056eeced77174985bcc",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments/slpdb_eeg_slow_wave_positive_control-v2-2acf1dce.json",
+      "type": "dict",
+      "top_keys": [
+        "data",
+        "environment",
+        "result",
+        "spec",
+        "spec_file_sha256",
+        "spec_sha256",
+        "dir"
+      ],
+      "top_scalars": {
+        "spec_file_sha256": "2acf1dce4e53a0dea85057ed217113b94d943140adf29f2bc534f474b0421d5e",
+        "spec_sha256": "6bc74e49dbf3ccca318347d9fc6ed9ae3376700dfe08a7d6540ab023cdd9364e",
+        "dir": "slpdb_eeg_slow_wave_positive_control-v2-2acf1dce"
+      },
+      "array_lengths": {}
+    },
+    {
+      "path": "data/experiments/ucddb_eeg_resp_envelope_coherence-v1-88414b60.json",
+      "bytes": 75384,
+      "git_blob_sha": "7996e3f6a8156977efcb21e90967f056de663a18",
+      "sha256": "81c623e00d069700605d01d189454dae3d5557a87ce23b64605a82aa5effa920",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/experiments/ucddb_eeg_resp_envelope_coherence-v1-88414b60.json",
+      "type": "dict",
+      "top_keys": [
+        "data",
+        "environment",
+        "result",
+        "spec",
+        "spec_file_sha256",
+        "spec_sha256",
+        "dir"
+      ],
+      "top_scalars": {
+        "spec_file_sha256": "88414b60ecb2dd456da2f931352c6ca575ef9c309b9125ceb3cb4d341b17fb7f",
+        "spec_sha256": "8821192cc98498471acecf9dc12b304733298c2c8552ab0255407ce4a3c6a668",
+        "dir": "ucddb_eeg_resp_envelope_coherence-v1-88414b60"
+      },
+      "array_lengths": {}
+    },
+    {
+      "path": "data/overview.json",
+      "bytes": 8103,
+      "git_blob_sha": "93ca12d656ce3c3ade0f9cf62289cbe92f3fb6f3",
+      "sha256": "ef839a4ff5f2328579f6faf365655977fd0b22faaed2ef0770fe0739382ac802",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/overview.json",
+      "type": "dict",
+      "top_keys": [
+        "version",
+        "datasets_in_catalog",
+        "datasets_file_verified",
+        "records_validated",
+        "records_passed",
+        "local_bytes",
+        "local_files",
+        "experiments"
+      ],
+      "top_scalars": {
+        "version": "0.1.0",
+        "datasets_in_catalog": 12,
+        "datasets_file_verified": 6,
+        "records_validated": 159,
+        "records_passed": 128,
+        "local_bytes": 4099173007,
+        "local_files": 604
+      },
+      "array_lengths": {
+        "experiments": 8
+      }
+    },
+    {
+      "path": "data/record/syn000.json",
+      "bytes": 588,
+      "git_blob_sha": "1332f7f3222099c41b5b25ff1421bdb446f7d72c",
+      "sha256": "c90ee420cc4175cb6e35ab260b3047745a460b0c0fdaac0df19d6e20ab2062ef",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/record/syn000.json",
+      "type": "dict",
+      "top_keys": [
+        "dataset",
+        "record_id",
+        "duration_s",
+        "channels",
+        "annotations"
+      ],
+      "top_scalars": {
+        "dataset": "synthetic",
+        "record_id": "syn000",
+        "duration_s": 300.0
+      },
+      "array_lengths": {
+        "channels": 3,
+        "annotations": 1
+      }
+    },
+    {
+      "path": "data/record/syn001.json",
+      "bytes": 604,
+      "git_blob_sha": "da75172fadf410bd2669b00aaffb6f2ec068f2a4",
+      "sha256": "f54863c939c94a2a43e5a34fcfb957d72b869d273fe5b045cf5621848429b648",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/record/syn001.json",
+      "type": "dict",
+      "top_keys": [
+        "dataset",
+        "record_id",
+        "duration_s",
+        "channels",
+        "annotations"
+      ],
+      "top_scalars": {
+        "dataset": "synthetic",
+        "record_id": "syn001",
+        "duration_s": 300.0
+      },
+      "array_lengths": {
+        "channels": 3,
+        "annotations": 1
+      }
+    },
+    {
+      "path": "data/record/syn002.json",
+      "bytes": 565,
+      "git_blob_sha": "ed1f3f2bdf9c710436b74b7b579b03059fc1a8df",
+      "sha256": "8f2b740f90ed94e12ab210c47ee0c98a1bf3f76cf0f5725aa62e5fe7c7bb5da8",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/record/syn002.json",
+      "type": "dict",
+      "top_keys": [
+        "dataset",
+        "record_id",
+        "duration_s",
+        "channels",
+        "annotations"
+      ],
+      "top_scalars": {
+        "dataset": "synthetic",
+        "record_id": "syn002",
+        "duration_s": 300.0
+      },
+      "array_lengths": {
+        "channels": 3,
+        "annotations": 1
+      }
+    },
+    {
+      "path": "data/records.json",
+      "bytes": 181,
+      "git_blob_sha": "03876521de9e3d8b165be8952d0e13996d6a1b6b",
+      "sha256": "dfe51112ce9b531b3f0ce05994eb43b8bc2bc019de08abdffb50d395fb5595fc",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/records.json",
+      "type": "list",
+      "length": 3,
+      "entry_keys": [
+        "record_id",
+        "subject_id",
+        "passed"
+      ],
+      "ids": []
+    },
+    {
+      "path": "data/signal/syn000.json",
+      "bytes": 643553,
+      "git_blob_sha": "8109a8a3314c455d73c452bbc9e8ce9c001db0f1",
+      "sha256": "3cfd2114eb4095cbd246a706d0ef7fa92e7acc3d86f0e2734c5d3f849e4379ca",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/signal/syn000.json",
+      "type": "dict",
+      "top_keys": [
+        "EEG Fz (synthetic)",
+        "ECG (synthetic)",
+        "Resp (synthetic)"
+      ],
+      "top_scalars": {},
+      "array_lengths": {}
+    },
+    {
+      "path": "data/signal/syn001.json",
+      "bytes": 640902,
+      "git_blob_sha": "bd327b7b47cff53912596b5a93b4df81a73fdbcb",
+      "sha256": "0689a107b1635b77996345b3f80314e403e3c5b3cb8595ae99f54758a13bf7a7",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/signal/syn001.json",
+      "type": "dict",
+      "top_keys": [
+        "EEG Fz (synthetic)",
+        "ECG (synthetic)",
+        "Resp (synthetic)"
+      ],
+      "top_scalars": {},
+      "array_lengths": {}
+    },
+    {
+      "path": "data/signal/syn002.json",
+      "bytes": 647957,
+      "git_blob_sha": "86c6d4139e7eddfe869d869e64b34e20f4ee404a",
+      "sha256": "8615585f95ef0bb9398eb2551c90b4480d64f339a0bb63944d82150e7d2caa3e",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/signal/syn002.json",
+      "type": "dict",
+      "top_keys": [
+        "EEG Fz (synthetic)",
+        "ECG (synthetic)",
+        "Resp (synthetic)"
+      ],
+      "top_scalars": {},
+      "array_lengths": {}
+    },
+    {
+      "path": "data/snapshot.json",
+      "bytes": 213,
+      "git_blob_sha": "4d67071a0c11a7c89a8b02d29f2461914188a81d",
+      "sha256": "ee9b1791ab4e1654b3af27cd186d178fbc3a1b8a7fe8a6fbb619868c2a03c183",
+      "source_url": "https://huggingface.co/spaces/Hastika06/soma-lab/resolve/7a26a82da1a3acd9b9e6c763bee1f455947b8106/data/snapshot.json",
+      "type": "dict",
+      "top_keys": [
+        "mode",
+        "soma_version",
+        "explorer_dataset",
+        "note"
+      ],
+      "top_scalars": {
+        "mode": "snapshot",
+        "soma_version": "0.1.0",
+        "explorer_dataset": "synthetic"
+      },
+      "array_lengths": {}
+    }
+  ],
+  "new_admitted_records": 0,
+  "signal_schemas": [
+    {
+      "path": "data/signal/syn000.json",
+      "channels": [
+        {
+          "name": "EEG Fz (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 30000
+          },
+          "scalars": {
+            "fs_hz": 100.0,
+            "unit": "uV",
+            "t_start_s": 0.0
+          }
+        },
+        {
+          "name": "ECG (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 37500
+          },
+          "scalars": {
+            "fs_hz": 125.0,
+            "unit": "mV",
+            "t_start_s": 0.0
+          }
+        },
+        {
+          "name": "Resp (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 7500
+          },
+          "scalars": {
+            "fs_hz": 25.0,
+            "unit": "a.u.",
+            "t_start_s": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "path": "data/signal/syn001.json",
+      "channels": [
+        {
+          "name": "EEG Fz (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 30000
+          },
+          "scalars": {
+            "fs_hz": 100.0,
+            "unit": "uV",
+            "t_start_s": 0.0
+          }
+        },
+        {
+          "name": "ECG (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 37500
+          },
+          "scalars": {
+            "fs_hz": 125.0,
+            "unit": "mV",
+            "t_start_s": 0.0
+          }
+        },
+        {
+          "name": "Resp (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 7500
+          },
+          "scalars": {
+            "fs_hz": 25.0,
+            "unit": "a.u.",
+            "t_start_s": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "path": "data/signal/syn002.json",
+      "channels": [
+        {
+          "name": "EEG Fz (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 30000
+          },
+          "scalars": {
+            "fs_hz": 100.0,
+            "unit": "uV",
+            "t_start_s": 0.0
+          }
+        },
+        {
+          "name": "ECG (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 37500
+          },
+          "scalars": {
+            "fs_hz": 125.0,
+            "unit": "mV",
+            "t_start_s": 0.0
+          }
+        },
+        {
+          "name": "Resp (synthetic)",
+          "type": "dict",
+          "keys": [
+            "fs_hz",
+            "unit",
+            "t_start_s",
+            "y"
+          ],
+          "array_lengths": {
+            "y": 7500
+          },
+          "scalars": {
+            "fs_hz": 25.0,
+            "unit": "a.u.",
+            "t_start_s": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Complete paginated pinnedHuggingFace tree:48files. All32dataJSON andREADME fullbytes/Gitblob checked andJSONparsed. Threesynthetic300second EEG/ECG/Resp examples andderivedexistingcohort summaries, nooriginalPSG release. Catalog authorverification claims are not adopted as our own rawvalidation. Sourcecode/prose/payloads notrepublished."
+}
