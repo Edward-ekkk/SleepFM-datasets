@@ -1,0 +1,111 @@
+{
+  "launch": {
+    "status": "RESUME_JOB_LAUNCHED_NOT_ADMITTED",
+    "checked_UTC": "2026-12-02T10:16:14.080747+00:00",
+    "pid": 3706532,
+    "config_dir": "/mnt/data2/home_yimiao_store/sleep_public_event2000_20261130/dreem_dodo_resume_20261202",
+    "settings": {
+      "worker_sha256": "3066b83f731a411be3e71faee4e934126b8c83978dd5e5ac477900603e780ab6",
+      "original_worker_sha256": "2275ed66e517a97b97286340dd0623742ded88935e3e0ea105b7e1ac89991a02",
+      "official_manifest_sha256": "139eb8b92a2b08819880894c0ed05607a58d3f4f7c5ce902dc182b75271b6675",
+      "original_worker_pid": 3689543,
+      "resume_bytes": 858167176
+    },
+    "original_error": {
+      "archive": "dodo.zip",
+      "status": "HOLD_ACQUISITION_OR_SCHEMA_ERROR",
+      "checked_UTC": "2026-12-02T10:06:25.783585+00:00",
+      "error": "AssertionError()",
+      "records_checked": 0
+    },
+    "reason": "Previous dodo task terminated with short incomplete archive; exact-range transport now checked explicitly. Original dodh task remains running."
+  },
+  "live_snapshot": {
+    "checked_UTC": "2026-12-02T10:17:23.043589+00:00",
+    "jobs": [
+      {
+        "config_name": "dreem_full_schema_20261202",
+        "pid": 3689543,
+        "process_exists": true,
+        "process_state": "S",
+        "is_expected_worker": true,
+        "reports": {
+          "status.json": {
+            "status": "RUNNING_COMPLETE_ORIGINAL_ACQUISITION_AND_ALL81_SCHEMA_CHECKS",
+            "started_UTC": "2026-12-02T09:39:37.961377+00:00",
+            "pid": 3689543,
+            "expected_archives": 2,
+            "expected_records": 81,
+            "new_admitted_records": 0,
+            "active_registry_modified": false
+          },
+          "dodo.zip.progress.json": {
+            "archive": "dodo.zip",
+            "status": "HOLD_ACQUISITION_OR_SCHEMA_ERROR",
+            "checked_UTC": "2026-12-02T10:06:25.783585+00:00",
+            "error": "AssertionError()",
+            "records_checked": 0
+          },
+          "dodh.zip.progress.json": {
+            "status": "DOWNLOADING",
+            "checked_UTC": "2026-12-02T10:17:18.670158+00:00",
+            "bytes_received": 2139095040,
+            "expected_bytes": 21872016217,
+            "attempt": 1
+          }
+        },
+        "log_tail": ""
+      },
+      {
+        "config_name": "dreem_dodo_resume_20261202",
+        "pid": 3706532,
+        "process_exists": true,
+        "process_state": "S",
+        "is_expected_worker": true,
+        "reports": {
+          "status.json": {
+            "status": "RUNNING_DODO_RESUME_AND_ALL56_SCHEMA_CHECKS",
+            "started_UTC": "2026-12-02T10:16:14.225449+00:00",
+            "pid": 3706532,
+            "original_worker_pid": 3689543,
+            "scope": "Only stopped dodo archive resumed; original dodh worker retained. No active registry changes.",
+            "new_admitted_records": 0
+          },
+          "dodo.zip.progress.json": {
+            "status": "DOWNLOADING_EXACT_PUBLIC_RANGES",
+            "checked_UTC": "2026-12-02T10:17:18.164625+00:00",
+            "bytes_received": 876660284,
+            "expected_bytes": 36184521821,
+            "range_end": 925276039,
+            "attempt": 2
+          },
+          "range_support_receipt.json": {
+            "checked_UTC": "2026-12-02T10:16:15.979237+00:00",
+            "status": 206,
+            "content_range": "bytes 858167176-925276039/36184521821",
+            "content_length": "67108864",
+            "ETag": null,
+            "source_url": "https://zenodo.org/api/records/15900394/files/dodo.zip/content"
+          },
+          "last_transport_retry.json": {
+            "checked_UTC": "2026-12-02T10:17:00.375399+00:00",
+            "error": "EOFError('PUBLIC_RESPONSE_ENDED_BEFORE_REQUESTED_RANGE_END')",
+            "bytes_received": 872465980,
+            "attempt": 1
+          },
+          "prefix_receipt.json": {
+            "checked_UTC": "2026-12-02T10:16:14.225755+00:00",
+            "bytes": 858167176,
+            "sha256": "7292213f09844134a2526dad88d585f0189c55096d58eba705be2134f406c126",
+            "source": "Existing incomplete archive; not complete or admitted"
+          }
+        },
+        "log_tail": ""
+      }
+    ],
+    "complete_archive_and_schema_checks_pending": true,
+    "new_admitted_records": 0
+  },
+  "scope": "Original dodo task stopped with a short archive. Separate reviewed worker resumes only that file with exact public206 ranges, explicit short-response recovery and unchanged final official MD5/schema gates. Original dodh download remains active. Complete data and all81schema checks are not yet verified.",
+  "new_admitted_records": 0
+}
