@@ -1,0 +1,163 @@
+{
+  "round": 189,
+  "checked_UTC": "2026-12-02T18:49:49.529599+00:00",
+  "new_worklist_entries_including_unresolved": 9,
+  "existing_source_alias_bindings": [
+    {
+      "work_id": "GITHUB-itorne/psg-metrics-framework",
+      "doi": "10.21227/23q6-b434",
+      "source_url": "https://ieee-dataport.org/documents/single-subject-adult-polysomnography-summary-metrics-sleep-architecture-respiratory",
+      "basis": "Previously verified complete9-entry Git tree,README and77-rowCSV explicitly bind this IEEE DOI to the same single-subject summary release.",
+      "prior_evidence": "catalog/event2000/evidence/github_round127_source_reviews.json"
+    },
+    {
+      "work_id": "PRIMARY-OPENNEURO_DS008108",
+      "doi": "10.18112/openneuro.ds008108.v1.0.0",
+      "source_url": "https://openneuro.org/datasets/ds008108/versions/1.0.0",
+      "basis": "Exact same pinned source URL in frozen DataCite record and previously reviewed142-record channel/event sidecars. Native EDF bodies unverified; prior access follow-up403 is retained.",
+      "prior_evidence": "catalog/event2000/evidence/openneuro_ds008108_pinned_release_review.json"
+    }
+  ],
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-IEEE_BMC_CPAP_25ET7Q91",
+      "dataset_id": "IEEE_BMC_CPAP_25ET7Q91",
+      "title": "BMC CPAP machine sleep-apnea therapy reports",
+      "source_url": "https://ieee-dataport.org/documents/bmc-cpap-machine-sleep-apnea-dataset",
+      "status": "EXCLUDED_THERAPY_SUMMARIES_NO_OXIMETER_AND_SUBSCRIPTION_REQUIRED",
+      "finding": "Official full landing HTML describes nine reports from one CPAP device and63 overlapping report/window summaries. Oxygen/ODI/respiration-rate zero fields are explicitly absent-sensor placeholders, not physiological zero measurements. The page requires login/subscription for files. No native waveform body downloaded or manual respiratory-event source established. Report windows are not63 original PSGs. Device serial and report subject-name strings are not republished.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "doi": "10.21227/25et-7q91",
+      "receipt": "ieee_bmc_cpap.receipt.json"
+    },
+    {
+      "work_id": "PRIMARY-ZENODO_OSA_LVH15378471",
+      "dataset_id": "ZENODO_OSA_LVH15378471",
+      "title": "OSA and left ventricular hypertrophy clinical table",
+      "source_url": "https://zenodo.org/records/15378471",
+      "status": "EXCLUDED_FULL_WORKBOOK_PATIENT_LEVEL_CLINICAL_SUMMARIES",
+      "finding": "Official sole25052B XLSX fully publisher-MD5 checked and independently rehashed; all ZIP CRC/XMLs parsed. One176-row/18-column sheet contains a header and175 patient-level demographic, ODI, cardiac and condition/treatment summaries. No embedded objects or formulas. No native quartet waveforms or timed respiratory annotations;175 rows are not175 eligible original acquisitions. Private patient cells not republished.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "doi": "10.5281/zenodo.15378471",
+      "receipt": "zenodo_15378471.receipt.json"
+    },
+    {
+      "work_id": "PRIMARY-ZENODO_OSA_MORTALITY4290148",
+      "dataset_id": "ZENODO_OSA_MORTALITY4290148",
+      "title": "Age and comorbidity in severe OSAS mortality study",
+      "source_url": "https://zenodo.org/records/4290149",
+      "status": "EXCLUDED_OFFICIAL_RESTRICTED_ACCESS_NO_PUBLIC_FILES",
+      "finding": "Official concept4290148 resolves to version4290149; metadata access_right is restricted and public files list is empty. Paper describes1592 people, which is not a verified public original-waveform release. No access request, contact or restricted download performed. Concept and version are one source family.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "doi": "10.5281/zenodo.4290149",
+      "source_urls": [
+        "https://zenodo.org/records/4290148",
+        "https://zenodo.org/records/4290149"
+      ],
+      "receipt": "zenodo_4290148.receipt.json"
+    },
+    {
+      "work_id": "PRIMARY-SND_NOISE_SND1056_1",
+      "dataset_id": "SND_NOISE_SND1056_1",
+      "title": "Railway-noise exposure stimuli for PSG sleep study: main",
+      "source_url": "https://researchdata.se/en/catalogue/dataset/snd1056-1",
+      "status": "EXCLUDED_ALL_RELEASED_WAV_HEADERS_ARE_SHORT_MONO_STIMULI",
+      "finding": "Complete official listed manifest has2 WAVs and one documentation PDF. Author describes railway-noise exposure stimuli used during a sleep study, not participant PSG recordings. All2 WAV native headers read by exact206 range: mono48000Hz,21-second audio. Full audio bodies/hashes and PDF body not checked. No released four-channel human waveform or respiratory-event reference in these manifests.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "doi": "10.5878/69kh-3090",
+      "receipt": "snd1056_1.receipt.json"
+    },
+    {
+      "work_id": "PRIMARY-SND_NOISE_SND1056_2",
+      "dataset_id": "SND_NOISE_SND1056_2",
+      "title": "Railway-noise exposure stimuli for PSG sleep study: pilot",
+      "source_url": "https://researchdata.se/en/catalogue/dataset/snd1056-2",
+      "status": "EXCLUDED_ALL_RELEASED_WAV_HEADERS_ARE_SHORT_MONO_STIMULI",
+      "finding": "Complete official listed manifest has6 WAVs and one documentation PDF. Author describes railway-noise exposure stimuli used during a sleep study, not participant PSG recordings. All6 WAV native headers read by exact206 range: mono48000Hz,14 or28-second audio. Full audio bodies/hashes and PDF body not checked. No released four-channel human waveform or respiratory-event reference in these manifests.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "doi": "10.5878/3qpf-8w33",
+      "receipt": "snd1056_2.receipt.json"
+    },
+    {
+      "work_id": "PRIMARY-AASM_ISR_CAISR_BENCHMARK57",
+      "dataset_id": "AASM_ISR_CAISR_BENCHMARK57",
+      "title": "AASM ISR gold-standard PSG benchmark used to evaluate CAISR",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12582208/",
+      "status": "EXCLUDED_ORIGINALS_REQUIRE_AASM_REQUEST_AND_DUA",
+      "finding": "Primary-paper indexed Data Availability states data are not public and requests go to the AASM ISR committee. Methods describe57PSG studies represented by200 preselected30s epochs each, with study-specific DUA. No original files or annotations downloaded. Those100-minute benchmark excerpts do not establish4h supervised eligible originals. Automated CAISR outputs are not manual truth. Direct article open returned a browser-check page; availability conclusion uses indexed primary text, not a successful full-page fetch.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "availability_evidence": "primary_availability_notes.json"
+    },
+    {
+      "work_id": "PRIMARY-VIVLI_PSG_TRIAL00000404",
+      "dataset_id": "VIVLI_PSG_TRIAL00000404",
+      "title": "Ropinirole controlled-release RLS polysomnography trial",
+      "source_url": "https://search.vivli.org/doiLanding/studies/00000404/isLanding",
+      "status": "EXCLUDED_PROVIDER_REQUEST_REVIEW_DUA_REQUIRED_ORIGINAL_SCHEMA_UNVERIFIED",
+      "finding": "DataCite trial/datapackage metadata routes to Vivli. Current official provider access instructions require reviewed requests, data-access training and executed DUA; outside the application-free scope. RLS landing fetch returned only a1524B application shell, not a file manifest. Native channel/event/time/QC content remains unverified for both trials; no original download or access application. Trial/package identifiers do not create extra original recordings.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "doi": "10.25934/00000404",
+      "source_urls": [
+        "https://search.vivli.org/doiLanding/studies/00000404/isLanding",
+        "https://search.vivli.org/doiLanding/dataPackages/PR00000404.0"
+      ],
+      "availability_evidence": "primary_availability_notes.json"
+    },
+    {
+      "work_id": "PRIMARY-VIVLI_PSG_TRIAL00002113",
+      "dataset_id": "VIVLI_PSG_TRIAL00002113",
+      "title": "Vestipitant primary-insomnia polysomnography trial",
+      "source_url": "https://search.vivli.org/doiLanding/studies/00002113/isLanding",
+      "status": "EXCLUDED_PROVIDER_REQUEST_REVIEW_DUA_REQUIRED_ORIGINAL_SCHEMA_UNVERIFIED",
+      "finding": "DataCite trial/datapackage metadata routes to Vivli. Current official provider access instructions require reviewed requests, data-access training and executed DUA; outside the application-free scope. RLS landing fetch returned only a1524B application shell, not a file manifest. Native channel/event/time/QC content remains unverified for both trials; no original download or access application. Trial/package identifiers do not create extra original recordings.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "doi": "10.25934/00002113",
+      "source_urls": [
+        "https://search.vivli.org/doiLanding/studies/00002113/isLanding",
+        "https://search.vivli.org/doiLanding/dataPackages/00002113_1"
+      ],
+      "availability_evidence": "primary_availability_notes.json"
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_MIGRANT_REVIEW_K3FV9M999B",
+      "dataset_id": "MENDELEY_MIGRANT_REVIEW_K3FV9M999B",
+      "title": "Sleep apnea in refugee and migrant populations: scoping-review tables",
+      "source_url": "https://data.mendeley.com/datasets/k3fv9m999b/2",
+      "status": "HOLD_PUBLIC_FILE_API403_SCOPING_REVIEW_METADATA_ONLY",
+      "finding": "DataCite descriptions explicitly identify tables/figures from a scoping literature review. Ordinary documented public file-list API returned403; original file manifest/bodies remain unverified. An earlier guessed metadata endpoint returned404 and is not an access conclusion. Stopped file requests; no bypass or account action. Review citations, tables and versions are not new acquired PSGs.",
+      "next_step": "Revisit only a new authoritative application-free original four-channel/manual respiratory-event release. Preserve all frozen quality, identity/baseline dedup and CPU-reader/publication gates; do not count reports, rows, epochs or metadata versions as original recordings.",
+      "new_admitted_records": 0,
+      "doi": "10.17632/k3fv9m999b.2",
+      "receipt": "mendeley_k3fv9m999b_files.receipt.json"
+    }
+  ],
+  "primary_indexed_availability_statements": [
+    {
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12582208/",
+      "verification_mode": "PRIMARY_PAPER_INDEXED_TEXT; direct web open returned browser check",
+      "checked_UTC": "2026-12-02T18:45:06.760373+00:00",
+      "finding": "Data availability says study data are not public and access requires contacting AASM ISR committee. Methods describe57PSGs represented by200 preselected30s epochs each and a study-specific data-use agreement. No original data fetched."
+    },
+    {
+      "source_url": "https://vivli.org/resources/requestdata/",
+      "verification_mode": "OFFICIAL_PROVIDER_INDEXED_TEXT",
+      "checked_UTC": "2026-12-02T18:45:06.760387+00:00",
+      "finding": "Provider explains request review and approval, data-access training and an executed Data Use Agreement before access. This is not an application-free data-download process. No application or agreement submitted."
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Five complete native recording bodies independently rehashed/reopened (two EDF plus three HDF); all eight short mono stimulus WAV headers; full clinical XLSX; primary access statements and two exact prior-source bindings. Current acquisition/worklist state reconciled with live process evidence.",
+  "not_a_global_exhaustion_claim": true
+}
