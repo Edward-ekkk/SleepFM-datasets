@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1340项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1342项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -103,6 +103,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第194轮新增核查4份DCSM完整EDF（563段标签均为分期）和3份DOD-O完整HDF（缺呼吸四通道、事件组为空），累计分别108/255和Dreem51/81。新发现Harespod高海拔实验数据，5个公开文件全部下载并校验，518个压缩包成员和485个CSV时间轴已核对；370个分段CSV全部精确对应连续数据片段，不能另算原始记录。该来源缺少所需四通道和睡眠呼吸事件标签，最长文件约57.7分钟，未达4小时准入标准。严格准入仍1,108条，差892条；两个下载任务继续运行。[DCSM核查](evidence/round194_dcsm_native_body_scope.json)、[DOD-O核查](evidence/round194_dreem_increment_scope.json)、[Harespod文件](evidence/round194_harespod_file_scope.json)、[时间轴与分段去重](evidence/round194_harespod_clock_and_overlap_scope.json)、[来源结论](evidence/round194_training_v2_source_reviews.json)、[任务状态](evidence/round194_acquisition_scope.json)、[后续步骤](evidence/round194_progress_and_queue.json)。
 
 第195轮新增核查7份完整DCSM EDF，757段标签均为分期，累计115/255份。Mendeley的10个附件全部校验，其中8个为新下载、2个复用既有相同文件；发现唐氏综合征数据与Figshare的2个文件完全相同、另2个Excel的7张表全部单元格一致，按同一来源记录。脑卒中研究的两张31行病例表也在共有字段上完全重合，不能重复计数；其余附件为病例汇总或TriNetX统计报告。Dryad婴儿术后呼吸数据和Borealis八分钟儿科数据不符合当前成人整夜准入，后者原始信号受限，均未下载原始数据。严格准入仍1,108条，差892条；DataCite待核查来源族剩291项。[原始EDF](evidence/round195_dcsm_native_body_scope.json)、[附件与访问范围](evidence/round195_primary_file_scope.json)、[跨平台与表格去重](evidence/round195_native_table_overlap_scope.json)、[来源结论](evidence/round195_training_v2_source_reviews.json)、[候选队列](evidence/round195_metadata_family_routing_scope.json)、[任务状态](evidence/round195_acquisition_scope.json)、[后续步骤](evidence/round195_progress_and_queue.json)。
+
+第196轮新增核查4份完整DCSM EDF，420段标签均为分期，累计119/255份；另核查1份DOD-O HDF，缺少所需呼吸四通道且事件组为空，Dreem累计52/81份。URBANOME公开ZIP已完整校验，内部9份工作簿、19张表实际为睡眠问卷和变量字典；项目计划提到将来开放PSG，不能据此计入原始数据。另两项论文来源分别为受限访问和需向作者申请，均未下载受限原始数据。严格准入仍1,108条，差892条。[原始EDF](evidence/round196_dcsm_native_body_scope.json)、[原始HDF](evidence/round196_dreem_native_body_scope.json)、[问卷原生文件与发布范围](evidence/round196_urbanome_native_scope.json)、[来源结论](evidence/round196_training_v2_source_reviews.json)、[候选队列](evidence/round196_metadata_family_routing_scope.json)、[下载状态](evidence/round196_acquisition_scope.json)、[后续步骤](evidence/round196_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
