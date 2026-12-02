@@ -1,0 +1,55 @@
+{
+  "round": 185,
+  "checked_UTC": "2026-12-02T17:34:57.601198+00:00",
+  "new_primary_source_entries": 4,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-OSF_SLEEP_LEARNING_MAFW6",
+      "dataset_id": "OSF_SLEEP_LEARNING_MAFW6",
+      "title": "Episodic long-term memory formation during slow-wave sleep: OSF native EEG release",
+      "source_url": "https://osf.io/mafw6/",
+      "status": "EXCLUDED_ALL30_NATIVE_HEADERS_NO_RESPIRATORY_QUARTET",
+      "finding": "Complete osfstorage tree contains30 BrainVision EEG/header/marker triples plus four documentation/behavioral files. All60 nativeheaders/markers644790B match publishedSHA256 and were independentlyrehashed. All30 share64 electrical channels includingEMG/LE/RE, with no Flow/SpO2/Thor/Abdo. Markers total8848Stimulus+31NewSegment; no respiratory supervision established. Manifest-derived sample durations0.577–2.228h, not verified valid time. Source waveform hashes distinct; full EEGbody/person/baseline dedup notperformed.",
+      "next_step": "Keep excluded under native quartet/event/4h policy. Revisit only if new author data supplies missing original respiratory channels/manual intervals. No need to download8.75GB of knownincompatibleEEG."
+    },
+    {
+      "work_id": "PRIMARY-OSF_OSA_DTI_5Q4B8",
+      "dataset_id": "OSF_OSA_DTI_5Q4B8",
+      "title": "OSA white-matter microstructure: OSF DTI/TBSS/AFQ release",
+      "source_url": "https://osf.io/5q4b8/",
+      "status": "EXCLUDED_PUBLIC_IMAGING_RELEASE_NO_VERIFIED_RESPIRATORY_WAVEFORMS",
+      "finding": "Ordinary anonymous OSF API succeeds without a view-only key. Complete provider tree lists5files in2folders; three imagingZIPdirectories parsed through exact206ranges total8948entries, mainlyDICOM/NIfTI/MAT. No nativePSG filenames inthose directories. RawMRI/MATbodies andcertificatebodies notdownloaded, no quartet/manualevent record verified. Do not turn absenceofEDFnames into a claim that everyunreadMATcontainsnowaveforms.",
+      "next_step": "No experimentadmission. Revisit only on explicitnew original respiratory waveform/manualevent release, not additional MRIanalyses. No downloadof unrelatedcertificate ormedicalimagebodies."
+    },
+    {
+      "work_id": "PRIMARY-OSF_SLEEP2_MODEL_J2MKH",
+      "dataset_id": "OSF_SLEEP2_MODEL_J2MKH",
+      "title": "Sleep EEG foundation models: Sleep2.0 OSF code and checkpoints",
+      "source_url": "https://osf.io/j2mkh/",
+      "status": "EXCLUDED_EXISTING_COHORTS_CODE_CHECKPOINT_RELEASE",
+      "finding": "Complete root inventory has twoZIPs and an appendixPDF. Small250193B ZIP matchespublisherSHA256/all77memberCRC and contains analysiscode/docs. Large5.21GB ZIPcentraldirectory262entries lists code/config/checkpoints/logs, no nativePSGfilenames; fullbodyhashpending. Publication explicitly does not rehostoriginalPSG and reusesknownNSRR/Dreem/SleepEDFcohorts. The11261trainingcount isnotnewpublicoriginals. No code/checkpointexecution.",
+      "next_step": "Keep release excluded fromoriginal acquisitioncount. A modelorconvertedexistingcohort doesnot addrecording identities; revisit only a newpermitted originalsource."
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_SLEEP_QUALITY_TN2PV7DC4B",
+      "dataset_id": "MENDELEY_SLEEP_QUALITY_TN2PV7DC4B",
+      "title": "SLEEP QUALITY: menopausal questionnaire/statistical release",
+      "source_url": "https://data.mendeley.com/datasets/tn2pv7dc4b/1",
+      "status": "EXCLUDED_COMPLETE_RELEASE_QUESTIONNAIRE_TABLES_ONLY",
+      "finding": "NormalpublicfileAPI lists2rootfiles andfolderAPI returnsnone. Full121839B SAV and617679B XLSX matchpublishedSHA256. XLSXallmemberCRC andsevenworksheetXMLchecks pass: demographic/PSQI/Epworth fields. SPSS$FL2headerhas195cases, not195PSGrecordings. No native signalquartet or intervaleventlabels supplied by the verifiedworkbook. No participantcells republished; SPSSbodycases notparsed.",
+      "next_step": "Keepquestionnaire/statistical release excluded; no countfrom195participantsorworksheetrows. Revisit only if a distinctoriginal PSGwaveform/event release appears."
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Sixty complete native sidecars checked, four complete ZIPdirectories, two complete tabularfiles and onecomplete codearchive independently verified; sourceevidence changesacquisitionrouting.",
+  "not_a_global_exhaustion_claim": true,
+  "search_scope": [
+    "Primary publication attachments and OSF, Dryad, Mendeley, DataCite retainedqueues; not limitedtoGitHub.",
+    "PreviouslyknownCPS credentialed,LVAD publicAPI403,orexinDOCX,epilepsyDOCX,driverEEG,Figshare17113700 EEGexamples,derivedsixcohortEEG alreadytracked; no repeatedrawdownloads.",
+    "Similar64channelKagglenap dataset DC-1d7852a3e4e3 concernsdeafness/tinnitus and37BDFs, notthis30BrainVisionlearningexperiment. No same-sourceidentity assumed froma shared64channeltitle."
+  ]
+}

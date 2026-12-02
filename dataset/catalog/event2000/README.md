@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1280项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1284项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -81,6 +81,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第183轮从现有Dreem下载断点中新取出4个完整HDF文件（共3,127,645,287字节），独立复算完整SHA256、CRC并重读结构；这4个文件仍缺少呼吸四通道，事件组为空，不计入实验数据。累计检查36/81，剩余45个；两个整包仍在下载，官方整包MD5待完成。本轮按通道描述检索到243个不同DOI元数据，补齐9条既有来源对应关系；DAPA-LUNG-HF明确限制访问，LOFT-HF要求批准的数据协议，PPG研究附件为特征表和程序。严格准入仍1,108条，差892条。[新增完整文件检查](evidence/round183_dreem_increment_scope.json)、[来源核查](evidence/round183_training_v2_source_reviews.json)、[检索和来源对应](evidence/round183_channel_discovery_and_aliases.json)、[任务状态](evidence/round183_acquisition_scope.json)、[后续步骤](evidence/round183_progress_and_queue.json)。
 
 第184轮核对了Arzi睡眠学习实验的两个公开压缩包目录及完整说明表，确认其通道表缺胸、腹呼吸信号，刺激标记不能用作呼吸事件标签；56个TXT文件不是56条已验证独立记录，其中还有一对CRC和大小相同的重复候选。另一个高海拔研究明确限制访问。PhysioNet2026虽公开提供元数据，但当前项目尚不满足其培训资质条款，未下载原始数据、未计数。严格准入仍1,108条，差892条。[压缩包与通道证据](evidence/round184_arzi_archive_schema_review.json)、[来源核查](evidence/round184_training_v2_source_reviews.json)、[下载任务状态](evidence/round184_acquisition_scope.json)、[后续步骤](evidence/round184_progress_and_queue.json)。
+
+第185轮完成一个OSF睡眠学习数据集全部30条记录的60份信号头和标记文件校验，确认缺少呼吸四通道，标记为实验刺激；根据文件清单推算的信号长度约0.58–2.23小时，不是有效训练时长。另核对4个附件压缩包目录、1个完整代码包及2个完整统计文件，分别属于影像、代码权重和问卷数据，均不计入原始PSG样本。DCSM正常端点仍拒绝连接，保留断点；两个Dreem下载继续。严格准入仍1,108条，差892条。[逐条信号头核查](evidence/round185_sleep_learning_native_scope.json)、[附件证据](evidence/round185_attachment_inventory_scope.json)、[来源结论](evidence/round185_training_v2_source_reviews.json)、[任务状态](evidence/round185_acquisition_scope.json)、[后续步骤](evidence/round185_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
