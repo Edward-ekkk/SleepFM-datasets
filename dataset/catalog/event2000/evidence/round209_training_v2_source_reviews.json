@@ -1,0 +1,74 @@
+{
+  "round": 209,
+  "checked_UTC": "2026-12-02T23:42:01.296501+00:00",
+  "new_worklist_entries": 2,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-HRSPO_BENCHMARK_23113493",
+      "dataset_id": "SCIENCEDB19070_HRSPO_SECONDARY_BENCHMARK",
+      "title": "Reproducible patient-level HR and SpO2 respiratory-event window benchmark",
+      "doi": "10.5281/zenodo.23113493",
+      "source_url": "https://zenodo.org/records/23113493",
+      "known_source_aliases": [
+        {
+          "source_url": "https://zenodo.org/records/23101023",
+          "scope": "Provider concept resolves to checked rc2 version."
+        },
+        {
+          "source_url": "https://zenodo.org/records/23101024",
+          "scope": "Author release notes identify previous rc1; not another cohort."
+        }
+      ],
+      "status": "EXCLUDED_SECONDARY_CODE_AGGREGATES_NO_NEW_ORIGINALS",
+      "finding": "Complete3832751-bytecodeZIP providerMD5/CRC and283internalSHA256 entries pass;284files. All17CSVs are aggregate result/curve schemas, not raw quartet/event records. Author dataREADME explicitly reuses ScienceDB19070 V5, already catalogued, and omits patient data/audio. No new50-record release; do not count155092curve rows.",
+      "next_step": "Revisit only actual native quartet/manual-event source changes. Keep software, derived results and original cohort counts separate."
+    },
+    {
+      "work_id": "PRIMARY-MODA_OSF8BMA7",
+      "dataset_id": "MODA_MASS_SPINDLE_ANNOTATIONS",
+      "title": "MODA sleep spindle dataset",
+      "doi": "10.17605/osf.io/8bma7",
+      "source_url": "https://osf.io/8bma7/",
+      "known_source_aliases": [
+        {
+          "source_url": "https://github.com/klacourse/MODA_GC",
+          "scope": "Official wiki links to this checked pinned annotation repository."
+        }
+      ],
+      "status": "EXCLUDED_MASS_REQUEST_REQUIRED_SPINDLE_ONLY_SHORT_EXCERPTS",
+      "finding": "Current threeOSFwikis and447-entry pinnedGit tree inspected;3text blobs matchGit hashes. WholePSG requires MASS ethics/project application. Release covers C3N2 spindle excerpts, not respiratory events. One nativeGS file has1150s viewed segments and only spindle/segmentViewed labels.380scorer-specific annotation filenames are not380independent PSGs; source bodies not acquired.",
+      "next_step": "No application or restricted-original download. Revisit only application-free native quartet/manual respiratory-event release; retain declared MASS provenance without claiming participant-hash dedup."
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "GITHUB-UEF-SmartSleepLab/sleeplab-format",
+      "source_url": "https://arxiv.org/abs/2402.06702",
+      "doi": "10.48550/arxiv.2402.06702",
+      "finding": "Full8-page523121-bytepaper links exact existing SLF repository and benchmarks Sleep-Cassette/Dreem. Format conversions are not new acquisition records.",
+      "evidence": "catalog/event2000/evidence/round209_primary_content_scope.json"
+    },
+    {
+      "work_id": "SOURCE-b9764c1f6e06",
+      "source_url": "https://arxiv.org/abs/2311.08979",
+      "doi": "10.48550/arxiv.2311.08979",
+      "finding": "Full86783-byteHPPWatchPAT article re-read;5-sensor montage lacks nativeFlow/separateThorAbdo; device algorithm labels do not establish manual respiratory-event truth. Existing21412night paper count remains excluded.",
+      "evidence": "catalog/event2000/evidence/round209_primary_content_scope.json"
+    },
+    {
+      "work_id": "PRIMARY-ROSA_FUSION_ARXIV250115264",
+      "source_url": "https://arxiv.org/abs/2501.15264",
+      "doi": "10.48550/arxiv.2501.15264",
+      "finding": "Exact arXividentifier matches already reviewed round170PDF. CurrentHTML404; previous hold on publicly downloadable original quartet/events retained. No new bodies or new141-person journal validation claimed.",
+      "evidence": "catalog/event2000/evidence/round209_primary_content_scope.json"
+    }
+  ],
+  "primary_content_evidence": "round209_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Five new complete EDFs independently checked. Two new source deposits examined and three exact paper aliases attached to existing sources. Six remaining metadata pages add2506previously unseenDOIs; no metadata counts admitted. MODA requires MASS original access and provides spindle labels; HRSpO2 software reuses ScienceDB19070.",
+  "not_a_global_exhaustion_claim": true
+}

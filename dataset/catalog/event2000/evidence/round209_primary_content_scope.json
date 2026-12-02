@@ -1,0 +1,576 @@
+{
+  "round": 209,
+  "checked_UTC": "2026-12-02T23:39:37.033472+00:00",
+  "status": "PASS_PRIMARY_SOFTWARE_AND_ANNOTATION_SCOPE_NOT_ADMISSION",
+  "new_primary_sources": 2,
+  "existing_source_alias_updates": 3,
+  "complete_source_files": 2,
+  "complete_source_file_bytes": 4355872,
+  "complete_PDF_pages": 8,
+  "complete_primary_HTML_documents": 1,
+  "complete_primary_HTML_bytes": 86783,
+  "source_files": [
+    {
+      "name": "hrspo_code_zip",
+      "url": "https://zenodo.org/api/records/23113493/files/psg-audio-benchmark-1.0.0rc2.zip/content",
+      "checked_UTC": "2026-12-02T23:35:51.456870+00:00",
+      "expected_bytes": 3832751,
+      "expected_checksum": [
+        "md5",
+        "6cc4c40ce1407cc6bfad5eea1919c62d"
+      ],
+      "status": 200,
+      "bytes": 3832751,
+      "sha256": "93d87f2fcaf67026961fc41eb30bdb00f8b0af84f8a1e5f06491abc91b2c887e",
+      "md5": "6cc4c40ce1407cc6bfad5eea1919c62d",
+      "content_type": "application/octet-stream",
+      "final_url": "https://zenodo.org/api/records/23113493/files/psg-audio-benchmark-1.0.0rc2.zip/content",
+      "expected_size_pass": true,
+      "publisher_checksum_pass": true,
+      "CRC_pass": true,
+      "internal_sha256_manifest_passed": 283,
+      "non_directory_members": 284,
+      "CSV_schemas": [
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/figure_inputs/fig2_curve_data.csv",
+          "columns": [
+            "model",
+            "curve",
+            "x",
+            "y"
+          ],
+          "rows": 155092
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/figure_inputs/fold_auroc_verification.csv",
+          "columns": [
+            "outer_fold",
+            "n_patients",
+            "n_windows",
+            "n_positive",
+            "auroc",
+            "auprc"
+          ],
+          "rows": 5
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/figure_inputs/sf2_calibration_bins.csv",
+          "columns": [
+            "bin",
+            "lo",
+            "hi",
+            "n",
+            "mean_pred",
+            "obs_rate",
+            "ece_count_weighted"
+          ],
+          "rows": 10
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/airflow_paired_ci.csv",
+          "columns": [
+            "run_id",
+            "model",
+            "metric",
+            "kind",
+            "direction",
+            "delta_point_estimate",
+            "ci_low",
+            "ci_high",
+            "core_point_estimate",
+            "enhanced_point_estimate",
+            "n_resamples",
+            "n_used",
+            "n_single_class_skipped",
+            "ci_level",
+            "unit"
+          ],
+          "rows": 3
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/airflow_paired_summary.csv",
+          "columns": [
+            "feature_set",
+            "n_windows",
+            "n_patients",
+            "auroc",
+            "auprc",
+            "brier",
+            "log_loss",
+            "sensitivity",
+            "specificity"
+          ],
+          "rows": 2
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/bootstrap_ci_primary.csv",
+          "columns": [
+            "run_id",
+            "model",
+            "metric",
+            "point_estimate",
+            "ci_low",
+            "ci_high",
+            "n_resamples",
+            "n_used",
+            "n_single_class_skipped",
+            "ci_level",
+            "unit"
+          ],
+          "rows": 2
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/calibration_metrics.csv",
+          "columns": [
+            "task",
+            "variant",
+            "lag_label",
+            "model",
+            "brier",
+            "calibration_intercept",
+            "calibration_slope",
+            "ece"
+          ],
+          "rows": 18
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/event_level_metrics.csv",
+          "columns": [
+            "task",
+            "variant",
+            "lag_label",
+            "model",
+            "n_gt_events_in_scope",
+            "n_gt_events_matched",
+            "n_candidate_events",
+            "event_sensitivity",
+            "event_precision",
+            "event_f1",
+            "false_positives_per_hour",
+            "analyzable_hours"
+          ],
+          "rows": 18
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/inner_cv_candidate_scores.csv",
+          "columns": [
+            "model",
+            "outer_fold",
+            "candidate_index",
+            "candidate",
+            "mean_average_precision",
+            "mean_auroc",
+            "n_computable_inner_folds",
+            "per_fold_ap",
+            "variant",
+            "lag_label"
+          ],
+          "rows": 350
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/label_onset_vs_main_confusion.csv",
+          "columns": [
+            "onset_label",
+            "main_label",
+            "n"
+          ],
+          "rows": 5
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/label_versions.csv",
+          "columns": [
+            "variant",
+            "name",
+            "n_windows",
+            "n_positive",
+            "n_negative",
+            "n_indeterminate",
+            "positive_rate"
+          ],
+          "rows": 4
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/lag_sensitivity.csv",
+          "columns": [
+            "lag_label",
+            "auroc",
+            "auprc",
+            "brier",
+            "n_windows"
+          ],
+          "rows": 3
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/paired_bootstrap_ci.csv",
+          "columns": [
+            "run_id",
+            "model",
+            "metric",
+            "kind",
+            "direction",
+            "delta_point_estimate",
+            "ci_low",
+            "ci_high",
+            "core_point_estimate",
+            "enhanced_point_estimate",
+            "n_resamples",
+            "n_used",
+            "n_single_class_skipped",
+            "ci_level",
+            "unit",
+            "comparator"
+          ],
+          "rows": 9
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/paired_bootstrap_hgb_vs_lr.csv",
+          "columns": [
+            "run_id",
+            "model",
+            "metric",
+            "kind",
+            "direction",
+            "delta_point_estimate",
+            "ci_low",
+            "ci_high",
+            "core_point_estimate",
+            "enhanced_point_estimate",
+            "n_resamples",
+            "n_used",
+            "n_single_class_skipped",
+            "ci_level",
+            "unit",
+            "comparator"
+          ],
+          "rows": 3
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/patient_macro_metrics.csv",
+          "columns": [
+            "task",
+            "variant",
+            "lag_label",
+            "model",
+            "metric",
+            "value",
+            "n",
+            "n_included",
+            "n_excluded"
+          ],
+          "rows": 36
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/selected_hyperparameters.csv",
+          "columns": [
+            "model",
+            "outer_fold",
+            "selected_candidate",
+            "selected_mean_ap",
+            "selected_mean_auroc",
+            "variant",
+            "lag_label"
+          ],
+          "rows": 60
+        },
+        {
+          "name": "psg-audio-benchmark-1.0.0rc2/results_published/stage15b_aggregates/summary_metrics.csv",
+          "columns": [
+            "task",
+            "variant",
+            "variant_name",
+            "lag_windows",
+            "lag_label",
+            "model",
+            "model_role",
+            "n_windows",
+            "n_patients",
+            "positive_rate",
+            "auroc",
+            "auprc",
+            "brier",
+            "log_loss",
+            "sensitivity",
+            "specificity",
+            "precision",
+            "f1",
+            "balanced_accuracy",
+            "n_dropped_lag"
+          ],
+          "rows": 18
+        }
+      ],
+      "archive_member_hash_inventory_sha256": "4ab92286d035c0626792849a3a45616df0f1ead841678f79a6f00908c9a4a0c0",
+      "finding": "Code/synthetic tests/aggregate outputs, no original PSG/audio or patient event timelines. Explicit secondary analysis of ScienceDB19070 V5, already catalogued; not a second50-record release. All17CSV schemas checked; curve-coordinate rows and counts of windows are not training samples."
+    },
+    {
+      "name": "slf_pdf",
+      "url": "https://arxiv.org/pdf/2402.06702",
+      "checked_UTC": "2026-12-02T23:35:51.457414+00:00",
+      "expected_bytes": null,
+      "expected_checksum": null,
+      "status": 200,
+      "bytes": 523121,
+      "sha256": "3874107710feb31f578003d2c2f1c19439984f9bab6436e456aef0ad0744caa8",
+      "md5": "77c82fbe6a8fc3d66ae488babcabb22d",
+      "content_type": "application/pdf",
+      "final_url": "https://arxiv.org/pdf/2402.06702",
+      "pages_text_read": 8,
+      "embedded_files": 0,
+      "visual_layout_inspected": false,
+      "publisher_checksum_available": false,
+      "finding": "Format/software paper benchmarks existing Sleep-Cassette and Dreem datasets. Explicit repository link matches previously reviewed SLF library. Conversion/storage formats and benchmark record totals do not add original acquisitions."
+    }
+  ],
+  "HR_provider_manifest": {
+    "name": "hrspo_manifest",
+    "url": "https://zenodo.org/api/records/23101023",
+    "checked_UTC": "2026-12-02T23:35:02.805202+00:00",
+    "expected_bytes": null,
+    "expected_checksum": null,
+    "status": 200,
+    "bytes": 5116,
+    "sha256": "baaac05c9ef5cf4d26a2fec80d98e299a14ee06ec094da05476711d1f92dc685",
+    "md5": "28cfa431f4e31d72857c85e39148c68b",
+    "content_type": "application/json",
+    "final_url": "https://zenodo.org/api/records/23113493",
+    "native_JSON_parse_pass": true
+  },
+  "article_evidence": {
+    "name": "nch_article",
+    "url": "https://arxiv.org/html/2311.08979",
+    "checked_UTC": "2026-12-02T23:35:03.576208+00:00",
+    "expected_bytes": null,
+    "expected_checksum": null,
+    "status": 200,
+    "bytes": 86783,
+    "sha256": "59fbf6534dd9551fac77fd8964d5e1a9ab4d082c7e163d85d9f01753766808a8",
+    "md5": "25ecc4ee1e53c797c156c0de6bdd5b7b",
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://arxiv.org/html/2311.08979",
+    "title": "A Multimodal Dataset of 21,412 Recorded Nights for Sleep and Respiratory Research",
+    "text_chars": 31315,
+    "actual_dataset": "HPP_WATCHPAT",
+    "finding": "Article identifies WatchPAT300 with actigraphy, PAT/PPG, SpO2 and one chest motion/snore sensor. Required native Flow and separate Thor/Abdo absent; respiratory labels are device algorithm outputs. Correct canonical source is HPP_WATCHPAT, not NCH; local filename nch_article is an acquisition naming error only. Paper counts are not admitted originals."
+  },
+  "MODA": {
+    "project": {
+      "name": "moda_node",
+      "url": "https://api.osf.io/v2/nodes/8bma7/",
+      "checked_UTC": "2026-12-02T23:35:03.575673+00:00",
+      "expected_bytes": null,
+      "expected_checksum": null,
+      "status": 200,
+      "bytes": 4788,
+      "sha256": "e9a0ee1754b9d5aab78d6161ae6d61579a864a7a855cd04ff7961db42f9b161f",
+      "md5": "3c700561ee145eddc0f49721ae4834da",
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "final_url": "https://api.osf.io/v2/nodes/8bma7/",
+      "native_JSON_parse_pass": true
+    },
+    "wiki_bodies": [
+      {
+        "name": "moda_wiki_current_vzyge",
+        "url": "https://api.osf.io/v2/wikis/vzyge/content/",
+        "checked_UTC": "2026-12-02T23:37:14.744529+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 2513,
+        "sha256": "bfbeea6dad75ffe6ae3488448f3889acdfe43f6d17bd1f52a9bb0083ec8979bb",
+        "md5": "fd32d424b2c3aa434b98348dbf55e116",
+        "content_type": "text/markdown; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/wikis/vzyge/content/",
+        "directory_advertised_size": 2554,
+        "directory_size_match": false,
+        "current_body_sha_matches_first_response": true
+      },
+      {
+        "name": "moda_wiki_current_8nvjp",
+        "url": "https://api.osf.io/v2/wikis/8nvjp/content/",
+        "checked_UTC": "2026-12-02T23:37:14.745125+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 3907,
+        "sha256": "f21e781b0aac6f6ddfef098471ff131c15ead8c7aa2a4e4005c2a2a4aaa2eeff",
+        "md5": "9bd51963272bd119c11985a10245502d",
+        "content_type": "text/markdown; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/wikis/8nvjp/content/",
+        "directory_advertised_size": 7868,
+        "directory_size_match": false,
+        "current_body_sha_matches_first_response": true
+      },
+      {
+        "name": "moda_wiki_current_cr8ng",
+        "url": "https://api.osf.io/v2/wikis/cr8ng/content/",
+        "checked_UTC": "2026-12-02T23:37:14.745649+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 3337,
+        "sha256": "499097f5c23f0fa948e390d0efd6c5ed62dc2fd975c7dfa8e3771d7db78312bd",
+        "md5": "5955a1c05d0cb525b1954915617a02c3",
+        "content_type": "text/markdown; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/wikis/cr8ng/content/",
+        "directory_advertised_size": 6728,
+        "directory_size_match": false,
+        "current_body_sha_matches_first_response": true
+      }
+    ],
+    "pinned_commit": "b92f73a5e106bb10aebdf629c57ae3a5aa99f51c",
+    "tree_sha": "82bbcecc080d2cf01a05a3b2e2c7e1ab0fb390af",
+    "recursive_tree_entries": 447,
+    "tree_truncated": false,
+    "tree_sha256": "11ecaed8d0ca9a03651a2a17ebb5fb395a03ce4e70bb5654c43c103797b1641b",
+    "annotation_files_all_scorer_groups": 380,
+    "annotation_files_are_not_independent_recordings": true,
+    "text_blobs": [
+      {
+        "path": "README.md",
+        "sha": "830caf53c5c3a32ffc9130714b1fa5197e1e95fd",
+        "bytes": 8817,
+        "url": "https://api.github.com/repos/klacourse/MODA_GC/git/blobs/830caf53c5c3a32ffc9130714b1fa5197e1e95fd",
+        "sha256": "b838b0082b26b0560b2462c9b7230952ce12b368b4db284b52a61daccb95217d"
+      },
+      {
+        "path": "output/#README.txt",
+        "sha": "b41446b2d02a242372457a0c0a5160e799a2052f",
+        "bytes": 4769,
+        "url": "https://api.github.com/repos/klacourse/MODA_GC/git/blobs/b41446b2d02a242372457a0c0a5160e799a2052f",
+        "sha256": "414e175c60fce15345cff083f39fa3e014298320dfb38a1e9271b651f05e20cc"
+      },
+      {
+        "path": "output/exp/annotFiles/01-01-0001_MODA_GS.txt",
+        "sha": "454b4de17091d863e34f0a6fb6bcc5ce0b1ed053",
+        "bytes": 3378,
+        "url": "https://api.github.com/repos/klacourse/MODA_GC/git/blobs/454b4de17091d863e34f0a6fb6bcc5ce0b1ed053",
+        "sha256": "6b3f75b2fcbef68a74339dfb80841b0c25c3ad5046f151dfa375d88281c51a54"
+      }
+    ],
+    "one_annotation_example": {
+      "file": "output/exp/annotFiles/01-01-0001_MODA_GS.txt",
+      "label_counts": {
+        "segmentViewed": 10,
+        "spindle": 123
+      },
+      "viewed_seconds": 1150,
+      "finite_positive_intervals": true,
+      "respiratory_events": 0
+    },
+    "finding": "Public spindle annotation derivative of MASS, three scorer groups are not separate original nights. Official current wiki requires project/ethics proof for full MASS PSG and describes only C3 N2 excerpts. Pinned output documentation says EEG vectors omitted due MASS licensing. One actual annotation file checked: spindle/segmentViewed only. All380 annotation bodies and allMAT payloads were not downloaded; no global file-content claim. No restricted originals acquired.",
+    "directory_scope": [
+      {
+        "name": "moda_files",
+        "url": "https://api.osf.io/v2/nodes/8bma7/files/",
+        "checked_UTC": "2026-12-02T23:35:52.476501+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 1584,
+        "sha256": "720a863a433af22944c226d98a3585dcbefdf0cd14e1ca3607499997f68f21bf",
+        "md5": "a40b14e55c34e302cf7f210f9a7f69cb",
+        "content_type": "application/vnd.api+json; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/nodes/8bma7/files/",
+        "native_JSON_parse_pass": true
+      },
+      {
+        "name": "moda_children",
+        "url": "https://api.osf.io/v2/nodes/8bma7/children/",
+        "checked_UTC": "2026-12-02T23:35:53.608905+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 4755,
+        "sha256": "abb27d48e9a9225074dad50f4ff634178d7c699b70fd649f821b86e0962a7c0d",
+        "md5": "6d428ea333deb2cbfd2844c0c4af7b2a",
+        "content_type": "application/vnd.api+json; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/nodes/8bma7/children/",
+        "native_JSON_parse_pass": true
+      },
+      {
+        "name": "moda_wikis",
+        "url": "https://api.osf.io/v2/nodes/8bma7/wikis/",
+        "checked_UTC": "2026-12-02T23:35:51.458003+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 2925,
+        "sha256": "939ac9115ec4c95ed95581b1d3209f4318ed79807dcea81c43e160c6156adea4",
+        "md5": "94909fc3d20d77922be8c82e20efbd21",
+        "content_type": "application/vnd.api+json; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/nodes/8bma7/wikis/",
+        "native_JSON_parse_pass": true
+      },
+      {
+        "name": "moda_storage_root",
+        "url": "https://api.osf.io/v2/nodes/8bma7/files/osfstorage/",
+        "checked_UTC": "2026-12-02T23:36:49.703267+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 1865,
+        "sha256": "8196fb664a1e1879199f4c8106bfc2123d6ebd73f6f6d12ec0cf7730a7421646",
+        "md5": "508024b29b7c3d5fec1ea330fa02b351",
+        "content_type": "application/vnd.api+json; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/nodes/8bma7/files/osfstorage/",
+        "native_JSON_parse_pass": true
+      },
+      {
+        "name": "moda_github_root",
+        "url": "https://api.osf.io/v2/nodes/8bma7/files/github/",
+        "checked_UTC": "2026-12-02T23:36:49.707101+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 14972,
+        "sha256": "9a59648fc4c0829dd8c3e9a06a665a38fe3429f7678f1e948f1c4bfe8558e456",
+        "md5": "c53f6b8279bbfd288ab3e594885d8e36",
+        "content_type": "application/vnd.api+json; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/nodes/8bma7/files/github/",
+        "native_JSON_parse_pass": true
+      },
+      {
+        "name": "moda_child_files",
+        "url": "https://api.osf.io/v2/nodes/k8evg/files/",
+        "checked_UTC": "2026-12-02T23:36:49.754124+00:00",
+        "expected_bytes": null,
+        "expected_checksum": null,
+        "status": 200,
+        "bytes": 1584,
+        "sha256": "4d03f5d93b174e078a4675ecbac4c44a3e189ab73524ee165e0c8ec3ac959465",
+        "md5": "c5051dab106645ef9764c8547d6bcb27",
+        "content_type": "application/vnd.api+json; charset=utf-8",
+        "final_url": "https://api.osf.io/v2/nodes/k8evg/files/",
+        "native_JSON_parse_pass": true
+      }
+    ]
+  },
+  "ordinary_missing_HTML_responses": [
+    {
+      "name": "slf_article",
+      "url": "https://arxiv.org/html/2402.06702",
+      "checked_UTC": "2026-12-02T23:35:02.803947+00:00",
+      "expected_bytes": null,
+      "expected_checksum": null,
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "rosa_article",
+      "url": "https://arxiv.org/html/2501.15264",
+      "checked_UTC": "2026-12-02T23:35:02.804842+00:00",
+      "expected_bytes": null,
+      "expected_checksum": null,
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "ROSA_existing_evidence": {
+    "path": "catalog/event2000/evidence/round170_training_v2_source_reviews.json",
+    "sha256": "d60e7d52d533616b9a62f46df2772ea9b7e7f238c48d4659146c8b295a5d16eb",
+    "scope": "DOI/arXiv alias attached to existing reviewed twelve-page PDF; current HTML404. No repeated waveform acquisition or new clinical release inferred."
+  },
+  "new_admitted_records": 0,
+  "author_code_executed": false,
+  "scope": "Two new candidate deposits plus three exact paper aliases checked. HR code archive and SLF PDF complete; HPP fullHTML; MODA full wiki/current pinned docs plus one native spindle label file. Public code/metadata only; no quartet/timebase/waveform-quality/person-baseline dedup or experiment admission established."
+}

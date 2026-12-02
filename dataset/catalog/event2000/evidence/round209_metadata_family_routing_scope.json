@@ -1,0 +1,162 @@
+{
+  "round": 209,
+  "checked_UTC": "2026-12-02T23:39:43.014103+00:00",
+  "status": "COMPLETE_METADATA_FAMILY_ROUTING_NOT_RECORD_DEDUP",
+  "metadata_dois": 4349,
+  "families": 2997,
+  "known_families": 196,
+  "unresolved_families": 2801,
+  "route_counts": {
+    "UNRESOLVED_METADATA_FAMILY_PRIMARY_FILES_REQUIRED": 2801,
+    "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY": 196
+  },
+  "input_receipts": [
+    {
+      "path": "round182\\datacite_primary_discovery.json",
+      "sha256": "919a725e4dc4f5fb927efcef5109c9f286c088341d0e2bab09cc313ea774bc65"
+    },
+    {
+      "path": "round183\\channel_metadata_discovery.json",
+      "sha256": "8f9769a8d7367539a18a8ee567b95fcef75e399e594d0d309e6e4605220c2ab2"
+    },
+    {
+      "path": "round208\\non_dataset_metadata_discovery.json",
+      "sha256": "8cff9aea22b498232aad0818055fcd692b5f6c683d9a58c898ed030ddf0991cd"
+    },
+    {
+      "path": "round209\\non_dataset_pagination_discovery.json",
+      "sha256": "2dd23902766a3a72974122c1ff55143cc09f896cf7f13236dafb1c127a7fca76"
+    }
+  ],
+  "scope": "Exact source DOI/URL keys and explicit DataCite version/identity relations only. No title-based cohort merging, waveform dedup or sample admission. Known family does not mean all versions/files checked; new versions still require manifest-delta review. Priority is only a search ordering aid, never an exclusion gate. Metadata titles and private candidate queue are not republished.",
+  "new_admitted_records": 0,
+  "invalid_provider_relations_retained_without_merge": [
+    {
+      "doi": "10.25946/13452683",
+      "relation": {
+        "relationType": "IsIdenticalTo",
+        "relatedIdentifierType": "DOI"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.57912/23843430",
+      "relation": {
+        "relationType": "IsPreviousVersionOf",
+        "relatedIdentifierType": "DOI"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8-ks1c-wy41",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8-aah4-dx77",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8x63ncd",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    }
+  ],
+  "newly_routed_families": [
+    {
+      "family_key": "doi:10.17605/osf.io/keahc",
+      "known_work_ids": [
+        "PRIMARY-OSF_LEVEL3_DEVICE_KEAHC"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.6084/m9.figshare.c.5630890",
+      "known_work_ids": [
+        "OSASUD"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.48550/arxiv.2311.08979",
+      "known_work_ids": [
+        "SOURCE-b9764c1f6e06"
+      ],
+      "new_metadata_family": false
+    },
+    {
+      "family_key": "doi:10.48550/arxiv.2501.15264",
+      "known_work_ids": [
+        "PRIMARY-ROSA_FUSION_ARXIV250115264"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.48550/arxiv.2505.20615",
+      "known_work_ids": [
+        "ARXIV-2505.20615"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.48550/arxiv.2402.06702",
+      "known_work_ids": [
+        "GITHUB-UEF-SmartSleepLab/sleeplab-format"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.17605/osf.io/8bma7",
+      "known_work_ids": [
+        "PRIMARY-MODA_OSF8BMA7"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.1111/jsr.14362",
+      "known_work_ids": [
+        "PRIMARY-ASAGA_14362"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.48550/arxiv.2411.04644",
+      "known_work_ids": [
+        "ARXIV-2411.04644"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.48550/arxiv.2505.08111",
+      "known_work_ids": [
+        "ARXIV-2505.08111"
+      ],
+      "new_metadata_family": true
+    },
+    {
+      "family_key": "doi:10.5281/zenodo.23101023",
+      "known_work_ids": [
+        "PRIMARY-HRSPO_BENCHMARK_23113493"
+      ],
+      "new_metadata_family": false
+    }
+  ],
+  "new_non_Dataset_metadata_DOIs": 2506,
+  "OSF_queue_unchanged": {
+    "total_hints": 84,
+    "known": 14,
+    "unresolved": 70,
+    "latest_evidence": "round192_OSF_queue_routing_scope.json",
+    "new_MODA_project_reviewed_outside_old_OSF_hint_queue": true
+  }
+}
