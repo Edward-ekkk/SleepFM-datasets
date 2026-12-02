@@ -1,0 +1,57 @@
+{
+  "round": 180,
+  "checked_UTC": "2026-12-02T16:02:32.147010+00:00",
+  "new_primary_source_entries": 2,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-WEARABLE_BELTS_20597741",
+      "dataset_id": "WEARABLE_BELTS_20597741",
+      "title": "Three wearable respiratory belts across five awake breathing activities",
+      "source_url": "https://zenodo.org/records/23023871",
+      "status": "EXCLUDED_FULL_RELEASE_NO_NATIVE_QUARTET_EVENTS_OR_FOUR_HOUR_RECORDS",
+      "finding": "Paper-cited Zenodo22101287 and official latest23023871 are versions of concept20597741, not additional cohorts. Latest56,905,224byte archive matches official MD5; all248 ZIP entries pass CRC. All104 raw XLSX and two metadata workbook structures fully parsed. There are1,358,955 rows and4,076,865 finite PZT/RIP/Force values. At the documented10Hz, per-workbook nominal durations are479.5–3132.2seconds, total37.74875hours. Five awake activity categories are not manual sleep apnea/hypopnea intervals. No native Flow/SpO2 quartet or explicit sample timestamp column. Within-release file and decoded signal-value hashes show no exact duplicates; cross-cohort person/baseline uniqueness was not established. A_P_23 has12,600 varying ID strings in one workbook, not12,600 people; A_P_39 lacks group-label cells on8871rows. Header/whitespace differences preserved. No labels synthesized, MATLAB scripts executed, or TimeBase admission attempted.",
+      "next_step": "Do not repeat this full release. Revisit only a distinct author release with native quartet, manually timed sleep respiratory events and sufficient original duration; version or workbook row counts never add records.",
+      "scope_evidence": "catalog/event2000/evidence/round180_wearable_belt_all_workbooks_scope.json",
+      "paper_url": "https://www.nature.com/articles/s41597-026-08572-7",
+      "paper_transport": {
+        "source_url": "https://www.nature.com/articles/s41597-026-08572-7",
+        "checked_UTC": "2026-12-02T15:50:48.968400+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "resolved_url": "https://www.nature.com/articles/s41597-026-08572-7",
+        "bytes": 3038,
+        "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+        "complete_response_body": true,
+        "text_length": 315
+      },
+      "paper_transport_limitation": "Direct publisher response is a3038byte JavaScript challenge, not full article. Source payload and complete author README independently establish the release protocol; publisher-indexed paper supports context."
+    },
+    {
+      "work_id": "PRIMARY-SLEEP_REVOLUTION_SOFTWARE_SENSORS_1625947",
+      "dataset_id": "SLEEP_REVOLUTION_SOFTWARE_SENSORS_1625947",
+      "title": "Comfortable sleep monitoring: physiological process software sensors",
+      "source_url": "https://www.frontiersin.org/journals/network-physiology/articles/10.3389/fnetp.2025.1625947/full",
+      "status": "EXCLUDED_EXPLICITLY_CLOSED_ORIGINAL_PSG_COHORT",
+      "finding": "Complete802408byte primary article reviewed. Study describes55 recruited PSG participants,46 retained after a usable-duration screen and39–44 used depending on the modeled signal. These are nested study subsets, not independent records to sum. Its data availability explicitly identifies a closed Sleep Revolution cohort. No application-free native release is established; public supplementary participant/model tables do not substitute for original signals and manual event clocks. No restricted originals requested or downloaded.",
+      "next_step": "Exclude the closed cohort from the application-free target; reopen only on an authoritative public original release.",
+      "receipt": {
+        "source_url": "https://www.frontiersin.org/journals/network-physiology/articles/10.3389/fnetp.2025.1625947/full",
+        "checked_UTC": "2026-12-02T15:50:48.968066+00:00",
+        "status": 200,
+        "content_type": "text/html;charset=utf-8",
+        "resolved_url": "https://www.frontiersin.org/journals/network-physiology/articles/10.3389/fnetp.2025.1625947/full",
+        "bytes": 802408,
+        "sha256": "fdcff18704f10927204a8a0353bc94cccce111f41108b22a4afa7ca6992df916",
+        "complete_response_body": true,
+        "text_length": 54218
+      }
+    }
+  ],
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Complete newly discovered public archive and all104 raw workbook schemas/rows/durations checked; two additional complete DCSM annotation bodies independently reviewed; terminal acquisition fault diagnosed with preserved data and tested local recovery preparation.",
+  "not_a_global_exhaustion_claim": true
+}

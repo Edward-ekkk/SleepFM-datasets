@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1269项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1271项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -71,6 +71,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第178轮继续检索论文附件和非GitHub平台，新增核查3项来源。MASS-EX的62份CSV已完整读取并核对哈希，59,317行均为既有MASS队列的睡眠分期及解释标注，未提供原始信号。另一篇论文的公开压缩包含24项规范、字典和代码文件，6份表格已检查结构，不是新采集的PSG。近期PSS研究的原始新队列仍有伦理审批及数据协议条件，直接网页只返回验证页面，未作全文下载声明。DCSM推进至75/255，本轮新增3条仍仅有分期标注。严格准入仍1,108条，差892条。[MASS-EX完整标注核查](evidence/round178_mass_ex_annotation_scope.json)、[规范压缩包核查](evidence/round178_harmonized_schema_archive_scope.json)、[论文来源](evidence/round178_training_v2_source_reviews.json)、[搜索与已有来源对照](evidence/round178_discovery_scope.json)、[采集检查](evidence/round178_acquisition_scope.json)、[后续步骤](evidence/round178_progress_and_queue.json)。
 
 第179轮补查MNC的DHC文件：827个MAT结构头已逐一读取、核对缓存哈希并对应83份通道说明，均声明单通道脑电、眼电、肌电或心电数组；这不是827条原始记录，也不是完整波形质检。另完整解析一个DAT文件，其事件和分期数组均为空；一个大BIN文件只检查了32KB前缀，格式仍待查。新论文中的达州83人队列尚未找到原始信号和事件区间的公开下载，另一个研究涉及已有基线及需申请的KISS，均不计数。DCSM完成80/255，本轮新增5条仅见分期标注。严格准入仍1,108条，差892条。[DHC检查范围](evidence/round179_mnc_dhc_matrix_header_scope.json)、[论文来源核查](evidence/round179_training_v2_source_reviews.json)、[搜索与已有来源对照](evidence/round179_discovery_scope.json)、[采集检查](evidence/round179_acquisition_scope.json)、[后续步骤](evidence/round179_progress_and_queue.json)。
+
+第180轮完整下载并核查一个新的可穿戴呼吸数据包：官方MD5及248个压缩包成员CRC通过，104份原始记录工作簿全部解析。按作者10Hz采样率，每条约8–52分钟，只有三种呼吸带信号和清醒活动标签，缺少所需气流、血氧及手工睡眠呼吸事件，因此不准入。另记录ID列和组别标签问题，修订版本不另计记录。Sleep Revolution新论文明确为封闭数据。DCSM已完成82/255条，随后连接拒绝导致任务停止；其余173条未验证，断点保留，恢复代码完成测试但未启动。目前仅两个Dreem下载任务运行。严格准入仍1,108条，差892条。[完整工作簿检查](evidence/round180_wearable_belt_all_workbooks_scope.json)、[来源核查](evidence/round180_training_v2_source_reviews.json)、[搜索对照](evidence/round180_discovery_scope.json)、[下载故障及恢复条件](evidence/round180_acquisition_scope.json)、[后续步骤](evidence/round180_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
