@@ -30,6 +30,8 @@
 
 第158轮重新读取278条PSG-Audio的哈希绑定信号和标签掩码，逐条复现旧窗口计数。274条未准入记录中，233条即使仅将气流换成理想信号也仍无法达标；其余41条已检查实际热敏气流，其中0条全程恒定、0条缺少完整明确热敏通道、41条待进一步核验。另核查20个仓库和1项正在招募的研究方案，未新增准入。当前仍为1093条，GitHub待查133个。见[逐通道复算](evidence/round158_psgaudio_channel_feasibility.json)、[真实热敏信号检查](evidence/round158_psgaudio_thermal_screen.json)、[来源核查](evidence/round158_training_v2_source_reviews.json)和[后续工作清单](evidence/round158_progress_and_queue.json)。
 
+第159轮将41条备用气流线索筛为15条真实热敏恢复候选：均通过固定训练质量门槛、完整原始文件校验及实际CURRENT检查，合计27,185个监督窗/75.51h。波形去重仍在进行；**未新增正式准入，总数仍1093条**。这些是同一原始记录的传感器适配，不另计新采集。见[逐条恢复核验](evidence/round159_thermal_recovery_review.md)和[运行工作清单](evidence/round159_progress_and_queue.json)。
+
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
 

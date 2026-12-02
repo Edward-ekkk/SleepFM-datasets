@@ -1,0 +1,44 @@
+{
+  "round": 159,
+  "checked_UTC": "2026-12-02T08:22:44.842900+00:00",
+  "status": "ACTIVE_THERMAL_RECOVERY_DEDUP",
+  "admitted_event_records": 1093,
+  "remaining_to_2000": 907,
+  "new_admitted_originals_this_round": 0,
+  "worklist_entries": 1078,
+  "pending_GitHub_repositories": 133,
+  "github_next_queue": "github_round158_pending_candidates.json",
+  "device_failure_bounds_checked": 41,
+  "ruled_out_by_optimistic_device_failure_bound": 26,
+  "actual_thermal_quantitative_pass": 15,
+  "full_original_integrity_native_CURRENT_pass": 15,
+  "candidate_supervised_windows": 27185,
+  "candidate_unique_supervised_hours": 75.51388888888889,
+  "candidate_is_same_original_recovery_not_new_acquisition": true,
+  "known_acquisition_jobs_running": 0,
+  "known_validation_jobs_running": 1,
+  "known_queue_coordinators_running": 0,
+  "native_build_terminal": true,
+  "dedup_snapshot_UTC": "2026-12-02T08:20:14.893138+00:00",
+  "dedup_progress": {
+    "baseline_progress.json": {
+      "status": "RUNNING",
+      "complete": 200,
+      "expected": 5542,
+      "errors": []
+    }
+  },
+  "planned_baseline_waveform_targets": 5542,
+  "planned_public_signal_representations": 1630,
+  "planned_public_unique_canonical_originals": 1615,
+  "planned_required_previously_published_originals": 1613,
+  "scope": "Comparison counts beyond the progress snapshot are planned, not completed. Fifteen pressure/thermal pairs retain one canonical identity each. No final duplicate PASS, new source-reader proof or payload publication claimed.",
+  "startup_error": "First dedup coordinator exited on Path construction before preparing any comparison. Fixed version confirmed running and performing baseline comparisons; original failure log retained.",
+  "experiment_ready_modified": false,
+  "no_training_or_split_changes": true,
+  "next_steps": [
+    "Monitor the already-running thermal15 waveform screen; never restart completed native builds or obsolete workers.",
+    "After all gates pass, explicitly revise active selection using a separate thermal source batch while preserving the original1475 audit and canonicalrecord identity.",
+    "Continue133pending GitHub entries and independent primary/public releases; no lower thresholds or speculative admission."
+  ]
+}
