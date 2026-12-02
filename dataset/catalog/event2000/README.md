@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1236项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1238项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -61,6 +61,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第173轮完成全部68份FHC原始EDF的完整标注和时间轴核验（新下载67份，复用1份），共4499条非空标注，未找到人工呼吸事件区间；技术性通道饱和提示不作为血氧下降事件。76份已完整核对的MNC容器中保留前轮确认的4对CNC重复文件，没有新增整容器/整负载哈希重复；这不代表完成受试者或全部波形去重。DCSM完整标注范围增至48/255。新增核查PEEP清醒呼吸力学数据，实际文件缺血氧和睡眠事件标签，不纳入。APSAA当前官方匿名下载仍可用，31条既有私有重建准入保持不变。新增合格记录0条，当前1,108/2,000，三个采集任务继续。[FHC完整证据](evidence/round173_fhc_complete_native_annotation_scope.json)、[来源核查](evidence/round173_training_v2_source_reviews.json)、[采集状态](evidence/round173_acquisition_scope.json)、[后续步骤](evidence/round173_progress_and_queue.json)。
 
 第174轮新增核查3个论文/机构数据入口。完整下载并校验一份约242MB的意识障碍睡眠研究附件，341个成员中全部24个CSV和304个TXT已解析，实际为分类/眼睛状态表及模型，不是新原始PSG；Sleep Lift试验需要委员会审批。另一项吞咽刺激研究查到3个根目录附件，但正常下载均返回错误JSON，尚无合格原件。DCSM完整标注核验推进至55/255，已查部分仍为分期标签。原严格准入1,108条不变，仍缺892条；三个采集进程继续。[附件实际结构](evidence/round174_doc_complete_archive_scope.json)、[逐项来源证据](evidence/round174_training_v2_source_reviews.json)、[采集与时间轴核验](evidence/round174_acquisition_scope.json)、[后续步骤](evidence/round174_progress_and_queue.json)。
+
+第175轮补查2个新来源：一份作者仓库的全部6个文件已下载并逐文件核对Git内容哈希，代码用于临床指标预测CPAP使用，RData正文读取仍有格式问题，未计原始记录；另一份机构论文公开的3页摘要没有原始信号附件，全文需要请求副本。DCSM完整标注核验推进至61/255，新增6条已核查，仍仅见分期标签。严格准入保持1,108条，仍缺892条；三个采集进程继续。[仓库文件核验](evidence/round175_repository_payload_scope.json)、[来源证据](evidence/round175_training_v2_source_reviews.json)、[采集与时间轴核验](evidence/round175_acquisition_scope.json)、[后续步骤](evidence/round175_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

@@ -1,0 +1,84 @@
+{
+  "round": 175,
+  "checked_UTC": "2026-12-02T14:29:06.042228+00:00",
+  "new_source_entries": 2,
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "progress_basis": "One complete6-file author repository payload hash-audited, one complete institutional summary inspected, and6 new full DCSM native annotation receipts independently reviewed.",
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-GH_MANUEL_LEMUS_CPAP_PREDICTION",
+      "dataset_id": "GH_MANUEL_LEMUS_CPAP_PREDICTION",
+      "title": "Processing and Predictive Models: CPAP clinical prediction",
+      "source_url": "https://github.com/manuel-lemus-pertuz/Processing-and-Predictive-Models",
+      "status": "HOLD_CLINICAL_MODEL_CODE_RDATA_SCHEMA_UNRESOLVED",
+      "finding": "Complete untruncated6-blob tree and all224850 payload bytes verified by individual Git blob hashes. Static scripts describe clinical PSG/HRP feature tables and a CPAP-use outcome.206142-byte RData body is complete, but rdata1.1.0 rejects object type252 and pyreadr0.5.9 encounters an internal UTF8 decoding error with default and explicit latin1 settings. Native quartet/manual event clock is not established; no rows or model outputs counted.",
+      "next_step": "Retain exact hashed binary; resolve its schema only with a safe data-only reader if useful. Never execute repository R scripts or infer respiratory event labels from CPAP adherence. A new native release is required before any training admission."
+    },
+    {
+      "work_id": "PRIMARY-USB_APNEA_PROTOTYPE_12851",
+      "dataset_id": "USB_APNEA_PROTOTYPE_12851",
+      "title": "Prototipo de modelo predictivo para la apnea del sueño",
+      "source_url": "https://hdl.handle.net/20.500.12442/12851",
+      "status": "HOLD_NO_PUBLIC_ORIGINAL_RELEASE_LOCATED",
+      "finding": "Institutional landing page and entire3-page public summary PDF read and SHA256 recorded. The summary describes a proposed mobile apnea classifier using PSG and respiratory sounds, followed by clinical validation; it provides no original waveform/event download. The landing page links the full thesis through request-a-copy, not an open attachment. No request submitted and no underlying cohort or record count inferred.",
+      "next_step": "Reopen on authoritative public original quartet/manual-event release; retain summary-only scope. Do not guess a restricted full-thesis bitstream download or submit a copy request."
+    }
+  ],
+  "repository_evidence": "round175_repository_payload_scope.json",
+  "institutional_receipts": {
+    "landing": {
+      "source_url": "https://hdl.handle.net/20.500.12442/12851",
+      "checked_UTC": "2026-12-02T14:22:32.166702+00:00",
+      "status": 200,
+      "final_url": "https://bonga.unisimon.edu.co/items/52673411-d837-457a-afc5-f93f844e2ddd",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 506243,
+      "sha256": "e904855cc1086ec0a0146cefa9e2576a4e4185245fbc399c9a5544548353d380",
+      "complete_under_limit": true
+    },
+    "public_summary": {
+      "checked_UTC": "2026-12-02T14:26:21.035963+00:00",
+      "source_url": "https://bonga.unisimon.edu.co/bitstreams/21457115-8a91-4fca-b04d-ec6d52016227/download",
+      "bytes": 140628,
+      "sha256": "e34419fb1c585a1a78441036ab203fe35db0a3244a6d3efae6c8cfab4a8084ae",
+      "status": 200,
+      "pages": 3,
+      "extracted_characters": 4268
+    }
+  },
+  "additional_unresolved_primary_document": {
+    "receipt": {
+      "source_url": "https://repositorio.uac.edu.co/bitstream/handle/11619/4104/IMK044.pdf?isAllowed=y&sequence=1",
+      "checked_UTC": "2026-12-02T14:22:32.165949+00:00",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "scope": "Normal primary PDF GET timed out; web-tool open had an internal error. No actual PDF content or access restriction inferred. Candidate relationship to the GitHub repository remains unverified; not counted as a separate dataset."
+  },
+  "broader_search": {
+    "queries": [
+      "\"polysomnography\" \"respiratory events\" \"dataset\" \"figshare\"",
+      "\"polysomnography\" \"apnea\" \"dataset\" \"Zenodo\" \"2026\"",
+      "\"polysomnography\" \"respiratory\" \"data availability\" \"Mendeley\"",
+      "\"sleep apnea\" \"supplementary data\" \"airflow\" dataset download",
+      "\"polysomnography\" \"Dataset\" \"respiratory events\" \"Dataverse\"",
+      "\"polysomnography\" \"raw data\" \"publicly available\" \"2026\""
+    ],
+    "already_worklisted_sources_retained": [
+      "ABED",
+      "iSLEEPS",
+      "DLabAMC harmonized schemas/Zenodo21090107",
+      "PSG-Audio",
+      "AnySleep cohort aliases",
+      "Mendeley acoustic feature deposit wrf77nvb8z",
+      "APSAA",
+      "West Romania restricted clinical cohort",
+      "Withings vascular study",
+      "SleepAccel/PISCES2 accelerometry releases"
+    ],
+    "scope": "Search extended through papers and institutional repositories outside GitHub; repeated cohorts or derivatives add no originals."
+  },
+  "not_a_global_exhaustion_claim": true
+}

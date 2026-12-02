@@ -1,0 +1,74 @@
+{
+  "checked_UTC": "2026-12-02T14:21:22.146706+00:00",
+  "repository": "manuel-lemus-pertuz/Processing-and-Predictive-Models",
+  "tree_sha": "ca5c770d66873efc10dcfbfd9d269469ee19875b",
+  "tree_truncated": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 40,
+      "git_blob_sha1": "5b6a0652566d10360493952aec6d4a4febc77083",
+      "sha256": "2aff592f85e5b8f9162eda24f12962c2fd27dce939cbc75625c82b8c79335d20",
+      "whole_file_verified": true,
+      "source_url": "https://raw.githubusercontent.com/manuel-lemus-pertuz/Processing-and-Predictive-Models/main/.gitignore"
+    },
+    {
+      "path": "Data-Processing.R",
+      "bytes": 8272,
+      "git_blob_sha1": "edd843e733548bb1ba15edcc44a73531142bc5be",
+      "sha256": "5706a0c3633ecdf605985ea8fdbb8a8996e7b7b72124df008962ef3e5b70e14a",
+      "whole_file_verified": true,
+      "source_url": "https://raw.githubusercontent.com/manuel-lemus-pertuz/Processing-and-Predictive-Models/main/Data-Processing.R"
+    },
+    {
+      "path": "Implementation-Supervied-Models.R",
+      "bytes": 7010,
+      "git_blob_sha1": "e8a3940f8ebad7cffe3899bc3bcff3abe62acd47",
+      "sha256": "34fca067209cdcc61a3964f3ec15a9e9e0ee14b21cee7b0bfd74c100103962a6",
+      "whole_file_verified": true,
+      "source_url": "https://raw.githubusercontent.com/manuel-lemus-pertuz/Processing-and-Predictive-Models/main/Implementation-Supervied-Models.R"
+    },
+    {
+      "path": "Implementation-Unsupervised-Model.R",
+      "bytes": 3181,
+      "git_blob_sha1": "a3712adfc583ecf43a0e83f50a29f7a671f9346f",
+      "sha256": "ae33a6ec88dccc0a09b442809072ef8cc3566eb930a95901f2b84fd5a740895a",
+      "whole_file_verified": true,
+      "source_url": "https://raw.githubusercontent.com/manuel-lemus-pertuz/Processing-and-Predictive-Models/main/Implementation-Unsupervised-Model.R"
+    },
+    {
+      "path": "Prediction-CPAP.Rproj",
+      "bytes": 205,
+      "git_blob_sha1": "8e3c2ebc99e2e337f7d69948b93529a437590b27",
+      "sha256": "3a81ccc25a62f1a31c7d3404389935ced50831abea5e848408745ad1a1bf6126",
+      "whole_file_verified": true,
+      "source_url": "https://raw.githubusercontent.com/manuel-lemus-pertuz/Processing-and-Predictive-Models/main/Prediction-CPAP.Rproj"
+    },
+    {
+      "path": "data.RData",
+      "bytes": 206142,
+      "git_blob_sha1": "3cd7ef36c9e5f325696c1175f24564a635879fad",
+      "sha256": "e9452aae8784c0798e9ee6e89e3deefc685108c31b72deb814c375d20cc91200",
+      "whole_file_verified": true,
+      "source_url": "https://raw.githubusercontent.com/manuel-lemus-pertuz/Processing-and-Predictive-Models/main/data.RData"
+    }
+  ],
+  "source_code_executed": false,
+  "raw_data_redistributed": false,
+  "binary_schema_review": {
+    "parser": "pyreadr",
+    "version": "0.5.9",
+    "prior_rdata_1_1_0_error": "ValueError: 252 is not a valid RObjectType",
+    "source_code_executed": false,
+    "status": "HOLD_BINARY_SCHEMA_PARSE_UNRESOLVED",
+    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xc3 in position 199: unexpected end of data",
+    "prior_pyreadr_utf8_error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xc3 in position 199: unexpected end of data",
+    "decoding": "latin1 (byte preserving; does not establish original text encoding)"
+  },
+  "static_code_scope": "Three R scripts read as text, never executed. Data-Processing.R consumes Proyecto_HRP_v01 as a table, removes idpac and follow-up variables, splits PSG/HRP groups and defines outcome from n_horas_dia_A >= 4. Other scripts select clinical and aggregate PSG/HRP variables. That CPAP-use outcome is not an event onset/duration label and its4-hour threshold is unrelated to our training policy.",
+  "complete_native_quartet_verified": false,
+  "manual_respiratory_time_intervals_verified": false,
+  "record_level_count_verified": false,
+  "limitations": "The RData bytes are complete and Git-blob verified, but both independent readers failed before a usable object schema was produced. No clinical rows, durations, event windows or absence-of-signals claim inferred from binary size, repository filenames or code alone. No R code was executed; source blobs and raw data are not redistributed.",
+  "new_admitted_records": 0
+}
