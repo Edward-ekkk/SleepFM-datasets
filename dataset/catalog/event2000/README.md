@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1342项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1346项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -105,6 +105,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第195轮新增核查7份完整DCSM EDF，757段标签均为分期，累计115/255份。Mendeley的10个附件全部校验，其中8个为新下载、2个复用既有相同文件；发现唐氏综合征数据与Figshare的2个文件完全相同、另2个Excel的7张表全部单元格一致，按同一来源记录。脑卒中研究的两张31行病例表也在共有字段上完全重合，不能重复计数；其余附件为病例汇总或TriNetX统计报告。Dryad婴儿术后呼吸数据和Borealis八分钟儿科数据不符合当前成人整夜准入，后者原始信号受限，均未下载原始数据。严格准入仍1,108条，差892条；DataCite待核查来源族剩291项。[原始EDF](evidence/round195_dcsm_native_body_scope.json)、[附件与访问范围](evidence/round195_primary_file_scope.json)、[跨平台与表格去重](evidence/round195_native_table_overlap_scope.json)、[来源结论](evidence/round195_training_v2_source_reviews.json)、[候选队列](evidence/round195_metadata_family_routing_scope.json)、[任务状态](evidence/round195_acquisition_scope.json)、[后续步骤](evidence/round195_progress_and_queue.json)。
 
 第196轮新增核查4份完整DCSM EDF，420段标签均为分期，累计119/255份；另核查1份DOD-O HDF，缺少所需呼吸四通道且事件组为空，Dreem累计52/81份。URBANOME公开ZIP已完整校验，内部9份工作簿、19张表实际为睡眠问卷和变量字典；项目计划提到将来开放PSG，不能据此计入原始数据。另两项论文来源分别为受限访问和需向作者申请，均未下载受限原始数据。严格准入仍1,108条，差892条。[原始EDF](evidence/round196_dcsm_native_body_scope.json)、[原始HDF](evidence/round196_dreem_native_body_scope.json)、[问卷原生文件与发布范围](evidence/round196_urbanome_native_scope.json)、[来源结论](evidence/round196_training_v2_source_reviews.json)、[候选队列](evidence/round196_metadata_family_routing_scope.json)、[下载状态](evidence/round196_acquisition_scope.json)、[后续步骤](evidence/round196_progress_and_queue.json)。
+
+第197轮新增核查4份DCSM完整EDF、2份DOD-O完整HDF，累计分别为123/255和54/81份；前者520段新增标签全为分期，后者缺少所需四通道且事件组为空。3份公开论文工作簿、24张表已全部校验并解析：STOP-BANG附件有百万行重复内容和残留直接身份信息，原表及单元格值不转载；另外两份分别为六分钟坐位呼吸实验和176人临床随访汇总，均非整夜事件监督信号。BrainAHI和ApneaWhisper指向既有KISS/PSG-Audio来源，不重复计数。严格准入仍1,108条，差892条；DataCite待核查来源族剩288项。[原始EDF](evidence/round197_dcsm_native_body_scope.json)、[原始HDF](evidence/round197_dreem_native_body_scope.json)、[附件原生核查](evidence/round197_native_workbook_scope.json)、[来源结论](evidence/round197_training_v2_source_reviews.json)、[来源别名核对](evidence/round197_primary_alias_scope.json)、[候选队列](evidence/round197_metadata_family_routing_scope.json)、[下载状态](evidence/round197_acquisition_scope.json)、[后续步骤](evidence/round197_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

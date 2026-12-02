@@ -1,0 +1,60 @@
+{
+  "round": 197,
+  "checked_UTC": "2026-12-02T20:55:07.520402+00:00",
+  "existing_source_updates": [
+    {
+      "work_id": "SOURCE-15a79843eaf8",
+      "source_url": "https://github.com/hyunnie94/BrainAHI",
+      "scope": "Pinned complete30-entry/24blob GitHub tree and README+loader Gitblob hashes checked. No raw PSG/label payloads; README requires KISS/NSRR approval. Model code alias of known restricted KISS/baseline sources, zero new originals."
+    },
+    {
+      "work_id": "DC-8a4d5d520925",
+      "source_url": "https://www.scidb.cn/en/detail?dataSetId=778740145531650048",
+      "doi": "10.11922/sciencedb.00345",
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12506788/",
+      "scope": "ApneaWhisper DataAvailability link resolved via official ScienceDB Croissant to PSG-Audio DOI10.11922/sciencedb.00345. The described212patient release is existing source, not new data. No unchanged original payload redownload or new count; original uncleaned manual RML remains authoritative."
+    }
+  ],
+  "BrainAHI": {
+    "checked_UTC": "2026-12-02T20:49:43.486194+00:00",
+    "status": "PASS_COMPLETE_GITHUB_TREE_AND_TWO_TEXT_BLOBS",
+    "source_url": "https://github.com/hyunnie94/BrainAHI",
+    "tree_sha": "9fb91369f245e8fbbb14d100db77969d109232de",
+    "tree_entries": 30,
+    "blob_count": 24,
+    "truncated": false,
+    "files": [
+      {
+        "path": "README.md",
+        "blob_sha": "280eb94eccd6335c239b3b9c2d9050bad8f5ce41",
+        "sha256": "9e3aaf733df10ea2f290a3913e9e73c8c6e60224b0037ec178eee479580282a8",
+        "bytes": 4041
+      },
+      {
+        "path": "data_provider/data_loader.py",
+        "blob_sha": "67a03357bcfdae0de2d334dc10289ea6de799b1f",
+        "sha256": "5efc3a063fb07348cdff37aad4faddad720117d6d8be8c8db8b7566eb899eadb",
+        "bytes": 4380
+      }
+    ],
+    "repository_contains_original_payloads": false,
+    "code_executed": false,
+    "finding": "Complete tree contains model/training/data-loader code and diagram, no original PSG or respiratory-label payloads. README explicitly requires KISS/NSRR approval and excludes raw PSG and upstream preprocessing. Loader expects external HDF5 and CSV paths. Same restricted KISS/baseline sources, no new cohort."
+  },
+  "KISS_primary_article": {
+    "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368628v1.full",
+    "sha256": "6d33d6206e2b1c1df3cb57c03c1f1d4fe2f4c9f4ea2322c3fb334b98352983d8",
+    "finding": "Current full article again specifies controlled AIHub access/data-use agreement and where applicable IRB; repository README confirms no original data. No new canonical source or application."
+  },
+  "ApneaWhisper": {
+    "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12506788/",
+    "article_sha256": "c0f5fca0f1fc83b2e6932807a95bf7654a9a23280a7e3c80544a7c58a29684b9",
+    "linked_landing_url": "https://www.scidb.cn/en/detail?dataSetId=778740145531650048",
+    "landing_sha256": "c58091bf920ea78e00e883ff4cb3b5cc73b77e013200861731ca504cde025c83",
+    "official_croissant_doi": "https://doi.org/10.11922/sciencedb.00345",
+    "official_croissant_name": "PSG-Audio",
+    "finding": "Exact official DOI identifies existing PSG-Audio source. Article-cohort prose is not used to invent a new source or supersede native manual-event verification; no repeated original download or admission."
+  },
+  "raw_source_text_republished": false,
+  "new_admitted_records": 0
+}
