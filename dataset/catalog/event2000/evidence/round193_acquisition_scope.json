@@ -1,0 +1,142 @@
+{
+  "round": 193,
+  "checked_UTC": "2026-12-02T19:56:15.678437+00:00",
+  "live_snapshot": {
+    "checked_UTC": "2026-12-02T19:52:42.208110+00:00",
+    "jobs": [
+      {
+        "config_name": "dreem_dodo_resume_20261202",
+        "pid": 3706532,
+        "process_exists": true,
+        "process_state": "S",
+        "is_expected_worker": true,
+        "reports": {
+          "status.json": {
+            "status": "RUNNING_DODO_RESUME_AND_ALL56_SCHEMA_CHECKS",
+            "started_UTC": "2026-12-02T10:16:14.225449+00:00",
+            "pid": 3706532,
+            "original_worker_pid": 3689543,
+            "new_admitted_records": 0
+          },
+          "dodo.zip.progress.json": {
+            "status": "DOWNLOADING_EXACT_PUBLIC_RANGES",
+            "checked_UTC": "2026-12-02T19:52:32.341145+00:00",
+            "bytes_received": 17085929352,
+            "expected_bytes": 36184521821,
+            "range_end": 17098512263,
+            "attempt": 1
+          }
+        },
+        "active_members": [],
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dreem_dodh_resume_20261202",
+        "pid": 3770376,
+        "process_exists": false,
+        "process_state": null,
+        "is_expected_worker": false,
+        "reports": {
+          "status.json": {
+            "status": "ALL_ORIGINAL_HDF_SCHEMA_CHECKS_COMPLETE_NOT_ADMITTED",
+            "checked_UTC": "2026-12-02T19:34:50.973648+00:00",
+            "new_admitted_records": 0
+          },
+          "dodh.zip.progress.json": {
+            "status": "ALL_ORIGINAL_HDF_SCHEMA_CHECKS_COMPLETE_NOT_ADMITTED",
+            "checked_UTC": "2026-12-02T19:34:50.973358+00:00",
+            "records_checked": 25,
+            "expected_records": 25,
+            "bytes_received": 21872016217,
+            "expected_bytes": 21872016217
+          },
+          "dodh.zip.integrity.json": {
+            "status": "OFFICIAL_FULL_ARCHIVE_MD5_PASS",
+            "checked_UTC": "2026-12-02T19:32:32.499112+00:00",
+            "file": "dodh.zip",
+            "bytes": 21872016217,
+            "official_md5": "92043c07d397d6f84aed9bd18645ab4c",
+            "source_url": "https://zenodo.org/api/records/15900394/files/dodh.zip/content"
+          }
+        },
+        "active_members": [],
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dcsm_resume_transport_20261202",
+        "pid": 3936809,
+        "process_exists": true,
+        "process_state": "S",
+        "is_expected_worker": true,
+        "reports": {
+          "status.json": {
+            "status": "RUNNING_RESUME_254_SCOPE_81_PRIOR_RECEIPTS_173_PENDING",
+            "started_UTC": "2026-12-02T18:30:26.981086+00:00",
+            "pid": 3936809,
+            "expected_new_EDF_records": 254,
+            "prior_complete_pilot_records": 1,
+            "total_expected": 255,
+            "new_admitted_records": 0
+          },
+          "summary_progress.json": {
+            "checked_UTC": "2026-12-02T19:48:18.098787+00:00",
+            "completed_new_records": 105,
+            "prior_complete_pilot_records": 1,
+            "expected_new_records": 254,
+            "nonstage_annotation_records": 0,
+            "new_admitted_records": 0
+          },
+          "fresh_archive_binding.json": {
+            "checked_UTC": "2026-12-02T18:30:26.979202+00:00",
+            "source_url": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/dcsm_dataset.zip",
+            "bytes": 392015383349,
+            "ETag": "\"5b45f00b35-5bd94a2f5bef0\"",
+            "Last_Modified": "Mon, 15 Mar 2021 15:09:30 GMT"
+          }
+        },
+        "active_members": [
+          {
+            "status": "DOWNLOADING_COMPLETE_COMPRESSED_EDF",
+            "checked_UTC": "2026-12-02T19:52:38.322990+00:00",
+            "record_id": "tp8be5fb43_a8b7_4e12_b1ec_6b2840af88fd",
+            "bytes_received": 360710144,
+            "expected_bytes": 514797084,
+            "attempt": 1
+          },
+          {
+            "status": "DOWNLOADING_COMPLETE_COMPRESSED_EDF",
+            "checked_UTC": "2026-12-02T19:52:33.443626+00:00",
+            "record_id": "tp8394cf8d_4100_4df7_b27a_e048b5ef71e0",
+            "bytes_received": 406847488,
+            "expected_bytes": 572623239,
+            "attempt": 1
+          }
+        ],
+        "held_member_count": 0
+      }
+    ]
+  },
+  "DCSM": {
+    "independently_verified_complete_body_annotations": 104,
+    "total": 255,
+    "independent_unverified_remaining": 151,
+    "worker_reported_complete_including_pilot": 106,
+    "additional_worker_complete_pending_independent_review": 2,
+    "current_worker_pid": 3936809
+  },
+  "DODH": {
+    "completed_worker_pid": 3770376,
+    "independent_complete_scope_retained_from": "round192_dodh_completion_scope.json",
+    "admitted": 0
+  },
+  "Dreem_cumulative_complete_schema_members": 48,
+  "Dreem_remaining_schema_members": 33,
+  "Dreem_remaining_archive": "dodo.zip",
+  "active_acquisition_pids": [
+    3706532,
+    3936809
+  ],
+  "do_not_launch_second_writer_or_probe_active_sources": true,
+  "PhysioNet2026_project_eligibility": "Required training qualification remains unmet; no original-data acquisition or admission.",
+  "new_admitted_records": 0
+}

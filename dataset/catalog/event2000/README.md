@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1328项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1334项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -97,6 +97,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第191轮新增独立核查5份DCSM完整原始EDF（2,994,617,120字节），548段标注均为睡眠分期，累计核查95/255份，未增加事件监督记录。另完整校验10个公开附件（4,380,333字节）：鼻减充血研究只有15人临床统计表；K-complex研究提供特征和事件关联表，未包含连续四通道；两份PSG报告附件为词语矩阵与分析代码；一个APSAA发布包为既有数据的派生分析。论文所链接的Kaggle压缩包包含10/500/500行表格，两份500行表的共同字段逐行完全一致，仅新增睡眠分期列，均不是原始信号。本轮新增5项来源核查，训练准入仍1,108条，差892条，三个下载进程继续运行。[原始文件核查](evidence/round191_dcsm_native_body_scope.json)、[附件与表格重复核查](evidence/round191_primary_file_scope.json)、[来源结论](evidence/round191_training_v2_source_reviews.json)、[检索归并](evidence/round191_metadata_family_routing_scope.json)、[下载状态](evidence/round191_acquisition_scope.json)、[后续步骤](evidence/round191_progress_and_queue.json)。
 
 第192轮完成DOD-H整包核验（21,872,016,217字节，独立MD5与官方值一致），重新检查全部25份HDF结构，并独立校验此前未检查的3份完整文件；25份均缺少呼吸四通道且事件组为空，不能加入当前训练。Dreem累计核查48/81份，余33份属于仍在下载的DOD-O。另新增核查3份DCSM完整EDF，504段标签均为睡眠分期，累计98/255份。六个OSF项目的公开目录及全部26个附件完成核查：内容为荟萃分析、设备设计、认知测试和海报；两项目的一张海报完全重复。训练准入仍1,108条，差892条；DOD-O和DCSM两个下载进程继续运行。[DOD-H完整核验](evidence/round192_dodh_completion_scope.json)、[DCSM核查](evidence/round192_dcsm_native_body_scope.json)、[OSF附件与重复核查](evidence/round192_primary_file_scope.json)、[来源结论](evidence/round192_training_v2_source_reviews.json)、[检索队列](evidence/round192_OSF_queue_routing_scope.json)、[下载状态](evidence/round192_acquisition_scope.json)、[后续步骤](evidence/round192_progress_and_queue.json)。
+
+第193轮新增独立核查6份完整DCSM原始EDF（3,838,504,584字节），917段标签全部为分期，累计核查104/255份。另核对6个新来源的官方目录，29个附件完成校验；一份临床资料的7个工作表重复使用同一组60个编号，另一份2,000行CSV仅为15.625秒EEG，均不算原始训练记录。一个来源的4个附件返回404，明确保留为未验证；96份头颅影像仅完成目录核对。严格准入仍1,108条，差892条；DOD-O和DCSM两个下载任务继续运行。[DCSM原始文件](evidence/round193_dcsm_native_body_scope.json)、[附件核查及限制](evidence/round193_primary_file_scope.json)、[编号与时间轴核对](evidence/round193_attachment_identity_and_clock_scope.json)、[来源结论](evidence/round193_training_v2_source_reviews.json)、[检索队列](evidence/round193_metadata_family_routing_scope.json)、[下载状态](evidence/round193_acquisition_scope.json)、[后续步骤](evidence/round193_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
