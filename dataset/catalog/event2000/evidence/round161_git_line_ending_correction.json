@@ -1,0 +1,12 @@
+{
+  "status": "CORRECTED_BEFORE_FINAL_PUBLICATION_VERIFICATION",
+  "initial_selection_public_commit": "9a2d03a",
+  "affected_files": [
+    "THERMAL_REVISION_READER_VERIFICATION.json",
+    "round161_transfer_verification.json"
+  ],
+  "cause": "Windows text writer producedCRLF while Git text attributes normalized toLF; local hashes therefore required resealing.",
+  "fix": "Reader proof writer explicitly usesLF; all changed metadata must contain noCRLF before sync. Reader checks rerun and all dependent hashes resealed. Final readback covers every42selection files at corrected commit.",
+  "records_unchanged": 1108,
+  "signal_and_plan_bytes_unchanged": true
+}
