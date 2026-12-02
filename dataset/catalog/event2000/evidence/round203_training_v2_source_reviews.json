@@ -1,0 +1,72 @@
+{
+  "round": 203,
+  "checked_UTC": "2026-12-02T22:13:26.442864+00:00",
+  "new_worklist_entries": 4,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_4868102",
+      "dataset_id": "BCG136",
+      "title": "Assessing the Severity of Sleep Apnea Syndrome Based on Ballistocardiogram (BCG)",
+      "source_url": "https://figshare.com/articles/dataset/Assessing_the_Severity_of_Sleep_Apnea_Syndrome_Based_on_Ballistocardiogram_BCG_/4868102",
+      "doi": "10.6084/m9.figshare.4868102.v3",
+      "known_source_aliases": [
+        {
+          "doi": "10.1371/journal.pone.0175351",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405918/",
+          "scope": "Primary Data Availability explicitly identifies this exact Figshare v3 release; paper is not another cohort."
+        }
+      ],
+      "status": "EXCLUDED_RELEASED_BCG_ONLY_NATIVE_QUARTET_ABSENT",
+      "finding": "Complete273-file manifest pairs136 BCG names with136 event files plus README. Five complete pilot files pass publisher MD5; two signal MATs contain single vectors only, paired with70/88 event rows. At the documented100Hz their untrimmed durations are30544s and7874s. Event clock/Pos differences are2s and6s and remain unresolved. Primary paper identifies manual PSG scoring, but source quartet waveforms are absent from this release inventory. Two whole signal hashes differ; all273 effective manifest MD5s differ, which is metadata screening rather than global waveform/person/baseline dedup. No TimeBase admission.",
+      "next_step": "Revisit only if the original PSG quartet and source clock mapping are publicly released. Do not count136 names as training records or synthesize missing channels."
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_19404359",
+      "dataset_id": "CLINICAL_XLSX_19404359",
+      "title": "obstructive sleep apnea excel.xlsx",
+      "source_url": "https://figshare.com/articles/dataset/obstructive_sleep_apnea_excel_xlsx/19404359",
+      "doi": "10.6084/m9.figshare.19404359.v1",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_PATIENT_CLINICAL_WORKBOOK_NO_NATIVE_WAVEFORMS",
+      "finding": "The entire48783-byte XLSX passes publisher MD5, ZIP CRC and all XML parsing. All4 sheets were parsed: patient profiles and clinical variables, without a native quartet waveform/manual-event timing release. No embedded payload or macros found. Individual clinical cells are not rehosted. Rows, worksheets and table variants are not original PSG records.",
+      "next_step": "Retain the structural exclusion; revisit only for a separate public native waveform/event release."
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_19504993",
+      "dataset_id": "CONFIDENTIAL_XLSX_19504993",
+      "title": "obstructive sleep apnea final.xlsx",
+      "source_url": "https://figshare.com/articles/dataset/obstructive_sleep_apnea_final_xlsx/19504993",
+      "doi": "10.6084/m9.figshare.19504993.v1",
+      "known_source_aliases": [],
+      "status": "HOLD_OFFICIAL_FILE_EMBARGO_CONFIDENTIAL",
+      "finding": "Official API returns valid public metadata but flags the files confidential and under a file embargo, with no files member. Generic parser KeyError was a schema-handling issue, not a transport error. No payload retrieved or requested. A public title/license does not establish publicly downloadable files. Similar titles to another workbook do not prove record identity.",
+      "next_step": "No raw download until the provider itself releases an application-free file manifest; no restricted endpoint workarounds."
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_20008962",
+      "dataset_id": "HOME_OSA_RISK_20008962",
+      "title": "Major risk factors for obstructive sleep apnea monitored in the home. A cross-sectional study",
+      "source_url": "https://scielo.figshare.com/articles/dataset/Major_risk_factors_for_obstructive_sleep_apnea_monitored_in_the_home_A_cross-sectional_study/20008962",
+      "doi": "10.6084/m9.figshare.20008962.v1",
+      "known_source_aliases": [
+        {
+          "doi": "10.1590/1516-3180.2020.0689.r1.22042021",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9634830/",
+          "scope": "Provider IsSupplementTo relation and primary article DOI identify the parent study, not a new acquisition."
+        }
+      ],
+      "status": "EXCLUDED_AGGREGATE_PAPER_TABLE_MANIFEST_NO_RAW_RELEASE",
+      "finding": "Official manifest lists7 XLS Table_N supplements totaling43520bytes. Complete154208-byte primary PMC article has7 aggregate tables and describes427 screened patients. No raw overnight waveform/event manifest established. The XLS request batch raised HTTP404; no XLS bytes saved and per-file failures were not journaled, so no native XLS inspection or seven confirmed individual failures is claimed. The427 study participants do not add records.",
+      "next_step": "Retain primary article/manifest evidence; revisit only a public native PSG event release, not unchanged broken supplement URLs."
+    }
+  ],
+  "existing_source_alias_updates": [],
+  "primary_content_evidence": "round203_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Four new complete EDFs independently verified; four public provider manifests and two complete primary articles reviewed; six full files checked, including two BCG original vectors and paired event tables. Four metadata families resolved without counting them as event-ready records.",
+  "not_a_global_exhaustion_claim": true
+}
