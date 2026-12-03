@@ -1,0 +1,278 @@
+{
+  "schema": "round249_source_scope_public_v1",
+  "round": 249,
+  "checked_UTC": "2026-12-03T12:21:33.422957+00:00",
+  "purpose": "Public-safe source and current-artifact evidence; no patient rows, formula contents, full source bodies or local skill paths.",
+  "catalog_snapshot": {
+    "worklist_rows": 1672,
+    "identity_key_count": 3329,
+    "worklist_sha256": "4c563c1e432dba9562ecb0073a712dec83b4b996dfb61630f0e09be22937285e",
+    "source_identity_index_sha256": "a48cc6eb18572386f007ce7c579d7660ce10ab6b5707b41c9473ecbacde21c5c",
+    "no_existing_exact_identity_match": true
+  },
+  "bounded_discovery_scope": {
+    "targeted_queries": 12,
+    "new_official_complete_manifests_read": 2,
+    "public_small_workbooks_read": 1,
+    "native_original_records_read": 0,
+    "restricted_payloads_requested": 0,
+    "global_search_exhaustion_claim": false,
+    "first_batch_queries": 6,
+    "second_batch_queries": 6,
+    "second_batch_new_original_entries": 0,
+    "second_batch_new_workitems": 0,
+    "second_batch_credit": 0
+  },
+  "sources": [
+    {
+      "work_id": "PRIMARY-DATAVERSE_6T6MLB",
+      "doi": "10.7910/DVN/6T6MLB",
+      "title": "Positive Airway Pressure and Mask Factors Affecting Adherence in Patients with Obstructive Sleep Apnea",
+      "canonical_source_url": "https://doi.org/10.7910/DVN/6T6MLB",
+      "entry_type": "source_exclusion",
+      "identity": {
+        "new_catalog_identity": true,
+        "dedup_basis": "Exact DOI, title, publisher file MD5 and proposed work ID absent from the 1672-row worklist and current identity index. This does not establish a new independent acquisition cohort.",
+        "identity_index_keys": [
+          "doi:10.7910/dvn/6t6mlb",
+          "url:https://dataverse.harvard.edu/api/datasets/:persistentid/?persistentid=doi:10.7910/dvn/6t6mlb",
+          "url:https://doi.org/10.7910/dvn/6t6mlb"
+        ],
+        "same_source_alias_urls": [
+          "https://doi.org/10.7910/DVN/6T6MLB",
+          "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/6T6MLB"
+        ],
+        "alias_credit": 0
+      },
+      "official_manifest": {
+        "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/6T6MLB",
+        "method": "ordinary unauthenticated GET",
+        "http_status": 200,
+        "checked_UTC": "2026-12-03T11:55:38.478276+00:00",
+        "response_bytes": 4476,
+        "response_sha256": "488caf224d85466beb1db35ca3f07ba6e84313f2bd01a5cd3114a29c6b83d4d3",
+        "content_type": "application/json;charset=UTF-8",
+        "complete_released_file_count": 1,
+        "release_version": "1.1",
+        "license": {
+          "name": "CC BY-NC-ND 4.0",
+          "uri": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      },
+      "published_file": {
+        "file_id": 8959266,
+        "name": "Positive Airway Pressure and Mask Factors Affecting Adherence in Patients with Obstructive Sleep Apnea.xlsx",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "restricted": true,
+        "publisher_declared_bytes": 15049,
+        "publisher_declared_md5": "69a576cb85cd72e20aee5881f71d63a2"
+      },
+      "scope": {
+        "official_complete_manifest_read": true,
+        "native_PSG_or_event_payload_read": false,
+        "authentication_used": false,
+        "access_requested": false,
+        "bulk_downloads": 0
+      },
+      "accounting": {
+        "source_exclusion_credit": 1,
+        "artifact_stop_credit": 0,
+        "new_qualifying_sources": 0,
+        "new_original_records": 0,
+        "new_training_records": 0,
+        "repairs": 0,
+        "alias_credit": 0
+      },
+      "status": "EXCLUDED_RESTRICTED_PATIENT_SURVEY_RELEASE",
+      "current_verified_conclusion": "Official metadata explicitly identifies patient survey data. The complete released manifest contains one restricted 15,049-byte XLSX survey workbook, with access requests and email approval required. The current release is neither an application-free original PSG release nor a native respiratory signal/event release. No restricted workbook body was requested or inspected.",
+      "scientific_basis": "Positive official patient-survey description and restricted one-file manifest; not an inference from size, missing keywords or browser failure.",
+      "access_scope": {
+        "sole_file_restricted": true,
+        "file_access_request_enabled": true,
+        "approval_required_by_terms": true,
+        "terms_summary": "Email the provider with requester, organization and reason to request access. No request was sent."
+      },
+      "payload_verification": {
+        "downloaded": false,
+        "actual_size_verified": false,
+        "publisher_md5_verified_against_payload": false,
+        "payload_sha256": null
+      },
+      "cohort_wide_absence_claim": false,
+      "inspection_scope": "Complete official HTTP 200 manifest and explicit survey/access description; restricted workbook body not requested. Transport errors are not the exclusion basis."
+    },
+    {
+      "work_id": "ARTIFACT-DATAVERSE_LLJM2U",
+      "doi": "10.7910/DVN/LLJM2U",
+      "title": "Replication Data for: Type II Diabetes Mellitus and Obstructive Sleep Apnea Syn-drome in the elderly",
+      "canonical_source_url": "https://doi.org/10.7910/DVN/LLJM2U",
+      "entry_type": "related_artifact",
+      "identity": {
+        "new_catalog_identity": true,
+        "dedup_basis": "Exact DOI, title, publisher file MD5 and proposed work ID absent from the 1672-row worklist and current identity index. This does not establish a new independent acquisition cohort.",
+        "identity_index_keys": [
+          "doi:10.7910/dvn/lljm2u",
+          "url:https://dataverse.harvard.edu/api/datasets/:persistentid/?persistentid=doi:10.7910/dvn/lljm2u",
+          "url:https://doi.org/10.7910/dvn/lljm2u"
+        ],
+        "same_source_alias_urls": [
+          "https://doi.org/10.7910/DVN/LLJM2U",
+          "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/LLJM2U"
+        ],
+        "alias_credit": 0
+      },
+      "official_manifest": {
+        "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/LLJM2U",
+        "method": "ordinary unauthenticated GET",
+        "http_status": 200,
+        "checked_UTC": "2026-12-03T11:56:25.560778+00:00",
+        "response_bytes": 3561,
+        "response_sha256": "897d92ae49ac5d5d4db2ae8253dd4e6facef42e0c27344019a6d4924c5437d1b",
+        "content_type": "application/json;charset=UTF-8",
+        "complete_released_file_count": 1,
+        "release_version": "1.0",
+        "license": {
+          "name": "CC0 1.0",
+          "uri": "http://creativecommons.org/publicdomain/zero/1.0"
+        }
+      },
+      "published_file": {
+        "file_id": 11035536,
+        "name": "Base estudio_Inglés.xlsx",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "restricted": false,
+        "publisher_declared_bytes": 21052,
+        "publisher_declared_md5": "8d188357f30bc57cc5c701dae3667028"
+      },
+      "scope": {
+        "official_complete_manifest_read": true,
+        "native_PSG_or_event_payload_read": false,
+        "authentication_used": false,
+        "access_requested": false,
+        "bulk_downloads": 0,
+        "public_table_attachment_read": true
+      },
+      "accounting": {
+        "source_exclusion_credit": 0,
+        "artifact_stop_credit": 1,
+        "new_qualifying_sources": 0,
+        "new_original_records": 0,
+        "new_training_records": 0,
+        "repairs": 0,
+        "alias_credit": 0
+      },
+      "status": "STOPPED_CURRENT_WORKBOOK_CLINICAL_COVARIATE_ARTIFACT",
+      "current_verified_conclusion": "The exact public CC0 attachment was downloaded once and its 21,052 bytes and publisher MD5 matched. Read-only typed and package inspection establishes one clinical covariate table with 134 data rows and 16 populated fields. There is no native sampled respiratory series, manual event interval stream, external data link or embedded raw object in this workbook. All 51 formulas were left unevaluated. Stop this current artifact route; do not infer that the originating cohort lacks another raw release or count table rows as nights.",
+      "scientific_basis": "Complete populated field schema, typed table organization and workbook package structure; not byte size alone or absent search keywords.",
+      "public_attachment": {
+        "url": "https://dataverse.harvard.edu/api/access/datafile/11035536",
+        "method": "ordinary unauthenticated GET",
+        "http_status": 200,
+        "checked_UTC": "2026-12-03T12:00:40.738324+00:00",
+        "response_bytes": 21052,
+        "response_md5": "8d188357f30bc57cc5c701dae3667028",
+        "response_sha256": "53fd3c96a7ef9ef18b56c37fa1a37f38998a29618a6a825d3a9e465714f8a818",
+        "publisher_size_match": true,
+        "publisher_md5_match": true,
+        "restricted": false
+      },
+      "workbook_structure": {
+        "sheet_count": 1,
+        "populated_data_rows": 134,
+        "populated_columns": 16,
+        "header_fields": [
+          "ID",
+          "Sex",
+          "Age",
+          "Level of education",
+          "Marital status",
+          "CPAP_Use",
+          "Severity of obstructive sleep apnoea",
+          "DM2",
+          "Smoker",
+          "Alcohol drinker",
+          "Chronic obstructive pulmonary disease",
+          "Coronary hearth disease",
+          "Weight",
+          "Height",
+          "BMI",
+          "BMI Category"
+        ],
+        "row_kind": "Clinical/demographic covariate observations; not verified PSG records.",
+        "date_time_typed_cells": 0,
+        "native_sampled_time_series": false,
+        "manual_respiratory_event_interval_stream": false,
+        "formula_cells": 51,
+        "formulas_evaluated": false,
+        "formula_contents_published": false,
+        "patient_rows_published": false,
+        "external_relationships": 0,
+        "external_formula_reference_markers": 0,
+        "external_link_parts": 0,
+        "text_URLs": 0,
+        "hyperlinks": 0,
+        "embedded_objects": 0,
+        "query_connections": 0,
+        "macro_parts": 0
+      },
+      "cohort_wide_exclusion": false,
+      "raw_release_entry_found": false,
+      "inspection_scope": "Exact public manifest-listed XLSX, verified publisher bytes/MD5 and local SHA256; read-only sheet/schema/type/time-field and package-link audit. No patient rows or formula contents are published and no formula or macro was executed."
+    }
+  ],
+  "transport_scope": {
+    "official_manifest_HTTP200_count": 2,
+    "public_attachment_HTTP200_count": 1,
+    "prior_browser_inaccessible_observations": "Browser open failures were superseded by actual normal unauthenticated HTTP 200 responses. They supply no scientific exclusion and no independent identity credit.",
+    "signed_or_authenticated_urls_published": false
+  },
+  "precise_stats": {
+    "catalog_rows_before": 1672,
+    "proposed_new_workitems": 2,
+    "catalog_rows_if_applied": 1674,
+    "new_distinct_source_exclusions": 1,
+    "new_current_artifact_stops": 1,
+    "new_qualifying_sources": 0,
+    "new_original_records": 0,
+    "new_training_records": 0,
+    "repairs": 0,
+    "alias_credit": 0,
+    "new_unresolved_workitems": 0,
+    "proposal_applied": true
+  },
+  "alias_binding_policy": "DOI and full HTTPS URL keys are lowercase. Each official manifest returns to the same work ID; six new index keys represent two work items, not new alias-route credits.",
+  "publication_boundary": "Publish only this summarized evidence and the two candidate worklist rows. Raw public workbook contents and full HTTP response bodies are not included in this artifact.",
+  "search_coverage_summary": {
+    "first_batch": "ScienceDB, institutional/Dataverse and paper data-availability routes; two new official manifests and one exact public workbook reviewed.",
+    "second_batch": "EDF/RML/XML, manual event intervals, supplementary, FTP and public Drive combinations returned known sources, mirrors/reuse papers or restricted routes; zero new original entry and zero credit.",
+    "second_batch_review_sha256": "ca0425a922d0052cc130e88ba89c969e8e5f6597a1f7e89f02b20097474c2cce",
+    "search_exhaustion_proven": false,
+    "raw_tool_bodies_or_patient_rows_published": false
+  },
+  "cumulative_since_cutover": {
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "excluded_sources": 16,
+    "freshly_discovered_excluded_sources": 13,
+    "carryover_sources_closed_without_redownload": 3,
+    "source_confirmation_passed": 0,
+    "native_sample_passed": 0,
+    "bulk_batches_started": 0,
+    "related_artifacts_stopped_without_distinct_source_credit": 37,
+    "tracked_known_source_hits_skipped": 74,
+    "new_source_holds": 4,
+    "new_alias_routes": 6
+  },
+  "normalized_identity_keys_added": {
+    "PRIMARY-DATAVERSE_6T6MLB": [
+      "doi:10.7910/dvn/6t6mlb",
+      "url:https://dataverse.harvard.edu/api/datasets/:persistentid/?persistentid=doi:10.7910/dvn/6t6mlb",
+      "url:https://doi.org/10.7910/dvn/6t6mlb"
+    ],
+    "ARTIFACT-DATAVERSE_LLJM2U": [
+      "doi:10.7910/dvn/lljm2u",
+      "url:https://dataverse.harvard.edu/api/datasets/:persistentid/?persistentid=doi:10.7910/dvn/lljm2u",
+      "url:https://doi.org/10.7910/dvn/lljm2u"
+    ]
+  }
+}

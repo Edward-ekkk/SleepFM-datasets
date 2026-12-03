@@ -1,12 +1,12 @@
 {
   "schema": "sleepfm_event2000_goal_details_v1",
-  "updated_UTC": "2026-12-03T11:46:39.055399+00:00",
+  "updated_UTC": "2026-12-03T12:21:33.422957+00:00",
   "objective": "持续按持久化 worklist 搜索论文附件、机构资料库、公开数据平台及 GitHub，累计至少 2,000 条无需申请即可合法公开下载、可用于当前 TimeBase 成人睡眠呼吸事件监督训练的去重原始采集记录。仅计通过真实 Flow/SpO₂/Thor/Abdo 四通道、人工事件起止与时间轴、完整性、信号质量、去重及模型读取验证，并达到每条至少 4 小时独立监督目标、1,440 个监督窗、有效输入覆盖率至少 80%、有效输入中已知标签比例至少 80% 的记录。当前已准入 1,108 条，尚缺 892 条。先核实来源具备四通道和人工呼吸事件，再预先选定最多 3 条抽样验证，通过后按格式分组每批最多 20 条下载并逐条验收；明显不符合或重复来源停止，只有实质新证据才重开。新增原始记录、已有记录修复、排除来源分别统计；推理专用记录、滑窗、镜像、评分版本、重复容器及已有 MESA/MrOS/SHHS 基线不计新增。仅将通过记录及对应读取代码、来源 README 和验证证据加入 experiment_ready，按许可发布到公开仓库；未通过和未核验内容留在候选工作区。持续推进至实际达标，不以线索数或下载量替代结果。",
   "completion_status": "INCOMPLETE",
   "target": 2000,
   "count_unit": "canonical original acquisition record/night, not windows, channels, scorer versions, mirrors or independent people",
   "progress_snapshot": {
-    "as_of_search_round": 248,
+    "as_of_search_round": 249,
     "admitted_records": 1108,
     "remaining": 892,
     "historical_records_reaudited": 1475,
@@ -25,13 +25,13 @@
     "since_strategy_cutover": {
       "new_original_records": 0,
       "existing_record_repairs": 0,
-      "excluded_sources": 15,
-      "freshly_discovered_excluded_sources": 12,
+      "excluded_sources": 16,
+      "freshly_discovered_excluded_sources": 13,
       "carryover_sources_closed_without_redownload": 3,
       "source_confirmation_passed": 0,
       "native_sample_passed": 0,
       "bulk_batches_started": 0,
-      "related_artifacts_stopped_without_distinct_source_credit": 36,
+      "related_artifacts_stopped_without_distinct_source_credit": 37,
       "tracked_known_source_hits_skipped": 74,
       "new_source_holds": 4,
       "new_alias_routes": 6
@@ -108,10 +108,10 @@
     "Optional inference-inclusive target counting",
     "Unconditional large downloads or repeated checks of unchanged rejected sources"
   ],
-  "runtime_note": "Round248: new0,repair0;1108/2000. One fresh source exclusion and two existing paper updates. 18 个控制批次中，10 个通过、1 个失败、7 个未执行；当前状态 `FAILED_OR_INCOMPLETE`，退出码 `1`。失败批次为 `[10]`，错误 `HDF_EXTRACTION_CONTROL_FAILED`；不能将该控制标记为通过。已复现固定 10 秒粗筛起点会漏掉 12 秒移位的真实匹配，原生精比仍可恢复该匹配。修复尚未完成验证。MESA/MrOS 既有粗筛范围也需重新评估，不能把当前 1,108 条表述为已完成全量跨队列去重。新版本已通过原失败模板及其时间偏移的 15 个有界回归；这不等于全部 18 批对照或全部记录已复核。361 条独立私有参考转换已结束，本次快照处理 361 条：328 条通过、33 条保留、0 条失败；退出码 `2`。当前不能声称 361 条全部通过。其中 AUX Flow 保留 24 条，重复 Flow 别名保留 9 条；这些尚待来源证据消歧，不能据此断言生理通道不存在。正式波形筛查未开始，全量SHHS比较未完成；新增训练记录0。",
+  "runtime_note": "Round249: historical quality1108/2000; new0,repair0; full cross-cohort revalidation incomplete. phase10 已核验迁移 1,108 个查询与 8,080 个参考缓存（合计 9,188）；新控制 18/18 通过、0 批失败、0 批尚缺回执。快照状态 `RUNNING`、阶段 `screen`、核实活动验证任务 1 个。正式波形筛查已开始，但全量 SHHS 及跨队列补审仍未完成。",
   "goal_activation_evidence": "evidence/round236_goal_activation.json",
-  "execution_status": "ACTIVE_SOURCE_FIRST_DISCOVERY_AND_SHHS_CONTROL_REVIEW",
+  "execution_status": "ACTIVE_SOURCE_DISCOVERY_AND_PHASE10_REAUDIT",
   "supply_and_repair_audit": "evidence/round241_supply_and_repair_audit.json",
   "goal_engine_status": "active",
-  "latest_runtime_evidence": "evidence/round248_shhs_reference_and_controls.json"
+  "latest_runtime_evidence": "evidence/round249_runtime_public.json"
 }
