@@ -1,6 +1,6 @@
 {
-  "status": "ACTIVE_SOURCE_FIRST_DISCOVERY",
-  "checked_at_UTC": "2026-12-03T08:31:33.628129+00:00",
+  "status": "BLOCKED_REVIEWED_POOL_REQUIRES_MATERIAL_SOURCE_EVIDENCE",
+  "checked_at_UTC": "2026-12-03T08:58:01.524926+00:00",
   "goal_completed": false,
   "target_event_records": 2000,
   "admitted_event_records_at_check": 1108,
@@ -11,25 +11,25 @@
   "worklist_entries_including_aliases": 1638,
   "pending_GitHub_candidates": 0,
   "known_acquisition_jobs_running": 0,
-  "consecutive_no_progress_goal_turns": 0,
+  "consecutive_no_progress_goal_turns": 3,
   "not_a_global_exhaustion_claim": true,
   "source_access_evidence": "evidence/github_round148_source_reviews.json",
   "admission_count_evidence": "state.json",
   "ready_records": "../../experiment_ready/training_ready_v2/registry.jsonl",
   "resume_conditions": [
-    "A new primary application-free release supplies original Flow,SpO2,Thor,Abdo plus anchored manual respiratory-event labels and usable terms.",
-    "An existing held provider releases missing native signals/events or authoritative timing/provenance corrections.",
-    "A blocked official public download becomes normally accessible; obtain and verify originals before adding any count."
+    "A specific new public original-file manifest demonstrates the native Flow/SpO2/Thor/Abdo quartet and human respiratory-event onset/duration labels, with compatible access/use evidence.",
+    "A provider publishes missing original channels/events, authoritative clock/provenance corrections, or a normally accessible official public download.",
+    "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
   ],
-  "resume_procedure": "Set this operational status toACTIVE with the new evidence when work resumes, refresh state, and run every admission gate before publication. A change to the worklist hash or admitted count invalidates this blocked snapshot in the refresh utility.",
+  "resume_procedure": "On a resumed goal, audit blockers afresh. Bind specific new source evidence before reopening a held item; predeclare at most3 samples and then at most20 originals per passing batch. Do not lower the policy or count metadata.",
   "scope_change_requested": false,
   "permission_request_pending": false,
-  "goal_engine_status_confirmed": "active_after_user_cleared_old_goal_and_started_updated_objective",
+  "goal_engine_status_confirmed": "last observed active; final blocked-state transition is recorded separately after publication verification",
   "resumption_evidence": "evidence/github_round116_117_source_reviews.json",
-  "current_action": "Five new code repositories reviewed:four related artifacts stopped,one unconfirmed native-source lead parked. Two explicitly derive from existing PSG_AUDIO. Fiveknown repositories skipped; no clinical payload or new training admission.",
+  "current_action": "Completed bounded supply/repair audit. No executable source/sample/bulk candidate or newly established repair defect. Current known acquisition paths require material external evidence.",
   "next_queue": "training_v2_workplan.json",
   "completed_primary_reviews_round120": 6,
-  "latest_review_evidence": "evidence/round240_source_screening_scope.json",
+  "latest_review_evidence": "evidence/round241_supply_and_repair_audit.json",
   "known_validation_jobs_running": 0,
   "known_queue_coordinators_running": 0,
   "old_workers_OS_stopped": true,
@@ -67,5 +67,8 @@
   "accounting_ledger": "ACQUISITION_LEDGER.json",
   "goal_activation_evidence": "evidence/round236_goal_activation.json",
   "latest_metadata_priority_scope": "evidence/round239_metadata_priority_scope.json",
-  "latest_code_search_scope": "evidence/round240_search_scope.json"
+  "latest_code_search_scope": "evidence/round240_search_scope.json",
+  "latest_supply_and_repair_audit": "evidence/round241_supply_and_repair_audit.json",
+  "consecutive_no_progress_counter_scope": "Same absence of a confirmed new acquisition/repair in rounds238-240; these turns still produced source-screening work. Not zero work and not internet exhaustion.",
+  "automatic_unchanged_discovery_loop_enabled": false
 }
