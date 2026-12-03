@@ -1,0 +1,95 @@
+{
+  "checked_UTC": "2026-12-03T11:28:04.835132+00:00",
+  "source_key": "doi:10.17632/6rp6wrd2pr.2",
+  "title": "Medical radar signal dataset",
+  "status": "EXCLUDED_OFFICIAL_10_MINUTE_PROTOCOL_AND_EXPLICIT_SIGNAL_SCHEMA",
+  "official_sources": [
+    {
+      "url": "https://data.mendeley.com/datasets/6rp6wrd2pr/2",
+      "doi": "10.17632/6rp6wrd2pr.2",
+      "type": "provider_description",
+      "locator": "Description",
+      "license": "CC BY 4.0"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688557/",
+      "doi": "10.1016/j.dib.2021.107724",
+      "type": "primary_data_descriptor",
+      "locator": "Specifications Table; 1.3 File structure; 2.1 Experimental procedure"
+    }
+  ],
+  "documented_protocol": {
+    "participants_claim_not_verified_count": 9,
+    "population": "Healthy participants; reported mean age 24 +/- 5 years. Individual adult ages were not verified.",
+    "duration_seconds_per_participant": 600,
+    "sampling_frequency_hz": 1000,
+    "posture": "Supine resting position",
+    "formats": [
+      "LVM",
+      "CSV"
+    ]
+  },
+  "complete_author_described_columns": [
+    {
+      "column": 1,
+      "signal": "time"
+    },
+    {
+      "column": 2,
+      "signal": "24 GHz radar I-channel"
+    },
+    {
+      "column": 3,
+      "signal": "24 GHz radar Q-channel"
+    },
+    {
+      "column": 4,
+      "signal": "10 GHz radar I-channel"
+    },
+    {
+      "column": 5,
+      "signal": "respiratory band signal",
+      "location_from_primary_paper": "abdomen"
+    },
+    {
+      "column": 6,
+      "signal": "ECG"
+    }
+  ],
+  "scientific_disposition": {
+    "source_gate_pass": false,
+    "basis": "The explicitly documented 600-second acquisition per participant is below the required 4-hour supervision. The full enumerated native signal schema lacks Flow, SpO2 and separate thoracic effort; radar channels are not treated as substitutes.",
+    "keyword_absence_not_used": true,
+    "manual_respiratory_event_annotations": "Not verified; no native annotation payload inspected.",
+    "sample_records_predeclared": 0,
+    "goal_count_contribution_new": 0,
+    "admitted_event_records": 0
+  },
+  "inspection_scope": {
+    "provider_and_primary_paper_text_read": true,
+    "actual_complete_file_manifest_read": false,
+    "native_signal_payloads_downloaded": 0,
+    "native_signal_headers_checked": 0,
+    "native_annotation_payloads_checked": 0,
+    "third_party_code_executed": false
+  },
+  "transport_separate": {
+    "status": "UNRESOLVED_TRANSPORT_ONLY",
+    "not_a_scientific_exclusion": true,
+    "file_manifest_obtained": false,
+    "note": "The actual file manifest was not obtained through the attempted ordinary access routes. This does not establish an authentication requirement; exclusion rests on the documented duration and explicit signal schema."
+  },
+  "private_capture": {
+    "private_capture_filename": "source_manifests_open248_2.body.txt",
+    "bytes": 20483,
+    "sha256": "c99322ada63e2f903e770b76c4a5ac235ded34830c4c007614efc7a14e6fa93d",
+    "published_body": false
+  },
+  "identity_check": {
+    "baseline_worklist_entries": 1671,
+    "baseline_worklist_sha256": "ac6348fab8086fc3c57bef4a3851f42c7da6ef4b3a7fa7f318c735e0d6d359d2",
+    "baseline_identity_index_sha256": "bfd35943e098990d89c65d33dea473db3b822b90751245d00e987c7556c85ec1",
+    "new_source_identity": true,
+    "new_training_records": 0
+  }
+}

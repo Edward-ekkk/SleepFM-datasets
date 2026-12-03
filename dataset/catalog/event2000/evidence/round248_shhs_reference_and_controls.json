@@ -1,0 +1,127 @@
+{
+  "round": 248,
+  "checked_UTC": "2026-12-03T11:46:37.694785+00:00",
+  "status": "COARSE_FIX_BOUNDED_REGRESSION_PASS_REFERENCE_CONVERSION_PARTIAL",
+  "runtime": {
+    "status": "COARSE_FIX_BOUNDED_REGRESSION_PASS_REFERENCE_CONVERSION_PARTIAL",
+    "checked_UTC": "2026-12-03T11:46:37.694785+00:00",
+    "active_validation_jobs": 0,
+    "controls": {
+      "status": "FAILED_OR_INCOMPLETE",
+      "expected_batches": 18,
+      "passed_batches": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "failed_batches": [
+        10
+      ],
+      "not_run_batches": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "execution_exit_code": 1,
+      "error": "HDF_EXTRACTION_CONTROL_FAILED"
+    },
+    "cache_baseline": {
+      "verified": 8080,
+      "expected": 8080,
+      "errors": 0
+    },
+    "query_templates": {
+      "verified": 1108,
+      "expected": 1108
+    },
+    "reference_conversion": {
+      "status": "INCOMPLETE_WITH_HELD_OR_FAILED",
+      "expected": 361,
+      "passed": 328,
+      "held": 33,
+      "failed": 0,
+      "selected_processed": 361,
+      "status_counts": {
+        "PASS_SIGNAL_REFERENCE_ONLY": 328,
+        "HELD_UNSUPPORTED_AUX_FLOW": 24,
+        "HELD_AMBIGUOUS_FLOW_DUPLICATE": 9
+      },
+      "execution_exit_code": 2,
+      "matching_process_verified": false,
+      "execution_receipt_sha256": "9c8738cd460d4013c3b9a2bf0c084e06f72dbe4e32d12c47fd3ed55586aa81df",
+      "quarantine_entries": 3,
+      "role": "Private signal-only duplicate references; no training/selection/evaluation and no new acquisition credit."
+    },
+    "control_diagnostic": {
+      "status": "REPRODUCED_COARSE_PHASE_BLIND_SPOT",
+      "affected_batch": 10,
+      "expected_native_shift_seconds": 12,
+      "exact_fixture_payload_verified": true,
+      "native_match_correlations_exceed": 0.999999999999,
+      "production_coarse_peaks": 0,
+      "phase2_coarse_score": 0.9999999202057656,
+      "same_fixture_phase2_recovers_native_start": true,
+      "cause": "The fixed 10-second coarse origin missed an exact shifted native copy before native verification.",
+      "proposed_fix": "Evaluate all ten integer-second feature origins with unchanged thresholds, then verify all returned native candidates.",
+      "fix_validation_complete": false,
+      "previous_MESA_MrOS_screen_scope_requires_reassessment": true,
+      "bounded_regression": {
+        "status": "PASS_BOUNDED_REGRESSION",
+        "cases_passed": 15,
+        "cases_expected": 15,
+        "case_scope": "Original failed HDF fixture, 0..9 integer-second shifts, 37.375-second gain/offset case, and 0.03125/0.5/0.96875-second shifts of batch10 template0.",
+        "negative_control_types_passed": 4,
+        "old_coarse_candidates_retained": true,
+        "new_script_sha256": "6dfdb118a21dee3dea94e302fc8931596eb219d21db9846eb3cfff871db235b6",
+        "private_regression_report_sha256": "d375c9e836ac248a0051ef9550b699c0c66d307b964b0ec50614542862b3a85e",
+        "all_18_new_run_controls_complete": false,
+        "new_run_screen_complete": false,
+        "scope_limit": "Single existing batch and native template0; these tests do not prove all records, all fractional shifts, or historical MESA/MrOS screens complete. Full new-run controls and screens remain required."
+      }
+    },
+    "full_SHHS_comparison_complete": false,
+    "screen_started": false,
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "protected_IDs_or_paths_published": false,
+    "limitations": [
+      "Prepared caches are not completed pairwise screening. Controls failed closed before clinical screening.",
+      "AUX and duplicated Flow aliases are held pending source-specific channel provenance, not classified as missing physiology.",
+      "Three identity-quarantined entries remain separate and unconverted; no identity resolution is claimed.",
+      "A bounded signal comparison cannot prove universal participant identity."
+    ]
+  },
+  "private_independent_pilot_review_sha256": "d40907b1e069045a659ec4595edec5b1ebe248d8f396fe214faa6178f6702320",
+  "pilot_review": {
+    "predeclared_records": 3,
+    "passed": 3,
+    "independent_digital_calibration_blocks": 36,
+    "full361_pass_inferred_from_pilot": false,
+    "original_and_resampled_readback_evidence_verified": true,
+    "reviewer_reread_raw_signals": false
+  },
+  "all_reference_conversion_pass": false,
+  "full_SHHS_waveform_comparison_complete": false,
+  "training_registry_changed": false,
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "protected_ids_paths_or_waveforms_published": false,
+  "limits": [
+    "8080 cache verification is not waveform-screen completion.",
+    "All18 control batches must pass before the current screen can proceed; a failed HDF extraction control remains failed until a separately verified fix passes it.",
+    "The361 signal-only references are authorized SHHS baseline work, not new application-free training data. Held AUX or ambiguous channels must not be force-mapped.",
+    "The3 identity-quarantine entries remain outside the frozen361 conversion. Their policy excludes fitting/selection/evaluation; any separately authorized signal-only comparison must preserve unresolved identity and must not admit them to training.",
+    "Neither pilot nor reference conversion establishes full SHHS duplicate-screen coverage or person uniqueness. A fixed-origin coarse-screen defect also requires reassessment of the previous MESA/MrOS comparison scope."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "status": "ACTIVE_SOURCE_FIRST_DISCOVERY",
+  "status": "ACTIVE_SOURCE_FIRST_DISCOVERY_AND_SHHS_CONTROL_REVIEW",
   "goal": 2000,
   "admitted": 1108,
   "remaining": 892,
@@ -48,7 +48,7 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE_CONCRETE_NONGITHUB_DISCOVERY",
-      "latest_evidence": "evidence/round247_primary_source_scope.json",
+      "latest_evidence": "evidence/round248_primary_source_scope.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
@@ -262,11 +262,125 @@
     },
     {
       "id": "complete_SHHS_waveform_comparison",
-      "status": "RUNNING_CACHE_BASELINE",
+      "status": "COARSE_FIX_BOUNDED_REGRESSION_PASS_REFERENCE_CONVERSION_PARTIAL",
       "automatic_dispatch": true,
-      "evidence": "evidence/round247_shhs_comparison_preparation.json",
-      "required_scope": "Current1108 exact native representations versus all available SHHS original references;8080 bound now,364 originals outside bound index remain unresolved. Preserve unchanged method and explicit failures.",
-      "goal_count_contribution_new": 0
+      "evidence": "evidence/round248_shhs_reference_and_controls.json",
+      "required_scope": "Current1108 native representations versus documented SHHS references.8080 caches verified;361 separate signal-only reference candidates have explicit pass/hold/fail states;3 identity-quarantine entries are outside this frozen conversion and remain excluded from fitting/selection/evaluation. Resolve failed controls and reassess previous MESA/MrOS coarse-screen scope before claiming completed cross-cohort deduplication.",
+      "goal_count_contribution_new": 0,
+      "runtime_snapshot": {
+        "status": "COARSE_FIX_BOUNDED_REGRESSION_PASS_REFERENCE_CONVERSION_PARTIAL",
+        "checked_UTC": "2026-12-03T11:46:37.694785+00:00",
+        "active_validation_jobs": 0,
+        "controls": {
+          "status": "FAILED_OR_INCOMPLETE",
+          "expected_batches": 18,
+          "passed_batches": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "failed_batches": [
+            10
+          ],
+          "not_run_batches": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "execution_exit_code": 1,
+          "error": "HDF_EXTRACTION_CONTROL_FAILED"
+        },
+        "cache_baseline": {
+          "verified": 8080,
+          "expected": 8080,
+          "errors": 0
+        },
+        "query_templates": {
+          "verified": 1108,
+          "expected": 1108
+        },
+        "reference_conversion": {
+          "status": "INCOMPLETE_WITH_HELD_OR_FAILED",
+          "expected": 361,
+          "passed": 328,
+          "held": 33,
+          "failed": 0,
+          "selected_processed": 361,
+          "status_counts": {
+            "PASS_SIGNAL_REFERENCE_ONLY": 328,
+            "HELD_UNSUPPORTED_AUX_FLOW": 24,
+            "HELD_AMBIGUOUS_FLOW_DUPLICATE": 9
+          },
+          "execution_exit_code": 2,
+          "matching_process_verified": false,
+          "execution_receipt_sha256": "9c8738cd460d4013c3b9a2bf0c084e06f72dbe4e32d12c47fd3ed55586aa81df",
+          "quarantine_entries": 3,
+          "role": "Private signal-only duplicate references; no training/selection/evaluation and no new acquisition credit."
+        },
+        "control_diagnostic": {
+          "status": "REPRODUCED_COARSE_PHASE_BLIND_SPOT",
+          "affected_batch": 10,
+          "expected_native_shift_seconds": 12,
+          "exact_fixture_payload_verified": true,
+          "native_match_correlations_exceed": 0.999999999999,
+          "production_coarse_peaks": 0,
+          "phase2_coarse_score": 0.9999999202057656,
+          "same_fixture_phase2_recovers_native_start": true,
+          "cause": "The fixed 10-second coarse origin missed an exact shifted native copy before native verification.",
+          "proposed_fix": "Evaluate all ten integer-second feature origins with unchanged thresholds, then verify all returned native candidates.",
+          "fix_validation_complete": false,
+          "previous_MESA_MrOS_screen_scope_requires_reassessment": true,
+          "bounded_regression": {
+            "status": "PASS_BOUNDED_REGRESSION",
+            "cases_passed": 15,
+            "cases_expected": 15,
+            "case_scope": "Original failed HDF fixture, 0..9 integer-second shifts, 37.375-second gain/offset case, and 0.03125/0.5/0.96875-second shifts of batch10 template0.",
+            "negative_control_types_passed": 4,
+            "old_coarse_candidates_retained": true,
+            "new_script_sha256": "6dfdb118a21dee3dea94e302fc8931596eb219d21db9846eb3cfff871db235b6",
+            "private_regression_report_sha256": "d375c9e836ac248a0051ef9550b699c0c66d307b964b0ec50614542862b3a85e",
+            "all_18_new_run_controls_complete": false,
+            "new_run_screen_complete": false,
+            "scope_limit": "Single existing batch and native template0; these tests do not prove all records, all fractional shifts, or historical MESA/MrOS screens complete. Full new-run controls and screens remain required."
+          }
+        },
+        "full_SHHS_comparison_complete": false,
+        "screen_started": false,
+        "new_original_records": 0,
+        "existing_record_repairs": 0,
+        "protected_IDs_or_paths_published": false,
+        "limitations": [
+          "Prepared caches are not completed pairwise screening. Controls failed closed before clinical screening.",
+          "AUX and duplicated Flow aliases are held pending source-specific channel provenance, not classified as missing physiology.",
+          "Three identity-quarantined entries remain separate and unconverted; no identity resolution is claimed.",
+          "A bounded signal comparison cannot prove universal participant identity."
+        ]
+      }
+    },
+    {
+      "id": "reaudit_all_current_waveform_dedup_after_phase_fix",
+      "status": "REQUIRED_AFTER_METHOD_CONTROL_FAILURE",
+      "automatic_dispatch": true,
+      "targets": "All current1108 exact source-bound representations; no admission gain from this audit.",
+      "references": "Preserve prior MESA/MrOS and public-reference scope, and extend SHHS to all available raw identities with unresolved identity groups kept separate.",
+      "requirements": [
+        "Pass all controls under a separately frozen phase-complete coarse wrapper with unchanged native thresholds.",
+        "Revalidate coverage and every candidate. Do not reuse old negative-screen results as new completed evidence.",
+        "Preserve exact-byte hash evidence and previously demonstrated positive matches; the new defect concerns coarse-screen false negatives."
+      ],
+      "evidence": "evidence/round248_shhs_reference_and_controls.json",
+      "new_original_records": 0
     }
   ],
   "excluded": [
@@ -277,50 +391,60 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 240,
+  "latest_completed_search_round": 248,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
   "acquisition_policy": "SEARCH_POLICY.json",
   "accounting_ledger": "ACQUISITION_LEDGER.json",
   "next_steps": [
-    "Current strict registry remains1108/2000,892missing; no source/sample/bulk pass. Need a new original public native Flow/SpO2/Thor/Abdo release plus human event intervals before downloading signals. Code search files and repositories do not count as original nights.",
-    "Round240 tested3bounded code searches,45filehits/33repositories. Fiveexisting repositories routed without reread; oneown-repository hit ignored as external evidence; five new repos reviewed;22others only snippettriage,not scientific exclusions. Do not repeat unchanged broad channelword search that returned dictionaries and unrelated code.",
-    "Stop unchanged four related code artifacts:chh-han/PSG-Audio,marcoquadrini/apneaDetectDeepLearning,SajibShuvo/audio-based-detection-of-sleep-apnea-using-machine-learning,v89intern-superai/snore-apnea-analyze. Marco andv89 explicitly cite the existing ScienceDBPSG_AUDIO dataset. Sourcefamily relation is documented,not nativebyte/persondedup. Chh/Sajib are not declared identical from filenames alone.",
-    "Park TobyWuNumOne/PranaQ:116-entry complete tree,89blobs;RMLexample and PPG/IMUdecoder do not establish a native respiratory quartet/manual-event training release or compatible source provenance. Identity-like filenames retained privately. No clinical payload,archive,externalAPI or code execution. Reopen only for named eligible original files and provenance/use evidence.",
-    "Staticcode/documentreview remains bounded:three fulltrees only; twootherrepos README/snippets only. No whole-repo or archive-content absence claim beyond listed-file scope. Third-partycredentials in one notebook redacted and never used or published. Do not execute reviewed downloaders ornotification code.",
-    "Prioritize concrete primary file releases or newly published human respiratory labels outside repeated code/tutorial/metadata loops. Consult source_identity_index exactkeys and separate familyhints. Prior4349DOI prioritysnapshot and source gates unchanged; no DODO/DCSM restart orPhysioNet2026qualification bypass.",
-    "After source confirmation predeclare<=3independent nights covering release strata; verify native clocks,manuallabels,quality,dedup andTimeBasereader; onlythen<=20records per passingstratum. Per-night4h/1440independenttargets/80%input/80%knownlabels plus integrity/access/publication gates unchanged. Count originals,repairs,distinctexclusions,relatedartifacts andholdsseparately."
+    "Reaudit MESA/MrOS and prior public-reference waveform screens after the coarse-phase fix; preserve original scope and distinguish historical exact-hash evidence from negative-screen completeness.",
+    "Diagnose and independently verify the failed HDF extraction control without changing a failed fixture, lowering thresholds or declaring partial controls complete; preserve old runner and evidence.",
+    "Reconcile the separate361 reference conversion snapshot with explicit pass/held/failure accounting. Resolve AUX/ambiguous-channel provenance; separately scope any signal-only reference work on the3 identity-quarantine entries while preserving their training/selection/evaluation exclusion.",
+    "Continue concrete primary data releases beyond GitHub. The two paper methods updates remain leads until actual native quartet/manual-event files and eligible access are established.",
+    "Keep source confirmation before at most3 predeclared samples, then at most20 originals per passing batch. Keep unchanged training gates and separate new-record/repair/source-exclusion counts."
   ],
   "legacy_tasks_are_historical": true,
   "active_tasks": [
     {
       "id": "bounded_primary_discovery",
-      "stage": "IDENTITY_SCREEN",
+      "stage": "REQUIRE_CONCRETE_NATIVE_RELEASE",
+      "evidence": "evidence/round248_primary_source_scope.json",
       "next_steps": [
-        "Current strict registry remains1108/2000,892missing; no source/sample/bulk pass. Need a new original public native Flow/SpO2/Thor/Abdo release plus human event intervals before downloading signals. Code search files and repositories do not count as original nights.",
-        "Round240 tested3bounded code searches,45filehits/33repositories. Fiveexisting repositories routed without reread; oneown-repository hit ignored as external evidence; five new repos reviewed;22others only snippettriage,not scientific exclusions. Do not repeat unchanged broad channelword search that returned dictionaries and unrelated code."
+        "Continue concrete primary data releases beyond GitHub. The two paper methods updates remain leads until actual native quartet/manual-event files and eligible access are established.",
+        "Keep source confirmation before at most3 predeclared samples, then at most20 originals per passing batch. Keep unchanged training gates and separate new-record/repair/source-exclusion counts."
+      ]
+    },
+    {
+      "id": "shhs_reference_and_waveform_comparison",
+      "stage": "COARSE_FIX_BOUNDED_REGRESSION_PASS_REFERENCE_CONVERSION_PARTIAL",
+      "evidence": "evidence/round248_shhs_reference_and_controls.json",
+      "next_steps": [
+        "Diagnose and independently verify the failed HDF extraction control without changing a failed fixture, lowering thresholds or declaring partial controls complete; preserve old runner and evidence.",
+        "Reconcile the separate361 reference conversion snapshot with explicit pass/held/failure accounting. Resolve AUX/ambiguous-channel provenance; separately scope any signal-only reference work on the3 identity-quarantine entries while preserving their training/selection/evaluation exclusion."
       ]
     }
   ],
   "goal_details": "GOAL_DETAILS.json",
   "goal_details_readable": "GOAL_DETAILS.md",
   "latest_supply_and_repair_audit": "evidence/round241_supply_and_repair_audit.json",
-  "current_blocker": "No confirmed application-free source in the reviewed queue supplies a new eligible native quartet/manual-event pair. Known held sources require new original files, labels, provenance, use evidence or normal public access. No new implementation defect has been established that would justify re-running unchanged held records.",
+  "current_blocker": "No new public source passed the acquisition gate. SHHS preparation has an explicit failed control and an unfinished full-waveform screen; cache/pilot/reference conversion does not resolve that comparison gap.",
   "reopen_triggers": [
     "A specific new public original-file manifest demonstrates the native Flow/SpO2/Thor/Abdo quartet and human respiratory-event onset/duration labels, with compatible access/use evidence.",
     "A provider publishes missing original channels/events, authoritative clock/provenance corrections, or a normally accessible official public download.",
     "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
   ],
   "next_actions": [
-    "Complete SHHS input binding and controls, then scoped resumable waveform comparison. Resolve364 unbound original IDs and3 extra adjusted files without treating an8080 comparison as full8444 coverage.",
-    "Continue concrete new publisher/institutional native-file manifests. Follow observed public app/API links where ordinary SPA rendering hides an available file list; access errors are not scientific exclusions.",
-    "Keep source gate before<=3predeclared original samples and<=20download batches; unchanged training gates and separate counts for new records,repairs and source exclusions."
+    "Reaudit MESA/MrOS and prior public-reference waveform screens after the coarse-phase fix; preserve original scope and distinguish historical exact-hash evidence from negative-screen completeness.",
+    "Diagnose and independently verify the failed HDF extraction control without changing a failed fixture, lowering thresholds or declaring partial controls complete; preserve old runner and evidence.",
+    "Reconcile the separate361 reference conversion snapshot with explicit pass/held/failure accounting. Resolve AUX/ambiguous-channel provenance; separately scope any signal-only reference work on the3 identity-quarantine entries while preserving their training/selection/evaluation exclusion.",
+    "Continue concrete primary data releases beyond GitHub. The two paper methods updates remain leads until actual native quartet/manual-event files and eligible access are established.",
+    "Keep source confirmation before at most3 predeclared samples, then at most20 originals per passing batch. Keep unchanged training gates and separate new-record/repair/source-exclusion counts."
   ],
   "latest_source_screening_evidence": "evidence/round244_source_screening_scope.json",
   "latest_bounded_qc_review": "evidence/round243_bounded_qc_review.json",
   "latest_blocked_audit": "evidence/round244_blocked_audit.json",
-  "latest_non_github_reassessment": "evidence/round247_primary_source_scope.json",
+  "latest_non_github_reassessment": "evidence/round248_primary_source_scope.json",
   "latest_repair_hypothesis": "evidence/round246_adc_rail_hypothesis.json",
-  "latest_SHHS_comparison_preparation": "evidence/round247_shhs_comparison_preparation.json"
+  "latest_SHHS_comparison_preparation": "evidence/round248_shhs_reference_and_controls.json"
 }
