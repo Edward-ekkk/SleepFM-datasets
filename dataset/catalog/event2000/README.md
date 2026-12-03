@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1576项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1581项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -159,6 +159,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第222轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增独立核验6条DCSM完整EDF（3,557,827,644字节、661段睡眠分期），累计233/255；新增1条DODO完整HDF（638,019,227字节），Dreem累计68/81，仍无所需四通道及呼吸事件标签。完整核查4份PDF共99页，并下载验证eegFloss的7个单通道EDF和Zenodo归档：7个文件属于同一个约8小时示例，两个版本的信号完全相同，标签为自动分期和伪迹评分，不能做人工呼吸事件监督。HFUT的两篇ROSA论文保留独立来源记录：一篇明确需申请，另一篇提到304例PSG但尚无核实的公开原始清单，不与同名上海研究相加。孕妇PSG论文的83例来自既有MSP，官网现已核实需申请，35例北京数据的公开原件仍待查；ASPEN确认是已有来源。新增4项来源记录，待查元数据2,693组。[来源核查](evidence/round222_training_v2_source_reviews.json) · [文件和时间轴证据](evidence/round222_primary_content_scope.json) · [后续工作](evidence/round222_progress_and_queue.json)。
 
 第223轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增完整核验4条DCSM EDF（2,487,753,616字节、422段睡眠分期），累计237/255；Dreem本次固定下载前缀没有新增完整HDF，保持68/81。完整核查2份PDF共43页、2篇文章XML及一个临床补充DOCX：SemPSG和PSG-LLaVA复用已有队列；Kinect睡眠研究和意识障碍睡眠研究均需向作者申请原始数据，公开补充表不含PSG。低氧负荷项目的Zenodo四个文件和GitHub当前16文件目录均为软件。LPSGM的完整126文件归档归入已有来源；四张五折划分CSV不是新增样本。新增5项来源记录，6组元数据关联到已核查来源，仍有2,687组待查。本轮新增准入为0。[来源核查](evidence/round223_training_v2_source_reviews.json) · [原件证据](evidence/round223_primary_content_scope.json) · [后续工作](evidence/round223_progress_and_queue.json)。
+
+第224轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增完整核验6条DCSM EDF（3,626,078,964字节、1,106段睡眠分期），累计243/255；新增1条DODO完整HDF（603,137,524字节），Dreem累计69/81，仍缺所需四通道与呼吸事件标签。完整核查13页随访论文、Basel研究XML及3表DOCX补充材料：两项研究的原始数据均需向作者申请，40年随访研究还明确第二、三晚未采集呼吸通道。两项酒精睡眠OSF登记已递归检查公开文件目录（28次响应、5个公开对象），没有文件；旧项目401仍保留未知状态。USU条目是资助记录，附件403未核验；LPSGM CodeOcean已通过提供方元数据归入已有软件来源，胶囊内容403未核验。新增5项来源记录，仍有2,681组元数据待查。本轮新增准入0条。[来源核查](evidence/round224_training_v2_source_reviews.json) · [原件证据](evidence/round224_primary_content_scope.json) · [后续工作](evidence/round224_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

@@ -1,0 +1,117 @@
+{
+  "round": 224,
+  "checked_UTC": "2026-12-03T03:31:11.883501+00:00",
+  "new_worklist_entries": 5,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-PAT_PSG_BASEL_2023",
+      "dataset_id": "PAT_PSG_BASEL",
+      "title": "Peripheral arterial tonometry versus polysomnography in suspected obstructive sleep apnoea",
+      "source_url": "https://link.springer.com/article/10.1186/s40001-023-01164-w",
+      "doi": "10.1186/s40001-023-01164-w",
+      "status": "EXCLUDED_PRIMARY_STUDY_REQUIRES_AUTHOR_REQUEST",
+      "finding": "Complete official articleXML127880B inspected after one transient503, plus full one-article Figshare collection including terminal empty page. One21236B DOCX passes providerMD5, ZIPCRC and memberSHA checks; it contains three aggregate tables,8/22/11rows, no embedded signal/object payload. Study is retrospective Basel2016-2019,940analyzed patients with PAT and subsequent hospitalPSG;7295 are PAT examinations including follow-ups, not unique publicPSG records. Availability explicitly requires corresponding-author request. Neither paper totals nor AHI/SpO2 summary columns are native four-channel interval supervision.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://doi.org/10.6084/m9.figshare.c.6755556.v1",
+          "scope": "Fully paginated one-article supplementary collection.",
+          "doi": "10.6084/m9.figshare.c.6755556.v1"
+        },
+        {
+          "source_url": "https://doi.org/10.6084/m9.figshare.26605960.v1",
+          "scope": "Single complete DOCX with aggregate tables.",
+          "doi": "10.6084/m9.figshare.26605960.v1"
+        },
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10362713/",
+          "scope": "Official full XML obtained from EuropePMC; native article checked."
+        }
+      ],
+      "next_step": "Reopen only for authoritative application-free native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and native clocks. Then enforce4h/80/80, waveform quality, original/person/baseline dedup and CPU-reader gates. Paper totals, study protocols, grants and software versions never add recordings."
+    },
+    {
+      "work_id": "PRIMARY-USU_SLEEP_TRAJECTORIES_GRANT",
+      "dataset_id": "USU_SLEEP_TRAJECTORIES_GRANT",
+      "title": "Long-term trajectories of subjectively and polysomnographically assessed sleep patterns",
+      "source_url": "https://digitalcommons.usu.edu/funded_research_data/16/",
+      "doi": "10.15142/t33m0g",
+      "status": "HOLD_GRANT_METADATA_ONLY_LINKED_FILES_HTTP403",
+      "finding": "Complete31015B official USU landing labels the item Grant Record, NIH1R01HL132274-01A1, with a data-management-plan download and a12kB Reither_PMD_2021 spreadsheet. Both exact linked downloads returnedHTTP403; neither file body was inspected and no waveform conclusion is inferred from the filename. Landing supplies no native PSG/manual-event manifest. University location and related funding are not record-level cohort dedup. Keep this grant lead unadmitted with attachment contents unresolved; do not count its project as a downloaded dataset.",
+      "known_source_aliases": [],
+      "next_step": "Reopen only for authoritative application-free native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and native clocks. Then enforce4h/80/80, waveform quality, original/person/baseline dedup and CPU-reader gates. Paper totals, study protocols, grants and software versions never add recordings."
+    },
+    {
+      "work_id": "PRIMARY-SLEEP_AGING_40YEAR_2025",
+      "dataset_id": "SLEEP_AGING_40YEAR_FOLLOWUP",
+      "title": "Sleep and Aging: polysomnographic follow-up some40years later",
+      "source_url": "https://epub.uni-regensburg.de/id/eprint/76406",
+      "doi": "10.1111/jsr.70039",
+      "status": "EXCLUDED_AUTHOR_REQUEST_AND_NIGHT_SPECIFIC_CHANNEL_LIMITS",
+      "finding": "Complete955943B13page university-hosted primary paper and landing checked. Fifteen participants aged56-74 underwent three follow-up nights. Methods specify full respiratory PSG with oral/nasal flow, thoracic/abdominal effort and oxygen saturation on night1; respiratory and legEMG sensors were deliberately omitted on nights2/3. Therefore15x3 cannot be assumed45four-channel nights even if files later become available. Data availability explicitly requires reasonable request to corresponding author. No native files acquired; channel descriptions are study-method evidence, not per-record validation.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://doi.org/10.5283/epub.76406",
+          "scope": "University article deposit, same primary paper.",
+          "doi": "10.5283/epub.76406"
+        },
+        {
+          "source_url": "https://refubium.fu-berlin.de/handle/fub188/47309",
+          "scope": "Publication metadata alias retained from exact journalDOI routing; no separate waveform collection inferred."
+        }
+      ],
+      "next_step": "Reopen only for authoritative application-free native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and native clocks. Then enforce4h/80/80, waveform quality, original/person/baseline dedup and CPU-reader gates. Paper totals, study protocols, grants and software versions never add recordings."
+    },
+    {
+      "work_id": "PRIMARY-OSF_ALCOHOL_2EAQ9",
+      "dataset_id": "OSF_ALCOHOL_2EAQ9",
+      "title": "Alcohol and polysomnographic sleep OSF registration(new)",
+      "source_url": "https://osf.io/2eaq9/",
+      "doi": "10.17605/osf.io/2eaq9",
+      "status": "EXCLUDED_INSPECTED_PUBLIC_REGISTRATION_TREE_HAS_NO_FILES",
+      "finding": "Correct registration endpointHTTP200 replaces misleading nodes-endpoint404. Full registration identifies a post-analysis registration and explicitly describes using prior BerndFeig research,10people and6analyzed nights; those are not newly released original files. Public root2eaq9,method-child8gbnj,source-projectcav38 andsource-childdwf3r recursively checked through children, linked nodes, resources, providerfolders and pagination: no file entries. Joint two-registration traversal has28responses/5public node objects/0files; old sourceprojectyw8fb is401 and is not treated as an empty tree. New and old registrations refer to the same named prior research, but no waveform/person equivalence is claimed. No automatic paper-night count.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://osf.io/cav38/",
+          "scope": "Direct registered-from relation; public project checked."
+        },
+        {
+          "source_url": "https://osf.io/8gbnj/",
+          "scope": "Direct registered method child; public file tree checked."
+        },
+        {
+          "source_url": "https://osf.io/dwf3r/",
+          "scope": "Direct source-project method child; public file tree checked."
+        }
+      ],
+      "next_step": "Reopen only for authoritative application-free native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and native clocks. Then enforce4h/80/80, waveform quality, original/person/baseline dedup and CPU-reader gates. Paper totals, study protocols, grants and software versions never add recordings."
+    },
+    {
+      "work_id": "PRIMARY-OSF_ALCOHOL_3DBYJ",
+      "dataset_id": "OSF_ALCOHOL_3DBYJ",
+      "title": "Alcohol and polysomnographic sleep OSF registration",
+      "source_url": "https://osf.io/3dbyj/",
+      "doi": "10.17605/osf.io/3dbyj",
+      "status": "HOLD_REGISTRATION_NO_FILES_SOURCE_PROJECT_UNAUTHORIZED",
+      "finding": "Correct registration endpointHTTP200 supplies full public post-analysis protocol; node endpoint404 did not mean source absent. Registration states10people and6analyzed nights using prior BerndFeig study, with EEG/EOG/EMG mentioned. Complete public storage/children/linked-node/resource lists contain no files. Registered-from sourceprojectyw8fb returns401; its contents remain unknown and no access restriction was bypassed. Keep separate metadata entry from new2eaq9 registration, record shared named-study lineage only, and add zero original nights.",
+      "known_source_aliases": [],
+      "next_step": "Reopen only for authoritative application-free native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and native clocks. Then enforce4h/80/80, waveform quality, original/person/baseline dedup and CPU-reader gates. Paper totals, study protocols, grants and software versions never add recordings."
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "GITHUB-Deng-GuiFeng/LPSGM",
+      "source_url": "https://doi.org/10.24433/CO.6603808.v1",
+      "doi": "10.24433/co.6603808.v1",
+      "finding": "Current complete7559B DataCite provider record explicitly links CodeOcean2708645 to Deng-GuiFeng/LPSGM and describes an inference capsule requiring user-provided PSG, not its16public/2private training datasets. This establishes software-source alias, not byte-identical data. Exact capsule URLHTTP403 and web reader inaccessible; capsule tree/binaries remain unverified. Do not infer all capsule contents or add patients. Prior223 completeZenodo126-file software archive proof remains valid.",
+      "scope": "Provider-deposited software identity and access check only; no capsule-body verification."
+    }
+  ],
+  "primary_content_evidence": "round224_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Six complete DCSM EDFs3626078964B/1106stage intervals and one DODO HDF603137524B independently checked. Full13page PDF and articleXML1083823B, complete21236B three-table DOCX and28OSF public-tree responses reviewed. Five new source dispositions and LPSGM CodeOcean identity/access update; six metadata families routed. No admissions.",
+  "not_a_global_exhaustion_claim": true
+}
