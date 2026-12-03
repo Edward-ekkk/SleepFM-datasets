@@ -1,0 +1,69 @@
+{
+  "round": 243,
+  "checked_UTC": "2026-12-03T09:26:11.754117+00:00",
+  "status": "BOUNDED_STATIC_REVIEW_NO_REPAIR_DEFECT_ESTABLISHED",
+  "question": "Could signal QC be rejecting a single flat respiratory channel as acquisition failure?",
+  "files": [
+    {
+      "path": "dataset/scripts/qc_isleeps.py",
+      "sha256": "2b245ef2aebc187d13bba4bf6015ae2854418119f7cb5eed228931b42952dc7f"
+    },
+    {
+      "path": "dataset/scripts/audit_psgaudio_native.py",
+      "sha256": "7f3c66b41387e1d888551577afb81d5204871d8d160120ddac93e61eb343c6c4"
+    },
+    {
+      "path": "dataset/experiment_ready/common.py",
+      "sha256": "c1e455001e530b3150d2fe094ecf2b483537e9a4345843125a7f70279869fb89"
+    },
+    {
+      "path": "dataset/experiment_ready/training_ready_v2/audit.py",
+      "sha256": "f9a47e910eda3c93594a01277e619f3002268c1419c8939c1e07dfdd2a58f78d"
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_psgaudio_thermal_v2_b000/reader.py",
+      "sha256": "c92cf4c4ad7aea767ad978103a32c2a334d3fe43b1d17d173528053887a2638f"
+    }
+  ],
+  "findings": [
+    {
+      "path": "dataset/scripts/qc_isleeps.py",
+      "lines": [
+        195,
+        203
+      ],
+      "finding": "signal_mask invalidates nonfinite values,out-of-range oxygen,and runs of at least320samples where no one of four channels changes. A flat respiratory lead alone does not trigger the simultaneous-freeze rule."
+    },
+    {
+      "path": "dataset/scripts/audit_psgaudio_native.py",
+      "lines": [
+        97,
+        108
+      ],
+      "finding": "The inspected native adapter checks calibrated finite values,oxygen bounds,native ADC rails and source-channel failure intervals. It has no single-lead flatness heuristic in this inspected mask path."
+    },
+    {
+      "path": "dataset/experiment_ready/common.py",
+      "lines": [
+        100,
+        114
+      ],
+      "finding": "strict_starts accepts only signals/masks,requires all80seconds valid,and does not use target labels to select input windows."
+    },
+    {
+      "path": "dataset/experiment_ready/training_ready_v2/audit.py",
+      "lines": [
+        83,
+        95
+      ],
+      "finding": "The current metric audit counts geometric80secondwindows and unions disjoint10second targets; thresholds remain4h/1440/80/80."
+    }
+  ],
+  "scope": "Static inspection of these current repository functions only. No full historical executed-code lineage audit,no original-waveform rerun,no empirical validation of every QC exclusion. Not a universal claim that no other defect exists.",
+  "code_changed": false,
+  "policy_changed": false,
+  "original_records_reprocessed": 0,
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "next_step": "Do not rerun unchanged held records based on this rejected hypothesis. A repair requires a reproducible original-data-backed defect and unchanged admission thresholds."
+}
