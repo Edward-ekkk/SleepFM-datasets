@@ -1,0 +1,113 @@
+{
+  "status": "COMPLETE_PUBLIC_TEST_BODIES_CHECKED_NOT_ADMITTED",
+  "files": [
+    {
+      "path": "test_data/CSA.mm",
+      "bytes": 48,
+      "sha256": "520ed746e4175b13f7e165afb8f3947129874fcc7ecee0684b581003d87f3a6b",
+      "git_blob_sha": "030a256afce76fd12cce6d0534768ac5336a8f33"
+    },
+    {
+      "path": "test_data/HYPO.mm",
+      "bytes": 320,
+      "sha256": "e05bdbfed147d072aaf9dbf2e0bcf75c72f793345d32edab3546e36c20a717ca",
+      "git_blob_sha": "4d3999138b506a36a57f75553d05b670f4267c68"
+    },
+    {
+      "path": "test_data/NAD.mm",
+      "bytes": 600,
+      "sha256": "331fb1a686568b4a71a457c6acbfe926655bdb6e443a6a1a7e78f6452352caec",
+      "git_blob_sha": "cbc24877ff1309ee92b7adc113bf97be0b818ba1"
+    },
+    {
+      "path": "test_data/OSA.mm",
+      "bytes": 24,
+      "sha256": "664e081fb508a0478754f5b70ca221c452baea5bff7ddd37aa13ba51e83d1934",
+      "git_blob_sha": "1f05dfc890680b7c126555bf5b5469c6ebaf6676"
+    },
+    {
+      "path": "test_data/data.mm",
+      "bytes": 6888000,
+      "sha256": "441cbaa3a57516e1a699b2cb9c88b1f0f82b9dd214b2e4e664e285b0cda06831",
+      "git_blob_sha": "379910172ff60e67bdac00c5857a88e59e4275c8"
+    },
+    {
+      "path": "test_data/info_file.csv",
+      "bytes": 239,
+      "sha256": "b98395e5db1b40edad8439dfbac7342cf3ace6d5722e71f999e88a28aae7d788",
+      "git_blob_sha": "2f637524ce20d04e34cc8166b81299094717a5a6"
+    }
+  ],
+  "bytes": 6889231,
+  "records_in_info": 1,
+  "metadata_rows": 4,
+  "channels": 7,
+  "n_times": 246000,
+  "fs": 8,
+  "duration_seconds": 30750.0,
+  "whole_signal_finite": true,
+  "channel_finite_fraction": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "labels": [
+    {
+      "event": "OSA",
+      "count": 3,
+      "all_finite": true,
+      "positive_duration": true,
+      "bounds_fit_seconds": true,
+      "bounds_fit_samples": true
+    },
+    {
+      "event": "CSA",
+      "count": 6,
+      "all_finite": true,
+      "positive_duration": true,
+      "bounds_fit_seconds": true,
+      "bounds_fit_samples": true
+    },
+    {
+      "event": "HYPO",
+      "count": 40,
+      "all_finite": true,
+      "positive_duration": true,
+      "bounds_fit_seconds": true,
+      "bounds_fit_samples": true
+    },
+    {
+      "event": "NAD",
+      "count": 75,
+      "all_finite": true,
+      "positive_duration": true,
+      "bounds_fit_seconds": true,
+      "bounds_fit_samples": true
+    }
+  ],
+  "record_label_contains_known_cohort": {
+    "mesa": false,
+    "mros": false,
+    "shhs": false,
+    "cfs": false,
+    "wsc": false,
+    "dreem": false
+  },
+  "status_reason": "Public sample is an already transformed7x8Hz memory map. Native sensor clocks/rawEDF, provenance/dedup/adult status/manual-event lineage and v2 TimeBase gates unresolved. Four info rows are event categories of one record, notfour acquisitions.",
+  "new_admitted_records": 0,
+  "round": 218,
+  "checked_UTC": "2026-12-03T01:46:14.131765+00:00",
+  "repository": "https://github.com/RuudeResearch/ABED",
+  "revision": "1c03eae1bb3b04ae2f79fcab2d85ebf547f59d2e",
+  "complete_repository_tree_entries": 36,
+  "tree_truncated": false,
+  "publication_scope": "Metadata, schema, counts and hashes only. No sample signals, event positions, private record labels or full author code republished.",
+  "label_unit_assessment": "Author writer stores NSRR XML StartTime and Duration directly as float32; inspected intervals fit the 30750s duration. Matching this test sample to its native XML and raw sensor clocks is unresolved.",
+  "source_paper_doi": "10.1038/s41467-026-69163-z",
+  "source_paper_claim_vs_release": "Paper reports respiratory-event evaluations on55DREEM records and links15900394. This is not evidence that released HDFs contain the respiratory channels/events; independently inspected65/81 HDFs still lack quartet and have empty events. Keep source-release distinction.",
+  "provenance_dedup_status": "UNRESOLVED_TEST_RECORD_ORIGIN_NO_NEW_COHORT_CREDIT"
+}

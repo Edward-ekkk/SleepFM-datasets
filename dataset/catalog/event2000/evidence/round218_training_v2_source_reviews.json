@@ -1,0 +1,56 @@
+{
+  "round": 218,
+  "checked_UTC": "2026-12-03T01:50:16.842258+00:00",
+  "new_worklist_entries": 2,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-ABED_69163_NATIVE_TEST",
+      "dataset_id": "ABED_TRANSFORMED_TEST_RECORD",
+      "title": "ABED respiratory-event detector: paper source data and public test memory maps",
+      "source_url": "https://github.com/RuudeResearch/ABED",
+      "doi": "10.1038/s41467-026-69163-z",
+      "known_source_aliases": [
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999980/",
+          "doi": "10.1038/s41467-026-69163-z"
+        }
+      ],
+      "status": "HOLD_PREPROCESSED_TEST_RECORD_UNRESOLVED_ORIGIN",
+      "finding": "Complete36-entry code tree and all6test files6889231B checked against Git blobs. One7channel8Hz float32 record spans30750s, allfinite;4metadata rows denote event classes,124positive-duration intervals fit the stated length. It is already filtered/resampled, with derived arousal/wake probabilities. Native clocks, rawEDF, adult identity, manual annotation lineage and baseline uniqueness remain unverified. Complete paper source-data archive has11CSV tables of metrics/predictions/clinical summaries, not new originalPSGs. DREEM paper claims do not override independently inspected release schemas. No new cohort or training credit.",
+      "next_step": "Revisit only with authoritative native-record provenance, original clocks/event annotation lineage and release access. Keep test bytes/clinical tables private; no attribution of this test record to a cohort without evidence."
+    },
+    {
+      "work_id": "PRIMARY-CFI_35127_AWARD",
+      "dataset_id": "CFI_35127_AWARD_METADATA",
+      "title": "Polysomnographic infrastructure to understand brain health and sleep in obstructive sleep apnea",
+      "source_url": "https://www.innovation.ca/projects-results/projects/35127",
+      "doi": "10.82286/06zp-mt79",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_RESEARCH_INFRASTRUCTURE_AWARD_NOT_DATASET",
+      "finding": "Complete official DataCite record types this DOI as Award/schemaOrgGrant. Official funding-project landing page also acquired. It describes a funded infrastructure project, not a release of signal or annotation files. No original recordings established.",
+      "next_step": "Retain as award metadata; revisit only if a separate authoritative original-data release appears."
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "GITHUB-dslaborg/AnySleep",
+      "source_url": "https://www.nature.com/articles/s41746-026-03406-7",
+      "doi": "10.1038/s41746-026-03406-7",
+      "finding": "Complete official archive XML192460B parsed. Data-availability links point to previously known cohorts; author repository supplies models, splits and predictions. Existing cohort access and respiratory-label gates remain, not a new acquisition cohort."
+    },
+    {
+      "work_id": "GITHUB-RISHIT7/Apnea-Event-Classification",
+      "source_url": "https://github.com/RISHIT7/Apnea-Event-Classification",
+      "finding": "Complete17-entry tree, rawREADME and complete preprocessing notebook Git blobs checked. Project reuses ISRUC epoch tables; OA/CA/OH/CH tokens are epoch-level references, not newly released precise event intervals. Reuses completed round171 original508annotation/127header audit; no new original-record download needed."
+    }
+  ],
+  "primary_content_evidence": "round218_primary_content_scope.json",
+  "native_test_evidence": "round218_ABED_native_sample_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "SixnewcompleteEDF3432435684B/789stageintervals independentlyverified. CompleteABEDtestsample6889231B, officialpaperXMLs, fullsupplementarchive7220621B/11CSV/3PDF/4imageschecked. Two newsource entries,twoexistingrechecks; noneadmitted.",
+  "not_a_global_exhaustion_claim": true
+}
