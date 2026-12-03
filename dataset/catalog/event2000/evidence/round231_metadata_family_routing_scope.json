@@ -1,0 +1,122 @@
+{
+  "round": 231,
+  "checked_UTC": "2026-12-03T05:14:44.153112+00:00",
+  "status": "COMPLETE_METADATA_FAMILY_ROUTING_NOT_RECORD_DEDUP",
+  "metadata_dois": 4349,
+  "families": 2997,
+  "known_families": 341,
+  "unresolved_families": 2656,
+  "route_counts": {
+    "UNRESOLVED_METADATA_FAMILY_PRIMARY_FILES_REQUIRED": 2656,
+    "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY": 341
+  },
+  "input_receipts": [
+    {
+      "path": "round182\\datacite_primary_discovery.json",
+      "sha256": "919a725e4dc4f5fb927efcef5109c9f286c088341d0e2bab09cc313ea774bc65"
+    },
+    {
+      "path": "round183\\channel_metadata_discovery.json",
+      "sha256": "8f9769a8d7367539a18a8ee567b95fcef75e399e594d0d309e6e4605220c2ab2"
+    },
+    {
+      "path": "round208\\non_dataset_metadata_discovery.json",
+      "sha256": "8cff9aea22b498232aad0818055fcd692b5f6c683d9a58c898ed030ddf0991cd"
+    },
+    {
+      "path": "round209\\non_dataset_pagination_discovery.json",
+      "sha256": "2dd23902766a3a72974122c1ff55143cc09f896cf7f13236dafb1c127a7fca76"
+    }
+  ],
+  "scope": "Exact source DOI/URL keys and explicit DataCite version/identity relations only. No title-based cohort merging, waveform dedup or sample admission. Known family does not mean all versions/files checked; new versions still require manifest-delta review. Priority is only a search ordering aid, never an exclusion gate. Metadata titles and private candidate queue are not republished.",
+  "new_admitted_records": 0,
+  "invalid_provider_relations_retained_without_merge": [
+    {
+      "doi": "10.25946/13452683",
+      "relation": {
+        "relationType": "IsIdenticalTo",
+        "relatedIdentifierType": "DOI"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.57912/23843430",
+      "relation": {
+        "relationType": "IsPreviousVersionOf",
+        "relatedIdentifierType": "DOI"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8-ks1c-wy41",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8-aah4-dx77",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8x63ncd",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    }
+  ],
+  "newly_routed_families": [
+    {
+      "family_key": "doi:10.5061/dryad.d45gs/1",
+      "known_work_ids": [
+        "PRIMARY-DRYAD_D45GS"
+      ]
+    },
+    {
+      "family_key": "doi:10.83263/nwnn-kf45",
+      "known_work_ids": [
+        "PRIMARY-NASA_MICROGRAVITY_9301198"
+      ]
+    },
+    {
+      "family_key": "doi:10.17605/osf.io/p3s79",
+      "known_work_ids": [
+        "PRIMARY-OSF_LOFT_VALIDATION_P3S79"
+      ]
+    },
+    {
+      "family_key": "doi:10.17605/osf.io/y92jv",
+      "known_work_ids": [
+        "PRIMARY-OSF_COUPLING_Y92JV"
+      ]
+    },
+    {
+      "family_key": "doi:10.5061/dryad.qg1b2n0/2",
+      "known_work_ids": [
+        "DC-68117bf9df53"
+      ]
+    }
+  ],
+  "specific_component_aliases": [
+    {
+      "work_id": "PRIMARY-DRYAD_D45GS",
+      "source_url": "https://doi.org/10.5061/dryad.d45gs/1",
+      "doi": "10.5061/dryad.d45gs/1",
+      "finding": "Complete current two-filemanifest and source UsageNotes identify existing Apnea-ECG/UCDDB exports. Legacy childDOI IsPartOf explicitly binds it to this already-worklisted deposit. No raw bodies redownloaded or additional originals counted."
+    },
+    {
+      "work_id": "DC-68117bf9df53",
+      "source_url": "https://doi.org/10.5061/dryad.qg1b2n0/2",
+      "doi": "10.5061/dryad.qg1b2n0/2",
+      "finding": "Complete current four-filemanifest still contains only DOCX analysis reports. Legacy childDOI IsPartOf explicitly binds the PSG-analysis document to this already-worklisted deposit. No new documentbody or native waveform review claimed."
+    }
+  ],
+  "scope_note": "Specific Dryad provider IsPartOf links reviewed against complete current manifests, then added as explicit aliases to existing workitems. IsPartOf is NOT globally treated as identity and not evidence of waveform/person equivalence."
+}
