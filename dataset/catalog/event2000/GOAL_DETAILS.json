@@ -1,0 +1,110 @@
+{
+  "schema": "sleepfm_event2000_goal_details_v1",
+  "updated_UTC": "2026-12-03T06:24:37.273339+00:00",
+  "objective": "持续按持久化 worklist 搜索论文附件、机构资料库、公开数据平台及 GitHub，累计至少 2,000 条无需申请即可合法公开下载、可用于当前 TimeBase 成人睡眠呼吸事件监督训练的去重原始采集记录。仅计通过真实 Flow/SpO₂/Thor/Abdo 四通道、人工事件起止与时间轴、完整性、信号质量、去重及模型读取验证，并达到每条至少 4 小时独立监督目标、1,440 个监督窗、有效输入覆盖率至少 80%、有效输入中已知标签比例至少 80% 的记录。当前已准入 1,108 条，尚缺 892 条。先核实来源具备四通道和人工呼吸事件，再预先选定最多 3 条抽样验证，通过后按格式分组每批最多 20 条下载并逐条验收；明显不符合或重复来源停止，只有实质新证据才重开。新增原始记录、已有记录修复、排除来源分别统计；推理专用记录、滑窗、镜像、评分版本、重复容器及已有 MESA/MrOS/SHHS 基线不计新增。仅将通过记录及对应读取代码、来源 README 和验证证据加入 experiment_ready，按许可发布到公开仓库；未通过和未核验内容留在候选工作区。持续推进至实际达标，不以线索数或下载量替代结果。",
+  "completion_status": "INCOMPLETE",
+  "target": 2000,
+  "count_unit": "canonical original acquisition record/night, not windows, channels, scorer versions, mirrors or independent people",
+  "progress_snapshot": {
+    "as_of_search_round": 235,
+    "admitted_records": 1108,
+    "remaining": 892,
+    "historical_records_reaudited": 1475,
+    "held_records": 367,
+    "by_dataset": {
+      "APSAA": 31,
+      "OSASUD": 24,
+      "PHYSIONET_2018": 978,
+      "PSG_AUDIO": 19,
+      "UCDDB": 25,
+      "isleeps_combined": 31
+    },
+    "supervised_windows": 2614494,
+    "unique_supervised_target_hours": 7262.483333333334,
+    "strategy_cutover_UTC": "2026-12-03T05:57:15.166446+00:00",
+    "since_strategy_cutover": {
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "excluded_sources": 6,
+      "freshly_discovered_excluded_sources": 3,
+      "carryover_sources_closed_without_redownload": 3,
+      "source_confirmation_passed": 0,
+      "native_sample_passed": 0,
+      "bulk_batches_started": 0,
+      "related_artifacts_stopped_without_distinct_source_credit": 1,
+      "tracked_known_source_hits_skipped": 8
+    },
+    "historical_existing_record_repairs": 15,
+    "goal_detail_update_added_records": 0
+  },
+  "sources": [
+    "paper_supplements",
+    "institutional_repositories",
+    "Zenodo",
+    "Figshare",
+    "Mendeley_Data",
+    "ScienceDB",
+    "PhysioNet",
+    "OpenNeuro",
+    "OSF",
+    "Dataverse",
+    "GitHub"
+  ],
+  "required_channels": [
+    "Flow",
+    "SpO2",
+    "Thor",
+    "Abdo"
+  ],
+  "required_reference": "Human respiratory-event onset/duration annotations with verified record linkage and native clock; sleep stages or model predictions alone do not qualify.",
+  "policy_id": "training_ready_v2_4h_80_80",
+  "policy_sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+  "policy_file": "../../experiment_ready/training_ready_v2/POLICY.json",
+  "thresholds": {
+    "minimum_unique_supervised_target_seconds": 14400,
+    "minimum_supervised_windows": 1440,
+    "minimum_signal_window_coverage": 0.8,
+    "minimum_known_label_fraction_of_signal_windows": 0.8
+  },
+  "geometry": {
+    "fs": 32,
+    "context_seconds": 80,
+    "target_start_seconds": 40,
+    "target_seconds": 10,
+    "stride_seconds": 10,
+    "trim_each_end_seconds": 900
+  },
+  "no_inference_only_count": true,
+  "baseline_cohorts_not_added": [
+    "MESA",
+    "MrOS",
+    "SHHS"
+  ],
+  "no_automatic_cross_domain_pooling": true,
+  "split_assignment_outside_this_task": true,
+  "dedup_scope": "Canonical original acquisition records within documented comparisons; no claim of globally distinct people. SHHS full-waveform comparison remains incomplete.",
+  "acquisition_policy": "SEARCH_POLICY.json",
+  "accounting_ledger": "ACQUISITION_LEDGER.json",
+  "worklist": "worklist.jsonl",
+  "workplan": "training_v2_workplan.json",
+  "count_authority": "state.json",
+  "registry": "../../experiment_ready/training_ready_v2/registry.jsonl",
+  "registry_sha256": "190d41860106edb3d3a08a2908b60add218d5b148664810a6ca296280f49e476",
+  "public_repository": "https://github.com/Edward-ekkk/SleepFM-datasets",
+  "public_training_list": "https://github.com/Edward-ekkk/SleepFM-datasets/tree/main/dataset/experiment_ready/training_ready_v2",
+  "publication_rule": "Publish passing manifests, source README files, readers and verification evidence. Raw-file redistribution follows each source license; APSAA uses official private rebuild, not public raw redistribution.",
+  "completion_requirements": [
+    "At least 2000 canonical admitted original recordings in verified registry",
+    "Every admitted record passes fixed policy and inherited gates",
+    "Source-specific README and executable reader/rebuild instructions",
+    "Documented duplicate-review scope and domain limitations",
+    "Publication readback or permitted private-rebuild verification"
+  ],
+  "supersedes": [
+    "Old one-valid-window admission",
+    "Stale goal widget counts of 172 event records and 305 inference records",
+    "Optional inference-inclusive target counting",
+    "Unconditional large downloads or repeated checks of unchanged rejected sources"
+  ],
+  "runtime_note": "This file updates persistent goal details only. Available goal tools cannot edit widget objective text or set engine status to active; last observed widget status is paused. No background search is asserted."
+}
