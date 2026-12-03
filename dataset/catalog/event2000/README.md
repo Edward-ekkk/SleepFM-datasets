@@ -14,13 +14,15 @@
 
 第239轮从已保存元数据补回原始资源类型，用于区分研究方法描述与实际数据发布；该排序不构成逐条数据验证或排除。三个新入口中，一个114人研究的发布包只有Word附件，计1项来源排除；一个PSG图片发布单独停止；一个55人整夜PSG研究未确认公开信号/人工事件文件，保留待澄清。6个已知入口直接归回原工作项。新增原始记录0、已有修复0，严格准入仍1108，未下载信号或标签正文。[原站证据](evidence/round239_source_screening_scope.json) · [元数据优先级范围](evidence/round239_metadata_priority_scope.json) · [下一步](evidence/round239_progress_and_queue.json)。
 
+第240轮按RML事件字段与EDF解析词检索，45个文件命中来自33个仓库；核查其中5个新入口，跳过5个已审查仓库和本项目自身命中。2个新入口明确引用已有PSG-Audio，其余为处理代码或尚未确认原始四通道的示例。4项关联材料停止、1项来源暂存，未计独立临床队列排除，也未将代码文件或RML示例计为记录。新增原始记录0、已有修复0，严格准入仍1108；未下载临床信号、事件文件或执行第三方代码。[核查证据](evidence/round240_source_screening_scope.json) · [搜索范围](evidence/round240_search_scope.json) · [下一步](evidence/round240_progress_and_queue.json)。
+
 原1,475条逐条复筛后，**1,108条通过，367条未入选**；2,614,494个监督窗口，对应7,262.48小时不重复目标时间。目标2,000条，仍缺892条。
 
 新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1633项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1638项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。当前只开展分阶段候选筛查；旧下载和去重进程不自动恢复。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 

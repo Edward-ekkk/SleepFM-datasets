@@ -1,0 +1,237 @@
+{
+  "round": 240,
+  "checked_UTC": "2026-12-03T08:31:33.424199+00:00",
+  "policy": "source_first_acquisition_v1",
+  "source_reviews": [
+    {
+      "work_id": "ARTIFACT-GH240_TobyWuNumOne/PranaQ",
+      "dataset_id": "TobyWuNumOne/PranaQ",
+      "title": "TobyWuNumOne/PranaQ",
+      "doi": null,
+      "source_url": "https://github.com/TobyWuNumOne/PranaQ",
+      "known_source_aliases": [],
+      "release_revision": "c00eac7f2bc8e72b3e52eba0d572d3fa8f801dfc",
+      "status": "HOLD_NATIVE_QUARTET_AND_SOURCE_PROVENANCE_UNCONFIRMED",
+      "stage": "WAIT_MATERIAL_EVIDENCE",
+      "finding": "Complete pinned repository tree lists RML/event examples and physiological text/CSV material. The inspected parser decodes PPG and IMU streams; the inspected G3 README demonstrates event extraction. No named and documented native Flow/SpO2/Thor/Abdo file pair with manual-event provenance and compatible dataset-use terms has been established. Source filenames include identity-like elements; the full tree remains private and no clinical payload was downloaded.",
+      "distinct_new_excluded_source": false,
+      "related_artifact_only": false,
+      "held_source": true,
+      "original_record_contribution": 0,
+      "inspection_scope": "Pinned documentation/static-code review and,where specified,complete Git tree metadata. No clinical signal/annotation payload,archive or notebook execution. Excerpts and redacted text do not have independent whole-file byte verification.",
+      "next_step": "Do not retry unchanged material. Reopen only on specific named publicly downloadable original respiratory quartet/manual interval files,with provenance and compatible use evidence.",
+      "evidence": [
+        {
+          "document_url": "https://github.com/TobyWuNumOne/PranaQ/blob/c00eac7f2bc8e72b3e52eba0d572d3fa8f801dfc/read_g3_event/readme.md",
+          "provider_reported_whole_file_git_sha": "f2df07eae58b20250b9b429291db24abd4a1f289",
+          "saved_review_copy_sha256": "a6df4902a0a366d9a64964da345382e2257eaea4485b8ce86ecf4e3054dcbf68",
+          "redaction_applied": false,
+          "request_first_line": null,
+          "request_last_line": null,
+          "whole_file_blob_independently_verified": false
+        },
+        {
+          "document_url": "https://github.com/TobyWuNumOne/PranaQ/blob/c00eac7f2bc8e72b3e52eba0d572d3fa8f801dfc/example%202/read_ppg.py",
+          "provider_reported_whole_file_git_sha": "6b6ce725490642dfdd4324dc886fe572ee2ff299",
+          "saved_review_copy_sha256": "3d14c510cdf3dcdfdaba838a5e847d37579adc401bf44f50710e7429fd462f45",
+          "redaction_applied": false,
+          "request_first_line": null,
+          "request_last_line": null,
+          "whole_file_blob_independently_verified": false
+        }
+      ],
+      "manifest": {
+        "url": "https://api.github.com/repos/TobyWuNumOne/PranaQ/git/trees/c00eac7f2bc8e72b3e52eba0d572d3fa8f801dfc?recursive=1",
+        "saved_private_manifest_sha256": "4881e050d966250ed8af413ff5aaafa6b8c7cf4d79163cf4ae1233888fc59c41",
+        "complete_tree": true,
+        "tree_entries": 116,
+        "blob_entries": 89,
+        "unique_advertised_blob_ids": 67,
+        "repeated_blob_id_groups": 16,
+        "advertised_native_edf_rec_bdf_files": 0,
+        "scope": "Git tree filenames/object IDs only. No claim about embedded notebook/archive content or whole-cohort uniqueness. Identity-like paths retained privately; repeated object IDs are not additional acquisitions."
+      }
+    },
+    {
+      "work_id": "ARTIFACT-GH240_chh-han/PSG-Audio",
+      "dataset_id": "chh-han/PSG-Audio",
+      "title": "chh-han/PSG-Audio",
+      "doi": null,
+      "source_url": "https://github.com/chh-han/PSG-Audio",
+      "known_source_aliases": [],
+      "release_revision": "9c3207ca42878480fcf3c67ebbdb63279281f63a",
+      "status": "STOPPED_PROCESSING_REPOSITORY_NO_CONFIRMED_NEW_NATIVE_RELEASE",
+      "stage": "STOPPED",
+      "finding": "Pinned tree has28blobs:README,gitignore,onePythonhelper and notebooks. The inspected notebook expects a separate local URL list and processes audio/EDF/RML names; it does not itself establish a new public original quartet/manual-event release. The name and examples suggest PSG-Audio but no original payload comparison was performed. Static review only; downloader and notification code were not executed.",
+      "distinct_new_excluded_source": false,
+      "related_artifact_only": true,
+      "held_source": false,
+      "original_record_contribution": 0,
+      "inspection_scope": "Pinned documentation/static-code review and,where specified,complete Git tree metadata. No clinical signal/annotation payload,archive or notebook execution. Excerpts and redacted text do not have independent whole-file byte verification.",
+      "next_step": "Do not retry unchanged material. Reopen only on specific named publicly downloadable original respiratory quartet/manual interval files,with provenance and compatible use evidence.",
+      "evidence": [
+        {
+          "document_url": "https://github.com/chh-han/PSG-Audio/blob/9c3207ca42878480fcf3c67ebbdb63279281f63a/README.md",
+          "provider_reported_whole_file_git_sha": "dc31c4f28ec301ac5c3b9a580175c12a33f57206",
+          "saved_review_copy_sha256": "69d22796462b6bb7aea1176f0094c4d4a8a8e343bb2c16b41e576cbb4c8dfa83",
+          "redaction_applied": false,
+          "request_first_line": 1,
+          "request_last_line": 90,
+          "whole_file_blob_independently_verified": false
+        },
+        {
+          "document_url": "https://github.com/chh-han/PSG-Audio/blob/9c3207ca42878480fcf3c67ebbdb63279281f63a/data_extract_code/data_downloader.ipynb",
+          "provider_reported_whole_file_git_sha": "2a9e1bb0a2acd607e8d0696e2a44dbcbff09e70b",
+          "saved_review_copy_sha256": "e7cd1f6f4da09d33b04629f322de0ffbdfd9e4b32fafceecf239ac704a3bd70e",
+          "redaction_applied": true,
+          "request_first_line": null,
+          "request_last_line": null,
+          "whole_file_blob_independently_verified": false
+        }
+      ],
+      "manifest": {
+        "url": "https://api.github.com/repos/chh-han/PSG-Audio/git/trees/9c3207ca42878480fcf3c67ebbdb63279281f63a?recursive=1",
+        "saved_private_manifest_sha256": "6858a27e05eadf15ce945beb7f9fda1830e778a01a6b793db4048a42e400c07a",
+        "complete_tree": true,
+        "tree_entries": 30,
+        "blob_entries": 28,
+        "unique_advertised_blob_ids": 28,
+        "repeated_blob_id_groups": 0,
+        "advertised_native_edf_rec_bdf_files": 0,
+        "scope": "Git tree filenames/object IDs only. No claim about embedded notebook/archive content or whole-cohort uniqueness. Identity-like paths retained privately; repeated object IDs are not additional acquisitions."
+      }
+    },
+    {
+      "work_id": "ARTIFACT-GH240_marcoquadrini/apneaDetectDeepLearning",
+      "dataset_id": "marcoquadrini/apneaDetectDeepLearning",
+      "title": "marcoquadrini/apneaDetectDeepLearning",
+      "doi": null,
+      "source_url": "https://github.com/marcoquadrini/apneaDetectDeepLearning",
+      "known_source_aliases": [],
+      "release_revision": "e3e300c39e15fdcc384a91ce209b4e219196dd68",
+      "status": "STOPPED_DOCUMENTED_PSG_AUDIO_DERIVATIVE_RECIPE",
+      "stage": "STOPPED",
+      "finding": "Pinned README explicitly identifies ScienceDB dataset778740145531650048,already the PSG_AUDIO source in this worklist. It converts audio to spectrograms for apnea classification. Complete tree has5blobs:README,downloadscript,two training notebooks,andURLlist. This is a recipe for an existing cohort,not a new set of original nights. No listed signal URLs were followed and no notebook/script was run.",
+      "distinct_new_excluded_source": false,
+      "related_artifact_only": true,
+      "held_source": false,
+      "original_record_contribution": 0,
+      "inspection_scope": "Pinned documentation/static-code review and,where specified,complete Git tree metadata. No clinical signal/annotation payload,archive or notebook execution. Excerpts and redacted text do not have independent whole-file byte verification.",
+      "next_step": "Do not retry unchanged material. Reopen only on specific named publicly downloadable original respiratory quartet/manual interval files,with provenance and compatible use evidence.",
+      "evidence": [
+        {
+          "document_url": "https://github.com/marcoquadrini/apneaDetectDeepLearning/blob/e3e300c39e15fdcc384a91ce209b4e219196dd68/download_prepare_dataset.py",
+          "provider_reported_whole_file_git_sha": "f7535bbc7c34798ae6cda7d6ecd9fcbfd4077f48",
+          "saved_review_copy_sha256": "d55e0ffd29eb099f55b1a8b5c3c433979a536a8e8d1e96cb10ea7afb7a7f4bf1",
+          "redaction_applied": false,
+          "request_first_line": 1,
+          "request_last_line": 100,
+          "whole_file_blob_independently_verified": false
+        },
+        {
+          "document_url": "https://github.com/marcoquadrini/apneaDetectDeepLearning/blob/e3e300c39e15fdcc384a91ce209b4e219196dd68/README.md",
+          "provider_reported_whole_file_git_sha": "5cd57a88ab4194239afda73e640932483b9e558a",
+          "saved_review_copy_sha256": "291ba076dd547740ac32de27fed7639c08bdc764853e0f2e7348b63173039c39",
+          "redaction_applied": false,
+          "request_first_line": null,
+          "request_last_line": null,
+          "whole_file_blob_independently_verified": false
+        }
+      ],
+      "manifest": {
+        "url": "https://api.github.com/repos/marcoquadrini/apneaDetectDeepLearning/git/trees/e3e300c39e15fdcc384a91ce209b4e219196dd68?recursive=1",
+        "saved_private_manifest_sha256": "aad276bf1c0dd28241a1698a142e51f365d93f5c668d826a45072eb06684d9cd",
+        "complete_tree": true,
+        "tree_entries": 5,
+        "blob_entries": 5,
+        "unique_advertised_blob_ids": 5,
+        "repeated_blob_id_groups": 0,
+        "advertised_native_edf_rec_bdf_files": 0,
+        "scope": "Git tree filenames/object IDs only. No claim about embedded notebook/archive content or whole-cohort uniqueness. Identity-like paths retained privately; repeated object IDs are not additional acquisitions."
+      },
+      "documented_source_family": {
+        "work_id": "DC-8a4d5d520925",
+        "dataset_id": "PSG_AUDIO",
+        "source_url": "https://www.scidb.cn/en/detail?dataSetId=778740145531650048",
+        "basis": "Explicit pinned README source link matches existing worklist dataset identifier; not native-file byte comparison."
+      }
+    },
+    {
+      "work_id": "ARTIFACT-GH240_SajibShuvo/audio-based-detection-of-sleep-apnea-using-machine-learning",
+      "dataset_id": "SajibShuvo/audio-based-detection-of-sleep-apnea-using-machine-learning",
+      "title": "SajibShuvo/audio-based-detection-of-sleep-apnea-using-machine-learning",
+      "doi": null,
+      "source_url": "https://github.com/SajibShuvo/audio-based-detection-of-sleep-apnea-using-machine-learning",
+      "known_source_aliases": [],
+      "release_revision": "786cc8e85104ebde5b84806dbf93436c4dd5e673",
+      "status": "STOPPED_AUDIO_CODE_LEAD_NO_CONFIRMED_NATIVE_QUARTET_RELEASE",
+      "stage": "STOPPED",
+      "finding": "Pinned README describes audio-processing,30-second mel-spectrograms,feature extraction and model code. It does not establish a named public native respiratory quartet with human interval labels. Search snippets contain familiar PSG-Audio-style RML identifiers,but names alone were not used as a cohort/participant dedup proof. Only README and bounded search snippets inspected,not the whole repository.",
+      "distinct_new_excluded_source": false,
+      "related_artifact_only": true,
+      "held_source": false,
+      "original_record_contribution": 0,
+      "inspection_scope": "Pinned documentation/static-code review and,where specified,complete Git tree metadata. No clinical signal/annotation payload,archive or notebook execution. Excerpts and redacted text do not have independent whole-file byte verification.",
+      "next_step": "Do not retry unchanged material. Reopen only on specific named publicly downloadable original respiratory quartet/manual interval files,with provenance and compatible use evidence.",
+      "evidence": [
+        {
+          "document_url": "https://github.com/SajibShuvo/audio-based-detection-of-sleep-apnea-using-machine-learning/blob/786cc8e85104ebde5b84806dbf93436c4dd5e673/README.md",
+          "provider_reported_whole_file_git_sha": "a9eacb010b5945a3de6fd5c04fce7204b7d2efd4",
+          "saved_review_copy_sha256": "51f40cf46b57129a1b819130436c63a949b5a13ace69cece0f6cc4a879c80045",
+          "redaction_applied": false,
+          "request_first_line": null,
+          "request_last_line": null,
+          "whole_file_blob_independently_verified": false
+        }
+      ]
+    },
+    {
+      "work_id": "ARTIFACT-GH240_v89intern-superai/snore-apnea-analyze",
+      "dataset_id": "v89intern-superai/snore-apnea-analyze",
+      "title": "v89intern-superai/snore-apnea-analyze",
+      "doi": null,
+      "source_url": "https://github.com/v89intern-superai/snore-apnea-analyze",
+      "known_source_aliases": [],
+      "release_revision": "1a47314bbace1e1f36d8a8f5cd1c177cb66ddc74",
+      "status": "STOPPED_DOCUMENTED_PSG_AUDIO_DERIVATIVE_RECIPE",
+      "stage": "STOPPED",
+      "finding": "Pinned README explicitly points to ScienceDB dataset778740145531650048,the existing PSG_AUDIO source,and describes snore/audio classification code. No new original cohort is established. README and bounded search snippets only; no whole-tree or native waveform comparison was performed.",
+      "distinct_new_excluded_source": false,
+      "related_artifact_only": true,
+      "held_source": false,
+      "original_record_contribution": 0,
+      "inspection_scope": "Pinned documentation/static-code review and,where specified,complete Git tree metadata. No clinical signal/annotation payload,archive or notebook execution. Excerpts and redacted text do not have independent whole-file byte verification.",
+      "next_step": "Do not retry unchanged material. Reopen only on specific named publicly downloadable original respiratory quartet/manual interval files,with provenance and compatible use evidence.",
+      "evidence": [
+        {
+          "document_url": "https://github.com/v89intern-superai/snore-apnea-analyze/blob/1a47314bbace1e1f36d8a8f5cd1c177cb66ddc74/README.md",
+          "provider_reported_whole_file_git_sha": "1320ae2bcf2b324ec87874886d54aa67e1465c8d",
+          "saved_review_copy_sha256": "eef5ee9e5080f82a46f3fdc46d39cbb22f586b9a114845f1e124768e8ed65c33",
+          "redaction_applied": false,
+          "request_first_line": null,
+          "request_last_line": null,
+          "whole_file_blob_independently_verified": false
+        }
+      ],
+      "documented_source_family": {
+        "work_id": "DC-8a4d5d520925",
+        "dataset_id": "PSG_AUDIO",
+        "source_url": "https://www.scidb.cn/en/detail?dataSetId=778740145531650048",
+        "basis": "Explicit pinned README source link matches existing worklist dataset identifier; not native-file byte comparison."
+      }
+    }
+  ],
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_distinct_source_exclusions": 0,
+  "related_artifacts_stopped_without_distinct_source_credit": 4,
+  "new_source_holds": 1,
+  "known_source_hits_skipped": 5,
+  "source_confirmation_passed": 0,
+  "native_sample_passed": 0,
+  "bulk_batches_started": 0,
+  "raw_signal_bytes_downloaded": 0,
+  "human_event_payload_bytes_downloaded": 0,
+  "search_evidence": "round240_search_scope.json",
+  "limitations": "Only three repositories have complete tree metadata; two have README/snippet scope only. Trees do not prove absence inside archives/notebooks or waveform uniqueness. Third-party credentials found in static code were neither used nor published; private review copy redacted. No clinical filenames or record-level content republished."
+}
