@@ -134,6 +134,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 
 第210轮新增核查3份完整DCSM EDF及1份Dreem HDF，累计180/255与61/81份；新增EDF的439段标注均为分期，HDF仍缺目标四通道及呼吸事件。另批量核对40份官方文件清单，其中9项完成进一步内容核查：12份完整附件共10,549,547字节。17份午睡评分表声明的记录时长均为4,904—6,073秒，低于4小时；其余主要是代码、模型、既有数据的派生特征、临床研究论文或小鼠电生理。还有31项只检查了清单，保留待内容核查，未提前判为可用或排除。严格准入仍1,108条，差892条。[EDF](evidence/round210_dcsm_native_body_scope.json)、[HDF](evidence/round210_dreem_native_body_scope.json)、[原生附件内容](evidence/round210_primary_content_scope.json)、[来源结论](evidence/round210_training_v2_source_reviews.json)、[40项清单与31项待检](evidence/round210_provider_manifest_scope.json)、[候选队列](evidence/round210_metadata_family_routing_scope.json)、[下载状态](evidence/round210_acquisition_scope.json)、[后续步骤](evidence/round210_progress_and_queue.json)。
 
+第211轮独立核查4份新完成的DCSM EDF，累计184/255份，新增606段标注仍均为睡眠分期。上一轮剩余31个候选已完成有明确范围的内容或来源核查：51个完整公开文件、56,063,830字节；其中有重复分析包、临床统计表、综述和软件。六个名为H5的示例实际为Git LFS指针；未按记录计数。五篇临床论文仍未确认原始信号入口，保留待核查。Dreem累计61/81份，本轮固定下载前缀没有新的完整文件。严格准入仍1,108条，距目标差892条。[EDF核查](evidence/round211_dcsm_native_body_scope.json)、[附件内容](evidence/round211_primary_content_scope.json)、[逐来源结论](evidence/round211_training_v2_source_reviews.json)、[候选队列](evidence/round211_provider_content_queue_scope.json)、[去重路由](evidence/round211_metadata_family_routing_scope.json)、[下载状态](evidence/round211_acquisition_scope.json)、[后续步骤](evidence/round211_progress_and_queue.json)。
+
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
 
