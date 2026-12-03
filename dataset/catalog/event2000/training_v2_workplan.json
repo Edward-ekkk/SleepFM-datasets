@@ -48,15 +48,15 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE_SOURCE_FIRST",
-      "latest_evidence": "evidence/round235_source_screening_scope.json",
+      "latest_evidence": "evidence/round236_source_screening_scope.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
       "latest_OSF_provider_evidence": "evidence/round219_OSF_content_scope.json",
-      "latest_metadata_routing_evidence": "evidence/round235_progress_and_queue.json",
+      "latest_metadata_routing_evidence": "evidence/round236_progress_and_queue.json",
       "latest_OSF_routing_evidence": "evidence/round219_OSF_queue_routing_scope.json",
       "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
-      "latest_primary_content_evidence": "evidence/round235_source_screening_scope.json",
+      "latest_primary_content_evidence": "evidence/round236_source_screening_scope.json",
       "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
       "automatic_dispatch": true,
       "source_policy": "SEARCH_POLICY.json"
@@ -266,19 +266,20 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 235,
+  "latest_completed_search_round": 236,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
   "acquisition_policy": "SEARCH_POLICY.json",
   "accounting_ledger": "ACQUISITION_LEDGER.json",
   "next_steps": [
-    "Continue source-first discovery with identity skips before file requests. Current native sample/bulk approved queue is empty; do not fill it using weak keyword matches.",
-    "Insomnia13143111 full42-channel EDF header lacks quartet; companion hypnogram stages only. Stop461MBdownload. Only11008header bytes and74847label bytes read; no wholeEDF checksum or participant dedup claimed.",
-    "CoordinateAudio20663376 is onePDF with explicit no-data release. Related20662374 is a citation, not source/person equivalence; no separate cohort exclusion count or binary/code fetch.",
-    "Saved metadata keyword ranking produced17weak candidates; none auto-confirmed or excluded. Preserve2650unresolvedfamilies as parked leads, not an exhaustive active queue. FourGitHubhits were known; followupquery returned0.",
-    "Keep DODO3706532 stopped and DCSM complete. No repeat of unchanged source/schema checks. User lacks PhysioNet2026certification; source scope unchanged.",
-    "Strict1108/2000,892remaining. Count newacquisitions/repairs/sourceexclusions separately and run source gate,3night samples,20record batches only when supported."
+    "Continue targeted primary-release discovery; current approved sample/bulk queue is empty. Match exact primary URLs as well as DOI/repository IDs before any file request; known families require specific version/manifest change evidence.",
+    "Prefer provider-native metadata and article Data Availability with actual file lists. Next DataCite query must replace broad polygraph* with polysomnograph* or exact respiratory polygraphy; broad wildcard produced unrelated botany/software. Do not repeat or paginate the same low-yield broad web/provider queries.",
+    "New DataCite snapshot157 DOI entries:44 exact known,6 related-only,107 unresolved before manual review.119 already in frozen pool,38 new metadata entries; none are acquisition counts. Preserve snapshot separately, do not exhaustively download unresolved metadata or globally exclude from title.",
+    "Mendeley4xc9rf4dmn v3 and2pxf4zdyhr v1 are documented clinical summary releases; complete manifests checked and no payloads fetched. Stop unchanged releases. NaTu24849198 only lists position XLSX; retain hold without asserting workbook contents or guaranteed signal absence. Reopen only with specific native quartet/manual-event file evidence.",
+    "sleepfm.life explicitly links existing credentialed Stanford Sleep Bench/HSP. EMBC paper565 uses existing WSC. These new URLs add no original recordings; no restricted source retry or account/upload performed.",
+    "Keep old DODO/DCSM jobs stopped. PhysioNet2026 certification condition unchanged. Apply3predeclared-sample/20record-batch gating only after source confirmation, then every fixed4h/80/80/integrity/clock/dedup/reader/publication gate.",
+    "Goal engine is active under the updated objective; strict1108/2000 with892remaining. Report newly acquired originals, existing repairs, source exclusions, aliases and unresolved separately."
   ],
   "legacy_tasks_are_historical": true,
   "active_tasks": [
@@ -286,7 +287,9 @@
       "id": "bounded_primary_discovery",
       "stage": "IDENTITY_SCREEN",
       "next_steps": [
-        "Continue source-first discovery with identity skips before file requests. Current native sample/bulk approved queue is empty; do not fill it using weak keyword matches."
+        "Continue targeted primary-release discovery; current approved sample/bulk queue is empty. Match exact primary URLs as well as DOI/repository IDs before any file request; known families require specific version/manifest change evidence.",
+        "Prefer provider-native metadata and article Data Availability with actual file lists. Next DataCite query must replace broad polygraph* with polysomnograph* or exact respiratory polygraphy; broad wildcard produced unrelated botany/software. Do not repeat or paginate the same low-yield broad web/provider queries.",
+        "New DataCite snapshot157 DOI entries:44 exact known,6 related-only,107 unresolved before manual review.119 already in frozen pool,38 new metadata entries; none are acquisition counts. Preserve snapshot separately, do not exhaustively download unresolved metadata or globally exclude from title."
       ]
     }
   ],

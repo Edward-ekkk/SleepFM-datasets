@@ -1,0 +1,255 @@
+{
+  "round": 236,
+  "checked_UTC": "2026-12-03T07:06:28.589330+00:00",
+  "new_source_entries_screened": 3,
+  "new_distinct_source_exclusions": 2,
+  "new_source_holds": 1,
+  "new_alias_routes": 2,
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "source_confirmation_passed": 0,
+  "native_sample_passed": 0,
+  "bulk_batches_started": 0,
+  "raw_waveform_files_downloaded": 0,
+  "clinical_table_bodies_downloaded": 0,
+  "complete_source_http_text_bytes": 1711502,
+  "experiment_ready_changed": false,
+  "source_reviews": [
+    {
+      "work_id": "PRIMARY-MENDELEY_4XC9RF4DMN",
+      "dataset_id": "MENDELEY_4XC9RF4DMN",
+      "title": "OSA、Aβ、ENO1 dataset",
+      "source_url": "https://data.mendeley.com/datasets/4xc9rf4dmn/3",
+      "doi": "10.17632/4xc9rf4dmn.3",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_DOCUMENTED_CLINICAL_SUMMARIES_NO_NATIVE_RELEASE",
+      "finding": "Complete current version3 official manifest lists 3 clinical/statistical XLSX/SAV files totaling 85323 bytes and no subfolders. Author documentation describes a 87-participant clinical chart/serology analysis, not a release of continuous quartet signals and timed respiratory annotations. Stop at source gate. No table body, waveform or archive downloaded; no native schema, waveform/person dedup or reader validation claimed. Participant count is not original-record credit.",
+      "distinct_new_excluded_source": true,
+      "stage": "STOP_REVIEWED_RELEASE",
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "next_step": "Do not fetch full originals or repeat unchanged metadata. Reopen only on a specific native quartet/manual respiratory-event release or authoritative file-schema clarification; run source and sample gates before any bulk."
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_2PXF4ZDYHR",
+      "dataset_id": "MENDELEY_2PXF4ZDYHR",
+      "title": "Prolactin EDS-Mogavero et al- raw",
+      "source_url": "https://data.mendeley.com/datasets/2pxf4zdyhr/1",
+      "doi": "10.17632/2pxf4zdyhr.1",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_DOCUMENTED_CLINICAL_SUMMARIES_NO_NATIVE_RELEASE",
+      "finding": "Complete current version1 official manifest lists 1 clinical/statistical XLSX/SAV files totaling 25383 bytes and no subfolders. Author documentation describes a 130-participant clinical chart/serology analysis, not a release of continuous quartet signals and timed respiratory annotations. Stop at source gate. No table body, waveform or archive downloaded; no native schema, waveform/person dedup or reader validation claimed. Participant count is not original-record credit.",
+      "distinct_new_excluded_source": true,
+      "stage": "STOP_REVIEWED_RELEASE",
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "next_step": "Do not fetch full originals or repeat unchanged metadata. Reopen only on a specific native quartet/manual respiratory-event release or authoritative file-schema clarification; run source and sample gates before any bulk."
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_NATU_24849198",
+      "dataset_id": "NATU_POSITION_COMPARISON",
+      "title": "Comparison of sleep position monitoring between NaTu sensor and video-validated polysomnography in patients with obstructive sleep apnea",
+      "source_url": "https://figshare.com/articles/dataset/Comparison_of_sleep_position_monitoring_between_NaTu_sensor_and_video-validated_polysomnography_in_patients_with_obstructive_sleep_apnea/24849198",
+      "doi": "10.6084/m9.figshare.24849198.v1",
+      "known_source_aliases": [
+        {
+          "doi": "10.6084/m9.figshare.24849198"
+        }
+      ],
+      "status": "HOLD_POSITION_WORKBOOK_RELEASE_QUARTET_AND_EVENTS_UNESTABLISHED",
+      "finding": "Official complete manifest lists SleepPosition_device.xlsx (28045 bytes) and SleepPosition_accuracy.xlsx (2727144 bytes). Description concerns Bluetooth position-sensor agreement with video-validated PSG position. No documented native quartet or timed respiratory-event file. No workbook body inspected; file extension alone is not proof of absent signals, so preserve as unresolved source-level hold, not a definite exclusion or admission.",
+      "distinct_new_excluded_source": false,
+      "stage": "WAIT_MATERIAL_EVIDENCE",
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "next_step": "Do not fetch full originals or repeat unchanged metadata. Reopen only on a specific native quartet/manual respiratory-event release or authoritative file-schema clarification; run source and sample gates before any bulk."
+    }
+  ],
+  "clinical_manifest_scopes": [
+    {
+      "dataset_id": "4xc9rf4dmn",
+      "version": 3,
+      "listed_file_count": 3,
+      "listed_bytes": 85323,
+      "folders": 0,
+      "complete_current_version_manifest": true,
+      "files": [
+        {
+          "name": "Aβ、ENO1基础及检测共享数据.xlsx",
+          "bytes": 39315,
+          "publisher_sha256": "e45b0a36c0d2debb8f65f51a062555511b136615522148659783375772cea0d8"
+        },
+        {
+          "name": "总子集.sav",
+          "bytes": 6713,
+          "publisher_sha256": "0e684ab5c9ac77103d8d5dde4afd30e207e703685163459818a59b28c778cb94"
+        },
+        {
+          "name": "血清  ENO1、Aβ检测数据.xlsx",
+          "bytes": 39295,
+          "publisher_sha256": "53f3a740a7c5a493f610737102c1a8b07bdecd4a4ea083c94ceb219560c919bd"
+        }
+      ],
+      "landing_sha256": "80a9ba462a0eaa72e15154bfac63d404852f13f3a7ed0dc0e86deacbc0a48c86",
+      "files_manifest_sha256": "f3d57d13cc9cbd22761d8babd6699be217d9361b34b1d0b9df763ab3558ab6fc",
+      "folders_manifest_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "file_bodies_downloaded": 0,
+      "file_integrity_or_native_schema_claimed": false,
+      "limitation": "Only provider metadata, source description and complete file/folder inventory reviewed. Published file hashes recorded but not independently verified; no workbook/SPSS body parsed."
+    },
+    {
+      "dataset_id": "2pxf4zdyhr",
+      "version": 1,
+      "listed_file_count": 1,
+      "listed_bytes": 25383,
+      "folders": 0,
+      "complete_current_version_manifest": true,
+      "files": [
+        {
+          "name": "Prolactin EDS-Mogavero et al- raw.xlsx",
+          "bytes": 25383,
+          "publisher_sha256": "201b2b236893926d47fcb837035510b5a38fb1cf2c8423296a84b8113288abd4"
+        }
+      ],
+      "landing_sha256": "9ed1e1be793dc4cefeba16115813cbd31dc1dd718ffd66db6577e4e480b60675",
+      "files_manifest_sha256": "5791b8f1b028a908efa5f501f68809f513234ae3a6ac40ba4baedf437be00014",
+      "folders_manifest_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "file_bodies_downloaded": 0,
+      "file_integrity_or_native_schema_claimed": false,
+      "limitation": "Only provider metadata, source description and complete file/folder inventory reviewed. Published file hashes recorded but not independently verified; no workbook/SPSS body parsed."
+    }
+  ],
+  "natu_manifest": {
+    "sha256": "ab62506dbdd69891e37ae098f06fd35a191398b40c596d3f407dc442641e9797",
+    "files": [
+      {
+        "name": "SleepPosition_device.xlsx",
+        "bytes": 28045,
+        "publisher_md5": "eb4eb9537e7f72e0f0361b1ecaff2337"
+      },
+      {
+        "name": "SleepPosition_accuracy.xlsx",
+        "bytes": 2727144,
+        "publisher_md5": "b0288e416525300c1501b16d832d7a4a"
+      }
+    ],
+    "payloads_not_downloaded": true
+  },
+  "alias_routes": [
+    {
+      "work_id": "DC-a805ca2f81ad",
+      "source_url": "https://sleepfm.life/",
+      "doi": "10.60508/0ta5-v163",
+      "scope": "Public site static application explicitly links the same previously reviewed Stanford Sleep Bench BDSP resource, identifies HSP derivation and credentialed DUA/CITI access. New website is not a new original cohort or new access permission. Static script parsed as text only; no remote code execution, API/upload, original fetch or primary restricted-site retry."
+    },
+    {
+      "work_id": "WSC",
+      "source_url": "https://microsites.arinex.com.au/EMBC/pdf/full-paper_565.pdf",
+      "scope": "Publisher-hosted four-page conference paper read using web PDF text extraction. First-page Methods explicitly identifies Wisconsin Sleep Cohort as the 2570-PSG source; study counts and feature epochs are not new acquisitions. No local PDF-body checksum or new WSC access test claimed."
+    }
+  ],
+  "sleepfm_life_static_script_sha256": "511df635907adc29a69f1185f9e5832d649b0a8db4e38d054f1744726e17b9b4",
+  "receipts": [
+    {
+      "name": "datacite_discovery_0",
+      "url": "https://api.datacite.org/dois?query=types.resourceTypeGeneral%3ADataset+AND+%28titles.title%3Apolysomnograph%2A+OR+titles.title%3Apolygraph%2A%29&page%5Bsize%5D=100&sort=-created",
+      "checked_UTC": "2026-12-03T07:00:11.843018+00:00",
+      "status": 200,
+      "bytes": 401705,
+      "sha256": "00cfb795949afb9b5f5e4719625023d757be09ca631b623a073f6c251297a18d",
+      "final_url": "https://api.datacite.org/dois?query=types.resourceTypeGeneral%3ADataset+AND+%28titles.title%3Apolysomnograph%2A+OR+titles.title%3Apolygraph%2A%29&page%5Bsize%5D=100&sort=-created"
+    },
+    {
+      "name": "datacite_discovery_1",
+      "url": "https://api.datacite.org/dois?query=types.resourceTypeGeneral%3ADataset+AND+%28descriptions.description%3A%22respiratory+events%22+OR+descriptions.description%3A%22apnea+annotations%22%29&page%5Bsize%5D=100&sort=-created",
+      "checked_UTC": "2026-12-03T07:00:11.843852+00:00",
+      "status": 200,
+      "bytes": 269021,
+      "sha256": "165aa0bfdd39207d031ce8b53fd65139336603713469c451e27dd2543000881c",
+      "final_url": "https://api.datacite.org/dois?query=types.resourceTypeGeneral%3ADataset+AND+%28descriptions.description%3A%22respiratory+events%22+OR+descriptions.description%3A%22apnea+annotations%22%29&page%5Bsize%5D=100&sort=-created"
+    },
+    {
+      "name": "figshare_natu_manifest",
+      "url": "https://api.figshare.com/v2/articles/24849198",
+      "checked_UTC": "2026-12-03T07:02:51.548442+00:00",
+      "status": 200,
+      "bytes": 3794,
+      "sha256": "ab62506dbdd69891e37ae098f06fd35a191398b40c596d3f407dc442641e9797",
+      "final_url": "https://api.figshare.com/v2/articles/24849198"
+    },
+    {
+      "name": "mendeley_osa_eno1",
+      "url": "https://data.mendeley.com/datasets/4xc9rf4dmn/3",
+      "checked_UTC": "2026-12-03T06:56:42.625934+00:00",
+      "status": 200,
+      "bytes": 120799,
+      "sha256": "80a9ba462a0eaa72e15154bfac63d404852f13f3a7ed0dc0e86deacbc0a48c86",
+      "final_url": "https://data.mendeley.com/datasets/4xc9rf4dmn/3"
+    },
+    {
+      "name": "mendeley_osa_eno1_files",
+      "url": "https://data.mendeley.com/public-api/datasets/4xc9rf4dmn/files?folder_id=root&version=3&$start=0&$limit=1000",
+      "checked_UTC": "2026-12-03T06:57:52.597303+00:00",
+      "status": 200,
+      "bytes": 2277,
+      "sha256": "f3d57d13cc9cbd22761d8babd6699be217d9361b34b1d0b9df763ab3558ab6fc",
+      "final_url": "https://data.mendeley.com/public-api/datasets/4xc9rf4dmn/files?folder_id=root&version=3&$start=0&$limit=1000"
+    },
+    {
+      "name": "mendeley_osa_eno1_folders",
+      "url": "https://data.mendeley.com/public-api/datasets/4xc9rf4dmn/folders/3",
+      "checked_UTC": "2026-12-03T06:57:52.597870+00:00",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "final_url": "https://data.mendeley.com/public-api/datasets/4xc9rf4dmn/folders/3"
+    },
+    {
+      "name": "mendeley_prolactin",
+      "url": "https://data.mendeley.com/datasets/2pxf4zdyhr/1",
+      "checked_UTC": "2026-12-03T06:56:42.626396+00:00",
+      "status": 200,
+      "bytes": 124507,
+      "sha256": "9ed1e1be793dc4cefeba16115813cbd31dc1dd718ffd66db6577e4e480b60675",
+      "final_url": "https://data.mendeley.com/datasets/2pxf4zdyhr/1"
+    },
+    {
+      "name": "mendeley_prolactin_files",
+      "url": "https://data.mendeley.com/public-api/datasets/2pxf4zdyhr/files?folder_id=root&version=1&$start=0&$limit=1000",
+      "checked_UTC": "2026-12-03T06:57:52.598216+00:00",
+      "status": 200,
+      "bytes": 780,
+      "sha256": "5791b8f1b028a908efa5f501f68809f513234ae3a6ac40ba4baedf437be00014",
+      "final_url": "https://data.mendeley.com/public-api/datasets/2pxf4zdyhr/files?folder_id=root&version=1&$start=0&$limit=1000"
+    },
+    {
+      "name": "mendeley_prolactin_folders",
+      "url": "https://data.mendeley.com/public-api/datasets/2pxf4zdyhr/folders/1",
+      "checked_UTC": "2026-12-03T06:57:53.957973+00:00",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "final_url": "https://data.mendeley.com/public-api/datasets/2pxf4zdyhr/folders/1"
+    },
+    {
+      "name": "sleepfm_life_app",
+      "url": "https://sleepfm.life/assets/index-JHClQHsl.js",
+      "checked_UTC": "2026-12-03T06:56:42.625181+00:00",
+      "status": 200,
+      "bytes": 1447552,
+      "sha256": "511df635907adc29a69f1185f9e5832d649b0a8db4e38d054f1744726e17b9b4",
+      "final_url": "https://sleepfm.life/assets/index-JHClQHsl.js"
+    },
+    {
+      "name": "sleepfm_life_landing",
+      "url": "https://sleepfm.life/",
+      "checked_UTC": "2026-12-03T06:55:35.243615+00:00",
+      "status": 200,
+      "bytes": 11789,
+      "sha256": "ef4859100219c202ddbf5f4be4277984dadb21e66547890a0659cf955243eb18",
+      "final_url": "https://sleepfm.life/"
+    }
+  ],
+  "source_budget_note": "Each Mendeley candidate used one distinct landing page plus file/folder manifests (three unique documents). One extra web-rendered request of the same landing preceded local evidence capture; recorded exception to the three-request default, needed because web output omitted asynchronous file/folder inventory. No further traversal or file bodies.",
+  "search_scope": "Primary publication/data pages, indexed multilingual/format-focused search, two GitHub searches and two bounded DataCite metadata queries. Known scopes skipped; new sources fail or hold before native sampling. No exhaustion claim."
+}
