@@ -1,0 +1,194 @@
+{
+  "round": 220,
+  "checked_UTC": "2026-12-03T02:18:13.402283+00:00",
+  "complete_paper_and_supplement_bodies": 7,
+  "complete_document_bytes": 60191045,
+  "pages": 200,
+  "pages_with_text": 200,
+  "parser_warning_count": 0,
+  "documents": [
+    {
+      "file": "alpec_pdf.body",
+      "bytes": 880402,
+      "sha256": "552df9b614edd121ebefce1054a45aba9800d3142ac214c90a574c2511a0eb52",
+      "pages": 33,
+      "pages_with_text": 33,
+      "source_url": "https://arxiv.org/pdf/2409.13367",
+      "embedded_attachment_count": 0
+    },
+    {
+      "file": "idun_arxiv_pdf.body",
+      "bytes": 4204688,
+      "sha256": "80d74e7ce8b43e39c60ab33f8dbb9524262bcc74f94b6734d0a1f58b1ae51fd3",
+      "pages": 62,
+      "pages_with_text": 62,
+      "source_url": "https://arxiv.org/pdf/2401.10107",
+      "embedded_attachment_count": 0
+    },
+    {
+      "file": "naps_pdf.body",
+      "bytes": 1330510,
+      "sha256": "7d6ee9de03e57744ef8e4fd171f8009ab3d0ccb724de2cc1d8e87eb51de273f6",
+      "pages": 32,
+      "pages_with_text": 32,
+      "source_url": "https://arxiv.org/pdf/2511.03488",
+      "embedded_attachment_count": 0
+    },
+    {
+      "file": "phymask_pdf.body",
+      "bytes": 30373560,
+      "sha256": "78955c7bca407e6b09c3c42c0c1a104b777892e7cfd99a0dff731951e22d4bdf",
+      "pages": 31,
+      "pages_with_text": 31,
+      "source_url": "https://arxiv.org/pdf/2106.07645",
+      "embedded_attachment_count": 0
+    },
+    {
+      "file": "sleep2vec_pdf_full.body",
+      "bytes": 12258693,
+      "sha256": "8e207cef891256f82b8d027019cc967cd86808a48c9f9013f4758d6eee930cd7",
+      "pages": 26,
+      "pages_with_text": 26,
+      "source_url": "https://arxiv.org/pdf/2602.13857",
+      "embedded_attachment_count": 0
+    },
+    {
+      "file": "sleepvst_pdf.body",
+      "bytes": 3061000,
+      "sha256": "60d3869902a71c7daa656ae37fb61c38eaab3cb82d2508ea99ee69078e0ace94",
+      "pages": 11,
+      "pages_with_text": 11,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Carter_SleepVST_Sleep_Staging_from_Near-Infrared_Video_Signals_using_Pre-Trained_Transformers_CVPR_2024_paper.pdf",
+      "embedded_attachment_count": 0
+    },
+    {
+      "file": "sleepvst_supp_pdf.body",
+      "bytes": 8082192,
+      "sha256": "3c009b4e409786eacf4359598f31413e913726e2afb7bae4ffdb844e821abce5",
+      "pages": 5,
+      "pages_with_text": 5,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Carter_SleepVST_Sleep_Staging_CVPR_2024_supplemental.pdf",
+      "embedded_attachment_count": 0
+    }
+  ],
+  "repository_review": {
+    "checked_UTC": "2026-12-03T02:16:15.161963+00:00",
+    "repository": "JinZr/sleep2vec",
+    "commit": "0ddd7196dd75d748a116c9972a6f1f7553babd1e",
+    "tree_sha": "0ddd7196dd75d748a116c9972a6f1f7553babd1e",
+    "complete_recursive_tree": true,
+    "tree_entries": 1027,
+    "blob_count": 876,
+    "file_extension_counts": {
+      "(none)": 5,
+      ".yml": 3,
+      ".yaml": 153,
+      ".md": 44,
+      ".py": 623,
+      ".src": 7,
+      ".txt": 13,
+      ".png": 1,
+      ".sh": 2,
+      ".csv": 3,
+      ".ipynb": 1,
+      ".toml": 1,
+      ".json": 1,
+      ".ttf": 18,
+      ".diff": 1
+    },
+    "full_files_verified": [
+      {
+        "path": "README.md",
+        "bytes": 37150,
+        "git_blob_sha": "4a7c316dd7e47714054679c4b876ca672d900243",
+        "git_blob_and_size_verified": true,
+        "sha256": "e9c7cac7660f34e1eb685642bd137c31ee8b0feae4a1352d4135919312875fcc"
+      },
+      {
+        "path": "egs/data/index.example.csv",
+        "bytes": 841,
+        "git_blob_sha": "8767f42d5dca520bedc9007c9feda0c2e5640a81",
+        "git_blob_and_size_verified": true,
+        "sha256": "0ec1ab115d0fa08737fd0d2bf9785265af9ec04d737c3b2128212871841a7f95",
+        "rows": 6,
+        "columns": [
+          "path",
+          "dataset",
+          "patient_id",
+          "duration",
+          "stage_mask",
+          "heartbeat_mask",
+          "breath_mask",
+          "eeg_original_mask",
+          "ecg_original_mask",
+          "emg_original_mask",
+          "eog_original_mask",
+          "resp_original_mask",
+          "resp_nasal_original_mask",
+          "spo2_mask",
+          "ah_event_mask"
+        ],
+        "referenced_npz_files_in_complete_tree": 0,
+        "scope": "Index cells and record-like identifiers are private; this CSV is not raw waveform data."
+      },
+      {
+        "path": "recipes/examples/fixtures/tiny_index.csv",
+        "bytes": 89,
+        "git_blob_sha": "50fc64f31235e70cd6874331dea40741611c1a85",
+        "git_blob_and_size_verified": true,
+        "sha256": "012a449bf86e62e30dfd445b65a27d08220d9c0425487f9d1b3ece7de77bf229",
+        "rows": 1,
+        "columns": [
+          "path",
+          "split",
+          "duration",
+          "ppg_mask",
+          "ah_event_mask",
+          "stage_mask"
+        ],
+        "referenced_npz_files_in_complete_tree": 0,
+        "scope": "Index cells and record-like identifiers are private; this CSV is not raw waveform data."
+      },
+      {
+        "path": "recipes/examples/fixtures/tiny_sleep2stat_index.csv",
+        "bytes": 104,
+        "git_blob_sha": "4c99025dd52fb25cbfb3c767a671a72e85d376ee",
+        "git_blob_and_size_verified": true,
+        "sha256": "25231e7da73b24863bb2af8733e366367de2242f8cb61ae8e72a964c63fd96da",
+        "rows": 1,
+        "columns": [
+          "path",
+          "split",
+          "duration",
+          "source",
+          "subject_id",
+          "session_id",
+          "age",
+          "sex"
+        ],
+        "referenced_npz_files_in_complete_tree": 0,
+        "scope": "Index cells and record-like identifiers are private; this CSV is not raw waveform data."
+      }
+    ],
+    "release_count": 0,
+    "new_original_waveform_bodies": 0,
+    "new_admitted_records": 0,
+    "scope": "Pinned complete public repository tree and four whole text files verified; CSV indexes reference absent NPZs. No author code, pickles or model weights executed; no implied credentialed-data access. Paper and code are not a new original cohort."
+  },
+  "public_CPS_landing": {
+    "url": "https://physionet.org/content/cps-dataset-sleep/1.0.0/",
+    "bytes": 94495,
+    "sha256": "32307b660374f5c86ce066f00c1289510908c1f868fdbbb96ec282b31886554a",
+    "credentialing_DUA_CITI_required": true,
+    "originals_accessed": false
+  },
+  "new_source_dispositions": 5,
+  "existing_source_review": "CPS/ALPEC",
+  "new_admitted_records": 0,
+  "transport_limits": [
+    "EuropePMC IDUN XML read timed out; no XML parse claimed.",
+    "Bern PDF route returned 7,289-byte anti-bot HTML; retained as response evidence, not a PDF. Author arXiv PDF verified instead.",
+    "First sleep2vec PDF request exceeded the 8 MiB local cap; retried with 32 MiB cap and complete 12,258,693-byte PDF parsed."
+  ],
+  "scope": "Full document text and index cells remain private. Public evidence contains file hashes, sizes, schemas and bounded source findings. No visual/OCR claim, author-code execution, raw participant publication or recording admission. Source routing is separate from waveform/person deduplication."
+}

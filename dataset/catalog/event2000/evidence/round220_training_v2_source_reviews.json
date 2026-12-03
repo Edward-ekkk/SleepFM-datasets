@@ -1,0 +1,138 @@
+{
+  "round": 220,
+  "checked_UTC": "2026-12-03T02:20:36.896521+00:00",
+  "new_worklist_entries": 5,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-IDUN_EAR_PSG_240110107",
+      "dataset_id": "IDUN_EAR_PSG_240110107",
+      "title": "IDUN in-ear EEG and PSG comparison study",
+      "source_url": "https://arxiv.org/abs/2401.10107",
+      "doi": "10.1093/sleepadvances/zpae087",
+      "status": "EXCLUDED_AUTHOR_REQUEST_AND_DATA_TRANSFER_AGREEMENT_REQUIRED",
+      "finding": "Complete 62-page author preprint explicitly says IDUN recordings are not public and require a research request and data-transfer agreement. Study reports ten healthy adults and about four hours of sleep per participant; these counts are paper descriptions, not downloaded records. The journal DOI, arXiv preprint and Bern publication entry describe the same study and must not be counted separately. No originals acquired.",
+      "known_source_aliases": [
+        {
+          "doi": "10.48550/arxiv.2401.10107",
+          "source_url": "https://arxiv.org/abs/2401.10107"
+        },
+        {
+          "doi": "10.48620/84691",
+          "source_url": "https://boris-portal.unibe.ch/entities/publication/025ecd6b-8e1f-44b0-a78e-cbd9a5ac813a"
+        }
+      ],
+      "document_evidence_files": [
+        "idun_arxiv_pdf.body"
+      ],
+      "next_step": "Revisit only if the owner makes an authorized application-free original release; do not request access or infer availability from public analysis code.",
+      "checked_UTC": "2026-12-03T02:18:13.402283+00:00",
+      "new_admitted_records": 0,
+      "verified_native_PSG_records": 0
+    },
+    {
+      "work_id": "PRIMARY-PHYMASK_210607645",
+      "dataset_id": "PHYMASK_210607645",
+      "title": "PhyMask textile sleep sensing study",
+      "source_url": "https://arxiv.org/abs/2106.07645",
+      "doi": "10.1145/3513023",
+      "status": "HOLD_PUBLIC_NATIVE_RELEASE_NOT_ESTABLISHED",
+      "finding": "Complete 31-page author preprint describes textile EEG/EOG and pressure sensing, benchmarking and nap experiments, plus five overnight sessions from one male participant (2,118 minutes total). Sleep staging and spindle/K-complex evaluation do not establish native Flow/SpO2/Thor/Abdo plus respiratory-event intervals. No application-free original download manifest was established from the inspected paper and its links. Different sessions and study arms are not five independently verified people or admissions.",
+      "known_source_aliases": [
+        {
+          "doi": "10.48550/arxiv.2106.07645",
+          "source_url": "https://arxiv.org/abs/2106.07645"
+        }
+      ],
+      "document_evidence_files": [
+        "phymask_pdf.body"
+      ],
+      "next_step": "Retain as an unresolved owner-release lead; require a public original manifest, native respiratory channel mapping and manual event intervals before any admission. This hold is not a global unavailability claim.",
+      "checked_UTC": "2026-12-03T02:18:13.402283+00:00",
+      "new_admitted_records": 0,
+      "verified_native_PSG_records": 0
+    },
+    {
+      "work_id": "PRIMARY-SLEEPVST_OSV_240403831",
+      "dataset_id": "SLEEPVST_OSV_240403831",
+      "title": "SleepVST and Oxford Sleep Volunteers video PSG",
+      "source_url": "https://arxiv.org/abs/2404.03831",
+      "doi": "10.1109/CVPR52733.2024.01186",
+      "status": "HOLD_OSV_PUBLIC_ORIGINAL_MANIFEST_NOT_ESTABLISHED",
+      "finding": "Complete CVPR paper and supplement describe reuse of SHHS/MESA contact signals and Oxford Sleep Volunteers video PSG from 50 volunteers. The work uses derived cardiac/respiratory waveforms and 30-second sleep-stage labels. The fifty reported recordings are not publicly downloaded event-supervision records; no application-free original quartet/manual respiratory-event manifest was established. The CVPR article, supplement and preprint are one source family; SHHS/MESA remain existing baseline cohorts.",
+      "known_source_aliases": [
+        {
+          "doi": "10.48550/arxiv.2404.03831",
+          "source_url": "https://arxiv.org/abs/2404.03831"
+        }
+      ],
+      "document_evidence_files": [
+        "sleepvst_pdf.body",
+        "sleepvst_supp_pdf.body"
+      ],
+      "next_step": "Follow the original OSV acquisition paper or a changed owner manifest; independently verify every original and annotation before admission. Do not count derived video waveforms or repeated SHHS/MESA.",
+      "checked_UTC": "2026-12-03T02:18:13.402283+00:00",
+      "new_admitted_records": 0,
+      "verified_native_PSG_records": 0
+    },
+    {
+      "work_id": "PRIMARY-NAPS_251103488",
+      "dataset_id": "NAPS_251103488",
+      "title": "NAPS heterogeneous physiological-signal fusion study",
+      "source_url": "https://arxiv.org/abs/2511.03488",
+      "doi": "10.48550/arxiv.2511.03488",
+      "status": "EXCLUDED_EXISTING_COHORT_ANALYSIS_AND_PRIVATE_BSWR",
+      "finding": "Complete 32-page author paper reuses NSRR and known external cohorts, including DCSM, Dreem, Sleep-EDF and PhysioNet2018. Its additional Bern Sleep-Wake Registry is explicitly private; the paper describes 8,410 BSWR recordings and mixed ages. Model-training and evaluation counts are not a new public release and must not be added to the original-record target.",
+      "known_source_aliases": [],
+      "document_evidence_files": [
+        "naps_pdf.body"
+      ],
+      "next_step": "Reuse existing cohort work items. Revisit BSWR only upon an owner-authorized public release with adult metadata, the required channels and interval labels; no application or private originals now.",
+      "checked_UTC": "2026-12-03T02:18:13.402283+00:00",
+      "new_admitted_records": 0,
+      "verified_native_PSG_records": 0
+    },
+    {
+      "work_id": "PRIMARY-SLEEP2VEC_260213857",
+      "dataset_id": "SLEEP2VEC_260213857",
+      "title": "sleep2vec author paper and JinZr/sleep2vec source repository",
+      "source_url": "https://arxiv.org/abs/2602.13857",
+      "doi": "10.48550/arxiv.2602.13857",
+      "status": "EXCLUDED_REUSED_COHORTS_AND_CODE_INDEXES_NO_ORIGINAL_RELEASE",
+      "finding": "Complete 26-page paper describes SHHS, WSC, MrOS, MESA and HSP pretraining plus APPLES validation. These are existing cohort identities, not a new acquisition. Public repository at commit 0ddd7196dd75d748a116c9972a6f1f7553babd1e has a complete 1,027-entry tree. README and all three CSV indexes match their Git blob hashes. The eight total CSV rows refer to NPZs absent from that tree; the complete tree contains no NPZ/EDF/HDF/MAT waveform files, and the releases endpoint is empty. Code and file paths do not establish original access or event-label validity.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://github.com/JinZr/sleep2vec"
+        }
+      ],
+      "document_evidence_files": [
+        "sleep2vec_pdf_full.body"
+      ],
+      "next_step": "Check only changed owner manifests/releases; do not acquire restricted parent-cohort originals through mirrors or count index rows, paper totals, examples or derived versions.",
+      "checked_UTC": "2026-12-03T02:18:13.402283+00:00",
+      "new_admitted_records": 0,
+      "verified_native_PSG_records": 0
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "CPS",
+      "doi": "10.48550/arxiv.2409.13367",
+      "source_url": "https://arxiv.org/abs/2409.13367",
+      "finding": "The complete ALPEC author paper identifies the already catalogued CPS dataset (10.13026/sxs0-h317). Its official PhysioNet page still requires credentialing, a signed DUA and CITI training. User confirmed no current certification. This is an alias/review of CPS, not a newly available application-free cohort; no restricted files acquired."
+    },
+    {
+      "work_id": "CPS",
+      "doi": "10.13026/sxs0-h317",
+      "source_url": "https://physionet.org/content/cps-dataset-sleep/1.0.0/",
+      "finding": "Official public landing page independently re-read; credentialed-only access, DUA and CITI requirements confirmed. Raw recording access not attempted."
+    }
+  ],
+  "primary_content_evidence": "round220_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Six complete EDFs (3,510,739,524 bytes;831 stage intervals) independently verified. Seven complete author/publication PDFs (60,191,045 bytes;200 pages), official CPS access policy, and a pinned complete1027-entry GitHub tree plus four whole text files checked. Five new source entries and CPS/ALPEC alias; no admissions.",
+  "not_a_global_exhaustion_claim": true
+}
