@@ -48,7 +48,7 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE_CONCRETE_NATIVE_RELEASE_DISCOVERY",
-      "latest_evidence": "evidence/round249_source_scope_public.json",
+      "latest_evidence": "evidence/round250_source_discovery.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
@@ -262,184 +262,98 @@
     },
     {
       "id": "complete_SHHS_waveform_comparison",
-      "status": "RUNNING",
+      "status": "RUNNING_REFERENCE_EXPANSION_AND_VERIFIED_READER_PREPARATION",
       "automatic_dispatch": true,
-      "evidence": "evidence/round249_runtime_public.json",
+      "evidence": "evidence/round250_reference_and_runtime.json",
       "required_scope": "Complete comparison of current1108 against all available SHHS original-reference identities with candidate views and unresolved identity groups preserved. The active frozen phase10 subset contains8080 references;328 converted references and remaining36 original entries still require separately bound coverage before full SHHS completion. Preserve the prior MESA/MrOS and public-reference scope in the cross-cohort reaudit.",
       "goal_count_contribution_new": 0,
       "runtime_snapshot": {
-        "round": 249,
-        "checked_UTC": "2026-12-03T12:20:13.250990+00:00",
-        "status": "RUNNING",
-        "phase": "screen",
-        "run_id": "36e9efe4d4e7cd6fad4d4c3bc3d40267e47906d4c61d42a19a5c15226ffb8c35",
-        "matching_process_verified": true,
-        "active_validation_jobs": 1,
-        "migration": {
-          "status": "ARTIFACTS_MIGRATED_CONTROLS_REQUIRED",
-          "old_run_id": "d12b386d17808050ad5e453226675a7c4f8c729d163eb5c97a26a7983d0de997",
-          "new_run_id": "36e9efe4d4e7cd6fad4d4c3bc3d40267e47906d4c61d42a19a5c15226ffb8c35",
-          "targets": 1108,
-          "baseline_cache": 8080,
-          "validation_digest": "6239196c4bf376c7b4801ccf54446c513afe05285b0ee77e128245944459f6e4",
-          "old_script_sha256": "534fd2f627e90416c2e97fed80bba23826329dcb5b30a5fa333b3f3fb9b3e8b6",
-          "new_script_sha256": "6dfdb118a21dee3dea94e302fc8931596eb219d21db9846eb3cfff871db235b6",
-          "migration_script_sha256": "58c211fb5fc5f749b2b5a3dd52d294f1e56d884fd237be58a50472578f881a53",
-          "baseline_waveform_arrays_recomputed": false,
-          "query_source_containers_rehashed": true,
-          "payloads_referenced_not_copied": true,
-          "controls_migrated": 0,
-          "fixtures_migrated": 0,
-          "screen_results_migrated": 0,
-          "full_screen_started": false,
-          "additional_low_TST_references_included": 0,
-          "completed_UTC": "2026-12-03T11:59:27.365774+00:00"
-        },
-        "migration_receipt_sha256": "5b88fea734d4366e3457a7d163c590650269e0abe7acefe489f74d07f3019d11",
-        "controls": {
-          "expected_batches": 18,
-          "passed_batches": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17
-          ],
-          "failed_batches": [],
-          "missing_batches": [],
-          "complete": true,
-          "receipt_bindings_verified": true,
-          "receipt_hashes": [
-            {
-              "batch": 0,
-              "sha256": "abe6b7104f97ce9d46063f14f9b0e9d3ed05875cd400bb71876443150d2f6306"
-            },
-            {
-              "batch": 1,
-              "sha256": "970caca9519de40450a436bb8106b270bae62f0d3a6d17d4296e7fb941692a45"
-            },
-            {
-              "batch": 2,
-              "sha256": "6149f65ea3eef9c1d6750ae57d9e86fe8f27ef792d2c61e05c00024e538362d6"
-            },
-            {
-              "batch": 3,
-              "sha256": "db23a835795c73efc3d4abfe565d497960a647ddab9d091832bef872a64518dc"
-            },
-            {
-              "batch": 4,
-              "sha256": "1afcef9a462965ba616466fef71bbb0c53eb3c9dcebfb8b482db7cddae5998d7"
-            },
-            {
-              "batch": 5,
-              "sha256": "e510f9621cadda23f81145e910043d306feded8edf27c3e5cb27f1f2d54ff5cb"
-            },
-            {
-              "batch": 6,
-              "sha256": "a9870c05413a97194020da39230b2d60798a72cc95986aad75048ba6969b0aa4"
-            },
-            {
-              "batch": 7,
-              "sha256": "f276a769fb4e9d5cc5d8403d64583d975800c8d861cf3e854136aee167f7a96f"
-            },
-            {
-              "batch": 8,
-              "sha256": "004ac590387d7549db0df353bbb24a90ce8b1b5e58723438ad33900ea827e1d6"
-            },
-            {
-              "batch": 9,
-              "sha256": "e327311e847e2014890725cf46553b8713e9ab55df57235c04e587a6df0b22cb"
-            },
-            {
-              "batch": 10,
-              "sha256": "cb6f7341a08bd690cd3c00074b531b57ca8823386e17259ffce53c6265350869"
-            },
-            {
-              "batch": 11,
-              "sha256": "39a799f69bedb2849bde3c96010ff7c0f6eb19289c7853e1018fd8377f498e41"
-            },
-            {
-              "batch": 12,
-              "sha256": "47c0415795df625d75ec27a1a0970ceb3bc19f17ec2a5011059d0171cf2b3c6e"
-            },
-            {
-              "batch": 13,
-              "sha256": "e8cd31991777893a1a4a0ab12aa578fbb6c453d71af5a4ba90496c1435a8f49d"
-            },
-            {
-              "batch": 14,
-              "sha256": "a2132fba2ec76e07a48d3246c600b5985a07ac07166517a9ba2cb220805ff2dd"
-            },
-            {
-              "batch": 15,
-              "sha256": "4f6b22e751a034b536f85d22155eb9fc017f7a3f611b5cda9f7bebe9e2013170"
-            },
-            {
-              "batch": 16,
-              "sha256": "9b80d1458784c7b8d2d84352b66a135653c2b7ef2202337761d106cbb88e6f42"
-            },
-            {
-              "batch": 17,
-              "sha256": "8791fd522488bf1d19b6c7c6220c782778398285d2b1dd849fa86301697e206b"
-            }
-          ]
-        },
-        "screen_started": true,
-        "screen_progress": [
-          {
-            "batch": 0,
-            "status": "RUNNING",
-            "verified": 0,
-            "expected": 8080,
-            "errors": 0
-          }
-        ],
-        "reference_conversion": {
-          "expected": 361,
-          "passed": 328,
-          "held_AUX": 24,
-          "held_duplicate_Flow": 9,
-          "failed": 0,
-          "quarantine_entries_outside_conversion": 3,
-          "role": "comparison_only"
-        },
-        "remaining36_plan": {
-          "original_entries": 36,
-          "held_entries": 33,
-          "known_held_candidate_representations": 65,
-          "quarantine_entries": 3,
-          "canonical_quarantine_identifiers": 2,
-          "proposal_independent_scope_review": "PASS",
-          "implementation_or_pilot_completion_claimed": false,
-          "first_pilot_max_originals": 3,
-          "first_pilot_candidate_representations": 5,
-          "quarantine_in_first_pilot": false
-        },
-        "historical_quality_registry_count": 1108,
-        "remaining_to_numeric_goal": 892,
+        "schema": "round250_reference_and_runtime_v1",
+        "round": 250,
+        "checked_UTC": "2026-12-03T12:56:27.206982+00:00",
+        "historical_training_quality_records": 1108,
+        "numeric_gap_to_goal": 892,
         "new_original_records": 0,
         "existing_record_repairs": 0,
-        "final_cross_cohort_validation_complete": false,
-        "full_SHHS_comparison_complete": false,
-        "previous_MESA_MrOS_and_public_reference_negative_screens_require_reaudit": true,
-        "limitations": [
-          "Migration preserves prior baseline full-channel and block hashes after current stat/schema/features checks; baseline waveforms were not all reread.",
-          "18 controls are distinct query batches, not18 newly acquired records. All must pass before full screening.",
-          "The unchanged phase10 plan contains8080 references; new328 and remaining36 are not silently included.",
-          "Existing1108 is a historical quality-admission count; final cross-cohort revalidation remains incomplete."
+        "full_cross_cohort_validation_complete": false,
+        "SHHS_screen": {
+          "run_id": "36e9efe4d4e7cd6fad4d4c3bc3d40267e47906d4c61d42a19a5c15226ffb8c35",
+          "status": "RUNNING",
+          "matching_process_verified": true,
+          "workers": 4,
+          "completed_controls": 18,
+          "expected_control_batches": 18,
+          "running_batch": 0,
+          "total_query_batches": 18,
+          "completed_result_receipts_in_batch0": 478,
+          "expected_reference_rows_per_batch": 8080,
+          "review_hit_entries_in_completed_results": 0,
+          "strong_hit_entries_in_completed_results": 0,
+          "full_SHHS_comparison_complete": false,
+          "remaining_queries_and_references_not_assumed_pass": true
+        },
+        "separate_reference_preparation": {
+          "existing_frozen361_initial_pass": 328,
+          "remaining33_originals_converted": 33,
+          "remaining33_candidate_representations": 65,
+          "pilot_originals": 3,
+          "pilot_candidates": 5,
+          "new_bounded_batches_originals": [
+            20,
+            10
+          ],
+          "new_bounded_batches_candidates": [
+            40,
+            20
+          ],
+          "both_batches_exit_code": 0,
+          "all60_new_HDF_container_SHA_independently_recomputed": true,
+          "all_receipt_HDF_channel_metadata_and_clock_checks_passed": true,
+          "model_use_allowed": false,
+          "new_training_records": 0,
+          "not_yet_bound_into_running8080_plan": true,
+          "sensor_identity_resolved": false
+        },
+        "quarantine_content_audit": {
+          "original_path_entries": 3,
+          "existing_canonical_identifiers": 2,
+          "current_complete_EDF_content_groups": 2,
+          "aliases_per_content_group": [
+            1,
+            2
+          ],
+          "whole_original_bytes_hashed_in_execution": 137136724,
+          "signals_converted": false,
+          "identity_resolved": false,
+          "preferred_identity_selected": false,
+          "training_selection_evaluation_allowed": false
+        },
+        "reader_benchmark": {
+          "reference_cases": 3,
+          "window_and_native_curve_traces_bitwise_equal": true,
+          "native_peaks_checked": 19604,
+          "speedups_including_complete_read_and_hash": [
+            2.6485175989426124,
+            2.8013315343070917,
+            2.702159818698255
+          ],
+          "production_reader_changed": false,
+          "new_version_controls_passed": false,
+          "new_version_deployed": false,
+          "scope": "Three existing completed references; method candidate and resource guards require separate review and execution before replacement."
+        },
+        "MESA_MrOS_and_prior_public_reference_reaudit": "Required across original full scope; metadata inventory in progress, old negative screens not treated as completed new evidence.",
+        "evidence_bindings": {
+          "screen_runtime_inspection_SHA": "a1d772afe624ae20e79f1965c236086b8875f03587dd0632257d8685c571a491",
+          "reader_benchmark_SHA": "660c68be75e18aa1e986d477065d29ef70436a32bed13fc82c2d906f46f23dda",
+          "batch0_review_SHA": "8ba09ebf422eedd58236f73bfc0ad9e9249f409397bce84eb8e647c2b128461a",
+          "batch1_review_SHA": "6ab00d386703a24a90cbb854921fde1c77e34114731c1bdea96926e3d38cb099",
+          "pilot_review_SHA": "654884b805441e431f733eb64732019a4b0e42131df78475c1b5ebf157e0f2ac"
+        },
+        "limits": [
+          "Reference conversion and content grouping are not completed overlap screens.",
+          "Completed subset without hits cannot establish all1108 unique or independent participants.",
+          "Protected record identifiers, original file paths and per-record content fingerprints are not published."
         ]
       }
     },
@@ -454,7 +368,7 @@
         "Revalidate coverage and every candidate. Do not reuse old negative-screen results as new completed evidence.",
         "Preserve exact-byte hash evidence and previously demonstrated positive matches; the new defect concerns coarse-screen false negatives."
       ],
-      "evidence": "evidence/round249_runtime_public.json",
+      "evidence": "evidence/round250_reference_and_runtime.json",
       "new_original_records": 0
     }
   ],
@@ -466,36 +380,36 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 249,
+  "latest_completed_search_round": 250,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
   "acquisition_policy": "SEARCH_POLICY.json",
   "accounting_ledger": "ACQUISITION_LEDGER.json",
   "next_steps": [
-    "Finish current-run controls and the separately scoped phase10 screen; never reuse old negative screens as new completed evidence.",
-    "Reaudit historical MESA/MrOS and public-reference negative screens; keep original thresholds and source bindings.",
-    "Keep frozen361 at328 pass/33 held; remaining36 is a separately reviewed pending pilot plan, with identity quarantine and comparison-only scope preserved.",
-    "Continue concrete public native quartet/manual-event releases; require source confirmation before at most3 predeclared original samples and bounded expansion."
+    "Keep current phase10 process monitored; a new memory-reader run requires independent code/controls/migration checks before controlled replacement. No threshold or candidate coverage reduction.",
+    "Bind existing328 plus all33/65 candidate references and the3 raw aliases/2 content groups into complete SHHS coverage. Quarantine signal conversion remains separately pending and identity unresolved.",
+    "Reaudit all prior5542 MESA/MrOS and public-reference scope against current1108 representations. Preserve exact positive/hash evidence; old negative screens are not revalidated.",
+    "Continue specific public native quartet/manual-event releases beyondGitHub; preserve source-first, at most3 samples and20-original batches and all training gates."
   ],
   "legacy_tasks_are_historical": true,
   "active_tasks": [
     {
       "id": "bounded_primary_discovery",
       "stage": "REQUIRE_CONCRETE_NATIVE_RELEASE",
-      "evidence": "evidence/round249_source_scope_public.json",
+      "evidence": "evidence/round250_source_discovery.json",
       "next_steps": [
-        "Continue concrete public native quartet/manual-event releases; require source confirmation before at most3 predeclared original samples and bounded expansion."
+        "Continue specific public native quartet/manual-event releases beyondGitHub; preserve source-first, at most3 samples and20-original batches and all training gates."
       ]
     },
     {
       "id": "phase10_and_cross_cohort_reaudit",
       "stage": "RUNNING",
-      "evidence": "evidence/round249_runtime_public.json",
+      "evidence": "evidence/round250_reference_and_runtime.json",
       "next_steps": [
-        "Finish current-run controls and the separately scoped phase10 screen; never reuse old negative screens as new completed evidence.",
-        "Reaudit historical MESA/MrOS and public-reference negative screens; keep original thresholds and source bindings.",
-        "Keep frozen361 at328 pass/33 held; remaining36 is a separately reviewed pending pilot plan, with identity quarantine and comparison-only scope preserved."
+        "Keep current phase10 process monitored; a new memory-reader run requires independent code/controls/migration checks before controlled replacement. No threshold or candidate coverage reduction.",
+        "Bind existing328 plus all33/65 candidate references and the3 raw aliases/2 content groups into complete SHHS coverage. Quarantine signal conversion remains separately pending and identity unresolved.",
+        "Reaudit all prior5542 MESA/MrOS and public-reference scope against current1108 representations. Preserve exact positive/hash evidence; old negative screens are not revalidated."
       ]
     }
   ],
@@ -509,15 +423,15 @@
     "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
   ],
   "next_actions": [
-    "Finish current-run controls and the separately scoped phase10 screen; never reuse old negative screens as new completed evidence.",
-    "Reaudit historical MESA/MrOS and public-reference negative screens; keep original thresholds and source bindings.",
-    "Keep frozen361 at328 pass/33 held; remaining36 is a separately reviewed pending pilot plan, with identity quarantine and comparison-only scope preserved.",
-    "Continue concrete public native quartet/manual-event releases; require source confirmation before at most3 predeclared original samples and bounded expansion."
+    "Keep current phase10 process monitored; a new memory-reader run requires independent code/controls/migration checks before controlled replacement. No threshold or candidate coverage reduction.",
+    "Bind existing328 plus all33/65 candidate references and the3 raw aliases/2 content groups into complete SHHS coverage. Quarantine signal conversion remains separately pending and identity unresolved.",
+    "Reaudit all prior5542 MESA/MrOS and public-reference scope against current1108 representations. Preserve exact positive/hash evidence; old negative screens are not revalidated.",
+    "Continue specific public native quartet/manual-event releases beyondGitHub; preserve source-first, at most3 samples and20-original batches and all training gates."
   ],
   "latest_source_screening_evidence": "evidence/round244_source_screening_scope.json",
   "latest_bounded_qc_review": "evidence/round243_bounded_qc_review.json",
   "latest_blocked_audit": "evidence/round244_blocked_audit.json",
-  "latest_non_github_reassessment": "evidence/round249_source_scope_public.json",
+  "latest_non_github_reassessment": "evidence/round250_source_discovery.json",
   "latest_repair_hypothesis": "evidence/round246_adc_rail_hypothesis.json",
-  "latest_SHHS_comparison_preparation": "evidence/round249_runtime_public.json"
+  "latest_SHHS_comparison_preparation": "evidence/round250_reference_and_runtime.json"
 }

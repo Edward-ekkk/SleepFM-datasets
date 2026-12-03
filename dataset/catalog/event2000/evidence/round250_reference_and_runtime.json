@@ -1,0 +1,89 @@
+{
+  "schema": "round250_reference_and_runtime_v1",
+  "round": 250,
+  "checked_UTC": "2026-12-03T12:56:27.206982+00:00",
+  "historical_training_quality_records": 1108,
+  "numeric_gap_to_goal": 892,
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "full_cross_cohort_validation_complete": false,
+  "SHHS_screen": {
+    "run_id": "36e9efe4d4e7cd6fad4d4c3bc3d40267e47906d4c61d42a19a5c15226ffb8c35",
+    "status": "RUNNING",
+    "matching_process_verified": true,
+    "workers": 4,
+    "completed_controls": 18,
+    "expected_control_batches": 18,
+    "running_batch": 0,
+    "total_query_batches": 18,
+    "completed_result_receipts_in_batch0": 478,
+    "expected_reference_rows_per_batch": 8080,
+    "review_hit_entries_in_completed_results": 0,
+    "strong_hit_entries_in_completed_results": 0,
+    "full_SHHS_comparison_complete": false,
+    "remaining_queries_and_references_not_assumed_pass": true
+  },
+  "separate_reference_preparation": {
+    "existing_frozen361_initial_pass": 328,
+    "remaining33_originals_converted": 33,
+    "remaining33_candidate_representations": 65,
+    "pilot_originals": 3,
+    "pilot_candidates": 5,
+    "new_bounded_batches_originals": [
+      20,
+      10
+    ],
+    "new_bounded_batches_candidates": [
+      40,
+      20
+    ],
+    "both_batches_exit_code": 0,
+    "all60_new_HDF_container_SHA_independently_recomputed": true,
+    "all_receipt_HDF_channel_metadata_and_clock_checks_passed": true,
+    "model_use_allowed": false,
+    "new_training_records": 0,
+    "not_yet_bound_into_running8080_plan": true,
+    "sensor_identity_resolved": false
+  },
+  "quarantine_content_audit": {
+    "original_path_entries": 3,
+    "existing_canonical_identifiers": 2,
+    "current_complete_EDF_content_groups": 2,
+    "aliases_per_content_group": [
+      1,
+      2
+    ],
+    "whole_original_bytes_hashed_in_execution": 137136724,
+    "signals_converted": false,
+    "identity_resolved": false,
+    "preferred_identity_selected": false,
+    "training_selection_evaluation_allowed": false
+  },
+  "reader_benchmark": {
+    "reference_cases": 3,
+    "window_and_native_curve_traces_bitwise_equal": true,
+    "native_peaks_checked": 19604,
+    "speedups_including_complete_read_and_hash": [
+      2.6485175989426124,
+      2.8013315343070917,
+      2.702159818698255
+    ],
+    "production_reader_changed": false,
+    "new_version_controls_passed": false,
+    "new_version_deployed": false,
+    "scope": "Three existing completed references; method candidate and resource guards require separate review and execution before replacement."
+  },
+  "MESA_MrOS_and_prior_public_reference_reaudit": "Required across original full scope; metadata inventory in progress, old negative screens not treated as completed new evidence.",
+  "evidence_bindings": {
+    "screen_runtime_inspection_SHA": "a1d772afe624ae20e79f1965c236086b8875f03587dd0632257d8685c571a491",
+    "reader_benchmark_SHA": "660c68be75e18aa1e986d477065d29ef70436a32bed13fc82c2d906f46f23dda",
+    "batch0_review_SHA": "8ba09ebf422eedd58236f73bfc0ad9e9249f409397bce84eb8e647c2b128461a",
+    "batch1_review_SHA": "6ab00d386703a24a90cbb854921fde1c77e34114731c1bdea96926e3d38cb099",
+    "pilot_review_SHA": "654884b805441e431f733eb64732019a4b0e42131df78475c1b5ebf157e0f2ac"
+  },
+  "limits": [
+    "Reference conversion and content grouping are not completed overlap screens.",
+    "Completed subset without hits cannot establish all1108 unique or independent participants.",
+    "Protected record identifiers, original file paths and per-record content fingerprints are not published."
+  ]
+}

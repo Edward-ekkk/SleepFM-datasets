@@ -1,0 +1,113 @@
+{
+  "schema": "round250_public_source_scope_v1",
+  "round": 250,
+  "checked_UTC": "2026-12-03T12:40:56.296893+00:00",
+  "query_count": 12,
+  "queries": [
+    "(\"polysomnography\" OR \"sleep apnea\") (\"DSpace\" OR \"bitstream\") (\"EDF\" OR \"annotations\") -github",
+    "\"respiratory events\" \"polysomnography\" \"Dataverse\" -MASS -SHHS -github",
+    "\"sleep apnea\" \"EDF\" site:osf.io",
+    "(\"polysomnography\" OR \"sleep apnoea\") (\"raw signals\" OR \"EDF files\") (\"supplementary data\" OR \"data availability\") -SHHS -MESA -MrOS -github",
+    "\"polissonografia\" (\"dados\" OR \"dataset\") (\"edf\" OR \"anotações\") -github -physionet",
+    "\"polisomnografía\" (\"datos abiertos\" OR \"repositorio\") (\"EDF\" OR \"apnea\")",
+    "\"睡眠\" (\"EDF\" OR \"RML\" OR \"XML\") (\"数据集下载\" OR \"原始数据\") -github -CSDN -SHHS -MESA",
+    "\"sleep\" \"respiratory events\" (\"data.dtu.dk\" OR \"zenodo\" OR \"osf.io\") -SHHS -github",
+    "\"polysomnography\" \"supplementary files\" \"edf\" -github -SHHS -MESA -MrOS -Dreem",
+    "\"sleep apnea\" \"annotations\" \"data.mendeley.com\" -github -PSG-Audio -Shenzhen",
+    "\"sleep apnea\" \"dataset\" \"thoracic\" \"abdominal\" \"zenodo\" -github -SHHS -MESA -MrOS",
+    "(\"polysomnography\" OR \"respiratory polygraphy\") \"dataset\" \"dataverse\" \"download\" -MASS -github -SHHS"
+  ],
+  "counts": {
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "new_qualifying_sources": 0,
+    "source_confirmation_passed": 0,
+    "native_sample_passed": 0,
+    "new_distinct_source_exclusions": 0,
+    "current_artifact_stops": 0,
+    "new_alias_routes": 0,
+    "new_unverified_workitems": 0,
+    "existing_unverified_document_leads_rechecked": 1,
+    "existing_unverified_leads_remaining_unverified": 1,
+    "proposed_new_workitems": 0,
+    "proposed_existing_workitem_updates": 1,
+    "native_signal_or_event_downloads": 0,
+    "bulk_downloads": 0
+  },
+  "existing_workitem_update": {
+    "work_id": "HINT245_REFUBIUM40639",
+    "dataset_id": "HINT245_REFUBIUM40639",
+    "title": "Seasonality of human sleep: Polysomnographic data of a neuropsychiatric sleep clinic",
+    "source_url": "https://refubium.fu-berlin.de/handle/fub188/40918",
+    "status": "HOLD_PUBLISHER_CONTRIBUTIONS_NO_NATIVE_MANIFEST",
+    "entry_type": "unresolved_document_lead",
+    "current_review_date": "2026-12-03",
+    "current_verified_conclusion": "An existing unresolved lead received a bounded official attachment-routing follow-through. Complete publisher HTML (889922 bytes, HTTP200) contains a JSON-serialized hasSupplementalData=false flag; its 347 distinct literal hrefs were inspected for a concrete supplement/data route. The actually linked complete article XML (103213 bytes, HTTP200) parses as an article and has zero supplementary-material/inline-supplementary-material/media elements and no identified data-release external links. The generic data-availability paragraph remains article/supplement contributions plus author inquiry. No native quartet/manual-event file manifest was established at these two current publisher endpoints. This does not exclude the originating cohort or prove that private, separately stored, dynamic or future releases do not exist; Refubium access failures were not retried and no authors were contacted.",
+    "admitted_event_records": 0,
+    "goal_count_contribution_new": 0,
+    "verified_native_PSG_records": 0,
+    "distinct_source_exclusion_credit": 0,
+    "required_training_admission_policy": "training_ready_v2_4h_80_80",
+    "search_control": {
+      "stage": "WAIT_MATERIAL_EVIDENCE",
+      "automatic_repeat_current_release": false,
+      "original_download_authorized": false,
+      "sample_gate_pass": false,
+      "bulk_gate_pass": false,
+      "policy": "source_first_acquisition_v1",
+      "reopen_trigger_required": true
+    },
+    "next_step": "Do not automatically repeat the unchanged publisher endpoints or retry the failed institutional route. Revisit only on a concrete new official native signal/event attachment manifest or authoritative release/access change; retain native source eligibility as unresolved.",
+    "evidence": [
+      {
+        "path": "catalog/event2000/evidence/round245_nongithub_reassessment.json",
+        "scope": "Bounded primary document/provider scope;no native record validation."
+      },
+      {
+        "path": "catalog/event2000/evidence/round250_source_discovery.json",
+        "scope": "Complete official HTTP200 HTML plus actual linked XML export; JSON-only attachment-flag inspection, full XML structural parse, no native signals/events or supplementary payload obtained."
+      }
+    ]
+  },
+  "evidence_hashes": [
+    {
+      "file": "frontiers_1105233_full.body",
+      "bytes": 889922,
+      "sha256": "4c09e3ef48b5983877eeec82bdb92ae2c49969087503a21a51c32697e0d3f2b5"
+    },
+    {
+      "file": "frontiers_1105233_full.receipt.json",
+      "bytes": 565,
+      "sha256": "633e9bbe851d3a51aab555b49063a61ddd15dd82180048f74b99658ce2a306e0"
+    },
+    {
+      "file": "frontiers_1105233_link_scan.json",
+      "bytes": 3579,
+      "sha256": "1108e8136a60770fa38c33423558444ba2b3b17fa4124a0791bdf7e9f255f60a"
+    },
+    {
+      "file": "frontiers_1105233_state_evidence.json",
+      "bytes": 231,
+      "sha256": "f0b2b73f9aecbe7397e9298a9630f29f8a22775127a9e6b2a090c955cbf5928f"
+    },
+    {
+      "file": "frontiers_1105233_xml.body",
+      "bytes": 103213,
+      "sha256": "f33c5c36d79baecbb6bc0fabd46a33a0c070d04799350f7cd6297f48904a0312"
+    },
+    {
+      "file": "frontiers_1105233_xml.receipt.json",
+      "bytes": 583,
+      "sha256": "281f344aad52552eed79f12205003b65da7cc13a40d7b73635b05fca11024ad0"
+    },
+    {
+      "file": "frontiers_1105233_xml_structure.json",
+      "bytes": 143,
+      "sha256": "7e39c0452455f2123a2e906e78739f04bf4f8fb268a5c4df6e76096ee8ee2e81"
+    }
+  ],
+  "source_discovery_sha256": "8c37b255cbb7a55cec0937eadfe4a77949cd33112832791375a73ff72384e05c",
+  "whole_cohort_excluded": false,
+  "global_search_exhausted": false,
+  "raw_bodies_patient_rows_or_native_signals_published": false
+}
