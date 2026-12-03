@@ -1,0 +1,94 @@
+{
+  "round": 228,
+  "checked_UTC": "2026-12-03T04:38:46.150582+00:00",
+  "new_worklist_entries": 4,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-CARDIAC_CRP_13102546",
+      "dataset_id": "CARDIAC_CRP_13102546",
+      "title": "Sleep apnea cardiac surgery clinical tables and supplementary figures",
+      "source_url": "https://www.mdpi.com/2227-9059/13/10/2546",
+      "doi": "10.3390/biomedicines13102546",
+      "status": "EXCLUDED_COMPLETE_CLINICAL_SUPPLEMENT_NO_NATIVE_QUARTET_EVENTS",
+      "finding": "Complete183054BprimaryXML and publisher s1response1106831B verified; despite landing-style URL the latter is a complete ZIP. All12members CRC/content checked:2XLSX,1CSV,1model-tablePDF and8PNG structures. The main worksheet has142data rows/33columns of demographics,AHI,comorbidities,surgery and blood summaries; no sampled quartet or event start/end reference. Complete archive has no raw PSG container. Source-listed STROBE/analysis-plan files are not in this ZIP; their content is not inferred. Clinical cells and full texts stay private; formulas/code notexecuted.",
+      "next_step": "Do not count142clinical rows. Revisit only if original native quartet and manual event timeline are independently released.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://www.mdpi.com/article/10.3390/biomedicines13102546/s1",
+          "scope": "Supplement URL explicitly linked in complete primary XML; downloaded ZIP contains12files."
+        },
+        {
+          "source_url": "https://doi.org/10.17605/OSF.IO/2GY34",
+          "doi": "10.17605/OSF.IO/2GY34",
+          "scope": "Primary XML identifies preregistered analysis-plan location; OSF file contents not inspected."
+        }
+      ],
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-SMOKING_REM_21039203",
+      "dataset_id": "SMOKING_REM_CLINICAL",
+      "title": "Smoking exposure and REM sleep clinical workbook",
+      "source_url": "https://zenodo.org/records/21039203",
+      "doi": "10.5281/zenodo.21039203",
+      "status": "EXCLUDED_COMPLETE_CLINICAL_WORKBOOK_EVENT_COUNTS_ONLY",
+      "finding": "Complete official metadata resolves concept21039202 to release21039203; all2files59470B pass publisherMD5 and full ZIPCRC/XML/cell checks. Workbook has183data rows/36columns:AHI,apnea/hypopnea totals,sleep summaries,smoking and clinical variables. DOCX contains two9row VIF tables. No native sampled quartet or manually timed event intervals in either file. Counts and total sleep time cannot establish supervised windows. ArticleXML fetch returned503 twice; no full-article parsing claimed.",
+      "next_step": "No admission; clinical rows are not original recordings. Revisit only with public native signals and manual event intervals.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://zenodo.org/records/21039202",
+          "doi": "10.5281/zenodo.21039202",
+          "scope": "Provider API conceptrecid21039202 resolves to exact record21039203; one release family,not two cohorts."
+        }
+      ],
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-MARBURG_REM_2015_0521",
+      "dataset_id": "MARBURG_REM_EMG_THESIS",
+      "title": "Marburg automatic EMG sleep disorder scoring thesis",
+      "source_url": "https://doi.org/10.17192/z2015.0521",
+      "doi": "10.17192/z2015.0521",
+      "status": "HOLD_COMPLETE_THESIS_RELEASE_NO_ORIGINAL_PSG_FILES",
+      "finding": "Complete institutional repository has3bundles/4bitstreams:thesisPDF,cover,thumbnail,extractedtext. Full3624671B108page thesis passes providerMD5 and allpages yieldtext,with no embeddedattachments. Study describes50patients acrossRBD20/sleepwalking10/RLS10/OSA10 and EMG scoring, but current deposited files contain no original PSG/event containers. Paper counts and different EMG analysis outputs cannot be counted as raw nights.",
+      "next_step": "Keep metadata family routed; revisit only with a new authoritative original signal/respiratory-event deposit. No author contact required.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://open.uni-marburg.de/entities/thesis/c0c3908c-aa14-4948-91c1-644d91d00637",
+          "scope": "DOI resolved to this exact institutional item; all current bundles enumerated."
+        }
+      ],
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-BERLIN_IMPEDANCE_9038",
+      "dataset_id": "BERLIN_IMPEDANCE_THESIS",
+      "title": "Transthoracic impedance respiratory-event comparison thesis",
+      "source_url": "https://refubium.fu-berlin.de/handle/fub188/4839",
+      "doi": "10.17169/refubium-9038",
+      "status": "HOLD_PUBLIC_LANDING_BROWSER_CHALLENGE_CONTENT_UNVERIFIED",
+      "finding": "Ordinary anonymous primary landing request returnedHTTP200/7459B with browser-verification page title. This is not a thesis, file manifest or signal payload. Native quartet, original event labels, access terms and participant count remain unverified. No bypass or alternate restricted-file route attempted.",
+      "next_step": "Retain bounded access hold; continue other public sources. Revisit only if ordinary authoritative public access changes.",
+      "known_source_aliases": [],
+      "new_admitted_records": 0
+    }
+  ],
+  "existing_source_updates": [
+    {
+      "work_id": "PRIMARY-DATAVERSE_F1VWDF",
+      "status": "EXCLUDED_SURVEY_INTERVIEWS_NOT_WAVEFORMS",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12828318/",
+      "doi": "10.2196/82460",
+      "finding": "Complete147245BprimaryXML now parsed after one transport-timeout retry. Article explicitly describes223survey respondents and qualitative interviews about OSA remote-monitoring preferences; its data availability identifies the already-known Harvard replication release. This strengthens prior institutional description, not a new PSG cohort. Prior Dataverse403 remains; no repository retry, native waveform, interview body or survey-file download in this round.",
+      "next_step": "No event admission or duplicatework entry. Revisit only on authoritative native quartet/manual respiratory intervals release."
+    }
+  ],
+  "primary_content_evidence": "round228_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "One additional complete667937530B DODO HDF independently hashed/CRC/reopened,scope71/81;missingquartet/emptyevents. Full108page3624671Bthesis and2articleXMLs parsed; all14clinical supplement files1166301B checked. Two clinical tables hold142 and183data rows,not native signal/event records. Complete institutional manifest onlythesis derivatives. Four new primary source dispositions and one existing survey source strengthened;two metadata families routed.",
+  "not_a_global_exhaustion_claim": true
+}
