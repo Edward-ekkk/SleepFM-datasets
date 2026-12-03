@@ -1,0 +1,260 @@
+{
+  "round": 235,
+  "checked_UTC": "2026-12-03T06:10:05.629327+00:00",
+  "new_primary_releases_screened": 2,
+  "primary_manifest_bytes": 14791,
+  "complete_small_annotation_bytes": 74847,
+  "complete_EDF_header_bytes": 11008,
+  "new_complete_original_waveforms_downloaded": 0,
+  "large_PDF_archives_downloaded": 0,
+  "source_gate_passed": 0,
+  "sample_gate_passed": 0,
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_distinct_source_exclusions": 1,
+  "related_artifacts_stopped_without_distinct_source_credit": 1,
+  "experiment_ready_changed": false,
+  "insomnia_manifest": {
+    "release_doi": "10.5281/zenodo.13143111",
+    "concept_doi": "10.5281/zenodo.13143110",
+    "manifest_sha256": "3155a90eabeadc37f82bb5f8df09c7589985a3edd08134b56043c89f476d0a19",
+    "files": [
+      {
+        "name": "psg.edf",
+        "bytes": 461050048,
+        "publisher_checksum": "md5:46dab0ca4893c34129870c9dad26043d"
+      },
+      {
+        "name": "fun_classifier.py",
+        "bytes": 14542,
+        "publisher_checksum": "md5:5e63ed32354b1f7a9e1e4a6a2556373e"
+      },
+      {
+        "name": "hypnogram.xls",
+        "bytes": 74847,
+        "publisher_checksum": "md5:5c6a791d5a8336777edc77aa36a96fb1"
+      },
+      {
+        "name": "feat_ext_funcs.py",
+        "bytes": 2370,
+        "publisher_checksum": "md5:0801d695e0eeb37b199a348549c72952"
+      },
+      {
+        "name": "example_hypnodensities.ipynb",
+        "bytes": 1081462,
+        "publisher_checksum": "md5:98732beeacd59f528eb4937f397dbd6b"
+      }
+    ]
+  },
+  "insomnia_header": {
+    "checked_UTC": "2026-12-03T06:09:01.036044+00:00",
+    "url": "https://zenodo.org/api/records/13143111/files/psg.edf/content",
+    "declared_full_bytes": 461050048,
+    "request_scope": "At most32768byte source-metadata preview; not a full waveform sample or download approval.",
+    "HTTP_status": 206,
+    "content_range": "bytes 0-32767/461050048",
+    "header_bytes": 11008,
+    "header_sha256": "b55e16322792704844b38ce576b7b3c62a97aca685ec1a189f22c6cf25023d3f",
+    "signals": 42,
+    "header_complete": true,
+    "signal_labels": [
+      "1",
+      "1-2",
+      "1-2 (Imp)",
+      "1-F",
+      "1-F (Imp)",
+      "2",
+      "2-F",
+      "2-F (Imp)",
+      "Activity",
+      "X Axis",
+      "Y Axis",
+      "Z Axis",
+      "C3",
+      "C3-M2",
+      "C3-M2 (Imp)",
+      "C4",
+      "C4-M1",
+      "C4-M1 (Imp)",
+      "E1",
+      "E1-M2",
+      "E1-M2 (Imp)",
+      "E2",
+      "E2 Imp?dance",
+      "E2-M1",
+      "E2-M1 (Imp)",
+      "ECG",
+      "F",
+      "F3",
+      "F3-M2",
+      "F3-M2 (Imp)",
+      "F4",
+      "F4-M1",
+      "F4-M1 (Imp)",
+      "M1",
+      "M1M2",
+      "M2",
+      "O1",
+      "O1-M2",
+      "O1-M2 (Imp)",
+      "O2",
+      "O2-M1",
+      "O2-M1 (Imp)"
+    ],
+    "samples_per_data_record": [
+      2000,
+      2000,
+      10,
+      2000,
+      10,
+      2000,
+      2000,
+      10,
+      200,
+      200,
+      200,
+      200,
+      2000,
+      2000,
+      10,
+      2000,
+      2000,
+      10,
+      2000,
+      2000,
+      10,
+      2000,
+      10,
+      2000,
+      10,
+      2000,
+      2000,
+      2000,
+      2000,
+      10,
+      2000,
+      2000,
+      10,
+      2000,
+      2000,
+      2000,
+      2000,
+      2000,
+      10,
+      2000,
+      2000,
+      10
+    ],
+    "data_records": 4356,
+    "data_record_seconds": 10.0,
+    "edf_reserved": ""
+  },
+  "insomnia_label_schema": {
+    "file": "hypnogram.xls",
+    "bytes": 74847,
+    "sha256": "371c92293959a73b73c7f2a3ebeea2a0b68bd07427815061ee8e9a8598b7981f",
+    "xlrd_version": "2.0.2",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 918,
+        "columns": 3,
+        "column_summaries": [
+          {
+            "column_index": 0,
+            "types": {
+              "1": 2,
+              "3": 916
+            },
+            "unique_values": 918,
+            "small_value_vocabulary": null
+          },
+          {
+            "column_index": 1,
+            "types": {
+              "1": 918
+            },
+            "unique_values": 918,
+            "small_value_vocabulary": null
+          },
+          {
+            "column_index": 2,
+            "types": {
+              "1": 918
+            },
+            "unique_values": 7,
+            "small_value_vocabulary": {
+              "Sommeil": 1,
+              "[]": 1,
+              "Éveil": 516,
+              "N1": 115,
+              "N2": 160,
+              "N3": 56,
+              "REM": 69
+            }
+          }
+        ]
+      }
+    ],
+    "scope": "Complete workbook schema and low-cardinality value vocabulary only. No original signal decoded or embedded EDF annotations checked; no full quartet/event absence claim from this label file alone."
+  },
+  "label_parser_warnings": [
+    "File size is not512plus a multiple of512; providerMD5 matches.",
+    "OLE2 SSCS/SSAT inconsistency reported; workbook sheets parsed successfully."
+  ],
+  "coordinate_manifest": {
+    "release_doi": "10.5281/zenodo.20663376",
+    "concept_doi": "10.5281/zenodo.20663375",
+    "manifest_sha256": "cdda5efa6da6e7d512577a01e41ccd8bb7be3da2021905b9c7effeebf69cff94",
+    "files": [
+      {
+        "name": "ca1d-sleep-apnea.pdf",
+        "bytes": 1801330,
+        "publisher_checksum": "md5:b830f0affe0b424dc28fb3084ad273e3"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "work_id": "PRIMARY-INSOMNIA_HYPNODENSITY_13143111",
+      "dataset_id": "INSOMNIA_HYPNODENSITY_EXAMPLE",
+      "title": "Jupyter Notebook for Article \"Sleep and wake intrusions: A continuous approach to explain insomnia and sleep state misperception\"",
+      "source_url": "https://zenodo.org/records/13143111",
+      "doi": "10.5281/zenodo.13143111",
+      "known_source_aliases": [
+        {
+          "source_url": "https://doi.org/10.5281/zenodo.13143110",
+          "doi": "10.5281/zenodo.13143110"
+        }
+      ],
+      "status": "EXCLUDED_NATIVE_HEADER_NO_RESPIRATORY_QUARTET",
+      "finding": "Complete5-file primary manifest inspected. Only originalEDF is461050048bytes; read complete11008-byte header via boundedHTTP206 and closed response without reading signal body. All42channels are neurophysiology/impedance/activity/ECG, with no named respiratory quartet or EDF annotation channel. Full74847-byte companionXLS matches providerMD5 and parses into918rows/3columns;916stage entries useWake/N1/N2/N3/REM. Source gate fails before full-waveform sample/QC. Raw header remainsprivate; no wholeEDF integrity/person-dedup/TimeBase claim.",
+      "distinct_new_excluded_source": true,
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "next_step": "Stop unchanged release. Reopen only on authoritative new native respiratory quartet/manual event files or provenance/access evidence; source and sample gates remain required."
+    },
+    {
+      "work_id": "PRIMARY-COORD_AUDIO_20663376",
+      "dataset_id": "COORD_AUDIO_PAPER_ONLY",
+      "title": "Coordinate Attention for 1D Audio-Based Sleep Apnea Detection: A Multi-Seed Empirical Study on Smartphone-Deployable Architectures",
+      "source_url": "https://zenodo.org/records/20663376",
+      "doi": "10.5281/zenodo.20663376",
+      "known_source_aliases": [
+        {
+          "source_url": "https://doi.org/10.5281/zenodo.20663375",
+          "doi": "10.5281/zenodo.20663375"
+        }
+      ],
+      "status": "EXCLUDED_PAPER_ONLY_WITHHELD_RELATED_AUDIO_COHORT",
+      "finding": "Official release lists only one1801330-byte PDF; no PDF or code fetched. Author metadata explicitly withholds audio, labels and feature matrices because consent does not cover public release. It references20662374, already cited by the known somnisense/audio-sleep-cnn-baselines project, and describes40participants/80nights. Relation isReferences, not identity: retain separate artifact and do not assert person equivalence or increment distinct-source exclusion count while cohort identity is unresolved.",
+      "distinct_new_excluded_source": false,
+      "related_existing_work_id": "GITHUB-somnisense/audio-sleep-cnn-baselines",
+      "relation_is_identity": false,
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "next_step": "Stop unchanged release. Reopen only on authoritative new native respiratory quartet/manual event files or provenance/access evidence; source and sample gates remain required."
+    }
+  ],
+  "scope": "Source confirmation uses bounded header and small label schema only. Failed source gates end work before whole waveform download. Metadata relation is not waveform/person dedup; study counts never credited."
+}

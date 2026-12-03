@@ -1,6 +1,8 @@
 # 持久化搜索与验证工作清单
 
-**当前执行策略（2026-12-03）**：先确认公开四通道与人工呼吸事件文件，再抽样验证，通过后每批最多20条下载。明确不符合的版本停止；旧版下载指令均为历史记录，不能直接执行。Dreem剩余下载不恢复，DCSM不再重复核查。[规则](SEARCH_POLICY.md) · [机器检查](search_gate.py) · [分类统计](ACQUISITION_LEDGER.json)。本轮新增独立记录0、已有记录修复0、排除来源5（2项新搜索、3项此前材料收尾）。严格准入仍1108条。
+**当前执行策略（2026-12-03）**：先确认公开四通道与人工呼吸事件文件，再抽样验证，通过后每批最多20条下载。明确不符合的版本停止；旧版下载指令均为历史记录，不能直接执行。Dreem剩余下载不恢复，DCSM不再重复核查。[规则](SEARCH_POLICY.md) · [机器检查](search_gate.py) · [分类统计](ACQUISITION_LEDGER.json)。策略调整首轮（234）新增独立记录0、已有记录修复0、排除来源5（2项新搜索、3项此前材料收尾）。严格准入仍1108条。
+
+第235轮按新策略核查2项发布：一项EDF仅读取11,008字节完整文件头，42通道中缺所需呼吸四通道；配套74,847字节标签仅为睡眠分期，因此停止整条信号下载。另一项仅发布论文，明确不公开原始数据，作为与已有队列相关的材料单列。本轮新增记录0、已有修复0、新增独立来源排除1、关联材料停止1、已知来源跳过8。[本轮证据](evidence/round235_source_screening_scope.json) · [后续工作](evidence/round235_progress_and_queue.json)。
 
 原1,475条逐条复筛后，**1,108条通过，367条未入选**；2,614,494个监督窗口，对应7,262.48小时不重复目标时间。目标2,000条，仍缺892条。
 
@@ -8,7 +10,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1614项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1616项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。当前只开展分阶段候选筛查；旧下载和去重进程不自动恢复。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 

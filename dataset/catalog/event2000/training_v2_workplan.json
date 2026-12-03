@@ -48,15 +48,15 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE_SOURCE_FIRST",
-      "latest_evidence": "evidence/round234_source_screening_scope.json",
+      "latest_evidence": "evidence/round235_source_screening_scope.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
       "latest_OSF_provider_evidence": "evidence/round219_OSF_content_scope.json",
-      "latest_metadata_routing_evidence": "evidence/round232_metadata_family_routing_scope.json",
+      "latest_metadata_routing_evidence": "evidence/round235_progress_and_queue.json",
       "latest_OSF_routing_evidence": "evidence/round219_OSF_queue_routing_scope.json",
       "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
-      "latest_primary_content_evidence": "evidence/round232_primary_content_scope.json",
+      "latest_primary_content_evidence": "evidence/round235_source_screening_scope.json",
       "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
       "automatic_dispatch": true,
       "source_policy": "SEARCH_POLICY.json"
@@ -167,8 +167,8 @@
       "goal_count": 0,
       "metadata_DOIs": 4349,
       "families": 2997,
-      "known_families": 345,
-      "unresolved_families": 2652,
+      "known_families": 347,
+      "unresolved_families": 2650,
       "historical_round182_confirmed_new_source_reviews": 3,
       "historical_round182_explicit_alias_bindings": 9,
       "metadata_families": 2997,
@@ -266,19 +266,19 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 234,
+  "latest_completed_search_round": 235,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
   "acquisition_policy": "SEARCH_POLICY.json",
   "accounting_ledger": "ACQUISITION_LEDGER.json",
   "next_steps": [
-    "Deduplicate each new primary lead using source_identity_index.json and its parent cohort before fetching files; do not treat article/version/mirror as new cohort.",
-    "Screen at most10new credible releases per batch; confirm released native Flow/SpO2/Thor/Abdo and manual event intervals with documentation AND manifest. Unknown evidence stays parked, not admitted or scientifically excluded.",
-    "Only source-confirmed candidates may sample up to3predeclared independent nights. Run search_gate.py first. Bulk max20records only after samples pass and only for validated strata; every record retains current training gates.",
-    "Current5new dispositions all fail source gate:2fresh papers,3carryover software/protocol releases. No source-confirmed candidate or batch queued. Continue targeted primary-source discovery, not exhaustive weak-title metadata consumption.",
-    "Do not resume DODO3706532; current release stopped after74/81schemas. DCSM255complete/stage-only. PhysioNet2026 user lacks certification; no acquisition or repeated question.",
-    "Report new acquisitions, existing-record repairs and distinct excluded sources separately. Strict1108/2000 and892remaining. No claim of reaching target or global source exhaustion."
+    "Continue source-first discovery with identity skips before file requests. Current native sample/bulk approved queue is empty; do not fill it using weak keyword matches.",
+    "Insomnia13143111 full42-channel EDF header lacks quartet; companion hypnogram stages only. Stop461MBdownload. Only11008header bytes and74847label bytes read; no wholeEDF checksum or participant dedup claimed.",
+    "CoordinateAudio20663376 is onePDF with explicit no-data release. Related20662374 is a citation, not source/person equivalence; no separate cohort exclusion count or binary/code fetch.",
+    "Saved metadata keyword ranking produced17weak candidates; none auto-confirmed or excluded. Preserve2650unresolvedfamilies as parked leads, not an exhaustive active queue. FourGitHubhits were known; followupquery returned0.",
+    "Keep DODO3706532 stopped and DCSM complete. No repeat of unchanged source/schema checks. User lacks PhysioNet2026certification; source scope unchanged.",
+    "Strict1108/2000,892remaining. Count newacquisitions/repairs/sourceexclusions separately and run source gate,3night samples,20record batches only when supported."
   ],
   "legacy_tasks_are_historical": true,
   "active_tasks": [
@@ -286,9 +286,7 @@
       "id": "bounded_primary_discovery",
       "stage": "IDENTITY_SCREEN",
       "next_steps": [
-        "Deduplicate each new primary lead using source_identity_index.json and its parent cohort before fetching files; do not treat article/version/mirror as new cohort.",
-        "Screen at most10new credible releases per batch; confirm released native Flow/SpO2/Thor/Abdo and manual event intervals with documentation AND manifest. Unknown evidence stays parked, not admitted or scientifically excluded.",
-        "Only source-confirmed candidates may sample up to3predeclared independent nights. Run search_gate.py first. Bulk max20records only after samples pass and only for validated strata; every record retains current training gates."
+        "Continue source-first discovery with identity skips before file requests. Current native sample/bulk approved queue is empty; do not fill it using weak keyword matches."
       ]
     }
   ]
