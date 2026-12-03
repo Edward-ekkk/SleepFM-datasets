@@ -1,0 +1,83 @@
+{
+  "round": 242,
+  "checked_UTC": "2026-12-03T09:15:10.674893+00:00",
+  "policy": "source_first_acquisition_v1",
+  "source_reviews": [
+    {
+      "status": "STOPPED_THESIS_LANDING_NO_NAMED_NATIVE_EVENT_RELEASE",
+      "stage": "STOPPED",
+      "original_record_contribution": 0,
+      "distinct_new_excluded_source": false,
+      "related_artifact_only": true,
+      "held_source": false,
+      "inspection_scope": "Official thesis landing page and its listed download links only. Thesis PDF bodies, embedded attachments and other possible study releases not inspected.",
+      "next_step": "Reopen only upon a specific public native quartet and manual respiratory-event file release with provenance/use evidence. Do not retry the unchanged thesis or count its participant total as downloaded nights.",
+      "work_id": "ARTIFACT-USP_TDE_07072022_100559",
+      "dataset_id": "USP_ODI_METHODS_THESIS",
+      "title": "Impact evaluation of different methodologies in identifying oxygen desaturations in adult individuals undergoing polysomnography",
+      "doi": "10.11606/D.3.2022.tde-07072022-100559",
+      "source_url": "https://teses.usp.br/teses/disponiveis/3/3154/tde-07072022-100559/pt-br.html",
+      "reported_study_participants_not_records": 304,
+      "finding": "Official institution page describes 304 adults examined with Embla S7000 PSG and simultaneous Oxistar oximetry. The linked public document is a thesis PDF; no named original respiratory quartet/manual interval release is established. The normal local HTTPS request timed out at TLS handshake; page findings come from the web reader, whose crawl is not a fresh independently hashed body. Neither the original waveforms nor the thesis body were acquired.",
+      "evidence": {
+        "kind": "provider_page_via_web_reader",
+        "source_url": "https://teses.usp.br/teses/disponiveis/3/3154/tde-07072022-100559/pt-br.html",
+        "document_download_name": "DiegoMundurucaDominguesCorr22.pdf",
+        "web_reader_visible_lines": {
+          "study": [
+            102,
+            116,
+            117
+          ],
+          "document_download": 122
+        },
+        "web_reader_reported_crawl": "5 months ago",
+        "local_request_error": "<urlopen error _ssl.c:1011: The handshake operation timed out>",
+        "raw_body_independently_hashed": false
+      }
+    },
+    {
+      "status": "STOPPED_THESIS_LANDING_NO_NAMED_NATIVE_EVENT_RELEASE",
+      "stage": "STOPPED",
+      "original_record_contribution": 0,
+      "distinct_new_excluded_source": false,
+      "related_artifact_only": true,
+      "held_source": false,
+      "inspection_scope": "Official thesis landing page and its listed download links only. Thesis PDF bodies, embedded attachments and other possible study releases not inspected.",
+      "next_step": "Reopen only upon a specific public native quartet and manual respiratory-event file release with provenance/use evidence. Do not retry the unchanged thesis or count its participant total as downloaded nights.",
+      "work_id": "ARTIFACT-UNB_10482_39428",
+      "dataset_id": "UNB_DOWN_SYNDROME_SLEEP_THESIS",
+      "title": "Sleep apnea in adults with Down syndrome: STOP-Bang screening thesis",
+      "doi": null,
+      "source_url": "https://repositorio.unb.br/handle/10482/39428?mode=full",
+      "reported_study_participants_not_records": 60,
+      "finding": "Complete 47,638-byte official item page describes 60 adults with Down syndrome undergoing type-III sleep testing and questionnaire/laboratory assessment. Files-in-item lists one 5.31-MB thesis PDF. All 32 extracted unique links were checked for named dataset hosts/file links; no original PSG/manual-event release is linked. The specific quartet, human-event timing, native clocks and data-use rights remain unestablished. No PDF or clinical payload acquired.",
+      "evidence": {
+        "url": "https://repositorio.unb.br/handle/10482/39428?mode=full",
+        "final_url": "https://repositorio.unb.br/handle/10482/39428?mode=full",
+        "checked_UTC": "2026-12-03T09:11:20.060472+00:00",
+        "http_status": 200,
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 47638,
+        "sha256": "8be897aaf2546585e81185de1b6f1707fcff1a66e12c03082563c6ea44b4414b",
+        "download_links": [
+          "https://repositorio.unb.br/bitstream/10482/39428/1/2020_AndersonAlbuquerquedeCarvalho.pdf"
+        ],
+        "link_count": 32,
+        "scope": "Complete bounded official landing-page body. Linked thesis/download bodies not requested; no embedded-PDF or external-cohort file census."
+      }
+    }
+  ],
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_distinct_source_exclusions": 0,
+  "related_artifacts_stopped_without_distinct_source_credit": 2,
+  "new_source_holds": 0,
+  "known_source_hits_skipped": 0,
+  "source_confirmation_passed": 0,
+  "native_sample_passed": 0,
+  "bulk_batches_started": 0,
+  "raw_signal_bytes_downloaded": 0,
+  "human_event_payload_bytes_downloaded": 0,
+  "limitations": "Two previously search-only thesis leads now have bounded primary-page review. Only the UnB page has independently saved complete bytes/hash; USP local request timed out. Stop these document-entry acquisition paths, not all possible releases of the underlying clinical studies. No raw-record integrity, clock, QC, dedup or reader pass claimed."
+}

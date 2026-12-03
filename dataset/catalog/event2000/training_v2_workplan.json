@@ -1,5 +1,5 @@
 {
-  "status": "BLOCKED_REVIEWED_POOL_REQUIRES_MATERIAL_SOURCE_EVIDENCE",
+  "status": "ACTIVE_SOURCE_FIRST_DISCOVERY",
   "goal": 2000,
   "admitted": 1108,
   "remaining": 892,
@@ -47,8 +47,8 @@
     },
     {
       "id": "new_primary_repository_discovery",
-      "status": "WAIT_MATERIAL_NEW_SOURCE_EVIDENCE",
-      "latest_evidence": "evidence/round241_supply_and_repair_audit.json",
+      "status": "ACTIVE_SOURCE_FIRST",
+      "latest_evidence": "evidence/round242_source_screening_scope.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
@@ -58,7 +58,7 @@
       "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
       "latest_primary_content_evidence": "evidence/round240_source_screening_scope.json",
       "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
-      "automatic_dispatch": false,
+      "automatic_dispatch": true,
       "source_policy": "SEARCH_POLICY.json",
       "latest_metadata_priority_scope": "evidence/round239_metadata_priority_scope.json",
       "latest_code_search_scope": "evidence/round240_search_scope.json"
@@ -304,8 +304,9 @@
     "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
   ],
   "next_actions": [
-    "A specific new public original-file manifest demonstrates the native Flow/SpO2/Thor/Abdo quartet and human respiratory-event onset/duration labels, with compatible access/use evidence.",
-    "A provider publishes missing original channels/events, authoritative clock/provenance corrections, or a normally accessible official public download.",
-    "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
-  ]
+    "Follow specific new public original-file manifests or named source releases; skip unchanged stopped/alias entries.",
+    "After source pass predeclare at most3 stratified independent nights; then at most20-record batches with fixed v2 per-record gates.",
+    "Reopen existing-record repairs only when original-data evidence demonstrates a reproducible implementation/clock issue."
+  ],
+  "latest_source_screening_evidence": "evidence/round242_source_screening_scope.json"
 }
