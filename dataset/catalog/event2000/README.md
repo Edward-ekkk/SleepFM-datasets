@@ -1,14 +1,16 @@
 # 持久化搜索与验证工作清单
 
+**当前执行策略（2026-12-03）**：先确认公开四通道与人工呼吸事件文件，再抽样验证，通过后每批最多20条下载。明确不符合的版本停止；旧版下载指令均为历史记录，不能直接执行。Dreem剩余下载不恢复，DCSM不再重复核查。[规则](SEARCH_POLICY.md) · [机器检查](search_gate.py) · [分类统计](ACQUISITION_LEDGER.json)。本轮新增独立记录0、已有记录修复0、排除来源5（2项新搜索、3项此前材料收尾）。严格准入仍1108条。
+
 原1,475条逐条复筛后，**1,108条通过，367条未入选**；2,614,494个监督窗口，对应7,262.48小时不重复目标时间。目标2,000条，仍缺892条。
 
 新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1609项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1614项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
-刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
+刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。当前只开展分阶段候选筛查；旧下载和去重进程不自动恢复。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
 第150轮完成4个新来源和1个既有来源的主来源核查，新增合格记录0条。论文格式映射代码、补充图表及临床统计表不计原始记录；PAAWS官方原件入口仍为403。见[来源证据](evidence/primary_round150_training_v2_source_reviews.json)及[新清单公开回读](evidence/training_v2_publication_readback.json)。
 

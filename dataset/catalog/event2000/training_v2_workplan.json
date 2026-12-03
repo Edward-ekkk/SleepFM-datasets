@@ -1,5 +1,5 @@
 {
-  "status": "ACTIVE",
+  "status": "ACTIVE_SOURCE_FIRST_DISCOVERY",
   "goal": 2000,
   "admitted": 1108,
   "remaining": 892,
@@ -22,29 +22,33 @@
     {
       "id": "v2_reaudit_1475",
       "status": "COMPLETE",
-      "evidence": "../../experiment_ready/training_ready_v2/README.md"
+      "evidence": "../../experiment_ready/training_ready_v2/README.md",
+      "automatic_dispatch": false
     },
     {
       "id": "v2_publication_readback",
       "status": "COMPLETE",
-      "evidence": "evidence/training_v2_publication_readback.json"
+      "evidence": "evidence/training_v2_publication_readback.json",
+      "automatic_dispatch": false
     },
     {
       "id": "review_unpublished_round149_evidence",
       "status": "COMPLETE",
       "goal_count": 0,
-      "evidence": "evidence/round151_training_v2_source_reviews.json"
+      "evidence": "evidence/round151_training_v2_source_reviews.json",
+      "automatic_dispatch": false
     },
     {
       "id": "reassess_held_paper_attached_originals_with_complete_quartet_and_events",
       "status": "DREAMS_CURRENT_PROVIDER_TERMS_UNCHANGED_OTHER_SOURCES_PENDING",
       "note": "Investigate independent public sources and explicit private-rebuild permissions; do not treat source licensing or manual clock ambiguity as resolved by user transfer permission.",
-      "latest_evidence": "evidence/round152_training_v2_source_reviews.json"
+      "latest_evidence": "evidence/round152_training_v2_source_reviews.json",
+      "automatic_dispatch": false
     },
     {
       "id": "new_primary_repository_discovery",
-      "status": "ACTIVE",
-      "latest_evidence": "evidence/round232_training_v2_source_reviews.json",
+      "status": "ACTIVE_SOURCE_FIRST",
+      "latest_evidence": "evidence/round234_source_screening_scope.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
@@ -53,28 +57,35 @@
       "latest_OSF_routing_evidence": "evidence/round219_OSF_queue_routing_scope.json",
       "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
       "latest_primary_content_evidence": "evidence/round232_primary_content_scope.json",
-      "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json"
+      "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
+      "automatic_dispatch": true,
+      "source_policy": "SEARCH_POLICY.json"
     },
     {
       "id": "verify_new_candidates_in_native_clock_then_v2",
       "status": "15THERMAL_ADAPTATIONS_FORMALLY_ADMITTED",
       "latest_evidence": "evidence/round161_progress.json",
-      "inspector": "../../scripts/inspect_candidate_training_quality.py"
+      "inspector": "../../scripts/inspect_candidate_training_quality.py",
+      "automatic_dispatch": false
     },
     {
       "id": "legacy1167_pending_batch",
       "status": "EXCLUDED_FAILS_V2_DURATION",
       "note": "Do not execute the old index finalizer or admit from legacy technical PASS.",
-      "evidence": "evidence/training_v2_pending_legacy1167_rejection.json"
+      "evidence": "evidence/training_v2_pending_legacy1167_rejection.json",
+      "automatic_dispatch": false
     },
     {
       "id": "dreem_all81_complete_archive_and_schema",
-      "status": "DODH_COMPLETE_DODO_RUNNING_74_OF81_SCHEMAS_CHECKED",
-      "latest_evidence": "evidence/round232_acquisition_scope.json",
+      "status": "STOPPED_CURRENT_RELEASE_SOURCE_GATE_FAILED",
+      "latest_evidence": "evidence/round234_strategy_migration.json",
       "goal_count": 0,
-      "current_worker_pid": 3706532,
+      "current_worker_pid": null,
       "completed_DODH_worker_pid": 3770376,
-      "completed_increment_worker_pid": 53114
+      "completed_increment_worker_pid": 53114,
+      "automatic_dispatch": false,
+      "stopped_worker_pid": 3706532,
+      "remaining_members_not_required": 7
     },
     {
       "id": "dcsm_all255_complete_edf_annotation_scope",
@@ -82,72 +93,82 @@
       "latest_evidence": "evidence/round227_dcsm_completion_scope.json",
       "goal_count": 0,
       "current_worker_pid": null,
-      "completed_worker_pid": 3936809
+      "completed_worker_pid": 3936809,
+      "automatic_dispatch": false
     },
     {
       "id": "isruc_all_original_annotation_scope",
       "status": "COMPLETE_HELD_NO_NATIVE_RESPIRATORY_INTERVALS",
       "latest_evidence": "evidence/round171_isruc_complete_annotation_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "mnc_remaining_embedded_native_annotation_scope",
       "status": "COMPLETE_ALL68_NATIVE_TAL_HELD_NO_RESPIRATORY_INTERVALS",
       "candidate_containers": 68,
       "latest_evidence": "evidence/round173_fhc_complete_native_annotation_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "mendeley_swallow_sm2jjn4rjz_normal_delivery",
       "status": "WAIT_PROVIDER_DELIVERY_RESTORATION_NO_VERIFIED_ORIGINAL",
       "latest_evidence": "evidence/round174_training_v2_source_reviews.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "manuel_lemus_cpAp_rdata_schema",
       "status": "HOLD_DATA_ONLY_PARSE_UNRESOLVED_NO_NATIVE_QUARTET",
       "latest_evidence": "evidence/round175_repository_payload_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "hf_round176_priority10",
       "status": "COMPLETE_ALL10_REVIEWED_ZERO_ADMISSIONS",
       "latest_evidence": "evidence/round177_hf_source_reviews.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "swiss_apneasense486_author_release",
       "status": "HOLD_PUBLIC_ORIGINAL_RELEASE_UNLOCATED",
       "latest_evidence": "evidence/round177_training_v2_source_reviews.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "mnc_dhc827_matrix_headers_and_empty_dat",
       "status": "COMPLETE_HEADER_SCOPE_ONLY_BIN_UNTYPED",
       "latest_evidence": "evidence/round179_mnc_dhc_matrix_header_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "wearable_belts104_native_workbook_review",
       "status": "COMPLETE_EXCLUDED_NO_QUARTET_EVENTS_OR_DURATION",
       "latest_evidence": "evidence/round180_wearable_belt_all_workbooks_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "dreem31_fixed_prefix_member_schemas",
       "status": "COMPLETE31_NOT_ADMITTED_NO_QUARTET_EVENTS_FULL_ARCHIVE_MD5_PENDING",
       "latest_evidence": "evidence/round181_dreem_complete_prefix_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "datacite569_primary_metadata_routing",
-      "status": "ACTIVE2655_UNRESOLVED_METADATA_FAMILIES",
+      "status": "PARKED_METADATA_POOL_NOT_AUTOMATIC_DOWNLOAD_QUEUE",
       "latest_evidence": "evidence/round232_metadata_family_routing_scope.json",
       "goal_count": 0,
       "metadata_DOIs": 4349,
       "families": 2997,
-      "known_families": 342,
-      "unresolved_families": 2655,
+      "known_families": 345,
+      "unresolved_families": 2652,
       "historical_round182_confirmed_new_source_reviews": 3,
       "historical_round182_explicit_alias_bindings": 9,
       "metadata_families": 2997,
@@ -157,55 +178,64 @@
         "round208/non_dataset_metadata_discovery.json",
         "round209/non_dataset_pagination_discovery.json"
       ],
-      "historical_round182_families": 442
+      "historical_round182_families": 442,
+      "automatic_dispatch": false
     },
     {
       "id": "dreem4_incremental_prefix_member_schemas_round183",
       "status": "COMPLETE4_NOT_ADMITTED_NO_QUARTET_EVENTS",
       "latest_evidence": "evidence/round183_dreem_increment_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "arzi2012_native_documentation_and_public_archive_schema_round184",
       "status": "COMPLETE_SOURCE_EXCLUDED_MISSING_REQUIRED_EFFORT_CHANNELS",
       "latest_evidence": "evidence/round184_arzi_archive_schema_review.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "osf_learning_all30_native_headers_markers_round185",
       "status": "COMPLETE60_SIDECARS_NOT_ADMITTED_NO_QUARTET",
       "latest_evidence": "evidence/round185_sleep_learning_native_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "dreem4_incremental_prefix_member_schemas_round186",
       "status": "COMPLETE4_NOT_ADMITTED_NO_QUARTET_EVENTS",
       "latest_evidence": "evidence/round186_dreem_increment_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "gamma_sleep93_native_header_scope_round187",
       "status": "COMPLETE93_HEADERS_NOT_ADMITTED_NO_RESPIRATORY_QUARTET",
       "latest_evidence": "evidence/round187_gamma_native_header_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "dreem_two_new_complete_schemas_round188",
       "status": "COMPLETE_TWO_SCHEMAS_NOT_ADMITTED_NO_QUARTET_EVENTS",
       "latest_evidence": "evidence/round188_dreem_increment_scope.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "five_new_native_recordings_review_round189",
       "status": "COMPLETE_TWO_EDF_AND_THREE_HDF_NOT_ADMITTED",
       "latest_evidence": "evidence/round189_training_v2_source_reviews.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "PSG_AUDIO_remaining259_hold_bounds_reconciliation_round190",
       "status": "COMPLETE_NO_UNPROCESSED_VIABLE_THERMAL_CANDIDATE_WITHIN_EXISTING_BOUNDS",
       "latest_evidence": "evidence/round190_psg_audio_hold_bounds_reconciliation.json",
-      "goal_count": 0
+      "goal_count": 0,
+      "automatic_dispatch": false
     },
     {
       "id": "datacite_non_dataset_primary_pagination_208",
@@ -216,14 +246,16 @@
       "next_page": null,
       "unretrieved_at_snapshot": 0,
       "latest_evidence": "evidence/round209_non_dataset_pagination_scope.json",
-      "next_step": "Continue native-file reviews within expanded queue; do not repeat this unchanged query or call metadata pagination global dataset exhaustion."
+      "next_step": "Continue native-file reviews within expanded queue; do not repeat this unchanged query or call metadata pagination global dataset exhaustion.",
+      "automatic_dispatch": false
     },
     {
       "id": "provider_manifest_content_queue210",
       "status": "COMPLETE31_BOUNDED_SOURCE_DECISIONS_NOT_RAW_ADMISSIONS",
       "latest_evidence": "evidence/round211_provider_content_queue_scope.json",
       "remaining": 0,
-      "next_step": "Five clinicalpaper entries remain HOLD for originalaccess. Wholebatch content/provenance routing complete; no declaration that every underlying cohort was obtained."
+      "next_step": "Five clinicalpaper entries remain HOLD for originalaccess. Wholebatch content/provenance routing complete; no declaration that every underlying cohort was obtained.",
+      "automatic_dispatch": false
     }
   ],
   "excluded": [
@@ -234,8 +266,30 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 232,
+  "latest_completed_search_round": 234,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
-  "latest_recovery_evidence": "evidence/round161_progress.json"
+  "latest_recovery_evidence": "evidence/round161_progress.json",
+  "acquisition_policy": "SEARCH_POLICY.json",
+  "accounting_ledger": "ACQUISITION_LEDGER.json",
+  "next_steps": [
+    "Deduplicate each new primary lead using source_identity_index.json and its parent cohort before fetching files; do not treat article/version/mirror as new cohort.",
+    "Screen at most10new credible releases per batch; confirm released native Flow/SpO2/Thor/Abdo and manual event intervals with documentation AND manifest. Unknown evidence stays parked, not admitted or scientifically excluded.",
+    "Only source-confirmed candidates may sample up to3predeclared independent nights. Run search_gate.py first. Bulk max20records only after samples pass and only for validated strata; every record retains current training gates.",
+    "Current5new dispositions all fail source gate:2fresh papers,3carryover software/protocol releases. No source-confirmed candidate or batch queued. Continue targeted primary-source discovery, not exhaustive weak-title metadata consumption.",
+    "Do not resume DODO3706532; current release stopped after74/81schemas. DCSM255complete/stage-only. PhysioNet2026 user lacks certification; no acquisition or repeated question.",
+    "Report new acquisitions, existing-record repairs and distinct excluded sources separately. Strict1108/2000 and892remaining. No claim of reaching target or global source exhaustion."
+  ],
+  "legacy_tasks_are_historical": true,
+  "active_tasks": [
+    {
+      "id": "bounded_primary_discovery",
+      "stage": "IDENTITY_SCREEN",
+      "next_steps": [
+        "Deduplicate each new primary lead using source_identity_index.json and its parent cohort before fetching files; do not treat article/version/mirror as new cohort.",
+        "Screen at most10new credible releases per batch; confirm released native Flow/SpO2/Thor/Abdo and manual event intervals with documentation AND manifest. Unknown evidence stays parked, not admitted or scientifically excluded.",
+        "Only source-confirmed candidates may sample up to3predeclared independent nights. Run search_gate.py first. Bulk max20records only after samples pass and only for validated strata; every record retains current training gates."
+      ]
+    }
+  ]
 }

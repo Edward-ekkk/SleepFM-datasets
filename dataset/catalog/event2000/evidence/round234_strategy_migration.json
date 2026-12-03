@@ -1,0 +1,49 @@
+{
+  "round": 234,
+  "checked_UTC": "2026-12-03T05:57:15.166446+00:00",
+  "policy_sha256": "c0e43711e0e73416b3f5fd9e8d06f3cfece37dfa36ee3519d835213f3cdd2f5d",
+  "training_policy_unchanged": {
+    "admitted_original_records": 1108,
+    "reviewed_historical_original_records": 1475,
+    "held_original_records": 367,
+    "historical_existing_record_repairs": 15,
+    "remaining_to_target": 892,
+    "registry_sha256": "190d41860106edb3d3a08a2908b60add218d5b148664810a6ca296280f49e476"
+  },
+  "worklist_before": 1609,
+  "worklist_after": 1614,
+  "route_stage_counts": {
+    "ADMITTED_REGISTRY_TRACKED": 5,
+    "WAIT_MATERIAL_EVIDENCE": 421,
+    "STOP_REVIEWED_RELEASE": 775,
+    "STOP_KNOWN_ALIAS": 413
+  },
+  "source_gate_passed": 0,
+  "bulk_gate_passed": 0,
+  "all_historical_rows_download_denied_without_new_gate": true,
+  "Dreem": {
+    "stopped_pid": 3706532,
+    "state_verified": "Tsl",
+    "schema_scope": 74,
+    "remaining7_unverified": true,
+    "remaining_download_cancelled": true
+  },
+  "DCSM": {
+    "completed_scope": 255,
+    "no_repeat": true
+  },
+  "partial_round233_closed_by_carryover_reviews": true,
+  "normalized_metadata_queue": {
+    "known_families": 345,
+    "unresolved_families": 2652,
+    "sha256": "23246ad6740ec37f34aee3e93fb3cf5aa1c876f4760950abdd8054f41d6e5f20"
+  },
+  "next_steps": [
+    "Deduplicate each new primary lead using source_identity_index.json and its parent cohort before fetching files; do not treat article/version/mirror as new cohort.",
+    "Screen at most10new credible releases per batch; confirm released native Flow/SpO2/Thor/Abdo and manual event intervals with documentation AND manifest. Unknown evidence stays parked, not admitted or scientifically excluded.",
+    "Only source-confirmed candidates may sample up to3predeclared independent nights. Run search_gate.py first. Bulk max20records only after samples pass and only for validated strata; every record retains current training gates.",
+    "Current5new dispositions all fail source gate:2fresh papers,3carryover software/protocol releases. No source-confirmed candidate or batch queued. Continue targeted primary-source discovery, not exhaustive weak-title metadata consumption.",
+    "Do not resume DODO3706532; current release stopped after74/81schemas. DCSM255complete/stage-only. PhysioNet2026 user lacks certification; no acquisition or repeated question.",
+    "Report new acquisitions, existing-record repairs and distinct excluded sources separately. Strict1108/2000 and892remaining. No claim of reaching target or global source exhaustion."
+  ]
+}

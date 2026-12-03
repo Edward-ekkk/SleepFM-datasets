@@ -1,0 +1,30 @@
+{
+  "policy_id": "source_first_acquisition_v1",
+  "effective_date": "2026-12-03",
+  "user_directive": "Confirm released native quartet and manual respiratory-event intervals before sampling; validate samples before bulk download; stop clearly unsuitable current releases; separate new acquisitions, repairs and excluded sources.",
+  "training_policy": "training_ready_v2_4h_80_80",
+  "training_policy_sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+  "source_checks": ["application_free_access", "compatible_use_terms", "adult_original_acquisitions", "Flow", "SpO2", "Thor", "Abdo", "manual_respiratory_event_intervals", "signal_annotation_record_linkage"],
+  "source_evidence_required": "Primary release documentation plus actual file manifest, with named signal and annotation files. Collection montage or paper cohort size alone is insufficient. Human scoring provenance and event onset/duration must be documented; sleep stages, AHI and model predictions do not substitute.",
+  "stages": ["IDENTITY_SCREEN", "SOURCE_CONFIRMATION", "NATIVE_SAMPLE_VALIDATION", "BOUNDED_BULK_ACQUISITION", "PER_RECORD_ADMISSION"],
+  "initial_sample_limit": 3,
+  "sample_selection": "Predeclare up to three independent original nights covering published montage/annotation format strata and deterministic file IDs; all released strata must be covered before any bulk batch for those strata. Sample failure at record QC does not prove all records unusable, but blocks bulk pending a bounded documented diagnosis.",
+  "sample_checks": ["native_quartet", "manual_event_intervals", "native_clock_alignment", "quality_4h_80_80", "original_identity_and_dedup", "TimeBase_reader"],
+  "bulk_batch_limit": 20,
+  "bulk_scope": "Only strata demonstrated by passing native samples; every acquired night still requires full current admission gates and individual metrics. Download success never implies admission.",
+  "stop_conditions": ["required_channel_absent_in_release", "no_manual_respiratory_intervals_in_release", "application_or_qualification_required_and_not_met", "only_summary_software_predictions_or_protocols", "existing_cohort_mirror_or_duplicate", "incompatible_terms_or_unresolved_native_provenance"],
+  "reopen_requires": "Specific new primary release/version, missing channel/label artifact, authoritative provenance or access-restoration announcement. Record the changed evidence and old/new hashes. Elapsed time, another search hit, a renamed mirror or a new paper citing unchanged data is not a reopening trigger.",
+  "screening_budget": {"new_candidates_per_batch": 10, "primary_document_manifest_requests_per_candidate": 3, "maximum_new_full_signal_nights_before_sample_pass": 3},
+  "budget_scope": "Screening limits prioritize leads; unresolved leads are parked, not scientifically rejected. Provider pagination may be continued when necessary to resolve a promising manifest, with a recorded bounded rationale. No installer/model execution or full paper/large archive download solely to discover absence of a usable release.",
+  "accounting": {
+    "new_original_records": "New canonical acquisitions absent from the frozen 1475-record inventory AND passing all training gates.",
+    "existing_record_repairs": "Previously inventoried canonical acquisitions newly passing after documented channel/clock/reader correction; not new acquisition discovery.",
+    "excluded_sources": "Distinct source identities with an evidence-backed source-level failure; keep separate from aliases, unresolved leads and excluded record counts.",
+    "no_double_count": "One record can contribute to at most one gain category. Overall admitted count comes only from the registry. Category counters start at this strategy cutover; historical repairs are reported separately."
+  },
+  "standing_stops": {
+    "DREEM_DOD": "Stop remaining archive/schema work on current release. Existing 74/81 body proofs show absent quartet/empty event groups, with release documentation not establishing a different respiratory subset; remaining seven explicitly unverified. Retain files. Reopen only for new qualifying respiratory release evidence.",
+    "DCSM": "All255 native annotation scopes complete; stages only. No repeat body checks absent new manual respiratory labels.",
+    "PhysioNet2026": "User lacks required certification; no restricted acquisition, repeated qualification question or bypass."
+  }
+}
