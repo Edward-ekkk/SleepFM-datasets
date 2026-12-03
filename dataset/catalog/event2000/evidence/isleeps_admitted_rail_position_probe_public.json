@@ -1,0 +1,529 @@
+{
+  "schema": "isleeps_admitted_native_ADC_position_probe_public_v1",
+  "status": "THREE_LABEL_BLIND_READONLY_ORIGINAL_PROBES_COMPLETE_NO_MASK_CHANGE_OR_ADMISSION_DECISION",
+  "checked_UTC": "2026-12-03T14:46:48.775690+00:00",
+  "implementation_sha256": "129682b5722810bfc5c4b93ab6f09e9ee2bce6518ac2b79ee6bb91c701d16bc1",
+  "evidence": [
+    {
+      "filename": "isleeps_admitted_rail_position_probe_execution.json",
+      "sha256": "ed443b690e65c30ca675099710c4604202a9672b4de4a2d016cc3186cdeba575",
+      "bytes": 952
+    },
+    {
+      "filename": "frozen31_inventory_and_three_probe_manifest.private.json",
+      "sha256": "306f947d393201a88f8dc765c504294231188df1e7249734d8b7d0855147d45a",
+      "bytes": 125037
+    },
+    {
+      "filename": "summary.private.json",
+      "sha256": "a8b011fc51ecbf83d7d29856c429f045c6b20c9e295c08aed12e4b5ff0c46594",
+      "bytes": 36664
+    }
+  ],
+  "actual_execution_exit_code": 0,
+  "selection": {
+    "rule": "Descending pooled original EDF encoding endpoint sample fraction across native Flow/Thor/Abdo; stable record_key tie break. Uses historical full QC only, no labels or current outcomes.",
+    "predeclared_records": 3,
+    "records_completed": 3,
+    "replacements": 0,
+    "labels_targets_or_normalized_x_decoded": false,
+    "worst_ranked_metadata_sample_not_random_or_population_representative": true
+  },
+  "inventory_scope": {
+    "current_admitted_isleeps_registry_rows": 31,
+    "original_EDF_headers_and_stat_readable_and_matched": 31,
+    "full_current_derived_NPZ_containers_SHA_verified": 31,
+    "full_current_plan_containers_SHA_verified": 31,
+    "current_signal_mask_plan_array_headers_verified": 31,
+    "fresh_complete_original_EDF_SHA_verified": 3,
+    "unselected_original_complete_payload_integrity_reverified": false,
+    "current1108_registry_pinned_and_unchanged": true,
+    "top_level_admission_status_not_used_to_skip_hash_checks": true
+  },
+  "native_probe_scope": {
+    "selected_originals": 3,
+    "original_bytes_freshly_hashed": 716266464,
+    "complete_native_respiratory_channel_SHA_verified": 9,
+    "independent_calibration_blocks": 27,
+    "current_mask_values_and_input_start_arrays_read": 3,
+    "label_or_target_arrays_read": 0,
+    "original_files_or_current_masks_or_plans_modified": 0
+  },
+  "records": [
+    {
+      "probe_code": "predeclared_rank_1",
+      "rank_basis_pooled_original_three_resp_endpoint_fraction": 0.039119129068047334,
+      "original_duration_seconds": 27040,
+      "current_input_windows": 2412,
+      "input_windows_touching_any_resp_endpoint": 2412,
+      "fraction_current_inputs_touching_any_resp_endpoint": 1.0,
+      "input_windows_touching_part_of_original_at_least1s_same_encoding_endpoint_episode": 0,
+      "any_resp_endpoint_union_fraction_per_current80s_window": {
+        "count": 2412,
+        "min": 0.003125,
+        "median": 0.1232421875,
+        "p95": 0.186328125,
+        "max": 0.27578125,
+        "mean": 0.12025144459991707
+      },
+      "channels": [
+        {
+          "canonical_channel": "Flow",
+          "native_samples": 865280,
+          "endpoint_samples": 0,
+          "endpoint_sample_fraction": 0.0,
+          "endpoint_seconds": 0,
+          "endpoint_seconds_current_source_mask_valid": 0,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 0,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "2_to31_samples": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "1_to_under10_seconds": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 0,
+          "current_input_windows_touching_any_endpoint": 0,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 0,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2412,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          }
+        },
+        {
+          "canonical_channel": "Thor",
+          "native_samples": 865280,
+          "endpoint_samples": 0,
+          "endpoint_sample_fraction": 0.0,
+          "endpoint_seconds": 0,
+          "endpoint_seconds_current_source_mask_valid": 0,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 0,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "2_to31_samples": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "1_to_under10_seconds": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 0,
+          "current_input_windows_touching_any_endpoint": 0,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 0,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2412,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          }
+        },
+        {
+          "canonical_channel": "Abdo",
+          "native_samples": 865280,
+          "endpoint_samples": 101547,
+          "endpoint_sample_fraction": 0.11735738720414202,
+          "endpoint_seconds": 13033,
+          "endpoint_seconds_current_source_mask_valid": 13000,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 12275,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 28217,
+              "samples": 28217,
+              "duration_seconds": 881.78125
+            },
+            "2_to31_samples": {
+              "runs": 5639,
+              "samples": 73330,
+              "duration_seconds": 2291.5625
+            },
+            "1_to_under10_seconds": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 0.9375,
+          "current_input_windows_touching_any_endpoint": 2412,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 0,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2412,
+            "min": 0.003125,
+            "median": 0.1232421875,
+            "p95": 0.186328125,
+            "max": 0.27578125,
+            "mean": 0.12025144459991707
+          }
+        }
+      ],
+      "full_original_and_three_native_channel_SHA_checks": "PASS",
+      "independent_native_digital_and_physical_calibration_blocks": 9,
+      "original_or_candidate_quality_decision": "NOT_MADE"
+    },
+    {
+      "probe_code": "predeclared_rank_2",
+      "rank_basis_pooled_original_three_resp_endpoint_fraction": 0.016249007261175404,
+      "original_duration_seconds": 32318,
+      "current_input_windows": 2453,
+      "input_windows_touching_any_resp_endpoint": 1104,
+      "fraction_current_inputs_touching_any_resp_endpoint": 0.45006114961271915,
+      "input_windows_touching_part_of_original_at_least1s_same_encoding_endpoint_episode": 44,
+      "any_resp_endpoint_union_fraction_per_current80s_window": {
+        "count": 2453,
+        "min": 0.0,
+        "median": 0.0,
+        "p95": 0.283984375,
+        "max": 0.321875,
+        "mean": 0.05869741770281288
+      },
+      "channels": [
+        {
+          "canonical_channel": "Flow",
+          "native_samples": 1034176,
+          "endpoint_samples": 0,
+          "endpoint_sample_fraction": 0.0,
+          "endpoint_seconds": 0,
+          "endpoint_seconds_current_source_mask_valid": 0,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 0,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "2_to31_samples": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "1_to_under10_seconds": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 0,
+          "current_input_windows_touching_any_endpoint": 0,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 0,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2453,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          }
+        },
+        {
+          "canonical_channel": "Thor",
+          "native_samples": 1034176,
+          "endpoint_samples": 50208,
+          "endpoint_sample_fraction": 0.048548796336406956,
+          "endpoint_seconds": 6190,
+          "endpoint_seconds_current_source_mask_valid": 6157,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 5997,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 13745,
+              "samples": 13745,
+              "duration_seconds": 429.53125
+            },
+            "2_to31_samples": {
+              "runs": 2558,
+              "samples": 36265,
+              "duration_seconds": 1133.28125
+            },
+            "1_to_under10_seconds": {
+              "runs": 6,
+              "samples": 198,
+              "duration_seconds": 6.1875
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 1.15625,
+          "current_input_windows_touching_any_endpoint": 1104,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 44,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2453,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.283984375,
+            "max": 0.321875,
+            "mean": 0.05869741770281288
+          }
+        },
+        {
+          "canonical_channel": "Abdo",
+          "native_samples": 1034176,
+          "endpoint_samples": 205,
+          "endpoint_sample_fraction": 0.00019822544711925244,
+          "endpoint_seconds": 30,
+          "endpoint_seconds_current_source_mask_valid": 30,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 0,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 41,
+              "samples": 41,
+              "duration_seconds": 1.28125
+            },
+            "2_to31_samples": {
+              "runs": 17,
+              "samples": 164,
+              "duration_seconds": 5.125
+            },
+            "1_to_under10_seconds": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 0.5,
+          "current_input_windows_touching_any_endpoint": 0,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 0,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2453,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          }
+        }
+      ],
+      "full_original_and_three_native_channel_SHA_checks": "PASS",
+      "independent_native_digital_and_physical_calibration_blocks": 9,
+      "original_or_candidate_quality_decision": "NOT_MADE"
+    },
+    {
+      "probe_code": "predeclared_rank_3",
+      "rank_basis_pooled_original_three_resp_endpoint_fraction": 0.015108664718309088,
+      "original_duration_seconds": 30453,
+      "current_input_windows": 2551,
+      "input_windows_touching_any_resp_endpoint": 1896,
+      "fraction_current_inputs_touching_any_resp_endpoint": 0.7432379459035672,
+      "input_windows_touching_part_of_original_at_least1s_same_encoding_endpoint_episode": 34,
+      "any_resp_endpoint_union_fraction_per_current80s_window": {
+        "count": 2551,
+        "min": 0.0,
+        "median": 0.020703125,
+        "p95": 0.1716796875,
+        "max": 0.2859375,
+        "mean": 0.04435377670521364
+      },
+      "channels": [
+        {
+          "canonical_channel": "Flow",
+          "native_samples": 974496,
+          "endpoint_samples": 44170,
+          "endpoint_sample_fraction": 0.04532599415492727,
+          "endpoint_seconds": 7968,
+          "endpoint_seconds_current_source_mask_valid": 7845,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 7510,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 27656,
+              "samples": 27656,
+              "duration_seconds": 864.25
+            },
+            "2_to31_samples": {
+              "runs": 1342,
+              "samples": 16230,
+              "duration_seconds": 507.1875
+            },
+            "1_to_under10_seconds": {
+              "runs": 8,
+              "samples": 284,
+              "duration_seconds": 8.875
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 1.25,
+          "current_input_windows_touching_any_endpoint": 1896,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 34,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2551,
+            "min": 0.0,
+            "median": 0.020703125,
+            "p95": 0.1716796875,
+            "max": 0.2859375,
+            "mean": 0.04435377670521364
+          }
+        },
+        {
+          "canonical_channel": "Thor",
+          "native_samples": 974496,
+          "endpoint_samples": 0,
+          "endpoint_sample_fraction": 0.0,
+          "endpoint_seconds": 0,
+          "endpoint_seconds_current_source_mask_valid": 0,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 0,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "2_to31_samples": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "1_to_under10_seconds": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 0,
+          "current_input_windows_touching_any_endpoint": 0,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 0,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2551,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          }
+        },
+        {
+          "canonical_channel": "Abdo",
+          "native_samples": 974496,
+          "endpoint_samples": 0,
+          "endpoint_sample_fraction": 0.0,
+          "endpoint_seconds": 0,
+          "endpoint_seconds_current_source_mask_valid": 0,
+          "endpoint_seconds_current_source_mask_valid_within_trims": 0,
+          "same_polarity_endpoint_episode_buckets": {
+            "isolated_single_sample": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "2_to31_samples": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "1_to_under10_seconds": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            },
+            "10_seconds_or_longer": {
+              "runs": 0,
+              "samples": 0,
+              "duration_seconds": 0.0
+            }
+          },
+          "longest_same_polarity_episode_seconds": 0,
+          "current_input_windows_touching_any_endpoint": 0,
+          "current_input_windows_touching_any_part_of_original_at_least1s_same_encoding_endpoint_episode": 0,
+          "endpoint_fraction_per_current80s_window": {
+            "count": 2551,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          }
+        }
+      ],
+      "full_original_and_three_native_channel_SHA_checks": "PASS",
+      "independent_native_digital_and_physical_calibration_blocks": 9,
+      "original_or_candidate_quality_decision": "NOT_MADE"
+    }
+  ],
+  "interpretation": {
+    "established": "Exact EDF encoding endpoint values occur in the original source and intersect current source-valid80s windows. Native digital hashes match prior complete QC and decoding calibration checks pass. Endpoint positions, same-encoding-endpoint run durations and window intersections are measured; no hardware or clinical cause is established.",
+    "duration_scope": "Run distributions cover complete original records. Window intersections use the existing admitted source-valid input plan after both900s trims. Touching a part of a>=1s original episode does not assert a whole1s episode lies inside that window.",
+    "not_established": "No clinical artifact adjudication, exact physiological waveform reconstruction beyond unresolved encoding or acquisition clipping, or revised training-admission outcome. Short endpoint touches and sustained saturation require distinct interpretation; a chosen blanket any-endpoint rule is a new methodological decision.",
+    "limits": [
+      "The3 highest pooled-fraction originals cannot represent the other28 or quantify all31 outcome changes.",
+      "No>=10s same-encoding-endpoint episode was observed in these3, but this is not proof of clean signals.",
+      "Some endpoint patterns are numerous but short; absence of a1s run does not prove physiological validity.",
+      "Endpoint presence or any-window intersection must not be reported as an automatically failed record count.",
+      "No labels were decoded, no supervised-window impact was calculated, and no signal QC policy was newly adopted for the31."
+    ]
+  },
+  "followup": "The bounded probe is complete. Review authoritative acquisition/export calibration documentation and original-calibrated endpoint morphology before any proposed source-specific QC-policy adoption. No further31-record reconstruction, mask modification, or policy/admission change is performed in this round.",
+  "new_original_records": 0,
+  "repairs_completed": 0,
+  "training_admissions": 0,
+  "independent_artifact_review": {
+    "filename": "isleeps_rail_position_artifact_independent_review.json",
+    "sha256": "0851391636e1db444b7fe3c142e504f9a06740da6953596f353ce253bc791bb9",
+    "status": "PASS_SAVED_POSITION_ARTIFACT_SORTING_AND_STATISTICS_REVIEW",
+    "scope": "31 pooled-count/stable ranking;3 NPZ containers and42 arrays; per-sample endpoint reconstruction from same-encoding-endpoint runs; all window intersections/run buckets/distributions. No raw EDF/x/labels/source-mask values reread; source-mask-dependent valid-second counts were not independently recomputed."
+  },
+  "superseded_pre_endpoint_interpretation_sha256": "c67e6edb6b6218d681717dd88183ebc4160158e3fd7cd0e07d54ee5552a03e3f",
+  "terminology_and_provenance": {
+    "detector_measures": "Exact EDF-encoded digital_min/digital_max sample values, not proven hardware ADC rails.",
+    "hardware_ADC_rail_equivalence": "UNKNOWN",
+    "clinical_artifact_or_hardware_fault_adjudication": "NOT_PERFORMED",
+    "provenance_evidence_filename": "isleeps_EDF_endpoint_hardware_provenance_public.json",
+    "provenance_evidence_sha256": "007f090ea61f77423b2eb702a9876628def843bf6558f095ee412aec42ddb40d",
+    "legacy_private_code_and_evidence_filenames": "Legacy ADC/rail terminology in immutable private filenames, receipt keys and exact implementation identifiers is retained for audit traceability; it is not an established hardware claim."
+  }
+}

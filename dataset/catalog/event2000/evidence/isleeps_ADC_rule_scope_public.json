@@ -1,0 +1,111 @@
+{
+  "schema": "isleeps_native_ADC_rule_scope_public_v1",
+  "status": "NEW_CANDIDATE_QC_RULE_EXISTING_31_NOT_YET_EQUIVALENTLY_AUDITED",
+  "checked_UTC": "2026-12-03T14:40:46.972922+00:00",
+  "evidence": [
+    {
+      "filename": "registry.jsonl",
+      "sha256": "190d41860106edb3d3a08a2908b60add218d5b148664810a6ca296280f49e476",
+      "role": "current_training_registry"
+    },
+    {
+      "filename": "registry.jsonl",
+      "sha256": "94f0333997b9ce9de496b11bb5da8353023d0cffc24dbfb08daea0717de2b9df",
+      "role": "source_admission_registry"
+    },
+    {
+      "filename": "source_records.jsonl",
+      "sha256": "c63e5648f9442b3abae0dba1a0abf527c87e91130cfcaafc24492c9d437b9f9e",
+      "role": "source_records"
+    },
+    {
+      "filename": "records_isleeps_combined.jsonl",
+      "sha256": "8d4d6177ee603d3ff4dfa0918920ebba970986dc8aff21a76dff9b89fc5d69f6",
+      "role": "catalog"
+    },
+    {
+      "filename": "qc_isleeps.py",
+      "sha256": "2b245ef2aebc187d13bba4bf6015ae2854418119f7cb5eed228931b42952dc7f",
+      "role": "source_mask_implementation"
+    },
+    {
+      "filename": "signal_qc.py",
+      "sha256": "bf81da958f6abdfb539857c6fdbbfb54f2e3c65037001cd0640bd4672b006092",
+      "role": "source_full_QC_implementation"
+    },
+    {
+      "filename": "audit_ready_source.py",
+      "sha256": "b16e855857f03b8402997fc87ace6cd0e95f7c3b0708585145e50a27050b4ec9",
+      "role": "native_source_audit_implementation"
+    },
+    {
+      "filename": "POLICY.json",
+      "sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+      "role": "policy"
+    }
+  ],
+  "implementation_line_references": {
+    "qc_isleeps.py": "signal_mask lines195-203",
+    "audit_ready_source.py": "selected_and_tal lines61-80",
+    "signal_qc.py": "edf_qc lines71-96"
+  },
+  "aggregate": {
+    "current_admitted_isleeps_records": 31,
+    "all_three_resp_native_QC_hashes_bound_to_source_audit": 31,
+    "same_endpoint_overlay_application_proven_records": 0,
+    "source_registry_explicit_no_new_comprehensive_artifact_audit_records": 31,
+    "records_with_recorded_any_resp_EDF_encoding_endpoint_fraction_positive": 25,
+    "records_with_all_three_recorded_EDF_encoding_endpoint_fractions_zero": 6,
+    "per_channel_positive_endpoint_fraction_records": {
+      "Flow": 13,
+      "Thor": 7,
+      "Abdo": 13
+    },
+    "new_window_impact_audits": 0,
+    "new_policy_rejections_or_admissions": 0
+  },
+  "rule_comparison": {
+    "existing_source_mask": "Invalidates nonfinite any-channel samples, SpO2<=0 or>100, and all-four-channels collectively unchanged for>=10s; aggregates any such sample to a1s invalid mask. Does not invalidate single respiratory EDF encoding endpoints.",
+    "existing_native_source_audit": "Verifies complete selected native channel hashes, calibration/rates, nonconstant channels and clock. Recorded EDF encoding endpoint fractions exist in full QC but do not imply they were masked.",
+    "new_candidate_rule": "Any exact declared EDF digital_min/digital_max sample on native Flow/Thor/Abdo makes that source second invalid in addition to old mask. This is a NEW conservative candidate QC rule, not an already uniformly enforced source standard.",
+    "what_is_unchanged": "Original ADC calibration and endpoint definition, source x/manual labels/clock,80s/10s/900s geometry, and numerical4h/1440/80/80 admission thresholds.",
+    "scientific_boundary": "Digital_min/max are EDF decoding endpoints. Equality to those values is measurable, but actual acquisition hardware ADC limits, export scaling, clipping mechanism and clinical artifact status are unknown. Any-endpoint-to-whole-second invalidation is a new methodological choice, not an inherited uniformly applied source standard. The2 conditional results and3 bounded probes cannot determine the admission fate of all31."
+  },
+  "limits": [
+    "25 metadata-positive records are leads for position/mask intersection, not25 failed records.",
+    "Six metadata-zero records have historical absence evidence only, not a fresh complete clinical artifact review.",
+    "No original waveforms, validity masks, targets, or patient identity fields were read in this separate31-record scope audit.",
+    "Current1108 registry and all31 source payloads remain unchanged."
+  ],
+  "minimal_followup_tasks": [
+    {
+      "step": 1,
+      "action": "Freeze the exact31 admitted identities, current registry/source-plan/source-signal pins and native QC hashes. Review and explicitly version the candidate endpoint-mask rule for consistent cohort treatment before any registry change.",
+      "scope": "metadata only; no admissions or removals"
+    },
+    {
+      "step": 2,
+      "action": "For each of25 metadata-positive records, first check current original/container integrity and complete original digital hash, then obtain native respiratory EDF encoding endpoint locations and intersect with old source-valid seconds, both900s trims and existing80s/10s plans. Preserve all labels and x.",
+      "scope": "bounded existing-original signal audit; no download or new-record credit"
+    },
+    {
+      "step": 3,
+      "action": "For six metadata-zero records, establish current source/digital hash equivalence before relying on absence; stored aggregate fractions alone are historical evidence. No assumed independent repair run or clinical cleanliness.",
+      "scope": "integrity binding; other QC caveats remain"
+    },
+    {
+      "step": 4,
+      "action": "Report per-record newly invalid seconds and affected input/supervised windows; independently review any proposed full policy recomputation and cohort-wide rule adoption. Preserve positive/reference duplicate evidence and complete new phase10 scope separately.",
+      "scope": "candidate-only outputs; no automatic registry changes"
+    }
+  ],
+  "superseded_pre_endpoint_interpretation_sha256": "c99ff3d7adc5cbcf59c892602f7ff0b5aaf49c48ce97eac54482319ab8b3f8ff",
+  "terminology_and_provenance": {
+    "detector_measures": "Exact EDF-encoded digital_min/digital_max sample values, not proven hardware ADC rails.",
+    "hardware_ADC_rail_equivalence": "UNKNOWN",
+    "clinical_artifact_or_hardware_fault_adjudication": "NOT_PERFORMED",
+    "provenance_evidence_filename": "isleeps_EDF_endpoint_hardware_provenance_public.json",
+    "provenance_evidence_sha256": "007f090ea61f77423b2eb702a9876628def843bf6558f095ee412aec42ddb40d",
+    "legacy_private_code_and_evidence_filenames": "Legacy ADC/rail terminology in immutable private filenames, receipt keys and exact implementation identifiers is retained for audit traceability; it is not an established hardware claim."
+  }
+}

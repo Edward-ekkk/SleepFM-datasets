@@ -1,6 +1,6 @@
 {
   "schema": "training_quality_admission_v2",
-  "status": "FINAL_TRAINING_V2",
+  "status": "HOLD_FINAL_VALIDATION_PENDING",
   "policy_id": "training_ready_v2_4h_80_80",
   "publication_status": "SOURCE_PAYLOADS_ANONYMOUSLY_VERIFIED; active selection metadata readback recorded separately",
   "records": 1108,
@@ -28,5 +28,27 @@
   "no_automatic_cross_domain_pooling": true,
   "new_training_completed": false,
   "adaptation_recovered_records": 15,
-  "new_canonical_acquisitions": 0
+  "new_canonical_acquisitions": 0,
+  "historical_status": "FINAL_TRAINING_V2",
+  "historical_training_quality_records": 1108,
+  "final_validation_complete": false,
+  "full_goal_verified_record_count": null,
+  "training_reader_access": "BLOCKED_BY_EXISTING_FINAL_STATUS_GATE",
+  "records_semantics": "Historical training-quality selection; not a count of records completing the currently required final audit.",
+  "validation_hold": {
+    "set_UTC": "2026-12-03T14:45:51.611811+00:00",
+    "prior_admission_sha256": "2f191654635dd9e6308524ed00c9502ed8ddfb27d7e49e3b48c0c80eba5fecad",
+    "basis": "Actual shifted-copy control exposed a phase-dependent false negative in the inherited overlap prescreen. Corrected full-scope comparisons are incomplete.",
+    "required_scope": [
+      "Current1108 exact representations against all declared SHHS original coverage, including additional references and unresolved-identity comparison-only groups",
+      "All5542 MESA/MrOS baseline and complete existing public-reference scope using repaired screening",
+      "Review any positive overlap candidates and resolve outstanding source-quality evidence before final readmission"
+    ],
+    "quality_scope_note": "The newly proposed ADC-endpoint mask is a candidate rule, not a claim that all historical records already implemented it or that every record with endpoints is invalid.",
+    "not_a_new_duplicate_finding": true,
+    "registry_payload_policy_reader_unchanged": true,
+    "no_automatic_readmission": true,
+    "restore_only_when": "Current full-scope evidence closes every required validation gate; do not restore FINAL because controls alone pass, a process exits, or a subset has no hits.",
+    "evidence": "../../catalog/event2000/evidence/round251_validation_hold.json"
+  }
 }

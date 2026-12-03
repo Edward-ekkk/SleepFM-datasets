@@ -1,0 +1,157 @@
+{
+  "schema": "isleeps_EDF_encoding_endpoint_hardware_provenance_v1",
+  "status": "EDF_ENCODING_RANGE_VERIFIED_HARDWARE_ADC_RAIL_EQUIVALENCE_UNKNOWN",
+  "checked_UTC": "2026-12-03T14:50:23.366285+00:00",
+  "scope": "Only already-observed headers for the3 predeclared originals and available local prior source-audit statements. No additional original waveform reads or new publisher requests.",
+  "private_header_evidence": {
+    "filename": "frozen31_inventory_and_three_probe_manifest.private.json",
+    "sha256": "306f947d393201a88f8dc765c504294231188df1e7249734d8b7d0855147d45a"
+  },
+  "headers": [
+    {
+      "probe_code": "predeclared_rank_1",
+      "channels": {
+        "Flow": {
+          "name": "Flow Th",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        },
+        "Thor": {
+          "name": "RIP Thorax",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        },
+        "Abdo": {
+          "name": "RIP Abdomen",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        }
+      }
+    },
+    {
+      "probe_code": "predeclared_rank_2",
+      "channels": {
+        "Flow": {
+          "name": "Flow Th",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        },
+        "Thor": {
+          "name": "RIP Thorax",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        },
+        "Abdo": {
+          "name": "RIP Abdomen",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        }
+      }
+    },
+    {
+      "probe_code": "predeclared_rank_3",
+      "channels": {
+        "Flow": {
+          "name": "Flow Th",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        },
+        "Thor": {
+          "name": "RIP Thorax",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        },
+        "Abdo": {
+          "name": "RIP Abdomen",
+          "unit": "",
+          "physical_min": -1000.0,
+          "physical_max": 1000.0,
+          "digital_min": -32768,
+          "digital_max": 32767,
+          "native_stored_hz": 32.0,
+          "transducer": "",
+          "prefilter": "LP:1.0Hz"
+        }
+      }
+    }
+  ],
+  "common_observations": {
+    "selected_respiratory_headers": 9,
+    "EDF_physical_min": -1000.0,
+    "EDF_physical_max": 1000.0,
+    "EDF_declared_digital_min": -32768,
+    "EDF_declared_digital_max": 32767,
+    "physical_dimension_field": "empty on all9",
+    "transducer_field": "empty on all9",
+    "prefilter_field": "LP:1.0Hz on all9",
+    "sensor_labels": "Flow Th, RIP Thorax, RIP Abdomen",
+    "stored_sampling_hz": 32
+  },
+  "existing_local_primary_source_summary": {
+    "evidence_filename": "source_audit.json",
+    "sha256": "918155a6f7b5c78bdcc76952fd516085b617fe34e7c9baed60ee7857b9d46de5",
+    "entries": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004959/",
+        "accessed_utc_date": "2026-11-29",
+        "finding": "Author paper describes30s staging,AASM2017 and Flow Events hypopnea/apnea subtypes; not a claim that every event satisfies the current AHI3A filter."
+      }
+    ],
+    "scope_limit": "The locally retained prior source-audit statement describes staging and event annotations, not calibrated hardware limits. Full official acquisition-device ADC/export calibration specifications were not established by this bounded review."
+  },
+  "hardware_ADC_limits_proven": false,
+  "hardware_clipping_or_fault_diagnosed": false,
+  "physical_signal_unit_or_voltage_mapping_known": false,
+  "can_equate_EDF_encoding_endpoints_to_hardware_ADC_rails": false,
+  "conclusion": "The headers define file decoding/calibration endpoints. Blank physical units and transducer fields plus generic sensor labels do not establish hardware ADC voltage limits, pre-export gain, clipping, or export scaling. Observed repeated equal endpoints and their duration are measurable, but physiological validity, software/export clipping, and hardware faults are unresolved.",
+  "effect_on_two_previous_hold_candidates": "Their numerical failure holds only under the newly proposed stricter any-EDF-encoding-endpoint-second rejection rule. It does not prove unusability under every reasonable quality policy; both prior quality holds remain and admissions stay0.",
+  "next_step_without_expanding_this_round": "Before adopting a cohort-wide mask, obtain an authoritative acquisition/export calibration explanation and review calibrated local waveform morphology with a clearly versioned source-specific QC rationale. The current bounded probe is complete; no31-record rebuild or policy change is performed."
+}

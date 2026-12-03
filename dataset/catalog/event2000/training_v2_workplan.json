@@ -1,8 +1,8 @@
 {
-  "status": "ACTIVE_SOURCE_DISCOVERY_AND_PHASE10_REAUDIT",
+  "status": "ACTIVE_DISCOVERY_AND_COMPLETE_SCOPE_REAUDIT_FINAL_HOLD",
   "goal": 2000,
-  "admitted": 1108,
-  "remaining": 892,
+  "admitted": null,
+  "remaining": null,
   "policy": "../../experiment_ready/training_ready_v2/POLICY.json",
   "admission_rule": "Every original record must pass inherited integrity/clock/channel/label/dedup/model gates AND4h/80/80 before publication/counting.",
   "search_sources": [
@@ -48,7 +48,7 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE_CONCRETE_NATIVE_RELEASE_DISCOVERY",
-      "latest_evidence": "evidence/round250_source_discovery.json",
+      "latest_evidence": "evidence/round251_source_discovery.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
@@ -262,10 +262,26 @@
     },
     {
       "id": "complete_SHHS_waveform_comparison",
-      "status": "RUNNING_REFERENCE_EXPANSION_AND_VERIFIED_READER_PREPARATION",
+      "status": "FULL_SCOPE_PENDING_WITH_PREPARED_MEMORY_CONTROLS_PASS",
       "automatic_dispatch": true,
-      "evidence": "evidence/round250_reference_and_runtime.json",
-      "required_scope": "Complete comparison of current1108 against all available SHHS original-reference identities with candidate views and unresolved identity groups preserved. The active frozen phase10 subset contains8080 references;328 converted references and remaining36 original entries still require separately bound coverage before full SHHS completion. Preserve the prior MESA/MrOS and public-reference scope in the cross-cohort reaudit.",
+      "evidence": "evidence/round251_reference_and_runtime.json",
+      "required_scope": {
+        "SHHS_current_frozen_references": 8080,
+        "additional_reference_views": {
+          "previously_converted": 328,
+          "held33_candidate_views": 65,
+          "quarantine2_content_group_candidate_views": 3
+        },
+        "additional_views_bound_to_current_run": false,
+        "quarantine_person_identity_resolved": false,
+        "MESA_MrOS_references": 5542,
+        "prior_public_representations": 1630,
+        "prior_public_canonical_originals": 1615,
+        "all_current_query_representations": 1108,
+        "public_inventory_not_universal_final_ceiling": true,
+        "two_old_quality_hold_reference_candidates_not_training_admitted": 2,
+        "old_negative_screen_results_count_as_new_evidence": false
+      },
       "goal_count_contribution_new": 0,
       "runtime_snapshot": {
         "schema": "round250_reference_and_runtime_v1",
@@ -359,7 +375,7 @@
     },
     {
       "id": "reaudit_all_current_waveform_dedup_after_phase_fix",
-      "status": "REQUIRED_CROSS_COHORT_REAUDIT_INCOMPLETE",
+      "status": "PENDING_COMPLETE_SCOPE",
       "automatic_dispatch": true,
       "targets": "All current1108 exact source-bound representations; no admission gain from this audit.",
       "references": "Preserve prior MESA/MrOS and public-reference scope, and extend SHHS to all available raw identities with unresolved identity groups kept separate.",
@@ -368,8 +384,44 @@
         "Revalidate coverage and every candidate. Do not reuse old negative-screen results as new completed evidence.",
         "Preserve exact-byte hash evidence and previously demonstrated positive matches; the new defect concerns coarse-screen false negatives."
       ],
-      "evidence": "evidence/round250_reference_and_runtime.json",
-      "new_original_records": 0
+      "evidence": "evidence/round251_reference_and_runtime.json",
+      "new_original_records": 0,
+      "required_scope": {
+        "SHHS_current_frozen_references": 8080,
+        "additional_reference_views": {
+          "previously_converted": 328,
+          "held33_candidate_views": 65,
+          "quarantine2_content_group_candidate_views": 3
+        },
+        "additional_views_bound_to_current_run": false,
+        "quarantine_person_identity_resolved": false,
+        "MESA_MrOS_references": 5542,
+        "prior_public_representations": 1630,
+        "prior_public_canonical_originals": 1615,
+        "all_current_query_representations": 1108,
+        "public_inventory_not_universal_final_ceiling": true,
+        "two_old_quality_hold_reference_candidates_not_training_admitted": 2,
+        "old_negative_screen_results_count_as_new_evidence": false
+      }
+    },
+    {
+      "id": "review_two_existing_isleeps_holds_under_original_QC",
+      "status": "PENDING_EVIDENCE_REVIEW_NO_REBUILD_OR_RELEASE",
+      "scope": "Exactly the2 pre-existing iSLEEPS source-qualityHOLD originals, identified in private candidate bindings; no new-record credit.",
+      "action": "Revisit the exact original HOLD trigger, continuous EDF-encoding-endpoint episode durations/proportions and association with original manual annotations. Under the previously applied source-QC criteria, determine whether an adapter or decision false positive is supported by actual original evidence.",
+      "limits": [
+        "The new any-endpoint mask has not been adopted.",
+        "Its conditional failure does not establish that all reasonable repairs are impossible.",
+        "Do not rebuild, alter masks/labels, release holds or count repairs from this task entry alone."
+      ],
+      "evidence": [
+        "evidence/isleeps_adc_candidate_results_public.json",
+        "evidence/isleeps_ADC_rule_scope_public.json",
+        "evidence/isleeps_EDF_endpoint_hardware_provenance_public.json"
+      ],
+      "new_original_records": 0,
+      "repairs_completed": 0,
+      "training_admissions": 0
     }
   ],
   "excluded": [
@@ -380,58 +432,81 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 250,
+  "latest_completed_search_round": 251,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
   "acquisition_policy": "SEARCH_POLICY.json",
   "accounting_ledger": "ACQUISITION_LEDGER.json",
   "next_steps": [
-    "Keep current phase10 process monitored; a new memory-reader run requires independent code/controls/migration checks before controlled replacement. No threshold or candidate coverage reduction.",
-    "Bind existing328 plus all33/65 candidate references and the3 raw aliases/2 content groups into complete SHHS coverage. Quarantine signal conversion remains separately pending and identity unresolved.",
-    "Reaudit all prior5542 MESA/MrOS and public-reference scope against current1108 representations. Preserve exact positive/hash evidence; old negative screens are not revalidated.",
-    "Continue specific public native quartet/manual-event releases beyondGitHub; preserve source-first, at most3 samples and20-original batches and all training gates."
+    "Continue source-first discovery beyondGitHub; public without application, native quartet and manual intervals,<=3 samples then bounded batches; target2000 unchanged.",
+    "Deploy a new memory screen only after separately verified controlled-switch procedure;18controls do not complete clinical overlap review or restore admission.",
+    "Complete current1108 queries against SHHS8080 plus separately bound328/65/3 comparison views, all5542MESA/MrOS and prior1630public representations with lineage/aliases. Preserve positive/hash evidence; old negative screens are not new verification.",
+    "Keep2oldiSLEEPSquality holds. EDF encoding endpoint probes do not establish hardware rails or adopt a new31-record QC policy; obtain calibration/export evidence and source-specific rationale before any broader rule.",
+    "Restore final admission only after required independent evidence; keep registry/reader/policy/source-specific admissions immutable during this publication."
   ],
   "legacy_tasks_are_historical": true,
   "active_tasks": [
     {
       "id": "bounded_primary_discovery",
       "stage": "REQUIRE_CONCRETE_NATIVE_RELEASE",
-      "evidence": "evidence/round250_source_discovery.json",
+      "evidence": "evidence/round251_source_discovery.json",
       "next_steps": [
-        "Continue specific public native quartet/manual-event releases beyondGitHub; preserve source-first, at most3 samples and20-original batches and all training gates."
+        "Continue source-first discovery beyondGitHub; public without application, native quartet and manual intervals,<=3 samples then bounded batches; target2000 unchanged."
       ]
     },
     {
       "id": "phase10_and_cross_cohort_reaudit",
       "stage": "RUNNING",
-      "evidence": "evidence/round250_reference_and_runtime.json",
+      "evidence": "evidence/round251_reference_and_runtime.json",
       "next_steps": [
-        "Keep current phase10 process monitored; a new memory-reader run requires independent code/controls/migration checks before controlled replacement. No threshold or candidate coverage reduction.",
-        "Bind existing328 plus all33/65 candidate references and the3 raw aliases/2 content groups into complete SHHS coverage. Quarantine signal conversion remains separately pending and identity unresolved.",
-        "Reaudit all prior5542 MESA/MrOS and public-reference scope against current1108 representations. Preserve exact positive/hash evidence; old negative screens are not revalidated."
+        "Deploy a new memory screen only after separately verified controlled-switch procedure;18controls do not complete clinical overlap review or restore admission.",
+        "Complete current1108 queries against SHHS8080 plus separately bound328/65/3 comparison views, all5542MESA/MrOS and prior1630public representations with lineage/aliases. Preserve positive/hash evidence; old negative screens are not new verification.",
+        "Keep2oldiSLEEPSquality holds. EDF encoding endpoint probes do not establish hardware rails or adopt a new31-record QC policy; obtain calibration/export evidence and source-specific rationale before any broader rule.",
+        "Restore final admission only after required independent evidence; keep registry/reader/policy/source-specific admissions immutable during this publication."
       ]
     }
   ],
   "goal_details": "GOAL_DETAILS.json",
   "goal_details_readable": "GOAL_DETAILS.md",
   "latest_supply_and_repair_audit": "evidence/round241_supply_and_repair_audit.json",
-  "current_blocker": "No new source passed acquisition gates; final SHHS and cross-cohort validation remains incomplete. Current controls/screen state is in the runtime snapshot.",
+  "current_blocker": "Final admission remainsHOLD until complete reference coverage and pending validation are resolved. No inferred permission/source-exhaustion blockage.",
   "reopen_triggers": [
     "A specific new public original-file manifest demonstrates the native Flow/SpO2/Thor/Abdo quartet and human respiratory-event onset/duration labels, with compatible access/use evidence.",
     "A provider publishes missing original channels/events, authoritative clock/provenance corrections, or a normally accessible official public download.",
     "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
   ],
   "next_actions": [
-    "Keep current phase10 process monitored; a new memory-reader run requires independent code/controls/migration checks before controlled replacement. No threshold or candidate coverage reduction.",
-    "Bind existing328 plus all33/65 candidate references and the3 raw aliases/2 content groups into complete SHHS coverage. Quarantine signal conversion remains separately pending and identity unresolved.",
-    "Reaudit all prior5542 MESA/MrOS and public-reference scope against current1108 representations. Preserve exact positive/hash evidence; old negative screens are not revalidated.",
-    "Continue specific public native quartet/manual-event releases beyondGitHub; preserve source-first, at most3 samples and20-original batches and all training gates."
+    "Continue source-first discovery beyondGitHub; public without application, native quartet and manual intervals,<=3 samples then bounded batches; target2000 unchanged.",
+    "Deploy a new memory screen only after separately verified controlled-switch procedure;18controls do not complete clinical overlap review or restore admission.",
+    "Complete current1108 queries against SHHS8080 plus separately bound328/65/3 comparison views, all5542MESA/MrOS and prior1630public representations with lineage/aliases. Preserve positive/hash evidence; old negative screens are not new verification.",
+    "Keep2oldiSLEEPSquality holds. EDF encoding endpoint probes do not establish hardware rails or adopt a new31-record QC policy; obtain calibration/export evidence and source-specific rationale before any broader rule.",
+    "Restore final admission only after required independent evidence; keep registry/reader/policy/source-specific admissions immutable during this publication."
   ],
   "latest_source_screening_evidence": "evidence/round244_source_screening_scope.json",
   "latest_bounded_qc_review": "evidence/round243_bounded_qc_review.json",
   "latest_blocked_audit": "evidence/round244_blocked_audit.json",
-  "latest_non_github_reassessment": "evidence/round250_source_discovery.json",
+  "latest_non_github_reassessment": "evidence/round251_source_discovery.json",
   "latest_repair_hypothesis": "evidence/round246_adc_rail_hypothesis.json",
-  "latest_SHHS_comparison_preparation": "evidence/round250_reference_and_runtime.json"
+  "latest_SHHS_comparison_preparation": "evidence/round251_reference_and_runtime.json",
+  "historical_training_quality_records": 1108,
+  "numeric_gap_from_historical_quality": 892,
+  "required_full_reaudit_scope": {
+    "SHHS_current_frozen_references": 8080,
+    "additional_reference_views": {
+      "previously_converted": 328,
+      "held33_candidate_views": 65,
+      "quarantine2_content_group_candidate_views": 3
+    },
+    "additional_views_bound_to_current_run": false,
+    "quarantine_person_identity_resolved": false,
+    "MESA_MrOS_references": 5542,
+    "prior_public_representations": 1630,
+    "prior_public_canonical_originals": 1615,
+    "all_current_query_representations": 1108,
+    "public_inventory_not_universal_final_ceiling": true,
+    "two_old_quality_hold_reference_candidates_not_training_admitted": 2,
+    "old_negative_screen_results_count_as_new_evidence": false
+  },
+  "target_original_records": 2000
 }
