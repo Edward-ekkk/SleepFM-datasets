@@ -1,0 +1,826 @@
+{
+  "round": 246,
+  "checked_UTC": "2026-12-03T10:24:17.192025+00:00",
+  "goal_status": "active",
+  "fresh_resumed_audit_start": 246,
+  "resumed_turn": 1,
+  "previous_turn_classification": "Progress: corrected unsupported discovery-exhaustion inference,read new primary source scopes andupdated authoritative catalog;no record acquisition gain.",
+  "source_reviews": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_COLLECTION_6193844",
+      "title": "Shanghai Sleep Health Study positional OSA publication supplement collection",
+      "source_url": "https://api.figshare.com/v2/collections/6193844/articles?page_size=100",
+      "status": "STOPPED_CURRENT_SUPPLEMENT_RELEASE_ONLY_TABLE_AND_FIGURE",
+      "kind": "related_artifact",
+      "finding": "Release comprises a27716byte DOCX described by publisher as Table S1 clinical/sleep characteristics and a171994byte TIFF described as a prevalence figure. No named native quartet/manual-event release in this collection.7110 is a study summary count, not downloaded records. This closes the supplement route only and does not establish all Shanghai cohort releases unavailable.",
+      "inspection_scope": "Complete collection listing returned2articles; both complete official article manifests read. No document/TIFF bodies or waveform/annotation files fetched.",
+      "alias_keys": [
+        "doi:10.6084/m9.figshare.c.6193844",
+        "doi:10.6084/m9.figshare.21087167.v1",
+        "doi:10.6084/m9.figshare.21087164.v1",
+        "doi:10.1186/s12931-022-02141-3"
+      ]
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_COLLECTION_8144932",
+      "title": "Cardiac-function respiratory-event/desaturation clinical study supplement",
+      "source_url": "https://api.figshare.com/v2/collections/8144932/articles?page_size=100",
+      "status": "EXCLUDED_AUTHOR_CONTACT_REQUIRED_ORIGINAL_CLINICAL_DATA",
+      "kind": "distinct_source_exclusion",
+      "finding": "Collection exposes one19832byte DOCX. Publisher article states the underlying hospital data are omitted from supplementary files because of personal information and require contacting the corresponding author. The methods describe adult overnight PSG and independent certified scoring; collection quality does not confer application-free access.34participants are not new acquired recordings.",
+      "inspection_scope": "Complete1-article collection and article file manifest read; publisher original article Data availability checked through webreader. DOCX and raw recordings not fetched; no independent hash of publisher HTML.",
+      "alias_keys": [
+        "doi:10.6084/m9.figshare.c.8144932",
+        "doi:10.6084/m9.figshare.30606892.v1",
+        "doi:10.1186/s12890-025-03974-6"
+      ]
+    },
+    {
+      "work_id": "PRIMARY-MENDELEY_D5MJ7WJZZ5",
+      "title": "Right Ventricular Strain as a Predictor of Surgical Success in Obstructive Sleep Apnea: Association with Serum Chemerin",
+      "source_url": "https://data.mendeley.com/datasets/d5mj7wjzz5/1",
+      "status": "EXCLUDED_PROVIDER_EXPLICIT_AUTHOR_REQUEST_REQUIRED",
+      "kind": "distinct_source_exclusion",
+      "finding": "Provider describes43surgical OSA patients with clinical, serum and echocardiographic measurements and explicitly says the full dataset is not public due to confidentiality, available on author request. Displayed CC-BY label does not establish a released native clinical file. No request or download attempted.",
+      "inspection_scope": "Complete official landing-page HTML122064bytes fetched and hashed. Author access statement read in meta-description and embedded snapshot. No separate file API, native quartet, labels or raw bodies checked because access gate already fails.",
+      "alias_keys": [
+        "doi:10.17632/d5mj7wjzz5",
+        "doi:10.17632/d5mj7wjzz5.1"
+      ]
+    },
+    {
+      "work_id": "PRIMARY-SND_SHM_EXT0173",
+      "title": "Sleep and Health in Men (SHM)",
+      "source_url": "https://researchdata.se/en/catalogue/dataset/ext0173-1",
+      "status": "SOURCE_GATE_FAIL_PROVIDER_DOCUMENTED_RESTRICTED_ACCESS",
+      "kind": "distinct_source_exclusion",
+      "finding": "Provider describes a longitudinal male cohort with PSG subgroups and explicitly labels access restricted plus contact-for-data. No application-free original file manifest was established.",
+      "inspection_scope": "Source-access screening from provider text, not raw-channel, label, duration, quality or person-level dedup verification.",
+      "alias_keys": []
+    },
+    {
+      "work_id": "PRIMARY-SND_SHE_EXT0174",
+      "title": "Sleep and HEalth in women (SHE)",
+      "source_url": "https://researchdata.se/en/catalogue/dataset/ext0174-1",
+      "status": "SOURCE_GATE_FAIL_PROVIDER_DOCUMENTED_RESTRICTED_ACCESS",
+      "kind": "distinct_source_exclusion",
+      "finding": "Official study page describes a400-woman baseline PSG subgroup and later follow-up, but access is explicitly restricted with contact-for-data. The study population count contributes zero downloaded or admitted records.",
+      "inspection_scope": "Current primary-page access statement only; no actual waveform or event file acquired/validated.",
+      "alias_keys": []
+    },
+    {
+      "work_id": "PAPER246_TONGREN_DIAGNOSTICS16040577",
+      "title": "Fine-Grained and Lightweight OSA Detection: A CRNN-Based Model for Precise Temporal Localization of Respiratory Events in Sleep Audio",
+      "source_url": "https://www.mdpi.com/2075-4418/16/4/577",
+      "status": "SOURCE_GATE_FAIL_AUTHOR_REQUEST_NO_PUBLIC_NATIVE_MANIFEST",
+      "kind": "related_artifact",
+      "finding": "The full official publisher article describes60adult Tongren PSG/audio cases afterQC, native airway/effort/oximetry channels and trained-technician scoring. Data Availability explicitly requires contact with corresponding authors. Internal PSG-Audio cohort is already known, not new originals.",
+      "inspection_scope": "Full publisher HTML read, methods/data-availability/supplement sections examined; no independent local HTML hash or raw-file/header evidence.",
+      "alias_keys": [
+        "doi:10.3390/diagnostics16040577"
+      ]
+    },
+    {
+      "work_id": "HINT246_SNUBH_NSS_S514631",
+      "title": "Real-Time Snoring Detection Using Deep Learning: A Home-Based Smartphone Approach for Sleep Monitoring",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970270/",
+      "status": "HOLD_INDEXED_NONPUBLIC_STATEMENT_NO_DIRECT_NATIVE_RELEASE",
+      "kind": "unresolved_document_lead",
+      "finding": "Indexed primary full-text Data Sharing Statement says data cannot be made publicly available for privacy reasons. Paper reports214participants and200minutes of annotated snoring audio perparticipant, which is not evidence of released four-channel respiratory-event supervision.",
+      "inspection_scope": "Primary search-index text and PubMed bibliographicDOI; directPMC yielded browser check and guessed publisher articleURL inaccessible. No primary raw-page hash, release manifest or native-record validation.",
+      "alias_keys": [
+        "doi:10.2147/nss.s514631"
+      ]
+    },
+    {
+      "work_id": "HINT246_RESTECH_BMJOPEN101824",
+      "title": "ReSTech project on Xiaomi wearable devices for monitoring and detecting obstructive sleep apnoea: observational study protocol",
+      "source_url": "https://bmjopen.bmj.com/content/15/8/e101824",
+      "status": "HOLD_PROTOCOL_NO_PUBLIC_NATIVE_MANIFEST_ESTABLISHED",
+      "kind": "unresolved_document_lead",
+      "finding": "Indexed primary protocol describes planned overnight respiratory polygraphy, CSV/EDF+ export and AASM scoring. No named native download manifest was located through bounded exact-title/data-availability/repository searches.",
+      "inspection_scope": "Primary indexed protocol and official bibliographic links only; directPMC browsercheck and BMJ landing inaccessible. Not proof no release exists, no clinical-data exclusion claim.",
+      "alias_keys": [
+        "doi:10.1136/bmjopen-2025-101824"
+      ]
+    }
+  ],
+  "metadata_primary_review": {
+    "round": 246,
+    "agent": "coverage_audit",
+    "checked_UTC": "2026-12-03T10:14:41.464511+00:00",
+    "task": "Bounded primary-manifest followthrough of3 previously unresolved DataCite families",
+    "baseline_worklist_entries": 1658,
+    "baseline_worklist_sha256": "bde18917dc6e0b91df19f0a1aa97b36a31de4f4d4ecafd4ad51ec4e6a9ae773d",
+    "identity_routes": {
+      "6193844": [],
+      "8144932": [],
+      "21087167": [],
+      "21087164": [],
+      "30606892": [],
+      "d5mj7wjzz5": [],
+      "s12931-022-02141-3": [],
+      "s12890-025-03974-6": []
+    },
+    "source_reviews": [
+      {
+        "work_id": "PRIMARY-FIGSHARE_COLLECTION_6193844",
+        "family_key": "doi:10.6084/m9.figshare.c.6193844",
+        "source_url": "https://api.figshare.com/v2/collections/6193844/articles?page_size=100",
+        "title": "Shanghai Sleep Health Study positional OSA publication supplement collection",
+        "source_gate_pass": false,
+        "status": "STOPPED_CURRENT_SUPPLEMENT_RELEASE_ONLY_TABLE_AND_FIGURE",
+        "selection_basis": "Unreviewed provider collection attached to a clinical sleep-respiratory cohort; clinical collection plus public attachment cue, not mandatory quartet-keyword matching.",
+        "scope": "Complete collection listing returned2articles; both complete official article manifests read. No document/TIFF bodies or waveform/annotation files fetched.",
+        "finding": "Release comprises a27716byte DOCX described by publisher as Table S1 clinical/sleep characteristics and a171994byte TIFF described as a prevalence figure. No named native quartet/manual-event release in this collection.7110 is a study summary count, not downloaded records. This closes the supplement route only and does not establish all Shanghai cohort releases unavailable.",
+        "manifest": {
+          "url": "https://api.figshare.com/v2/collections/6193844/articles?page_size=100",
+          "checked_UTC": "2026-12-03T10:12:11.283432+00:00",
+          "status": 200,
+          "final_url": "https://api.figshare.com/v2/collections/6193844/articles?page_size=100",
+          "bytes": 3042,
+          "complete": true,
+          "sha256": "fd9936c0056a38b1ae6f75944282167cebf772c3c0956c529c78092fbc48ef69"
+        },
+        "children": [
+          {
+            "article": 21087167,
+            "description": "Additional file 2: Table S1. Clinical and Sleep Characteristics of All Subjects (n = 7110).",
+            "files": [
+              {
+                "id": 37422116,
+                "name": "12931_2022_2141_MOESM2_ESM.docx",
+                "size": 27716,
+                "download_url": "https://ndownloader.figshare.com/files/37422116",
+                "computed_md5": "4c45f6bd6b2eb18d6ca2f227010d8d15",
+                "is_link_only": false
+              }
+            ],
+            "proof": {
+              "url": "https://api.figshare.com/v2/articles/21087167",
+              "checked_UTC": "2026-12-03T10:12:34.493718+00:00",
+              "status": 200,
+              "final_url": "https://api.figshare.com/v2/articles/21087167",
+              "bytes": 35712,
+              "complete": true,
+              "sha256": "e28b3ad56881abc91dd2e9dd8003baf8e96d24b7aabb30f13f203b7ed0807fb1"
+            }
+          },
+          {
+            "article": 21087164,
+            "description": "Additional file 1: Figure S1. Prevalence of CC-POSA (a) and APOC-POSA (b) by BMI. APOC, Amsterdam Positional Obstructive Sleep Apnea Classification; BMI, body mass index; CC, Cartwright Classification; POSA, positional obstructive sleep apnea; si-POSA, supine-isolated positional obstructive sleep apnea; sp-POSA, supine-predominant positional obstructive sleep apnea.",
+            "files": [
+              {
+                "id": 37422113,
+                "name": "12931_2022_2141_MOESM1_ESM.tif",
+                "size": 171994,
+                "download_url": "https://ndownloader.figshare.com/files/37422113",
+                "computed_md5": "619cabc1081a1c7b51a11fa8b2dae540",
+                "is_link_only": false
+              }
+            ],
+            "proof": {
+              "url": "https://api.figshare.com/v2/articles/21087164",
+              "checked_UTC": "2026-12-03T10:12:34.494321+00:00",
+              "status": 200,
+              "final_url": "https://api.figshare.com/v2/articles/21087164",
+              "bytes": 35746,
+              "complete": true,
+              "sha256": "6d306ec5d0af96058ff145ffbc8e5907808bd753cd7b94e5b1ef25abcb7fdaa6"
+            }
+          }
+        ],
+        "unique_primary_resources_read": 3,
+        "source_alias_keys": [
+          "10.6084/m9.figshare.21087167.v1",
+          "10.6084/m9.figshare.21087164.v1",
+          "10.1186/s12931-022-02141-3"
+        ],
+        "next_step": "Stop unchanged supplement collection. Reopen only on an independently named native quartet/manual-event release; do not request fullstudy data or download summary files for record credit."
+      },
+      {
+        "work_id": "PRIMARY-FIGSHARE_COLLECTION_8144932",
+        "family_key": "doi:10.6084/m9.figshare.c.8144932",
+        "source_url": "https://api.figshare.com/v2/collections/8144932/articles?page_size=100",
+        "title": "Cardiac-function respiratory-event/desaturation clinical study supplement",
+        "source_gate_pass": false,
+        "status": "EXCLUDED_AUTHOR_CONTACT_REQUIRED_ORIGINAL_CLINICAL_DATA",
+        "selection_basis": "Unreviewed clinical respiratory-event study with public provider supplement collection; potential overnight manually scored PSG data rather than title-keyword exclusion.",
+        "scope": "Complete1-article collection and article file manifest read; publisher original article Data availability checked through webreader. DOCX and raw recordings not fetched; no independent hash of publisher HTML.",
+        "finding": "Collection exposes one19832byte DOCX. Publisher article states the underlying hospital data are omitted from supplementary files because of personal information and require contacting the corresponding author. The methods describe adult overnight PSG and independent certified scoring; collection quality does not confer application-free access.34participants are not new acquired recordings.",
+        "manifest": {
+          "url": "https://api.figshare.com/v2/collections/8144932/articles?page_size=100",
+          "checked_UTC": "2026-12-03T10:12:11.284047+00:00",
+          "status": 200,
+          "final_url": "https://api.figshare.com/v2/collections/8144932/articles?page_size=100",
+          "bytes": 1462,
+          "complete": true,
+          "sha256": "030dc8076d8d197c56d438dc07f3c475229c751640d96f221fe5c9b114051118"
+        },
+        "children": [
+          {
+            "article": 30606892,
+            "description": "Supplementary Material 1",
+            "files": [
+              {
+                "id": 59526781,
+                "name": "12890_2025_3974_MOESM1_ESM.docx",
+                "size": 19832,
+                "download_url": "https://ndownloader.figshare.com/files/59526781",
+                "computed_md5": "530dd7a8d8ce6fb905171f3d9e793c9e",
+                "is_link_only": false
+              }
+            ],
+            "proof": {
+              "url": "https://api.figshare.com/v2/articles/30606892",
+              "checked_UTC": "2026-12-03T10:12:34.494639+00:00",
+              "status": 200,
+              "final_url": "https://api.figshare.com/v2/articles/30606892",
+              "bytes": 6849,
+              "complete": true,
+              "sha256": "849d056fc5c726d0949b6c9d7f30637243b67d54a87360a51c4e7717d80c1468"
+            }
+          }
+        ],
+        "unique_primary_resources_read": 3,
+        "publisher_access_evidence": {
+          "url": "https://link.springer.com/article/10.1186/s12890-025-03974-6",
+          "section": "Data availability",
+          "web_reader_lines": "175-177",
+          "observed": "Underlying data not included in supplement; corresponding-author contact required.",
+          "publisher_metadata": "Published12November2025; exact provider IsSupplementTo relation to DOI10.1186/s12890-025-03974-6."
+        },
+        "source_alias_keys": [
+          "10.6084/m9.figshare.30606892.v1",
+          "10.1186/s12890-025-03974-6"
+        ],
+        "next_step": "No application-free original acquisition. Reopen only on official public original-release/access change; do not contact authors unless separately instructed."
+      },
+      {
+        "work_id": "PRIMARY-MENDELEY_D5MJ7WJZZ5",
+        "family_key": "doi:10.17632/d5mj7wjzz5",
+        "source_url": "https://data.mendeley.com/datasets/d5mj7wjzz5/1",
+        "title": "Right Ventricular Strain as a Predictor of Surgical Success in Obstructive Sleep Apnea: Association with Serum Chemerin",
+        "source_gate_pass": false,
+        "status": "EXCLUDED_PROVIDER_EXPLICIT_AUTHOR_REQUEST_REQUIRED",
+        "selection_basis": "Unreviewed Mendeley clinical OSA surgical cohort with prospectively collected data; provider description checked to resolve actual public release.",
+        "scope": "Complete official landing-page HTML122064bytes fetched and hashed. Author access statement read in meta-description and embedded snapshot. No separate file API, native quartet, labels or raw bodies checked because access gate already fails.",
+        "finding": "Provider describes43surgical OSA patients with clinical, serum and echocardiographic measurements and explicitly says the full dataset is not public due to confidentiality, available on author request. Displayed CC-BY label does not establish a released native clinical file. No request or download attempted.",
+        "manifest": {
+          "url": "https://data.mendeley.com/datasets/d5mj7wjzz5/1",
+          "checked_UTC": "2026-12-03T10:12:11.284465+00:00",
+          "status": 200,
+          "final_url": "https://data.mendeley.com/datasets/d5mj7wjzz5/1",
+          "bytes": 122064,
+          "complete": true,
+          "sha256": "6794d67711af3e2c3e34191d5cfdc7efc89224dd430173a86fa2418af71952f2"
+        },
+        "unique_primary_resources_read": 1,
+        "source_alias_keys": [
+          "10.17632/d5mj7wjzz5.1"
+        ],
+        "next_step": "Stop current access route; reopen only on official application-free original file release. No training qualification or user permission question is needed."
+      }
+    ],
+    "new_admitted_records": 0,
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "source_confirmation_passed": 0,
+    "native_sample_passed": 0,
+    "bulk_started": 0,
+    "source_count_scope": "3exact provider releases newly screened; no claims about independent-person/cohort identity beyond official article/supplement links. Parent may count two confirmed author-request exclusions and one related supplement-artifact stop separately after integrating provenance.",
+    "limits": "No mass re-ranking credited as progress; no whole-provider exhaustion, raw waveform integrity, event-clock, signal-QC, native-dedup or model-read validation claimed.",
+    "repository_and_goal_mutations": false
+  },
+  "institutional_primary_review": {
+    "round": 246,
+    "scope": "New institutional-source screening outside GitHub. Six domain-specific queries; no old SIESTA/Marburg/Refubium/Fraunhofer rechecks.",
+    "worklist_entries_at_identity_check": 1658,
+    "queries": [
+      "site:researchdata.ntu.edu.sg \"sleep\" \"dataset\" polysomnography",
+      "site:data.4tu.nl \"sleep\" \"apnea\"",
+      "site:researchdata.se \"polysomnography\"",
+      "\"sleep apnea\" site:dataverse.nl",
+      "\"polysomnography\" site:data.4tu.nl",
+      "\"sleep apnea\" site:researchdata.ntu.edu.sg"
+    ],
+    "identity_screening_note": "First detailed identity query computed matches but console output failed GBK serialization; rerun with ASCII escaped output succeeded. SleepyBrain English route was opened before its existing title identity was visible; immediately stopped after match. No native data acquired.",
+    "new_candidates": [
+      {
+        "candidate_id": "SND_SHM_EXT0173",
+        "title": "Sleep and Health in Men (SHM)",
+        "source_url": "https://researchdata.se/en/catalogue/dataset/ext0173-1",
+        "institution": "Uppsala University",
+        "identity_matches": [],
+        "finding": "Provider describes a longitudinal male cohort with PSG subgroups and explicitly labels access restricted plus contact-for-data. No application-free original file manifest was established.",
+        "status": "SOURCE_GATE_FAIL_PROVIDER_DOCUMENTED_RESTRICTED_ACCESS",
+        "source_gate_pass": false,
+        "native_quartet_verified": false,
+        "human_interval_file_verified": false,
+        "requests": [
+          {
+            "type": "official_page_web_reader",
+            "url": "https://researchdata.se/en/catalogue/dataset/ext0173-1",
+            "result": "323-line primary page; access restriction at lines37-39; contact-for-data at28; recorded crawl age5months"
+          },
+          {
+            "type": "direct_anonymous_HTTPS",
+            "url": "https://researchdata.se/en/catalogue/dataset/ext0173-1",
+            "result": "read timeout; no local response-body hash. This timeout does not prove unavailable or restricted access."
+          }
+        ],
+        "next_action": "Stop under unchanged application-free scope. Reopen only with a concrete new public native-file release or official access change. No author contact.",
+        "evidence_scope": "Source-access screening from provider text, not raw-channel, label, duration, quality or person-level dedup verification."
+      },
+      {
+        "candidate_id": "SND_SHE_EXT0174",
+        "title": "Sleep and HEalth in women (SHE)",
+        "source_url": "https://researchdata.se/en/catalogue/dataset/ext0174-1",
+        "institution": "Uppsala University",
+        "identity_matches": [],
+        "finding": "Official study page describes a400-woman baseline PSG subgroup and later follow-up, but access is explicitly restricted with contact-for-data. The study population count contributes zero downloaded or admitted records.",
+        "status": "SOURCE_GATE_FAIL_PROVIDER_DOCUMENTED_RESTRICTED_ACCESS",
+        "source_gate_pass": false,
+        "native_quartet_verified": false,
+        "human_interval_file_verified": false,
+        "requests": [
+          {
+            "type": "official_page_web_reader",
+            "url": "https://researchdata.se/en/catalogue/dataset/ext0174-1",
+            "result": "358-line primary page; restriction at36-38; contact-for-data at27"
+          },
+          {
+            "type": "direct_anonymous_HTTPS",
+            "url": "https://researchdata.se/en/catalogue/dataset/ext0174-1",
+            "http_status": 200,
+            "content_type": "text/html;charset=utf-8",
+            "bytes": 374527,
+            "sha256": "1a199cae5a6e5e9c769ad1cc98b315ab2741d0de6e794512dce1483602e74259",
+            "literal_checks": [
+              "Access to data is restricted",
+              "Contact for data"
+            ],
+            "result": "Complete raw page saved privately in institutions_ext0174-1.html"
+          }
+        ],
+        "next_action": "Stop under unchanged application-free scope. Reopen only on a named new public original-file manifest or official access change. No author contact.",
+        "evidence_scope": "Current primary-page access statement only; no actual waveform or event file acquired/validated."
+      }
+    ],
+    "known_routes": [
+      {
+        "title": "Sleepy Brain Study1 version3",
+        "url": "https://researchdata.se/en/catalogue/dataset/2020-51-1",
+        "work_id": "DC-5ec7be3554b4",
+        "old_url": "https://researchdata.se/catalogue/dataset/2020-51-1",
+        "status": "EXCLUDED_SLEEPYBRAIN_RAW_PSG_REQUIRES_REQUEST",
+        "observed_scope": "Official368-line page lists2open documentation files totaling8.54KiB, restricts data, and links external DataLad/OpenNeuro. A publicREADME click failed in web tool before alias resolution; no native or alternative-signal fetch. Existing hold unchanged.",
+        "repeat_prevention": "Normalize optional language segment /en or /sv on Researchdata.se catalogue paths before identity lookup, while retaining each queried URL."
+      },
+      {
+        "title": "SND noise exposure main study",
+        "url": "https://researchdata.se/en/catalogue/dataset/snd1056-1",
+        "work_id": "PRIMARY-SND_NOISE_SND1056_1",
+        "observed_scope": "Search-only known short audio-stimuli release; no new fetch."
+      }
+    ],
+    "unchanged_sources_not_rechecked": [
+      "SIESTA",
+      "Marburg",
+      "Refubium",
+      "Fraunhofer",
+      "NTU preprocessed Sleep-EDF/SHHS",
+      "Radboud Wearanize+"
+    ],
+    "accounting": {
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "new_native_source_passes": 0,
+      "native_sample_passes": 0,
+      "new_source_candidates_reviewed": 2,
+      "provider_restricted_source_decisions": 2,
+      "person_level_dedup_claims": 0
+    },
+    "budget": {
+      "new_candidate_limit": 3,
+      "new_candidates_used": 2,
+      "max_primary_requests_per_candidate": 3,
+      "primary_requests_per_new_candidate": 2
+    },
+    "limitations": "No exhaustive coverage claim for any university, country or platform. Empty search results do not prove absence. SHM direct HTTP body failed and web-reader source is older; SHE has a current anonymous HTTP200 full-body hash. Clinical-source identities differ by explicit named cohort; no claim about complete subject independence. No restricted access, messages to authors, raw payload downloads, installers, repository/worklist/goal mutations."
+  },
+  "paper_primary_review": {
+    "round": 246,
+    "agent": "nongithub_papers",
+    "checked_UTC": "2026-12-03T10:15:14.021036+00:00",
+    "worklist_entries_at_check": 1658,
+    "goal_engine_mutations": 0,
+    "repo_mutations": 0,
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "new_qualifying_native_manifests": 0,
+    "source_confirmation_passes": 0,
+    "native_signal_samples_downloaded": 0,
+    "header_previews": 0,
+    "small_annotation_previews": 0,
+    "new_followed_paper_leads": 3,
+    "identity_checks": [
+      {
+        "key": "16040577",
+        "exact_text_matches": []
+      },
+      {
+        "key": "S514631",
+        "exact_text_matches": []
+      },
+      {
+        "key": "101824",
+        "exact_text_matches": []
+      }
+    ],
+    "known_source_routes": [
+      {
+        "key": "20085175",
+        "matches": [
+          {
+            "work_id": "PRIMARY-DAPA_LUNG_HF_20085175",
+            "status": "EXCLUDED_OFFICIAL_RESTRICTED_ACCESS_NO_PUBLIC_FILES",
+            "source_url": "https://zenodo.org/records/20085175"
+          }
+        ]
+      },
+      {
+        "key": "6779121",
+        "matches": [
+          {
+            "work_id": "DC-7e07e718bac4",
+            "status": "EXCLUDED_SOURCE_RESTRICTED_ACCESS",
+            "source_url": "https://zenodo.org/record/6779121"
+          }
+        ]
+      },
+      {
+        "key": "TURKAPNE",
+        "matches": [
+          {
+            "work_id": "PRIMARY-TURKAPNE_COMISA_21129511",
+            "status": "EXCLUDED_CLINICAL_SUMMARY_NO_WAVEFORMS_OR_EVENT_TIMELINE",
+            "source_url": "https://zenodo.org/records/21129511"
+          }
+        ]
+      },
+      {
+        "key": "19179158",
+        "matches": [
+          {
+            "work_id": "PRIMARY-FIGSHARE_19179158",
+            "status": "EXCLUDED_META_ANALYSIS_AGGREGATE_TABLES",
+            "source_url": "https://doi.org/10.6084/m9.figshare.19179158"
+          }
+        ]
+      },
+      {
+        "key": "vssmg285z6",
+        "matches": [
+          {
+            "work_id": "DC-7b4a02f40dd9",
+            "status": "EXCLUDED_PAPER_OR_PDF_SUPPLEMENT_RELEASE",
+            "source_url": "https://data.mendeley.com/datasets/vssmg285z6/1"
+          }
+        ]
+      },
+      {
+        "key": "SOMNIA1000",
+        "matches": [
+          {
+            "work_id": "SOMNIA1000",
+            "status": "HOLD_DATA_ACCESS_REQUEST_REQUIRED",
+            "source_url": "https://www.kempenhaeghe.nl/begrippenlijst/somnia1000"
+          }
+        ]
+      },
+      {
+        "key": "14096541",
+        "matches": [
+          {
+            "work_id": "DC-fa376e4c8165",
+            "status": "TRAINING_V2_RESCREENED",
+            "source_url": "https://zenodo.org/records/14096541"
+          },
+          {
+            "work_id": "GITHUB-honeysleep/sed",
+            "status": "ALIAS_APSAA_SOUND_EVENT_MODEL",
+            "source_url": "https://github.com/honeysleep/sed"
+          },
+          {
+            "work_id": "PRIMARY-ZENODO_APSAA_COMPACTION_22102106",
+            "status": "ALIAS_APSAA_ANALYSIS_CODE_AND_AGGREGATES_NO_NEW_ORIGINALS",
+            "source_url": "https://zenodo.org/records/22102106"
+          }
+        ]
+      },
+      {
+        "key": "15900394",
+        "matches": [
+          {
+            "work_id": "DREEM_DOD",
+            "status": "STOPPED_CURRENT_RELEASE_NO_QUARTET_OR_EVENTS_74_OF81_VERIFIED",
+            "source_url": "https://zenodo.org/records/15900394"
+          }
+        ]
+      },
+      {
+        "key": "PSG_AUDIO",
+        "matches": [
+          {
+            "work_id": "DC-8a4d5d520925",
+            "status": "TRAINING_V2_RESCREENED",
+            "source_url": "https://doi.org/10.11922/sciencedb.00345"
+          },
+          {
+            "work_id": "PRIMARY-SHENZHEN_PSG_AUDIO50",
+            "status": "HOLD_DOCUMENTED_MISSING_THOR_ABDO",
+            "source_url": "https://doi.org/10.57760/sciencedb.19070"
+          },
+          {
+            "work_id": "PRIMARY-GH_SEBASTS15_AUDIO",
+            "status": "ALIAS_PSG_AUDIO_SEGMENT_EXPORT",
+            "source_url": "https://github.com/SebasTS15/Sleep-Apnea-Detection-Model"
+          },
+          {
+            "work_id": "GITHUB-Lucamiras/sleep-apnea",
+            "status": "ALIAS_PSG_AUDIO_SPECTROGRAMS",
+            "source_url": "https://github.com/Lucamiras/sleep-apnea"
+          },
+          {
+            "work_id": "DC-fddff3404d69",
+            "status": "ALIAS_OF_SHENZHEN_PSG_AUDIO50",
+            "source_url": "https://doi.org/10.57760/sciencedb.19070"
+          },
+          {
+            "work_id": "GITHUB-tylerblynn/PSG_Audio",
+            "status": "ALIAS_PROCESSED_PSG_AUDIO_MODEL_INPUTS",
+            "source_url": "https://github.com/tylerblynn/PSG_Audio"
+          },
+          {
+            "work_id": "GITHUB-ebhebh/psg-audio-benchmark",
+            "status": "ALIAS_SHENZHEN50_NOT_PSG_AUDIO287",
+            "source_url": "https://github.com/ebhebh/psg-audio-benchmark"
+          },
+          {
+            "work_id": "GITHUB-samlyme/hacktech",
+            "status": "ALIAS_PSG_AUDIO_DEMONSTRATION",
+            "source_url": "https://github.com/samlyme/hacktech"
+          },
+          {
+            "work_id": "GITHUB-devangk003/Nidra",
+            "status": "ALIAS_PSG_AUDIO_STAGE_MODEL",
+            "source_url": "https://github.com/devangk003/Nidra"
+          },
+          {
+            "work_id": "GITHUB-HY-Wong/TeamProject",
+            "status": "ALIAS_PSG_AUDIO_AUDIO_CLASSIFICATION",
+            "source_url": "https://github.com/HY-Wong/TeamProject"
+          },
+          {
+            "work_id": "GITHUB-imics-lab/multi-output-psg",
+            "status": "ALIAS_EXISTING_PSG_AUDIO_MODEL_CODE",
+            "source_url": "https://github.com/imics-lab/multi-output-psg"
+          },
+          {
+            "work_id": "GITHUB-komehz/multi-output-psg",
+            "status": "ALIAS_IDENTICAL_IMICS_PSG_AUDIO_CODE_TREE",
+            "source_url": "https://github.com/komehz/multi-output-psg"
+          },
+          {
+            "work_id": "MIRROR-HF_DUST_PSG_AUDIO",
+            "status": "ALIAS_V3_EXACT_BYTES_WITH_LEGACY_ANNOTATION_LEADS",
+            "source_url": "https://huggingface.co/datasets/dust-systems/psg-audio"
+          },
+          {
+            "work_id": "PRIMARY-PSGAUDIO_LEGACY18",
+            "status": "TRAINING_V2_RESCREENED",
+            "source_url": "https://doi.org/10.11922/sciencedb.00345"
+          },
+          {
+            "work_id": "GITHUB-franksfc/Apnea-Detection-App",
+            "status": "ALIAS_PSG_AUDIO_SHORT_AUDIO_ARRAYS",
+            "source_url": "https://github.com/franksfc/Apnea-Detection-App"
+          },
+          {
+            "work_id": "GITHUB-abhicodes-here2001/ApneaFusion",
+            "status": "ALIAS_PSG_AUDIO_PAPER_CODE_AND_RESULTS",
+            "source_url": "https://github.com/abhicodes-here2001/ApneaFusion"
+          },
+          {
+            "work_id": "MIRROR-HF_samosaman/PSG-Audio",
+            "status": "ALIAS_PSG_AUDIO_NO_LEGACY18_NATIVE_PATHS",
+            "source_url": "https://huggingface.co/datasets/samosaman/PSG-Audio"
+          },
+          {
+            "work_id": "MIRROR-HF_Samuelsantos777/psg-audio-v3-unofficial-mirror",
+            "status": "ALIAS_PSG_AUDIO_NO_LEGACY18_NATIVE_PATHS",
+            "source_url": "https://huggingface.co/datasets/Samuelsantos777/psg-audio-v3-unofficial-mirror"
+          },
+          {
+            "work_id": "PRIMARY-FIGSHARE_PSG_AUDIO_METADATA14611581",
+            "status": "ALIAS_PSG_AUDIO_METADATA_ONLY_NO_NEW_ORIGINALS",
+            "source_url": "https://api.figshare.com/v2/articles/14611581"
+          },
+          {
+            "work_id": "ARTIFACT-GH240_marcoquadrini/apneaDetectDeepLearning",
+            "status": "STOPPED_DOCUMENTED_PSG_AUDIO_DERIVATIVE_RECIPE",
+            "source_url": "https://github.com/marcoquadrini/apneaDetectDeepLearning"
+          },
+          {
+            "work_id": "ARTIFACT-GH240_v89intern-superai/snore-apnea-analyze",
+            "status": "STOPPED_DOCUMENTED_PSG_AUDIO_DERIVATIVE_RECIPE",
+            "source_url": "https://github.com/v89intern-superai/snore-apnea-analyze"
+          }
+        ]
+      },
+      {
+        "key": "OSASUD",
+        "matches": [
+          {
+            "work_id": "OSASUD",
+            "status": "TRAINING_V2_RESCREENED",
+            "source_url": "https://doi.org/10.6084/m9.figshare.c.5630890"
+          },
+          {
+            "work_id": "GITHUB-dslab-uniud/OSAS",
+            "status": "ALIAS_PREVIOUSLY_ADMITTED_OSASUD",
+            "source_url": "https://github.com/dslab-uniud/OSAS/blob/main/README.md"
+          },
+          {
+            "work_id": "GITHUB-arijitde92/OSAS_Detection",
+            "status": "ALIAS_OSASUD_MODEL_CODE",
+            "source_url": "https://github.com/arijitde92/OSAS_Detection"
+          },
+          {
+            "work_id": "GITHUB-PhilixTheExplorer/osas_detection_transformer",
+            "status": "ALIAS_OSASUD_SECONDS_AND_WINDOWS",
+            "source_url": "https://github.com/PhilixTheExplorer/osas_detection_transformer"
+          },
+          {
+            "work_id": "GITHUB-nyu-kr/dipdepth",
+            "status": "ALIAS_SIX_EXISTING_COHORTS_AND_ONE_DERIVED_EXAMPLE",
+            "source_url": "https://github.com/nyu-kr/dipdepth"
+          },
+          {
+            "work_id": "GITHUB-cmanell/projet_ML-DL",
+            "status": "HOLD_EXTERNAL_CSV_UNAVAILABLE_PROVENANCE_UNVERIFIED",
+            "source_url": "https://github.com/cmanell/projet_ML-DL"
+          },
+          {
+            "work_id": "GITHUB-sarbojitrana/sleep-apnea-detector",
+            "status": "ALIAS_OSASUD_SCALAR_MIRROR_AND_LIFESTYLE_TABLE",
+            "source_url": "https://github.com/sarbojitrana/sleep-apnea-detector"
+          }
+        ]
+      }
+    ],
+    "search_scope": "Primary paper-attached data in respiratory acoustics, CPAP and heart failure; journal data-availability and supplement listings, plus targeted non-GitHub repository searches. No GitHub search or payload download. Existing held/excluded releases not downloaded or reopened.",
+    "queries": [
+      "\"snoring\" \"polysomnography\" \"dataset\" \"data availability\" -SHHS -MESA -PSG-Audio -APSAA -212 -14096541",
+      "\"CPAP\" \"polysomnography\" \"dataset\" \"figshare\" \"data\"",
+      "\"sleep apnea\" \"heart failure\" \"dataset\" \"zenodo\"",
+      "\"polysomnography\" \"signals\" \"data\" \"respiratory\" site:zenodo.org -14096541 -15900394 -APSAA -SleepFM -MASS",
+      "\"polygraphy\" \"files\" \"dataset\" -APSAA -PSG-Audio -14096541 -OSASUD",
+      "\"nasal airflow\" \"annotations\" \"data\" \"Figshare\" -PSG-Audio -OSASUD",
+      "\"sleep\" \"polysomnography\" \"dataset\" \"available\" \"apnoea\" \"supplementary\" -site:github.com -SHHS -MESA -MRoS -PhysioNet -PSG-Audio -DREEM -SOMNIA -NSRR",
+      "\"snoring\" \"PSG\" \"dataset\" \"zenodo\" -APSAA -14096541 -PSG-Audio -212",
+      "\"CPAP\" \"EDF\" \"data availability\" -site:github.com -MESA -SHHS -NSRR",
+      "\"snoring\" \"polysomnography\" \"data\" site:data.mendeley.com/datasets",
+      "\"apnea\" \"flow\" \"data\" site:zenodo.org/records -14096541 -20085175 -6779121",
+      "\"sleep apnea\" \"EDF\" site:figshare.com/articles/dataset",
+      "\"Real-Time Snoring Detection Using Deep Learning\" data availability",
+      "\"Fine-Grained and Lightweight OSA Detection\" data availability",
+      "\"ReSTech\" \"data\" \"Zenodo\"",
+      "\"ReSTech project\" \"Data availability\"",
+      "\"ReSTech project\" \"Xiaomi\" doi"
+    ],
+    "reviews": [
+      {
+        "id": "PAPER246_TONGREN_DIAGNOSTICS16040577",
+        "title": "Fine-Grained and Lightweight OSA Detection: A CRNN-Based Model for Precise Temporal Localization of Respiratory Events in Sleep Audio",
+        "doi": "10.3390/diagnostics16040577",
+        "url": "https://www.mdpi.com/2075-4418/16/4/577",
+        "status": "SOURCE_GATE_FAIL_AUTHOR_REQUEST_NO_PUBLIC_NATIVE_MANIFEST",
+        "finding": "The full official publisher article describes60adult Tongren PSG/audio cases afterQC, native airway/effort/oximetry channels and trained-technician scoring. Data Availability explicitly requires contact with corresponding authors. Internal PSG-Audio cohort is already known, not new originals.",
+        "associated_data_evidence": {
+          "url": "https://www.mdpi.com/article/10.3390/diagnostics16040577/s1",
+          "listing": "Publisher Supplementary Materials describesTableS1 training hyperparameters,TableS2 window-duration performance,TableS3 postprocessing sensitivity. No native-record manifest in this listing.",
+          "endpoint_result": "Tool could not access the linked s1 endpoint; no supplement body downloaded."
+        },
+        "evidence_strength": "Full publisher HTML read, methods/data-availability/supplement sections examined; no independent local HTML hash or raw-file/header evidence.",
+        "request_scope": [
+          "PMC landing returned browser check",
+          "Official publisher full HTML succeeded",
+          "Official supplement link failed in web tool"
+        ],
+        "source_gate_pass": false,
+        "new_records": 0,
+        "distinct_source_exclusion_credit": 0,
+        "next_action": "Do not acquire unchanged author-request clinical data. Reopen only if a named application-free native release appears."
+      },
+      {
+        "id": "HINT246_SNUBH_NSS_S514631",
+        "title": "Real-Time Snoring Detection Using Deep Learning: A Home-Based Smartphone Approach for Sleep Monitoring",
+        "doi": "10.2147/NSS.S514631",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970270/",
+        "status": "HOLD_INDEXED_NONPUBLIC_STATEMENT_NO_DIRECT_NATIVE_RELEASE",
+        "finding": "Indexed primary full-text Data Sharing Statement says data cannot be made publicly available for privacy reasons. Paper reports214participants and200minutes of annotated snoring audio perparticipant, which is not evidence of released four-channel respiratory-event supervision.",
+        "evidence_strength": "Primary search-index text and PubMed bibliographicDOI; directPMC yielded browser check and guessed publisher articleURL inaccessible. No primary raw-page hash, release manifest or native-record validation.",
+        "source_gate_pass": false,
+        "new_records": 0,
+        "distinct_source_exclusion_credit": 0,
+        "next_action": "Park; do not treat study人数 or audio epochs as newsamples. Only revisit on concrete publicly accessible native-manifest evidence."
+      },
+      {
+        "id": "HINT246_RESTECH_BMJOPEN101824",
+        "title": "ReSTech project on Xiaomi wearable devices for monitoring and detecting obstructive sleep apnoea: observational study protocol",
+        "doi": "10.1136/bmjopen-2025-101824",
+        "url": "https://bmjopen.bmj.com/content/15/8/e101824",
+        "status": "HOLD_PROTOCOL_NO_PUBLIC_NATIVE_MANIFEST_ESTABLISHED",
+        "finding": "Indexed primary protocol describes planned overnight respiratory polygraphy, CSV/EDF+ export and AASM scoring. No named native download manifest was located through bounded exact-title/data-availability/repository searches.",
+        "evidence_strength": "Primary indexed protocol and official bibliographic links only; directPMC browsercheck and BMJ landing inaccessible. Not proof no release exists, no clinical-data exclusion claim.",
+        "source_gate_pass": false,
+        "new_records": 0,
+        "distinct_source_exclusion_credit": 0,
+        "next_action": "Retain unresolved protocol lead; require actual primary data-release link before header/sample/bulk acquisition."
+      }
+    ],
+    "conclusion": "No genuinely new qualifying original-file evidence was established. One newpaper was stopped on full primary access text; two hints remain explicitly indirect/unresolved. Do not count these as acquired datasets, exhausted internet coverage, or evidence that non-GitHub sources cannot supply more records."
+  },
+  "independent_local_receipt_checks": [
+    {
+      "url": "https://api.figshare.com/v2/articles/21087164",
+      "checked_UTC": "2026-12-03T10:12:34.494321+00:00",
+      "status": 200,
+      "bytes": 35746,
+      "complete": true,
+      "sha256": "6d306ec5d0af96058ff145ffbc8e5907808bd753cd7b94e5b1ef25abcb7fdaa6"
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/21087167",
+      "checked_UTC": "2026-12-03T10:12:34.493718+00:00",
+      "status": 200,
+      "bytes": 35712,
+      "complete": true,
+      "sha256": "e28b3ad56881abc91dd2e9dd8003baf8e96d24b7aabb30f13f203b7ed0807fb1"
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/30606892",
+      "checked_UTC": "2026-12-03T10:12:34.494639+00:00",
+      "status": 200,
+      "bytes": 6849,
+      "complete": true,
+      "sha256": "849d056fc5c726d0949b6c9d7f30637243b67d54a87360a51c4e7717d80c1468"
+    },
+    {
+      "url": "https://api.figshare.com/v2/collections/6193844/articles?page_size=100",
+      "checked_UTC": "2026-12-03T10:12:11.283432+00:00",
+      "status": 200,
+      "bytes": 3042,
+      "complete": true,
+      "sha256": "fd9936c0056a38b1ae6f75944282167cebf772c3c0956c529c78092fbc48ef69"
+    },
+    {
+      "url": "https://api.figshare.com/v2/collections/8144932/articles?page_size=100",
+      "checked_UTC": "2026-12-03T10:12:11.284047+00:00",
+      "status": 200,
+      "bytes": 1462,
+      "complete": true,
+      "sha256": "030dc8076d8d197c56d438dc07f3c475229c751640d96f221fe5c9b114051118"
+    },
+    {
+      "url": "https://data.mendeley.com/datasets/d5mj7wjzz5/1",
+      "checked_UTC": "2026-12-03T10:12:11.284465+00:00",
+      "status": 200,
+      "bytes": 122064,
+      "complete": true,
+      "sha256": "6794d67711af3e2c3e34191d5cfdc7efc89224dd430173a86fa2418af71952f2"
+    }
+  ],
+  "root_checks": {
+    "existing_RData_hold": "Read prior round175 scope only. Static code uses clinical CPAP-use outcome;binary parsers failed. No new sourcepass,no unchanged payload redownload or reparse.",
+    "focused_PAAWS_alternative_release_search": "Two bounded searches for an official alternate deposit returned existing official DRS route and unchangedR1v1.4/R2v1.3 access notice. No new lawful authorrelease or accessrestoration established;no DRSretry,mirror download or credential workaround.",
+    "primary_Tongren_article": "Root independently read full717-line publisher article: internalPSG_AUDIO cohort isknown;externalTongren60requiresauthorrequest. No count frompaperparticipants.",
+    "initial_four_domain_queries": "Four targeted nonGitHub Mendeley/Researchdata/4TU/RADAR queries returned noresults;not proof platformabsence."
+  },
+  "results": {
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "new_distinct_source_exclusions": 4,
+    "related_artifacts_stopped_without_distinct_source_credit": 2,
+    "unresolved_document_leads": 2,
+    "new_alias_routes": 1,
+    "source_confirmation_passed": 0,
+    "native_sample_passed": 0,
+    "bulk_batches_started": 0,
+    "strict_admitted": 1108,
+    "remaining": 892
+  },
+  "scope_limit": "Clinical source identities are named release/study identities,not verified independentpeople. No native signals acquired or new TimeBase admissions. Empty readyqueue doesnot establish exhausted discovery. Allfixedgates unchanged."
+}

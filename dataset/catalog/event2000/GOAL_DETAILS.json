@@ -1,12 +1,12 @@
 {
   "schema": "sleepfm_event2000_goal_details_v1",
-  "updated_UTC": "2026-12-03T10:07:01.234747+00:00",
+  "updated_UTC": "2026-12-03T10:24:17.192025+00:00",
   "objective": "持续按持久化 worklist 搜索论文附件、机构资料库、公开数据平台及 GitHub，累计至少 2,000 条无需申请即可合法公开下载、可用于当前 TimeBase 成人睡眠呼吸事件监督训练的去重原始采集记录。仅计通过真实 Flow/SpO₂/Thor/Abdo 四通道、人工事件起止与时间轴、完整性、信号质量、去重及模型读取验证，并达到每条至少 4 小时独立监督目标、1,440 个监督窗、有效输入覆盖率至少 80%、有效输入中已知标签比例至少 80% 的记录。当前已准入 1,108 条，尚缺 892 条。先核实来源具备四通道和人工呼吸事件，再预先选定最多 3 条抽样验证，通过后按格式分组每批最多 20 条下载并逐条验收；明显不符合或重复来源停止，只有实质新证据才重开。新增原始记录、已有记录修复、排除来源分别统计；推理专用记录、滑窗、镜像、评分版本、重复容器及已有 MESA/MrOS/SHHS 基线不计新增。仅将通过记录及对应读取代码、来源 README 和验证证据加入 experiment_ready，按许可发布到公开仓库；未通过和未核验内容留在候选工作区。持续推进至实际达标，不以线索数或下载量替代结果。",
   "completion_status": "INCOMPLETE",
   "target": 2000,
   "count_unit": "canonical original acquisition record/night, not windows, channels, scorer versions, mirrors or independent people",
   "progress_snapshot": {
-    "as_of_search_round": 245,
+    "as_of_search_round": 246,
     "admitted_records": 1108,
     "remaining": 892,
     "historical_records_reaudited": 1475,
@@ -25,16 +25,16 @@
     "since_strategy_cutover": {
       "new_original_records": 0,
       "existing_record_repairs": 0,
-      "excluded_sources": 10,
-      "freshly_discovered_excluded_sources": 7,
+      "excluded_sources": 14,
+      "freshly_discovered_excluded_sources": 11,
       "carryover_sources_closed_without_redownload": 3,
       "source_confirmation_passed": 0,
       "native_sample_passed": 0,
       "bulk_batches_started": 0,
-      "related_artifacts_stopped_without_distinct_source_credit": 32,
+      "related_artifacts_stopped_without_distinct_source_credit": 34,
       "tracked_known_source_hits_skipped": 74,
       "new_source_holds": 4,
-      "new_alias_routes": 3
+      "new_alias_routes": 4
     },
     "historical_existing_record_repairs": 15,
     "goal_detail_update_added_records": 0
@@ -108,9 +108,9 @@
     "Optional inference-inclusive target counting",
     "Unconditional large downloads or repeated checks of unchanged rejected sources"
   ],
-  "runtime_note": "User-requested non-GitHub reassessment completed:0newrecords/repairs. Broad no-further-discovery inference corrected;source-cleared queue empty does not mean platforms exhausted. Goal engine remainsblocked from244;objective and1108/2000 unchanged.",
+  "runtime_note": "Useractuallyresumedgoal;freshblocked audit starts246turn1. EightnonGitHubscope decisions andbounded original-backedADC hypothesis;0new/0repair,1108/2000. No globalexhaustionclaim.",
   "goal_activation_evidence": "evidence/round236_goal_activation.json",
   "execution_status": "ACTIVE_SOURCE_FIRST_DISCOVERY",
   "supply_and_repair_audit": "evidence/round241_supply_and_repair_audit.json",
-  "goal_engine_status": "blocked"
+  "goal_engine_status": "active"
 }

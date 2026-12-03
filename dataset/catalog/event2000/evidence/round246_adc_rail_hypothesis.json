@@ -1,0 +1,132 @@
+{
+  "schema": "psgaudio_adc_rail_hypothesis_bounded_review_v1",
+  "round": 246,
+  "checked_UTC": "2026-12-03T10:21:01.242493+00:00",
+  "status": "ZERO_PHYSICAL_LOWER_RAIL_PREMISE_ABSENT_IN_THREE_ORIGINAL_BACKED_PROBES_NO_REPAIR_ESTABLISHED",
+  "hypothesis": "Current native adapter might mistake true zero-flow for invalid ADC lower-rail samples when respiratory physical_min is zero.",
+  "code_observation": {
+    "file": "dataset/scripts/audit_psgaudio_native.py",
+    "sha256": "7f3c66b41387e1d888551577afb81d5204871d8d160120ddac93e61eb343c6c4",
+    "calibration_line": 99,
+    "respiratory_rail_rule_line": 102,
+    "rule": "good &= (raw != dmin) & (raw != dmax)",
+    "rule_is_unconditional_on_physical_calibration": true,
+    "device_failure_rule_lines": [
+      104,
+      107
+    ],
+    "no_code_edit": true
+  },
+  "selection": {
+    "rule": "Filter existing PSG_AUDIO held record keys to geometric_windows>=1440; rank by descending previous native32 Flow invalid-sample fraction, tie-break ascending record_id; select first three. Candidate IDs chosen before reading native slices.",
+    "records": [
+      "00001604-100507",
+      "00001392-100507",
+      "00001602-100507"
+    ],
+    "high_invalid_is_not_high_rail": true,
+    "limitation": "Retained candidate metrics do not partition invalidity into ADC rail versus source ChannelFail. These are high-total-invalid candidates, not demonstrated highest-rail records. Do not substitute native_invalid_samples with rail count. No extra records were opened to chase a favorable result."
+  },
+  "read_scope": {
+    "original_records": 3,
+    "original_EDF_segment_headers": 22,
+    "original_header_bytes_read": 118272,
+    "native_20_second_slices": 9,
+    "original_signal_bytes_read": 108360,
+    "slice_start_rule_seconds": "960; floor(duration/20)*10; floor((duration-1000)/10)*10; each 20 seconds",
+    "fresh_full_original_container_hashes": false,
+    "identity_binding": "Existing native-validation SHA256 checked, original object file names use official MD5, original file sizes checked; full container SHA256/MD5 inherited from previous validation. Fresh header and selected digital slice SHA256 in probe.",
+    "new_network_signal_downloads": 0,
+    "existing_server_original_reads_only": true,
+    "public_summary_only_no_raw_signal_or_identifying_metadata": true
+  },
+  "findings": [
+    "Code does reject both ADC endpoints for Flow/Thor/Abdo without checking physical_min. That alone is not evidence of incorrect rejection.",
+    "All 22 original EDF segment headers across the three selected held records specify physical range -100 to +100 and digital range -32768 to 32767 for the audited native Flow, Thor and Abdo. Lower rail represents -100, not zero. Audited Flow includes both Pressure and Thermistor modalities.",
+    "SpO2 has physical_min=0 but uses its separate physiological range check, not the respiratory ADC-rail branch. It is not evidence for the proposed zero-flow problem.",
+    "Nine fixed 20-second slices contain no observed lower or upper ADC-rail values in any of the four channels. Several selected high-invalid Flow/Thor/Abdo slices overlap publisher device ChannelFail intervals despite nonconstant traces. Those traces cannot be reclassified as usable or true apnea merely because they vary or overlap a manual respiratory event.",
+    "One sampled mixed-apnea interval and one sampled obstructive-apnea intersection were recorded for analysis only; labels neither select slices nor gate signal validity. No physiological inference or validity repair was made from event overlap.",
+    "For these three records the particular physical_min=0 premise is contradicted by original headers. No repair is established. This bounded observation does not prove that all records or all quality rules are correct, nor does it classify unsampled rail plateaus as artifacts."
+  ],
+  "per_record_summary": [
+    {
+      "record_id": "00001604-100507",
+      "flow_modality": "Pressure",
+      "duration_seconds": 26064,
+      "geometric_target_capacity_seconds": 24190,
+      "prior_native32_flow_invalid_fraction": 0.8518142840699816,
+      "original_EDF_headers": 8,
+      "respiratory_physical_range": [
+        -100,
+        100
+      ],
+      "respiratory_digital_range": [
+        -32768,
+        32767
+      ],
+      "sampled_rail_values": 0,
+      "fixed_slices_with_any_source_device_failure": 3
+    },
+    {
+      "record_id": "00001392-100507",
+      "flow_modality": "Thermistor",
+      "duration_seconds": 20682,
+      "geometric_target_capacity_seconds": 18810,
+      "prior_native32_flow_invalid_fraction": 0.7998924185281887,
+      "original_EDF_headers": 6,
+      "respiratory_physical_range": [
+        -100,
+        100
+      ],
+      "respiratory_digital_range": [
+        -32768,
+        32767
+      ],
+      "sampled_rail_values": 0,
+      "fixed_slices_with_any_source_device_failure": 3
+    },
+    {
+      "record_id": "00001602-100507",
+      "flow_modality": "Pressure",
+      "duration_seconds": 25451,
+      "geometric_target_capacity_seconds": 23580,
+      "prior_native32_flow_invalid_fraction": 0.6078272955875997,
+      "original_EDF_headers": 8,
+      "respiratory_physical_range": [
+        -100,
+        100
+      ],
+      "respiratory_digital_range": [
+        -32768,
+        32767
+      ],
+      "sampled_rail_values": 0,
+      "fixed_slices_with_any_source_device_failure": 2
+    }
+  ],
+  "decision": "Do not alter validity masks, relax rail thresholds, rerun all QC or admit held records on this hypothesis. A future reopening requires original-backed evidence of relevant zero-based calibration and distinction from device no-signal/placeholder behavior.",
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "admissions": 0,
+  "repository_mutations": 0,
+  "goal_mutations": 0,
+  "global_QC_reruns": 0,
+  "evidence": [
+    {
+      "bytes": 4437,
+      "sha256": "9ff18508c6293317d6b6ffb27355c15896062d29293b66150ecb109dc5778418",
+      "private_evidence_filename": "adc_rail_candidates.json"
+    },
+    {
+      "bytes": 56000,
+      "sha256": "64bcd044c8ada3760d419e59b99c4dee92a4ad194e1bb02f87e969ebd87fb7a3",
+      "private_evidence_filename": "adc_rail_original_probe.json"
+    },
+    {
+      "bytes": 5792,
+      "sha256": "3a5495325b0ef9ff58a3bff8f165e48c0be927acaad47de8c2dcfa2e400d9af6",
+      "private_evidence_filename": "inspect_adc_rails_remote.py"
+    }
+  ],
+  "evidence_access_scope": "Private bounded probe evidence retained locally; only filenames, sizes, hashes and non-identifying validation summary published."
+}
