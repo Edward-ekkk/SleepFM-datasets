@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1519项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1559项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -149,6 +149,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第217轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。独立核验4条新DCSM完整EDF（2,467,384,036字节、749段睡眠分期），累计207/255；新核验1条DODO完整HDF（660,155,987字节），Dreem累计65/81。本批仍无可用呼吸事件监督，整文件哈希未见新增重复，尚不代表受试者或基线队列去重。本轮另核查12个来源，完整解析9份论文、学位论文或图像文件；一个OSF模型代码包清点614项，仅完整读取README与结果表。发现已有队列衍生分析、模拟台架、仅论文附件及明确不公开的研究数据，均不录入训练清单。待核查元数据来源2,711组，OSF原84项队列仍有38项；训练目录未变。[来源核查](evidence/round217_training_v2_source_reviews.json) · [文件证据](evidence/round217_primary_content_scope.json) · [后续工作](evidence/round217_progress_and_queue.json)。
 
 第218轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新独立核验6条DCSM完整EDF（3,432,435,684字节、789段睡眠分期），累计213/255，未发现呼吸事件标注；213个完整文件哈希互异，不等于受试者或基线队列去重完成。Dreem仍为65/81，本轮固定下载前缀没有新完整HDF。新核查ABED论文仓库：完整解析1条约8.5小时的预处理测试记录及事件文件，但原始时钟、来源与基线去重未证实，暂不准入；论文附件11张表为结果、预测和临床汇总，不是新PSG。另排除1条科研资助项目元数据，复核2个已知来源。待核查元数据2,709组；训练目录未变。[来源核查](evidence/round218_training_v2_source_reviews.json) · [测试文件证据](evidence/round218_ABED_native_sample_scope.json) · [后续工作](evidence/round218_progress_and_queue.json)。
+
+第219轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新核验4条完整DCSM EDF（2,359,187,176字节、619段睡眠分期），累计217/255；新核验1条DODO HDF（747,061,416字节），Dreem累计66/81，仍无所需四通道与呼吸事件标签。清点OSF原队列剩余38个项目的41个公开组件，完整校验34个文件：21个项目仅有综述、检索方案或提取表，17个项目没有公开文件；一个零字节附件单独标记。原84项OSF线索均已归入工作清单，不代表搜索完全部OSF。另核查2篇论文和SomnoDex完整目录存档，未发现可新增准入的原始采集。待核查元数据2,705组，训练目录未变。[来源核查](evidence/round219_training_v2_source_reviews.json) · [OSF文件证据](evidence/round219_OSF_content_scope.json) · [后续工作](evidence/round219_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
