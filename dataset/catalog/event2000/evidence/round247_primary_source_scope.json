@@ -1,0 +1,864 @@
+{
+  "round": 247,
+  "checked_UTC": "2026-12-03T11:09:14.507221+00:00",
+  "previous_goal_turn": "progress: eight new primary scopes and original-backed bounded ADC check changed authoritative worklist and evidence; zero acquisition gain.",
+  "fresh_resumed_audit_start": 246,
+  "resumed_turn": 2,
+  "source_reviews": [
+    {
+      "work_id": "HINT247_UBC_10368970",
+      "title": "Multisensor data fusion for sleep apnea monitoring and classification",
+      "source_url": "https://doi.library.ubc.ca/10.14288/1.0368970",
+      "status": "HOLD_PRIMARY_BROWSER_VERIFICATION_NO_RELEASE_MANIFEST",
+      "kind": "unresolved_document_lead",
+      "finding": "Current normal anonymous HTTPS response is HTTP200 but its title is Browser Verification | UBC Cybersecurity. It is not the thesis page or a file manifest. Cached official DOI abstract confirms clinical data were used, but does not name public original files or provenance. No access bypass attempted.",
+      "inspection_scope": "Bounded primary access/abstract check only; no native file manifest.",
+      "alias_keys": [
+        "doi:10.14288/1.0368970"
+      ]
+    },
+    {
+      "work_id": "HINT247_UNSW_3778",
+      "title": "Novel respiratory phenotyping to determine the effects of zopiclone on obstructive sleep apnoea",
+      "source_url": "https://hdl.handle.net/1959.4/63299",
+      "status": "STOP_EXACT_ITEM_THESIS_ATTACHMENT_ROUTE_NO_NATIVE_PSG_LISTED",
+      "kind": "related_artifact",
+      "finding": "The official exact item is a doctoral thesis and its complete public bundle/bitstream listing has one thesis PDF and one generated JPG thumbnail. No raw PSG signal files or respiratory-event annotation files are listed among this item's public attachments. The former 1062-byte HTML response was a normal DSpace application shell, not evidence of restricted access. The public metadata route is now resolved.",
+      "inspection_scope": "Complete official item/bundle/bitstream metadata after resolving normal DSpace application; no PDF body read.",
+      "alias_keys": [
+        "doi:10.26190/unsworks/3778"
+      ]
+    },
+    {
+      "work_id": "HINT247_STRAIN_BELT_210102595",
+      "title": "A Clinical Evaluation of a Low-Cost Strain Gauge Respiration Belt and Machine Learning to Detect Sleep Apnea",
+      "source_url": "https://arxiv.org/abs/2101.02595",
+      "status": "HOLD_PRIMARY_ABSTRACT_ONLY_NO_NATIVE_RELEASE",
+      "kind": "unresolved_document_lead",
+      "finding": "Official arXiv abstract establishes a clinical overnight experiment, reporting minute-level normal/apneic classification. Its visible entry lists paper PDF/HTML/source, not a named native signal/event release. Official HTML and the discovered final-publication DOI were inaccessible through web tools. Exact interval annotation provenance, adult composition, quartet and public use/access have not been established.49 is a reported paper count, not acquisition credit.",
+      "inspection_scope": "Bounded primary access/abstract check only; no native file manifest.",
+      "alias_keys": [
+        "doi:10.48550/arxiv.2101.02595"
+      ]
+    },
+    {
+      "work_id": "HINT247_CRAD_202440389",
+      "title": "Publisher-indexed sleep-stage and apnea-label collection paper",
+      "source_url": "https://doi.org/10.7544/issn1000-1239.202440389",
+      "status": "HOLD_INDEXED_PAPER_LEAD_CURRENT_PRIMARY_BODY_UNREAD",
+      "kind": "unresolved_document_lead",
+      "finding": "Indexed official publisher PDF excerpt refers to public sleep-stage datasetD1 and a collected datasetD2 with sleep-stage and apnea-event labels. No actual file-release link was exposed in the search excerpt.",
+      "inspection_scope": "Publisher indexed excerpt only; primary body unread. Not a scientific source exclusion.",
+      "alias_keys": [
+        "doi:10.7544/issn1000-1239.202440389"
+      ]
+    },
+    {
+      "work_id": "ARTIFACT247_SOMAS_108791",
+      "title": "SOMAS muscle-activity software and institutional article attachments",
+      "source_url": "https://cris.unibo.it/handle/11585/1047140",
+      "status": "STOPPED_CURRENT_ARTICLE_ATTACHMENTS_AND_SOFTWARE_NO_NATIVE_RELEASE",
+      "kind": "related_artifact",
+      "finding": "Institutional complete landing lists one main PDF, one DOCX supplement and one PDF manual. Linked complete software tree contains code, documentation and a ZIP; immutable README identifies ZIP as standalone executable plus splash image. No named public native PSG and human respiratory-event file manifest established for this route. This is not a conclusion about all possible releases of the clinical study.",
+      "inspection_scope": "Complete institutional attachment list and linked software tree/immutable README; document/ZIP bodies not inspected.",
+      "alias_keys": [
+        "doi:10.1016/j.sleep.2026.108791",
+        "url:https://hdl.handle.net/11585/1047140",
+        "url:https://github.com/macesari/somas"
+      ]
+    }
+  ],
+  "metadata_initial_review": {
+    "round": 247,
+    "checked_UTC": "2026-12-03T10:32:56.121419+00:00",
+    "task": "Three bounded unresolved DataCite institutional/clinical leads followed to normal primary routes",
+    "worklist_entries_at_identity_check": 1666,
+    "worklist_sha256": "f293ea565dfa9976768fbf02a1217f0fc4b7de1d48b426efebec29eae9a31161",
+    "identity_routes": {
+      "10.14288/1.0368970": [],
+      "10.26190/unsworks/3778": [],
+      "10.48550/arxiv.2101.02595": [],
+      "2101.02595": [],
+      "10.1016/j.smhl.2023.100373": []
+    },
+    "source_reviews": [
+      {
+        "work_id": "HINT247_UBC_10368970",
+        "family_key": "doi:10.14288/1.0368970",
+        "title": "Multisensor data fusion for sleep apnea monitoring and classification",
+        "source_url": "https://doi.library.ubc.ca/10.14288/1.0368970",
+        "status": "HOLD_PRIMARY_BROWSER_VERIFICATION_NO_RELEASE_MANIFEST",
+        "selection_basis": "Unresolved institutional thesis describing real clinical sleep recordings and apnea/sleep-stage classification; raw collection possibility assessed rather than requiring all-four channel keywords in metadata.",
+        "findings": "Current normal anonymous HTTPS response is HTTP200 but its title is Browser Verification | UBC Cybersecurity. It is not the thesis page or a file manifest. Cached official DOI abstract confirms clinical data were used, but does not name public original files or provenance. No access bypass attempted.",
+        "requests": [
+          {
+            "kind": "web_open",
+            "result": "Official DOI URL inaccessible via web reader"
+          },
+          {
+            "kind": "direct_anonymous_GET",
+            "result": "Complete31093byte browser-verification page, not primary scientific content",
+            "proof": {
+              "url": "https://doi.library.ubc.ca/10.14288/1.0368970",
+              "checked_UTC": "2026-12-03T10:29:55.985701+00:00",
+              "status": 200,
+              "final_url": "https://doi.library.ubc.ca/10.14288/1.0368970",
+              "bytes": 31093,
+              "sha256": "a37e5e5a8de4f5e5a706fdb3b9e95a6a062a957ba7b6549ad303a7bfec63a44c",
+              "complete": true
+            }
+          }
+        ],
+        "primary_requests_attempted": 2,
+        "metadata": {
+          "evidence_file": "round209/datacite_non_dataset_query1_page6.body.json",
+          "body_sha256": "5f585b48e8b6a4bb61de86e864da7d4470ceaf4934b4b2a6889ba2dfeb5aef4f",
+          "doi": "10.14288/1.0368970",
+          "provider_type": {
+            "schemaOrg": "ScholarlyArticle",
+            "resourceTypeGeneral": "Text",
+            "citeproc": "article-journal",
+            "bibtex": "article",
+            "ris": "RPRT",
+            "resourceType": "Text"
+          },
+          "contentUrl": null,
+          "relatedIdentifiers": [],
+          "scope": "Previously fetched full DataCite response inspected locally this round; not a newly downloaded provider manifest."
+        },
+        "next_action": "Park pending a normal accessible official thesis/attachment listing or independently named data release. A browser-verification page does not prove no data or restricted research access.",
+        "source_gate_pass": false,
+        "distinct_source_exclusion_credit": 0
+      },
+      {
+        "work_id": "HINT247_UNSW_3778",
+        "family_key": "doi:10.26190/unsworks/3778",
+        "title": "Novel respiratory phenotyping to determine the effects of zopiclone on obstructive sleep apnoea",
+        "source_url": "https://hdl.handle.net/1959.4/63299",
+        "status": "HOLD_SPA_ONLY_NO_PRIMARY_FILE_MANIFEST",
+        "selection_basis": "Unresolved university dissertation describes overnight PSG and respiratory physiology studies; potential adult native collection considered without channel-keyword filtering.",
+        "findings": "Normal handle resolution reaches official UNSWorks but the complete1062byte response is only a DSpace client shell, with no item or file content. Live DataCite webreader request failed. Cached official DOI record describes clinical overnight studies and is typed doctoral thesis; it has no contentUrl or relatedIdentifier download pointer. Missing metadata links do not establish absent raw data.",
+        "requests": [
+          {
+            "kind": "web_open",
+            "result": "Handle URL inaccessible via web reader"
+          },
+          {
+            "kind": "direct_anonymous_GET",
+            "result": "OfficialDSpace shell only",
+            "proof": {
+              "url": "https://hdl.handle.net/1959.4/63299",
+              "checked_UTC": "2026-12-03T10:29:55.986463+00:00",
+              "status": 200,
+              "final_url": "https://unsworks.unsw.edu.au/handle/1959.4/63299",
+              "bytes": 1062,
+              "sha256": "dbd3c5e4afeef99bc2f2d48001655c4bf62d4424241d5e238e666aee1531e44a",
+              "complete": true
+            }
+          },
+          {
+            "kind": "public_DataCite_webreader",
+            "url": "https://api.datacite.org/dois/10.26190/unsworks/3778",
+            "result": "Inaccessible via tool; no fetched body"
+          }
+        ],
+        "primary_requests_attempted": 3,
+        "metadata": {
+          "evidence_file": "round209/datacite_non_dataset_query1_page5.body.json",
+          "body_sha256": "476d086ab202fbf8ffc6b0db1c7cabf70e83b65bd17e83e85ff1e53a592ef52d",
+          "doi": "10.26190/unsworks/3778",
+          "provider_type": {
+            "schemaOrg": "Thesis",
+            "resourceTypeGeneral": "Dissertation",
+            "citeproc": "thesis",
+            "bibtex": "phdthesis",
+            "ris": "THES",
+            "resourceType": "doctoral thesis"
+          },
+          "contentUrl": null,
+          "relatedIdentifiers": [],
+          "scope": "Previously fetched full DataCite response inspected locally this round; not a newly downloaded provider manifest."
+        },
+        "next_action": "Park until an ordinary official item/file listing is accessible or a named public original data link is found. Do not download whole thesis or retry unchanged shell as if it were a manifest.",
+        "source_gate_pass": false,
+        "distinct_source_exclusion_credit": 0
+      },
+      {
+        "work_id": "HINT247_STRAIN_BELT_210102595",
+        "family_key": "doi:10.48550/arxiv.2101.02595",
+        "title": "A Clinical Evaluation of a Low-Cost Strain Gauge Respiration Belt and Machine Learning to Detect Sleep Apnea",
+        "source_url": "https://arxiv.org/abs/2101.02595",
+        "status": "HOLD_PRIMARY_ABSTRACT_ONLY_NO_NATIVE_RELEASE",
+        "selection_basis": "Unresolved clinical study has49overnight recordings and respiratory-event analysis; assessed as a possible small primary cohort, not as an assumed open dataset.",
+        "findings": "Official arXiv abstract establishes a clinical overnight experiment, reporting minute-level normal/apneic classification. Its visible entry lists paper PDF/HTML/source, not a named native signal/event release. Official HTML and the discovered final-publication DOI were inaccessible through web tools. Exact interval annotation provenance, adult composition, quartet and public use/access have not been established.49 is a reported paper count, not acquisition credit.",
+        "requests": [
+          {
+            "kind": "official_arXiv_abstract_webreader",
+            "result": "173-line primary abstract entry read, no independent raw-page hash"
+          },
+          {
+            "kind": "official_arXiv_HTML",
+            "url": "https://arxiv.org/html/2101.02595v1",
+            "result": "Inaccessible via tool"
+          },
+          {
+            "kind": "publisher_DOI",
+            "url": "https://doi.org/10.1016/j.smhl.2023.100373",
+            "result": "Inaccessible via tool"
+          }
+        ],
+        "primary_requests_attempted": 3,
+        "possible_final_publication": {
+          "doi": "10.1016/j.smhl.2023.100373",
+          "identity_strength": "Matching title/authors in secondary bibliographic discovery; publisher landing could not be independently read. Do not merge raw cohorts on this evidence."
+        },
+        "next_action": "Park abstract lead. Revisit only with primary data availability or actual author/provider original-file release; no sample plan is justified yet.",
+        "source_gate_pass": false,
+        "distinct_source_exclusion_credit": 0
+      }
+    ],
+    "complete_small_response_bodies": 2,
+    "complete_native_file_manifests": 0,
+    "source_confirmation_passed": 0,
+    "new_admitted_records": 0,
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "new_distinct_source_exclusions": 0,
+    "new_related_artifact_stops": 0,
+    "unresolved_document_leads": 3,
+    "sample_plan_prepared": false,
+    "sample_plan_reason": "None established application-free original quartet plus human event file manifest.",
+    "scope_limits": "No globalprovider exhaustion or scientific dataset exclusion. HTTP200 browser verification and client shells are explicitly not valid source pages. No raw signals, binaries, large theses, browser bypass, author contact or code execution; no repo/goal changes.",
+    "targeted_discovery_queries": [
+      "\"Multisensor data fusion for sleep apnea monitoring and classification\" UBC",
+      "\"Novel respiratory phenotyping\" zopiclone data thesis",
+      "\"A Clinical Evaluation of a Low-Cost Strain Gauge\" data available dataset"
+    ]
+  },
+  "UNSW_followthrough_supersedes_initial_SPA_hold": {
+    "round": 247,
+    "checked_UTC": "2026-12-03T10:43:15.708417+00:00",
+    "work_id": "HINT247_UNSW_3778",
+    "family_key": "10.26190/unsworks/3778",
+    "doi": "https://doi.org/10.26190/unsworks/3778",
+    "handle": "1959.4/63299",
+    "title": "Novel respiratory phenotyping to determine the effects of zopiclone on obstructive sleep apnoea",
+    "item_uuid": "99688921-41da-4810-b3d7-8afd4d173e10",
+    "item_url": "https://unsworks.unsw.edu.au/server/api/core/items/99688921-41da-4810-b3d7-8afd4d173e10",
+    "route_provenance": "Previously observed HTML script -> literal assets/config.json -> configured REST API root -> returned PID template -> actual item/bundles/bitstreams HAL links. No guessed endpoint or access bypass.",
+    "api_discovery_evidence_report": "unsw_manifest_followthrough.json",
+    "followthrough_logical_request_operations": 4,
+    "request_count_scope": "Four metadata GET operations after prior API discovery; PID lookup followed a normal HTTP redirect to the item. This is not an exact wire-transaction count.",
+    "response_evidence": [
+      {
+        "operation": 1,
+        "url": "https://unsworks.unsw.edu.au/server/api/pid/find?id=1959.4%2F63299",
+        "final_url": "https://unsworks.unsw.edu.au/server/api/core/items/99688921-41da-4810-b3d7-8afd4d173e10",
+        "status": 200,
+        "checked_UTC": "2026-12-03T10:39:41.792288+00:00",
+        "bytes": 10886,
+        "sha256": "7f345317e0115eaaf8220408ecde464903656239de9b347cae1fd27c7ae23123",
+        "complete": true,
+        "response_filename": "unsw_exact_pid.body",
+        "receipt_filename": "unsw_exact_pid.receipt.json"
+      },
+      {
+        "operation": 2,
+        "url": "https://unsworks.unsw.edu.au/server/api/core/items/99688921-41da-4810-b3d7-8afd4d173e10/bundles",
+        "final_url": "https://unsworks.unsw.edu.au/server/api/core/items/99688921-41da-4810-b3d7-8afd4d173e10/bundles",
+        "status": 200,
+        "checked_UTC": "2026-12-03T10:40:13.599081+00:00",
+        "bytes": 2277,
+        "sha256": "677e7023a04cf126bfa08d14b4e92dfabc1e9311b84f8ad0d384a32fde5f7d50",
+        "complete": true,
+        "response_filename": "unsw_exact_bundles.body",
+        "receipt_filename": "unsw_exact_bundles.receipt.json"
+      },
+      {
+        "operation": 3,
+        "url": "https://unsworks.unsw.edu.au/server/api/core/bundles/065c3754-42a6-49c5-a63a-bed4ffa80b63/bitstreams",
+        "final_url": "https://unsworks.unsw.edu.au/server/api/core/bundles/065c3754-42a6-49c5-a63a-bed4ffa80b63/bitstreams",
+        "status": 200,
+        "checked_UTC": "2026-12-03T10:40:37.000070+00:00",
+        "bytes": 2352,
+        "sha256": "9d9ced5b863af8216f4cc906ab548ed296cd750c5e1596c4754356affcb13d03",
+        "complete": true,
+        "response_filename": "unsw_exact_original.body",
+        "receipt_filename": "unsw_exact_original.receipt.json"
+      },
+      {
+        "operation": 4,
+        "url": "https://unsworks.unsw.edu.au/server/api/core/bundles/9fcc0021-73c1-47ed-8210-ec80ae4b6eb4/bitstreams",
+        "final_url": "https://unsworks.unsw.edu.au/server/api/core/bundles/9fcc0021-73c1-47ed-8210-ec80ae4b6eb4/bitstreams",
+        "status": 200,
+        "checked_UTC": "2026-12-03T10:40:37.000672+00:00",
+        "bytes": 2205,
+        "sha256": "f4abe3e2a112db556b48e447f73bd3852454af3b227cece3623f62da16157e89",
+        "complete": true,
+        "response_filename": "unsw_exact_thumbnail.body",
+        "receipt_filename": "unsw_exact_thumbnail.receipt.json"
+      }
+    ],
+    "manifest_complete_for_public_exact_item": true,
+    "bundle_pagination": {
+      "number": 0,
+      "size": 20,
+      "totalPages": 1,
+      "totalElements": 2
+    },
+    "manifest": [
+      {
+        "bundle_name": "ORIGINAL",
+        "bundle_uuid": "065c3754-42a6-49c5-a63a-bed4ffa80b63",
+        "manifest_url": "https://unsworks.unsw.edu.au/server/api/core/bundles/065c3754-42a6-49c5-a63a-bed4ffa80b63/bitstreams",
+        "page": {
+          "number": 0,
+          "size": 20,
+          "totalPages": 1,
+          "totalElements": 1
+        },
+        "files": [
+          {
+            "name": "public version.pdf",
+            "uuid": "78857ca5-8179-45cb-b1ed-1d0c417b6b50",
+            "bytes": 2838866,
+            "provider_checksum": {
+              "checkSumAlgorithm": "MD5",
+              "value": "8bfa612ac1d7d02fcfa9db1e1ce4d2f9"
+            },
+            "content_url_observed_not_downloaded": "https://unsworks.unsw.edu.au/server/api/core/bitstreams/78857ca5-8179-45cb-b1ed-1d0c417b6b50/content"
+          }
+        ]
+      },
+      {
+        "bundle_name": "THUMBNAIL",
+        "bundle_uuid": "9fcc0021-73c1-47ed-8210-ec80ae4b6eb4",
+        "manifest_url": "https://unsworks.unsw.edu.au/server/api/core/bundles/9fcc0021-73c1-47ed-8210-ec80ae4b6eb4/bitstreams",
+        "page": {
+          "number": 0,
+          "size": 20,
+          "totalPages": 1,
+          "totalElements": 1
+        },
+        "files": [
+          {
+            "name": "public version.pdf.jpg",
+            "uuid": "9549d2ce-ba96-46e1-b471-0482cbda164a",
+            "bytes": 5884,
+            "provider_checksum": {
+              "checkSumAlgorithm": "MD5",
+              "value": "6cb03fe911acdf8f6ec7cd477fa782ce"
+            },
+            "content_url_observed_not_downloaded": "https://unsworks.unsw.edu.au/server/api/core/bitstreams/9549d2ce-ba96-46e1-b471-0482cbda164a/content"
+          }
+        ]
+      }
+    ],
+    "status": "STOP_EXACT_ITEM_THESIS_ATTACHMENT_ROUTE_NO_NATIVE_PSG_LISTED",
+    "classification": "RELATED_THESIS_AND_THUMBNAIL_ONLY",
+    "findings": [
+      "The official exact item is a doctoral thesis and its complete public bundle/bitstream listing has one thesis PDF and one generated JPG thumbnail.",
+      "No raw PSG signal files or respiratory-event annotation files are listed among this item's public attachments.",
+      "The former 1062-byte HTML response was a normal DSpace application shell, not evidence of restricted access. The public metadata route is now resolved."
+    ],
+    "limits": [
+      "Conclusion is restricted to this exact item's publicly returned attachment manifest. It does not establish that the underlying research or institution has no separately released dataset.",
+      "The PDF, thumbnail and any potential embedded objects were not downloaded or inspected; no original clinical recordings were requested.",
+      "The public thesis license does not establish a license for unlisted clinical raw data."
+    ],
+    "next_action": "Close this exact attachment route. Reopen only for a newly observed native data-release link or a separate authoritative record; do not count participant numbers from thesis metadata as available recordings.",
+    "source_gate_pass": false,
+    "raw_records_downloaded": 0,
+    "source_sampling_ready": false,
+    "experiment_ready_additions": 0,
+    "distinct_source_exclusion_credit": 0,
+    "route_exclusion_credit": 1,
+    "original_report_preserved": "metadata_agent.json is unchanged; this report supersedes only the unresolved UNSW exact-file-manifest aspect."
+  },
+  "institutional_review": {
+    "round": 247,
+    "checked_UTC": "2026-12-03T10:32:12.219Z",
+    "scope": "Eight bounded institutional/data-centre queries outside GitHub, followed only by small public-document checks. No original signal payloads acquired.",
+    "identity_snapshot": {
+      "worklist_entries": 1666,
+      "identity_keys": 3308
+    },
+    "queries": [
+      "site:ncmi.cn 睡眠 呼吸暂停 数据",
+      "site:scidb.cn \"呼吸暂停\" \"数据\"",
+      "site:radar-service.eu polysomnography OR \"sleep apnea\"",
+      "site:data.4tu.nl \"respiration\" \"sleep\"",
+      "\"睡眠呼吸\" \"数据集\" \"共享\"",
+      "\"多导睡眠\" \"数据\" site:ncmi.cn",
+      "\"polysomnography\" site:dataverse.harvard.edu OR site:dataverse.nl OR site:researchdata.nus.edu.sg -WASN36 -rf_polysomnography",
+      "\"sleep apnea\" site:radar.kit.edu OR site:radar4kit.kit.edu OR site:data.uni-hannover.de"
+    ],
+    "new_document_leads": [
+      {
+        "identifier": "10.7544/issn1000-1239.202440389",
+        "type": "Paper lead only; no new clinical dataset identity established",
+        "source_url": "https://doi.org/10.7544/issn1000-1239.202440389",
+        "publisher_pdf_url": "https://crad.ict.ac.cn/cn/article/pdf/preview/10.7544/issn1000-1239.202440389.pdf",
+        "identity_matches": [],
+        "discovery_evidence": "Indexed official publisher PDF excerpt refers to public sleep-stage datasetD1 and a collected datasetD2 with sleep-stage and apnea-event labels. No actual file-release link was exposed in the search excerpt.",
+        "primary_requests": [
+          {
+            "url": "https://doi.org/10.7544/issn1000-1239.202440389",
+            "method": "web.open",
+            "result": "Tool reports inaccessible; no independent HTTPstatus/body proof"
+          },
+          {
+            "url": "https://crad.ict.ac.cn/cn/article/pdf/preview/10.7544/issn1000-1239.202440389.pdf",
+            "method": "web.find 数据集",
+            "result": "Tool reports inaccessible"
+          },
+          {
+            "url": "https://crad.ict.ac.cn/cn/article/pdf/preview/10.7544/issn1000-1239.202440389.pdf",
+            "method": "web.find http",
+            "result": "Tool reports inaccessible"
+          }
+        ],
+        "status": "HOLD_INDEXED_PAPER_LEAD_CURRENT_PRIMARY_BODY_UNREAD",
+        "source_gate_pass": false,
+        "native_quartet_evidence": false,
+        "manual_interval_file_evidence": false,
+        "application_free_file_manifest": false,
+        "independent_source_exclusion_credit": 0,
+        "new_record_credit": 0,
+        "next_action": "Do not download or infer cohort size. Needs an actual author/publisher public native-file and annotation manifest; paper label wording alone is not enough. Failed web reader is not proof data are absent or restricted."
+      }
+    ],
+    "portal_scope": [
+      {
+        "source_url": "https://www.ncmi.cn/phda/browse.html",
+        "name": "National Population Health Data Center public catalogue",
+        "status": "PORTAL_LOOKUP_INCONCLUSIVE",
+        "official_reader_scope": "257-line page includes search controls and access classes. The displayed zero records appear in a dynamic unpopulated shell; no claim there are zero sleep datasets.",
+        "access_classes_observed": "Public-sharing entries permit downloads; agreement-sharing entries require application; not-shared entries expose only examples. These are portal definitions, not a determination for any specific sleep study.",
+        "direct_http_check": {
+          "result": "HTTP403",
+          "evidence_file": "institutions_ncmi_http.json",
+          "body_saved": false
+        },
+        "native_dataset_manifest_seen": false,
+        "next_action": "A concrete catalogue dataset/detail identifier or ordinary accessible search result is needed. No bypass, login, application or further endpoint guessing performed."
+      }
+    ],
+    "known_routes": [
+      {
+        "source_url": "https://www.respiai.com/data",
+        "work_id": "PRIMARY-RESPIAI_COOPERATION",
+        "existing_status": "EXCLUDED_PROVIDER_REQUIRES_RESEARCH_COOPERATION_OR_DUA",
+        "this_turn": "Official page repeats proprietary abdominal-patch/PSG-reference cooperation model. No new public files established; old decision unchanged."
+      },
+      {
+        "source_url": "https://zs.njust.edu.cn/6e/b4/c12822a356020/page.htm",
+        "work_id": "PRIMARY-RESSLEEPNET4",
+        "canonical_source": "https://doi.org/10.1038/s41467-025-64340-y",
+        "existing_status": "EXCLUDED_ALL4_FILES_SINGLE_SIGNAL_NO_EVENT_INTERVALS",
+        "this_turn": "University press page explicitly identifies existing ResSleepNet. Large research-night count is analysis scope, not a new public original-record release; no reopened manifest."
+      },
+      {
+        "source_url": "https://sleepdata.org/",
+        "this_turn": "Third-party search hits route to existing NSRR cohorts; not fetched or counted."
+      }
+    ],
+    "related_search_only_artifacts": [
+      {
+        "source_url": "https://www.ndls.org.cn/standard/detail/6f3e8ec05c0f53078ae98c8062b974b8",
+        "identifier": "T/CRHA177-2025",
+        "finding": "Standard/data-element specification for research medical records, not a released original PSG cohort. Search-only triage; no scientificsource exclusion credit."
+      },
+      {
+        "source_url": "https://www.ncmi.cn/dataDetails/downloadBatch.html?dataType=2&data_set_id=6440&type=date_set",
+        "finding": "Indexed file listing contains a Shanxi medical-student sleep-quality sample workbook and dictionary. No native quartet/manual intervals established; not a qualified acquisition source. Not downloaded."
+      }
+    ],
+    "process_limitations": "The identity shell read and subsequent web opens were issued within the same orchestrator call; two known pages (Respi.AI/ResSleepNet) were consequently reread before adaptive routing, yielding no material new evidence and no counters. Do not repeat. One initial PowerShell quoting failure occurred before any network request; corrected via a local data-fetch script. NCMI direct request then403. No inferred global/platform exhaustion.",
+    "accounting": {
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "new_source_passes": 0,
+      "clinical_sources_verified": 0,
+      "new_scientific_source_exclusions": 0,
+      "new_unresolved_paper_leads": 1,
+      "portal_diagnostics": 1,
+      "raw_payload_downloads": 0
+    },
+    "budget": {
+      "queries": 8,
+      "query_limit": 8,
+      "new_clinical_candidate_limit": 3,
+      "new_clinical_candidates_established": 0,
+      "new_document_leads": 1,
+      "primary_requests_for_document_lead": 3,
+      "primary_requests_for_ncmi_portal": 2
+    },
+    "unmodified": [
+      "Git repositories",
+      "worklist",
+      "goal status",
+      "experiment_ready",
+      "held source release states"
+    ],
+    "source_constraints_unchanged": "Native Flow/SpO2/Thor/Abdo plus human event onset/duration, adult original records, application-free lawful access; no sampling before source pass."
+  },
+  "paper_review": {
+    "schema": "bounded_paper_attached_sleep_event_search_v1",
+    "round": 247,
+    "checked_UTC": "2026-12-03T10:31:10.668514+00:00",
+    "status": "EIGHT_QUERIES_NO_NEW_ELIGIBLE_ORIGINAL_MANIFEST_ONE_NEW_PAPER_ROUTES_TO_KNOWN_RELEASE",
+    "constraints": {
+      "max_queries": 8,
+      "max_new_candidates": 3,
+      "max_primary_requests_per_candidate": 3,
+      "full_native_downloads": false,
+      "scope": "Adult overnight native Flow/SpO2/Thor/Abdo plus human apnea/hypopnea onset-duration labels; application-free lawful public availability. Existing stopped releases not reopened without material new evidence."
+    },
+    "routing_snapshot": {
+      "worklist_entries": 1666,
+      "worklist_sha256": "f293ea565dfa9976768fbf02a1217f0fc4b7de1d48b426efebec29eae9a31161",
+      "source_identity_index_sha256": "d572bac34870936d6e8323ae85b1c57bc498c8ddb925143e1e2fc8f9a32a4bab",
+      "route_matches": {
+        "6683807": [
+          {
+            "work_id": "PRIMARY-SLEEP_PPG43",
+            "status": "EXCLUDED_ALL43_MISSING_SPO2_THOR_ABDO_EVENTS",
+            "source_url": "https://figshare.com/articles/dataset/sleepData_mat/6683807"
+          }
+        ],
+        "64340-y": [
+          {
+            "work_id": "PRIMARY-RESSLEEPNET4",
+            "status": "EXCLUDED_ALL4_FILES_SINGLE_SIGNAL_NO_EVENT_INTERVALS",
+            "source_url": "https://github.com/zhuangzx1127/ResSleepNet"
+          }
+        ],
+        "ResSleepNet": [
+          {
+            "work_id": "PRIMARY-RESSLEEPNET4",
+            "status": "EXCLUDED_ALL4_FILES_SINGLE_SIGNAL_NO_EVENT_INTERVALS",
+            "source_url": "https://github.com/zhuangzx1127/ResSleepNet"
+          }
+        ],
+        "24793680": [
+          {
+            "work_id": "PRIMARY-FIGSHARE_24793680",
+            "status": "NOT_ADMITTED_CLINICAL_SUMMARIES_SUPPLEMENTS_OR_SOFTWARE",
+            "source_url": "https://figshare.com/articles/dataset/Diagnostic_accuracy_of_three_screening_questionnaires_for_predicting_moderate_to_severe_obstructive_sleep_apnea_in_patients_with_morbid_obesity/24793680"
+          }
+        ],
+        "24886644": [
+          {
+            "work_id": "PRIMARY-FIGSHARE_24886644",
+            "status": "EXCLUDED_CLINICAL_QUALITY_OF_LIFE_TABLE",
+            "source_url": "https://api.figshare.com/v2/articles/24886644"
+          }
+        ],
+        "simulated apnoea": [
+          {
+            "work_id": "DC-9c9641a3379e",
+            "status": "EXCLUDED_60S_VOLUNTARY_BREATH_HOLD_PROTOCOL",
+            "source_url": "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/"
+          },
+          {
+            "work_id": "SOURCE-39fed39ea325",
+            "status": "ALIAS_SIM_APNOEA_NOT_ADDITIONAL_ORIGINAL_COHORT",
+            "source_url": "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/"
+          }
+        ],
+        "Snorefox": [
+          {
+            "work_id": "PRIMARY-SNOREFOX_SCREENING_3364",
+            "status": "EXCLUDED_REQUEST_ONLY_SMARTPHONE_SCREENING",
+            "source_url": "https://www.mdpi.com/2075-4418/16/20/3364"
+          }
+        ],
+        "MIT-BIH": [
+          {
+            "work_id": "DC-b33e75a50e2a",
+            "status": "EXCLUDED_FULL_NATIVE_REVIEW_NO_COMPLETE_QUARTET",
+            "source_url": "https://physionet.org/content/slpdb/1.0.0/"
+          },
+          {
+            "work_id": "GITHUB-afshaankhan/AI_Sleep_Apnea_Detector",
+            "status": "HOLD_NONCURRENT_CHANNELS_SOURCE_LINK_CONFLICT",
+            "source_url": "https://github.com/afshaankhan/AI_Sleep_Apnea_Detector/blob/main/README.md"
+          },
+          {
+            "work_id": "GITHUB-sadafsf/Sleep-Apnea-Detection-Using-EEG",
+            "status": "ALIAS_MITBIH_PSG",
+            "source_url": "https://github.com/sadafsf/Sleep-Apnea-Detection-Using-EEG/blob/main/README.md"
+          },
+          {
+            "work_id": "GITHUB-MinaMoazami/SleepApnea-Classification-ECG",
+            "status": "HOLD_ECG_MODEL_NO_PUBLIC_ORIGINAL_EXPORT",
+            "source_url": "https://github.com/MinaMoazami/SleepApnea-Classification-ECG/blob/main/README.md"
+          },
+          {
+            "work_id": "DC-bc13a03164c0",
+            "status": "EXCLUDED_MIT_BIH_SLP60_DERIVATIVE_MISSING_QUARTET",
+            "source_url": "https://physionet.org/content/santa-fe/"
+          },
+          {
+            "work_id": "GITHUB-sykolabs/Neuro-Sleep-Dataset",
+            "status": "ALIAS_EXISTING_SINGLE_EEG_FEATURE_PIPELINE",
+            "source_url": "https://github.com/sykolabs/Neuro-Sleep-Dataset"
+          },
+          {
+            "work_id": "GITHUB-prajitham/NocturNet",
+            "status": "ALIAS_PHYSIONET2018_UCDDB_MITBIH",
+            "source_url": "https://github.com/prajitham/NocturNet"
+          },
+          {
+            "work_id": "GITHUB-Yuuuu-YW/OSA",
+            "status": "ALIAS_MITBIH_SLPDB_FEATURE_SMOKE_TEST",
+            "source_url": "https://github.com/Yuuuu-YW/OSA"
+          },
+          {
+            "work_id": "GITHUB-Visper22/Sleep-Disorders-Datasets",
+            "status": "ALIAS_NINE_PREVIOUSLY_REVIEWED_DATASET_REFERENCES",
+            "source_url": "https://github.com/Visper22/Sleep-Disorders-Datasets"
+          },
+          {
+            "work_id": "GH141-PHYSIO_SIGNAL_LAB",
+            "status": "EXISTING_FANTASIA_SLEEPEDF_MITBIH_ANALYSIS",
+            "source_url": "https://github.com/Yikuan-Yan/Physiological-Signal-Analysis"
+          },
+          {
+            "work_id": "GH145-SOMNIBEAT",
+            "status": "ALIAS_EXISTING_PHYSIONET_COHORTS_AND_RR_DEMOS",
+            "source_url": "https://github.com/handue/somnibeat"
+          },
+          {
+            "work_id": "GITHUB-Kushkusum/QML-for-Sleep-Apnea-detection-",
+            "status": "ALIAS_SLPDB_SINGLE_EEG_QUANTUM_MODEL",
+            "source_url": "https://github.com/Kushkusum/QML-for-Sleep-Apnea-detection-"
+          },
+          {
+            "work_id": "PRIMARY-ZENODO_23413248",
+            "status": "EXCLUDED_PAPER_EXISTING_MITBIH_POLYSOMNOGRAPHIC",
+            "source_url": "https://zenodo.org/records/23413248"
+          }
+        ],
+        "60xk-ky06": [],
+        "112711": [],
+        "Respiratory and oxygen saturation": [],
+        "67970-4": [],
+        "43450-5": [],
+        "106461": [],
+        "109273": [],
+        "sleh.2025.09.002": []
+      }
+    },
+    "queries": [
+      "\"polysomnography\" \"respiratory events\" \"supplementary data\" EDF dataset download",
+      "\"sleep apnea\" dataset \"thoracic\" \"abdominal\" \"figshare\"",
+      "\"polysomnography\" \"annotations\" \"Mendeley Data\" respiratory",
+      "\"sleep apnea\" \"raw data\" \"Dryad\"",
+      "\"polysomnography\" \"Data in Brief\" \"respiratory\"",
+      "\"sleep apnea\" \"underlying data\" \"figshare\"",
+      "\"sleep\" \"apnea\" \"4TU\" dataset",
+      "\"sleep apnea\" \"thoracic\" dataset \"supplementary material\" -site:github.com -site:researchgate.net -site:pubmed.ncbi.nlm.nih.gov -site:pmc.ncbi.nlm.nih.gov"
+    ],
+    "query_count": 8,
+    "explicit_GitHub_queries": 0,
+    "primary_page_reviews": [
+      {
+        "title": "Respiratory and oxygen saturation data for improved modelling and detection of obstructive sleep apnoea",
+        "paper_doi": "10.1016/j.dib.2026.112711",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13084564/",
+        "data_doi": "10.13026/60xk-ky06",
+        "new_paper_identity_before_body": true,
+        "new_dataset_identity_after_body": false,
+        "primary_requests": 1,
+        "primary_body_read": true,
+        "body_scope": "Full primary PMC article, 320 parsed lines; not a raw release payload.",
+        "observations": "Article identifies twenty healthy adults performing eight 60-second controlled trials with voluntary breath holds. Its data table describes neck optical waveforms, airway gauge/differential pressures and demographic averages of finger oxygen saturation. It links a PhysioNet simulated-apnoea release. This protocol and release title match the previously excluded SIM_APNOEA family. No overnight native respiratory quartet or clinical sleep event annotation release is established.",
+        "canonical_work_id": "DC-9c9641a3379e",
+        "existing_alias_work_id": "SOURCE-39fed39ea325",
+        "routing_status": "NEW_PAPER_ALIAS_KNOWN_SIMULATED_APNOEA_RELEASE_NOT_REOPENED",
+        "exact_DOI_redirect_reverified": false,
+        "identity_scope": "Primary title/protocol/cohort match to existing original-release evidence; no fresh waveform fingerprint or redirect request.",
+        "release_manifest_fetched": false,
+        "new_native_signal_bytes": 0,
+        "new_native_annotation_bytes": 0,
+        "source_gate_pass": false,
+        "distinct_source_exclusion_credit": 0
+      }
+    ],
+    "search_only_fast_routes": [
+      {
+        "source_url": "https://figshare.com/articles/dataset/sleepData_mat/6683807",
+        "canonical_work_id": "PRIMARY-SLEEP_PPG43",
+        "disposition": "Known pediatric 20-minute PPG/airflow source; not reopened."
+      },
+      {
+        "source_url": "https://doi.org/10.1038/s41467-025-64340-y",
+        "canonical_work_id": "PRIMARY-RESSLEEPNET4",
+        "disposition": "Known single-signal examples; not reopened."
+      },
+      {
+        "source_url": "https://www.nature.com/articles/s41597-026-06747-w",
+        "known_source": "iSLEEPS",
+        "disposition": "Known admitted/held original cohort; no distinct source."
+      },
+      {
+        "source_url": "https://www.nature.com/articles/s41597-022-01272-y",
+        "known_source": "OSASUD",
+        "disposition": "Known cohort; no distinct source."
+      },
+      {
+        "source_url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2021.685766/full",
+        "canonical_work_id": "PAPER245_LEUVEN_685766",
+        "disposition": "Unchanged known author-request source; not reopened."
+      },
+      {
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13703860/",
+        "canonical_work_id": "PRIMARY-SNOREFOX_SCREENING_3364",
+        "disposition": "Snorefox screening family already reviewed; no body reopened, no public native release evidence from search result."
+      },
+      {
+        "source_url": "https://figshare.com/s/08009ff4301370a5f58d",
+        "known_source": "MIT-BIH slpdb",
+        "disposition": "Search-indexed F1000 paper explicitly derives raw polysomnography from MIT-BIH. No derived supplement fetched or additional-original credit."
+      },
+      {
+        "source_url": "https://doi.org/10.6084/m9.figshare.24793680.v1",
+        "canonical_work_id": "PRIMARY-FIGSHARE_24793680",
+        "disposition": "Known questionnaire/clinical table; not reopened."
+      },
+      {
+        "source_url": "https://doi.org/10.6084/m9.figshare.24886644.v1",
+        "canonical_work_id": "PRIMARY-FIGSHARE_24886644",
+        "disposition": "Known quality-of-life table; not reopened."
+      },
+      {
+        "source_url": "https://www.nature.com/articles/s41467-023-43450-5",
+        "disposition": "Search-indexed experiment is an adaptation/daytime nap with EEG/thermistor respiration; no whole-night quartet/manual-event manifest shown. No candidate or native exclusion asserted from snippet."
+      },
+      {
+        "source_url": "https://doi.org/10.1016/j.dib.2020.106461",
+        "disposition": "Search-indexed supplemental cardiac pacing clinical figures/statistics; no qualifying native manifest shown. No body reopened."
+      },
+      {
+        "source_url": "https://www.sleephealthjournal.org/article/S2352-7218%2825%2900210-4/pdf",
+        "disposition": "Indexed text already states author-request PSG. Stopped before primary follow-up; no newly verified source-exclusion credit."
+      },
+      {
+        "source_url": "https://academic.oup.com/jamiaopen/article/5/1/ooab117/6503824",
+        "disposition": "EHR case/control phenotype labels; no native event quartet indication, excluded from candidate follow-up."
+      }
+    ],
+    "new_concrete_original_release_candidates": 0,
+    "new_primary_paper_aliases": 1,
+    "source_gate_passed": 0,
+    "native_samples_validated": 0,
+    "sampling_plan": null,
+    "sampling_plan_reason": "No new release passed source gate. Do not download trial signals, table supplements or known release payloads.",
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "new_distinct_source_exclusions": 0,
+    "new_source_holds": 0,
+    "new_signal_bytes_downloaded": 0,
+    "new_annotation_bytes_downloaded": 0,
+    "repository_edits": 0,
+    "goal_edits": 0,
+    "limitations": "Eight queries are a bounded reassessment, not an exhaustive proof that no suitable dataset exists. Search-only results are not treated as verified file manifests. The one newly opened paper points to a previously reviewed family and supplies no material reopening evidence."
+  },
+  "root_review": {
+    "round": 247,
+    "checked_UTC": "2026-12-03T10:36:41.695698+00:00",
+    "root_query_count": 6,
+    "identity_check_snapshot_worklist": 1666,
+    "new_related_artifact": {
+      "work_id": "ARTIFACT247_SOMAS_108791",
+      "title": "SOMAS muscle-activity software and institutional article attachments",
+      "source_url": "https://cris.unibo.it/handle/11585/1047140",
+      "status": "STOPPED_CURRENT_ARTICLE_ATTACHMENTS_AND_SOFTWARE_NO_NATIVE_RELEASE",
+      "finding": "Institutional complete landing lists one main PDF, one DOCX supplement and one PDF manual. Linked complete software tree contains code, documentation and a ZIP; immutable README identifies ZIP as standalone executable plus splash image. No named public native PSG and human respiratory-event file manifest established for this route. This is not a conclusion about all possible releases of the clinical study.",
+      "files": [
+        {
+          "name": "Cesari2026.pdf",
+          "displayed_size": "3.07 MB",
+          "role": "main paper"
+        },
+        {
+          "name": "Cesari2026_Suppl1.docx",
+          "displayed_size": "26.57 kB",
+          "role": "supplement; body not inspected"
+        },
+        {
+          "name": "Cesari2026_Suppl2.pdf",
+          "displayed_size": "722.86 kB",
+          "role": "supplement; body not inspected"
+        }
+      ],
+      "proof": {
+        "institutional_landing": {
+          "url": "https://cris.unibo.it/handle/11585/1047140",
+          "checked_UTC": "2026-12-03T10:31:16.694745+00:00",
+          "scope": "Official landing and attached-file listing only; no PSG or annotation payload.",
+          "status": 200,
+          "bytes": 64532,
+          "sha256": "40da794ec28381184e244abc6b01428d80156a9864a136c176b25c5eb8bef886",
+          "complete": true,
+          "final_url": "https://cris.unibo.it/handle/11585/1047140"
+        },
+        "github_tree_sha": "bfd2ca741baa9b42d5f941ac31c2705c1bd565c4",
+        "github_tree_truncated": false,
+        "github_tree_entries": 32,
+        "github_tree_url": "https://api.github.com/repos/macesari/SOMAS/git/trees/main?recursive=1",
+        "github_readme_blob_sha": "c8e93e05a054abcca716d914cf8884bd9b2c819a",
+        "github_readme_sha256": "a08208ddb4151864b8b8e5aac22ca6af34f6b2316ee4c39f62e28b8d8003a3b7",
+        "github_readme_bytes": 1265,
+        "publication_doi": "10.1016/j.sleep.2026.108791"
+      },
+      "request_scope": [
+        "Institutional landing and PDF web opens failed; no PDF body fetched.",
+        "Normal anonymous institutional landing fetch succeeded, complete64532B HTML.",
+        "GitHub connector fetched complete recursive software tree and immutable README blob.",
+        "ZIP, executables, source code bodies and document attachments not downloaded or executed."
+      ],
+      "alias_keys": [
+        "doi:10.1016/j.sleep.2026.108791",
+        "url:https://hdl.handle.net/11585/1047140",
+        "url:https://github.com/macesari/somas"
+      ],
+      "source_gate_pass": false,
+      "new_original_records": 0,
+      "distinct_source_exclusion_credit": 0
+    },
+    "unchanged_known_routes": [
+      {
+        "work_id": "GH138-BREATHFINDER",
+        "scope": "Read existing review only after title match; prior paper and complete algorithm tree already reviewed, no original release found then. No new body download or reopening."
+      },
+      {
+        "work_id": "GITHUB-Hypnodyne/official_PSG_comparison_sample",
+        "scope": "Search hit matched existing source missing Flow/Thor/Abdo; no current payload download or reopening."
+      }
+    ],
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "new_distinct_source_exclusions": 0,
+    "new_related_artifact_stops": 1,
+    "native_signal_bytes": 0,
+    "source_gate_passes": 0,
+    "scope_limit": "Only the named article/software release route reviewed. Search hits and article patient counts are not native records; no exhaustive discovery claim."
+  },
+  "results": {
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "new_distinct_source_exclusions": 0,
+    "related_artifacts_stopped": 2,
+    "unresolved_document_leads": 3,
+    "new_alias_routes": 1,
+    "source_confirmation_passed": 0,
+    "native_sample_passed": 0,
+    "bulk_batches_started": 0,
+    "strict_admitted": 1108,
+    "remaining": 892
+  },
+  "limitations": "Unresolved primary pages are not negative scientific findings. Thesis/article attachments are scoped routes, not whole-cohort exclusions. Search queries and paper participants do not count as records. No global exhaustion claim."
+}

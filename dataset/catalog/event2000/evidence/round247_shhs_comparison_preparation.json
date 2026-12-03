@@ -1,0 +1,82 @@
+{
+  "round": 247,
+  "checked_UTC": "2026-12-03T11:09:14.507221+00:00",
+  "status": "RUNNING_CACHE_BASELINE",
+  "task": "Extend bounded waveform comparison against available SHHS references without counting baseline records as new acquisition.",
+  "verified_inventory": {
+    "current_admitted": 1108,
+    "inherited_MESA_MrOS_reference_waveforms": 5542,
+    "SHHS_old_container_hashes_only": 8020,
+    "SHHS_raw_EDF_unique_ids": 8444,
+    "SHHS_raw_vs_old_hash_difference": 424,
+    "SHHS_bound_32Hz_HDF_records": 8080,
+    "SHHS_raw_outside_bound_32Hz_index": 364,
+    "SHHS_32Hz_directory_files": 8083,
+    "unbound_32Hz_files_need_identity_review": 3,
+    "all_current_public_cache_representations_exist": 1108,
+    "exact_reusable_query_templates": 1028,
+    "query_templates_not_in_known_34_batches": 80,
+    "not_full_waveform_or_person_identity_proof": true
+  },
+  "raw_total_bytes": 373745670304,
+  "bound_HDF_total_bytes": 83687463017,
+  "bound_HDF_manifest_status_counts": {
+    "READY": 7892,
+    "EXCLUDED": 66,
+    "RESERVED_NOT_ACCESSED": 122
+  },
+  "existing_current_signal_cache_total_bytes": 15185335770,
+  "original_source_hashes_recomputed": false,
+  "protected_IDs_and_paths_published": false,
+  "training_registry_changed": false,
+  "runtime": {
+    "status": "RUNNING_CACHE_BASELINE",
+    "checked_UTC": "2026-12-03T11:07:59.484628+00:00",
+    "run_id": "d12b386d17808050ad5e453226675a7c4f8c729d163eb5c97a26a7983d0de997",
+    "script_sha256": "534fd2f627e90416c2e97fed80bba23826329dcb5b30a5fa333b3f3fb9b3e8b6",
+    "plan_sha256": "8fca4271dab0aee79b999d78723196a23f75075f8bc3504c57a6f2f056174361",
+    "registry_sha256": "190d41860106edb3d3a08a2908b60add218d5b148664810a6ca296280f49e476",
+    "active_validation_jobs": 1,
+    "matching_worker_process_verified": true,
+    "last_phase_state": "RUNNING",
+    "phase_progress": [
+      {
+        "phase": "cache_baseline",
+        "batch": null,
+        "status": "RUNNING",
+        "expected_full_inventory": 8080,
+        "selected_count": 8080,
+        "verified": 300,
+        "errors": 0
+      },
+      {
+        "phase": "prepare_targets",
+        "batch": null,
+        "status": "PHASE_VERIFIED",
+        "expected_full_inventory": 1108,
+        "selected_count": 1108,
+        "verified": 1108,
+        "errors": 0
+      }
+    ],
+    "predeclared_20s_loader_smokes_passed": 3,
+    "predeclared_full_target_smokes_passed": 3,
+    "predeclared_full_baseline_cache_smokes_passed": 3,
+    "initial_control_batch_0_passed": true,
+    "controls_scope": "Batch0 positive/negative and HDF block controls passed; all query-batch controls still required before full screening.",
+    "full_SHHS_waveform_screen_performed": false,
+    "full_SHHS_coverage_complete": false,
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "scope": "Preparatory signal caches and query templates only. This snapshot does not certify completed duplicate screening; all8444-reference coverage and candidate review remain required."
+  },
+  "private_inventory_report_sha256": "8d250f0e3b466b1e198fd626541f11e018e924e716aab35d0c119def15c6a588",
+  "method": "Keep existing signal-only coarse features, all coarse peaks, full native32 lag verification and unchanged candidate thresholds; control failures and coverage gaps remain explicit.",
+  "limitations": [
+    "This is inventory, input binding and preparation, not a completed duplicate-screen result.",
+    "8080 bound SHHS inputs cover only part of8444 existing original EDF IDs;364 are outside the index and3 extra adjusted HDF identities need review.",
+    "Current1108 native representations all exist;1028 have reusable exact templates,80 need signal-only template construction.",
+    "Preserve READY/EXCLUDED/RESERVED states; comparison does not make a reference record eligible for training. No labels used.",
+    "Even a completed bounded waveform screen does not prove universal person identity or absence of every possible transformed fragment."
+  ]
+}
