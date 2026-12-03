@@ -1,0 +1,72 @@
+{
+  "round": 229,
+  "checked_UTC": "2026-12-03T04:51:34.858285+00:00",
+  "new_worklist_entries": 3,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-CAMBRIDGE_PAT_MESA_2220",
+      "dataset_id": "CAMBRIDGE_PAT_MESA_PAPER",
+      "title": "MESA pulse-arrival-time analysis duplicate institutional paper deposits",
+      "source_url": "https://doi.org/10.17863/cam.94611",
+      "doi": "10.17863/cam.94611",
+      "status": "ALIAS_MESA_ANALYSIS_PAPER_DUPLICATE_DEPOSITS",
+      "finding": "Both Cambridge deposits fully enumerated:3bundles each,4and3files. Two complete2098791B/20pagePDFs are byte-identical and match providerMD5. Complete261185B deposited articleXML and241988B primaryXML identify studydata as2055existingMESA recordings. Deposits contain paperXML/PDF/text/thumbnail only. Two repositoryDOIs and paperparticipants do not create new acquisitions. No baseline waveform downloaded or recounted.",
+      "next_step": "Keep one workitem for this verified paper pair; do not countMESA or alternate manuscript containers.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://doi.org/10.17863/cam.95611",
+          "doi": "10.17863/cam.95611",
+          "scope": "Exact downloaded PDF byte equality and same primary journal DOI; paper deposit alias,not inferred person identity."
+        },
+        {
+          "source_url": "https://www.mdpi.com/1424-8220/23/4/2220",
+          "doi": "10.3390/s23042220",
+          "scope": "Both complete primary XML documents identify this journal DOI and explicitly name MESA as source."
+        }
+      ],
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-OSF_EFFORT_HCFZ2",
+      "dataset_id": "OSF_EFFORT_HCFZ2",
+      "title": "Respiratory-effort signal-loss archival study registration",
+      "source_url": "https://osf.io/hcfz2/",
+      "doi": "10.17605/osf.io/hcfz2",
+      "status": "EXCLUDED_PROTOCOL_ONLY_PUBLIC_ARCHIVE_PROJECT_RESTRICTED",
+      "finding": "Complete57431Bpublicregistration and full public file tree checked:oneprovider,onefolder,twoMarkdownfiles35621B,zerochildregistrations. Both complete texts match providerMD5/SHA256 and contain protocol drafts,not native recordings or manual event labels. Approved registration describes existing archival cohorts322/425/437 and no new collection. Sourceprojectaj7uw returns401;no restrictedaccess or identity inference. Initialnodes404 was incorrectresource type,not proof the publicregistration was absent.",
+      "next_step": "No admission. Revisit only if authoritative application-free nativequartet/manualevent originals are released; do not count registered sampleplans.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://api.osf.io/v2/registrations/hcfz2/",
+          "scope": "DataCite saysStudyRegistration; complete authoritative public registration retrieved."
+        },
+        {
+          "source_url": "https://osf.io/aj7uw/",
+          "scope": "Explicit registered_from relationship; current original-project access401,not accessed."
+        }
+      ],
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-MAINZ_AROUSAL_5395",
+      "dataset_id": "MAINZ_AROUSAL_THESIS",
+      "title": "Multimodal polysomnographic respiratory-arousal signal analysis thesis",
+      "source_url": "https://openscience.ub.uni-mainz.de/handle/20.500.12030/5399",
+      "doi": "10.25358/openscience-5395",
+      "status": "HOLD_COMPLETE_THESIS_RELEASE_NO_ORIGINAL_PSG_FILES",
+      "finding": "Ordinary landing was a JavaScript app shell,not an access challenge. Its public config identifies repositoryAPI; identifier resolver and all4bundles enumerate4files:thesisPDF,license,text,thumbnail. Complete2515147B/215pagePDF passes providerMD5;allpages yieldtext,no embeddedattachments. Current institutional release has no original signal container or respiratory-event timeline. MetadataopenAccess is not proof of releasedPSG.",
+      "next_step": "Keep metadatafamily routed; revisit only if original nativequartet and manualevents become publicly downloadable.",
+      "known_source_aliases": [],
+      "new_admitted_records": 0
+    }
+  ],
+  "existing_source_updates": [],
+  "primary_content_evidence": "round229_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "One additional630409533B DODO HDF independently hash/CRC/reopened;scope72/81,missingquartet/emptyevents. Two Cambridge paper deposits proven byte-identical and reuseMESA. Complete institutional manifests,215pagethesis,2XML and2OSFprotocoltexts checked. Three newworkitems coverfourDOIfamilies;no eventadmission.",
+  "not_a_global_exhaustion_claim": true
+}
