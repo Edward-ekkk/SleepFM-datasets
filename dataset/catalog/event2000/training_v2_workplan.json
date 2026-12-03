@@ -47,8 +47,8 @@
     },
     {
       "id": "new_primary_repository_discovery",
-      "status": "ACTIVE_SOURCE_FIRST",
-      "latest_evidence": "evidence/round243_source_screening_scope.json",
+      "status": "BLOCKED_AWAIT_MATERIAL_NEW_SOURCE_EVIDENCE",
+      "latest_evidence": "evidence/round244_source_screening_scope.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
@@ -58,10 +58,10 @@
       "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
       "latest_primary_content_evidence": "evidence/round240_source_screening_scope.json",
       "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
-      "automatic_dispatch": true,
+      "automatic_dispatch": false,
       "source_policy": "SEARCH_POLICY.json",
       "latest_metadata_priority_scope": "evidence/round239_metadata_priority_scope.json",
-      "latest_code_search_scope": "evidence/round243_search_scope.json"
+      "latest_code_search_scope": "evidence/round244_search_scope.json"
     },
     {
       "id": "verify_new_candidates_in_native_clock_then_v2",
@@ -304,10 +304,12 @@
     "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
   ],
   "next_actions": [
-    "Continue concrete public original-file discovery; skip unchanged known artifacts and nine non-selected code snippets unless a named native quartet/manual release appears.",
-    "No code repair is justified by the inspected single-flat-flow hypothesis; require original-data-backed defect evidence before rerunning held nights.",
-    "Source pass precedes<=3predeclared independent samples,then<=20-record batches with fixed4h/1440/80/80 and inherited gates."
+    "Goal blocked at1108/2000 after resumed242-244 audit; objective and all admission gates unchanged. Do not restart unchanged broad-query or metadata-reranking loops.",
+    "Reopen a source only on a named new public original manifest establishing native quartet/manual intervals, or material official access/label/provenance change.",
+    "Reopen repair only on reproducible original-backed reader/clock/QC defect; no defect identified by round243 bounded hypothesis review.",
+    "If the user resumes, start a fresh blocked audit; do not reuse round242-244 turn count. Source pass still precedes<=3samples and<=20-original batches."
   ],
-  "latest_source_screening_evidence": "evidence/round243_source_screening_scope.json",
-  "latest_bounded_qc_review": "evidence/round243_bounded_qc_review.json"
+  "latest_source_screening_evidence": "evidence/round244_source_screening_scope.json",
+  "latest_bounded_qc_review": "evidence/round243_bounded_qc_review.json",
+  "latest_blocked_audit": "evidence/round244_blocked_audit.json"
 }
