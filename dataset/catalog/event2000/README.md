@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1564项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1567项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -153,6 +153,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第219轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新核验4条完整DCSM EDF（2,359,187,176字节、619段睡眠分期），累计217/255；新核验1条DODO HDF（747,061,416字节），Dreem累计66/81，仍无所需四通道与呼吸事件标签。清点OSF原队列剩余38个项目的41个公开组件，完整校验34个文件：21个项目仅有综述、检索方案或提取表，17个项目没有公开文件；一个零字节附件单独标记。原84项OSF线索均已归入工作清单，不代表搜索完全部OSF。另核查2篇论文和SomnoDex完整目录存档，未发现可新增准入的原始采集。待核查元数据2,705组，训练目录未变。[来源核查](evidence/round219_training_v2_source_reviews.json) · [OSF文件证据](evidence/round219_OSF_content_scope.json) · [后续工作](evidence/round219_progress_and_queue.json)。
 
 第220轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增独立核验6条完整DCSM EDF（3,510,739,524字节、831段睡眠分期），累计223/255，均未提供呼吸事件区间。完整核查6篇论文及1份补充材料（共200页），并验证sleep2vec固定版本的1,027项仓库目录及4个完整文本文件。IDUN需要申请和数据协议，CPS需要认证；NAPS的新增BSWR队列为私有；sleep2vec复用已有队列，公开索引未包含对应原始波形。PhyMask和OSV暂未建立无需申请的原始文件清单，保留待核实。Dreem本轮固定下载前缀没有新完整成员，既有核验数66/81不变。新增5项来源记录，待核查元数据降至2,698组，训练目录未变。[来源核查](evidence/round220_training_v2_source_reviews.json) · [文件证据](evidence/round220_primary_content_scope.json) · [后续工作](evidence/round220_progress_and_queue.json)。
+
+第221轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增独立核验4条完整DCSM EDF（2,226,123,556字节、450段睡眠分期），累计227/255；新增1条DODO HDF（586,412,822字节），Dreem累计67/81，仍不具备所需四通道及呼吸事件标签。完整核查4份PDF共38页和1份论文XML，并验证PSG-MAE固定版本全部20个文件：公开内容为代码和处理日志，论文提到的371例Clinical-PSG仍无已核实的原始下载清单。DAPHNet论文确认原始数据需申请及数据协议；NAF论文仅核实出版元数据，全文链接403，保留待查。OSV原始采集论文与已有SleepVST来源关联，不重复计数。另校正上一轮sleep2vec的Git树对象字段说明，记录和准入结论不变。新增3项来源记录，待查元数据2,695组。[来源核查](evidence/round221_training_v2_source_reviews.json) · [文件证据](evidence/round221_primary_content_scope.json) · [后续工作](evidence/round221_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>

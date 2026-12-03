@@ -1,0 +1,111 @@
+{
+  "round": 221,
+  "checked_UTC": "2026-12-03T02:37:31.095087+00:00",
+  "new_worklist_entries": 3,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-DAPHNET_SLEEP",
+      "dataset_id": "DAPHNET_SLEEP",
+      "title": "DAPHNet sleep PSG and continuous blood-pressure studies",
+      "source_url": "https://depositonce.tu-berlin.de/handle/11303/7205",
+      "doi": "10.14279/depositonce-6480",
+      "status": "EXCLUDED_OWNER_REQUEST_AND_DATA_TRANSFER_AGREEMENT_REQUIRED",
+      "finding": "Complete2012 paper from TU Berlin describes48 patient nights and43 control nights, with manual scoring and continuous Portapres BP. Complete2026 owner-author paper and official publisher page identify the DAPHNet sleep recordings as owned by Charite and require a data-access request plus transfer agreement. The2026 analysis uses a different subset; publication counts must not be summed or treated as an exact record crosswalk. No original recordings acquired. The publicly downloadable Daphnet gait dataset is a different modality and is not a substitute.",
+      "known_source_aliases": [
+        {
+          "doi": "10.1515/bmt-2012-4475",
+          "source_url": "https://doi.org/10.1515/bmt-2012-4475"
+        },
+        {
+          "doi": "10.1371/journal.pone.0339755",
+          "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0339755"
+        }
+      ],
+      "document_evidence_files": [
+        "daphnet_tu_pdf.body",
+        "daphnet2026_xml.body",
+        "daphnet2026_plos.body"
+      ],
+      "next_step": "Revisit only an owner-authorized application-free original release. Do not contact owners, submit requests, infer per-record equivalence between papers or acquire restricted originals.",
+      "checked_UTC": "2026-12-03T02:35:29.404738+00:00",
+      "new_admitted_records": 0,
+      "verified_native_PSG_records": 0
+    },
+    {
+      "work_id": "PRIMARY-PSG_MAE_250413229",
+      "dataset_id": "PSG_MAE_250413229",
+      "title": "PSG-MAE paper, code and Guangzhou Clinical-PSG lead",
+      "source_url": "https://arxiv.org/abs/2504.13229",
+      "doi": "10.48550/arxiv.2504.13229",
+      "status": "HOLD_CLINICAL_PSG_PUBLIC_ORIGINAL_RELEASE_NOT_ESTABLISHED",
+      "finding": "Complete author preprint and journal version describe existing SHHS/MESA/PSG-Audio data plus Clinical-PSG collected at Guangzhou First Peoples Hospital in2021-2022. Clinical-PSG is described as371 subjects with30-second scored epochs; the journal sex counts187+130 sum317, so the reported denominator also needs a source manifest. All20 files in the pinned23-entry official GitHub tree were downloaded and Git-hash checked:13 Python files,6 notebooks andREADME; no original waveform containers or releases. Notebook outputs are logs and no code was executed. Public access, native quartet, precise manual intervals, quality and cohort dedup remain unverified for Clinical-PSG;371 is not an admitted count.",
+      "known_source_aliases": [
+        {
+          "doi": "10.1109/TNSRE.2025.3645353",
+          "source_url": "https://drliuqi.github.io/files/publications/PSG-MAE.pdf"
+        },
+        {
+          "source_url": "https://github.com/yfw-scut/PSG-MAE"
+        }
+      ],
+      "document_evidence_files": [
+        "psgmae_pdf.body",
+        "psgmae_author_journal_pdf.body"
+      ],
+      "next_step": "Retain the distinct Clinical-PSG lead and follow an owner-provided public original manifest. Do not infer missing acquired channels from the five model-input channels. Existing parent cohorts and preprocessed epochs never add to target.",
+      "checked_UTC": "2026-12-03T02:35:29.404738+00:00",
+      "new_admitted_records": 0,
+      "verified_native_PSG_records": 0
+    },
+    {
+      "work_id": "PRIMARY-NAF_199195",
+      "dataset_id": "NAF_199195",
+      "title": "Nasal-airflow event-classification paper and multilingual metadata",
+      "source_url": "https://mej.researchcommons.org/home/vol37/iss4/12/",
+      "doi": "10.21608/bfemu.2021.199195",
+      "status": "HOLD_FULLTEXT_AND_ORIGINAL_SIGNAL_SCOPE_UNVERIFIED",
+      "finding": "Publisher landing and complete Crossref JSON confirm the NAF classification article. DataCite multilingual versions share an exactly matching normalized English abstract with the publisher page; their explicit version relation establishes a publication-level crosswalk. The publisher says the document is unavailable there, the Crossref fulltext URL returned403, and EKB/GRESIS endpoints timed out. No full paper or original waveform manifest was retrieved. Cohort size, native four channels, complete time axes and manual interval labels remain unknown; single-signal model wording alone does not prove the original PSG lacks other channels.",
+      "known_source_aliases": [
+        {
+          "doi": "10.60692/4hg2h-rkj64",
+          "source_url": "https://gresis.osc.int/doi/10.60692/4hg2h-rkj64"
+        },
+        {
+          "doi": "10.60692/g0n9n-g8y20",
+          "source_url": "https://gresis.osc.int/doi/10.60692/g0n9n-g8y20"
+        }
+      ],
+      "document_evidence_files": [
+        "cairo_naf_landing.body",
+        "cairo_crossref.body"
+      ],
+      "next_step": "Revisit a newly accessible owner/publisher fulltext or original-file manifest. This hold is a bounded access/evidence gap, not global proof of unavailability or record duplication; do not bypass403.",
+      "checked_UTC": "2026-12-03T02:35:29.404738+00:00",
+      "new_admitted_records": 0,
+      "verified_native_PSG_records": 0
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "PRIMARY-SLEEPVST_OSV_240403831",
+      "doi": "10.48550/arxiv.2306.03711",
+      "source_url": "https://arxiv.org/abs/2306.03711",
+      "finding": "Complete2023 CVPRW acquisition paper is the original50-volunteer source explicitly cited by the previously checked SleepVST paper and supplement. It describes adult overnight SOMNOscreen Plus vPSG, including RIP/EOG/EEG, separate850nm video at20fps and30-second expert sleep staging. No public original download manifest or native respiratory-event interval release was established in this additional paper. Same publication lineage is not50 additional records and no per-person dedup is claimed."
+    },
+    {
+      "work_id": "PRIMARY-SLEEPVST_OSV_240403831",
+      "doi": "10.1109/CVPRW59228.2023.00632",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2023W/CVPM/papers/Carter_Deep_Learning-Enabled_Sleep_Staging_From_Vital_Signs_and_Activity_Measured_CVPRW_2023_paper.pdf",
+      "finding": "Complete2023 CVPRW acquisition paper is the original50-volunteer source explicitly cited by the previously checked SleepVST paper and supplement. It describes adult overnight SOMNOscreen Plus vPSG, including RIP/EOG/EEG, separate850nm video at20fps and30-second expert sleep staging. No public original download manifest or native respiratory-event interval release was established in this additional paper. Same publication lineage is not50 additional records and no per-person dedup is claimed."
+    }
+  ],
+  "primary_content_evidence": "round221_primary_content_scope.json",
+  "prior_metadata_clarification": "round221_prior_sleep2vec_tree_binding_clarification.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Four complete EDFs2226123556B/450 stage intervals and one HDF586412822B independently checked. Four complete PDFs38pages plus one whole XML, official access pages and all20 files in PSG-MAE source tree verified. Three new source entries and OSV source lineage; prior sleep2vec tree-object metadata independently clarified. No admissions.",
+  "not_a_global_exhaustion_claim": true
+}
