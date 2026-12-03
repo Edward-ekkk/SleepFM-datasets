@@ -1,0 +1,312 @@
+{
+  "schema": "round252_public_platform_coverage_v1",
+  "checked_UTC": "2026-12-03T16:05:01.796290+00:00",
+  "status": "REPRESENTATIVE_EXISTING_EVIDENCE_REVIEW_NOT_NEW_DISCOVERY",
+  "worklist_rows": 1679,
+  "worklist_sha256": "6c1238f81b45fa8703214507c7149dbf3e57f786d3aaf56aafc5fb56a24a31ac",
+  "platform_groups": [
+    {
+      "platform": "PhysioNet / official public S3",
+      "representative_source": "UCDDB; PhysioNet Challenge2018",
+      "urls": [
+        "https://physionet.org/content/ucddb/1.0.0/",
+        "https://physionet.org/content/challenge-2018/1.0.0/"
+      ],
+      "actual_evidence_level": "ORIGINAL_RECORD_DOWNLOAD_AND_NATIVE_PILOT_EVIDENCE",
+      "verified_work": "Saved official RECORDS/checksum manifests and actual native pilot integrity/channel/CPU evidence; official S3 is a transport for the same release, not another cohort.",
+      "limitation": "Historical pilots and registry membership do not establish current final admission or completed repaired cross-cohort dedup.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/physionet2018_pilot_proof.json",
+          "sha256": "62deed2b8ab9df3396eb7161da2ea5f7a38f04b0d58977ca26460837be69a786",
+          "bytes": 47060
+        },
+        {
+          "path": "experiment_ready/datasets/UCDDB/README.md",
+          "sha256": "62da72faafd35ffe0b473e28fd20e0b6affb7ae69c0ada337e43e85be6af664f",
+          "bytes": 6612
+        }
+      ]
+    },
+    {
+      "platform": "Zenodo",
+      "representative_source": "APSAA",
+      "urls": [
+        "https://zenodo.org/records/14096541"
+      ],
+      "actual_evidence_level": "ORIGINAL_ARCHIVE_DOWNLOAD_AND_INDEPENDENT_SIGNAL_REVIEW",
+      "verified_work": "Saved full official archive SHA and independent128 native channel-vector checks; also retained separate current paper-only Zenodo routes.",
+      "limitation": "Waveform acquisition and research-use inspection do not imply permission to redistribute every raw file; final admission is still globally HOLD.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/apsaa_v1_independent_candidate_review.json",
+          "sha256": "a5cb85be42d23f3d57b8538ea68f307c3a06e63cad22e52ef72f37232ee527fb",
+          "bytes": 45984
+        },
+        {
+          "path": "experiment_ready/datasets/APSAA/README.md",
+          "sha256": "04697ee5793ba6845221069de5d848560086aa6d422e5248f8e0db2a16c952fc",
+          "bytes": 7809
+        }
+      ]
+    },
+    {
+      "platform": "Figshare",
+      "representative_source": "iSLEEPS; OSASUD",
+      "urls": [
+        "https://figshare.com/articles/dataset/iSLEEPS_Polysomnography_Dataset_for_Sleep_Analysis_in_Indian_Ischemic_Stroke_Patients/29253068/2",
+        "https://doi.org/10.6084/m9.figshare.19214289.v1"
+      ],
+      "actual_evidence_level": "ORIGINAL_RECORD_PROCESSING_AND_READONLY_NATIVE_RECHECK",
+      "verified_work": "Official source binding and actual three-original iSLEEPS bounded native probe receipts are saved, in addition to historical source adapters.",
+      "limitation": "Three originals are a bounded probe, not a proof for every record; EDF encoding endpoints are not proven hardware saturation and no new QC policy was adopted.",
+      "evidence": [
+        {
+          "path": "experiment_ready/datasets/isleeps_combined/README.md",
+          "sha256": "1a6e2a33f439522c2a65eac728abba1db9fddbbe89bccd39bbde5b0808bc32a1",
+          "bytes": 7205
+        },
+        {
+          "path": "experiment_ready/datasets/OSASUD/README.md",
+          "sha256": "a58272a918e7bb63dfc75a866984e9406ccaef0c540669fa8defa9566d8b0513",
+          "bytes": 6716
+        },
+        {
+          "path": "catalog/event2000/evidence/isleeps_admitted_rail_position_probe_public.json",
+          "sha256": "b48ddc9a56c482ac7d0407bddfb42bf9a00bc1652ddd0d221252a52d635a79ee",
+          "bytes": 21561
+        }
+      ]
+    },
+    {
+      "platform": "Mendeley Data",
+      "representative_source": "Respiration in insomnia",
+      "urls": [
+        "https://data.mendeley.com/datasets/zt4rgyf5yf/2"
+      ],
+      "actual_evidence_level": "ORIGINAL_CHANNEL_ARCHIVES_DOWNLOADED_AND_ADAPTED",
+      "verified_work": "Saved SHA256 for FlowTh, SpO2, Thorax and Abdom archives plus source reader and channel/timeline review.",
+      "limitation": "Signal availability is not event supervision: the historical82 inference representations are not counted toward the event-supervised target.",
+      "evidence": [
+        {
+          "path": "experiment_ready/additional_v1/evidence/insomnia_archive_integrity.json",
+          "sha256": "07bf555d929a5e3070f18c2aa15df6aec9ee0e9a30b256a089d12ceb2f27bf58",
+          "bytes": 336
+        },
+        {
+          "path": "experiment_ready/datasets/respiration_insomnia/README.md",
+          "sha256": "1d5abcca63f208c49ef0ff0dc93933e97c89334739b94ea873daf3902cdafeb6",
+          "bytes": 6674
+        }
+      ]
+    },
+    {
+      "platform": "Harvard Dataverse",
+      "representative_source": "LLJM2U; QIS3ZV linked publication family",
+      "urls": [
+        "https://doi.org/10.7910/DVN/LLJM2U",
+        "https://doi.org/10.7910/DVN/QIS3ZV"
+      ],
+      "actual_evidence_level": "OFFICIAL_API_MANIFEST_AND_COMPLETE_SMALL_FILE_SCHEMA_REVIEW",
+      "verified_work": "Saved public metadata/file listings and full small workbook/CSV integrity and schema checks; no patient rows published.",
+      "limitation": "Clinical table rows are not PSG recordings. Exact publication-family relation does not prove people or waveforms identical.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round249_source_scope_public.json",
+          "sha256": "a71201f7fdd3f912dfe2b13fae65649a5d1ba1515a469af0d63d01df6da9255b",
+          "bytes": 13401
+        },
+        {
+          "path": "catalog/event2000/evidence/round251_source_discovery.json",
+          "sha256": "566e279f53e398b1e8e740a1868e540c6ec8a60c3832ba208e867200624b7b27",
+          "bytes": 16913
+        }
+      ]
+    },
+    {
+      "platform": "OSF",
+      "representative_source": "9zs7v meta-analysis materials; ugesm public project",
+      "urls": [
+        "https://osf.io/9zs7v/",
+        "https://osf.io/ugesm/"
+      ],
+      "actual_evidence_level": "COMPLETE_PUBLIC_FILE_TREES_AND_ACTUAL_SMALL_FILE_DOWNLOADS",
+      "verified_work": "Saved complete13-file public tree for9zs7v, full359919-byte payload integrity/schema review, and a separate complete currently empty public-tree check.",
+      "limitation": "These exact inspected projects do not release usable native PSG/events. Empty or artifact-only projects do not imply all OSF sources were exhausted or underlying clinical recordings never existed.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round192_training_v2_source_reviews.json",
+          "sha256": "4e37f35e94b0ad7670b66093a65d990f035571714dd4cc1470227821931a2edc",
+          "bytes": 7867
+        }
+      ]
+    },
+    {
+      "platform": "OpenNeuro (including official publication mirrors)",
+      "representative_source": "ds004902",
+      "urls": [
+        "https://openneuro.org/datasets/ds004902"
+      ],
+      "actual_evidence_level": "RELEASE_TREE_AND_CHANNEL_METADATA_REVIEW",
+      "verified_work": "Saved complete official release-tree identity and218 BIDS channel tables with61EEG channels; the metadata transport may use the official GitHub mirror.",
+      "limitation": "Not an original overnight respiratory PSG validation. Repeated channel metadata are not waveform duplicate evidence; no provider-wide exclusion.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "sha256": "dcd5ba5d82ae0e0d39d1a90c59380b7877f5254c0d2b3d3be33685ead9e9e2c7",
+          "bytes": 53482
+        }
+      ]
+    },
+    {
+      "platform": "ScienceDB / Science Data Bank",
+      "representative_source": "Shenzhen50 PSG/audio publication",
+      "urls": [
+        "https://doi.org/10.57760/sciencedb.19070"
+      ],
+      "actual_evidence_level": "TARGETED_DISCOVERY_AND_PRIMARY_ASSOCIATED_PAPER_REVIEW",
+      "verified_work": "Saved exact deposit DOI and full primary-paper XML hash; paper DataRecords describes retained channels.",
+      "limitation": "Current ScienceDB manifest and raw payload were not verified in that evidence. The documented retained montage omits paired thoracic/abdominal effort; this is narrower than all ScienceDB releases.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/shenzhen50_primary_paper_review.json",
+          "sha256": "5f949dc20c52be8673ad670a20f5551899bf0651a98e37cbce0ef5392622f3b7",
+          "bytes": 924
+        }
+      ]
+    },
+    {
+      "platform": "University / institutional repositories",
+      "representative_source": "University of Copenhagen DCSM; UFU thesis41615",
+      "urls": [
+        "https://doi.org/10.17894/ucph.282d3c1e-9b98-4c1e-886e-704afdfa9179",
+        "https://repositorio.ufu.br/handle/123456789/41615"
+      ],
+      "actual_evidence_level": "NATIVE_PILOT_OR_ANNOTATION_INSPECTION_AND_INSTITUTIONAL_HAL_MANIFESTS",
+      "verified_work": "DCSM has saved native pilot/header/annotation checks. UFU exact public item has complete4bundles/4files plus downloaded institution-generated thesis text.",
+      "limitation": "DCSM public annotations inspected were sleep stages, not manual respiratory-event truth. UFU exact item contains thesis and derivatives only; this does not exclude separate releases from either university.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/dcsm_complete_pilot_review.json",
+          "sha256": "04c54d23a8a892acc96e2112797b571a8c675c2cb3fc207c58723db836bcf7ee",
+          "bytes": 4110
+        },
+        {
+          "path": "catalog/event2000/evidence/round163_training_v2_source_reviews.json",
+          "sha256": "daa0d55251ff2612b198a80bbe310ca5421e70a7e374e95109e6bacdad7ae4f0",
+          "bytes": 8002
+        },
+        {
+          "path": "catalog/event2000/evidence/round252_ufu_manifest.json",
+          "sha256": "825a6d8277a8486657b06ce01a3b61222c87b29c18dd00928823f1cd0747bb6e",
+          "bytes": 3432,
+          "underlying_saved_evidence": {
+            "filename": "ufu_41615_manifest_verified.json",
+            "sha256": "594921d48f3180b09fa274106dff2846e1602fc3307250f049f1bff09f54e933",
+            "bytes": 3517
+          }
+        }
+      ]
+    },
+    {
+      "platform": "PubMed / PMC / Europe PMC / BioStudies and journal websites",
+      "representative_source": "IRgas PMC9727032; Catathrenia PMC11789240",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9727032/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11789240/"
+      ],
+      "actual_evidence_level": "PRIMARY_MANUSCRIPT_AND_COMPLETE_LINKED_SUPPLEMENT_METADATA",
+      "verified_work": "IRgas exact Europe PMC XML and BioStudies API returned full81218bytes and two supplement entries; Catathrenia exact title/DOI resolved and primary methods read.",
+      "limitation": "IRgas requires author request; Catathrenia public native release is unverified. A new paper citing a known dataset remains open unless exact source identity/release evidence resolves it.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round252_existing_lead_resolutions.json",
+          "sha256": "67010f45685748c1dbc7f7da6b527e88d9161e289146cdedf99c6410cdf0ffe0",
+          "bytes": 5538,
+          "underlying_saved_evidence": {
+            "filename": "ir_gas_route_resolution.json",
+            "sha256": "a856fce555c0e8e565c108b493194728c39e50b338cf69262d636d90baa2e46a",
+            "bytes": 2326
+          }
+        },
+        {
+          "path": "catalog/event2000/evidence/round252_three_candidate_followthrough.json",
+          "sha256": "8e413b6271398f70579dade462ec316a0c46b6e54789d813eeb341604ba77d77",
+          "bytes": 13522,
+          "underlying_saved_evidence": {
+            "filename": "three_candidate_followthrough.json",
+            "sha256": "c755643894399be6d312ff3f92dc0b4076eb36ffb0d75d483d2a277af8381b4a",
+            "bytes": 13568
+          }
+        }
+      ]
+    },
+    {
+      "platform": "Hugging Face",
+      "representative_source": "Heart-Breath sleep-stage feature dataset",
+      "urls": [
+        "https://huggingface.co/datasets/abmallick/heart-breath-sleep-stage-dataset"
+      ],
+      "actual_evidence_level": "PRIMARY_CARD_AND_SERVED_SCHEMA_PREVIEW",
+      "verified_work": "Saved card and served schema describe derived HR/RR feature windows with sleep-stage labels.",
+      "limitation": "This does not establish native quartet or manual apnea intervals; no original recording count inferred from row or night identifiers.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round111_source_reviews.json",
+          "sha256": "aac07dfe6798f24942fbcbaf08cf9dbff3bc2d67891b451572decd49e2cc4665",
+          "bytes": 47921
+        }
+      ]
+    },
+    {
+      "platform": "NCMI / national population-health data portal",
+      "representative_source": "CSTR17970.11.A008T.202204.1206.V1.0",
+      "urls": [
+        "https://www.ncmi.cn/phda/dataDetails.do?id=CSTR:17970.11.A008T.202204.1206.V1.0"
+      ],
+      "actual_evidence_level": "EXACT_PRIMARY_HTTP_ATTEMPT_ONLY_DATASET_MANIFEST_UNRESOLVED",
+      "verified_work": "Saved ordinary anonymous HTTP200 generic-page response and SHA; exact CSTR bound to secondary lead.",
+      "limitation": "Generic login/navigation shell is not dataset-file evidence or proof that application is required;120secondary cases are not downloaded originals.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round252_three_candidate_followthrough.json",
+          "sha256": "8e413b6271398f70579dade462ec316a0c46b6e54789d813eeb341604ba77d77",
+          "bytes": 13522,
+          "underlying_saved_evidence": {
+            "filename": "ncmi_cstr1206_exact_http.receipt.json",
+            "sha256": "b1485da4eddaffc896aa389dc4302c7d10522c427e539c47186311a392cd0ff0",
+            "bytes": 580
+          }
+        },
+        {
+          "path": "catalog/event2000/evidence/round252_three_candidate_followthrough.json",
+          "sha256": "8e413b6271398f70579dade462ec316a0c46b6e54789d813eeb341604ba77d77",
+          "bytes": 13522,
+          "underlying_saved_evidence": {
+            "filename": "three_candidate_followthrough.json",
+            "sha256": "c755643894399be6d312ff3f92dc0b4076eb36ffb0d75d483d2a277af8381b4a",
+            "bytes": 13568
+          }
+        }
+      ]
+    }
+  ],
+  "platform_group_count": 12,
+  "counts_not_independent_sources": true,
+  "no_new_search_or_network_requests_in_this_audit": true,
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_source_exclusions": 0,
+  "current_final_verified_count": null,
+  "admission_status": "HOLD_FINAL_VALIDATION_PENDING",
+  "conclusion": "The work has real saved non-GitHub search, metadata, attachment and raw-record evidence. Coverage depth varies by exact route; no evidence here establishes exhaustive coverage of any platform or the whole web. GitHub is not a source restriction.",
+  "limitations": [
+    "Representative evidence was read and locally hash-bound; old raw payloads were not redownloaded or rerun in this audit.",
+    "Historical admissions or pilots are not current final validation while the global admission is HOLD.",
+    "A hosting platform, an index, a transport mirror, a paper and an acquisition cohort are different counting units.",
+    "ScienceDB current payload and NCMI dataset manifest remain explicitly unverified.",
+    "An empty cleared acquisition queue does not imply search exhaustion."
+  ],
+  "evidence_path_base": "dataset/",
+  "publication_scope": "Representative saved evidence reviewed; no new queries, source dispositions, admissions or repairs are credited by this coverage summary."
+}

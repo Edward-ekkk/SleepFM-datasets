@@ -1,0 +1,796 @@
+{
+  "schema": "round252_exact_hit_routing_correction_v1",
+  "status": "ALL35_RETURNED_SEARCH_HITS_ROUTED_WITH_EXPLICIT_IDENTITY_LIMITS",
+  "checked_UTC": "2026-12-03T15:24:54.502875+00:00",
+  "original_report_preserved": {
+    "filename": "source_discovery.json",
+    "sha256": "3927e5504f8fb54f8a34494ecac4bc4685036cd036702d1e9ed1bbf99bc21813"
+  },
+  "correction": "Original known_route_dedup was broad lead/term matching only. Its KNOWN_ROUTE_NOT_REOPENED labels MUST NOT be interpreted as identity-confirmed routing of each newly returned paper. They are superseded for hit-level identity purposes by this audit. A paper citing an existing dataset may still introduce a new cohort.",
+  "base_worklist_rows": 1679,
+  "base_worklist_sha256": "6c1238f81b45fa8703214507c7149dbf3e57f786d3aaf56aafc5fb56a24a31ac",
+  "original_queries": 8,
+  "new_search_queries_in_this_correction": 0,
+  "actual_search_hits_audited": 35,
+  "search_response_batches": 2,
+  "individual_query_to_hit_mapping_supplied_by_tool": false,
+  "matching_policy": [
+    "Exact publication identifiers or explicit publicrelease links required.",
+    "PMC HTML/PDF views route only by identicalPMCID; medRxiv.full normalization retains the exact DOI and version.",
+    "A referenced known release is not identity proof for the entire paper, directory or new cohort.",
+    "Title-only matches remain tentative; transport failures do not establish absence or restriction."
+  ],
+  "counts": {
+    "exact_existing_publication_identity_hits": 3,
+    "hits_with_explicit_referenced_known_release_relations": 8,
+    "all_other_hits_not_closed_by_known_name_matching": 24,
+    "new_alias_credit": 0,
+    "new_distinct_source_exclusion_credit": 0,
+    "new_source_gate_passed_candidates": 0,
+    "new_original_records": 0,
+    "existing_record_repairs": 0,
+    "raw_downloads": 0
+  },
+  "hits": [
+    {
+      "hit_id": 1,
+      "actual_hit_title": "ICS 35.080\nCCS L77\n团\n体\n标\n准\nT/GDPHA 001—2024\n睡眠-觉醒障",
+      "actual_hit_url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTMwODE4#page=72",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "51b8708f1ff12b415a1b2a61de73322e77643792cce25c48babe9e4030246955",
+      "routing_status": "DOCUMENT_TYPE_ONLY_NOT_A_DATASET_IDENTITY",
+      "evidence_scope": "The returned resource identifies itself as a data/technical standard. Its PSG fields do not establish a released original cohort. No workitem identity match is claimed.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 2,
+      "actual_hit_title": "S26-BIO 01 Para um Repositório Nacional de Dados sobre o Sono: Desenho e Viabilidade de um Registo Normalizado utilizando o REDCap",
+      "actual_hit_url": "https://www.inesctec.pt/uploads/inline/Temas_Estagios%20ver%C3%A3o%20investiga%C3%A7%C3%A3o%202026-PT.pdf#page=14",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "cf8ecd47bee8774d8b0bb8f2b0b5a0b896e146ce1f0debfd0445ff7e0d52d3f5",
+      "routing_status": "INSTITUTIONAL_PROPOSAL_NOT_A_VERIFIED_DATA_RELEASE",
+      "evidence_scope": "The institutional project description proposes a future national sleep registry feasibility/prototype study. No current native release is established; this is not an exclusion of a future or separate repository.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 3,
+      "actual_hit_title": "Long-range interdependencies aware signal analysis for rapid and accurate obstructive sleep apnea prediction",
+      "actual_hit_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686975/pdf/#page=13",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "63e883fe8416a84c41d8b7acbec810bf961ae6c9ea76b3c87a09411bdb4047e1",
+      "routing_status": "EXACT_PRIMARY_PUBLICATION_IDENTITY",
+      "evidence_scope": "The returned PMC13686975 PDF and the existing workitem PMC13686975 HTML carry the identical PMCID. Its already-recorded West Romania access disposition is retained, without reopening raw data.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "SOURCE-7604e69db5b9",
+          "registered_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686975/",
+          "registered_status": "HOLD_RESTRICTED_CLINICAL_ACCESS",
+          "observed_exact_identifier_or_release_route": "PMCID:PMC13686975",
+          "relationship_basis": "Same PMCID in actualPDFURL and registeredHTMLURL; source identity only, no new waveform comparison.",
+          "relation_scope": "exact publication identity"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": true,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 4,
+      "actual_hit_title": "(19) 国家知识产权局",
+      "actual_hit_url": "https://patentimages.storage.googleapis.com/9d/bd/7a/1e06f195787610/CN117045243B.pdf#page=1",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "296cc07b1e29ba21ebaf48205af298b192195ce4cb3a0ff9c0929bc3af54479f",
+      "routing_status": "PATENT_DOCUMENT_NO_DATASET_IDENTITY_ESTABLISHED",
+      "evidence_scope": "A specific patent PDF describes a method. It is not mapped to an existing dataset through keywords, and no released-original manifest has been checked.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 5,
+      "actual_hit_title": "PSG多导睡眠仪数据|中医治疗数据集|睡眠医学数据集",
+      "actual_hit_url": "https://www.selectdataset.com/dataset/cc39b6834814db430d074c049efbe795/psg%E5%A4%9A%E5%AF%BC%E7%9D%A1%E7%9C%A0%E4%BB%AA%E6%95%B0%E6%8D%AE",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "febd09d2cab6e8005bf9e4ff29e9f4779c7e483dc549052b1875e0a431c3f967",
+      "routing_status": "UNVERIFIED_SECONDARY_CATALOG_TO_PRIMARY_CSTR",
+      "evidence_scope": "The secondary catalog explicitly links the exact NCMI CSTR record. The official view did not expose its dataset manifest; native waveforms versus Word/report information and public-access conditions remain unverified.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 6,
+      "actual_hit_title": "CLASSIFICAÇÃO DOS ESTÁGIOS DO SONO UTILIZANDO ANÁLISE ESPECTRAL E REDES NEURAIS CONVOLUTIVAS",
+      "actual_hit_url": "https://rosario.ufma.br/jspui/bitstream/123456789/3542/1/JULIA-FERREIRA.pdf#page=45",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "3cd16d928b93d226e203ee846dcd1aebdc99f2191b8c293194ab6d507d6fff98",
+      "routing_status": "UNVERIFIED_NEW_THESIS_REFERENCING_KNOWN_NAMES",
+      "evidence_scope": "The thesis snippet discusses Sleep-EDF/SHHS use, but its own title/URL is not matched to an existing workitem. Mentioning those names does not establish whole-thesis/cohort identity or rule out other data.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 7,
+      "actual_hit_title": "• 1056 •\n\n中国儿童保健杂志 2024 年 10 月 第 32 卷第 10 期　　Chin",
+      "actual_hit_url": "https://cjchc.xjtu.edu.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=5165#page=2",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "e09e7530bbcc189696867c88b1acf6d86b36f7be1c2982d49eaa03052858bf2d",
+      "routing_status": "UNVERIFIED_NEW_PEDIATRIC_PSG_PAPER",
+      "evidence_scope": "The returned excerpt describes pediatric overnight PSG and manual AASM scoring. Its specific publication and release have not been matched or verified; the stated3–12year age scope is outside the adult goal, but no whole-source exclusion credit is assigned.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 8,
+      "actual_hit_title": "PROJETO DE CLASSIFICADOR AUTOMÁTICO DE FASES DO SONO EM ELETROENCEFALOGRAMA",
+      "actual_hit_url": "https://regrasp.spo.ifsp.edu.br/index.php/regrasp/article/view/1181",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "efb029742a43a724b06cfa59484060f57e2796a27dda17891451e0ad04f6561c",
+      "routing_status": "UNVERIFIED_NEW_EEG_METHODS_PAPER",
+      "evidence_scope": "Its named PhysioNet use does not identify an exact release or establish that all data are previously reviewed. Keep the exact article unverified rather than calling it a known-source alias.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 9,
+      "actual_hit_title": "神经指南：中国成人多导睡眠监测技术操作规范及临床应用专家共识_障碍",
+      "actual_hit_url": "https://www.sohu.com/a/292374688_120051769",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "793936f8a62300dc32f93c2853d84a497ab7600337c2b88bf04ef881c12031ab",
+      "routing_status": "SECONDARY_GUIDELINE_DOCUMENT_NOT_DATASET_IDENTITY",
+      "evidence_scope": "Clinical-consensus coverage is a document type, not evidence that any cited or new cohort equals a known dataset. No dataset exclusion or alias credit.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 10,
+      "actual_hit_title": "ApneIA Conecte – um recurso para seguimento clínico de pacientes | Journal of Health Informatics",
+      "actual_hit_url": "https://jhi.sbis.org.br/jhi-sbis/1720251417",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "396ac6db907ad7ed241b776305b9862d9174abebffba392ccf834189d99b561d",
+      "routing_status": "UNVERIFIED_NEW_CLINICAL_PLATFORM_PAPER",
+      "evidence_scope": "A new clinical follow-up platform article mentions PSG information; no exact original dataset or file release is established. Ordinary primary open was unavailable, which is not evidence of data absence.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true,
+      "additional_transport_evidence": "remaining_article_routes.response.json"
+    },
+    {
+      "hit_id": 11,
+      "actual_hit_title": "Avaliação dos desfechos polissonográficos, cefalométricos e de qualidade de vida dos pacientes com apneia obstrutiva do sono submetidos ao avanço maxilomandibular",
+      "actual_hit_url": "https://repositorio.ufu.br/handle/123456789/41615?locale=pt_BR",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "98f46e1425191af3a51e73ed7d650aed60727abf2701ad4b454f3bcdb5e35da9",
+      "routing_status": "UNVERIFIED_NEW_INSTITUTIONAL_THESIS",
+      "evidence_scope": "Exact institutional thesis handle is not an existing workitem. Search showed a thesis PDF; the primary open failed. This neither proves that all attachments were inspected nor excludes a separate original dataset.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true,
+      "additional_transport_evidence": "routing_primary_check.response.json"
+    },
+    {
+      "hit_id": 12,
+      "actual_hit_title": "\"多模态睡眠呼吸暂停综合征数据集：基于深度学习的无创诊断新突破\" - 生物通",
+      "actual_hit_url": "https://www.ebiotrade.com/newsf/2025-7/20250719001422144.htm",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "046d461f9b216d88f49f71413d60d75bea361a52e6767bd13e8827d4380f4231",
+      "routing_status": "EXPLICIT_REFERENCED_RELEASE_LINK_ONLY",
+      "evidence_scope": "The news article explicitly identifies the deposited dataset DOI10.57760/sciencedb.19070. That DOI matches the known Shenzhen release. Only that referenced deposit is routed; the news URL is not treated as a new raw cohort or waveform-identity proof.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "PRIMARY-SHENZHEN_PSG_AUDIO50",
+          "registered_source_url": "https://doi.org/10.57760/sciencedb.19070",
+          "registered_status": "HOLD_DOCUMENTED_MISSING_THOR_ABDO",
+          "observed_exact_identifier_or_release_route": "doi:10.57760/sciencedb.19070",
+          "relationship_basis": "Actual news text expressly identifies this dataset deposit DOI.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 13,
+      "actual_hit_title": "国际循环",
+      "actual_hit_url": "https://zhouyj.icirculation.com/index/article/detail?id=37476",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "442556bb6842509cf3ac79f60e670a73b93b53847c2f111cd3f4935eb54f89e0",
+      "routing_status": "UNVERIFIED_SECONDARY_REPORT_PRIMARY_ID_UNKNOWN",
+      "evidence_scope": "The news excerpt concerns PSG respiratory-event heart-rate responses, but its primary study identity/data statement is not established. Known cohort names cannot be used to close it.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 14,
+      "actual_hit_title": "睡眠分期模型的训练方法、睡眠分期方法及装置",
+      "actual_hit_url": "https://patents.google.com/patent/CN114190897A/zh",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "d0307638222731c93d8cef3f74429d0af67aaa098f096d6b6d8beabdd7e4b3d2",
+      "routing_status": "PATENT_DOCUMENT_KNOWN_NAMES_NOT_IDENTITY",
+      "evidence_scope": "The patent mentions SLPDB, but that mention is not a verified route for the patent or other datasets it may discuss. No independent source disposition.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 15,
+      "actual_hit_title": "多导睡眠监测方法及系统",
+      "actual_hit_url": "https://patents.google.com/patent/CN122478475A/zh",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "0b9cbb40f8b035c875b757ae9f7706c357e8b0a2a5f588f4fbf0d09050f65295",
+      "routing_status": "PATENT_DOCUMENT_RELEASE_UNVERIFIED",
+      "evidence_scope": "The patent describes PSG processing and a paired study sample. No actual public original release is established; sample-size words are not record credit.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 16,
+      "actual_hit_title": "Transportability of polysomnography-derived sleep physiological fingerprints across cohorts, measurement modalities and time: a four-axis evaluation in four cohorts",
+      "actual_hit_url": "https://www.medrxiv.org/content/10.64898/2026.11.21.26368655v1.full",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "e2e4926eebb3c78d6dd5a4dff6516444852195195eaae66cebadcbb7e5929fbe",
+      "routing_status": "EXACT_PRIMARY_PUBLICATION_IDENTITY",
+      "evidence_scope": "The actual medRxiv URL and existing workitem carry DOI10.64898/2026.11.21.26368655 and versionv1; .full is a view suffix of that same version. This precise publication match, rather than cohort-name mention, supports routing.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "PRIMARY-TRANSPORTABILITY_26368655",
+          "registered_source_url": "https://www.medrxiv.org/content/10.64898/2026.11.21.26368655v1",
+          "registered_status": "ALIAS_EXISTING_NSrr_ADNI_DERIVED_RESULTS_NO_NEW_RAW",
+          "observed_exact_identifier_or_release_route": "doi:10.64898/2026.11.21.26368655;version:v1",
+          "relationship_basis": "Actual and registered medRxiv URLs share the exact DOI and version; only.full view suffix differs.",
+          "relation_scope": "exact publication identity"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": true,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 17,
+      "actual_hit_title": "夜间呻吟的临床描述变量和多导睡眠图特征_J Clin Sleep Med-丁香通",
+      "actual_hit_url": "https://www.biomart.cn/citelab/article/174084.htm",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "0de12ea5140076e65073926e832791bb5e392a1cc6485cd1cfceeb4308382d79",
+      "routing_status": "UNVERIFIED_SECONDARY_CLINICAL_PAPER_DESCRIPTION",
+      "evidence_scope": "A translated secondary description reports47overnight PSG cases and manually characterized groaning events. Primary title/DOI, adult subset, native quartet, respiratory apnea/hypopnea intervals and public release are not verified. No alias inferred.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true,
+      "additional_transport_evidence": "remaining_article_routes.response.json"
+    },
+    {
+      "hit_id": 18,
+      "actual_hit_title": "十六人的老式睡眠记录 — MIT-BIH 多导睡眠库 | AI-Ready 数据集 - 千方医数集",
+      "actual_hit_url": "https://www.qianfanghub.com/ai-ready-dataset/slpdb/1557",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "9157e64f3adce050e0a67824f019c7e1859396e9354b66016efb75cb52d3030c",
+      "routing_status": "SECONDARY_NAMED_SOURCE_WITHOUT_VERIFIED_PRIMARY_LINK",
+      "evidence_scope": "The title names MIT-BIH PSG, but the returned excerpt did not establish the exact original release link. It is a likely reference, not a confirmed dataset-identity route.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 19,
+      "actual_hit_title": "睡眠自动分期",
+      "actual_hit_url": "https://zh.wikipedia.org/wiki/%E7%9D%A1%E7%9C%A0%E8%87%AA%E5%8A%A8%E5%88%86%E6%9C%9F",
+      "source_response_filename": "search_batch1.response.json",
+      "source_response_sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "exact_returned_hit_block_sha256": "27ab4691b8bbec598740acc66755488a11e9ab9859d06304dbe80bf3f0c12413",
+      "routing_status": "OVERVIEW_WITH_EXPLICIT_REFERENCED_RELEASE_ONLY",
+      "evidence_scope": "The overview includes the exact PhysioNet SLPDB1.0.0 URL. That link can be routed to its existing record; the entire overview and other named datasets are not collapsed into one known-source identity.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "DC-b33e75a50e2a",
+          "registered_source_url": "https://physionet.org/content/slpdb/1.0.0/",
+          "registered_status": "EXCLUDED_FULL_NATIVE_REVIEW_NO_COMPLETE_QUARTET",
+          "observed_exact_identifier_or_release_route": "https://physionet.org/content/slpdb/1.0.0/",
+          "relationship_basis": "Exact primary release URL occurs in the overview; relation applies only to that cited release.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 20,
+      "actual_hit_title": "Respiration data on sleep state misperception, psychophysiological insomnia and normal individuals from a cross sectional study",
+      "actual_hit_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6744552/pdf/#page=2",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "55e0f98761fe15b596a73639796c822866e35380aefdd6ff3b5ccb4da9ad2c31",
+      "routing_status": "SAME_PMC_DOCUMENT_WITH_EXPLICIT_RELEASE_RELATION",
+      "evidence_scope": "This is the PDF view of the same PMCID6744552 as hit21. The HTML hit explicitly gives the exact recorded Mendeley identifier/version. The PDF snippet has a different letter order in one identifier; that spelling is not silently normalized or used as an independent source.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "DC-29bf1679ac4f",
+          "registered_source_url": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+          "registered_status": "ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS",
+          "observed_exact_identifier_or_release_route": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+          "relationship_basis": "Same PMCID as hit21; use its exactHTML data-accessibility link. PDFsnippet alternativezt4rgy5fyf is a discrepancy, not an authorized normalization.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 21,
+      "actual_hit_title": "Respiration data on sleep state misperception, psychophysiological insomnia and normal individuals from a cross sectional study",
+      "actual_hit_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6744552/",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "26c898621a20f22c5e09a9a8948beb79e6e0dd14f72eefb0bbc288d2d046357a",
+      "routing_status": "EXPLICIT_PRIMARY_DATA_DEPOSIT_RELATION",
+      "evidence_scope": "The primary article data-accessibility section expressly supplies Mendeleyzt4rgyf5yf/version2, matching the known workitem URL. This establishes that release relationship, not a new cohort or duplicate-waveform claim.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "DC-29bf1679ac4f",
+          "registered_source_url": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+          "registered_status": "ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS",
+          "observed_exact_identifier_or_release_route": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+          "relationship_basis": "Exact data-accessibility URL in primary article matches registered release.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 22,
+      "actual_hit_title": "Polysomnographic Sleep Data (Dataset)|睡眠障碍诊断数据集|生理监测数据集",
+      "actual_hit_url": "https://www.selectdataset.com/dataset/1b3b4ce6308b970036931af9d8388b42/polysomnographic-sleep-data-dataset",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "003c96c492f7e8c41b7833900bf236b98bae33253ad4810d4c85d33f4aceeee5",
+      "routing_status": "EXPLICIT_SECONDARY_PROVIDER_ITEM_RELATION",
+      "evidence_scope": "The catalog explicitly links Figshare article30929867 with the same dataset title as the existing Adelaide-Figshare item. Routing uses the shared provider item number and title, not the general PSG wording; no new release/version evidence.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "PRIMARY-FIGSHARE_PSG_METADATA_30929867",
+          "registered_source_url": "https://adelaide.figshare.com/articles/dataset/Polysomnographic_Sleep_Data_Dataset_/30929867",
+          "registered_status": "HOLD_OFFICIAL_METADATA_RECORD_NO_DOWNLOADABLE_FILES",
+          "observed_exact_identifier_or_release_route": "Figshare article30929867",
+          "relationship_basis": "Secondary catalog explicitly links this unique provider item; exact dataset title also matches recorded item.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 23,
+      "actual_hit_title": "Open Health Databases",
+      "actual_hit_url": "https://healthdata.abdullahdmc.com/",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "28d2568d3dc8c1387029124a2273200bfd7b4f9c73651906f732a8725162ca73",
+      "routing_status": "UNVERIFIED_MULTI_SOURCE_DIRECTORY",
+      "evidence_scope": "This is a directory containing multiple dataset descriptions. Broad DCSM/Dreem/PhysioNet words are not identity evidence for the page or all entries; exact unobserved entry links remain unverified.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 24,
+      "actual_hit_title": "",
+      "actual_hit_url": "https://datasetcatalog.nlm.nih.gov/dataset?q=0002183243",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "725ecc67f97503af0775c50ec98a61b38dd5c258aad15854bf0b87f97b4470c7",
+      "routing_status": "TITLE_MATCH_ONLY_PRIMARY_RELEASE_LINK_UNVERIFIED",
+      "evidence_scope": "The NLM title matches the registered APSAA dataset title, but no direct DOI/Zenodo identity link was available in the returned view and ordinary open failed. Retain only a tentative title match; no confirmed alias or stop credit.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true,
+      "tentative_title_match_only": {
+        "work_id": "DC-fa376e4c8165",
+        "title": "Audio-Polygraphy Dataset for Sleep Apnea Analysis",
+        "confirmed": false
+      }
+    },
+    {
+      "hit_id": 25,
+      "actual_hit_title": "Transparent artificial intelligence-enabled interpretable and interactive sleep apnea assessment across flexible monitoring scenarios",
+      "actual_hit_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354915/",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "ad6f5d01f38ae91c93c13554fb66f3f5b4f2a7289bb89c619c4b94b8dc2be39b",
+      "routing_status": "EXACT_PRIMARY_DOI_AFTER_BOUNDED_FOLLOWTHROUGH",
+      "evidence_scope": "The PMC article header establishes DOI10.1038/s41467-025-62864-x, exactly matching the existing publisher-URL workitem. Its own FDU-HSH availability section requires institutional approval/DUA. This is an existing source identity, not a generic NSRR-name inference.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "PRIMARY-FDU_HSH_TRANSPARENT_AI_62864",
+          "registered_source_url": "https://www.nature.com/articles/s41467-025-62864-x",
+          "registered_status": "EXCLUDED_HOSPITAL_AUTHOR_REQUEST_AND_FORMAL_DUA_REQUIRED",
+          "observed_exact_identifier_or_release_route": "doi:10.1038/s41467-025-62864-x",
+          "relationship_basis": "RetrievedPMCheader DOI equals DOI encoded by existing Nature publisherURL; primaryavailability was reread to confirm scope.",
+          "relation_scope": "exact publication identity"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": true,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true,
+      "additional_primary_evidence": [
+        "routing_primary_check.response.json",
+        "aix_primary_availability.response.json"
+      ]
+    },
+    {
+      "hit_id": 26,
+      "actual_hit_title": "Data Archive - BrainX Community",
+      "actual_hit_url": "https://brainxai.org/data/",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "35fbe74319f5a4cc20e0af03f44c35df7a404c4a94c1cc2d915ef45e33125527",
+      "routing_status": "UNVERIFIED_MULTI_SOURCE_DATA_ARCHIVE",
+      "evidence_scope": "Dreem descriptions and a paper citation occur within a multi-source archive. No exact primary data release link was verified; the whole hit is not an alias of Dreem.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 27,
+      "actual_hit_title": "Registry of Open Data on AWS",
+      "actual_hit_url": "https://registry.opendata.aws/tag/medicine/",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "7dcea1e6ac091e25234c9a8f0a7e580e142124df0cb91cd188d2c9b753f1c973",
+      "routing_status": "UNVERIFIED_MULTI_SOURCE_AWS_DIRECTORY",
+      "evidence_scope": "The AWS medicine tag page lists many resources. Dataset names in the returned portion do not establish exact underlying item/version identities or exhaust the directory. No source was excluded based on the list.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 28,
+      "actual_hit_title": "Exploring the Interplay of Gut Microbiota and Systemic Inflammation in Pediatric Obstructive Sleep Apnea Syndrome and Its Impact on Blood Pressure Status: A Cross-Sectional Study",
+      "actual_hit_url": "https://www.mdpi.com/1422-0067/25/24/13344",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "50152c711b9f529991e6c78e6cf2dc75e490484194b10b73fc56c9541d9eb8bd",
+      "routing_status": "UNVERIFIED_NEW_PEDIATRIC_PSG_STUDY",
+      "evidence_scope": "The primary snippet describes in-lab pediatric PSG and respiratory definitions. The publication is not an existing-workitem identity match; no original-file or data-access statement has been read. It is not prioritized for this adult goal.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 29,
+      "actual_hit_title": "Respiratory Rate Monitoring and Sleep Apnea Alert System with Automatic Airflow Activation",
+      "actual_hit_url": "https://www.ijsrtjournal.com/article/respiratory-rate-monitoring-and-sleep-apnea-alert-system-with-automatic-airflow-activation",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "748d2da047995a7870805f59c8c4c63acfeb6c7a553c082eca9272184bbc97d7",
+      "routing_status": "EXPLICIT_CURRENT_PAPER_TO_NEW_ZENODO_ARTIFACT",
+      "evidence_scope": "The journal hit gives DOI10.5281/zenodo.23311716. Its official record was read and lists an educational prototype article/PDF. This preserves the earlier artifact-only finding; no extra source exclusion or alias credit is assigned by this audit.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 30,
+      "actual_hit_title": "A unified time-frequency foundation model for sleep decoding",
+      "actual_hit_url": "https://www.nature.com/articles/s41467-025-67970-4",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "67e7286459287e3e8c14fb8ba45a8ba9ad1f9dbf7e6e1287f85afe56e6bdf975",
+      "routing_status": "NEW_PAPER_WITH_PARTIAL_EXPLICIT_KNOWN_RELEASE_RELATIONS",
+      "evidence_scope": "The paper data statement lists known databases and separately describes request-only SleepEEGfMRI/UMS data. Its Figshare30626870 checkpoint matches an existing model-artifact item. The paper itself is not assumed an alias of that checkpoint or of all named cohorts.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "DC-2e104b7c68ec",
+          "registered_source_url": "https://figshare.com/articles/dataset/sleepgpt_checkpoint/30626870/1",
+          "registered_status": "EXCLUDED_MODEL_CHECKPOINT_DEPOSIT",
+          "observed_exact_identifier_or_release_route": "Figshare article30626870",
+          "relationship_basis": "Paper expressly labels the Figshare checkpoint; relation does not cover the whole paper or other cohorts.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        },
+        {
+          "work_id": "DC-2deaf9a8c6eb",
+          "registered_source_url": "https://physionet.org/content/capslpdb/1.0.0/",
+          "registered_status": "HOLD_ALL108_ANNOTATIONS_SLEEP_STAGE_CAP_ONLY",
+          "observed_exact_identifier_or_release_route": "https://physionet.org/content/capslpdb/1.0.0/",
+          "relationship_basis": "Explicit CAP availability URL, reference-only.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        },
+        {
+          "work_id": "DC-4202da76de9f",
+          "registered_source_url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+          "registered_status": "EXCLUDED_DOCUMENTED_MISSING_RESPIRATORY_QUARTET",
+          "observed_exact_identifier_or_release_route": "https://physionet.org/content/sleep-edfx/1.0.0/",
+          "relationship_basis": "Explicit Sleep-EDF availability URL, reference-only.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 31,
+      "actual_hit_title": "Deciphering the impact of chronological age on sleep stage transition dynamics for disorder classification",
+      "actual_hit_url": "https://journals.plos.org/digitalhealth/article?id=10.1371%2Fjournal.pdig.0001800",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "5307d35b916b853b685152daaf73c7ab6b8b5375978d510f12246101b055541c",
+      "routing_status": "NEW_PAPER_WITH_EXPLICIT_REFERENCED_RELEASE_LINKS",
+      "evidence_scope": "The primary snippet explicitly lists four dataset URLs. Those references can be routed individually. The new paper title/DOI is not itself a previously recorded source identity, and complete paper-specific release review remains unverified.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "DC-2deaf9a8c6eb",
+          "registered_source_url": "https://physionet.org/content/capslpdb/1.0.0/",
+          "registered_status": "HOLD_ALL108_ANNOTATIONS_SLEEP_STAGE_CAP_ONLY",
+          "observed_exact_identifier_or_release_route": "https://physionet.org/content/capslpdb/1.0.0/",
+          "relationship_basis": "Explicit primary datasetURL; wwwhost normalization only.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        },
+        {
+          "work_id": "DC-4202da76de9f",
+          "registered_source_url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+          "registered_status": "EXCLUDED_DOCUMENTED_MISSING_RESPIRATORY_QUARTET",
+          "observed_exact_identifier_or_release_route": "https://physionet.org/content/sleep-edfx/1.0.0/",
+          "relationship_basis": "Explicit primary datasetURL; wwwhost normalization only.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        },
+        {
+          "work_id": "DC-04dba3f2b834",
+          "registered_source_url": "https://data.mendeley.com/datasets/3hx58k232n/4",
+          "registered_status": "EXCLUDED_CURRENT_EVENT_GOAL_PRIMARY_METADATA",
+          "observed_exact_identifier_or_release_route": "https://data.mendeley.com/datasets/3hx58k232n/4",
+          "relationship_basis": "Exact dataset identifier and version in paper.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        },
+        {
+          "work_id": "DC-52931fdacc67",
+          "registered_source_url": "https://sleeptight.isr.uc.pt/",
+          "registered_status": "HOLD_ALL126_EPOCH_ONLY_RESPIRATORY_REFERENCE",
+          "observed_exact_identifier_or_release_route": "https://sleeptight.isr.uc.pt/",
+          "relationship_basis": "Exact institutional releaseURL in paper.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 32,
+      "actual_hit_title": "Registry of Open Data on AWS",
+      "actual_hit_url": "https://registry.opendata.aws/tag/life-sciences/",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "52d9bf97c56ddcb1924afcabceb0cb98ad3ca64574300f49e38650fa9f8cfd11",
+      "routing_status": "UNVERIFIED_MULTI_SOURCE_AWS_DIRECTORY",
+      "evidence_scope": "The AWS life-sciences tag page is a portal, not one PSG source. HSP and other names alone do not establish exact data-version or licensing identity for every entry.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 33,
+      "actual_hit_title": "Repeated automatic sleep scoring based on ear-EEG is a valuable alternative to manually scored polysomnography",
+      "actual_hit_url": "https://journals.plos.org/digitalhealth/article/file?id=10.1371%2Fjournal.pdig.0000134&type=printable#page=2",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "50ac6f90b616c255dbf1cded38ac4bef2bd991772238ed00373f6719ed18ce08",
+      "routing_status": "NEW_PAPER_WITH_EXPLICIT_KNOWN_FEATURE_DEPOSIT_LINK",
+      "evidence_scope": "The primary article names and links Mendeleydj6ph9k53p/version1, matching the existing feature-data workitem. Only that feature-deposit relationship is confirmed; original underlying PSG release status is not inferred from the citation.",
+      "confirmed_existing_identity_or_release_relations": [
+        {
+          "work_id": "DC-897b1b5d2a08",
+          "registered_source_url": "https://data.mendeley.com/datasets/dj6ph9k53p/1",
+          "registered_status": "EXCLUDED_EAR_EEG_FEATURES_NO_RESPIRATORY_WAVEFORMS",
+          "observed_exact_identifier_or_release_route": "doi:10.17632/dj6ph9k53p.1",
+          "relationship_basis": "Exact Mendeley dataset identifier/version in article maps to registered URL.",
+          "relation_scope": "explicit referenced release only; whole-hit identity not inferred"
+        }
+      ],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 34,
+      "actual_hit_title": "ARTICLE IN PRESS",
+      "actual_hit_url": "https://www.nature.com/articles/s41597-026-06747-w_reference.pdf#page=12",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "906c5c648bcd38e7edabeb4fe44be6f1bc9037e5cb7c73459494e456d2b63383",
+      "routing_status": "UNVERIFIED_PUBLICATION_TITLE_AND_RELEASE",
+      "evidence_scope": "Only the exact ScientificData DOI/reference-PDF route is known. The snippet consists of references; no source identity may be inferred from OSASUD/PSG-Audio names. Title and data release remain unverified after bounded ordinary access failures.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    },
+    {
+      "hit_id": 35,
+      "actual_hit_title": "Xi'an Shiyou Daxue Xuebao (Ziran Kexue Ban)/",
+      "actual_hit_url": "https://xianshiyoudaxuexuebao.com/dashboard/uploads/11.10612545.pdf#page=8",
+      "source_response_filename": "search_batch2_and_ncmi.response.json",
+      "source_response_sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "exact_returned_hit_block_sha256": "bee870f599acdffc669e508ea8cf282bc8420580aff61676ee04b21229566a23",
+      "routing_status": "UNVERIFIED_PAPER_IDENTIFIER_NOT_DATASET_IDENTITY",
+      "evidence_scope": "The PDF route identifies Zenodo DOI10.5281/zenodo.10612545 in the snippet, but no publication title/data statement/native manifest is verified. Descriptions of PSG sensors do not establish an original cohort or release.",
+      "confirmed_existing_identity_or_release_relations": [],
+      "whole_hit_identity_confirmed_existing": false,
+      "new_alias_credit": 0,
+      "new_distinct_source_exclusion_credit": 0,
+      "new_original_records": 0,
+      "unmatched_publication_identity_is_not_exclusion": true
+    }
+  ],
+  "bounded_primary_followthrough": {
+    "FDU_HSH": "Actual DOI resolved and mapped to an already registered primary cohort. Primaryavailability independently confirms approval/DUA route; no new exclusion credit.",
+    "NLM_APSAA": "Exact link not readable; title-only remains unverified.",
+    "UFU_thesis_ApneIA_catathrenia": "Ordinary primary/secondary opens unavailable; keptunverified rather thanclosed."
+  },
+  "additional_raw_response_evidence": [
+    {
+      "filename": "aix_primary_availability.response.json",
+      "sha256": "c62f8d39200f9bd19be6559eb17c832979b1a227ea9a688815e156f855de2dda",
+      "bytes": 30206
+    },
+    {
+      "filename": "new_paper_routes.response.json",
+      "sha256": "bdf267996c6312af2365ac719b7d58852d78f274e5a10e518c7765d842aaba79",
+      "bytes": 6181
+    },
+    {
+      "filename": "primary_followthrough.response.json",
+      "sha256": "a26826c719c952b46f2777d192bd4c8cdefb98261cadcb32b44016cbe37d90b2",
+      "bytes": 3609
+    },
+    {
+      "filename": "remaining_article_routes.response.json",
+      "sha256": "74f12153d914fcb4a6f8a342a9951560cb15aed872692187f8056e5880459c35",
+      "bytes": 567
+    },
+    {
+      "filename": "routing_primary_check.response.json",
+      "sha256": "a78a243fcaf17a47b08cc8e3f165c9511ee2158560dd0d8019631deb35493252",
+      "bytes": 34577
+    },
+    {
+      "filename": "scidata_exact_doi_metadata.response.json",
+      "sha256": "b59614a22fb5c984f686a0c4dbee7e2fa976f9be6a04afaa5f250cc26b51f193",
+      "bytes": 266
+    },
+    {
+      "filename": "search_batch1.response.json",
+      "sha256": "26db4826e42820254e59921a5827ac39470809e2eac2405a824994005a6b1d69",
+      "bytes": 30261
+    },
+    {
+      "filename": "search_batch2_and_ncmi.response.json",
+      "sha256": "9b63e01c5225be22ef44bb884244bfce483ddaa144f629790cd4be53f6d2a05c",
+      "bytes": 32230
+    }
+  ],
+  "global_search_exhausted": false,
+  "repository_status_scope": "The original audit was generated before publication; its no-modification flag describes that evidence-generation step."
+}

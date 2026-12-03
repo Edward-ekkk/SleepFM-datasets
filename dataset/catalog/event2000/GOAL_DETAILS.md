@@ -1,5 +1,21 @@
 # 2,000 条事件监督原始记录：当前目标详情
 
+## 第252轮：逐命中纠正路由并核查非 GitHub 原论文（2026-12-03）
+
+8个限定发现查询的35个实际命中已逐项核查：3个确认为已有论文，8个仅确认引用了已有发布，其余24个未因熟悉的数据集名称而关闭。另做2个精确标题查询及1个 Europe PMC 身份解析查询；查询、接口请求和来源数量分别统计，不能把35个命中算作数据集。
+
+工作清单1,679→1,684项：原3条路线加Catathrenia及UFU两个论文入口；NCMI重复跟进合并同一项。Zenodo教学论文和UFU完整论文附件路线各停止1项，另以新证据关闭IRgas及strain-belt两个已有论文入口。相关附件停止累计39→43；独立来源排除0、别名新增0、新原始记录0、修复成功0。Catathrenia虽确认整夜PSG和人工呼吸事件评分，公开原生四通道与事件文件仍未建立；NCMI与Scientific Data线索保留未核，均不抽样原件。
+
+历史质量清单保留1,108条，当前最终完整验证数量和实际剩余数仍未知；目标2,000条，4h/1,440/80%/80%门槛不变。顶层准入保持 `HOLD_FINAL_VALIDATION_PENDING`，读取器仍应拒绝 `V2_ADMISSION_NOT_FINAL`。
+
+原停止流程的部分失败已按独立恢复计划处理，五个原进程均有退出证明，2634对旧结果及原失败证据保全。新内存读取版本已实际启动32个工作进程；16:18:52 UTC首批报告进度750/8080，18批全量筛查尚未完成。supervisor初始命令行捕获为空导致持续身份监控误报，原证据保留；独立只读观察已核实当前完整命令、启动身份、父子关系、运行锁和32个工作进程。历史质量清单仍为1108，当前最终合格数未知，准入保持HOLD。
+
+完整补审继续包括SHHS8,080及额外328/65/3个参考表示、MESA/MrOS5,542和既有公开1,630个表示；局部进度、参考转换或对照通过均不等于全量去重完成。
+
+[实际非 GitHub 平台覆盖及边界](evidence/round252_platform_coverage.json)。
+
+[逐项路由](evidence/round252_routing_audit.json) · [来源核查](evidence/round252_source_discovery.json) · [三项原文/清单核查](evidence/round252_three_candidate_followthrough.json) · [旧线索结论](evidence/round252_existing_lead_resolutions.json) · [运行快照与范围](evidence/round252_reference_and_runtime.json) · [搜索规则](SEARCH_POLICY.md)
+
 ## 第251轮：最终准入暂停，继续完整范围核验（2026-12-03）
 
 历史质量清单保留 **1,108条**，按该历史数值距2,000条缺892条；**当前最终完整验证数量及实际剩余数待补审确定**。顶层准入状态已为 `HOLD_FINAL_VALIDATION_PENDING`，现有训练读取器实际拒绝并返回 `V2_ADMISSION_NOT_FINAL`。这不是删除历史记录，也不允许绕过暂停直接训练。

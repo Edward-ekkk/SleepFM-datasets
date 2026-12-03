@@ -1,5 +1,7 @@
 # 数据目录：当前训练质量清单
 
+> **第252轮更新：最终准入仍为 HOLD。** 1,108条是历史质量清单，当前最终数量及实际剩余数待完整补审。非 GitHub 原论文和机构附件已继续核查，本轮没有新增准入或修复成功。详见 [第252轮来源与路由核查](catalog/event2000/evidence/round252_source_discovery.json) 和 [运行证据](catalog/event2000/evidence/round252_reference_and_runtime.json)；4h/1,440/80%/80%标准及训练读取门禁不变。
+
 > **2026-12-03 当前状态：最终准入暂停。** 1,108条是保留的历史质量清单，当前最终完整验证数量待跨队列补审确定，目标仍为2,000条。`training_ready_v2/admission.json` 为 `HOLD_FINAL_VALIDATION_PENDING`；现有V2读取器应返回 `V2_ADMISSION_NOT_FINAL`，下方历史读取示例不能当作当前训练授权。不要改状态或绕过门禁。
 
 SHHS“仅8,020个原EDF容器哈希”的旧描述仅代表历史阶段；当前已开展8,080参考的波形补审，并保留额外参考及全部MESA/MrOS、公开参考范围，仍未完成全量。历史source-specific读取示例亦不能绕过顶层暂停。
