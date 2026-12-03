@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1505项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1517项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -145,6 +145,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第215轮新增核查2份完整DCSM EDF，累计199/255份；200段新增标注仍为睡眠分期，Dreem保持63/81份。另外完整检查16个OSF项目的公开文件目录，共57个文件，并下载、校验和解析其中29个文件。内容包括设备电路与代码、研究方案、临床汇总表、儿童肢体运动标注及清醒憋气实验数据，均未建立符合要求的成人四通道与呼吸事件监督组合。OSF待处理线索由70个减至54个。严格准入仍为1,108条，距目标892条。[EDF核查](evidence/round215_dcsm_native_body_scope.json)、[Dreem快照](evidence/round215_dreem_prefix_scope.json)、[文件内容证据](evidence/round215_primary_content_scope.json)、[逐来源结论](evidence/round215_training_v2_source_reviews.json)、[来源路由](evidence/round215_metadata_family_routing_scope.json)、[OSF队列](evidence/round215_OSF_queue_routing_scope.json)、[下载状态](evidence/round215_acquisition_scope.json)、[后续队列](evidence/round215_progress_and_queue.json)。未下载的28个文件仅完成目录核查；PDF解析恢复警告已保留，不把正文提取说成视觉验证。
 
 第216轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。本轮独立核验4条新DCSM完整EDF（2,527,170,076字节、419段睡眠分期），累计203/255；未发现呼吸事件标签。新核验1条DODO完整HDF（641,522,837字节），累计Dreem64/81；缺少所需四通道且事件组为空。全文件哈希比较无新增EDF/HDF重复，但不等于受试者或基线队列去重。另核查18个来源：16个OSF公开文件树共200项，完整读取44个选定附件，发现一对同内容认知综述工作簿；其余156项仅清点。Dryad CPAP依从性工作簿入口返回401/403，Mendeley新来源只有ECG/CPC的发布说明，均未认定原始PSG可用。OSF待核查38项，元数据待核查2,719组，训练目录未变。[本轮证据](evidence/round216_training_v2_source_reviews.json) · [文件及重复检查](evidence/round216_primary_content_scope.json) · [下一步](evidence/round216_progress_and_queue.json)。
+
+第217轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。独立核验4条新DCSM完整EDF（2,467,384,036字节、749段睡眠分期），累计207/255；新核验1条DODO完整HDF（660,155,987字节），Dreem累计65/81。本批仍无可用呼吸事件监督，整文件哈希未见新增重复，尚不代表受试者或基线队列去重。本轮另核查12个来源，完整解析9份论文、学位论文或图像文件；一个OSF模型代码包清点614项，仅完整读取README与结果表。发现已有队列衍生分析、模拟台架、仅论文附件及明确不公开的研究数据，均不录入训练清单。待核查元数据来源2,711组，OSF原84项队列仍有38项；训练目录未变。[来源核查](evidence/round217_training_v2_source_reviews.json) · [文件证据](evidence/round217_primary_content_scope.json) · [后续工作](evidence/round217_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
