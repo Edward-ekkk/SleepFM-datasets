@@ -1,0 +1,120 @@
+{
+  "round": 223,
+  "checked_UTC": "2026-12-03T03:17:59.351267+00:00",
+  "new_worklist_entries": 5,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-SEMPSG_260936619",
+      "dataset_id": "SEMPSG_EXISTING_COHORT_MODEL",
+      "title": "SemPSG foundation-model paper",
+      "source_url": "https://arxiv.org/abs/2609.36619",
+      "doi": "10.48550/arxiv.2609.36619",
+      "status": "EXCLUDED_EXISTING_COHORT_MODEL_PAPER_NO_NEW_COLLECTION",
+      "finding": "Complete22page preprint inspected. Ethics statement explicitly says no new human-subject collection; AppendixA.4 names SHHS,MrOS,WSC,MESA,APPLES,CCSHS,PN2018,HSP-S0001,iSLEEPS and held-out CFS. These are existing cohorts, including baseline and already-admitted sources, not a new release or independently countable subjects. Only self/arXiv link in PDF; no new original manifest established. Paper-specific train/test allocation does not establish our person-level independence.",
+      "known_source_aliases": [],
+      "next_step": "Reopen for an authoritative application-free release of native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and original clocks; then complete4h/80/80, quality, original/person/baseline dedup and CPU-reader gates. Paper subjects, split rows, images and software versions never add original recordings."
+    },
+    {
+      "work_id": "PRIMARY-PSGLLAVA_250922810",
+      "dataset_id": "PSGLLAVA_DERIVED_IMAGE_STAGING",
+      "title": "General-purpose multimodal model for PSG-image sleep staging",
+      "source_url": "https://arxiv.org/abs/2509.22810",
+      "doi": "10.48550/arxiv.2509.22810",
+      "status": "EXCLUDED_EXISTING_COHORT_DERIVED_IMAGE_STAGING",
+      "finding": "Complete21page preprint inspected. Methods reuse ISRUC-S1,MASS-SS3,SHHS-1 and transform waveforms into2D images for30s sleep-stage classification. Proposed future code/image release is not a supplied original quartet/manual-event release. All10 PDF links inspected; none establishes a new raw-dataset manifest. Images and re-splits of existing cohorts cannot increase original-record count.",
+      "known_source_aliases": [],
+      "next_step": "Reopen for an authoritative application-free release of native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and original clocks; then complete4h/80/80, quality, original/person/baseline dedup and CPU-reader gates. Paper subjects, split rows, images and software versions never add original recordings."
+    },
+    {
+      "work_id": "PRIMARY-CONTACTLESS_KINECT_2019",
+      "dataset_id": "CONTACTLESS_KINECT_CHARITE",
+      "title": "Contactless3D-video sleep apnea and periodic leg movement study",
+      "source_url": "https://www.nature.com/articles/s41598-019-53050-3",
+      "doi": "10.1038/s41598-019-53050-3",
+      "status": "EXCLUDED_PRIMARY_PAPER_REQUIRES_AUTHOR_REQUEST",
+      "finding": "Full official PMC articleXML90044B inspected after publisher URL returned a client-challenge page rather than article content. Study reports59 participants:19RLS,21OSA,19healthy. Native reference PSG used Embla N7000/S7000, nasal pressure and inductive effort; these methods are paper descriptions, not downloaded-record verification. Availability explicitly requires corresponding-author request for PSG/protocols/metadata, while videos are not publicly released for ethical reasons. No originals acquired or added.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6856090/",
+          "scope": "Full primary articleXML inspected."
+        },
+        {
+          "source_url": "https://refubium.fu-berlin.de/handle/fub188/26199",
+          "scope": "Same paper deposit; publication alias, not new recording collection."
+        }
+      ],
+      "next_step": "Reopen for an authoritative application-free release of native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and original clocks; then complete4h/80/80, quality, original/person/baseline dedup and CPU-reader gates. Paper subjects, split rows, images and software versions never add original recordings."
+    },
+    {
+      "work_id": "PRIMARY-DOC_SLEEP_2020",
+      "dataset_id": "DOC_SLEEP_CLINICAL_SUPPLEMENT",
+      "title": "Sleep in disorders of consciousness: behavioral and polysomnographic recording",
+      "source_url": "https://link.springer.com/article/10.1186/s12916-020-01812-6",
+      "doi": "10.1186/s12916-020-01812-6",
+      "status": "EXCLUDED_AUTHOR_REQUEST_DATA_SUPPLEMENT_IS_CLINICAL_TABLE",
+      "finding": "Complete primary PMC XML142224B and entire one-article Figshare collection inspected, including terminal empty second page. Collection contains one17143B DOCX; providerMD5, ZIPCRC and all memberSHA verified. Its one43-row table describes lesions/medication; no embedded waveform/object payload. Paper reports32disorders-of-consciousness patients and10tetraplegic controls with24h sleep recordings. Full article explicitly requires author request for study data. The42 people and supplementary clinical rows are not publicly downloadable event-supervised PSG records.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://doi.org/10.6084/m9.figshare.c.5214182.v1",
+          "scope": "One-item publisher supplement collection, fully paginated.",
+          "doi": "10.6084/m9.figshare.c.5214182.v1"
+        },
+        {
+          "source_url": "https://api.figshare.com/v2/collections/5214182",
+          "scope": "Collection metadata and complete article listing."
+        },
+        {
+          "source_url": "https://doi.org/10.6084/m9.figshare.13266011",
+          "scope": "The single clinical DOCX supplement article.",
+          "doi": "10.6084/m9.figshare.13266011"
+        },
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678091/",
+          "scope": "Full primary articleXML inspected."
+        }
+      ],
+      "next_step": "Reopen for an authoritative application-free release of native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and original clocks; then complete4h/80/80, quality, original/person/baseline dedup and CPU-reader gates. Paper subjects, split rows, images and software versions never add original recordings."
+    },
+    {
+      "work_id": "PRIMARY-HYPOXIC_BURDEN_CALCULATOR",
+      "dataset_id": "HYPOXIC_BURDEN_EDF_SOFTWARE",
+      "title": "Hypoxic burden calculator from PSG EDF files",
+      "source_url": "https://github.com/Apolloplectic/hypoxic-burden-edf",
+      "doi": "10.5281/zenodo.17561725",
+      "status": "EXCLUDED_SOFTWARE_REQUIRES_USER_SUPPLIED_EDF",
+      "finding": "Complete Zenodo version17561726 has four software/configuration files totaling20909B; all providerMD5 checks pass. Current pinned Git commitf72454a704fc9e3cd2b813bd367f431e76f8682a has16source/documentation files, reconstructed root tree and two whole documentation blobs verified. Software requires user-provided PSGEDF; no original waveform/manual-interval release in either inspected manifest. Only configuration file is byte-identical between the four-file release and current Git tree; code-version changes do not add patients. Source Python parsed statically, no author program/model executed or clinical file uploaded.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://doi.org/10.5281/zenodo.17561726",
+          "scope": "Exact four-file software version; concept/version are one source.",
+          "doi": "10.5281/zenodo.17561726"
+        }
+      ],
+      "next_step": "Reopen for an authoritative application-free release of native adult Flow/SpO2/Thor/Abdo with manual respiratory intervals and original clocks; then complete4h/80/80, quality, original/person/baseline dedup and CPU-reader gates. Paper subjects, split rows, images and software versions never add original recordings."
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "GITHUB-Deng-GuiFeng/LPSGM",
+      "source_url": "https://doi.org/10.5281/zenodo.23521450",
+      "doi": "10.5281/zenodo.23521450",
+      "finding": "Zenodo concept23521450 resolves to version23521451 of existing LPSGM software. Complete4309337B ZIP passes providerMD5 and all126fileCRC/SHA checks. Archive has source, documentation, figures and four subject/fold/split CSVs:2300/5490/3865/3865 data rows but460/1098/773/773distinct IDs, repeated over5folds. No native quartet or event intervals. Current archive README explicitly says HANG7/SYSU clinical cohorts private and not distributed. One author preprocessing file has a static syntax error; no code executed. Software ZIP, split rows and existing cohort aliases add zero originals.",
+      "scope": "Full version archive and split schemas/counts reviewed; no title-only person merging."
+    },
+    {
+      "work_id": "GITHUB-Deng-GuiFeng/LPSGM",
+      "source_url": "https://doi.org/10.5281/zenodo.23521451",
+      "doi": "10.5281/zenodo.23521451",
+      "finding": "Exact version archive of the same LPSGM concept; not another dataset.",
+      "scope": "Provider file checksum and all archive members inspected."
+    }
+  ],
+  "primary_content_evidence": "round223_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Four complete DCSM EDFs2487753616B/422stage intervals independently checked. Two full PDFs43pages plus two native articleXMLs checked; complete17143B clinical DOCX, four software files20909B and LPSGM4309337B ZIP126files verified. Five new source dispositions and existing LPSGM version aliases; six metadata families routed. No admissions.",
+  "not_a_global_exhaustion_claim": true
+}

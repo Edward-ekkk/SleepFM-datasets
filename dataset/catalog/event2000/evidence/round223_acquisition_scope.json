@@ -1,0 +1,168 @@
+{
+  "round": 223,
+  "checked_UTC": "2026-12-03T03:17:59.351267+00:00",
+  "live_snapshot": {
+    "checked_UTC": "2026-12-03T03:13:18.057345+00:00",
+    "jobs": [
+      {
+        "config_name": "dreem_dodo_resume_20261202",
+        "pid": 3706532,
+        "process_exists": true,
+        "process_state": "S",
+        "is_expected_worker": true,
+        "reports": {
+          "status.json": {
+            "status": "RUNNING_DODO_RESUME_AND_ALL56_SCHEMA_CHECKS",
+            "started_UTC": "2026-12-02T10:16:14.225449+00:00",
+            "pid": 3706532,
+            "original_worker_pid": 3689543,
+            "new_admitted_records": 0
+          },
+          "dodo.zip.progress.json": {
+            "status": "DOWNLOADING_EXACT_PUBLIC_RANGES",
+            "checked_UTC": "2026-12-03T03:12:18.973649+00:00",
+            "bytes_received": 28372801416,
+            "expected_bytes": 36184521821,
+            "range_end": 28372801415,
+            "attempt": 1
+          }
+        },
+        "active_members": [],
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dreem_dodh_resume_20261202",
+        "pid": 3770376,
+        "process_exists": false,
+        "process_state": null,
+        "is_expected_worker": false,
+        "reports": {
+          "status.json": {
+            "status": "ALL_ORIGINAL_HDF_SCHEMA_CHECKS_COMPLETE_NOT_ADMITTED",
+            "checked_UTC": "2026-12-02T19:34:50.973648+00:00",
+            "new_admitted_records": 0
+          },
+          "dodh.zip.progress.json": {
+            "status": "ALL_ORIGINAL_HDF_SCHEMA_CHECKS_COMPLETE_NOT_ADMITTED",
+            "checked_UTC": "2026-12-02T19:34:50.973358+00:00",
+            "records_checked": 25,
+            "expected_records": 25,
+            "bytes_received": 21872016217,
+            "expected_bytes": 21872016217
+          },
+          "dodh.zip.integrity.json": {
+            "status": "OFFICIAL_FULL_ARCHIVE_MD5_PASS",
+            "checked_UTC": "2026-12-02T19:32:32.499112+00:00",
+            "file": "dodh.zip",
+            "bytes": 21872016217,
+            "official_md5": "92043c07d397d6f84aed9bd18645ab4c",
+            "source_url": "https://zenodo.org/api/records/15900394/files/dodh.zip/content"
+          }
+        },
+        "active_members": [],
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dcsm_resume_transport_20261202",
+        "pid": 3936809,
+        "process_exists": true,
+        "process_state": "S",
+        "is_expected_worker": true,
+        "reports": {
+          "status.json": {
+            "status": "RUNNING_RESUME_254_SCOPE_81_PRIOR_RECEIPTS_173_PENDING",
+            "started_UTC": "2026-12-02T18:30:26.981086+00:00",
+            "pid": 3936809,
+            "expected_new_EDF_records": 254,
+            "prior_complete_pilot_records": 1,
+            "total_expected": 255,
+            "new_admitted_records": 0
+          },
+          "summary_progress.json": {
+            "checked_UTC": "2026-12-03T03:12:38.515856+00:00",
+            "completed_new_records": 239,
+            "prior_complete_pilot_records": 1,
+            "expected_new_records": 254,
+            "nonstage_annotation_records": 0,
+            "new_admitted_records": 0
+          }
+        },
+        "active_members": [
+          {
+            "status": "DOWNLOADING_COMPLETE_COMPRESSED_EDF",
+            "checked_UTC": "2026-12-03T03:13:15.695255+00:00",
+            "record_id": "tp64ed48c6_2c39_43dd_a8f7_a4dc63c39190",
+            "bytes_received": 520093696,
+            "expected_bytes": 535955063,
+            "attempt": 1
+          },
+          {
+            "status": "DOWNLOADING_COMPLETE_COMPRESSED_EDF",
+            "checked_UTC": "2026-12-03T03:13:10.773392+00:00",
+            "record_id": "tp7e3acd02_9531_46f2_8d38_95a48e2b5825",
+            "bytes_received": 37748736,
+            "expected_bytes": 532977337,
+            "attempt": 1
+          }
+        ],
+        "held_member_count": 0
+      },
+      {
+        "config_name": "dreem_prefix_increment_20261203_r222",
+        "pid": 4171277,
+        "process_exists": false,
+        "process_state": null,
+        "is_expected_worker": false,
+        "reports": {
+          "status.json": {
+            "status": "COMPLETE1_INCREMENTAL_PREFIX_MEMBER_SCHEMAS_NOT_ADMITTED",
+            "checked_UTC": "2026-12-03T02:46:12.052245+00:00",
+            "remaining_archive_HDF_members_not_in_this_scope": 80,
+            "previously_checked_members_outside_this_scope": 66,
+            "remaining_never_inspected_members": 14,
+            "whole_archive_MD5_verified": false,
+            "new_admitted_records": 0
+          },
+          "summary_progress.json": {
+            "checked_UTC": "2026-12-03T02:46:12.052101+00:00",
+            "complete_members": 1,
+            "expected_members": 1,
+            "by_archive": {
+              "dodo.zip": 1,
+              "dodh.zip": 0
+            },
+            "records_with_event_elements": 0,
+            "new_admitted_records": 0
+          }
+        },
+        "active_members": [],
+        "held_member_count": 0
+      }
+    ]
+  },
+  "DCSM": {
+    "independently_verified_complete_body_annotations": 237,
+    "total": 255,
+    "independent_unverified_remaining": 18,
+    "worker_reported_complete_including_pilot": 240,
+    "additional_worker_complete_pending_independent_review": 3,
+    "current_worker_pid": 3936809
+  },
+  "DODH": {
+    "completed_worker_pid": 3770376,
+    "complete_archive_evidence": "round192_dodh_completion_scope.json",
+    "admitted": 0
+  },
+  "Dreem_complete_schema_scope": 68,
+  "Dreem_remaining_schema_members": 13,
+  "new_Dreem_members_checked_this_round": 0,
+  "latest_Dreem_native_proof": "round222_dreem_native_body_scope.json",
+  "latest_completed_increment_validator_pid": 4171277,
+  "active_acquisition_pids": [
+    3706532,
+    3936809
+  ],
+  "do_not_launch_second_writer_or_probe_active_sources": true,
+  "PhysioNet2026_project_eligibility": "User lacks required qualification; no original acquisition/admission or repeated question absent material change.",
+  "new_admitted_records": 0
+}
