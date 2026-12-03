@@ -1,0 +1,96 @@
+{
+  "round": 222,
+  "checked_UTC": "2026-12-03T02:56:44.238226+00:00",
+  "status": "COMPLETE_METADATA_FAMILY_ROUTING_NOT_RECORD_DEDUP",
+  "metadata_dois": 4349,
+  "families": 2997,
+  "known_families": 304,
+  "unresolved_families": 2693,
+  "route_counts": {
+    "UNRESOLVED_METADATA_FAMILY_PRIMARY_FILES_REQUIRED": 2693,
+    "KNOWN_SOURCE_FAMILY_COMPARE_VERSION_DELTA_ONLY": 304
+  },
+  "input_receipts": [
+    {
+      "path": "round182\\datacite_primary_discovery.json",
+      "sha256": "919a725e4dc4f5fb927efcef5109c9f286c088341d0e2bab09cc313ea774bc65"
+    },
+    {
+      "path": "round183\\channel_metadata_discovery.json",
+      "sha256": "8f9769a8d7367539a18a8ee567b95fcef75e399e594d0d309e6e4605220c2ab2"
+    },
+    {
+      "path": "round208\\non_dataset_metadata_discovery.json",
+      "sha256": "8cff9aea22b498232aad0818055fcd692b5f6c683d9a58c898ed030ddf0991cd"
+    },
+    {
+      "path": "round209\\non_dataset_pagination_discovery.json",
+      "sha256": "2dd23902766a3a72974122c1ff55143cc09f896cf7f13236dafb1c127a7fca76"
+    }
+  ],
+  "scope": "Exact source DOI/URL keys and explicit DataCite version/identity relations only. No title-based cohort merging, waveform dedup or sample admission. Known family does not mean all versions/files checked; new versions still require manifest-delta review. Priority is only a search ordering aid, never an exclusion gate. Metadata titles and private candidate queue are not republished.",
+  "new_admitted_records": 0,
+  "invalid_provider_relations_retained_without_merge": [
+    {
+      "doi": "10.25946/13452683",
+      "relation": {
+        "relationType": "IsIdenticalTo",
+        "relatedIdentifierType": "DOI"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.57912/23843430",
+      "relation": {
+        "relationType": "IsPreviousVersionOf",
+        "relatedIdentifierType": "DOI"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8-ks1c-wy41",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8-aah4-dx77",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    },
+    {
+      "doi": "10.7916/d8x63ncd",
+      "relation": {
+        "relationType": "IsPartOf",
+        "relatedIdentifierType": "ISBN"
+      },
+      "action": "Retain metadata record but do not create an identity edge from missing identifier."
+    }
+  ],
+  "newly_routed_families": [
+    {
+      "family_key": "doi:10.48550/arxiv.2504.13010",
+      "known_work_ids": [
+        "PRIMARY-MATERNAL_PSG_CTG_250413010"
+      ]
+    },
+    {
+      "family_key": "doi:10.48550/arxiv.2507.06433",
+      "known_work_ids": [
+        "PRIMARY-EEGFLOSS_250706433"
+      ]
+    }
+  ],
+  "OSF_queue": {
+    "total_hints": 84,
+    "known": 84,
+    "unresolved": 0,
+    "latest_evidence": "round219_OSF_queue_routing_scope.json",
+    "scope": "Previously frozen84 hints only; no new OSF body/tree check or global exhaustion claim."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "round": 222,
+  "checked_UTC": "2026-12-03T02:59:31.333113+00:00",
+  "new_worklist_entries": 4,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-ROSA_HFUT_113157",
+      "dataset_id": "ROSA_HFUT_GAGCC",
+      "title": "HFUT ROSA radar study: graph contrastive clustering",
+      "source_url": "https://happyisac.github.io/PersonHomePage/paper/PR_2026_LiuXin.pdf",
+      "doi": "10.1016/j.patcog.2026.113157",
+      "known_source_aliases": [
+        {
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0031320326001226",
+          "scope": "Exact journal article DOI/title; publication alias, not original-record proof."
+        }
+      ],
+      "status": "EXCLUDED_PAPER_REQUIRES_DATA_REQUEST",
+      "finding": "Complete author-hosted12page journal paper checked. Its6179 samples are segmented/downsampled radar windows, not6179 original nights. Although the abstract calls ROSA a released dataset, the explicit Data availability section says data are supplied on request. Author publication entry offers PDF/citation only; no native public quartet/manual-event manifest established. Keep this Hefei-author source separate from prior Shanghai ROSA studies; name equality is not cohort identity. Related NcSAD paper is not added as independent people.",
+      "next_step": "Reopen only for an authoritative application-free native adult Flow/SpO2/Thor/Abdo release with manual respiratory intervals and original clocks. Then enforce 4h/80/80 quality, record/person/baseline dedup and CPU-reader gates. Paper totals, windows, derived labels and versions do not add originals."
+    },
+    {
+      "work_id": "PRIMARY-ROSA_HFUT_NCSAD_2026",
+      "dataset_id": "ROSA_HFUT_NCSAD",
+      "title": "Non-Contact Sleep Apnea Detection via Subtle Motion Analysis of UWB Radar",
+      "source_url": "https://happyisac.github.io/PersonHomePage/paper/CVPR_SVC-2026_LiuXin.pdf",
+      "doi": null,
+      "known_source_aliases": [],
+      "status": "HOLD_PUBLIC_NATIVE_PSG_RELEASE_NOT_ESTABLISHED",
+      "finding": "Complete author-hosted10page paper and author publication entry checked. Collection at Second Affiliated Hospital of Anhui Medical University:312 enrolled,304 reported valid PSG subjects,30 of them radar-monitored;10203 are one-minute radar windows, not recordings. Paper mentions automatic event marking plus clinician annotation, but native manual-event truth is not supplied in inspected sources. No dataset URL in full PDF and author entry offers only PDF/citation. Acquisition includes ages14-84; any adult subset still requires record-level evidence. Sex table totals273 versus304 reported valid participants; do not infer the correct denominator. Related HFUT GA-GCC uses the same ROSA name/authors, but exact-record overlap is unproved; do not sum counts or merge with Shanghai ROSA.",
+      "next_step": "Reopen only for an authoritative application-free native adult Flow/SpO2/Thor/Abdo release with manual respiratory intervals and original clocks. Then enforce 4h/80/80 quality, record/person/baseline dedup and CPU-reader gates. Paper totals, windows, derived labels and versions do not add originals."
+    },
+    {
+      "work_id": "PRIMARY-MATERNAL_PSG_CTG_250413010",
+      "dataset_id": "MATERNAL_PSG_CTG_TWO_CENTER",
+      "title": "Simultaneous Polysomnography and Cardiotocography Reveal Temporal Correlation Between Maternal Obstructive Sleep Apnea and Fetal Hypoxia",
+      "source_url": "https://arxiv.org/abs/2504.13010",
+      "doi": "10.48550/arxiv.2504.13010",
+      "known_source_aliases": [
+        {
+          "source_url": "https://arxiv.org/pdf/2504.13010",
+          "scope": "Complete22page v2 source paper inspected."
+        }
+      ],
+      "status": "HOLD_CENTER_A_PUBLIC_RELEASE_UNVERIFIED_CENTER_B_EXISTING_MSP",
+      "finding": "Complete22page v2 preprint inspected. The118 analyzed pregnancies comprise35 Beijing center-A cases and83 cases drawn from existing MSP center-B, not118 new public originals. Paper describes adult maternal PSG with nasal pressure/thermistor, rib-cage and abdominal effort, oximetry, manual AASM2012 events and synchronized fetal ECG. Public original manifest for centerA not established in inspected paper/bounded primary search. Current official MSP landing is accessible and explicitly presents Request Data Access and106 existing PSG participants with original/harmonized versions;83 analyzed cases are not a new source. Access is now verified as requiring a request, replacing the prior unavailable-page observation; no request submitted or restricted file downloaded.",
+      "next_step": "Reopen only for an authoritative application-free native adult Flow/SpO2/Thor/Abdo release with manual respiratory intervals and original clocks. Then enforce 4h/80/80 quality, record/person/baseline dedup and CPU-reader gates. Paper totals, windows, derived labels and versions do not add originals."
+    },
+    {
+      "work_id": "PRIMARY-EEGFLOSS_250706433",
+      "dataset_id": "EEGFLOSS_ZMAX_DEMO",
+      "title": "eegFloss software and Zmax signal example",
+      "source_url": "https://github.com/Niloy333/eegFloss",
+      "doi": "10.48550/arxiv.2507.06433",
+      "known_source_aliases": [
+        {
+          "source_url": "https://arxiv.org/abs/2507.06433",
+          "scope": "Complete55page source paper."
+        },
+        {
+          "source_url": "https://doi.org/10.5281/zenodo.15823969",
+          "scope": "Concept DOI resolves to first software release15823970; complete provider-verified archive inspected."
+        },
+        {
+          "source_url": "https://doi.org/10.5281/zenodo.15823970",
+          "scope": "Version DOI for the same software/example; native EDF hashes compared to current Git sample."
+        }
+      ],
+      "status": "EXCLUDED_NATIVE_SAMPLE_LACKS_QUARTET_AND_MANUAL_RESPIRATORY_LABELS",
+      "finding": "Complete55page paper, pinned44-entry/36blob Git tree and9 whole text files checked; all9 directory tree objects independently reconstructed. Seven complete EDFs104208384B are seven single-channel files within one Zmax example bundle, not seven nights. Native labels are EEG L, EEG R, NOISE, OXY_IR_AC, dX, dY, dZ. They lack Flow/SpO2/Thor/Abdo and native respiratory annotation channels. All seven original Gitblob hashes/lengths and native layouts verified. Complete Zenodo first-release ZIP69662404B has publisherMD5 and all memberCRC/SHA checks; its seven EDFs are byte-identical to the current Git example, not additional recordings. Dreamento file explicitly says autoscored and contains969 sleep-stage labels; usability outputs are model artifact predictions. Neither can substitute manual respiratory supervision. Paper181nights/15participants refers to EEG-artifact training, not released eligible respiratory records. No author model/code/pickle executed.",
+      "next_step": "Reopen only for an authoritative application-free native adult Flow/SpO2/Thor/Abdo release with manual respiratory intervals and original clocks. Then enforce 4h/80/80 quality, record/person/baseline dedup and CPU-reader gates. Paper totals, windows, derived labels and versions do not add originals."
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "PRIMARY-ASPEN_FIGSHARE33399838",
+      "source_url": "https://www.mdpi.com/2413-4155/8/9/233",
+      "doi": "10.3390/sci8090233",
+      "finding": "Full publisher HTML and current23file Figshare33399838 manifest confirm the already-reviewed seven-person ASPEN wearable source. Native PSG and annotations explicitly omitted. Paper future PhysioNet wording does not establish a second release; actual Figshare link binds this paper to existing source. Prior seven-header proof and G-ID005/G-ID007 complete-DAT duplicate/extent issue retained, not re-downloaded or newly discovered.",
+      "scope": "Current full primary metadata and paper binding only; no repeat native waveform check."
+    },
+    {
+      "work_id": "MSP",
+      "source_url": "https://sleepdata.org/datasets/msp",
+      "doi": "10.25822/gc7q-g526",
+      "finding": "Current official landing HTTP200,21162B:106 existing PSG participants, original and harmonized versions, noncommercial usage and explicit Request Data Access link. Prior status only captured unavailable-page transport; now source access requirement confirmed. Maternal PSG/CTG paper83 center-B cases derive from MSP, not83 new public originals.",
+      "scope": "Full official access page; no restricted payload or application submission."
+    }
+  ],
+  "primary_content_evidence": "round222_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Six complete DCSM EDFs3557827644B/661stage intervals and one DODO HDF638019227B independently checked. Seven complete EEG example EDFs104208384B and complete Zenodo69662404B archive verified; seven version copies identical. Four complete PDFs99pages and three primary landing pages checked; four new source dispositions plus MSP/ASPEN access/lineage updates. No admissions.",
+  "not_a_global_exhaustion_claim": true
+}
