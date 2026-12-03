@@ -1,0 +1,71 @@
+{
+  "round": 232,
+  "checked_UTC": "2026-12-03T05:33:23.525543+00:00",
+  "new_worklist_entries": 3,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-ATTENCRF_U_571",
+      "dataset_id": "ATTENCRF_U_571",
+      "title": "Joint respiratory and leg-movement event detection clinical study",
+      "source_url": "https://www.mdpi.com/2306-5354/12/6/571",
+      "doi": "10.3390/bioengineering12060571",
+      "status": "EXCLUDED_AUTHOR_REQUEST_ONLY_CLINICAL_ORIGINALS",
+      "finding": "Complete145748BprimaryarticleXML parsed. The125patient cohort includes respiratory signals, but Data Availability requires a request to the corresponding author for ethical reasons. No application-free original recordings downloaded or counted.",
+      "next_step": "Revisit only on authoritative newly released application-free native adult quartet and manual respiratory-event originals. Code/installer/audio classes, automated predictions and cohort aliases do not count.",
+      "known_source_aliases": [],
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "PRIMARY-ABOSA_13801506",
+      "dataset_id": "ABOSA_13801506",
+      "title": "Automatic blood oxygen saturation analysis software release",
+      "source_url": "https://zenodo.org/records/13801506",
+      "doi": "10.5281/zenodo.13801506",
+      "status": "EXCLUDED_SOFTWARE_GUIDES_REQUIRE_EXTERNAL_SPO2_INPUTS",
+      "finding": "Complete official three-filemanifest reviewed. Two full text guides24898B match publisherMD5; remaining listedfile is a2583552B software installer,not downloaded/executed. Guide requires user-suppliedEDF/SLF oxygen signals and optional hypnograms. Automatic desaturation metrics are not manual apnea/hypopnea labels; no public originalquartet/event release established.",
+      "next_step": "Revisit only on authoritative newly released application-free native adult quartet and manual respiratory-event originals. Code/installer/audio classes, automated predictions and cohort aliases do not count.",
+      "known_source_aliases": [
+        {
+          "source_url": "https://doi.org/10.5281/zenodo.6198837",
+          "doi": "10.5281/zenodo.6198837",
+          "scope": "Provider conceptdoi for software release; not an acquisition cohort."
+        }
+      ],
+      "new_admitted_records": 0
+    },
+    {
+      "work_id": "GITHUB-Raghda165/cough-detection",
+      "dataset_id": "SOURCE_Raghda165_cough_detection",
+      "title": "Coswara cough/non-cough audio classifier",
+      "source_url": "https://github.com/Raghda165/cough-detection",
+      "doi": "",
+      "status": "EXCLUDED_DOCUMENTED_COSWARA_COUGH_CLASSIFICATION",
+      "finding": "Full authorREADME verified asGitblob:Coswara audio embeddings and cough/non-cough classification. Documentation-level task exclusion; no overnight nativequartet/manualrespiratoryevent release claimed. Repositorytree and audiofiles not inspected. No records downloaded or admitted.",
+      "next_step": "Revisit only on authoritative newly released application-free native adult quartet and manual respiratory-event originals. Code/installer/audio classes, automated predictions and cohort aliases do not count.",
+      "known_source_aliases": [],
+      "new_admitted_records": 0
+    }
+  ],
+  "existing_source_updates": [
+    {
+      "work_id": "GITHUB-EshanJayasundara/Sleep-Apnea-and-Pulse-Oximetry",
+      "dataset_id": "SOURCE_EshanJayasundara_Sleep_Apnea_Pulse_Oximetry",
+      "title": "EshanJayasundara sleep oximetry pipeline",
+      "source_url": "https://github.com/EshanJayasundara/Sleep-Apnea-and-Pulse-Oximetry",
+      "doi": "",
+      "status": "ALIAS_NSRR_TOKEN_REQUIRED_SPO2_PIPELINE",
+      "finding": "Pinned complete28-entry tree and three text files verified againstGitSHA. RootREADME requires NSRR access token obtaineduponrequest and user-downloadedSHHS/CFS EDFs. Tracked code/docs/notebooks contain no standalone nativePSG/eventcontainers. Notebookpayloads notdecoded/executed; no private data accessed or newrecords counted.",
+      "next_step": "Revisit only on authoritative newly released application-free native adult quartet and manual respiratory-event originals. Code/installer/audio classes, automated predictions and cohort aliases do not count.",
+      "known_source_aliases": [],
+      "new_admitted_records": 0
+    }
+  ],
+  "primary_content_evidence": "round232_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "One738267356B nativeDODO HDF independentlyhash/CRC/reopened;74/81,noquartet/emptyevents. Threenewsource dispositions plusoneexistingreview:fullAttenCRFprimaryXML author-requestonly;ABOSAmanifest/twofullguides externalSpO2inputs;twoGitHubsourcechecks. NineteenGitHubsearchhits,18alreadyknown andone newreviewed. No admission.",
+  "not_a_global_exhaustion_claim": true
+}
