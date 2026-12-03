@@ -8,13 +8,15 @@
 
 第236轮启用新版目标并按来源先行策略搜索：两个临床汇总发布在完整文件清单阶段停止，一项仅列体位比较工作簿的来源保留待澄清；两个新入口归入既有队列，13项已知搜索命中直接跳过。两个限定DOI查询返回157项元数据，44项可匹配既有来源、6项仅有版本关系、107项待核对；均不是原始记录计数。新增记录0、已有修复0、独立来源排除2、待澄清1，未下载任何信号或临床表格正文。[来源证据](evidence/round236_source_screening_scope.json) · [元数据范围](evidence/round236_metadata_discovery_scope.json) · [后续步骤](evidence/round236_progress_and_queue.json)。
 
+第237轮采用通道/事件组合查询：三项完整元数据查询返回29条（25个不同DOI）；17条归回11个已有工作项，另外8条对应4个论文材料发布。原站逐项核查后，一项38人研究仅发布4张图片，计1个来源排除；三个综述/荟萃分析附件单独停止，不计新的原始队列。GitHub查询的19个命中全部已有审查，未重新取文件。新增原始记录0、已有修复0，严格准入仍1108；没有下载信号或附件正文。版本关系与精确入口分开保存，避免元数据被当作新记录。[来源证据](evidence/round237_source_screening_scope.json) · [元数据路由](evidence/round237_metadata_routes.json) · [下一步](evidence/round237_progress_and_queue.json)。
+
 原1,475条逐条复筛后，**1,108条通过，367条未入选**；2,614,494个监督窗口，对应7,262.48小时不重复目标时间。目标2,000条，仍缺892条。
 
 新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1619项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1623项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。当前只开展分阶段候选筛查；旧下载和去重进程不自动恢复。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 

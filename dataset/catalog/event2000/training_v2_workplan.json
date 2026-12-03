@@ -48,15 +48,15 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE_SOURCE_FIRST",
-      "latest_evidence": "evidence/round236_source_screening_scope.json",
+      "latest_evidence": "evidence/round237_source_screening_scope.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
       "latest_OSF_provider_evidence": "evidence/round219_OSF_content_scope.json",
-      "latest_metadata_routing_evidence": "evidence/round236_progress_and_queue.json",
+      "latest_metadata_routing_evidence": "evidence/round237_metadata_routes.json",
       "latest_OSF_routing_evidence": "evidence/round219_OSF_queue_routing_scope.json",
       "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
-      "latest_primary_content_evidence": "evidence/round236_source_screening_scope.json",
+      "latest_primary_content_evidence": "evidence/round237_source_screening_scope.json",
       "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
       "automatic_dispatch": true,
       "source_policy": "SEARCH_POLICY.json"
@@ -266,20 +266,20 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 236,
+  "latest_completed_search_round": 237,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
   "acquisition_policy": "SEARCH_POLICY.json",
   "accounting_ledger": "ACQUISITION_LEDGER.json",
   "next_steps": [
-    "Continue targeted primary-release discovery; current approved sample/bulk queue is empty. Match exact primary URLs as well as DOI/repository IDs before any file request; known families require specific version/manifest change evidence.",
-    "Prefer provider-native metadata and article Data Availability with actual file lists. Next DataCite query must replace broad polygraph* with polysomnograph* or exact respiratory polygraphy; broad wildcard produced unrelated botany/software. Do not repeat or paginate the same low-yield broad web/provider queries.",
-    "New DataCite snapshot157 DOI entries:44 exact known,6 related-only,107 unresolved before manual review.119 already in frozen pool,38 new metadata entries; none are acquisition counts. Preserve snapshot separately, do not exhaustively download unresolved metadata or globally exclude from title.",
-    "Mendeley4xc9rf4dmn v3 and2pxf4zdyhr v1 are documented clinical summary releases; complete manifests checked and no payloads fetched. Stop unchanged releases. NaTu24849198 only lists position XLSX; retain hold without asserting workbook contents or guaranteed signal absence. Reopen only with specific native quartet/manual-event file evidence.",
-    "sleepfm.life explicitly links existing credentialed Stanford Sleep Bench/HSP. EMBC paper565 uses existing WSC. These new URLs add no original recordings; no restricted source retry or account/upload performed.",
-    "Keep old DODO/DCSM jobs stopped. PhysioNet2026 certification condition unchanged. Apply3predeclared-sample/20record-batch gating only after source confirmation, then every fixed4h/80/80/integrity/clock/dedup/reader/publication gate.",
-    "Goal engine is active under the updated objective; strict1108/2000 with892remaining. Report newly acquired originals, existing repairs, source exclusions, aliases and unresolved separately."
+    "Current approved native sample/bulk queue remains empty; strict1108/2000 with892remaining. Search specifically for a newly released original native quartet and manual event intervals; never promote metadata or paper subject counts.",
+    "Read source_identity_index keys AND separate family_hints with evidence/round237_metadata_routes.json before requesting source files. Concept/version links and derived-cohort links are routing hints, never whole-record dedup; References and IsPartOf alone cannot establish identity.",
+    "Do not repeat the completed three precise DataCite queries unchanged:8+14+7 results,25uniqueDOIs,17 entries map to11 already reviewed work items,8 entries map to4 newly screened publication releases. Frozen4349DOI pool remains separate; neither pool size nor unresolved metadata is an acquisition count.",
+    "Figshare5931379 only publishes4figureJPGs; stop current release. Figshare29606884/16591151/14289173 contain review/meta-analysis supplements, with no confirmed named native quartet/manual-event release. Three related artifacts add no distinct original cohort exclusion credit. No payload bodies checked.",
+    "Avoid repeated broad sleep-apnea/GitHub searches: current created-since2026 query returned19 already-reviewed repositories. This is a bounded observation, not exhaustive proof that no eligible public source exists.",
+    "Reopen any parked source only for specific new required signals/labels, provenance or official access-restoration evidence. Do not resume unchanged DODO/DCSM; PhysioNet2026 qualification remains unmet. No repeated qualification question or access bypass.",
+    "After source confirmation predeclare at most3 independent nights covering release strata, validate native clocks,labels,quality,dedup and reader, then at most20 records per passing stratum. Every record still needs4h/1440windows/80%input/80%known-label and all original gates. Keep new originals,repairs,distinct exclusions,related artifacts and unresolved sources separate."
   ],
   "legacy_tasks_are_historical": true,
   "active_tasks": [
@@ -287,9 +287,9 @@
       "id": "bounded_primary_discovery",
       "stage": "IDENTITY_SCREEN",
       "next_steps": [
-        "Continue targeted primary-release discovery; current approved sample/bulk queue is empty. Match exact primary URLs as well as DOI/repository IDs before any file request; known families require specific version/manifest change evidence.",
-        "Prefer provider-native metadata and article Data Availability with actual file lists. Next DataCite query must replace broad polygraph* with polysomnograph* or exact respiratory polygraphy; broad wildcard produced unrelated botany/software. Do not repeat or paginate the same low-yield broad web/provider queries.",
-        "New DataCite snapshot157 DOI entries:44 exact known,6 related-only,107 unresolved before manual review.119 already in frozen pool,38 new metadata entries; none are acquisition counts. Preserve snapshot separately, do not exhaustively download unresolved metadata or globally exclude from title."
+        "Current approved native sample/bulk queue remains empty; strict1108/2000 with892remaining. Search specifically for a newly released original native quartet and manual event intervals; never promote metadata or paper subject counts.",
+        "Read source_identity_index keys AND separate family_hints with evidence/round237_metadata_routes.json before requesting source files. Concept/version links and derived-cohort links are routing hints, never whole-record dedup; References and IsPartOf alone cannot establish identity.",
+        "Do not repeat the completed three precise DataCite queries unchanged:8+14+7 results,25uniqueDOIs,17 entries map to11 already reviewed work items,8 entries map to4 newly screened publication releases. Frozen4349DOI pool remains separate; neither pool size nor unresolved metadata is an acquisition count."
       ]
     }
   ],
