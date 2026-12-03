@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1591项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1592项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -165,6 +165,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第225轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增完整核验3条DCSM EDF（1,833,805,872字节、347段睡眠分期），累计246/255；Dreem本次固定前缀没有新增完整文件，仍为69/81。完整核查3份PDF共40页、1篇文章XML及Mainz全部文件目录：两篇慢性疲劳研究没有额外数据可提供，Mainz研究需联系作者；Nanfang条目只有元数据，原始波形清单未核实。自助居家PSG论文明确不公开临床数据；Sage附件接口404，保留待查。新增6项来源结论，并把同一Split144研究的两条历史工作记录标明主条目/别名，保留证据；实验清单没有重复计入或删除样本。本轮新增准入0条，仍有2,675组元数据待查。[来源核查](evidence/round225_training_v2_source_reviews.json) · [原件与别名证据](evidence/round225_primary_content_scope.json) · [后续工作](evidence/round225_progress_and_queue.json)。
 
 第226轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增完整核验5条DCSM EDF（3,129,003,440字节、557段睡眠分期），累计251/255；另有1条Dreem原始HDF完成独立核验，仍缺所需四通道且事件组为空，累计70/81。完整检查80页SAHERZ论文、SAS-CARE-1文章XML及补充DOCX：SAHERZ当前仓库仅提供论文及其派生文件，SAS-CARE-1原始数据需联系作者，补充材料只有汇总表和图。UBC及Bern入口返回浏览器验证页，Sage补充接口404，均保留访问范围限制。本轮新增4项来源结论，新增准入0条，仍有2,671组元数据待查。[来源核查](evidence/round226_training_v2_source_reviews.json) · [原件证据](evidence/round226_primary_content_scope.json) · [后续工作](evidence/round226_progress_and_queue.json)。
+
+第227轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。DCSM最后4条完整EDF已独立核验，全部255条原始记录（153,153,763,380字节）及34,362段原生标注检查完成，标注均为睡眠分期，不能加入呼吸事件监督训练。新增检查Cardiff关系学习论文附带的16个压缩包目录及全部32份原生头文件/标记文件，缺少所需呼吸四通道；关联8份补充文件为行为表和绘图代码。其中一份头文件指向的文件名与包内名称不符，保留对应关系未确认。Dreem累计70/81，本轮固定下载片段没有新增完整记录；后台仅DODO下载继续。新增准入0条，仍有2,671组元数据待查。[来源核查](evidence/round227_training_v2_source_reviews.json) · [DCSM完成证据](evidence/round227_dcsm_completion_scope.json) · [后续工作](evidence/round227_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
