@@ -1,0 +1,113 @@
+{
+  "round": 239,
+  "scope": "Saved metadata triage, not native-file validation or rejection of229 datasets. Search terms match descriptions of study instruments as well as actual releases. Missing keyword evidence never proves a channel absent.",
+  "baseline_public_commit": "1a89921db38b91b880f2d59721f5e316a662e05a",
+  "baseline_worklist_sha256": "c7f10ee3a1df87a76db317c338c39c18942f08a5d94ae8d6b7bb50476bd6776b",
+  "raw_metadata_dois": 4349,
+  "input_receipts": [
+    {
+      "path": "round182\\datacite_query_1.body.json",
+      "sha256": "eec627a64a9dde2c01efad524212fdf2df384ca23691243f0d82060c86751d0c",
+      "rows": 87
+    },
+    {
+      "path": "round182\\datacite_query_2.body.json",
+      "sha256": "0d1f06430f8f6c0c9422c5ca28f69d14c4ca9aa4d4e984823b7d1e4c22f30df1",
+      "rows": 419
+    },
+    {
+      "path": "round182\\datacite_query_3.body.json",
+      "sha256": "a8a4dbb402e861d31acebd0767cd8d09044651c37f86ad6d2a2bc5cd8aa8d0c8",
+      "rows": 55
+    },
+    {
+      "path": "round182\\datacite_query_4.body.json",
+      "sha256": "03b1a6fd49f35d6de217480de95803bc63612bead6d90fcb461bed32fd8a9ce1",
+      "rows": 18
+    },
+    {
+      "path": "round183\\channel_query_1.body.json",
+      "sha256": "5dfb8444e2f03dd05118c85d8768d60a472ffeea7f25c9c816f11a0f73d545f0",
+      "rows": 43
+    },
+    {
+      "path": "round183\\channel_query_2.body.json",
+      "sha256": "b04d7a5cf55f4e12d06d0e0f5315baed2cba4428a6f766ddbb25ce8e0d7768e7",
+      "rows": 91
+    },
+    {
+      "path": "round183\\channel_query_3.body.json",
+      "sha256": "0f503d0890cb36af4ffc7398b5cc1953c85e0e20f2bd10510e9b84a39793a060",
+      "rows": 53
+    },
+    {
+      "path": "round183\\channel_query_4.body.json",
+      "sha256": "de5822c3a37e6cfa450f40b6530ea1a8b04e4087c22835e8b8fd9b32bf262e17",
+      "rows": 71
+    },
+    {
+      "path": "round208\\datacite_non_dataset_query_1.body.json",
+      "sha256": "d3e49aea7385f5a27f620c3825a6368e0c326257fa8e20f4b028473b6bef7877",
+      "rows": 500
+    },
+    {
+      "path": "round208\\datacite_non_dataset_query_2.body.json",
+      "sha256": "0e7bf249b7094a0da4494381e6e2c932d25b4f0f6d64b31eafd4b83d2bccdde7",
+      "rows": 329
+    },
+    {
+      "path": "round208\\datacite_non_dataset_query_3.body.json",
+      "sha256": "e521aee831d56299a7584de2a825712145cc9be833b340b7179d128a82e6a40d",
+      "rows": 202
+    },
+    {
+      "path": "round208\\datacite_non_dataset_query_4.body.json",
+      "sha256": "a04d1434611bfafbd23ed0f738d7e948e5d9593f1ce8e68dc1b6a0c499360ee0",
+      "rows": 100
+    },
+    {
+      "path": "round209\\datacite_non_dataset_query1_page2.body.json",
+      "sha256": "5017ff919182cac5ef59b2e1ab45c206d13901d616b6c48fc699737076363171",
+      "rows": 500
+    },
+    {
+      "path": "round209\\datacite_non_dataset_query1_page3.body.json",
+      "sha256": "09540236148cf2707179a3e0a25cbac4e34332c8644b6c7746f75e18e4d19d57",
+      "rows": 500
+    },
+    {
+      "path": "round209\\datacite_non_dataset_query1_page4.body.json",
+      "sha256": "b4f58375ea42655b5b26ebcfffa3b3e05e909ae56adbcd423c21308d15443cc8",
+      "rows": 500
+    },
+    {
+      "path": "round209\\datacite_non_dataset_query1_page5.body.json",
+      "sha256": "476d086ab202fbf8ffc6b0db1c7cabf70e83b65bd17e83e85ff1e53a592ef52d",
+      "rows": 500
+    },
+    {
+      "path": "round209\\datacite_non_dataset_query1_page6.body.json",
+      "sha256": "5f585b48e8b6a4bb61de86e864da7d4470ceaf4934b4b2a6889ba2dfeb5aef4f",
+      "rows": 500
+    },
+    {
+      "path": "round209\\datacite_non_dataset_query1_page7.body.json",
+      "sha256": "1dc56eed855e0352122df9c470844bb84268400aeb2511d962ac2d6ac9793632",
+      "rows": 117
+    }
+  ],
+  "prior_description_ranking_sha256": "b2003830b65b21fee81e3a0cebbc23bcb7f8c67f7f9ce73c4f73dcfc7443a59a",
+  "private_priority_output_sha256": "039f68c0e91c5fed7b4c10419c119414e3fc110fe0d455bf38cb0a04d2c62be3",
+  "priority_summary": {
+    "dataset_tagged_unmatched_priority_families": 229,
+    "all_four_signal_keyword_flags": 0,
+    "manual_event_keyword_flag": 1,
+    "at_least_two_signal_flags_and_event_flag": 0
+  },
+  "findings": [
+    "Resource type was absent from the condensed discovery records; restored from the original saved DataCite attributes.types rather than treating a missing field as zero datasets.",
+    "The remaining high keyword scores largely describe methods, summaries or unrelated experiments. Paper mentions of native instruments are not a named signal/annotation file release.",
+    "This bounded prioritization result does not establish internet-wide exhaustion or exclude every unresolved metadata family. Re-ranking the unchanged snapshot alone is unlikely to yield a new source; prioritize concrete previously unreviewed original-file releases."
+  ],
+  "new_admitted_records": 0
+}

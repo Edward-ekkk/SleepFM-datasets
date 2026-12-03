@@ -12,13 +12,15 @@
 
 第238轮利用跨平台目录筛出5个此前未审查的上传入口，逐一核对原站完整文件清单和固定版本说明/代码；结果为EEG分期转换、情绪识别切片或EEG配图，均未确认原始呼吸四通道及人工事件文件。另2个教程/合成示例停止跟进。这7项仅计关联材料，不计7个独立临床队列排除；10个已有入口直接归回原工作项，未重取原件。新增原始记录0、已有修复0，严格准入仍1108。未下载信号或标签正文。[来源证据](evidence/round238_source_screening_scope.json) · [身份路由](evidence/round238_metadata_routes.json) · [下一步](evidence/round238_progress_and_queue.json)。
 
+第239轮从已保存元数据补回原始资源类型，用于区分研究方法描述与实际数据发布；该排序不构成逐条数据验证或排除。三个新入口中，一个114人研究的发布包只有Word附件，计1项来源排除；一个PSG图片发布单独停止；一个55人整夜PSG研究未确认公开信号/人工事件文件，保留待澄清。6个已知入口直接归回原工作项。新增原始记录0、已有修复0，严格准入仍1108，未下载信号或标签正文。[原站证据](evidence/round239_source_screening_scope.json) · [元数据优先级范围](evidence/round239_metadata_priority_scope.json) · [下一步](evidence/round239_progress_and_queue.json)。
+
 原1,475条逐条复筛后，**1,108条通过，367条未入选**；2,614,494个监督窗口，对应7,262.48小时不重复目标时间。目标2,000条，仍缺892条。
 
 新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1630项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1633项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。当前只开展分阶段候选筛查；旧下载和去重进程不自动恢复。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
