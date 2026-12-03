@@ -1,0 +1,128 @@
+{
+  "round": 212,
+  "checked_UTC": "2026-12-03T00:22:40.838062+00:00",
+  "new_worklist_entries": 7,
+  "new_source_checks": [
+    {
+      "work_id": "PRIMARY-AIRGO_MGH_412",
+      "dataset_id": "AIRGO_MGH_412",
+      "title": "Sleep apnea and respiratory anomaly detection from a wearable band and oxygen saturation",
+      "doi": "10.1007/s11325-021-02465-2",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8854446/",
+      "known_source_aliases": [
+        {
+          "doi": "10.48550/arxiv.2102.13473",
+          "source_url": "https://arxiv.org/abs/2102.13473",
+          "scope": "Same explicitly identified paper/preprint; not a new dataset or recording count."
+        },
+        {
+          "source_url": "https://github.com/mghcdac/respiratory_event_detection_wearable",
+          "scope": "Exact paper reference13/preprintreference10; currentconnector404, not raw access."
+        }
+      ],
+      "status": "HOLD_PROMISED_TEN_PSG_REPOSITORY_NOT_ACCESSIBLE",
+      "finding": "Complete36-page preprint and203472-byte published articleHTML checked. Study describes412PSGs/404patients atMGH2019-2020; experts/manual4% hypopnea labels are distinguished from automatic3%/4% labels. Both sources promise ten examplePSGs plus annotations/wearable signals at mghcdac/respiratory_event_detection_wearable. GitHubconnector returns404; exact repositorysearch returnsnoresults. No native file manifest obtained. Official supplementalDOCXrequest returnsHTTP200reCAPTCHA HTML21530B, notDOCX; challenge not bypassed. Do not count412,404or10.",
+      "next_step": "Only a new working public native adult quartet/manual-event file route can advance this source. Keep paper counts, windows, software and inaccessible files outside the training registry. Do not bypass access controls or infer original-record equality from study summaries."
+    },
+    {
+      "work_id": "PRIMARY-BCG_USZ155_260828242",
+      "dataset_id": "BCG_USZ155_260828242",
+      "title": "Spectral Features Dominate BCG Respiratory-Event Detection",
+      "doi": "10.48550/arxiv.2608.28242",
+      "source_url": "https://arxiv.org/abs/2608.28242",
+      "known_source_aliases": [],
+      "status": "HOLD_CLINICAL_POLYGRAPHY_PAPER_NO_RAW_RELEASE_ESTABLISHED",
+      "finding": "Complete36-page paper/893761B checked, noembeddedfiles. USZclinicalstudyBASEC2025-00339 uses512capacitiveBCGsensors50Hz and Alice6EDF/RML respiratorypolygraphy;155participants and49874event/cleanwindows are analytical counts. Manualdesaturation-confirmed respiratoryevents described, corticalarousalhypopneas not captured. No direct public native recording/event filemanifest established in reviewed paper; no quartet/quality/dedup pass inferred.",
+      "next_step": "Only a new working public native adult quartet/manual-event file route can advance this source. Keep paper counts, windows, software and inaccessible files outside the training registry. Do not bypass access controls or infer original-record equality from study summaries."
+    },
+    {
+      "work_id": "PRIMARY-PPG_SSTD_260800943",
+      "dataset_id": "PPG_SSTD_260800943",
+      "title": "Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks",
+      "doi": "10.48550/arxiv.2608.00943",
+      "source_url": "https://arxiv.org/abs/2608.00943",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_EXISTING_MESA_CFS_DERIVED_TRANSITION_LABELS",
+      "finding": "Complete20-page paper/2794045B checked, noembeddedfiles. Methods generate sub-epoch sleep-stage transition supervision using existingMESA and evaluate transfer toCFS. These are derived stage boundaries, not new acquisitions or manually scored respiratoryevents. Neither MESAparticipants nor transitionwindows add eligible originals.",
+      "next_step": "Only a new working public native adult quartet/manual-event file route can advance this source. Keep paper counts, windows, software and inaccessible files outside the training registry. Do not bypass access controls or infer original-record equality from study summaries."
+    },
+    {
+      "work_id": "PRIMARY-ZENODO_23413248",
+      "dataset_id": "ZENODO_23413248",
+      "title": "Multimodal Deep Learning and Feature Fusion for Automated Sleep Apnea Event Detection Using ECG and Respiratory Signals",
+      "doi": "10.5281/zenodo.23413248",
+      "source_url": "https://zenodo.org/records/23413248",
+      "known_source_aliases": [
+        {
+          "doi": "10.5281/zenodo.23413247",
+          "source_url": "https://doi.org/10.5281/zenodo.23413247",
+          "scope": "Provider concept/version metadata identity only."
+        }
+      ],
+      "status": "EXCLUDED_PAPER_EXISTING_MITBIH_POLYSOMNOGRAPHIC",
+      "finding": "Complete234144B/six-page paper with publisherMD5pass. Explicitly analyzes18existing MIT-BIHPolysomnographic records/10274thirty-secondwindows. Deposit has onlythisPDF, noembeddedfiles. Existing recordings/windows cannot be recounted.",
+      "next_step": "Only a new working public native adult quartet/manual-event file route can advance this source. Keep paper counts, windows, software and inaccessible files outside the training registry. Do not bypass access controls or infer original-record equality from study summaries."
+    },
+    {
+      "work_id": "PRIMARY-ZENODO_7474702",
+      "dataset_id": "ZENODO_7474702",
+      "title": "Sleep-Apnea Detection with the Lempel-Ziv Complexity Analysis of the Electrocardiogram and Respiratory Signals",
+      "doi": "10.5281/zenodo.7474702",
+      "source_url": "https://zenodo.org/records/7474702",
+      "known_source_aliases": [
+        {
+          "doi": "10.5281/zenodo.7474701",
+          "source_url": "https://doi.org/10.5281/zenodo.7474701",
+          "scope": "Provider concept/version metadata identity only."
+        }
+      ],
+      "status": "EXCLUDED_PAPER_EXISTING_APNEA_ECG_EXAMPLES",
+      "finding": "Complete4302555B/twelve-page paper with publisherMD5pass. Methods name a01/a02/a03/a04/b01/c01/c02/c03erm.mat and PhysioNet source, matching existingApnea-ECG respiratory examples. Deposit is solePDF/noembeddedfiles, noactualMATpayload. Million-columnarraysdescribed inpaper are not new native-record proof.",
+      "next_step": "Only a new working public native adult quartet/manual-event file route can advance this source. Keep paper counts, windows, software and inaccessible files outside the training registry. Do not bypass access controls or infer original-record equality from study summaries."
+    },
+    {
+      "work_id": "PRIMARY-OSF_KN73B",
+      "dataset_id": "OSF_KN73B",
+      "title": "When the Sleeping Heart Reacts: Apnea, Arousal, or Background?",
+      "doi": "10.17605/OSF.IO/KN73B",
+      "source_url": "https://osf.io/kn73b/",
+      "known_source_aliases": [],
+      "status": "HOLD_PUBLIC_PREREGISTRATION_NO_DATA_PRIVATE_PARENT",
+      "finding": "Complete85238B officialOSFregistrationJSON checked. Identifieris a registration: nodeendpoint404doesnotmeanregistrationmissing. Public/nonwithdrawn/has_datafalse; actualregisteredosfstoragefilelistingempty andwiki listingempty. Studyplans describe322diagnostic full-montagePSGs plus425replicationstudies; none is a downloadableoriginalcount. Officialregistered_from parentvmsc7 node/filesreturn401; do not bypass. No native files, quartet/clocks/manuallabels/QC/dedup verified.",
+      "next_step": "Only a new working public native adult quartet/manual-event file route can advance this source. Keep paper counts, windows, software and inaccessible files outside the training registry. Do not bypass access controls or infer original-record equality from study summaries."
+    },
+    {
+      "work_id": "PRIMARY-PLOS_ORCHESTRA_0231549",
+      "dataset_id": "PLOS_ORCHESTRA_0231549",
+      "title": "Overnight polysomnography and sleep-related respiration in orchestra musicians",
+      "doi": "10.1371/journal.pone.0231549",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0231549",
+      "known_source_aliases": [],
+      "status": "EXCLUDED_PUBLISHED_SUMMARY_SPREADSHEET_AS_PDF",
+      "finding": "Complete187167B primaryarticleHTML explicitly points toSupportingInformation. SolelistedS1file downloaded43322B/four-pagePDF, notnativePSG; textcontains participant/questionnaire, timing, sleep-stagepercentages andAHI/HI/AI/SpO2summary columns. Noembeddedfiles or continuously sampled quartet/eventintervals. Clinicalcellsnotrepublished.",
+      "next_step": "Only a new working public native adult quartet/manual-event file route can advance this source. Keep paper counts, windows, software and inaccessible files outside the training registry. Do not bypass access controls or infer original-record equality from study summaries."
+    }
+  ],
+  "existing_source_alias_updates": [
+    {
+      "work_id": "DISCOVERY-SWISS_APNEASENSE_486",
+      "doi": "10.48550/arxiv.2505.20846",
+      "source_url": "https://arxiv.org/abs/2505.20846",
+      "scope": "Complete8-page471616Bpaper explicitly identifies134patients from ongoing700subjectHOCH/CSEMcampaign,BASEC2024-00637. Route as relatedcampaignpaper toexistingApneaSenseworkitem; exact overlapwith170/486papers and participantidentity remainsunverified. No rawpublicfilemanifest or newrecordcount."
+    },
+    {
+      "work_id": "PRIMARY-ROMERO_HSAT103",
+      "doi": "10.48550/arxiv.2509.14944",
+      "source_url": "https://arxiv.org/abs/2509.14944",
+      "scope": "Complete5-page998619Bpaper explicitly cites self-collecteddataset[9]=Romero2022IEEEJBHI and describes103participants/157HSATnights,SOMNOtouchRESP+smartphoneaudio. Existingworkitem alreadychecked2022/2023papers; newpaper addsrelatedsourceprovenance, not157newnights. Noindividualrecordidentity or publicrawrelease verified."
+    }
+  ],
+  "primary_content_evidence": "round212_primary_content_scope.json",
+  "new_admitted_records": 0,
+  "admitted_total": 1108,
+  "remaining_to_2000": 892,
+  "goal_turn_classification": "PROGRESS",
+  "previous_goal_turn_classification": "PROGRESS",
+  "progress_basis": "Five new complete EDFs and oneHDF independently checked. Eight complete primaryPDFs plus twoarticleHTMLs/OSF registration and file lists checked; seven newworkitems/two explicit related-paper routes. Inaccessible original routes retained asHOLD. No new admissions.",
+  "not_a_global_exhaustion_claim": true
+}

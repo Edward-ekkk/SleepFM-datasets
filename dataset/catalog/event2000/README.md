@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1437项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1444项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -135,6 +135,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第210轮新增核查3份完整DCSM EDF及1份Dreem HDF，累计180/255与61/81份；新增EDF的439段标注均为分期，HDF仍缺目标四通道及呼吸事件。另批量核对40份官方文件清单，其中9项完成进一步内容核查：12份完整附件共10,549,547字节。17份午睡评分表声明的记录时长均为4,904—6,073秒，低于4小时；其余主要是代码、模型、既有数据的派生特征、临床研究论文或小鼠电生理。还有31项只检查了清单，保留待内容核查，未提前判为可用或排除。严格准入仍1,108条，差892条。[EDF](evidence/round210_dcsm_native_body_scope.json)、[HDF](evidence/round210_dreem_native_body_scope.json)、[原生附件内容](evidence/round210_primary_content_scope.json)、[来源结论](evidence/round210_training_v2_source_reviews.json)、[40项清单与31项待检](evidence/round210_provider_manifest_scope.json)、[候选队列](evidence/round210_metadata_family_routing_scope.json)、[下载状态](evidence/round210_acquisition_scope.json)、[后续步骤](evidence/round210_progress_and_queue.json)。
 
 第211轮独立核查4份新完成的DCSM EDF，累计184/255份，新增606段标注仍均为睡眠分期。上一轮剩余31个候选已完成有明确范围的内容或来源核查：51个完整公开文件、56,063,830字节；其中有重复分析包、临床统计表、综述和软件。六个名为H5的示例实际为Git LFS指针；未按记录计数。五篇临床论文仍未确认原始信号入口，保留待核查。Dreem累计61/81份，本轮固定下载前缀没有新的完整文件。严格准入仍1,108条，距目标差892条。[EDF核查](evidence/round211_dcsm_native_body_scope.json)、[附件内容](evidence/round211_primary_content_scope.json)、[逐来源结论](evidence/round211_training_v2_source_reviews.json)、[候选队列](evidence/round211_provider_content_queue_scope.json)、[去重路由](evidence/round211_metadata_family_routing_scope.json)、[下载状态](evidence/round211_acquisition_scope.json)、[后续步骤](evidence/round211_progress_and_queue.json)。
+
+第212轮新增核查5份完整DCSM EDF和1份Dreem HDF，累计189/255与62/81份；新增EDF的722段标注仍全部为睡眠分期，HDF仍缺目标四通道与呼吸事件标签。同时检查8份完整PDF（127页）和2篇论文HTML，新增7个来源结论、补充2篇已有研究的关联论文。AirGo论文承诺的10份PSG目前未找到可访问仓库；OSF预注册公开附件为空、父项目需授权，均保留待查。临床论文人数、窗口与重复研究未计入训练清单。严格准入仍1,108条，距目标差892条。[EDF](evidence/round212_dcsm_native_body_scope.json)、[HDF](evidence/round212_dreem_native_body_scope.json)、[原文与访问检查](evidence/round212_primary_content_scope.json)、[逐来源结论](evidence/round212_training_v2_source_reviews.json)、[来源路由](evidence/round212_metadata_family_routing_scope.json)、[下载状态](evidence/round212_acquisition_scope.json)、[后续步骤](evidence/round212_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
