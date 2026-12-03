@@ -6,7 +6,7 @@
 
 用户已恢复任务并授权所需文件转移。新清单已完成匿名公开下载及实际读取验证，继续搜索，范围包括论文附件、机构资料库、Zenodo、Figshare、Mendeley、ScienceDB、PhysioNet、OSF、Dataverse、OpenNeuro及GitHub。
 
-[当前工作步骤](training_v2_workplan.json) · [1599项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
+[当前工作步骤](training_v2_workplan.json) · [1603项来源历史及新策略绑定](worklist.jsonl) · [实际进度](state.json) · [新筛选结果](../../experiment_ready/training_ready_v2/README.md)。
 
 刷新命令 `python dataset/scripts/manage_event2000_worklist.py refresh` 已改为验证新清单及哈希绑定。旧批次技术FINAL不能增加目标计数；窗口、镜像、评分版本和推理专用记录仍不计数。原始下载及候选检查已恢复；两个旧去重进程继续暂停。所有新候选必须通过v2门槛后重新完成最新去重与发布验收。
 
@@ -171,6 +171,8 @@ Round172: Complete MNC author-release inventory and all890 EDF headers,1009 STA 
 第228轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增完整核验1条Dreem原始HDF（667,937,530字节），缺少所需四通道且事件组为空，累计71/81。两项论文附带临床数据分别有142行和183行，但只含AHI、事件总数及临床指标；完整检查14份附件后，未发现连续四通道波形或事件起止时间，因此不计入样本。另完整读取108页Marburg论文并核查全部文件清单，当前仅提供论文及派生文件；Berlin入口为浏览器验证页，保留未验证状态。新增4项来源结论并补强1项既有调查数据结论，新增准入0条，仍有2,669组元数据待查。[来源核查](evidence/round228_training_v2_source_reviews.json) · [原件证据](evidence/round228_primary_content_scope.json) · [后续工作](evidence/round228_progress_and_queue.json)。
 
 第229轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增完整核验1条Dreem原始HDF（630,409,533字节），仍缺所需四通道且事件组为空，累计72/81。两个剑桥仓库的完整20页PDF经字节比较完全相同，均为使用既有MESA的分析论文，不构成新队列。OSF呼吸信号质量研究公开归档只有两份方案文本，关联原项目需授权；Mainz完整215页论文及全部4个文件也未附带原始PSG和事件时间表。本轮新增3项来源结论，覆盖4组元数据线索，新增准入0条，仍有2,665组元数据待查。[来源核查](evidence/round229_training_v2_source_reviews.json) · [原件证据](evidence/round229_primary_content_scope.json) · [后续工作](evidence/round229_progress_and_queue.json)。
+
+第230轮：严格训练准入仍为 **1,108 / 2,000**，还差892条。新增完整核验1条Dreem原始HDF（566,947,001字节），仍缺所需四通道和呼吸事件标签，累计73/81。本轮新增4项来源结论：语音辅助OSA研究公开附件只有摘要和海报，两篇分期论文复用Sleep-EDF，Mainz论文库只有论文及其文本、缩略图。全部附件清单和5份完整PDF（106页）已核查，未发现可新增的原始记录。仍有2,661组元数据线索待查。[来源核查](evidence/round230_training_v2_source_reviews.json) · [原件证据](evidence/round230_primary_content_scope.json) · [后续工作](evidence/round230_progress_and_queue.json)。
 
 <details>
 <summary>历史技术验收记录（未应用新4h/80%/80%门槛）</summary>
