@@ -1,0 +1,44 @@
+{
+  "status": "first_targeted_batch_complete",
+  "canonical_worklist_rows": 1731,
+  "canonical_worklist_sha256": "e0672041a949f717ffecf1b1d4489427427168b4ad1cb9ffcf476531b71d7e95",
+  "statistics": {
+    "new_paired_blinded_or_sensor_comparison_papers_checked": 5,
+    "linked_dataset_candidates_verified_from_those_papers": 0,
+    "direct_registry_result_rows_across_14_queries": 293,
+    "distinct_registry_identifiers_before_family_dedup": 270,
+    "attachment_manifests_read": 3,
+    "new_independent_original_recordings_verified": 0,
+    "new_waveform_records_downloaded": 0,
+    "new_experiment_ready_records": 0,
+    "existing_data_repaired": 0,
+    "existing_source_revalidated_as_paired": "iSLEEPS NIMHANS, five pilot nights already scored. Remaining 95 fixed before new inference, tracked in separate experiment directory."
+  },
+  "stopped_papers": [
+    {"id":"norman_nyu_1997","url":"https://doi.org/10.1093/sleep/20.12.1175","institution_page":"https://library.med.nyu.edu/api/publications?offset=90&person=normar01","publication":"20 total, 11 OSAS and 9 UARS. Independent sensor-specific event definitions applied to simultaneous thermal and pressure tracings. Exact role and blinding cannot be reconstructed from a published figure.","stop":"The publisher/NYU records expose the paper, Crossref has no dataset relations, DataCite exact related DOI has 0 Dataset records. No public originals and scorer-specific event files located."},
+    {"id":"teichtahl_western_2003","url":"https://doi.org/10.1016/S1389-9457(03)00106-0","institution_page":"https://research.usc.edu.au/esploro/outputs/journalArticle/Scoring-polysomnography-respiratory-events-the-utility/991239796602621","publication":"Western Hospital, Australia. Blinded event scoring used dual airflow, thermal-only and nasal-pressure-only montages.","stop":"Institutional record and publisher host an article. Crossref/related-dataset DOI checks returned no linked record or accessible waveform with the three annotations."},
+    {"id":"budhiraja_tucasa_2005","url":"https://doi.org/10.1093/sleep/28.9.1117","institution_page":"https://experts.arizona.edu/en/publications/comparison-of-nasal-pressure-transducer-and-thermistor-for-detect/","publication":"40 children from the TuCASA cohort, thermistor alone versus thermal plus simultaneous nasal pressure. Pediatric and not a pressure-only reference.","stop":"No original cohort export or individual event listings at the institutional publication entry; DataCite related dataset=0. The Zenodo TuCASA query returned one dental narrative review."},
+    {"id":"thornton_adelaide_2012","url":"https://doi.org/10.5665/sleep.1710","institution_page":"https://pubmed.ncbi.nlm.nih.gov/22379249/","publication":"Royal Adelaide Hospital, 164 PSGs; pressure-only AHI compared with a montage using thermal apneas and nasal-pressure hypopneas. Clinical scorer pool does not establish independent full lists for every expert/night.","stop":"No linked public native waveform and per-event export in publisher or registration metadata. A 2009 study used an Adelaide group of 164; shared acquisition is possible and publications are never counted as new nights."},
+    {"id":"kryger_pvdf_2013","url":"https://doi.org/10.1007/s11325-013-0832-5","institution_page":"https://pubmed.ncbi.nlm.nih.gov/23716021/","publication":"60 patients in two labs. Standard nasal-pressure plus thermal used by onsite staff. External technologist scored a combined PVDF sensor, giving a different reference modality; no thermal-only vs pressure-only scoring comparison.","stop":"No individual EDF, event table or linked dataset DOI was found at these endpoints."}
+  ],
+  "attachment_manifests": [
+    {"id":"figshare_5125816","url":"https://api.figshare.com/v2/articles/5125816","published_files":"Single 114,176-byte DOC table from a longitudinal stroke PSG study. Concept/version DOIs identify the same supplement.","outcome":"stop_table_only"},
+    {"id":"figshare_29346515","url":"https://api.figshare.com/v2/articles/29346515","published_files":"Single DOCX table from a pediatric automated-scoring validation study.","outcome":"stop_no_raw_signals"},
+    {"id":"figshare_3095929","url":"https://api.figshare.com/v2/articles/3095929","published_files":"Clinical protocol DOCX, CONSORT DOC and 1,105,408-byte XLS data table. Verified original XLS MD5, all 9 sheet dimensions and 58 participant headers. The patients sheet has 135 data rows containing clinical indices/derived nonlinear features; other sheets contain agreement calculations, ROC or explanations. No native waveforms or event onset/duration lists.","outcome":"stop_participant_summaries_only"}
+  ],
+  "family_dedup": [
+    {"source":"rf_polysomnography_respiration_data_00 through _19","canonical_work_id":"PRIMARY-RF_PSG20","action":"Twenty Harvard Dataverse per-night DOIs belong to the same existing acquisition. Family name identity overrides unmatched per-night DOIs."},
+    {"source":"60-person PSG-radar recent descriptor","canonical_work_id":"DC-7afdc1eb10ce","action":"Same ScienceDB 010gz. Published Alice_Array has effort/trends/events; missing measured flow and oxygen. Do not reopen."},
+    {"source":"Nox T3 physiological bench study","canonical_work_id":"PRIMARY-DRYAD_BENCH_NOX1","action":"Same Dryad DOI 10.5061/dryad.55nc054; simulated bench airflow is outside pair definition."},
+    {"source":"Respiration insomnia","canonical_work_id":"respiration_insomnia","action":"TimeBase has 82 technically readable thermal inputs and zero eligible event-supervised nights because independent absolute label/EDF alignment was not established. No new clock evidence in this batch."},
+    {"source":"KISS Korea image-based sleep study","canonical_work_id":"PRIMARY-REFINED_SDB_LABELS_70264","action":"Cohort requires Korean NIA authorization; unrelated new publications do not change access conditions."}
+  ],
+  "resume_if_changed": "Only reopen stopped paper/known family after an explicit public file URL, repository accession, new version with raw physiological/annotation content or native clock evidence. Do not equate an unsuccessful DOI relation or index query with proof no release exists anywhere.",
+  "next_batch": [
+    "Independent Japanese Itasaka 2010 source checked by the scoring-reference reviewer. Reuse reference_methods/itasaka_access.json, do not duplicate.",
+    "Use the incoming private in-place SHHS release and prioritize the 95-night fixed NIMHANS extension; preserve current 5-night pilot summaries separately.",
+    "If more search time remains, probe study-backed Mendeley/Dataverse home sleep apnea technology trials with provider-specific EDF/RML/EDF+ sample file names. Require measured signals and same-night manual event export in file inventory before retrieving bulk files. Use direct_deposits.json for exact initial pages and provider cursors.",
+    "Do not use remaining Figshare, Zenodo or Dataverse broad-result counts as candidate counts. Metadata queries contain clinical summary tables, conference papers and general sensor studies."
+  ],
+  "evidence_files":["registry_results.json","direct_deposits.json","figshare_attachments.json","plos_sheet_schema.json","search_primary.py","scan_deposits.py","check_attachments.py"]
+}
