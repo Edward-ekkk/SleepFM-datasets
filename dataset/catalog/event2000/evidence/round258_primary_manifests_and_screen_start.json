@@ -1,0 +1,79 @@
+{
+  "round": 258,
+  "checked_UTC": "2026-12-04T05:18:45.104382+00:00",
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_distinct_source_exclusions": 1,
+  "source_confirmation_passed": 0,
+  "full_native_waveforms_downloaded": 0,
+  "onera": {
+    "work_id": "PRIMARY258_ONERA_PSG206_00857",
+    "doi": "10.1183/23120541.00857-2025",
+    "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13244203/",
+    "title": "Clinical validation of respiratory outcomes for a patch-based polysomnography system",
+    "conclusion": "The original study describes simultaneous patch-based and conventional PSG, 206 participants scored for analysis, and three independent scorers. Its Data availability statement says the clinical data will not be publicly released. Supplements are a figure and a table. The companion sleep-staging article describes the same study design and sample size and is not counted separately."
+  },
+  "harvard_RF": {
+    "official_lab_route": "https://span.engineering.wustl.edu/products.html",
+    "paper": "https://doi.org/10.1145/3241539.3241560",
+    "existing_work_id": "PRIMARY-RF_PSG20",
+    "release_DOIs_reconciled": [
+      "10.7910/DVN/X7AYXQ",
+      "10.7910/DVN/LFXTTU",
+      "10.7910/DVN/XYKQKM",
+      "10.7910/DVN/8B9XUH",
+      "10.7910/DVN/NWBCOX",
+      "10.7910/DVN/FPAL1E",
+      "10.7910/DVN/FATPSG",
+      "10.7910/DVN/663ZBN",
+      "10.7910/DVN/BIISSK",
+      "10.7910/DVN/0NTCW4",
+      "10.7910/DVN/4WXAPS",
+      "10.7910/DVN/6PYP1T",
+      "10.7910/DVN/TUXIHV",
+      "10.7910/DVN/RB51U7",
+      "10.7910/DVN/ESBCCX",
+      "10.7910/DVN/HFCNV8",
+      "10.7910/DVN/ATX7SB",
+      "10.7910/DVN/WE0BMU",
+      "10.7910/DVN/H5MYRD",
+      "10.7910/DVN/3JJMQR"
+    ],
+    "public_manifest_files": 238,
+    "public_abbreviated_respiration_exports": 19,
+    "interpretation": "The clinical sensor table lists oximetry, and the day-17 scored report contains timed manual respiratory events. The author's documented waveform schema is chest RIP, abdomen RIP, thermal flow, nasal cannula and time. None of the 20 file manifests includes a full PSG waveform payload supplying oximetry. No new candidate download or new source credit."
+  },
+  "runtime_at_verified_snapshot": {
+    "checked_UTC": "2026-12-04T05:15:27.455946+00:00",
+    "scheduler_live": true,
+    "jobs": [
+      {
+        "scope": "mesa_mros",
+        "phase": "screen",
+        "state": "RUNNING",
+        "live": true,
+        "controls_pass": 18,
+        "first_batch": {
+          "status": "RUNNING",
+          "verified": 200,
+          "expected_full_inventory": 5542
+        }
+      },
+      {
+        "scope": "public",
+        "phase": "cache_baseline",
+        "state": "PHASE_VERIFIED",
+        "live": false,
+        "controls_pass": 0
+      },
+      {
+        "scope": "extra_shhs",
+        "phase": "controls",
+        "state": "RUNNING",
+        "live": true,
+        "controls_pass": 15
+      }
+    ]
+  },
+  "final_training_ready_count": null
+}
