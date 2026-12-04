@@ -1,0 +1,202 @@
+{
+  "round": 271,
+  "checked_UTC": "2026-12-04T09:06:25.441703+00:00",
+  "source_exclusion": {
+    "work_id": "SOURCE-dbfae8e06590",
+    "official_url": "https://www.nature.com/articles/s41467-026-73915-2",
+    "related_catalogue": "https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=638",
+    "finding": "The primary paper describes 936 overnight cases with synchronized PSG and expert scoring. Its data availability statement requires controlled access approval through NIA AI Hub and data-use/security agreements for the clinical dataset. The paper and its code repository are open routes without an original PSG release. The related AI Hub 638 catalogue describes restricted MP4 and JSON; exact night-level overlap was not established."
+  },
+  "source_hold": {
+    "work_id": "PRIMARY-SAGIC_OSU_MANUAL_RESPIRATORY_SCORING",
+    "project_url": "https://www.med.upenn.edu/sleepctr/sagic.html",
+    "primary_papers": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4702196/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3612261/"
+    ],
+    "finding": "The consortium links two Ohio State scoring studies. They describe 15 attended lab PSG records and 15 type-3 home studies, with nasal airflow, separate thoracic/abdominal effort and pulse oximetry. Expert scoring was carried out across sites after EDF export. The consortium page and reviewed papers provide no confirmed public manifest of paired original EDF and scored respiratory-event intervals. Record overlap between the studies and download conditions remain unestablished."
+  },
+  "first_public_batch_recovery": {
+    "initial_legacy_independent_results": {
+      "alternate_native_shift_outcomes": {
+        "ALTERNATE_CHECKED_BELOW_THRESHOLD": 16531514
+      },
+      "checked_UTC": "2026-12-04T08:48:40.906553+00:00",
+      "coarse_and_pair_scope_counts": {
+        "alternate_window_count": 21594,
+        "coarse_count": 35960,
+        "distinct_canonical_pairs_with_hits": 0,
+        "distinct_canonical_pairs_with_unresolved_positions": 0,
+        "normal_window_candidate_peaks": 0,
+        "normal_window_count": 14366,
+        "same_canonical_pairs_with_hits": 0
+      },
+      "complete_recovery_inventory_verified": false,
+      "new_admitted_records": 0,
+      "ordered_verified_result_sha256": "1ee8407cce6818f9786e0ffddefd14bd8c5d398d9dd8864e21f0440b61da1a60",
+      "original_or_record_identifiers_exported": false,
+      "query_records_per_view": 64,
+      "recovery_status_at_snapshot": "RUNNING",
+      "reference_views_expected": 122,
+      "result_files_independently_verified": 10,
+      "scope": "Recomputed coarse positions and original eligibility, validated bound receipts and every recorded lag interval. Candidate adjudication and other public batches remain outstanding.",
+      "status": "PUBLIC_RECOVERY_ARTIFACTS_REVIEWED",
+      "unresolved_positions_remain_unresolved": true
+    },
+    "packed_and_legacy_verified_union": {
+      "alternate_native_shift_outcomes": {
+        "ALTERNATE_CHECKED_BELOW_THRESHOLD": 25138162,
+        "UNRESOLVED_NO_TWO_LEADS": 10766
+      },
+      "carryover_sha256": "d04633458c51d5369fad8abc857d4ab9a0248f866e0cbb685238d09d19d1852f",
+      "checked_UTC": "2026-12-04T09:05:06.906687+00:00",
+      "coarse_and_pair_scope_counts": {
+        "alternate_window_count": 32800,
+        "coarse_count": 68428,
+        "distinct_canonical_pairs_with_hits": 0,
+        "distinct_canonical_pairs_with_unresolved_positions": 3,
+        "normal_window_candidate_peaks": 0,
+        "normal_window_count": 35628,
+        "same_canonical_pairs_with_hits": 0
+      },
+      "complete_recovery_inventory_verified": false,
+      "exact_sentinel_result_matches_legacy": true,
+      "expected_distinct_recovery_views": 122,
+      "legacy_checkpoint_views": 10,
+      "new_admitted_records": 0,
+      "new_legacy_views_since_checkpoint": 50,
+      "new_replacement_views_independently_verified": 9,
+      "observed_packed_recovery_status": "RUNNING",
+      "old_retained_views_independently_verified": 60,
+      "ordered_verified_result_sha256": "661ba89e392802577c330397b0478bb5db04d1cb30cb6014fe08365e5b57a1c9",
+      "original_or_record_identifiers_exported": false,
+      "overlapping_outputs_exactly_reconciled": 49,
+      "results_independently_verified_union": 69,
+      "status": "PACKED_PUBLIC_RECOVERY_CARRYOVER_AND_RESULTS_VERIFIED"
+    },
+    "packed_launch": {
+      "checked_UTC": "2026-12-04T08:50:20.017463+00:00",
+      "retained_views": 10,
+      "remaining_views": 112,
+      "controls": {
+        "known_sample_shift_recovered": true,
+        "independent_negative_passed": true,
+        "unsupported_control_remains_unresolved": true
+      },
+      "controller_program_sha256": "36c9cfe66924381b6b47b1a23490e54accb472398ec014840a840c94cfebdfd8"
+    },
+    "live_scope_observation": {
+      "checked_UTC": "2026-12-04T08:57:38.427625+00:00",
+      "clinical_payload_exported": false,
+      "live_runs": [
+        {
+          "completed_sidecars": 32,
+          "controller_program_sha256": "2c0a7481ca84680e657657b2cbe711de46b5602004c6ca510dca47d332eab4e1",
+          "expected_reference_views": 122,
+          "process_exact_identity_live": true,
+          "scope": "first_batch_recovery",
+          "status": "RUNNING",
+          "visible_active_children": 8,
+          "visible_children_cpu_seconds": 54061.36
+        },
+        {
+          "completed_sidecars": 1629,
+          "controller_program_sha256": "7c63cc32ff4a0183deb7e646ce7e7033d7a027da581b5be5fdcca4f9e2541bf5",
+          "expected_reference_views": 1630,
+          "process_exact_identity_live": true,
+          "scope": "new_full_batch",
+          "status": "RUNNING",
+          "visible_active_children": 8,
+          "visible_children_cpu_seconds": 42448.58
+        },
+        {
+          "completed_sidecars": 627,
+          "controller_program_sha256": "13d4532882c8d4f1e1807aae26ecf1beddc4f43a518d4d5768b60c7c9924b1fc",
+          "expected_reference_views": 1630,
+          "process_exact_identity_live": true,
+          "scope": "third_full_batch",
+          "status": "RUNNING",
+          "visible_active_children": 8,
+          "visible_children_cpu_seconds": 29186.03
+        },
+        {
+          "completed_sidecars": 280,
+          "controller_program_sha256": "17f9eb6924324eb796d87e082028e98589fb382410016133dab6213b5d8e10a5",
+          "expected_reference_views": 1630,
+          "process_exact_identity_live": true,
+          "scope": "fourth_full_batch",
+          "status": "RUNNING",
+          "visible_active_children": 8,
+          "visible_children_cpu_seconds": 21342.5
+        },
+        {
+          "completed_sidecars": 93,
+          "controller_program_sha256": "1525c0dc2dd6b107846fa3f9bb620fda1f48c09e547530fbb2aff752342c2fd4",
+          "expected_reference_views": 1630,
+          "process_exact_identity_live": true,
+          "scope": "fifth_full_batch",
+          "status": "RUNNING",
+          "visible_active_children": 8,
+          "visible_children_cpu_seconds": 7385.83
+        },
+        {
+          "completed_sidecars": 1,
+          "controller_program_sha256": "36c9cfe66924381b6b47b1a23490e54accb472398ec014840a840c94cfebdfd8",
+          "expected_reference_views": 113,
+          "process_exact_identity_live": true,
+          "scope": "packed_first_batch_recovery",
+          "status": "RUNNING",
+          "visible_active_children": 8,
+          "visible_children_cpu_seconds": 3448.25
+        }
+      ]
+    },
+    "verified_handoff": {
+      "carryover_sha256": "d04633458c51d5369fad8abc857d4ab9a0248f866e0cbb685238d09d19d1852f",
+      "checked_UTC": "2026-12-04T09:06:25.441703+00:00",
+      "legacy_files_preserved_count": 63,
+      "legacy_group_process_count": 9,
+      "packed_files_observed": 58,
+      "packed_start_identity_live": true,
+      "prior_outputs_removed": false,
+      "status": "EXACT_LEGACY_GROUP_SUSPENDED_PACKED_RECOVERY_RUNNING"
+    },
+    "migration_decision": "After exact agreement on 49 shared results and independent verification of nine additional packed results, the old group was reversibly suspended. Its files are preserved and the packed group is live. Combined results count only unique views."
+  },
+  "second_public_batch_complete_verified": {
+    "alternate_native_shift_outcomes": {
+      "ALTERNATE_CHECKED_BELOW_THRESHOLD": 62415943,
+      "UNRESOLVED_NO_TWO_LEADS": 44602
+    },
+    "checked_UTC": "2026-12-04T09:03:25.045944+00:00",
+    "coarse_and_pair_scope_counts": {
+      "alternate_window_count": 81921,
+      "coarse_count": 3836634,
+      "distinct_canonical_pairs_with_hits": 0,
+      "distinct_canonical_pairs_with_unresolved_positions": 7,
+      "normal_window_candidate_peaks": 3158,
+      "normal_window_count": 3754713,
+      "same_canonical_pairs_with_hits": 64
+    },
+    "complete_recovery_inventory_verified": true,
+    "distinct_record_pair_scope": 104320,
+    "exact_preverified_subset_digest": "d28db6138a2567fd294aa4e4ddc0dfaa9eb263b1a0f2ccfb6a82cae13269c1e9",
+    "new_admitted_records": 0,
+    "ordered_verified_result_sha256": "09b89bbb92a4dd8f28230501b556005bebc395772b782b8f0a78850ebc18dbdb",
+    "original_or_record_identifiers_exported": false,
+    "query_records_per_view": 64,
+    "reference_views_expected": 1630,
+    "result_files_independently_verified": 1630,
+    "status": "SECOND_PUBLIC_BATCH_COMPLETE_RESULTS_INDEPENDENTLY_VERIFIED",
+    "supplemental_result_digest": "39eb77d73b262f58a97a759a3002116b50e183c2695f20c5058d6898ac920c03",
+    "unresolved_positions_remain_unresolved": true
+  },
+  "second_public_batch_prior_supplementary_alias_and_unresolved_evidence": [
+    "evidence/round269_public_batch4_joint_finite_support_and_source_access.json",
+    "evidence/round270_shhs_check_and_public_fragmented_waveform_results.json"
+  ],
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_distinct_source_exclusions": 1,
+  "final_training_ready_count": null
+}
