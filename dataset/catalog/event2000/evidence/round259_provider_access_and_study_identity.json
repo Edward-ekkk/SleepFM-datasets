@@ -1,0 +1,132 @@
+{
+  "round": 259,
+  "checked_UTC": "2026-12-04T05:30:53.535505+00:00",
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_distinct_source_exclusions": 2,
+  "new_source_gate_passes": 0,
+  "new_unique_source_aliases": 0,
+  "dataverse_search": {
+    "queries": 12,
+    "successful_queries": 10,
+    "unique_release_identifiers": 33,
+    "scope": "Four providers with three query strings each. Two DataverseNO search queries returned 403. This is a bounded discovery batch.",
+    "official_search_reference": "https://dataverse-guides.readthedocs.io/en/stable/api/search.html"
+  },
+  "existing_MASS_release_family": {
+    "owner": "https://ceams-carsm.ca/mass/",
+    "details": [
+      {
+        "doi": "10.5683/SP3/OVISPE",
+        "url": "https://borealisdata.ca/api/datasets/:persistentId/?persistentId=doi:10.5683/SP3/OVISPE",
+        "version": "1.2",
+        "psg": 53,
+        "stage": 53,
+        "files": 106,
+        "restricted": 106,
+        "requestAccess": true
+      },
+      {
+        "doi": "10.5683/SP3/K26LXJ",
+        "url": "https://borealisdata.ca/api/datasets/:persistentId/?persistentId=doi:10.5683/SP3/K26LXJ",
+        "version": "1.1",
+        "psg": 19,
+        "stage": 19,
+        "files": 38,
+        "restricted": 38,
+        "requestAccess": true
+      },
+      {
+        "doi": "10.5683/SP3/9MYUCS",
+        "url": "https://borealisdata.ca/api/datasets/:persistentId/?persistentId=doi:10.5683/SP3/9MYUCS",
+        "version": "1.1",
+        "psg": 62,
+        "stage": 62,
+        "files": 124,
+        "restricted": 124,
+        "requestAccess": true
+      },
+      {
+        "doi": "10.5683/SP3/MUELFO",
+        "url": "https://borealisdata.ca/api/datasets/:persistentId/?persistentId=doi:10.5683/SP3/MUELFO",
+        "version": "1.1",
+        "psg": 40,
+        "stage": 40,
+        "files": 80,
+        "restricted": 80,
+        "requestAccess": true
+      },
+      {
+        "doi": "10.5683/SP3/WZQMAB",
+        "url": "https://borealisdata.ca/api/datasets/:persistentId/?persistentId=doi:10.5683/SP3/WZQMAB",
+        "version": "1.1",
+        "psg": 26,
+        "stage": 26,
+        "files": 52,
+        "restricted": 52,
+        "requestAccess": true
+      }
+    ],
+    "interpretation": "All 200 biosignal files and 200 sleep-stage files in the five native releases are access restricted. Keep each subset's existing identity. No extra exclusion credit for previously tracked restrictions."
+  },
+  "exact_publication_alias_reconciliation": {
+    "journal": "https://doi.org/10.1093/sleepadvances/zpag054",
+    "preprint": "https://doi.org/10.64898/2025.12.15.25342334",
+    "evidence": "The journal article names the exact preceding medRxiv DOI in its non-financial disclosure. Existing exclusions were not counted a second time."
+  },
+  "new_source_release_decisions": [
+    {
+      "work_id": "PRIMARY259_EYE_ENT_SPSLEEPNET_02030",
+      "title": "SPSleepNet: enhancing EEG-based sleep staging for OSA patients via sleep position integration",
+      "primary_url": "https://link.springer.com/article/10.1007/s40747-025-02030-4",
+      "doi": "10.1007/s40747-025-02030-4",
+      "reported_psg_experiment_participants": 144,
+      "reported_clinical_analysis_subjects": 2570,
+      "conclusion": "The authors identify the Eye & ENT Hospital of Fudan University and require requesting clinical data from the corresponding author. The paper reports a 2,570-subject clinical analysis and a 144-subject experimental PSG set. The complete repository tree has 11 entries including 8 files, with no waveform or annotated event payload, and the repository has no published releases. ISRUC is an already tracked external benchmark.",
+      "official_code_repo_tree": "https://api.github.com/repos/yykk187/spsleepnet/git/trees/fa4d0b9f91d0134224bf287ffb48d41d6c8be9b3",
+      "official_code_repo_releases": "https://api.github.com/repos/yykk187/spsleepnet/releases"
+    },
+    {
+      "work_id": "PRIMARY259_MASIH_PSG366_32811",
+      "title": "Obstructive sleep apnea increases heartbeat-evoked potentials and reorganizes Granger-causal coupling between cortical interoception and autonomic variability during wakefulness",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12827993/",
+      "doi": "10.1038/s41598-025-32811-3",
+      "reported_psg_experiment_participants": 366,
+      "conclusion": "The Masih Daneshvari Hospital study reports overnight EDF with airflow, oxygen saturation, thoracic and abdominal effort and respiratory scoring by a sleep specialist. Data Availability says the data are not public and require both a request to the author and permission from Tarbiat Modares University."
+    }
+  ],
+  "runtime_snapshot": {
+    "checked_UTC": "2026-12-04T05:28:42.571245+00:00",
+    "scheduler_live": true,
+    "scopes": [
+      {
+        "domain": "mesa_mros",
+        "phase": "screen",
+        "status": "RUNNING",
+        "process_live": true,
+        "lock_present": true,
+        "control_pass": 18,
+        "screen_first_batch": 1000
+      },
+      {
+        "domain": "public",
+        "phase": "controls",
+        "status": "RUNNING",
+        "process_live": true,
+        "lock_present": true,
+        "control_pass": 8,
+        "screen_first_batch": null
+      },
+      {
+        "domain": "extra_shhs",
+        "phase": "controls",
+        "status": "PHASE_VERIFIED",
+        "process_live": false,
+        "lock_present": false,
+        "control_pass": 18,
+        "screen_first_batch": null
+      }
+    ]
+  },
+  "final_training_ready_count": null
+}
