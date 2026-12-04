@@ -12,16 +12,16 @@
   "since_cutover": {
     "new_original_records": 0,
     "existing_record_repairs": 0,
-    "excluded_sources": 37,
-    "freshly_discovered_excluded_sources": 30,
+    "excluded_sources": 39,
+    "freshly_discovered_excluded_sources": 32,
     "carryover_sources_closed_without_redownload": 7,
     "source_confirmation_passed": 0,
     "native_sample_passed": 0,
     "bulk_batches_started": 0,
     "related_artifacts_stopped_without_distinct_source_credit": 59,
-    "tracked_known_source_hits_skipped": 80,
+    "tracked_known_source_hits_skipped": 85,
     "new_source_holds": 6,
-    "new_alias_routes": 36
+    "new_alias_routes": 37
   },
   "excluded_source_ids": [
     "PRIMARY-SNOREFOX_SCREENING_3364",
@@ -60,7 +60,9 @@
     "SOURCE-dbfae8e06590",
     "PRIMARY-SYSU_QSA600_2400093764",
     "PRIMARY273_CHD_GHJWGI",
-    "DC-99f0ff27f77f"
+    "DC-99f0ff27f77f",
+    "PRIMARY274_BDSP_HLG_V2",
+    "PRIMARY274_FIGSHARE_ALDOSTERONE_31124650"
   ],
   "source_exclusions_evidence": [
     "evidence/round234_source_screening_scope.json",
@@ -92,7 +94,8 @@
     "evidence/round270_shhs_check_and_public_fragmented_waveform_results.json",
     "evidence/round271_packed_public_recovery_and_original_source_checks.json",
     "evidence/round272_primary_release_and_cross_cohort_checks.json",
-    "evidence/round273_manifest_first_discovery.json"
+    "evidence/round273_manifest_first_discovery.json",
+    "evidence/round274_manifest_first_discovery.json"
   ],
   "count_scope": "No historical exclusions, stopped old jobs, aliases or unresolved metadata included in new exclusion counter. Repairs are not new acquisition discovery. Records admitted only from registry.",
   "related_artifact_ids": [
@@ -693,6 +696,28 @@
       },
       "related_artifacts_stopped_without_distinct_source_credit": 5,
       "tracked_known_source_hits_skipped": 6
+    },
+    {
+      "round": 274,
+      "checked_UTC": "2026-12-04T16:17:39.108107+00:00",
+      "evidence": "evidence/round274_manifest_first_discovery.json",
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "new_distinct_source_exclusions": 2,
+      "carryover_sources_closed_without_redownload": 0,
+      "new_source_holds": 0,
+      "new_alias_routes": 1,
+      "source_confirmation_passed": 0,
+      "native_sample_passed": 0,
+      "resolved_existing_leads": 0,
+      "bulk_batches_started": 0,
+      "acquisition_results": {
+        "new_independent_cohorts_confirmed": 0,
+        "new_original_nights_obtained_for_sampling": 0,
+        "new_original_records_finally_admitted": 0
+      },
+      "related_artifacts_stopped_without_distinct_source_credit": 0,
+      "tracked_known_source_hits_skipped": 5
     }
   ],
   "held_source_ids": [

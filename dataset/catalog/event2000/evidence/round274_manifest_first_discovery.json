@@ -1,0 +1,737 @@
+{
+  "primary_manifest_audit": {
+    "round": 274,
+    "checked_UTC": "2026-12-04T16:17:37.453183+00:00",
+    "baseline_worklist_entries": 1721,
+    "search_scope": "Non-EDF releases. Search result metadata are not counted as sources or nights. Release-level results only.",
+    "known_routes_skipped": [
+      "DC-7afdc1eb10ce",
+      "DC-e3d08d9cb3e0",
+      "DC-4af3e7d2f777",
+      "PRIMARY-FIGSHARE_9788903",
+      "PRIMARY-PEDIATRIC_PSG_23222498"
+    ],
+    "identification_scope": "Source labels refer only to the precise reviewed release; no whole-cohort uniqueness or platform exhaustiveness claimed.",
+    "new_qualifying_independent_cohorts_confirmed": 0,
+    "new_original_nights_obtained_for_sampling": 0,
+    "new_training_admissions": 0,
+    "existing_record_repairs": 0,
+    "inspected_releases": [
+      {
+        "proposed_work_id": "PRIMARY274_BDSP_HLG_V2",
+        "previous_work_ids": [],
+        "source_url": "https://bdsp.io/content/hlg-data-code/2.0/",
+        "release_doi": "10.60508/bes6-6q33",
+        "paper_doi": "10.1093/sleep/zsaf213",
+        "public_tree": "https://api.github.com/repos/bdsp-core/HLG_Mackey-Glass/git/trees/main?recursive=1",
+        "tree_sha1": "a62c165075b185c8c4215e836964259aa154410e",
+        "complete_tree": true,
+        "tree_blob_count": 133,
+        "example_headers": {
+          "python/data/em_example/Study_example.csv": {
+            "blob_sha1": "94c8e15c308f053316fbb01a3f0da581c75052ed",
+            "columns": [
+              "ind0",
+              "ind1",
+              "ABD",
+              "Ventilation_ABD",
+              "Eupnea_ABD",
+              "d_i_ABD",
+              "d_i_ABD_smooth",
+              "arousal_locs",
+              "Apnea",
+              "Apnea_algo",
+              "Stage",
+              "SpO2",
+              "breath_tag",
+              "nrem_starts",
+              "nrem_ends",
+              "rem_starts",
+              "rem_ends",
+              "rem_SS_score",
+              "nrem_SS_score",
+              "patient_tag",
+              "Fs",
+              "original_Fs",
+              "SS group",
+              "D_rem",
+              "L_rem",
+              "Alpha_rem",
+              "LG_rem",
+              "G_rem",
+              "D_nrem",
+              "L_nrem",
+              "Alpha_nrem",
+              "LG_nrem",
+              "G_nrem",
+              "rmse_Vo",
+              "Vmax",
+              "Vo_est1",
+              "Vo_est2",
+              "Vo_est_scaled1",
+              "Vo_est_scaled2",
+              "Arousal1",
+              "Arousal2"
+            ]
+          },
+          "python/data/paper_examples/HLG_OSA_Study_7.csv": {
+            "blob_sha1": "8a9586367f3148b4125d2e3b8c09b9e7f674ac29",
+            "columns": [
+              "ind0",
+              "ind1",
+              "ABD",
+              "Ventilation_ABD",
+              "Eupnea_ABD",
+              "d_i_ABD",
+              "d_i_ABD_smooth",
+              "arousal_locs",
+              "Apnea",
+              "Apnea_algo",
+              "Stage",
+              "SpO2",
+              "breath_tag",
+              "nrem_starts",
+              "nrem_ends",
+              "rem_starts",
+              "rem_ends",
+              "rem_SS_score",
+              "nrem_SS_score",
+              "patient_tag",
+              "Fs",
+              "original_Fs",
+              "SS group",
+              "D_rem",
+              "L_rem",
+              "Alpha_rem",
+              "LG_rem",
+              "G_rem",
+              "D_nrem",
+              "L_nrem",
+              "Alpha_nrem",
+              "LG_nrem",
+              "G_nrem",
+              "rmse_Vo",
+              "Vmax",
+              "Vo_est1",
+              "Vo_est2",
+              "Vo_est_scaled1",
+              "Vo_est_scaled2",
+              "Arousal1",
+              "Arousal2"
+            ]
+          },
+          "python/data/paper_examples/HLG_OSA_Study_97.csv": {
+            "blob_sha1": "21027a7b4eb14126be8643d46e9d0fa82474e6fb",
+            "columns": [
+              "ind0",
+              "ind1",
+              "ABD",
+              "Ventilation_ABD",
+              "Eupnea_ABD",
+              "d_i_ABD",
+              "d_i_ABD_smooth",
+              "arousal_locs",
+              "Apnea",
+              "Apnea_algo",
+              "Stage",
+              "SpO2",
+              "breath_tag",
+              "nrem_starts",
+              "nrem_ends",
+              "rem_starts",
+              "rem_ends",
+              "rem_SS_score",
+              "nrem_SS_score",
+              "patient_tag",
+              "Fs",
+              "original_Fs",
+              "SS group",
+              "D_rem",
+              "L_rem",
+              "Alpha_rem",
+              "LG_rem",
+              "G_rem",
+              "D_nrem",
+              "L_nrem",
+              "Alpha_nrem",
+              "LG_nrem",
+              "G_nrem",
+              "rmse_Vo",
+              "Vmax",
+              "Vo_est1",
+              "Vo_est2",
+              "Vo_est_scaled1",
+              "Vo_est_scaled2",
+              "Arousal1",
+              "Arousal2"
+            ]
+          },
+          "python/data/paper_examples/NREM_OSA_Study_5.csv": {
+            "blob_sha1": "94c8e15c308f053316fbb01a3f0da581c75052ed",
+            "columns": [
+              "ind0",
+              "ind1",
+              "ABD",
+              "Ventilation_ABD",
+              "Eupnea_ABD",
+              "d_i_ABD",
+              "d_i_ABD_smooth",
+              "arousal_locs",
+              "Apnea",
+              "Apnea_algo",
+              "Stage",
+              "SpO2",
+              "breath_tag",
+              "nrem_starts",
+              "nrem_ends",
+              "rem_starts",
+              "rem_ends",
+              "rem_SS_score",
+              "nrem_SS_score",
+              "patient_tag",
+              "Fs",
+              "original_Fs",
+              "SS group",
+              "D_rem",
+              "L_rem",
+              "Alpha_rem",
+              "LG_rem",
+              "G_rem",
+              "D_nrem",
+              "L_nrem",
+              "Alpha_nrem",
+              "LG_nrem",
+              "G_nrem",
+              "rmse_Vo",
+              "Vmax",
+              "Vo_est1",
+              "Vo_est2",
+              "Vo_est_scaled1",
+              "Vo_est_scaled2",
+              "Arousal1",
+              "Arousal2"
+            ]
+          },
+          "python/data/paper_examples/figure1_studies.csv": {
+            "blob_sha1": "d884bfa9a7a33f2b4c6e965e1952093a5dba4220",
+            "columns": [
+              "study",
+              "group",
+              "BDSPPatientID",
+              "HashID",
+              "SS_path",
+              "Sex",
+              "age",
+              "AHI_3pct",
+              "CAI_3pct",
+              "OAI",
+              "SS_pct",
+              "AHI_NREM",
+              "AHI_REM",
+              "CAI_NREM",
+              "CAI_REM"
+            ]
+          },
+          "python/data/paper_examples/high_CAI_Study_99.csv": {
+            "blob_sha1": "59c5968ccd4059b80e7bbb2696eee5fffe583da5",
+            "columns": [
+              "ind0",
+              "ind1",
+              "ABD",
+              "Ventilation_ABD",
+              "Eupnea_ABD",
+              "d_i_ABD",
+              "d_i_ABD_smooth",
+              "arousal_locs",
+              "Apnea",
+              "Apnea_algo",
+              "Stage",
+              "SpO2",
+              "breath_tag",
+              "nrem_starts",
+              "nrem_ends",
+              "rem_starts",
+              "rem_ends",
+              "rem_SS_score",
+              "nrem_SS_score",
+              "patient_tag",
+              "Fs",
+              "original_Fs",
+              "SS group",
+              "D_rem",
+              "L_rem",
+              "Alpha_rem",
+              "LG_rem",
+              "G_rem",
+              "D_nrem",
+              "L_nrem",
+              "Alpha_nrem",
+              "LG_nrem",
+              "G_nrem",
+              "rmse_Vo",
+              "Vmax",
+              "Vo_est1",
+              "Vo_est2",
+              "Vo_est_scaled1",
+              "Vo_est_scaled2",
+              "Arousal1",
+              "Arousal2"
+            ]
+          }
+        },
+        "public_figure_readme": "https://github.com/bdsp-core/HLG_Mackey-Glass/blob/a62c165075b185c8c4215e836964259aa154410e/python/data/paper_examples/README.md",
+        "number_of_h5_hf5_hdf5_edf_rml_in_git_tree": 0,
+        "stage": "STOP_CURRENT_RELEASE",
+        "finding": "The four paper CSV examples and one EM CSV example have ABD, abdomen-derived ventilation, SpO2 and score columns. Read all five real CSV headers. Neither independently measured airflow nor chest signal occurs in these CSVs. A sixth CSV is figure metadata. The author README ties these examples to the official BDSP release and treats raw H5 separately. The release files require registered users to sign the project-specific restricted agreement. Data pages do not establish independent new nights relative to other cohorts, and raw H5 files were not acquired."
+      },
+      {
+        "proposed_work_id": "PRIMARY274_FIGSHARE_ALDOSTERONE_31124650",
+        "previous_work_ids": [],
+        "release_doi": "10.6084/m9.figshare.31124650.v1",
+        "source_url": "https://figshare.com/articles/dataset/Assessment_of_Obstructive_Sleep_Apnoea_Using_Salivary_Aldosterone_Levels/31124650/1",
+        "manifest_url": "https://api.figshare.com/v2/articles/31124650/versions/1",
+        "files": [
+          {
+            "file": "aldosterone raw data.CSV",
+            "bytes": 5827,
+            "md5": "900ca92637ea4463cede67aa241d5d14",
+            "verified_md5": true
+          }
+        ],
+        "stage": "STOP_CURRENT_RELEASE",
+        "finding": "The only file is a 5827-byte clinical CSV. Provider documentation explicitly identifies one enrollment measurement row per participant. PSG or home testing was used for diagnosis. No continuous signal or timestamped manual event file was released."
+      },
+      {
+        "existing_work_id": "DC-0eb93659ebae",
+        "source_url": "https://data.mendeley.com/datasets/tcsh9j9wgf/2",
+        "release_doi": "10.17632/tcsh9j9wgf.2",
+        "manifest_url": "https://data.mendeley.com/public-api/datasets/tcsh9j9wgf/files?version=2&folder_id=root",
+        "files": [
+          {
+            "file": "CITATION.cff",
+            "bytes": 1953,
+            "sha256": "12ae2baa9c8140d9057f841c1788e59af18510deec1727eda534847cc50e0c98"
+          },
+          {
+            "file": "mendeley_dataset_v1.0.0.zip",
+            "bytes": 1751071174,
+            "sha256": "6d527d997c2de397fed529ab9a840dafc633f41372590ffa069459026ad70bdf"
+          },
+          {
+            "file": "README.md",
+            "bytes": 6135,
+            "sha256": "eb42a26a98d46f35953f3f14a6ebd00c3d959e67e3f71a733479eda238df03ec"
+          },
+          {
+            "file": "schema.md",
+            "bytes": 6642,
+            "sha256": "01bed384717e809066e566918473d870d6e3aeb42c9e0c10f5432cacae34b4bb"
+          }
+        ],
+        "fully_verified_documents": [
+          "README.md",
+          "schema.md"
+        ],
+        "stage": "STOP_KNOWN_DERIVED_RELEASE_VERSION",
+        "finding": "Version 2 has four named top-level files. The entire README and schema were read and verified against publisher SHA-256. README describes window-level derived EEG features and explicitly withholds raw waveforms including the Binzhou cohorts. A 65536-byte public 206 tail range of the ZIP did not contain its entire central directory. No ZIP-member inspection or full ZIP hash validation claimed.",
+        "new_source_credit": 0
+      }
+    ],
+    "original_discovery_receipt_sha256": "eef4c66a40065283779b96d01ed2252a7541451613e7ce71af1b781b53427cff"
+  },
+  "round": 274,
+  "checked_UTC": "2026-12-04T16:17:39.108107+00:00",
+  "searches": [
+    {
+      "endpoint": "https://api.datacite.org/dois",
+      "type": "dataset",
+      "queries": [
+        {
+          "query": "(titles.title:\"sleep apnea\" OR titles.title:\"sleep apnoea\") AND (descriptions.description:\"respiratory effort\" OR descriptions.description:\"raw signals\" OR descriptions.description:\"raw data\")",
+          "metadata_hits": 25
+        },
+        {
+          "query": "(titles.title:polysomnography OR titles.title:polysomnographic) AND (descriptions.description:\"waveforms\" OR descriptions.description:\"MATLAB\" OR descriptions.description:\"HDF5\")",
+          "metadata_hits": 6
+        },
+        {
+          "query": "(descriptions.description:\"thoracic\" AND descriptions.description:\"abdominal\") AND (titles.title:sleep OR titles.title:apnea)",
+          "metadata_hits": 10
+        }
+      ]
+    },
+    {
+      "endpoint": "web_search_to_author_repository",
+      "query": "sleep apnea HDF5 h5 apnea events thorax abdomen respiratory events raw full night data download hdf5 .mat",
+      "selected_repository": "https://github.com/bdsp-core/HLG_Mackey-Glass"
+    }
+  ],
+  "reviews": [
+    {
+      "work_id": "PRIMARY274_BDSP_HLG_V2",
+      "url": "https://bdsp.io/content/hlg-data-code/2.0/",
+      "finding": "The four paper CSV examples and one EM CSV example have ABD, abdomen-derived ventilation, SpO2 and score columns. Read all five real CSV headers. Neither independently measured airflow nor chest signal occurs in these CSVs. A sixth CSV is figure metadata. The author README ties these examples to the official BDSP release and treats raw H5 separately. The release files require registered users to sign the project-specific restricted agreement. Data pages do not establish independent new nights relative to other cohorts, and raw H5 files were not acquired.",
+      "files": [
+        "python/data/em_example/Study_example.csv",
+        "python/data/paper_examples/HLG_OSA_Study_7.csv",
+        "python/data/paper_examples/HLG_OSA_Study_97.csv",
+        "python/data/paper_examples/NREM_OSA_Study_5.csv",
+        "python/data/paper_examples/figure1_studies.csv",
+        "python/data/paper_examples/high_CAI_Study_99.csv"
+      ],
+      "manifest_urls": [
+        "https://api.github.com/repos/bdsp-core/HLG_Mackey-Glass/git/trees/main?recursive=1"
+      ],
+      "identity_keys": [
+        "doi:10.60508/bes6-6q33",
+        "url:bdsp.io/content/hlg-data-code/2.0",
+        "doi:10.1093/sleep/zsaf213",
+        "url:github.com/bdsp-core/hlg_mackey-glass"
+      ],
+      "title": "High Loop Gain data and code, BDSP version 2.0",
+      "disposition": "new_exclusion",
+      "status": "EXCLUDED_RESTRICTED_NATIVE_H5_PUBLIC_EXAMPLES_LACK_FLOW_THOR",
+      "next_step": "Reopen upon an authorized application-free original release providing both airflow and chest effort with manual events."
+    },
+    {
+      "work_id": "PRIMARY274_FIGSHARE_ALDOSTERONE_31124650",
+      "url": "https://figshare.com/articles/dataset/Assessment_of_Obstructive_Sleep_Apnoea_Using_Salivary_Aldosterone_Levels/31124650/1",
+      "finding": "The only file is a 5827-byte clinical CSV. Provider documentation explicitly identifies one enrollment measurement row per participant. PSG or home testing was used for diagnosis. No continuous signal or timestamped manual event file was released.",
+      "files": [
+        {
+          "file": "aldosterone raw data.CSV",
+          "bytes": 5827,
+          "md5": "900ca92637ea4463cede67aa241d5d14",
+          "verified_md5": true
+        }
+      ],
+      "manifest_urls": [
+        "https://api.figshare.com/v2/articles/31124650/versions/1"
+      ],
+      "identity_keys": [
+        "doi:10.6084/m9.figshare.31124650.v1",
+        "url:figshare.com/articles/dataset/assessment_of_obstructive_sleep_apnoea_using_salivary_aldosterone_levels/31124650/1"
+      ],
+      "title": "Assessment of Obstructive Sleep Apnoea Using Salivary Aldosterone Levels",
+      "disposition": "new_exclusion",
+      "status": "EXCLUDED_CLINICAL_ENROLLMENT_TABLE_ONLY",
+      "next_step": "Reopen only upon an original waveform and timed respiratory-event release."
+    },
+    {
+      "work_id": "DC-0eb93659ebae",
+      "url": "https://data.mendeley.com/datasets/tcsh9j9wgf/2",
+      "finding": "Version 2 has four named top-level files. The entire README and schema were read and verified against publisher SHA-256. README describes window-level derived EEG features and explicitly withholds raw waveforms including the Binzhou cohorts. A 65536-byte public 206 tail range of the ZIP did not contain its entire central directory. No ZIP-member inspection or full ZIP hash validation claimed.",
+      "files": [
+        {
+          "file": "CITATION.cff",
+          "bytes": 1953,
+          "sha256": "12ae2baa9c8140d9057f841c1788e59af18510deec1727eda534847cc50e0c98"
+        },
+        {
+          "file": "mendeley_dataset_v1.0.0.zip",
+          "bytes": 1751071174,
+          "sha256": "6d527d997c2de397fed529ab9a840dafc633f41372590ffa069459026ad70bdf"
+        },
+        {
+          "file": "README.md",
+          "bytes": 6135,
+          "sha256": "eb42a26a98d46f35953f3f14a6ebd00c3d959e67e3f71a733479eda238df03ec"
+        },
+        {
+          "file": "schema.md",
+          "bytes": 6642,
+          "sha256": "01bed384717e809066e566918473d870d6e3aeb42c9e0c10f5432cacae34b4bb"
+        }
+      ],
+      "manifest_urls": [
+        "https://data.mendeley.com/public-api/datasets/tcsh9j9wgf/files?version=2&folder_id=root"
+      ],
+      "identity_keys": [
+        "doi:10.17632/tcsh9j9wgf.2",
+        "url:data.mendeley.com/datasets/tcsh9j9wgf/2"
+      ],
+      "title": "Harmonised derived overnight EEG features across six PSG cohorts",
+      "disposition": "new_alias",
+      "new_manifest_evidence": true
+    },
+    {
+      "work_id": "DC-7afdc1eb10ce",
+      "title": "Synchronized overnight PSG-radar dataset for 60 participants",
+      "url": "https://www.nature.com/articles/s41597-026-08474-8",
+      "finding": "Known release route resolved to its existing worklist entry. No additional original assessment or acquisition credited.",
+      "files": [],
+      "manifest_urls": [],
+      "identity_keys": [],
+      "disposition": "known_source"
+    },
+    {
+      "work_id": "DC-e3d08d9cb3e0",
+      "title": "Dataset related to article: \"Nocturnal Hypoxemia Impacts Right Ventricle Diastolic Function in Obstructive Sleep Apnea: A Retrospective Observational Study\"",
+      "url": "https://zenodo.org/record/5497524",
+      "finding": "Known release route resolved to its existing worklist entry. No additional original assessment or acquisition credited.",
+      "files": [],
+      "manifest_urls": [],
+      "identity_keys": [],
+      "disposition": "known_source"
+    },
+    {
+      "work_id": "DC-4af3e7d2f777",
+      "title": "Dataset related to article: \"Exercise capacity and comorbidities in patients with obstructive sleep apnea\"",
+      "url": "https://zenodo.org/record/5506613",
+      "finding": "Known release route resolved to its existing worklist entry. No additional original assessment or acquisition credited.",
+      "files": [],
+      "manifest_urls": [],
+      "identity_keys": [],
+      "disposition": "known_source"
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_9788903",
+      "title": "Raw database and statistical analysis results: STOP-Bang in adults with Down syndrome",
+      "url": "https://api.figshare.com/v2/articles/9788903",
+      "finding": "Known release route resolved to its existing worklist entry. No additional original assessment or acquisition credited.",
+      "files": [],
+      "manifest_urls": [],
+      "identity_keys": [],
+      "disposition": "known_source"
+    },
+    {
+      "work_id": "PRIMARY-PEDIATRIC_PSG_23222498",
+      "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+      "url": "https://zenodo.org/records/23222498",
+      "finding": "Known release route resolved to its existing worklist entry. No additional original assessment or acquisition credited.",
+      "files": [],
+      "manifest_urls": [],
+      "identity_keys": [],
+      "disposition": "known_source"
+    }
+  ],
+  "acquisition_results": {
+    "new_independent_cohorts_confirmed": 0,
+    "new_original_nights_obtained_for_sampling": 0,
+    "new_original_records_finally_admitted": 0
+  },
+  "existing_record_repairs": 0,
+  "stock_validation": {
+    "status": "REFERENCE_SCOPE_COMPLETED_BATCHES_VERIFIED",
+    "scope_name": "extra_shhs",
+    "run_id": "089a4c617e6b1653f8ef8ceb1627ea6fe5b89e9fd467d52424e5d35aebb2b61d",
+    "checked_UTC": "2026-12-04T16:17:39.108107+00:00",
+    "completed_batches_verified": 18,
+    "planned_batches": 18,
+    "covered_record_pairs": 599428,
+    "exact_existing_cache_fingerprint_pairs": 0,
+    "batches": [
+      {
+        "batch": 0,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "f4436e124a578d9c97cbbfb0ad24a6092511a08743ae0c4d2234676078a7ed9b"
+      },
+      {
+        "batch": 1,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "3a234f090920e4454bc5c494e41712034fee0837cd780c8671530e1970ae2c84"
+      },
+      {
+        "batch": 2,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "15381c095850b77b0ce95bcc7a36e7c0325ff9205360d835fa17daa4b03be215"
+      },
+      {
+        "batch": 3,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "5a2b6f1b6208f4d758f95f820ff5b4b57fc9335fb6c2968d87bc618585c7adb1"
+      },
+      {
+        "batch": 4,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "fda929c0b3639fea094df4313a3c1d745a920371bb40db1401a659328f032d84"
+      },
+      {
+        "batch": 5,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "66e00b8d52ed8df5c79e754c5d5da91675ae5dbe3f05364feddb0e01d0820722"
+      },
+      {
+        "batch": 6,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "84cf00c98a68b00dd19d5254fac1a8f4d30fcd4fda231c7896b7074ea6036875"
+      },
+      {
+        "batch": 7,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "48990b80a438ae5e47d89f906bcf6bc5265da72f9b1ac871a0039397ace9e30c"
+      },
+      {
+        "batch": 8,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "5fc1190e1976b9abea7173f63a254339679985417601e4708171bdf6086c8364"
+      },
+      {
+        "batch": 9,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "1f3f3c1bd87bb9f43cde621d7af7d2e08518bc7cfbc2b8093d1c00376307e01c"
+      },
+      {
+        "batch": 10,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "5a8be09adb56c9bebfc1a527072b0ab45ccf093a9a9c8faebbb489e4c67feb92"
+      },
+      {
+        "batch": 11,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "f180cf3f0f0ccee16048bbc5437e2f78110601c937bc3ef7235945d52c684bdf"
+      },
+      {
+        "batch": 12,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "583b882536ca666e3d182d15b7e47df364dbee7c31cc240011a8b2b3e5a5c049"
+      },
+      {
+        "batch": 13,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "bdea4ca9685029fda8b4f9a69f83216651a38f9fc875b1f9d8f4d475e1c20b66"
+      },
+      {
+        "batch": 14,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "f0b1ff3112d82028d50939a0d3d4ad1c6032a663c5395ad36ffa2fe7268f60a7"
+      },
+      {
+        "batch": 15,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "d161b4af12ff824bd46f6c74a58f31b2ed180a912befa93a8c7d84d9581609ae"
+      },
+      {
+        "batch": 16,
+        "complete_result_records": 541,
+        "query_records": 64,
+        "query_reference_pairs": 34624,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "124c91a8b7f25100cd7b641c2e50e4cc0f2dc3ce04a3d2dab6cd4676893f66f3"
+      },
+      {
+        "batch": 17,
+        "complete_result_records": 541,
+        "query_records": 20,
+        "query_reference_pairs": 10820,
+        "candidate_peak_entries": 0,
+        "strong_candidate_peak_entries": 0,
+        "results_with_candidates": 0,
+        "distinct_strong_query_reference_pairs": 0,
+        "ordered_result_content_aggregate_sha256": "5fe7ad1d7ebe4d59199e527ac51cc9cc853980eeb1a09d7debb0576d963908e2"
+      }
+    ],
+    "scope": "Bound complete batch result bytes, identity, sidecars and existing cache receipts. Candidate review and unfinished batches remain separate.",
+    "originals_or_reference_row_identities_exported": 0,
+    "new_admitted_records": 0,
+    "local_verification_receipt_sha256": "86786f1bdfd1bfaff3a035aac0a712a65e3b7dde8ad28be56c8c2521aa7cc181"
+  },
+  "sampled_waveform_and_event_sha256": [],
+  "resolved_existing_leads": 0,
+  "worklist_entries_added": 2,
+  "review_dispositions": {
+    "new_exclusion": 2,
+    "new_alias": 1,
+    "known_source": 5
+  },
+  "final_verified_count": null
+}
