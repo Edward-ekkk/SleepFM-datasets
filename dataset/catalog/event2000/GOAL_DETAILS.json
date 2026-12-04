@@ -1,12 +1,12 @@
 {
   "schema": "sleepfm_event2000_goal_details_v1",
-  "updated_UTC": "2026-12-04T06:41:29.409368+00:00",
+  "updated_UTC": "2026-12-04T07:06:59.657120+00:00",
   "objective": "持续按持久化 worklist 搜索论文附件、机构资料库、公开数据平台及 GitHub，累计至少 2,000 条无需申请即可合法公开下载、可用于当前 TimeBase 成人睡眠呼吸事件监督训练的去重原始采集记录。仅计通过真实 Flow/SpO₂/Thor/Abdo 四通道、人工事件起止与时间轴、完整性、信号质量、去重及模型读取验证，并达到每条至少 4 小时独立监督目标、1,440 个监督窗、有效输入覆盖率至少 80%、有效输入中已知标签比例至少 80% 的记录。历史质量清单保留 1,108 条，按该历史数值距目标差 892 条；当前最终完整验证数量与实际剩余数量待跨队列补审确定，顶层训练准入保持 HOLD。先核实来源具备四通道和人工呼吸事件，再预先选定最多 3 条抽样验证，通过后按格式分组每批最多 20 条下载并逐条验收；明显不符合或重复来源停止，只有实质新证据才重开。新增原始记录、已有记录修复、排除来源分别统计；推理专用记录、滑窗、镜像、评分版本、重复容器及已有 MESA/MrOS/SHHS 基线不计新增。仅将通过记录及对应读取代码、来源 README 和验证证据加入 experiment_ready，按许可发布到公开仓库；未通过和未核验内容留在候选工作区。持续推进至实际达标，不以线索数或下载量替代结果。",
   "completion_status": "INCOMPLETE_FINAL_VALIDATION_PENDING",
   "target": 2000,
   "count_unit": "canonical original acquisition record/night, not windows, channels, scorer versions, mirrors or independent people",
   "progress_snapshot": {
-    "as_of_search_round": 264,
+    "as_of_search_round": 265,
     "admitted_records": null,
     "remaining": null,
     "historical_records_reaudited": 1475,
@@ -24,7 +24,7 @@
       "related_artifacts_stopped_without_distinct_source_credit": 48,
       "tracked_known_source_hits_skipped": 74,
       "new_source_holds": 5,
-      "new_alias_routes": 20
+      "new_alias_routes": 25
     },
     "historical_existing_record_repairs": 15,
     "goal_detail_update_added_records": 0,
@@ -116,10 +116,10 @@
   "execution_status": "ACTIVE_SOURCE_DISCOVERY_AND_PHASE10_REAUDIT",
   "supply_and_repair_audit": "evidence/round241_supply_and_repair_audit.json",
   "goal_engine_status": "active",
-  "latest_runtime_evidence": "evidence/round264_reference_reconciliation_and_metadata_routes.json",
+  "latest_runtime_evidence": "evidence/round265_shhs_batch13_and_public_alignment_recovery.json",
   "current_admission_status": "HOLD_FINAL_VALIDATION_PENDING",
   "validation_hold_evidence": "evidence/round251_validation_hold.json",
-  "latest_source_evidence": "evidence/round264_reference_reconciliation_and_metadata_routes.json",
+  "latest_source_evidence": "evidence/round265_shhs_batch13_and_public_alignment_recovery.json",
   "count_authority_rule": "FINAL admission plus verified registry and policy bindings; HOLD means final count/remaining unknown, historical quality counts are separate.",
   "additional_SHHS_reference_scope": {
     "reference_views": 541,
