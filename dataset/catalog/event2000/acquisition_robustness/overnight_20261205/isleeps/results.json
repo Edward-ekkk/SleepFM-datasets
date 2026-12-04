@@ -1,0 +1,715 @@
+{
+  "status": "complete",
+  "dataset": "iSLEEPS",
+  "center": "National Institute of Mental Health and Neuro Sciences, Bengaluru, India",
+  "acquisition": "Previously registered and deduplicated ischemic stroke nights. Paired input extension; new original recordings: 0.",
+  "reference": "Native, human-assigned respiratory event list; known-sleep and uncertainty masks follow the registered source reader. Single shared reference for both real airflow signals. No sensor-isolated re-scoring in the released file.",
+  "protocol_sha256": "956ebbde43e0b97a4e4ad12670e5a2a61ffd8964b6282d7ec10a5aa5a1af0a8f",
+  "model_checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "threshold": 0.519871711730957,
+  "seed": 42,
+  "training_manifest_verification": {
+    "verification": "sha256sum executed on the owner's existing lab-server training release; no raw file or patient manifest was transferred to the evaluation GPU",
+    "training_manifest_sha256": "84a0010ee7bf16fcb3ddeb01d429efb641d245db222038991b46c55add80f9c8",
+    "checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+    "training_release": "7ccce9bf08a499c2",
+    "historical_toolchain": {
+      "torch": "2.10.0+cu128",
+      "device": "NVIDIA GeForce RTX 4090"
+    },
+    "local_toolchain": {
+      "torch": "2.10.0+cu126",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+    }
+  },
+  "evaluation_code_sha256": "0cfc5bfea7b170b2047ab8b9972d2cebd5b1b58b7ac6cf0faeb523ac94fe2167",
+  "frozen_runtime_sha256": "85149f8754f5074b36e210bfc33d33e47fe9bbde26935f93fed0e113a03dcc21",
+  "inputs_summary_sha256": "34cf3e670414f802c866f58e2f3feb811b149b191607a1ed148caf62c1040396",
+  "prior_frozen_run_sha256": "ff2fc6ca8307beffd1c9e0e830c006c15cde854a78bbce35620e3bfe822adbb8",
+  "paired_runtime_sha256": "f5e880a57143448549a89d38557ec8306b9afdc9c7cad3dfddfa683aa164af13",
+  "record_gate_sha256": "ef117086b39bea589e149e0adb5cbb946ba03f12d858e5c84e882b8a1fca7790",
+  "mesa_mros_gate_sha256": "85a3797cba840b42da953ef1f3b5fd8b0010496ffdc9c90b39c2520d5fbb6c6f",
+  "source_events_sha256": "0309c9ac7d4bb3324e7b045d81215bcc71569fef76fe6638871f9be442212dcc",
+  "roster": [
+    {
+      "record_id": "SN5",
+      "counts": {
+        "all": {
+          "valid": 2300,
+          "known": 2264,
+          "positive": 39,
+          "negative": 2225,
+          "unknown": 36,
+          "source_marked_positive": 39
+        },
+        "pressure": {
+          "valid": 1834,
+          "known": 1826,
+          "positive": 15,
+          "negative": 1811,
+          "unknown": 8,
+          "source_marked_positive": 15
+        },
+        "thermal": {
+          "valid": 1834,
+          "known": 1826,
+          "positive": 15,
+          "negative": 1811,
+          "unknown": 8,
+          "source_marked_positive": 15
+        },
+        "common": {
+          "valid": 1834,
+          "known": 1826,
+          "positive": 15,
+          "negative": 1811,
+          "unknown": 8,
+          "source_marked_positive": 15
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "geometry": 2300,
+      "shared_targets_sha256": "1e5aaf11d315dbc6ae57ca5ee96eda831b84be4667f15d22f01dedf1a66eba46",
+      "shared_starts_sha256": "f210c30a50a174808d095cc58b774eb195b72656f60cf593da435840fb225928",
+      "source_signal_sha256": "0a41cc85d0f10be90aca9c28961acd1d59831c3ca39dc7597476610d769ff44c",
+      "old_thermal_probabilities_reproduced_exactly": false,
+      "historic_thermal_confusion": {
+        "tn": 1811,
+        "fp": 0,
+        "fn": 15,
+        "tp": 0
+      },
+      "current_minus_historic_thermal_confusion": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "historic_thermal_average_precision": 0.03203454611143528,
+      "probability_sha256": {
+        "pressure": "829195b205fce59c21a1c09d5ea309a5c61d02019f714aa68047787f1dd8af06",
+        "thermal": "bb692991fbc5390e5bed789ce7e595d008c45713e9b685ff76ee273099ca4b0c"
+      },
+      "metrics": {
+        "pressure": {
+          "tn": 1809,
+          "fp": 2,
+          "fn": 15,
+          "tp": 0,
+          "windows": 1826,
+          "positive_windows": 15,
+          "sensitivity": 0.0,
+          "precision": 0.0,
+          "specificity": 0.9988956377691883,
+          "positive_f1": 0.0,
+          "macro_f1": 0.49766162310866574,
+          "average_precision": 0.03491543569131982
+        },
+        "thermal": {
+          "tn": 1811,
+          "fp": 0,
+          "fn": 15,
+          "tp": 0,
+          "windows": 1826,
+          "positive_windows": 15,
+          "sensitivity": 0.0,
+          "precision": null,
+          "specificity": 1.0,
+          "positive_f1": 0.0,
+          "macro_f1": 0.497937860874347,
+          "average_precision": 0.031348383507598915
+        }
+      },
+      "pressure_minus_thermal": {
+        "positive_f1": 0.0,
+        "sensitivity": 0.0,
+        "average_precision": 0.0035670521837209077
+      },
+      "positive_switches": {
+        "thermal_negative_pressure_positive": 0,
+        "thermal_positive_pressure_negative": 0
+      },
+      "negative_switches": {
+        "thermal_negative_pressure_positive": 2,
+        "thermal_positive_pressure_negative": 0
+      }
+    },
+    {
+      "record_id": "SN67",
+      "counts": {
+        "all": {
+          "valid": 2665,
+          "known": 1933,
+          "positive": 513,
+          "negative": 1420,
+          "unknown": 732,
+          "source_marked_positive": 518
+        },
+        "pressure": {
+          "valid": 2008,
+          "known": 1793,
+          "positive": 486,
+          "negative": 1307,
+          "unknown": 215,
+          "source_marked_positive": 489
+        },
+        "thermal": {
+          "valid": 2008,
+          "known": 1793,
+          "positive": 486,
+          "negative": 1307,
+          "unknown": 215,
+          "source_marked_positive": 489
+        },
+        "common": {
+          "valid": 2008,
+          "known": 1793,
+          "positive": 486,
+          "negative": 1307,
+          "unknown": 215,
+          "source_marked_positive": 489
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "geometry": 2665,
+      "shared_targets_sha256": "30613e8e7e5bbeb82c2e5a87b328f4d91df8cb78387937153d067638e1015859",
+      "shared_starts_sha256": "d4442d088f081e3353876700fde6ea6ff6dcb26ef56f96f359e61e132cd909d1",
+      "source_signal_sha256": "5a0159ebee48b59993d37e4738bc4433cf5aa4c372dc4fd1e85e3a272015b9c4",
+      "old_thermal_probabilities_reproduced_exactly": false,
+      "historic_thermal_confusion": {
+        "tn": 1268,
+        "fp": 39,
+        "fn": 261,
+        "tp": 225
+      },
+      "current_minus_historic_thermal_confusion": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "historic_thermal_average_precision": 0.7612470852837259,
+      "probability_sha256": {
+        "pressure": "00eb4b93a7afdb99da0bf972cf613546865aa7c48c351688027855a5dc0f4cef",
+        "thermal": "b19b276387ca2d3106107857ee9383e58085dfc1803fa6af5989c70847f54d7d"
+      },
+      "metrics": {
+        "pressure": {
+          "tn": 1232,
+          "fp": 75,
+          "fn": 204,
+          "tp": 282,
+          "windows": 1793,
+          "positive_windows": 486,
+          "sensitivity": 0.5802469135802469,
+          "precision": 0.7899159663865546,
+          "specificity": 0.9426166794185157,
+          "positive_f1": 0.6690391459074733,
+          "macro_f1": 0.7836628467415602,
+          "average_precision": 0.7699382450948327
+        },
+        "thermal": {
+          "tn": 1268,
+          "fp": 39,
+          "fn": 261,
+          "tp": 225,
+          "windows": 1793,
+          "positive_windows": 486,
+          "sensitivity": 0.46296296296296297,
+          "precision": 0.8522727272727273,
+          "specificity": 0.9701606732976281,
+          "positive_f1": 0.6,
+          "macro_f1": 0.7471086036671368,
+          "average_precision": 0.7614703083409484
+        }
+      },
+      "pressure_minus_thermal": {
+        "positive_f1": 0.06903914590747329,
+        "sensitivity": 0.11728395061728397,
+        "average_precision": 0.008467936753884242
+      },
+      "positive_switches": {
+        "thermal_negative_pressure_positive": 64,
+        "thermal_positive_pressure_negative": 7
+      },
+      "negative_switches": {
+        "thermal_negative_pressure_positive": 39,
+        "thermal_positive_pressure_negative": 3
+      }
+    },
+    {
+      "record_id": "SN86",
+      "counts": {
+        "all": {
+          "valid": 2713,
+          "known": 2047,
+          "positive": 357,
+          "negative": 1690,
+          "unknown": 666,
+          "source_marked_positive": 367
+        },
+        "pressure": {
+          "valid": 2041,
+          "known": 1885,
+          "positive": 340,
+          "negative": 1545,
+          "unknown": 156,
+          "source_marked_positive": 348
+        },
+        "thermal": {
+          "valid": 2041,
+          "known": 1885,
+          "positive": 340,
+          "negative": 1545,
+          "unknown": 156,
+          "source_marked_positive": 348
+        },
+        "common": {
+          "valid": 2041,
+          "known": 1885,
+          "positive": 340,
+          "negative": 1545,
+          "unknown": 156,
+          "source_marked_positive": 348
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "geometry": 2713,
+      "shared_targets_sha256": "cfbbef5334ff8357a9f730bff153a6b811a8ec1b30a54e12861c728b5de3d0b4",
+      "shared_starts_sha256": "30855da9e037fc2d93b124564ab74a42b6ec0050e21cdfae9d6dceeff1221ffa",
+      "source_signal_sha256": "4bc6a41d01dfc4df89cb553b8814bf1da91481fd0d8391be4d782396c2c4a23e",
+      "old_thermal_probabilities_reproduced_exactly": false,
+      "historic_thermal_confusion": {
+        "tn": 1479,
+        "fp": 66,
+        "fn": 151,
+        "tp": 189
+      },
+      "current_minus_historic_thermal_confusion": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "historic_thermal_average_precision": 0.7021444391044225,
+      "probability_sha256": {
+        "pressure": "833741f57033dcf06abfac7def5cf9adadf99e93ab11b07958054e1c8b78fa2b",
+        "thermal": "8d00aa41603d438776a32a43358345cad1e3c895c04efc066aff34b5e3150de7"
+      },
+      "metrics": {
+        "pressure": {
+          "tn": 1454,
+          "fp": 91,
+          "fn": 121,
+          "tp": 219,
+          "windows": 1885,
+          "positive_windows": 340,
+          "sensitivity": 0.6441176470588236,
+          "precision": 0.7064516129032258,
+          "specificity": 0.9411003236245955,
+          "positive_f1": 0.6738461538461539,
+          "macro_f1": 0.802948717948718,
+          "average_precision": 0.7145649588946231
+        },
+        "thermal": {
+          "tn": 1479,
+          "fp": 66,
+          "fn": 151,
+          "tp": 189,
+          "windows": 1885,
+          "positive_windows": 340,
+          "sensitivity": 0.5558823529411765,
+          "precision": 0.7411764705882353,
+          "specificity": 0.9572815533980582,
+          "positive_f1": 0.6352941176470588,
+          "macro_f1": 0.7834738304770728,
+          "average_precision": 0.7019047072999126
+        }
+      },
+      "pressure_minus_thermal": {
+        "positive_f1": 0.038552036199095086,
+        "sensitivity": 0.08823529411764708,
+        "average_precision": 0.012660251594710514
+      },
+      "positive_switches": {
+        "thermal_negative_pressure_positive": 32,
+        "thermal_positive_pressure_negative": 2
+      },
+      "negative_switches": {
+        "thermal_negative_pressure_positive": 31,
+        "thermal_positive_pressure_negative": 6
+      }
+    },
+    {
+      "record_id": "SN92",
+      "counts": {
+        "all": {
+          "valid": 2547,
+          "known": 2093,
+          "positive": 674,
+          "negative": 1419,
+          "unknown": 454,
+          "source_marked_positive": 679
+        },
+        "pressure": {
+          "valid": 1998,
+          "known": 1947,
+          "positive": 642,
+          "negative": 1305,
+          "unknown": 51,
+          "source_marked_positive": 647
+        },
+        "thermal": {
+          "valid": 1998,
+          "known": 1947,
+          "positive": 642,
+          "negative": 1305,
+          "unknown": 51,
+          "source_marked_positive": 647
+        },
+        "common": {
+          "valid": 1998,
+          "known": 1947,
+          "positive": 642,
+          "negative": 1305,
+          "unknown": 51,
+          "source_marked_positive": 647
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "geometry": 2547,
+      "shared_targets_sha256": "1e6029f0ff0d0050640e3074ba40e835128bcc6a26467a728519317ea5e0777f",
+      "shared_starts_sha256": "9241b9c8d55ed9a59520e9066f781aa18bb5c12f31c4577c83461fb70237bd88",
+      "source_signal_sha256": "6c951549557f0da2a9b0e1b9b003e8f3e82077d1df98e1dcf5eb52aaec1ea3df",
+      "old_thermal_probabilities_reproduced_exactly": false,
+      "historic_thermal_confusion": {
+        "tn": 1289,
+        "fp": 16,
+        "fn": 532,
+        "tp": 110
+      },
+      "current_minus_historic_thermal_confusion": {
+        "tn": 0,
+        "fp": 0,
+        "fn": -2,
+        "tp": 2
+      },
+      "historic_thermal_average_precision": 0.6775379017823583,
+      "probability_sha256": {
+        "pressure": "aa0d2128106859fcce0e751cf0de147db053c27f5f599dc1d5a77573b65f1817",
+        "thermal": "70281fccb5d2a1ff6af1df42d0cff5c2b4815ee9151d813661c3f1212b17809e"
+      },
+      "metrics": {
+        "pressure": {
+          "tn": 1260,
+          "fp": 45,
+          "fn": 389,
+          "tp": 253,
+          "windows": 1947,
+          "positive_windows": 642,
+          "sensitivity": 0.3940809968847352,
+          "precision": 0.8489932885906041,
+          "specificity": 0.9655172413793104,
+          "positive_f1": 0.5382978723404256,
+          "macro_f1": 0.6956892205304024,
+          "average_precision": 0.7710621623157815
+        },
+        "thermal": {
+          "tn": 1289,
+          "fp": 16,
+          "fn": 530,
+          "tp": 112,
+          "windows": 1947,
+          "positive_windows": 642,
+          "sensitivity": 0.17445482866043613,
+          "precision": 0.875,
+          "specificity": 0.9877394636015325,
+          "positive_f1": 0.2909090909090909,
+          "macro_f1": 0.5580665813060179,
+          "average_precision": 0.6775504468706507
+        }
+      },
+      "pressure_minus_thermal": {
+        "positive_f1": 0.2473887814313347,
+        "sensitivity": 0.21962616822429906,
+        "average_precision": 0.09351171544513082
+      },
+      "positive_switches": {
+        "thermal_negative_pressure_positive": 141,
+        "thermal_positive_pressure_negative": 0
+      },
+      "negative_switches": {
+        "thermal_negative_pressure_positive": 32,
+        "thermal_positive_pressure_negative": 3
+      }
+    },
+    {
+      "record_id": "SN99",
+      "counts": {
+        "all": {
+          "valid": 2540,
+          "known": 2149,
+          "positive": 67,
+          "negative": 2082,
+          "unknown": 391,
+          "source_marked_positive": 67
+        },
+        "pressure": {
+          "valid": 1829,
+          "known": 1659,
+          "positive": 49,
+          "negative": 1610,
+          "unknown": 170,
+          "source_marked_positive": 49
+        },
+        "thermal": {
+          "valid": 1829,
+          "known": 1659,
+          "positive": 49,
+          "negative": 1610,
+          "unknown": 170,
+          "source_marked_positive": 49
+        },
+        "common": {
+          "valid": 1829,
+          "known": 1659,
+          "positive": 49,
+          "negative": 1610,
+          "unknown": 170,
+          "source_marked_positive": 49
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "geometry": 2540,
+      "shared_targets_sha256": "6b28bb98b9ec8354d76268821f6d3a8f5cc5d348c183eeccd7777c07b96786aa",
+      "shared_starts_sha256": "a332c59af43a334478ac46f45438e4e2fd2837187e394b187efd03b7eab8f285",
+      "source_signal_sha256": "2c87a2fe748ff78a130ae5bf45b75e4883bdf6dff9b7c9cfec0ded451d9bfb06",
+      "old_thermal_probabilities_reproduced_exactly": false,
+      "historic_thermal_confusion": {
+        "tn": 1606,
+        "fp": 4,
+        "fn": 41,
+        "tp": 8
+      },
+      "current_minus_historic_thermal_confusion": {
+        "tn": 1,
+        "fp": -1,
+        "fn": 0,
+        "tp": 0
+      },
+      "historic_thermal_average_precision": 0.22424414548091104,
+      "probability_sha256": {
+        "pressure": "ac74372900ba53558f2ad04d26268de31c0948c48f8a79fcc561b0e49c5e4762",
+        "thermal": "ad370bb8abe43d68410429f1ce7b8febda8e6dd6a88a5c6194842b85f7bd32d1"
+      },
+      "metrics": {
+        "pressure": {
+          "tn": 1595,
+          "fp": 15,
+          "fn": 40,
+          "tp": 9,
+          "windows": 1659,
+          "positive_windows": 49,
+          "sensitivity": 0.1836734693877551,
+          "precision": 0.375,
+          "specificity": 0.9906832298136646,
+          "positive_f1": 0.2465753424657534,
+          "macro_f1": 0.6148130949616903,
+          "average_precision": 0.20173650231154408
+        },
+        "thermal": {
+          "tn": 1607,
+          "fp": 3,
+          "fn": 41,
+          "tp": 8,
+          "windows": 1659,
+          "positive_windows": 49,
+          "sensitivity": 0.16326530612244897,
+          "precision": 0.7272727272727273,
+          "specificity": 0.9981366459627329,
+          "positive_f1": 0.26666666666666666,
+          "macro_f1": 0.6265807243707796,
+          "average_precision": 0.22467945692301886
+        }
+      },
+      "pressure_minus_thermal": {
+        "positive_f1": -0.020091324200913252,
+        "sensitivity": 0.020408163265306145,
+        "average_precision": -0.022942954611474775
+      },
+      "positive_switches": {
+        "thermal_negative_pressure_positive": 3,
+        "thermal_positive_pressure_negative": 2
+      },
+      "negative_switches": {
+        "thermal_negative_pressure_positive": 12,
+        "thermal_positive_pressure_negative": 0
+      }
+    }
+  ],
+  "record_count": 5,
+  "shared_supervised_windows": 9110,
+  "shared_positive_windows": 1532,
+  "shared_negative_windows": 7578,
+  "cohort_counts": {
+    "all": {
+      "valid": 12765,
+      "known": 10486,
+      "positive": 1650,
+      "negative": 8836,
+      "unknown": 2279,
+      "source_marked_positive": 1670
+    },
+    "pressure": {
+      "valid": 9710,
+      "known": 9110,
+      "positive": 1532,
+      "negative": 7578,
+      "unknown": 600,
+      "source_marked_positive": 1548
+    },
+    "thermal": {
+      "valid": 9710,
+      "known": 9110,
+      "positive": 1532,
+      "negative": 7578,
+      "unknown": 600,
+      "source_marked_positive": 1548
+    },
+    "common": {
+      "valid": 9710,
+      "known": 9110,
+      "positive": 1532,
+      "negative": 7578,
+      "unknown": 600,
+      "source_marked_positive": 1548
+    },
+    "pressure_only": {
+      "valid": 0,
+      "known": 0,
+      "positive": 0,
+      "negative": 0,
+      "unknown": 0,
+      "source_marked_positive": 0
+    },
+    "thermal_only": {
+      "valid": 0,
+      "known": 0,
+      "positive": 0,
+      "negative": 0,
+      "unknown": 0,
+      "source_marked_positive": 0
+    }
+  },
+  "metrics_on_pooled_common_windows": {
+    "pressure": {
+      "tn": 7350,
+      "fp": 228,
+      "fn": 769,
+      "tp": 763,
+      "windows": 9110,
+      "positive_windows": 1532,
+      "sensitivity": 0.4980417754569191,
+      "precision": 0.7699293642785066,
+      "specificity": 0.9699129057798892,
+      "positive_f1": 0.6048355132778438,
+      "macro_f1": 0.7706600959394252,
+      "average_precision": 0.7119528428589096
+    },
+    "thermal": {
+      "tn": 7454,
+      "fp": 124,
+      "fn": 998,
+      "tp": 534,
+      "windows": 9110,
+      "positive_windows": 1532,
+      "sensitivity": 0.34856396866840733,
+      "precision": 0.8115501519756839,
+      "specificity": 0.9836368434943257,
+      "positive_f1": 0.4876712328767123,
+      "macro_f1": 0.7088387355899469,
+      "average_precision": 0.6654277441399934
+    }
+  },
+  "pooled_delta_pressure_minus_thermal": {
+    "positive_f1": 0.11716428040113147,
+    "sensitivity": 0.14947780678851175,
+    "average_precision": 0.04652509871891619
+  },
+  "interpretation": "Descriptive pooled windows from five fixed intermediate-coverage stroke nights, with per-night results. No population-level CI or person-level disjointness guarantee. Differing sensor acquisition and native bandwidth are not isolated. No thresholds tuned."
+}

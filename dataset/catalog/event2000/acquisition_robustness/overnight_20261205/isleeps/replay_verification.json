@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "comparison": "Two complete runs on the same GPU in distinct processes, including both sensors",
+  "report_sha256": "2dc76f5bb530be4fb03ad47f2ce4ccea88d56783f1ab9e77f9ae09602811405b",
+  "second_report_sha256": "2dc76f5bb530be4fb03ad47f2ce4ccea88d56783f1ab9e77f9ae09602811405b",
+  "same_device_full_reports_and_prediction_digests_exact": true,
+  "old_4090_probability_hash_matches_out_of_five": 0,
+  "local_minus_historic_thermal_confusion": {
+    "tn": 1,
+    "fp": -1,
+    "fn": -2,
+    "tp": 2
+  },
+  "by_night": [
+    {
+      "record_id": "SN5",
+      "positive_windows": 15,
+      "thermal_probability_hash_matches_old_gpu": false,
+      "local_minus_historic_thermal_counts": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "paired_pressure_minus_thermal_true_positives": 0,
+      "paired_pressure_minus_thermal_false_positives": 2
+    },
+    {
+      "record_id": "SN67",
+      "positive_windows": 486,
+      "thermal_probability_hash_matches_old_gpu": false,
+      "local_minus_historic_thermal_counts": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "paired_pressure_minus_thermal_true_positives": 57,
+      "paired_pressure_minus_thermal_false_positives": 36
+    },
+    {
+      "record_id": "SN86",
+      "positive_windows": 340,
+      "thermal_probability_hash_matches_old_gpu": false,
+      "local_minus_historic_thermal_counts": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "paired_pressure_minus_thermal_true_positives": 30,
+      "paired_pressure_minus_thermal_false_positives": 25
+    },
+    {
+      "record_id": "SN92",
+      "positive_windows": 642,
+      "thermal_probability_hash_matches_old_gpu": false,
+      "local_minus_historic_thermal_counts": {
+        "tn": 0,
+        "fp": 0,
+        "fn": -2,
+        "tp": 2
+      },
+      "paired_pressure_minus_thermal_true_positives": 141,
+      "paired_pressure_minus_thermal_false_positives": 29
+    },
+    {
+      "record_id": "SN99",
+      "positive_windows": 49,
+      "thermal_probability_hash_matches_old_gpu": false,
+      "local_minus_historic_thermal_counts": {
+        "tn": 1,
+        "fp": -1,
+        "fn": 0,
+        "tp": 0
+      },
+      "paired_pressure_minus_thermal_true_positives": 1,
+      "paired_pressure_minus_thermal_false_positives": 12
+    }
+  ],
+  "scope": "Historical and local hardware/CUDA toolchains differ. Aggregate differences cannot reconstruct per-window disagreement counts. The paired comparison always evaluated both sensors on the same local GPU."
+}

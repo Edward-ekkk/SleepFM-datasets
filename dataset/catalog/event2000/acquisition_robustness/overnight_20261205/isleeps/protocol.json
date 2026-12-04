@@ -1,0 +1,15 @@
+{
+  "version": "isleeps_fixed_five_before_paired_inference_v1",
+  "status": "exploratory_prespecified_existing_medium_coverage_subset",
+  "record_ids": ["SN5","SN67","SN86","SN92","SN99"],
+  "selection": "All iSLEEPS members of the fixed external 17-record roster, including nights with few or zero positive windows. No model output used for selection.",
+  "model": "TimeBase H64 seed42",
+  "checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "threshold": 0.519871711730957,
+  "source": "NIMHANS adult ischemic-stroke study, India. One expert-derived clinical respiratory event list per recording. Native measured channels Pressure Flow, Flow Th, SpO2 and separate thoracic and abdominal effort.",
+  "contrast": "Replace the first channel only. Bind each pressure sample to the exact timestamp of the same EDF as the released thermal adapter. Antialias the 256 Hz pressure trace to 32 Hz. Maintain source thermal robust95 normalization and quality rules; fit pressure robust95 on pressure-eligible seconds. Reproduce all old thermal inputs and decisions, and use the original normalized companion channels on their common domain.",
+  "clock": "80 s inputs; central [40,50) s targets, stride 10 s, first and last 900 s trimmed. Use native expert Excel clock with frozen exact integer sample endpoints; >=5 s continuous apnea/hypopnea inside center. Preserve non-scored or uncertain target masks.",
+  "denominators": "Report both flow masks, their intersection and exclusive windows; known, positive and negative targets before and after signal quality. Compare model performance on identical jointly usable known centers. Show per-night counts and descriptive pooled metrics.",
+  "gates": "Use same original EDF and XLSX identified by hashes; verify complete companion inputs, thermal rereader, old fitted gate for 6173 SHHS records and 122 other visits, existing MESA/MrOS audit and status per subject. Attachment indexed by same source EDF, explicit new pressure digital hash; record-level gate is inherited for the same recording, not a new independent screen of the pressure channel or proof of patient disjointness.",
+  "aggregation": "Preserve institution and stroke cohort separate from APSAA and PSG-Audio. No interval for 5 preselected moderate-coverage recordings, no clinical AHI adjudication, no tuning, no bulk admission."
+}

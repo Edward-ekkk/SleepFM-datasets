@@ -1,0 +1,729 @@
+{
+  "protocol_sha256": "956ebbde43e0b97a4e4ad12670e5a2a61ffd8964b6282d7ec10a5aa5a1af0a8f",
+  "gate_sha256": "ef117086b39bea589e149e0adb5cbb946ba03f12d858e5c84e882b8a1fca7790",
+  "mesa_mros_gate_sha256": "85a3797cba840b42da953ef1f3b5fd8b0010496ffdc9c90b39c2520d5fbb6c6f",
+  "roster_sha256": "06293dc51c73aea6bcf927d46fed85688a35ef20ed420fea81c6386c51609a3e",
+  "source_catalog_sha256": "8d4d6177ee603d3ff4dfa0918920ebba970986dc8aff21a76dff9b89fc5d69f6",
+  "source_events_sha256": "0309c9ac7d4bb3324e7b045d81215bcc71569fef76fe6638871f9be442212dcc",
+  "reader_sha256": "2b245ef2aebc187d13bba4bf6015ae2854418119f7cb5eed228931b42952dc7f",
+  "builder_sha256": "32f389126ab9cd9bb70dd81d436f96c034d2da4ed10e5e2fd15a286822075a1e",
+  "records": [
+    {
+      "record_id": "SN5",
+      "status": "complete",
+      "duration_s": 24879,
+      "gate_record_key": "isleeps_combined:SN5",
+      "signal_sha256": "0a41cc85d0f10be90aca9c28961acd1d59831c3ca39dc7597476610d769ff44c",
+      "source_plan_sha256": "6bb3286f28c95092ce440f1bfe2bc0ed1011f43947a5d66fb0022508d23bd92f",
+      "edf_sha256": "c417cd9e3d8a2a82d13c0c6161053ec3e013135f52c8615e176e9bbc928106d1",
+      "xlsx_sha256": "9149640888d981e92e20a87d23a66e3916373de48272a791a82e5bb157201a42",
+      "urls": [
+        "https://ndownloader.figshare.com/files/55164221",
+        "https://ndownloader.figshare.com/files/55164149"
+      ],
+      "source_clock_offset_s": 0.0,
+      "source_flow_sheet_offset_s": 0.0,
+      "native_event_counts": {
+        "Hypopnea": 13,
+        "RERA": 1
+      },
+      "native_positive_events": 13,
+      "selected_channels": [
+        {
+          "canonical_channel": "Flow",
+          "source_name": "Flow Th",
+          "source_index": 12,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "SpO2",
+          "source_name": "SPO2",
+          "source_index": 14,
+          "source_stored_hz": 4.0,
+          "source_unit": "%",
+          "method": "zero_order_hold_from_actual_EDF_stored_rate",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Thor",
+          "source_name": "Thorax",
+          "source_index": 13,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Abdo",
+          "source_name": "Abdomen",
+          "source_index": 17,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        }
+      ],
+      "pressure_channel": {
+        "canonical_channel": "Flow",
+        "source_name": "Pressure Flow",
+        "source_index": 11,
+        "source_stored_hz": 256.0,
+        "source_unit": "",
+        "method": "scipy_resample_poly_antialias",
+        "source_original_sensor_hz_not_inferred": true,
+        "full_digital_payload_matches_qc_decoder": true
+      },
+      "single_record_input": true,
+      "pressure_digital_waveform_sha256": "882f505bed07c22c53542bb68b5e286b29a757402eaef0d4d8249995c4bd3246",
+      "thermal_digital_waveform_sha256": "bcf2b8f57e4f6589cdedc90d29efac97b84504d0ecffb91758305be8345ea501",
+      "original_normalized_thermal_and_companions_exact": true,
+      "common_normalized_companions_exact": true,
+      "old_source_plan_exact": true,
+      "full_source_gate": {
+        "SHHS_fitted": 6173,
+        "SHHS_related_other_visits": 122,
+        "MESA_MrOS": {
+          "mesa": 1874,
+          "mros1": 2738,
+          "mros2": 930
+        }
+      },
+      "geometry": 2300,
+      "counts": {
+        "all": {
+          "valid": 2300,
+          "known": 2264,
+          "positive": 39,
+          "negative": 2225,
+          "unknown": 36,
+          "source_marked_positive": 39
+        },
+        "pressure": {
+          "valid": 1834,
+          "known": 1826,
+          "positive": 15,
+          "negative": 1811,
+          "unknown": 8,
+          "source_marked_positive": 15
+        },
+        "thermal": {
+          "valid": 1834,
+          "known": 1826,
+          "positive": 15,
+          "negative": 1811,
+          "unknown": 8,
+          "source_marked_positive": 15
+        },
+        "common": {
+          "valid": 1834,
+          "known": 1826,
+          "positive": 15,
+          "negative": 1811,
+          "unknown": 8,
+          "source_marked_positive": 15
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "common_known_starts_sha256": "f210c30a50a174808d095cc58b774eb195b72656f60cf593da435840fb225928",
+      "common_targets_sha256": "1e5aaf11d315dbc6ae57ca5ee96eda831b84be4667f15d22f01dedf1a66eba46",
+      "input_npz_sha256": "53b000c3b814c33f877a0f1780f2576390414f927277960df95bcb6bdb6f3926"
+    },
+    {
+      "record_id": "SN67",
+      "status": "complete",
+      "duration_s": 28523,
+      "gate_record_key": "isleeps_combined:SN67",
+      "signal_sha256": "5a0159ebee48b59993d37e4738bc4433cf5aa4c372dc4fd1e85e3a272015b9c4",
+      "source_plan_sha256": "1158671d4ee86f1d5a8b9842411e7d8d2ad430628c49acb4d9c9e4cce05a416f",
+      "edf_sha256": "14764d24f7534c9ce8a27272ed7bfa9133c41785f7d8a60cdf8224d788b7a022",
+      "xlsx_sha256": "1b88bfb1cdc6b5bbfaf49b0f2d85e785c728d96a94fd559ee8a3574a395a90f9",
+      "urls": [
+        "https://ndownloader.figshare.com/files/55164410",
+        "https://ndownloader.figshare.com/files/55164035"
+      ],
+      "source_clock_offset_s": -25.0,
+      "source_flow_sheet_offset_s": 0.0,
+      "native_event_counts": {
+        "Central Apnea": 29,
+        "Hypopnea": 197,
+        "Mixed Apnea": 6,
+        "Obstructive Apnea": 11,
+        "RERA": 3
+      },
+      "native_positive_events": 243,
+      "selected_channels": [
+        {
+          "canonical_channel": "Flow",
+          "source_name": "Flow Th",
+          "source_index": 16,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "SpO2",
+          "source_name": "SPO2",
+          "source_index": 19,
+          "source_stored_hz": 4.0,
+          "source_unit": "%",
+          "method": "zero_order_hold_from_actual_EDF_stored_rate",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Thor",
+          "source_name": "RIP Thorax",
+          "source_index": 23,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Abdo",
+          "source_name": "RIP Abdomen",
+          "source_index": 18,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        }
+      ],
+      "pressure_channel": {
+        "canonical_channel": "Flow",
+        "source_name": "Pressure Flow",
+        "source_index": 15,
+        "source_stored_hz": 256.0,
+        "source_unit": "",
+        "method": "scipy_resample_poly_antialias",
+        "source_original_sensor_hz_not_inferred": true,
+        "full_digital_payload_matches_qc_decoder": true
+      },
+      "single_record_input": true,
+      "pressure_digital_waveform_sha256": "2aee6ea9011d07d7bb9bfcd1fcd27ca1ed58eb717213bf97f2e48001e7347379",
+      "thermal_digital_waveform_sha256": "8b5a8557950f180e1d6d8e27f0687ee83aee95cbfdecfcafb595eebd7ceca754",
+      "original_normalized_thermal_and_companions_exact": true,
+      "common_normalized_companions_exact": true,
+      "old_source_plan_exact": true,
+      "full_source_gate": {
+        "SHHS_fitted": 6173,
+        "SHHS_related_other_visits": 122,
+        "MESA_MrOS": {
+          "mesa": 1874,
+          "mros1": 2738,
+          "mros2": 930
+        }
+      },
+      "geometry": 2665,
+      "counts": {
+        "all": {
+          "valid": 2665,
+          "known": 1933,
+          "positive": 513,
+          "negative": 1420,
+          "unknown": 732,
+          "source_marked_positive": 518
+        },
+        "pressure": {
+          "valid": 2008,
+          "known": 1793,
+          "positive": 486,
+          "negative": 1307,
+          "unknown": 215,
+          "source_marked_positive": 489
+        },
+        "thermal": {
+          "valid": 2008,
+          "known": 1793,
+          "positive": 486,
+          "negative": 1307,
+          "unknown": 215,
+          "source_marked_positive": 489
+        },
+        "common": {
+          "valid": 2008,
+          "known": 1793,
+          "positive": 486,
+          "negative": 1307,
+          "unknown": 215,
+          "source_marked_positive": 489
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "common_known_starts_sha256": "d4442d088f081e3353876700fde6ea6ff6dcb26ef56f96f359e61e132cd909d1",
+      "common_targets_sha256": "30613e8e7e5bbeb82c2e5a87b328f4d91df8cb78387937153d067638e1015859",
+      "input_npz_sha256": "7f7425e3c9ce66666fd28494cd6e752f6a83fb5f6e83671c91f2a2a5403fa4bc"
+    },
+    {
+      "record_id": "SN86",
+      "status": "complete",
+      "duration_s": 29006,
+      "gate_record_key": "isleeps_combined:SN86",
+      "signal_sha256": "4bc6a41d01dfc4df89cb553b8814bf1da91481fd0d8391be4d782396c2c4a23e",
+      "source_plan_sha256": "e3eb2af61f144050697b13ab57cf209c23394a75475ca4bb2c00069ba8bc89cf",
+      "edf_sha256": "4cef97fb9c717e3d747f43446324d25fcbc72cecdbe42f07a37eb5315a1ee88f",
+      "xlsx_sha256": "60ddc81719b608b5248026193e4775504a6435929f011c43ceb5bd4997698798",
+      "urls": [
+        "https://ndownloader.figshare.com/files/55164398",
+        "https://ndownloader.figshare.com/files/55163963"
+      ],
+      "source_clock_offset_s": 0.0,
+      "source_flow_sheet_offset_s": 0.0,
+      "native_event_counts": {
+        "Central Apnea": 3,
+        "Hypopnea": 146,
+        "Obstructive Apnea": 13,
+        "RERA": 2
+      },
+      "native_positive_events": 162,
+      "selected_channels": [
+        {
+          "canonical_channel": "Flow",
+          "source_name": "Flow Th",
+          "source_index": 16,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "SpO2",
+          "source_name": "SPO2",
+          "source_index": 19,
+          "source_stored_hz": 4.0,
+          "source_unit": "%",
+          "method": "zero_order_hold_from_actual_EDF_stored_rate",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Thor",
+          "source_name": "RIP Thorax",
+          "source_index": 23,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Abdo",
+          "source_name": "RIP Abdomen",
+          "source_index": 18,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        }
+      ],
+      "pressure_channel": {
+        "canonical_channel": "Flow",
+        "source_name": "Pressure Flow",
+        "source_index": 15,
+        "source_stored_hz": 256.0,
+        "source_unit": "",
+        "method": "scipy_resample_poly_antialias",
+        "source_original_sensor_hz_not_inferred": true,
+        "full_digital_payload_matches_qc_decoder": true
+      },
+      "single_record_input": true,
+      "pressure_digital_waveform_sha256": "cb9d5f534731716cfb1795980e0f18439665a8bdb7ea735a2f8c78569ad54a93",
+      "thermal_digital_waveform_sha256": "6f77359922aae0aa9bed7a75d5af802677a383e9208b7b45968bff9709c62ec4",
+      "original_normalized_thermal_and_companions_exact": true,
+      "common_normalized_companions_exact": true,
+      "old_source_plan_exact": true,
+      "full_source_gate": {
+        "SHHS_fitted": 6173,
+        "SHHS_related_other_visits": 122,
+        "MESA_MrOS": {
+          "mesa": 1874,
+          "mros1": 2738,
+          "mros2": 930
+        }
+      },
+      "geometry": 2713,
+      "counts": {
+        "all": {
+          "valid": 2713,
+          "known": 2047,
+          "positive": 357,
+          "negative": 1690,
+          "unknown": 666,
+          "source_marked_positive": 367
+        },
+        "pressure": {
+          "valid": 2041,
+          "known": 1885,
+          "positive": 340,
+          "negative": 1545,
+          "unknown": 156,
+          "source_marked_positive": 348
+        },
+        "thermal": {
+          "valid": 2041,
+          "known": 1885,
+          "positive": 340,
+          "negative": 1545,
+          "unknown": 156,
+          "source_marked_positive": 348
+        },
+        "common": {
+          "valid": 2041,
+          "known": 1885,
+          "positive": 340,
+          "negative": 1545,
+          "unknown": 156,
+          "source_marked_positive": 348
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "common_known_starts_sha256": "30855da9e037fc2d93b124564ab74a42b6ec0050e21cdfae9d6dceeff1221ffa",
+      "common_targets_sha256": "cfbbef5334ff8357a9f730bff153a6b811a8ec1b30a54e12861c728b5de3d0b4",
+      "input_npz_sha256": "0e4d1754cd54617e757bb53f4f500017e165f8c88379c369848c674b96a117fe"
+    },
+    {
+      "record_id": "SN92",
+      "status": "complete",
+      "duration_s": 27349,
+      "gate_record_key": "isleeps_combined:SN92",
+      "signal_sha256": "6c951549557f0da2a9b0e1b9b003e8f3e82077d1df98e1dcf5eb52aaec1ea3df",
+      "source_plan_sha256": "c983678b750821d71fb20f105e63936335bd6b1280d1e87705582c31175b2577",
+      "edf_sha256": "c25916d22d4daa1b85b6bf0557d7b5317c63e42b9e2ba940406862492a0650f0",
+      "xlsx_sha256": "436a569c4dc79ac8c2f2469de932a9fe16f408276eee5a8b8139dc354380aa39",
+      "urls": [
+        "https://ndownloader.figshare.com/files/55164317",
+        "https://ndownloader.figshare.com/files/55163972"
+      ],
+      "source_clock_offset_s": -17.0,
+      "source_flow_sheet_offset_s": 0.0,
+      "native_event_counts": {
+        "Hypopnea": 303,
+        "Obstructive Apnea": 2,
+        "RERA": 1
+      },
+      "native_positive_events": 305,
+      "selected_channels": [
+        {
+          "canonical_channel": "Flow",
+          "source_name": "Flow Th",
+          "source_index": 16,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "SpO2",
+          "source_name": "SPO2",
+          "source_index": 19,
+          "source_stored_hz": 4.0,
+          "source_unit": "%",
+          "method": "zero_order_hold_from_actual_EDF_stored_rate",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Thor",
+          "source_name": "RIP Thorax",
+          "source_index": 23,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Abdo",
+          "source_name": "RIP Abdomen",
+          "source_index": 18,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        }
+      ],
+      "pressure_channel": {
+        "canonical_channel": "Flow",
+        "source_name": "Pressure Flow",
+        "source_index": 15,
+        "source_stored_hz": 256.0,
+        "source_unit": "",
+        "method": "scipy_resample_poly_antialias",
+        "source_original_sensor_hz_not_inferred": true,
+        "full_digital_payload_matches_qc_decoder": true
+      },
+      "single_record_input": true,
+      "pressure_digital_waveform_sha256": "2a1a14cdf3a23939f2fcbeb148034ca2fd7f23fd93fea163e955f31505e2b3ea",
+      "thermal_digital_waveform_sha256": "439fea1f1da5ad702653bd5691edd5d5e36dfc029108bec27d5290c41173307f",
+      "original_normalized_thermal_and_companions_exact": true,
+      "common_normalized_companions_exact": true,
+      "old_source_plan_exact": true,
+      "full_source_gate": {
+        "SHHS_fitted": 6173,
+        "SHHS_related_other_visits": 122,
+        "MESA_MrOS": {
+          "mesa": 1874,
+          "mros1": 2738,
+          "mros2": 930
+        }
+      },
+      "geometry": 2547,
+      "counts": {
+        "all": {
+          "valid": 2547,
+          "known": 2093,
+          "positive": 674,
+          "negative": 1419,
+          "unknown": 454,
+          "source_marked_positive": 679
+        },
+        "pressure": {
+          "valid": 1998,
+          "known": 1947,
+          "positive": 642,
+          "negative": 1305,
+          "unknown": 51,
+          "source_marked_positive": 647
+        },
+        "thermal": {
+          "valid": 1998,
+          "known": 1947,
+          "positive": 642,
+          "negative": 1305,
+          "unknown": 51,
+          "source_marked_positive": 647
+        },
+        "common": {
+          "valid": 1998,
+          "known": 1947,
+          "positive": 642,
+          "negative": 1305,
+          "unknown": 51,
+          "source_marked_positive": 647
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "common_known_starts_sha256": "9241b9c8d55ed9a59520e9066f781aa18bb5c12f31c4577c83461fb70237bd88",
+      "common_targets_sha256": "1e6029f0ff0d0050640e3074ba40e835128bcc6a26467a728519317ea5e0777f",
+      "input_npz_sha256": "433a8d2ac9170ecbcfe4e0153d91af38f13dc7def8179e1a45c140fca7bc7835"
+    },
+    {
+      "record_id": "SN99",
+      "status": "complete",
+      "duration_s": 27279,
+      "gate_record_key": "isleeps_combined:SN99",
+      "signal_sha256": "2c87a2fe748ff78a130ae5bf45b75e4883bdf6dff9b7c9cfec0ded451d9bfb06",
+      "source_plan_sha256": "f331e7367329746597765a59af0c6a319853eb82563b6cf5e399a7a246c26048",
+      "edf_sha256": "b556a7acc6088073249e47758d002b7abb8417453712108f031207d2ab4787f7",
+      "xlsx_sha256": "b95209f45c46b16deec510b9fd9183d50c5901f222a2ba4c8d3157fb72f40d45",
+      "urls": [
+        "https://ndownloader.figshare.com/files/55164344",
+        "https://ndownloader.figshare.com/files/55163975"
+      ],
+      "source_clock_offset_s": -7.0,
+      "source_flow_sheet_offset_s": 0.0,
+      "native_event_counts": {
+        "Hypopnea": 25,
+        "Obstructive Apnea": 10,
+        "RERA": 9
+      },
+      "native_positive_events": 35,
+      "selected_channels": [
+        {
+          "canonical_channel": "Flow",
+          "source_name": "Flow Th",
+          "source_index": 16,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "SpO2",
+          "source_name": "SPO2",
+          "source_index": 19,
+          "source_stored_hz": 4.0,
+          "source_unit": "%",
+          "method": "zero_order_hold_from_actual_EDF_stored_rate",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Thor",
+          "source_name": "RIP Thorax",
+          "source_index": 23,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        },
+        {
+          "canonical_channel": "Abdo",
+          "source_name": "RIP Abdomen",
+          "source_index": 18,
+          "source_stored_hz": 32.0,
+          "source_unit": "",
+          "method": "scipy_resample_poly_antialias",
+          "source_original_sensor_hz_not_inferred": true,
+          "full_digital_payload_matches_qc_decoder": true
+        }
+      ],
+      "pressure_channel": {
+        "canonical_channel": "Flow",
+        "source_name": "Pressure Flow",
+        "source_index": 15,
+        "source_stored_hz": 256.0,
+        "source_unit": "",
+        "method": "scipy_resample_poly_antialias",
+        "source_original_sensor_hz_not_inferred": true,
+        "full_digital_payload_matches_qc_decoder": true
+      },
+      "single_record_input": true,
+      "pressure_digital_waveform_sha256": "8ba58cc4995796efa7d02e71e90517745cae32c0d275b92a95381e7727f9780d",
+      "thermal_digital_waveform_sha256": "f9b4bb8fff8c2ca6362e49848d64c3e730d68c5c8cf5047776b914db2aa59638",
+      "original_normalized_thermal_and_companions_exact": true,
+      "common_normalized_companions_exact": true,
+      "old_source_plan_exact": true,
+      "full_source_gate": {
+        "SHHS_fitted": 6173,
+        "SHHS_related_other_visits": 122,
+        "MESA_MrOS": {
+          "mesa": 1874,
+          "mros1": 2738,
+          "mros2": 930
+        }
+      },
+      "geometry": 2540,
+      "counts": {
+        "all": {
+          "valid": 2540,
+          "known": 2149,
+          "positive": 67,
+          "negative": 2082,
+          "unknown": 391,
+          "source_marked_positive": 67
+        },
+        "pressure": {
+          "valid": 1829,
+          "known": 1659,
+          "positive": 49,
+          "negative": 1610,
+          "unknown": 170,
+          "source_marked_positive": 49
+        },
+        "thermal": {
+          "valid": 1829,
+          "known": 1659,
+          "positive": 49,
+          "negative": 1610,
+          "unknown": 170,
+          "source_marked_positive": 49
+        },
+        "common": {
+          "valid": 1829,
+          "known": 1659,
+          "positive": 49,
+          "negative": 1610,
+          "unknown": 170,
+          "source_marked_positive": 49
+        },
+        "pressure_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        },
+        "thermal_only": {
+          "valid": 0,
+          "known": 0,
+          "positive": 0,
+          "negative": 0,
+          "unknown": 0,
+          "source_marked_positive": 0
+        }
+      },
+      "common_known_starts_sha256": "a332c59af43a334478ac46f45438e4e2fd2837187e394b187efd03b7eab8f285",
+      "common_targets_sha256": "6b28bb98b9ec8354d76268821f6d3a8f5cc5d348c183eeccd7777c07b96786aa",
+      "input_npz_sha256": "3a304c705bcf1e6bfa314abe3292c3ad3a252852cb4beef668e3a10002b4c2a5"
+    }
+  ]
+}

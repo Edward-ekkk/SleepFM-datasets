@@ -6,6 +6,8 @@
 
 [12 月 5 日八小时验证计划](acquisition_robustness/overnight_20261205/protocol.json)。本班次优先验证外部中心的传感器差异及人工评分者分歧。
 
+[夜间已核验结果](acquisition_robustness/overnight_20261205/README.md)
+
 ## 以往轮次记录
 
 ## 当前优先目标 · 异质采集条件下的外部验证

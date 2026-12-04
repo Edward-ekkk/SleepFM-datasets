@@ -1,0 +1,23 @@
+{
+  "version": "PSG-IPA manual reference sensitivity v1",
+  "frozen_before_scoring": true,
+  "source": "https://physionet.org/content/psg-ipa/1.0.0/",
+  "paper": "https://doi.org/10.1371/journal.pone.0275530",
+  "source_checksums_sha256": "3a7af8542aa07417f027ba49d05185340f51abd051f2305cbf17a240dd111c52",
+  "registry_sha256": "1de76a5d2159a8a0b720eab5124395183d059087c36fb275d3d238975f02036b",
+  "adapter_sha256": "f71f78de6b31c48360b992ddb8c5d07a9ab94586cc18cfd1128a2782e3623a13",
+  "common_sha256": "c1e455001e530b3150d2fe094ecf2b483537e9a4345843125a7f70279869fb89",
+  "runtime_sha256": "85149f8754f5074b36e210bfc33d33e47fe9bbde26935f93fed0e113a03dcc21",
+  "checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "training_manifest_sha256": "84a0010ee7bf16fcb3ddeb01d429efb641d245db222038991b46c55add80f9c8",
+  "cutoff": 0.519871711730957,
+  "eligible_nights": ["SN1_Respiration", "SN2_Respiration", "SN3_Respiration", "SN4_Respiration", "SN5_Respiration"],
+  "manual_scorer_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "gate": "Release each night independently against all 6173 fitted SHHS night waveforms. Hold incomplete or flagged nights before model execution. Cross-cohort pseudonym identity remains unresolved.",
+  "inputs": "Use registered four-channel signals in order Flow (nasal pressure), SpO2, Thor, Abdo, 32 Hz. Strict signal-valid 80 s contexts, 10 s stride on original clock, 900 s trim at each end. Score all signal-valid windows once per released night with the registered GPU runtime. Reuse the same float32 probabilities for all 12 raters.",
+  "target": "Rebuild all twelve purely manual EDF+ references, match official raw files and companion TXT. Use exact decimal TAL times, >=160 consecutive positive samples inside [start+40,start+50) for apnea/hypopnea union. RERA excluded. A known center must cover all 10 s within the scorer's lights-off/on and fixed clinical sleep. Require every rater's reference to be present. Unknown or wake is excluded.",
+  "metrics": "Primary per-night and per-scorer positive-class F1, recall and stepwise average precision on identical signal-valid centers known to all 12, with min/median/max across defined scorers, count undefined, confusion counts, fixed-cutoff precision and positive prevalence. AP and recall undefined with zero reference positives. F1 undefined only when TP, FP and FN are all zero; report the zero-positive scorer count. Report every night including unscorable ones.",
+  "agreement": "Per night, count votes 0..12 and distinguish all negative, all positive, and 1..11 positives. Record the number of frozen positive calls within each vote category and pairwise scorer agreement/positive F1 (66 pairs). Optional aggregate sums are counts of distinct windows; do not pool 60 ratings as 60 records.",
+  "denominators": "Report total recording seconds, all geometric centers before signal masking, strict signal-valid centers, rater-known and all-12-known centers after masking. Also report common sleep-known geometric centers before quality gating, retained common sleep hours, and per-rater geometric-positive to retained-positive counts. 80 s inputs overlap; only the disjoint 10 s center duration counts as coverage.",
+  "interpretation": "Single-center five-night reference-variation analysis. The same Dutch device and nasal-pressure signal are fixed within each comparison. Agreement and model metrics are descriptive, conditional on retained centers. APSAA pressure vs thermistor comparisons involve other patients, protocols and a different label source; do not attribute between-study differences to the sensor or claim an official AHI."
+}
