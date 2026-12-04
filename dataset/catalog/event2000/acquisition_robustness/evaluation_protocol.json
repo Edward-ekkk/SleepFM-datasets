@@ -1,0 +1,20 @@
+{
+  "evaluation": "Frozen TimeBase generalization across real PSG acquisition conditions",
+  "roster": "17 existing original nights, selected before scoring",
+  "roster_sha256": "06293dc51c73aea6bcf927d46fed85688a35ef20ed420fea81c6386c51609a3e",
+  "input_geometry": "32 Hz, Flow/SpO2/Thor/Abdo, 80 s context, 10 s stride, central [40,50) s, trim 900 s at each end",
+  "eligible_medium_coverage": "0.70 <= accepted four-channel windows / geometric windows < 0.80, >=14400 s unique supervised centers, >=1440 supervised windows, >=0.80 known among valid input windows, only failed formal 80% coverage",
+  "model": {"name": "TimeBase H64 seed 42", "checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da", "frozen_positive_threshold": 0.519871711730957},
+  "supervision": "Use the fixed per-source manual apnea/hypopnea variant. Positive requires 5 consecutive positive seconds in the center. Score only known target windows.",
+  "split": "External evaluation roster reserved from future training in studies reporting scores on these nights. No tuning on these nights.",
+  "evaluation_release_gate": "The per-night SHHS overlap screen must release the night. Keep unresolved suspicions in the candidate denominator. Public IDs are source-scoped. The absence of a signal match cannot establish independent people across anonymous releases.",
+  "conditions": {
+    "PHYSIONET_2018": {"setting": "MGH sleep laboratory, diagnostic and PAP studies in the source", "flow": "AIRFLOW, transducer unspecified per night", "device": "unconfirmed", "stored_Hz_flow_oxygen_thorax_abdomen": [200,200,200,200], "evidence": "https://physionet.org/content/challenge-2018/1.0.0/"},
+    "isleeps_combined": {"setting": "NIMHANS ischemic stroke cohort", "flow": "Flow Th thermal", "device": "SOMNOscreen plus", "stored_Hz_flow_oxygen_thorax_abdomen": [32,4,32,32], "evidence": "https://doi.org/10.1038/s41597-026-06747-w"},
+    "OSASUD": {"setting": "Italian stroke unit, synchronized bedside monitor and polygraphy", "flow": "nasal pressure", "device": "Embletta MPR for flow/belts, Mindray iMec15 for the released SpO2", "stored_Hz_flow_oxygen_thorax_abdomen": [20,1,10,10], "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9018698/"},
+    "PSG_AUDIO": {"setting": "Athens sleep laboratory, publication describes diagnostic portions", "flow": "selected Flow Patient pressure transducer, checked separately from identically named thermal channel", "device": "Sleepware G3 acquisition software, hardware model unconfirmed for these nights", "stored_Hz_flow_oxygen_thorax_abdomen": [100,1,100,100], "evidence": "https://doi.org/10.1038/s41597-021-00977-w"}
+  },
+  "report": ["roster nights and geometric windows", "released / scored nights", "valid input windows, windows with known targets and positive targets", "positive-window F1 and recall, TP/FP/FN/TN, AP if probabilities available", "acquisition-source-specific outcomes and small-group limits", "verified native missingness / ADC rails / exporter or device flags and evidence level"],
+  "interpretation": "Stored rates may reflect the publisher's resampling. Source-specific annotation, QC, participant mix and disease prevalence vary with devices. Conditional metrics exclude windows without a model output. This sample does not identify a causal coverage effect or a best training admission cutoff.",
+  "accounting": "Track evaluation of existing nights, new independent public acquisitions, repairs and source dispositions separately."
+}

@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_DISCOVERY_AND_FINAL_VALIDATION_HOLD",
-  "checked_at_UTC": "2026-12-04T17:09:43.311999+00:00",
+  "checked_at_UTC": "2026-12-04T19:38:42.200400+00:00",
   "goal_completed": false,
   "target_event_records": 2000,
   "admitted_event_records_at_check": null,
@@ -8,7 +8,7 @@
   "inference_records_not_target": 1613,
   "source_scope": "public_download_without_individual_application_or_research_authorization",
   "count_unit": "unique canonical original acquisition record/night usable for respiratory-event supervision; no windows, versions, mirrors, features or predictions",
-  "worklist_entries_including_aliases": 1724,
+  "worklist_entries_including_aliases": 1727,
   "pending_GitHub_candidates": 0,
   "known_acquisition_jobs_running": 0,
   "consecutive_no_progress_goal_turns": 0,
@@ -29,7 +29,7 @@
   "current_action": "Find the first new independent cohort through either authorized track, then the second. Verify and report original nights separately by supervision type.",
   "next_queue": "training_v2_workplan.json",
   "completed_primary_reviews_round120": 6,
-  "latest_review_evidence": "evidence/round275_parallel_source_search.json",
+  "latest_review_evidence": "acquisition_robustness/publication_summary.json",
   "known_validation_jobs_running": null,
   "known_queue_coordinators_running": 0,
   "old_workers_OS_stopped": true,
@@ -38,7 +38,7 @@
   "user_authorized_required_file_transfers": true,
   "search_not_limited_to_GitHub": true,
   "old_dedup_workers_OS_stopped": true,
-  "latest_acquisition_evidence": "evidence/round275_parallel_source_search.json",
+  "latest_acquisition_evidence": "acquisition_robustness/search_results.json",
   "historical_pending_original_candidates_before_v2": 10,
   "historical_repository_reviews_count_before_round155": 258,
   "pending_prioritized_HF_candidates": 0,
@@ -137,5 +137,18 @@
       "new_original_nights_obtained_for_sampling": 0,
       "new_original_nights_verified_for_ahi_and_stages": 0
     }
+  },
+  "acquisition_condition_evaluation": {
+    "priority": 1,
+    "objective": "Measure frozen TimeBase performance under heterogeneous real sleep acquisition conditions",
+    "evidence": "acquisition_robustness/publication_summary.json",
+    "protocol": "acquisition_robustness/evaluation_protocol.json",
+    "report": "acquisition_robustness/README.md",
+    "next_actions": [
+      "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
+      "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
+      "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
+      "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
+    ]
   }
 }

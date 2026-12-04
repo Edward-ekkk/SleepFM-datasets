@@ -455,7 +455,7 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 275,
+  "latest_completed_search_round": 276,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
@@ -470,6 +470,21 @@
   ],
   "legacy_tasks_are_historical": true,
   "active_tasks": [
+    {
+      "id": "frozen_model_acquisition_conditions",
+      "stage": "EXPAND_EXTERNAL_ROSTER",
+      "priority": 1,
+      "objective": "Measure frozen TimeBase performance under heterogeneous real sleep acquisition conditions",
+      "evidence": "acquisition_robustness/publication_summary.json",
+      "protocol": "acquisition_robustness/evaluation_protocol.json",
+      "report": "acquisition_robustness/README.md",
+      "next_actions": [
+        "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
+        "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
+        "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
+        "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
+      ]
+    },
     {
       "id": "bounded_primary_discovery",
       "stage": "REQUIRE_CONCRETE_NATIVE_RELEASE",
@@ -500,13 +515,17 @@
     "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
   ],
   "next_actions": [
+    "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
+    "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
+    "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
+    "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately.",
     "Continue source-first work beyond GitHub with exact primary release identity; preserve unmatched papers even if they cite known datasets. Target2000 and4h/1440/80/80 gates remain unchanged.",
     "Use observed ordinary public metadata/API routes for exact data statements and complete manifests; only sample when native quartet, manual intervals and access/use conditions are demonstrated.",
     "Preserve the complete current1108-query comparison scope: SHHS8080 plus separately bound328/65/3 views, all5542MESA/MrOS references and prior1630public representations with lineage. Old negative screens are not new evidence.",
     "Keep final admission HOLD and current final count/remaining unknown until full validation and binding checks pass. A prepared or switched runner and18controls do not complete clinical comparison.",
     "Retain the original source-QC followup for the two existing iSLEEPS holds; the stricter any-EDF-endpoint candidate is not an adopted policy."
   ],
-  "latest_source_screening_evidence": "evidence/round275_parallel_source_search.json",
+  "latest_source_screening_evidence": "acquisition_robustness/search_results.json",
   "latest_bounded_qc_review": "evidence/round243_bounded_qc_review.json",
   "latest_blocked_audit": "evidence/round244_blocked_audit.json",
   "latest_non_github_reassessment": "evidence/round255_asia_source_access.json",
@@ -578,5 +597,18 @@
       "new_original_nights_obtained_for_sampling": 0,
       "new_original_nights_verified_for_ahi_and_stages": 0
     }
+  },
+  "acquisition_condition_evaluation": {
+    "priority": 1,
+    "objective": "Measure frozen TimeBase performance under heterogeneous real sleep acquisition conditions",
+    "evidence": "acquisition_robustness/publication_summary.json",
+    "protocol": "acquisition_robustness/evaluation_protocol.json",
+    "report": "acquisition_robustness/README.md",
+    "next_actions": [
+      "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
+      "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
+      "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
+      "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
+    ]
   }
 }

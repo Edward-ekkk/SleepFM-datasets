@@ -129,6 +129,24 @@
       "record_verification": "Read the complete original and both provider label sources, verify record identity, quartet integrity, timing, stage alignment and AHI semantics. Count each canonical night once.",
       "sample_selection": "Pilot up to three representative original nights per released format before bulk acquisition.",
       "counts_toward_event_target": false
+    },
+    "frozen_acquisition_conditions": {
+      "goal": "External validation",
+      "contributes_to_training_target": false,
+      "protocol": "acquisition_robustness/evaluation_protocol.json"
     }
+  },
+  "acquisition_condition_evaluation": {
+    "priority": 1,
+    "objective": "Measure frozen TimeBase performance under heterogeneous real sleep acquisition conditions",
+    "evidence": "acquisition_robustness/publication_summary.json",
+    "protocol": "acquisition_robustness/evaluation_protocol.json",
+    "report": "acquisition_robustness/README.md",
+    "next_actions": [
+      "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
+      "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
+      "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
+      "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
+    ]
   }
 }

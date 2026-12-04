@@ -1,0 +1,57 @@
+{
+  "schema": "external_waveform_independence_aggregate_v1",
+  "status": "COMPLETE",
+  "frozen_training_manifest_sha256": "84a0010ee7bf16fcb3ddeb01d429efb641d245db222038991b46c55add80f9c8",
+  "applied_receipt_sha256": "ef117086b39bea589e149e0adb5cbb946ba03f12d858e5c84e882b8a1fca7790",
+  "fitted_SHHS_nights": 6173,
+  "SHHS1_training_nights": 4260,
+  "SHHS2_training_nights": 1913,
+  "fitted_SHHS_people": 4316,
+  "candidate_nights": 17,
+  "paired_against_fitted_nights": 104941,
+  "additional_raw_visits_same_fitted_people": 122,
+  "paired_against_linked_unfitted_visits": 2074,
+  "extra_unique_flow_view_comparisons_beyond_fitted": 2805,
+  "coarse_peaks_natively_verified_main_plus_four_extra_visits": 9228254,
+  "coarse_peaks_natively_verified_separate_118_visit_screen": 259060,
+  "native_review_peaks": 22,
+  "native_review_record_pairs": 1,
+  "unresolved_pairs": 0,
+  "reviewed_periodic_single_thorax_pairs": 1,
+  "released_for_frozen_model": 17,
+  "held_for_review": 0,
+  "raw_signal_template_count": 102,
+  "all_17_shifted_cropped_gain_controls_passed": true,
+  "minimum_distinct_positive_control_matches": 6,
+  "training_labels_used": false,
+  "cross_cohort_person_identity_proven": false,
+  "model_signal_verification": {
+    "jointly_valid_seconds_compared": 417066,
+    "bitwise_agreement_on_all_four_leads_nights": 12,
+    "all_records_agree_to_one_float32_ULP": true,
+    "maximum_absolute_difference_by_channel": [
+      0.0,
+      5.960464477539063e-08,
+      0.0,
+      0.0
+    ]
+  },
+  "candidate_reviews": [
+    {
+      "decision": "REVIEW_CLOSED_SINGLE_THORACIC_5HZ_PERIODICITY",
+      "template_count": 2,
+      "max_corr_by_respiratory_lead": [
+        0.008972183996139508,
+        0.981479158285766,
+        0.03472983875182785
+      ],
+      "max_correlation_in_respiration_band": 0.24420379593893077,
+      "minimum_fraction_of_power_near_5Hz_both_sources": 0.9633035474083028,
+      "query_template_onsets_seconds_apart": 13080,
+      "distinct_best_reference_locations": 1,
+      "neighbor_comparisons": 46,
+      "neighbor_comparisons_all_three_abs_correlations_below_04": 43
+    }
+  ],
+  "interpretation": "No detected shared waveform under this 600-s multitemplate shift/gain screen. Different nights of one anonymous individual, short overlap lacking a template, severe distortion, time warping and unindexed visits cannot be excluded. No disjoint-person guarantee or clinical admission."
+}

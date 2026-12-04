@@ -1,0 +1,159 @@
+{
+  "schema": "apsaa_same_record_paired_flow_feasibility_v1",
+  "dataset": "APSAA",
+  "site": "Dr. Sagaz Hospital, Ja\u00e9n, Spain",
+  "acquisition_device": "Embletta Gold",
+  "record_id": "20210919A",
+  "prior_worklist_id": "DC-fa376e4c8165",
+  "publication": "https://doi.org/10.1186/s13636-025-00410-9",
+  "source": "https://zenodo.org/records/14096541",
+  "original_inputs": "Publisher ZIP CRCs verified for all five complete native signal CSVs, the manual annotation CSV and rates. Existing source SHA256 matched for the original pressure quartet and manual reference. Thermal is a newly inspected column from the same old night.",
+  "reuse": "Anonymous, academic noncommercial research; raw/transformed trace files kept private under depositor-facing terms.",
+  "source_clock": "Same released subject directory, shared elapsed sample-zero epoch of synchronized PG export. Individual native pre-export clock stamps and subsecond calibration are not supplied. No inferred clock shift.",
+  "complete_common_seconds": 25623,
+  "minimum_exact_duration_s": "25623.9",
+  "source_files": {
+    "Flow_EG": {
+      "hz": 50,
+      "native_samples": 1281197,
+      "duration_s": 25623.94,
+      "finite_samples": 1281197,
+      "unique_values": 2738,
+      "longest_exact_constant_seconds": 0.48,
+      "member_sha256": "703d937ff96e5904f8f3615b371a579e6e8cf25cfff6d5f11241a310e4ec282f",
+      "member_crc32": "e051aa5b",
+      "array_float64_le_sha256": "25b0ed852c49126c17deb4c8408711a1f93fd38a6eb0e2c0a2af2a9539920e2a",
+      "resampling": "polyphase_full_default_FIR_support_invalidated"
+    },
+    "Thermistor_EG": {
+      "hz": 10,
+      "native_samples": 256239,
+      "duration_s": 25623.9,
+      "finite_samples": 256239,
+      "unique_values": 90,
+      "longest_exact_constant_seconds": 0.6,
+      "member_sha256": "e2f1755b91431472923dd9fac25f1f968c9b906fb004b36d528b5fa85a4d0076",
+      "member_crc32": "4ee6b88b",
+      "array_float64_le_sha256": "8e382404678057f117da265a7d6d16041f8184de807207a278b641fad4fd033c",
+      "resampling": "polyphase_full_default_FIR_support_invalidated"
+    },
+    "SpO2_EG": {
+      "hz": 3,
+      "native_samples": 76872,
+      "duration_s": 25624.0,
+      "finite_samples": 76872,
+      "unique_values": 17,
+      "longest_exact_constant_seconds": 99.33333333333333,
+      "member_sha256": "af8c632632a4d03c31c41b2d3113194dabf02b0c85ff3c27b88799322b260238",
+      "member_crc32": "4b7474a3",
+      "array_float64_le_sha256": "76c90388bc39171627709006783eb6aa63dd8feeb067e9faae69bed82bc412ae",
+      "resampling": "native_sample_zero_order_hold"
+    },
+    "Thorax_EG": {
+      "hz": 50,
+      "native_samples": 1281197,
+      "duration_s": 25623.94,
+      "finite_samples": 1281197,
+      "unique_values": 2897,
+      "longest_exact_constant_seconds": 0.74,
+      "member_sha256": "02e1b03b7c1fba6901a934ac752c54a5562e4ee242544e064e7556867928bc9d",
+      "member_crc32": "c4ec07f5",
+      "array_float64_le_sha256": "79b3c3bfe974ef53dccfffa0dd697828dc7199c6ddf68180e8e89c24c8cddfb0",
+      "resampling": "polyphase_full_default_FIR_support_invalidated"
+    },
+    "Abdomen_EG": {
+      "hz": 50,
+      "native_samples": 1281197,
+      "duration_s": 25623.94,
+      "finite_samples": 1281197,
+      "unique_values": 4340,
+      "longest_exact_constant_seconds": 0.48,
+      "member_sha256": "9682902ee47db823b3d70315be26aa057846caa1baefad728c7bdad90c4a5e23",
+      "member_crc32": "149ae9a3",
+      "array_float64_le_sha256": "1c194481ea7421560e789fb207e1d01647dde3008fcf353efa4d92855653c049",
+      "resampling": "polyphase_full_default_FIR_support_invalidated"
+    }
+  },
+  "manual_event_member_sha256": "b708cda6dae631fd418a16500ef16ac8e85d74e43ea56bc93d2eedefc00176c9",
+  "manual_source_event_counts": {
+    "Snore": 121,
+    "Desaturation": 122,
+    "Hypopnea": 79,
+    "No Effort": 11,
+    "Central Apnea": 3,
+    "Obstructive Apnea": 26,
+    "Mixed Apnea": 4
+  },
+  "manual_apnea_hypopnea_total": 112,
+  "manual_label_provenance": "RemLogic-assisted followed by manual annotation under medical supervision. Source README maps apnea/hypopnea scoring to nasal flow. The thermal comparison therefore uses a pressure-informed common reference.",
+  "terminal_reference_crossing_source_end_outside_retained_clock": 1,
+  "pressure_counts_match_frozen_registry": true,
+  "pressure_and_thermal_common_input_durations": {
+    "Flow_EG": {
+      "valid_80s_contexts": 2341,
+      "valid_unique_center_seconds": 23410,
+      "supervised": 2321,
+      "positive": 206,
+      "negative": 2115,
+      "normalized_flow_sha256": "253d1014a2bfdb49e1f72cf07e48318ff6247eaf26b48a18b27f8fdfacc6dd32",
+      "input_start_seconds_sha256": "7121e1997b3f6fc27657e1f968e916d93c03e833b773fce6d01d2c0c800ba620",
+      "target_sha256": "450fc26404c442a764ef1065f438f0dbfa9d2c072eea06946b25f178f461e142",
+      "passing_contexts_with_nonconstant_flow": 2341
+    },
+    "Thermistor_EG": {
+      "valid_80s_contexts": 2341,
+      "valid_unique_center_seconds": 23410,
+      "supervised": 2321,
+      "positive": 206,
+      "negative": 2115,
+      "normalized_flow_sha256": "a9cfb4652e67cdbb00982280e13ced290eb29b80cfcab55507e156347e9a4e00",
+      "input_start_seconds_sha256": "7121e1997b3f6fc27657e1f968e916d93c03e833b773fce6d01d2c0c800ba620",
+      "target_sha256": "450fc26404c442a764ef1065f438f0dbfa9d2c072eea06946b25f178f461e142",
+      "passing_contexts_with_nonconstant_flow": 2341
+    }
+  },
+  "paired_valid_windows": 2341,
+  "paired_known_label_windows": 2321,
+  "paired_positive": 206,
+  "paired_negative": 2115,
+  "paired_unknown_targets": 20,
+  "paired_nonoverlap_supervised_center_seconds": 23210,
+  "paired_known_windows_where_both_flows_vary": 2321,
+  "companion_normalized_spo2_thor_abdo_byte_equal": true,
+  "companion_normalized_f32_le_sha256": "4a3ff5d37413bdfb0c85a8f3f32e6d5a7e4d9aee1ddb3ef38dd82b215d316c56",
+  "paired_shared_starts_le_i64_sha256": "7121e1997b3f6fc27657e1f968e916d93c03e833b773fce6d01d2c0c800ba620",
+  "paired_shared_target_i8_sha256": "450fc26404c442a764ef1065f438f0dbfa9d2c072eea06946b25f178f461e142",
+  "physical_signal_examples_summary_only": [
+    {
+      "window_start_s": 900,
+      "center_s": [
+        940,
+        950
+      ],
+      "label": 0,
+      "normalized_80s_pressure_sha256": "51312187417ea8299a21a4e3ef07e2bcec4dc3ff9f571a10260fa749a4daca22",
+      "normalized_80s_thermal_sha256": "53737767bf71b9efac7fcc3bbbeb58abef00159b0ed180f70abe464a92dd2dab",
+      "paired_normalized_sample_correlation": 0.022652680693895446
+    },
+    {
+      "window_start_s": 1930,
+      "center_s": [
+        1970,
+        1980
+      ],
+      "label": 1,
+      "normalized_80s_pressure_sha256": "5671fa495705af82debb2ac4330c18bbeb30c89bbe4d9afd3984eee9e6766945",
+      "normalized_80s_thermal_sha256": "416d131d20cb2801232b2c8eb9e8695be351bbabb4ac94a9ca7c00b64553b380",
+      "paired_normalized_sample_correlation": -0.018747726657965244
+    }
+  ],
+  "definition": "Provider-adapter finite-value and full FIR support checks, SpO2 in (1,100], 900 s end trims, 80 s context with 10 s stride. Times are seconds in the public synchronized export. Native ADC limits and device quality flags unavailable. Constant-record flow screening and per-window nonconstant results are reported separately.",
+  "evaluation_design": "After source-level training-overlap clearance, freeze the same weights and threshold for both flows, preserve companion channels and central manual labels, evaluate paired predictions only on identical known target centers. Suppress single-night independent-patient inference. 10 Hz thermal and 50 Hz pressure differ in bandwidth as well as in sensor.",
+  "frozen_predictions_run": false,
+  "train_overlap_checked_here": false,
+  "new_source_count": 0,
+  "new_original_nights": 0,
+  "added_to_medium_17": false,
+  "new_experiment_ready_rows": 0,
+  "public_raw_or_transformed_signals_included": false
+}

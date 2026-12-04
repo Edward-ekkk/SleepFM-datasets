@@ -1,0 +1,84 @@
+{
+  "checked_UTC": "2026-12-04T19:38:42.200400+00:00",
+  "fixed_roster_nights": 17,
+  "fitted_shhs_nights": 6173,
+  "fitted_people": 4316,
+  "screened_fitted_query_pairs": 104941,
+  "scored_nights": 17,
+  "unreleased_nights": [],
+  "entire_candidate_roster_exposure": {
+    "geometric_windows": 44968,
+    "signal_valid_windows": 34324,
+    "supervised_windows": 32486,
+    "positive_windows": 3129,
+    "unknown_signal_valid_windows": 1838,
+    "invalid_context_windows": 10644
+  },
+  "native_positive_mark_observability": {
+    "annotated_geometric_positive_centers": 3750,
+    "annotated_positive_with_signal_valid_context": 3251,
+    "known_positive_centers_scored": 3129
+  },
+  "performance_on_evaluable_windows": {
+    "tn": 28009,
+    "fp": 1348,
+    "fn": 1613,
+    "tp": 1516,
+    "windows": 32486,
+    "positive_windows": 3129,
+    "sensitivity": 0.4844998402045382,
+    "precision": 0.5293296089385475,
+    "specificity": 0.9540825016180128,
+    "positive_f1": 0.5059235775070916,
+    "macro_f1": 0.7278596337492222,
+    "source_person_keys_with_scorable_windows": 17,
+    "average_precision": 0.5391238429950349,
+    "cluster_bootstrap_descriptive_95_percentile": {
+      "positive_f1": {
+        "interval": [
+          0.3991869710077542,
+          0.5968410052842058
+        ],
+        "defined_replicates": 5000
+      },
+      "sensitivity": {
+        "interval": [
+          0.33563179026924894,
+          0.6476508511143438
+        ],
+        "defined_replicates": 5000
+      },
+      "precision": {
+        "interval": [
+          0.3947428040849754,
+          0.6591635942688867
+        ],
+        "defined_replicates": 5000
+      },
+      "specificity": {
+        "interval": [
+          0.9303763821101751,
+          0.9747971117753921
+        ],
+        "defined_replicates": 5000
+      },
+      "average_precision": {
+        "interval": [
+          0.417136303535149,
+          0.6517916410000906
+        ],
+        "defined_replicates": 5000
+      }
+    }
+  },
+  "new_original_acquisitions": 0,
+  "existing_training_repairs": 0,
+  "new_training_admissions": 0,
+  "new_primary_paper_leads_without_public_files": 3,
+  "prior_known_search_hits": 4,
+  "held_formal_training_registry": true,
+  "protocol": "evaluation_protocol.json",
+  "dedup": "public_gate.json",
+  "results": "inference_result.json",
+  "search": "search_results.json"
+}
