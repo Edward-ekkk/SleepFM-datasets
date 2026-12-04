@@ -1,5 +1,13 @@
 # 持久化搜索与验证工作清单
 
+## 第 260 轮 · 对照回执与来源复核
+
+复核 MESA/MrOS、公开参考库和额外 SHHS 参考范围的 54 批对照回执，全部通过并与输入记录绑定。完整波形比对仍在进行。
+
+DormoTech Vlab 的临床研究明确限制公开原始数据，新增排除 1 个来源。另将三篇文章索引到既有 MESA、SHHS 或 Princess Alexandra Hospital 数据入口。新增可训练原始记录和修复均为 0。
+
+[对照和来源证据](evidence/round260_control_bindings_and_publication_access.json)
+
 ## 第 259 轮 · 平台访问核查与论文归并
 
 四个 Dataverse 站点的公开查询返回 33 个去重发布标识。MASS 五个子集的官方清单涵盖 200 份原始 PSG 和 200 份分期文件，全部需要申请。MASS 的限制已有记录，本轮补齐逐子集证据。另核实复旦眼耳鼻喉科医院 SPSleepNet 数据和德黑兰 Masih Daneshvari 医院队列均需经数据持有者授权，新增排除 2 个来源。

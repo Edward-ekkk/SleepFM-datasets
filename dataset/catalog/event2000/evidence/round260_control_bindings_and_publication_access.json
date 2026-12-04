@@ -1,0 +1,119 @@
+{
+  "round": 260,
+  "checked_UTC": "2026-12-04T05:43:35.417451+00:00",
+  "controls": {
+    "checked_UTC": "2026-12-04T05:38:30.193708+00:00",
+    "status": "ALL_REFERENCE_CONTROL_RECEIPTS_BOUND_AND_VERIFIED",
+    "scopes": [
+      {
+        "scope": "additional_SHHS",
+        "controls_verified": 18,
+        "positive_cases": 108,
+        "controls_sha256": "c923bd11f1c2096f620efaa8a17b43eedfe605a5912cb87de89d6c35be0350e6",
+        "reference_views": 541,
+        "target_records": 1108,
+        "pending_full_screen_pairs": 599428,
+        "phase_at_observation": "controls",
+        "phase_status": "PHASE_VERIFIED"
+      },
+      {
+        "scope": "mesa_mros",
+        "controls_verified": 18,
+        "positive_cases": 108,
+        "controls_sha256": "c849e3bc97d21a80adda819e432c745fee401173640f46d15b308408a55ddf4f",
+        "reference_views": 5542,
+        "target_records": 1108,
+        "pending_full_screen_pairs": 6140536,
+        "phase_at_observation": "screen",
+        "phase_status": "RUNNING"
+      },
+      {
+        "scope": "public",
+        "controls_verified": 18,
+        "positive_cases": 108,
+        "controls_sha256": "38f547e9ec36859d61c523e6841ae147fa2b5baa722fbc058062d7348427756e",
+        "reference_views": 1630,
+        "target_records": 1108,
+        "pending_full_screen_pairs": 1806040,
+        "phase_at_observation": "controls",
+        "phase_status": "PHASE_VERIFIED"
+      }
+    ],
+    "started_or_modified_processes": 0
+  },
+  "runtime_snapshot": {
+    "checked_UTC": "2026-12-04T05:36:12.566204+00:00",
+    "scheduler_live": true,
+    "scopes": [
+      {
+        "domain": "mesa_mros",
+        "phase": "screen",
+        "status": "RUNNING",
+        "process_live": true,
+        "lock_present": true,
+        "control_pass": 18,
+        "screen_first_batch": 1500
+      },
+      {
+        "domain": "public",
+        "phase": "controls",
+        "status": "PHASE_VERIFIED",
+        "process_live": false,
+        "lock_present": false,
+        "control_pass": 18,
+        "screen_first_batch": null
+      },
+      {
+        "domain": "extra_shhs",
+        "phase": "controls",
+        "status": "PHASE_VERIFIED",
+        "process_live": false,
+        "lock_present": false,
+        "control_pass": 18,
+        "screen_first_batch": null
+      }
+    ]
+  },
+  "scope": "Complete control receipt and input-binding verification. Full waveform screens and review of any resulting matches are separate.",
+  "new_source_exclusion": {
+    "work_id": "PRIMARY260_DORMOTECH_VLAB_03250",
+    "title": "Validation of a novel mask-based device for monitoring of comprehensive sleep parameters and sleep disordered breathing",
+    "primary_url": "https://link.springer.com/article/10.1007/s11325-025-03250-1",
+    "doi": "10.1007/s11325-025-03250-1",
+    "reported_recruits": 47,
+    "reported_complete_paired_nights": 45,
+    "conclusion": "The authors describe simultaneously recorded conventional PSG and a novel device at two Israeli sleep laboratories, with manual AASM respiratory event scoring. The primary Data availability statement expressly withholds unrestricted access under participant privacy, ethics and consent terms. Parallel devices do not represent independent nights."
+  },
+  "exact_publication_alias_routes_added": [
+    {
+      "doi": "10.1007/s11325-026-03602-5",
+      "url": "https://link.springer.com/article/10.1007/s11325-026-03602-5",
+      "canonical_ids": [
+        "MESA"
+      ],
+      "evidence": "The primary study Methods identify exactly 122 subjects selected from the NSRR MESA Sleep cohort."
+    },
+    {
+      "doi": "10.3389/fnins.2023.1155900",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1155900/full",
+      "canonical_ids": [
+        "MESA",
+        "SHHS"
+      ],
+      "evidence": "The primary Data availability statement identifies MESA and SHHS as the underlying datasets."
+    },
+    {
+      "doi": "10.1093/sleep/zsaf382",
+      "url": "https://academic.oup.com/sleep/article/49/3/zsaf382/8362133",
+      "canonical_ids": [
+        "PRIMARY-ASAGA_14362"
+      ],
+      "evidence_url": "https://diec.unizar.es/~laguna/personal/publicaciones/zsaf382.pdf",
+      "evidence": "The articles identify the same Princess Alexandra Hospital 2015–2017 clinical dataset and ethics approvals HREC/16/QPAH/021 and LNR/2019/QMS/54313. The new paper describes a subgroup, not an independently released cohort. Data access is through institutional ethics."
+    }
+  ],
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_distinct_source_exclusions": 1,
+  "final_training_ready_count": null
+}
