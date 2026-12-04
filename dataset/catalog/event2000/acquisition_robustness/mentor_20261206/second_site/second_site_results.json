@@ -1,0 +1,184 @@
+{
+  "schema": "psg_audio_fixed_two_night_paired_v1",
+  "status": "finished",
+  "exploratory": true,
+  "frozen_checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "model_threshold": 0.519871711730957,
+  "runtime_sha256": "85149f8754f5074b36e210bfc33d33e47fe9bbde26935f93fed0e113a03dcc21",
+  "paired_reader_sha256": "f5e880a57143448549a89d38557ec8306b9afdc9c7cad3dfddfa683aa164af13",
+  "scoring_script_sha256": "71abeee6f4b15f011a949607f01b0de4fe75552b5f1c82373024d198f7d90c9f",
+  "prior_inference_sha256": "ff2fc6ca8307beffd1c9e0e830c006c15cde854a78bbce35620e3bfe822adbb8",
+  "overlap_release_sha256": "82824d346aedea3cccd5d481525467518574c66ea29576ae69d20c5eb8ba6bbc",
+  "roster_sha256": "06293dc51c73aea6bcf927d46fed85688a35ef20ed420fea81c6386c51609a3e",
+  "records": [
+    {
+      "record_id": "00001611-100507",
+      "gate_released": true,
+      "source_signal_sha256": "f849cad5da26cc1af47234532038cad44c6a92ac4d505f46abfba99a4282ef92",
+      "pair_input_sha256": "e276706108274273e01dcd9aaa35ca391218b4c0e5ed7b54897c6d2fba6012bc",
+      "native_reference": "original_RML_manual_events_all_ChannelFail_unknown_v2",
+      "pressure_plan_and_input_reproduced": true,
+      "prior_pressure_predict_sha256": "bf6326293b06cdb0a678a9d4791b45fc859f3822c26b511e33f9c2679f2b84f7",
+      "pressure_original_center_labels_sha256": "77adf9009a3b9825bfeb8a9cdefbb996389b70d516129b81f5d5fcd348d43c8c",
+      "geometric_windows": 2324,
+      "pressure_valid_windows": 1852,
+      "pressure_known_windows": 1620,
+      "pressure_positive_windows": 388,
+      "thermal_valid_windows": 1745,
+      "thermal_known_windows": 1695,
+      "thermal_positive_windows": 430,
+      "common_valid_windows": 1553,
+      "common_known_windows": 1526,
+      "common_positive_windows": 379,
+      "pressure_common_repredicted_max_abs_delta": 0.0009799599647521973,
+      "pressure_common_repredicted_decision_disagreements": 0,
+      "status": "paired_scored",
+      "known_positive_class_available": true,
+      "metrics": {
+        "pressure": {
+          "tn": 984,
+          "fp": 163,
+          "fn": 56,
+          "tp": 323,
+          "windows": 1526,
+          "positive_windows": 379,
+          "sensitivity": 0.8522427440633246,
+          "precision": 0.6646090534979424,
+          "specificity": 0.8578901482127289,
+          "positive_f1": 0.7468208092485549,
+          "macro_f1": 0.8233418175186533,
+          "average_precision": 0.8279818854315608
+        },
+        "thermal": {
+          "tn": 1053,
+          "fp": 94,
+          "fn": 94,
+          "tp": 285,
+          "windows": 1526,
+          "positive_windows": 379,
+          "sensitivity": 0.7519788918205804,
+          "precision": 0.7519788918205804,
+          "specificity": 0.9180470793374019,
+          "positive_f1": 0.7519788918205804,
+          "macro_f1": 0.8350129855789912,
+          "average_precision": 0.8307516159719528
+        }
+      },
+      "delta_pressure_minus_thermal": {
+        "positive_f1": -0.005158082572025546,
+        "sensitivity": 0.10026385224274414,
+        "average_precision": -0.002769730540391979
+      },
+      "prediction_sha256": {
+        "pressure": "413ca3aab05401ab743d9f2f6107a08e62daceeae0c2d34fb8e840dcda08979f",
+        "thermal": "f03df8b20cdb35112d23c2a3185c1bf1392ab8911df454383528e5240a05017f"
+      },
+      "common_starts_sha256": "747b6f2c8c4320530826156062635ea81f0fda1a18262adb00e1ff3cf86a574e",
+      "common_targets_sha256": "930fe36a573ade68d6bf0be8c58b2124d3c8e5e969de51dcdb376947bde7dbf9"
+    },
+    {
+      "record_id": "00001693-100507",
+      "gate_released": true,
+      "source_signal_sha256": "21458371468c843115ff8bf3c372eaccd8705ff328a9c6d569db93e0681b963d",
+      "pair_input_sha256": "357385bf0d463920a1fea79711e5c0430fefa0523d5e7d86e6a47f112188ba7f",
+      "native_reference": "original_RML_manual_events_v1",
+      "pressure_plan_and_input_reproduced": true,
+      "prior_pressure_predict_sha256": "85cc94ff87284bcf3eacc4aae7690bc766d6ff5af327f301b041d0d6859d0a3b",
+      "pressure_original_center_labels_sha256": "f40dd02ff2582a4265dbb1b3335285bd3e448b43c582d07e4d6e2524cee6153e",
+      "geometric_windows": 1958,
+      "pressure_valid_windows": 1511,
+      "pressure_known_windows": 1511,
+      "pressure_positive_windows": 43,
+      "thermal_valid_windows": 81,
+      "thermal_known_windows": 81,
+      "thermal_positive_windows": 0,
+      "common_valid_windows": 78,
+      "common_known_windows": 78,
+      "common_positive_windows": 0,
+      "pressure_common_repredicted_max_abs_delta": 0.0010214149951934814,
+      "pressure_common_repredicted_decision_disagreements": 0,
+      "status": "paired_scored",
+      "known_positive_class_available": false,
+      "metrics": {
+        "pressure": {
+          "tn": 78,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0,
+          "windows": 78,
+          "positive_windows": 0,
+          "sensitivity": null,
+          "precision": null,
+          "specificity": 1.0,
+          "positive_f1": null,
+          "macro_f1": null,
+          "average_precision": null
+        },
+        "thermal": {
+          "tn": 78,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0,
+          "windows": 78,
+          "positive_windows": 0,
+          "sensitivity": null,
+          "precision": null,
+          "specificity": 1.0,
+          "positive_f1": null,
+          "macro_f1": null,
+          "average_precision": null
+        }
+      },
+      "delta_pressure_minus_thermal": {
+        "positive_f1": null,
+        "sensitivity": null,
+        "average_precision": null
+      },
+      "prediction_sha256": {
+        "pressure": "487c84714d3499610898da65a7d32228f5ebc60fb860a1ffac09f84f74d9648e",
+        "thermal": "a58553828322231cdcb5fee80d7127a1978a284c436d071278b4e573b2cae30f"
+      },
+      "common_starts_sha256": "246a9d3bdacbca5af3d92e0e3d1592cdead725727d3150cd5cbc3aea4fffdfdb",
+      "common_targets_sha256": "5552748b5aeb500f57b3d1f4a56e4e9789198918c663e712314ea999026eb896"
+    }
+  ],
+  "roster_nights": 2,
+  "scored_nights": 2,
+  "source": "https://doi.org/10.11922/sciencedb.00345",
+  "interpretation": "Same-night 100 Hz selected nasal pressure versus 100 Hz oronasal thermal; SpO2/effort companions held to the original pressure view. Exact source-specific RML target clock and original quality masks. Conditional performance only on jointly eligible windows; the second site's two nights were selected from the pre-existing medium-coverage cohort. No population confidence interval.",
+  "pooled_common_window_metrics": {
+    "pressure": {
+      "tn": 1062,
+      "fp": 163,
+      "fn": 56,
+      "tp": 323,
+      "windows": 1604,
+      "positive_windows": 379,
+      "sensitivity": 0.8522427440633246,
+      "precision": 0.6646090534979424,
+      "specificity": 0.866938775510204,
+      "positive_f1": 0.7468208092485549,
+      "macro_f1": 0.826675449438618,
+      "average_precision": 0.8279650581950517
+    },
+    "thermal": {
+      "tn": 1131,
+      "fp": 94,
+      "fn": 94,
+      "tp": 285,
+      "windows": 1604,
+      "positive_windows": 379,
+      "sensitivity": 0.7519788918205804,
+      "precision": 0.7519788918205804,
+      "specificity": 0.923265306122449,
+      "positive_f1": 0.7519788918205804,
+      "macro_f1": 0.8376220989715146,
+      "average_precision": 0.830707252375709
+    }
+  },
+  "pooled_delta_pressure_minus_thermal": {
+    "positive_f1": -0.005158082572025546,
+    "sensitivity": 0.10026385224274414,
+    "average_precision": -0.0027421941806572425
+  }
+}

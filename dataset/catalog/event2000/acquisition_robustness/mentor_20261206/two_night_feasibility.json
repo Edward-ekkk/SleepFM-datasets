@@ -1,0 +1,110 @@
+{
+  "study": "PSG-Audio",
+  "pilot": "Prespecified two older, dedup-cleared acquisition IDs; no new nights",
+  "records": [
+    {
+      "record_id": "00001611-100507",
+      "source_signal_sha256": "f849cad5da26cc1af47234532038cad44c6a92ac4d505f46abfba99a4282ef92",
+      "source_plan_sha256": "e46150c34c471903c19a627959f2615e60dcd0734a2cdd3b4db29f7d4338abcb",
+      "record_seconds": 25110,
+      "same_edf_segments": 7,
+      "full_same_clock_verified": true,
+      "all_publisher_input_MD5_verified": true,
+      "same_manual_reference": "original_RML_manual_events_all_ChannelFail_unknown_v2",
+      "geometric_windows": 2324,
+      "counts": {
+        "pressure": {
+          "valid_windows": 1852,
+          "known_windows": 1620,
+          "known_positive": 388
+        },
+        "thermal": {
+          "valid_windows": 1745,
+          "known_windows": 1695,
+          "known_positive": 430
+        },
+        "common": {
+          "valid_windows": 1553,
+          "known_windows": 1526,
+          "known_positive": 379
+        },
+        "pressure_only": {
+          "valid_windows": 299,
+          "known_windows": 94,
+          "known_positive": 9
+        },
+        "thermal_only": {
+          "valid_windows": 192,
+          "known_windows": 169,
+          "known_positive": 51
+        }
+      },
+      "varying_flow_on_common_known_windows": {
+        "pressure": 1526,
+        "thermal": 1526
+      },
+      "source_physical_companions_and_masks_identical": true,
+      "normalized_companion_equal_under_separate_native_preprocessing": [
+        true,
+        false,
+        false
+      ],
+      "source": "https://doi.org/10.11922/sciencedb.00345",
+      "data_downloaded_this_round": 0,
+      "input_npz_sha256": "e276706108274273e01dcd9aaa35ca391218b4c0e5ed7b54897c6d2fba6012bc",
+      "model_input_definition": "In this paired artifact only flow is replaced. Thermal uses its original thermal normalization and quality mask. Companion outputs use original pressure-side robust scaling for both views. Separately recomputing companion scaling under thermal-side validity may change Thor/Abdo."
+    },
+    {
+      "record_id": "00001693-100507",
+      "source_signal_sha256": "21458371468c843115ff8bf3c372eaccd8705ff328a9c6d569db93e0681b963d",
+      "source_plan_sha256": "5bdf312adfa0665bcef1eb015165f300e4f4094a709a293a1ca825cad1cd2840",
+      "record_seconds": 21455,
+      "same_edf_segments": 6,
+      "full_same_clock_verified": true,
+      "all_publisher_input_MD5_verified": true,
+      "same_manual_reference": "original_RML_manual_events_v1",
+      "geometric_windows": 1958,
+      "counts": {
+        "pressure": {
+          "valid_windows": 1511,
+          "known_windows": 1511,
+          "known_positive": 43
+        },
+        "thermal": {
+          "valid_windows": 81,
+          "known_windows": 81,
+          "known_positive": 0
+        },
+        "common": {
+          "valid_windows": 78,
+          "known_windows": 78,
+          "known_positive": 0
+        },
+        "pressure_only": {
+          "valid_windows": 1433,
+          "known_windows": 1433,
+          "known_positive": 43
+        },
+        "thermal_only": {
+          "valid_windows": 3,
+          "known_windows": 3,
+          "known_positive": 0
+        }
+      },
+      "varying_flow_on_common_known_windows": {
+        "pressure": 78,
+        "thermal": 78
+      },
+      "source_physical_companions_and_masks_identical": true,
+      "normalized_companion_equal_under_separate_native_preprocessing": [
+        true,
+        false,
+        false
+      ],
+      "source": "https://doi.org/10.11922/sciencedb.00345",
+      "data_downloaded_this_round": 0,
+      "input_npz_sha256": "357385bf0d463920a1fea79711e5c0430fefa0523d5e7d86e6a47f112188ba7f",
+      "model_input_definition": "In this paired artifact only flow is replaced. Thermal uses its original thermal normalization and quality mask. Companion outputs use original pressure-side robust scaling for both views. Separately recomputing companion scaling under thermal-side validity may change Thor/Abdo."
+    }
+  ]
+}

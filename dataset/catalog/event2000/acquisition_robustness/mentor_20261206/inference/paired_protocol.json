@@ -1,0 +1,12 @@
+{
+  "objective": "For the same night and the same manually scored centers, compare the current frozen model with the original nasal pressure versus original thermistor flow.",
+  "roster": "All 32 released APSAA subject directories. Do not exclude by score, apnea prevalence or training admission coverage.",
+  "inputs": "Embletta Gold 50 Hz nasal pressure or 10 Hz oronasal thermal signal, identical SpO2 and effort belts. True 32 Hz resampled, independently normalized four-channel inputs.",
+  "geometry": "Trim 900 seconds from each end; 80-second full-quality contexts every 10 seconds; central 10-second binary target requires 5 consecutive positive seconds under the fixed source adapter.",
+  "reference": "Same medical reference and exclusion masks for both sensors. The source scoring used nasal pressure.",
+  "primary": "Window sensitivity on identical scorable centers and its paired difference, nasal pressure minus thermal.",
+  "secondary": ["Positive F1", "Average precision", "Sensor-specific input coverage", "Known and marked positive windows retained", "Discordant detections of known positive centers"],
+  "uncertainty": "Window-pooled metrics. Resample original-night participant keys together for both sensors, 5000 bootstrap replicates, seed 27742, 2.5th/97.5th percentiles. This convenience cohort does not define a population-wide sensor effect.",
+  "model": {"name":"TimeBase H64 seed42","decision_threshold":0.519871711730957,"checkpoint_sha256":"7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da","change_weights_or_threshold":false},
+  "eligibility": "Per-night overlap gate against the actual frozen training records, verified original recording and paired input digests. Keep nights without scorable windows in roster counts."
+}

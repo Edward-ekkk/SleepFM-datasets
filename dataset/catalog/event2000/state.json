@@ -1,10 +1,10 @@
 {
-  "goal": "At least2000 verified original recordings usable for respiratory event supervision",
+  "goal": "验证冻结的 TimeBase H64 在真实成人睡眠监测的不同采集条件下，哪些时段能给出呼吸事件预测、预测有多准。2026 年 12 月 6 日导师汇报为首个里程碑：用已完成去重及冻结验证的 17 个中等覆盖夜作为外部证据；优先核验 APSAA 全部 32 个候选夜，在同一受试者、同一时间、相同血氧、胸腹带及人工标签下比较鼻压与口鼻热敏。逐夜记录训练重叠、共同可评分窗口、各自覆盖率及标记阳性留存，报告配对召回率、阳性 F1、AP 和按人不确定性；以实际跑通数和明确的未完成原因交付一页中文汇报、复现代码及来源证据。之后再扩展到真实掉线、削顶和其他设备。2,000 夜扩库列为次要长期任务，原训练准入规则和数据使用条件继续适用。",
   "target_event_records": 2000,
   "current_admitted_event_records": null,
   "remaining_to_target": null,
   "current_inference_records_not_target": 1613,
-  "status": "ACTIVE_FINAL_VALIDATION_PENDING",
+  "status": "ACTIVE_REAL_ACQUISITION_EVALUATION",
   "count_unit": "canonical original acquisition record/night, not windows, channels, scorer versions, mirrors or independent people",
   "metric_confirmed_by_user": "2026-11-30",
   "no_signal_only_or_unknown_label_records_counted": true,
@@ -261,7 +261,7 @@
     "isleeps_combined": 31
   },
   "count_authority_rule": "FINAL admission plus verified registry and policy bindings; HOLD means final count/remaining unknown, historical quality counts are separate.",
-  "latest_source_review_evidence": "acquisition_robustness/search_results.json",
+  "latest_source_review_evidence": "acquisition_robustness/mentor_20261206/updated_search.json",
   "latest_runtime_evidence": "evidence/round274_manifest_first_discovery.json",
   "additional_SHHS_reference_scope": {
     "reference_views": 541,
@@ -276,17 +276,6 @@
     "covered_record_pairs": 599428,
     "verified_batches": 18,
     "candidate_peak_entries": 0
-  },
-  "near_term_cohort_milestones": {
-    "effective_round": 275,
-    "sequence": [
-      1,
-      2
-    ],
-    "new_independent_cohort_ids": [],
-    "confirmed_unique_new_cohorts": 0,
-    "current_target": 1,
-    "scope": "Credit a cohort once, from the effective round, after acquiring and validating at least one real original night against its track and verifying independence from cohorts already used. One cohort verified for both tracks receives one milestone credit."
   },
   "acquisition_results_by_track": {
     "manual_respiratory_events": {
@@ -312,5 +301,39 @@
       "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
       "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
     ]
+  },
+  "secondary_acquisition_milestones": {
+    "effective_round": 275,
+    "sequence": [
+      1,
+      2
+    ],
+    "new_independent_cohort_ids": [],
+    "confirmed_unique_new_cohorts": 0,
+    "current_target": 1,
+    "scope": "Credit a cohort once, from the effective round, after acquiring and validating at least one real original night against its track and verifying independence from cohorts already used. One cohort verified for both tracks receives one milestone credit."
+  },
+  "primary_goal_id": "frozen_timebase_real_acquisition_conditions",
+  "active_milestone": {
+    "id": "frozen_timebase_real_acquisition_conditions",
+    "objective": "验证冻结的 TimeBase H64 在真实成人睡眠监测的不同采集条件下，哪些时段能给出呼吸事件预测、预测有多准。2026 年 12 月 6 日导师汇报为首个里程碑：用已完成去重及冻结验证的 17 个中等覆盖夜作为外部证据；优先核验 APSAA 全部 32 个候选夜，在同一受试者、同一时间、相同血氧、胸腹带及人工标签下比较鼻压与口鼻热敏。逐夜记录训练重叠、共同可评分窗口、各自覆盖率及标记阳性留存，报告配对召回率、阳性 F1、AP 和按人不确定性；以实际跑通数和明确的未完成原因交付一页中文汇报、复现代码及来源证据。之后再扩展到真实掉线、削顶和其他设备。2,000 夜扩库列为次要长期任务，原训练准入规则和数据使用条件继续适用。",
+    "milestone_date": "2026-12-06",
+    "timezone": "Asia/Shanghai",
+    "worklist": "acquisition_robustness/mentor_20261206/WORKLIST.json",
+    "acceptance": [
+      "冻结模型、解码阈值、名单及各来源人工标签，保存实际训练集重叠审查和独立计算证据。",
+      "对 APSAA 32 个候选夜逐夜登记；已放行夜在相同人工标签和时间窗下配对比较鼻压与热敏，记录未放行、不能输出及标签未知的夜和窗口。",
+      "报告按夜及合并的识别性能、两种传感器可输出覆盖率和已标阳性留存；说明评分使用过鼻压、样本量及跨来源比较的局限。",
+      "首个里程碑交付可直接给导师的一页中文材料、可复现汇总和逐夜核验状态，后续扩展到真实丢失、削顶及不同设备。"
+    ],
+    "priority": 1
+  },
+  "training_acquisition_priority": "BACKLOG",
+  "training_counter_scope": "target_event_records and historical_training_quality_records refer to the secondary training registry.",
+  "reporting_milestone": {
+    "date": "2026-12-06",
+    "status": "BRIEF_AVAILABLE",
+    "report": "acquisition_robustness/mentor_20261206/README.md",
+    "worklist": "acquisition_robustness/mentor_20261206/WORKLIST.json"
   }
 }

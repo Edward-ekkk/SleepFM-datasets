@@ -1,0 +1,13 @@
+{
+  "analysis": "Post-hoc sensitivity analysis, specified before computing any decimated-flow model outcome. Main paired results already known.",
+  "roster": "All 32 original APSAA nights released in public_gate.json, fixed original native apnea/hypopnea intervals and labels.",
+  "intervention": "Read the original 50 Hz Flow_EG. Decimate by five with an explicitly designed linear-phase 101-tap firwin low-pass (nominal cutoff 5 Hz, fs 50, Kaiser beta 5), scipy resample_poly(up=1, down=5), centered phase, then use the existing TimeBase 10 Hz to 32 Hz resampler. This does not emulate a thermistor's analog response.",
+  "validity": "The decimated sample at source index 5*k is valid only if all 101 contributing native samples from 5*k-50 to 5*k+50 inclusive exist and are finite. Apply existing 10-to-32 FIR full-support and boundary mask downstream. A scored 80 s context requires validity in all 32 Hz samples/seconds. All arms compared on exact same centers.",
+  "normalization": "Standard source robust95 on the manipulated airflow's jointly valid retained samples; source-normalized oxygen and belt tensors unchanged. Identical 900 s trim and central 10 s reference.",
+  "outcomes": "Primary paired difference in sensitivity, secondary positive F1 and AP. Contrast 50 Hz pressure minus matched 10 Hz pressure, and matched 10 Hz pressure minus real 10 Hz thermal. Rerun original two arms verifying per-night probability hashes. In case of lost windows, recompute all arms on the triple intersection; report lost windows.",
+  "intervals": "Paired participant-level bootstrap, window-pooled metric and paired differences, 5000 resamples, seed 27742.",
+  "frozen_checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "frozen_threshold": 0.519871711730957,
+  "primary_analysis_sha256": "cdc67dfdc8d3515653be3a475f69d847e5cfad51087a54f7ea4188a165dfb943",
+  "interpretation": "Clinical reference used nasal pressure. Residual differences include sensors, acquisition responses and pressure-informed labels. Descriptive to this cohort."
+}

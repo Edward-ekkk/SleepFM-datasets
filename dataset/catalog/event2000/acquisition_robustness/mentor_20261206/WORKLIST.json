@@ -1,0 +1,88 @@
+{
+  "primary_goal": {
+    "id": "frozen_timebase_real_acquisition_conditions",
+    "objective": "验证冻结的 TimeBase H64 在真实成人睡眠监测的不同采集条件下，哪些时段能给出呼吸事件预测、预测有多准。2026 年 12 月 6 日导师汇报为首个里程碑：用已完成去重及冻结验证的 17 个中等覆盖夜作为外部证据；优先核验 APSAA 全部 32 个候选夜，在同一受试者、同一时间、相同血氧、胸腹带及人工标签下比较鼻压与口鼻热敏。逐夜记录训练重叠、共同可评分窗口、各自覆盖率及标记阳性留存，报告配对召回率、阳性 F1、AP 和按人不确定性；以实际跑通数和明确的未完成原因交付一页中文汇报、复现代码及来源证据。之后再扩展到真实掉线、削顶和其他设备。2,000 夜扩库列为次要长期任务，原训练准入规则和数据使用条件继续适用。",
+    "milestone_date": "2026-12-06",
+    "timezone": "Asia/Shanghai",
+    "worklist": "acquisition_robustness/mentor_20261206/WORKLIST.json",
+    "acceptance": [
+      "冻结模型、解码阈值、名单及各来源人工标签，保存实际训练集重叠审查和独立计算证据。",
+      "对 APSAA 32 个候选夜逐夜登记；已放行夜在相同人工标签和时间窗下配对比较鼻压与热敏，记录未放行、不能输出及标签未知的夜和窗口。",
+      "报告按夜及合并的识别性能、两种传感器可输出覆盖率和已标阳性留存；说明评分使用过鼻压、样本量及跨来源比较的局限。",
+      "首个里程碑交付可直接给导师的一页中文材料、可复现汇总和逐夜核验状态，后续扩展到真实丢失、削顶及不同设备。"
+    ],
+    "priority": 1
+  },
+  "opening_evidence": "../publication_summary.json",
+  "pairs_protocol": {
+    "release": "APSAA v2",
+    "official_source": "https://zenodo.org/records/14096541",
+    "roster": "All 32 source folders, including failures; no minimum signal-coverage gate for describing evaluation yield.",
+    "reference": "Manual event labeling informed by nasal pressure. Use the frozen project supervision rule and identical known targets for paired comparison.",
+    "fixed_model": "H64 seed 42, threshold 0.519871711730957, no fitting or calibration on this cohort",
+    "paired_comparison": "Same clock, duration, other three channels, eligibility grid and label mapping; scores on identical common valid known windows.",
+    "outputs": [
+      "Record flow from 32 candidates through overlap, input and scorable windows",
+      "Descriptive paired window F1, recall and AP; keep the source person/night as the uncertainty unit",
+      "Separate denominators for coverage, known targets and source-marked positive-window retention"
+    ],
+    "research_use": "Only derived counts, performance, reviewed code and evidence; keep APSAA raw and adapted individual waveforms private."
+  },
+  "tasks": [
+    {
+      "id": "briefing_17_external_nights",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/inference_result.json"
+    },
+    {
+      "id": "paired_apsaa_32",
+      "stage": "COMPLETE_REPLAYED",
+      "evidence": "acquisition_robustness/mentor_20261206/inference/paired_results.json"
+    },
+    {
+      "id": "real_oxygen_loss_30",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/oxygen/osasud_oxygen_30.json"
+    },
+    {
+      "id": "directed_open_search",
+      "stage": "BOUNDED_BATCH_COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/updated_search.json",
+      "new_paper_leads": 4,
+      "additional_public_original_nights": 0
+    },
+    {
+      "id": "teacher_briefing_dec6",
+      "stage": "AVAILABLE",
+      "evidence": "acquisition_robustness/mentor_20261206/导师汇报.pdf"
+    },
+    {
+      "id": "paired_bandwidth_sensitivity",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/bandwidth/results.json"
+    },
+    {
+      "id": "second_sensor_site",
+      "stage": "COMPLETE_EXPLORATORY_TWO_NIGHTS",
+      "evidence": "acquisition_robustness/mentor_20261206/second_site/second_site_results.json"
+    },
+    {
+      "id": "external_reference_replication",
+      "stage": "NEXT_IF_PRIMARY_RELEASE_FOUND",
+      "action": "Seek an independent site with paired flow and explicit scoring provenance, preferably independent or multi-expert reference. Sample a matched original only after a source clears the public-access gate. Archive unresolved leads at the reporting cutoff."
+    }
+  ],
+  "secondary_training_acquisition": {
+    "target_nights": 2000,
+    "status": "BACKLOG",
+    "admission_policy": "training_ready_v2_4h_80_80"
+  },
+  "briefing_window": {
+    "budget": "20 hours of elapsed time as supplied by the user. Tasks run concurrently.",
+    "first_priority": "Deliver the single-page verified report and paired plot as soon as ready.",
+    "parallel_search": "Prefer paired sensors or documented native failures at a different site. Record whether manual scoring used nasal pressure, thermal flow, or independent/multiple scorers. Prefer a different scoring setup for replication. Require a verified openly downloadable original manifest and manual labels before sampling.",
+    "compute_priority": "Complete matched sensor scoring, then a bandwidth sensitivity check and a small independent replication where originals are accessible.",
+    "freeze": "Reserve the final four hours before the meeting for reconciliation, plots and rehearsing the report. Hold unverified new leads for after the meeting.",
+    "stop": "A paper or abstract alone, restricted access, missing channel or reference, or an already reviewed release with unchanged evidence stops bulk download. New and existing records have separate accounting."
+  }
+}

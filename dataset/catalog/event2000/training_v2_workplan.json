@@ -1,6 +1,6 @@
 {
-  "status": "ACTIVE_DISCOVERY_AND_COMPLETE_SCOPE_REAUDIT_FINAL_HOLD",
-  "goal": 2000,
+  "status": "PRIORITIZE_REPORT_AND_PAIRED_EVALUATION",
+  "goal": "验证冻结的 TimeBase H64 在真实成人睡眠监测的不同采集条件下，哪些时段能给出呼吸事件预测、预测有多准。2026 年 12 月 6 日导师汇报为首个里程碑：用已完成去重及冻结验证的 17 个中等覆盖夜作为外部证据；优先核验 APSAA 全部 32 个候选夜，在同一受试者、同一时间、相同血氧、胸腹带及人工标签下比较鼻压与口鼻热敏。逐夜记录训练重叠、共同可评分窗口、各自覆盖率及标记阳性留存，报告配对召回率、阳性 F1、AP 和按人不确定性；以实际跑通数和明确的未完成原因交付一页中文汇报、复现代码及来源证据。之后再扩展到真实掉线、削顶和其他设备。2,000 夜扩库列为次要长期任务，原训练准入规则和数据使用条件继续适用。",
   "admitted": null,
   "remaining": null,
   "policy": "../../experiment_ready/training_ready_v2/POLICY.json",
@@ -20,431 +20,46 @@
   ],
   "tasks": [
     {
-      "id": "find_first_then_second_new_independent_cohort",
-      "priority": 1,
-      "evidence": "evidence/round275_parallel_source_search.json",
-      "current_cohort_target": 1,
-      "tracks": [
-        "manual_respiratory_events",
-        "whole_night_ahi_and_sleep_stages"
-      ],
-      "status": "DISCOVERY_IN_PROGRESS",
-      "record_level_results_by_track": {
-        "manual_respiratory_events": {
-          "new_independent_cohorts_confirmed": 0,
-          "new_original_nights_obtained_for_sampling": 0,
-          "new_original_records_finally_admitted": 0
-        },
-        "whole_night_ahi_and_sleep_stages": {
-          "new_independent_cohorts_confirmed": 0,
-          "new_original_nights_obtained_for_sampling": 0,
-          "new_original_nights_verified_for_ahi_and_stages": 0
-        }
-      }
+      "id": "briefing_17_external_nights",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/inference_result.json"
     },
     {
-      "id": "v2_reaudit_1475",
-      "status": "COMPLETE",
-      "evidence": "../../experiment_ready/training_ready_v2/README.md",
-      "automatic_dispatch": false
+      "id": "paired_apsaa_32",
+      "stage": "COMPLETE_REPLAYED",
+      "evidence": "acquisition_robustness/mentor_20261206/inference/paired_results.json"
     },
     {
-      "id": "v2_publication_readback",
-      "status": "COMPLETE",
-      "evidence": "evidence/training_v2_publication_readback.json",
-      "automatic_dispatch": false
+      "id": "real_oxygen_loss_30",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/oxygen/osasud_oxygen_30.json"
     },
     {
-      "id": "review_unpublished_round149_evidence",
-      "status": "COMPLETE",
-      "goal_count": 0,
-      "evidence": "evidence/round151_training_v2_source_reviews.json",
-      "automatic_dispatch": false
+      "id": "directed_open_search",
+      "stage": "BOUNDED_BATCH_COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/updated_search.json",
+      "new_paper_leads": 4,
+      "additional_public_original_nights": 0
     },
     {
-      "id": "reassess_held_paper_attached_originals_with_complete_quartet_and_events",
-      "status": "DREAMS_CURRENT_PROVIDER_TERMS_UNCHANGED_OTHER_SOURCES_PENDING",
-      "note": "Investigate independent public sources and explicit private-rebuild permissions; do not treat source licensing or manual clock ambiguity as resolved by user transfer permission.",
-      "latest_evidence": "evidence/round152_training_v2_source_reviews.json",
-      "automatic_dispatch": false
+      "id": "teacher_briefing_dec6",
+      "stage": "AVAILABLE",
+      "evidence": "acquisition_robustness/mentor_20261206/导师汇报.pdf"
     },
     {
-      "id": "new_primary_repository_discovery",
-      "status": "ACTIVE_CONCRETE_NATIVE_RELEASE_DISCOVERY",
-      "latest_evidence": "evidence/round275_parallel_source_search.json",
-      "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
-      "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
-      "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
-      "latest_OSF_provider_evidence": "evidence/round219_OSF_content_scope.json",
-      "latest_metadata_routing_evidence": "evidence/round240_source_screening_scope.json",
-      "latest_OSF_routing_evidence": "evidence/round219_OSF_queue_routing_scope.json",
-      "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
-      "latest_primary_content_evidence": "evidence/round275_parallel_source_search.json",
-      "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
-      "automatic_dispatch": true,
-      "source_policy": "SEARCH_POLICY.json",
-      "latest_metadata_priority_scope": "evidence/round239_metadata_priority_scope.json",
-      "latest_code_search_scope": "evidence/round244_search_scope.json",
-      "note": "Start with the provider official object listing, file manifest or archive member inventory. Link a named native signal and a human respiratory event timeline to the same original study night. Recognize embedded annotations and same-container native streams as valid layouts."
+      "id": "paired_bandwidth_sensitivity",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/bandwidth/results.json"
     },
     {
-      "id": "verify_new_candidates_in_native_clock_then_v2",
-      "status": "15THERMAL_ADAPTATIONS_FORMALLY_ADMITTED",
-      "latest_evidence": "evidence/round161_progress.json",
-      "inspector": "../../scripts/inspect_candidate_training_quality.py",
-      "automatic_dispatch": false
+      "id": "second_sensor_site",
+      "stage": "COMPLETE_EXPLORATORY_TWO_NIGHTS",
+      "evidence": "acquisition_robustness/mentor_20261206/second_site/second_site_results.json"
     },
     {
-      "id": "legacy1167_pending_batch",
-      "status": "EXCLUDED_FAILS_V2_DURATION",
-      "note": "Do not execute the old index finalizer or admit from legacy technical PASS.",
-      "evidence": "evidence/training_v2_pending_legacy1167_rejection.json",
-      "automatic_dispatch": false
-    },
-    {
-      "id": "dreem_all81_complete_archive_and_schema",
-      "status": "STOPPED_CURRENT_RELEASE_SOURCE_GATE_FAILED",
-      "latest_evidence": "evidence/round234_strategy_migration.json",
-      "goal_count": 0,
-      "current_worker_pid": null,
-      "completed_DODH_worker_pid": 3770376,
-      "completed_increment_worker_pid": 53114,
-      "automatic_dispatch": false,
-      "stopped_worker_pid": 3706532,
-      "remaining_members_not_required": 7
-    },
-    {
-      "id": "dcsm_all255_complete_edf_annotation_scope",
-      "status": "COMPLETE_ALL255_NATIVE_ANNOTATIONS_STAGE_ONLY_NO_EVENT_ADMISSION",
-      "latest_evidence": "evidence/round227_dcsm_completion_scope.json",
-      "goal_count": 0,
-      "current_worker_pid": null,
-      "completed_worker_pid": 3936809,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "isruc_all_original_annotation_scope",
-      "status": "COMPLETE_HELD_NO_NATIVE_RESPIRATORY_INTERVALS",
-      "latest_evidence": "evidence/round171_isruc_complete_annotation_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "mnc_remaining_embedded_native_annotation_scope",
-      "status": "COMPLETE_ALL68_NATIVE_TAL_HELD_NO_RESPIRATORY_INTERVALS",
-      "candidate_containers": 68,
-      "latest_evidence": "evidence/round173_fhc_complete_native_annotation_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "mendeley_swallow_sm2jjn4rjz_normal_delivery",
-      "status": "WAIT_PROVIDER_DELIVERY_RESTORATION_NO_VERIFIED_ORIGINAL",
-      "latest_evidence": "evidence/round174_training_v2_source_reviews.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "manuel_lemus_cpAp_rdata_schema",
-      "status": "HOLD_DATA_ONLY_PARSE_UNRESOLVED_NO_NATIVE_QUARTET",
-      "latest_evidence": "evidence/round175_repository_payload_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "hf_round176_priority10",
-      "status": "COMPLETE_ALL10_REVIEWED_ZERO_ADMISSIONS",
-      "latest_evidence": "evidence/round177_hf_source_reviews.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "swiss_apneasense486_author_release",
-      "status": "HOLD_PUBLIC_ORIGINAL_RELEASE_UNLOCATED",
-      "latest_evidence": "evidence/round177_training_v2_source_reviews.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "mnc_dhc827_matrix_headers_and_empty_dat",
-      "status": "COMPLETE_HEADER_SCOPE_ONLY_BIN_UNTYPED",
-      "latest_evidence": "evidence/round179_mnc_dhc_matrix_header_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "wearable_belts104_native_workbook_review",
-      "status": "COMPLETE_EXCLUDED_NO_QUARTET_EVENTS_OR_DURATION",
-      "latest_evidence": "evidence/round180_wearable_belt_all_workbooks_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "dreem31_fixed_prefix_member_schemas",
-      "status": "COMPLETE31_NOT_ADMITTED_NO_QUARTET_EVENTS_FULL_ARCHIVE_MD5_PENDING",
-      "latest_evidence": "evidence/round181_dreem_complete_prefix_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "datacite569_primary_metadata_routing",
-      "status": "PARKED_METADATA_POOL_NOT_AUTOMATIC_DOWNLOAD_QUEUE",
-      "latest_evidence": "evidence/round232_metadata_family_routing_scope.json",
-      "goal_count": 0,
-      "metadata_DOIs": 4349,
-      "families": 2997,
-      "known_families": 347,
-      "unresolved_families": 2650,
-      "historical_round182_confirmed_new_source_reviews": 3,
-      "historical_round182_explicit_alias_bindings": 9,
-      "metadata_families": 2997,
-      "required_input_snapshots": [
-        "round182/datacite_primary_discovery.json",
-        "round183/channel_metadata_discovery.json",
-        "round208/non_dataset_metadata_discovery.json",
-        "round209/non_dataset_pagination_discovery.json"
-      ],
-      "historical_round182_families": 442,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "dreem4_incremental_prefix_member_schemas_round183",
-      "status": "COMPLETE4_NOT_ADMITTED_NO_QUARTET_EVENTS",
-      "latest_evidence": "evidence/round183_dreem_increment_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "arzi2012_native_documentation_and_public_archive_schema_round184",
-      "status": "COMPLETE_SOURCE_EXCLUDED_MISSING_REQUIRED_EFFORT_CHANNELS",
-      "latest_evidence": "evidence/round184_arzi_archive_schema_review.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "osf_learning_all30_native_headers_markers_round185",
-      "status": "COMPLETE60_SIDECARS_NOT_ADMITTED_NO_QUARTET",
-      "latest_evidence": "evidence/round185_sleep_learning_native_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "dreem4_incremental_prefix_member_schemas_round186",
-      "status": "COMPLETE4_NOT_ADMITTED_NO_QUARTET_EVENTS",
-      "latest_evidence": "evidence/round186_dreem_increment_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "gamma_sleep93_native_header_scope_round187",
-      "status": "COMPLETE93_HEADERS_NOT_ADMITTED_NO_RESPIRATORY_QUARTET",
-      "latest_evidence": "evidence/round187_gamma_native_header_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "dreem_two_new_complete_schemas_round188",
-      "status": "COMPLETE_TWO_SCHEMAS_NOT_ADMITTED_NO_QUARTET_EVENTS",
-      "latest_evidence": "evidence/round188_dreem_increment_scope.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "five_new_native_recordings_review_round189",
-      "status": "COMPLETE_TWO_EDF_AND_THREE_HDF_NOT_ADMITTED",
-      "latest_evidence": "evidence/round189_training_v2_source_reviews.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "PSG_AUDIO_remaining259_hold_bounds_reconciliation_round190",
-      "status": "COMPLETE_NO_UNPROCESSED_VIABLE_THERMAL_CANDIDATE_WITHIN_EXISTING_BOUNDS",
-      "latest_evidence": "evidence/round190_psg_audio_hold_bounds_reconciliation.json",
-      "goal_count": 0,
-      "automatic_dispatch": false
-    },
-    {
-      "id": "datacite_non_dataset_primary_pagination_208",
-      "status": "COMPLETE_SPECIFIC_QUERY3117_UNIQUE_DOIS_NOT_NATIVE_VALIDATION",
-      "query": "(polysomnograph* OR polygraphy) AND NOT types.resourceTypeGeneral:Dataset",
-      "sort": "-created",
-      "page_size": 500,
-      "next_page": null,
-      "unretrieved_at_snapshot": 0,
-      "latest_evidence": "evidence/round209_non_dataset_pagination_scope.json",
-      "next_step": "Continue native-file reviews within expanded queue; do not repeat this unchanged query or call metadata pagination global dataset exhaustion.",
-      "automatic_dispatch": false
-    },
-    {
-      "id": "provider_manifest_content_queue210",
-      "status": "COMPLETE31_BOUNDED_SOURCE_DECISIONS_NOT_RAW_ADMISSIONS",
-      "latest_evidence": "evidence/round211_provider_content_queue_scope.json",
-      "remaining": 0,
-      "next_step": "Five clinicalpaper entries remain HOLD for originalaccess. Wholebatch content/provenance routing complete; no declaration that every underlying cohort was obtained.",
-      "automatic_dispatch": false
-    },
-    {
-      "id": "complete_SHHS_waveform_comparison",
-      "status": "FULL_SCOPE_PENDING_USE_TIMESTAMPED_RUNTIME_EVIDENCE",
-      "automatic_dispatch": true,
-      "evidence": "evidence/round252_reference_and_runtime.json",
-      "required_scope": {
-        "SHHS_current_frozen_references": 8080,
-        "additional_reference_views": {
-          "previously_converted": 328,
-          "held33_candidate_views": 65,
-          "quarantine2_content_group_candidate_views": 3
-        },
-        "additional_views_bound_to_current_run": false,
-        "quarantine_person_identity_resolved": false,
-        "MESA_MrOS_references": 5542,
-        "prior_public_representations": 1630,
-        "prior_public_canonical_originals": 1615,
-        "all_current_query_representations": 1108,
-        "public_inventory_not_universal_final_ceiling": true,
-        "two_old_quality_hold_reference_candidates_not_training_admitted": 2,
-        "old_negative_screen_results_count_as_new_evidence": false
-      },
-      "goal_count_contribution_new": 0,
-      "runtime_snapshot": {
-        "schema": "round250_reference_and_runtime_v1",
-        "round": 250,
-        "checked_UTC": "2026-12-03T12:56:27.206982+00:00",
-        "historical_training_quality_records": 1108,
-        "numeric_gap_to_goal": 892,
-        "new_original_records": 0,
-        "existing_record_repairs": 0,
-        "full_cross_cohort_validation_complete": false,
-        "SHHS_screen": {
-          "run_id": "36e9efe4d4e7cd6fad4d4c3bc3d40267e47906d4c61d42a19a5c15226ffb8c35",
-          "status": "RUNNING",
-          "matching_process_verified": true,
-          "workers": 4,
-          "completed_controls": 18,
-          "expected_control_batches": 18,
-          "running_batch": 0,
-          "total_query_batches": 18,
-          "completed_result_receipts_in_batch0": 478,
-          "expected_reference_rows_per_batch": 8080,
-          "review_hit_entries_in_completed_results": 0,
-          "strong_hit_entries_in_completed_results": 0,
-          "full_SHHS_comparison_complete": false,
-          "remaining_queries_and_references_not_assumed_pass": true
-        },
-        "separate_reference_preparation": {
-          "existing_frozen361_initial_pass": 328,
-          "remaining33_originals_converted": 33,
-          "remaining33_candidate_representations": 65,
-          "pilot_originals": 3,
-          "pilot_candidates": 5,
-          "new_bounded_batches_originals": [
-            20,
-            10
-          ],
-          "new_bounded_batches_candidates": [
-            40,
-            20
-          ],
-          "both_batches_exit_code": 0,
-          "all60_new_HDF_container_SHA_independently_recomputed": true,
-          "all_receipt_HDF_channel_metadata_and_clock_checks_passed": true,
-          "model_use_allowed": false,
-          "new_training_records": 0,
-          "not_yet_bound_into_running8080_plan": true,
-          "sensor_identity_resolved": false
-        },
-        "quarantine_content_audit": {
-          "original_path_entries": 3,
-          "existing_canonical_identifiers": 2,
-          "current_complete_EDF_content_groups": 2,
-          "aliases_per_content_group": [
-            1,
-            2
-          ],
-          "whole_original_bytes_hashed_in_execution": 137136724,
-          "signals_converted": false,
-          "identity_resolved": false,
-          "preferred_identity_selected": false,
-          "training_selection_evaluation_allowed": false
-        },
-        "reader_benchmark": {
-          "reference_cases": 3,
-          "window_and_native_curve_traces_bitwise_equal": true,
-          "native_peaks_checked": 19604,
-          "speedups_including_complete_read_and_hash": [
-            2.6485175989426124,
-            2.8013315343070917,
-            2.702159818698255
-          ],
-          "production_reader_changed": false,
-          "new_version_controls_passed": false,
-          "new_version_deployed": false,
-          "scope": "Three existing completed references; method candidate and resource guards require separate review and execution before replacement."
-        },
-        "MESA_MrOS_and_prior_public_reference_reaudit": "Required across original full scope; metadata inventory in progress, old negative screens not treated as completed new evidence.",
-        "evidence_bindings": {
-          "screen_runtime_inspection_SHA": "a1d772afe624ae20e79f1965c236086b8875f03587dd0632257d8685c571a491",
-          "reader_benchmark_SHA": "660c68be75e18aa1e986d477065d29ef70436a32bed13fc82c2d906f46f23dda",
-          "batch0_review_SHA": "8ba09ebf422eedd58236f73bfc0ad9e9249f409397bce84eb8e647c2b128461a",
-          "batch1_review_SHA": "6ab00d386703a24a90cbb854921fde1c77e34114731c1bdea96926e3d38cb099",
-          "pilot_review_SHA": "654884b805441e431f733eb64732019a4b0e42131df78475c1b5ebf157e0f2ac"
-        },
-        "limits": [
-          "Reference conversion and content grouping are not completed overlap screens.",
-          "Completed subset without hits cannot establish all1108 unique or independent participants.",
-          "Protected record identifiers, original file paths and per-record content fingerprints are not published."
-        ]
-      }
-    },
-    {
-      "id": "reaudit_all_current_waveform_dedup_after_phase_fix",
-      "status": "FULL_SCOPE_PENDING_USE_TIMESTAMPED_RUNTIME_EVIDENCE",
-      "automatic_dispatch": true,
-      "targets": "All current1108 exact source-bound representations; no admission gain from this audit.",
-      "references": "Preserve prior MESA/MrOS and public-reference scope, and extend SHHS to all available raw identities with unresolved identity groups kept separate.",
-      "requirements": [
-        "Pass all controls under a separately frozen phase-complete coarse wrapper with unchanged native thresholds.",
-        "Revalidate coverage and every candidate. Do not reuse old negative-screen results as new completed evidence.",
-        "Preserve exact-byte hash evidence and previously demonstrated positive matches; the new defect concerns coarse-screen false negatives."
-      ],
-      "evidence": "evidence/round252_reference_and_runtime.json",
-      "new_original_records": 0,
-      "required_scope": {
-        "SHHS_current_frozen_references": 8080,
-        "additional_reference_views": {
-          "previously_converted": 328,
-          "held33_candidate_views": 65,
-          "quarantine2_content_group_candidate_views": 3
-        },
-        "additional_views_bound_to_current_run": false,
-        "quarantine_person_identity_resolved": false,
-        "MESA_MrOS_references": 5542,
-        "prior_public_representations": 1630,
-        "prior_public_canonical_originals": 1615,
-        "all_current_query_representations": 1108,
-        "public_inventory_not_universal_final_ceiling": true,
-        "two_old_quality_hold_reference_candidates_not_training_admitted": 2,
-        "old_negative_screen_results_count_as_new_evidence": false
-      }
-    },
-    {
-      "id": "review_two_existing_isleeps_holds_under_original_QC",
-      "status": "PENDING_EVIDENCE_REVIEW_NO_REBUILD_OR_RELEASE",
-      "scope": "Exactly the2 pre-existing iSLEEPS source-qualityHOLD originals, identified in private candidate bindings; no new-record credit.",
-      "action": "Revisit the exact original HOLD trigger, continuous EDF-encoding-endpoint episode durations/proportions and association with original manual annotations. Under the previously applied source-QC criteria, determine whether an adapter or decision false positive is supported by actual original evidence.",
-      "limits": [
-        "The new any-endpoint mask has not been adopted.",
-        "Its conditional failure does not establish that all reasonable repairs are impossible.",
-        "Do not rebuild, alter masks/labels, release holds or count repairs from this task entry alone."
-      ],
-      "evidence": [
-        "evidence/isleeps_adc_candidate_results_public.json",
-        "evidence/isleeps_ADC_rule_scope_public.json",
-        "evidence/isleeps_EDF_endpoint_hardware_provenance_public.json"
-      ],
-      "new_original_records": 0,
-      "repairs_completed": 0,
-      "training_admissions": 0
+      "id": "external_reference_replication",
+      "stage": "NEXT_IF_PRIMARY_RELEASE_FOUND",
+      "action": "Seek an independent site with paired flow and explicit scoring provenance, preferably independent or multi-expert reference. Sample a matched original only after a source clears the public-access gate. Archive unresolved leads at the reporting cutoff."
     }
   ],
   "excluded": [
@@ -455,77 +70,73 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 276,
+  "latest_completed_search_round": 277,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
   "acquisition_policy": "SEARCH_POLICY.json",
   "accounting_ledger": "ACQUISITION_LEDGER.json",
   "next_steps": [
-    "Continue source-first work beyond GitHub with exact primary release identity; preserve unmatched papers even if they cite known datasets. Target2000 and4h/1440/80/80 gates remain unchanged.",
-    "Use observed ordinary public metadata/API routes for exact data statements and complete manifests; only sample when native quartet, manual intervals and access/use conditions are demonstrated.",
-    "Preserve the complete current1108-query comparison scope: SHHS8080 plus separately bound328/65/3 views, all5542MESA/MrOS references and prior1630public representations with lineage. Old negative screens are not new evidence.",
-    "Keep final admission HOLD and current final count/remaining unknown until full validation and binding checks pass. A prepared or switched runner and18controls do not complete clinical comparison.",
-    "Retain the original source-QC followup for the two existing iSLEEPS holds; the stricter any-EDF-endpoint candidate is not an adopted policy."
+    "Seek an independent site with paired flow and explicit scoring provenance, preferably independent or multi-expert reference. Sample a matched original only after a source clears the public-access gate. Archive unresolved leads at the reporting cutoff."
   ],
-  "legacy_tasks_are_historical": true,
+  "legacy_tasks_are_historical": false,
   "active_tasks": [
     {
-      "id": "frozen_model_acquisition_conditions",
-      "stage": "EXPAND_EXTERNAL_ROSTER",
-      "priority": 1,
-      "objective": "Measure frozen TimeBase performance under heterogeneous real sleep acquisition conditions",
-      "evidence": "acquisition_robustness/publication_summary.json",
-      "protocol": "acquisition_robustness/evaluation_protocol.json",
-      "report": "acquisition_robustness/README.md",
-      "next_actions": [
-        "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
-        "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
-        "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
-        "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
-      ]
+      "id": "briefing_17_external_nights",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/inference_result.json"
     },
     {
-      "id": "bounded_primary_discovery",
-      "stage": "REQUIRE_CONCRETE_NATIVE_RELEASE",
-      "evidence": "evidence/round252_source_discovery.json",
-      "next_steps": [
-        "Continue source-first work beyond GitHub with exact primary release identity; preserve unmatched papers even if they cite known datasets. Target2000 and4h/1440/80/80 gates remain unchanged.",
-        "Use observed ordinary public metadata/API routes for exact data statements and complete manifests; only sample when native quartet, manual intervals and access/use conditions are demonstrated."
-      ]
+      "id": "paired_apsaa_32",
+      "stage": "COMPLETE_REPLAYED",
+      "evidence": "acquisition_robustness/mentor_20261206/inference/paired_results.json"
     },
     {
-      "id": "phase10_and_cross_cohort_reaudit",
-      "stage": "RUNNING",
-      "evidence": "evidence/round252_reference_and_runtime.json",
-      "next_steps": [
-        "Preserve the complete current1108-query comparison scope: SHHS8080 plus separately bound328/65/3 views, all5542MESA/MrOS references and prior1630public representations with lineage. Old negative screens are not new evidence.",
-        "Keep final admission HOLD and current final count/remaining unknown until full validation and binding checks pass. A prepared or switched runner and18controls do not complete clinical comparison.",
-        "Retain the original source-QC followup for the two existing iSLEEPS holds; the stricter any-EDF-endpoint candidate is not an adopted policy."
-      ]
+      "id": "real_oxygen_loss_30",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/oxygen/osasud_oxygen_30.json"
+    },
+    {
+      "id": "directed_open_search",
+      "stage": "BOUNDED_BATCH_COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/updated_search.json",
+      "new_paper_leads": 4,
+      "additional_public_original_nights": 0
+    },
+    {
+      "id": "teacher_briefing_dec6",
+      "stage": "AVAILABLE",
+      "evidence": "acquisition_robustness/mentor_20261206/导师汇报.pdf"
+    },
+    {
+      "id": "paired_bandwidth_sensitivity",
+      "stage": "COMPLETE",
+      "evidence": "acquisition_robustness/mentor_20261206/bandwidth/results.json"
+    },
+    {
+      "id": "second_sensor_site",
+      "stage": "COMPLETE_EXPLORATORY_TWO_NIGHTS",
+      "evidence": "acquisition_robustness/mentor_20261206/second_site/second_site_results.json"
+    },
+    {
+      "id": "external_reference_replication",
+      "stage": "NEXT_IF_PRIMARY_RELEASE_FOUND",
+      "action": "Seek an independent site with paired flow and explicit scoring provenance, preferably independent or multi-expert reference. Sample a matched original only after a source clears the public-access gate. Archive unresolved leads at the reporting cutoff."
     }
   ],
   "goal_details": "GOAL_DETAILS.json",
   "goal_details_readable": "GOAL_DETAILS.md",
   "latest_supply_and_repair_audit": "evidence/round241_supply_and_repair_audit.json",
-  "current_blocker": "Final admission remainsHOLD until complete reference coverage and pending validation are resolved. No inferred permission/source-exhaustion blockage.",
+  "current_blocker": "The main report is available. Additional cross-site pairs depend on matching native recordings and scoring.",
   "reopen_triggers": [
     "A specific new public original-file manifest demonstrates the native Flow/SpO2/Thor/Abdo quartet and human respiratory-event onset/duration labels, with compatible access/use evidence.",
     "A provider publishes missing original channels/events, authoritative clock/provenance corrections, or a normally accessible official public download.",
     "A reproducible reader/clock/QC implementation defect is demonstrated against original data; retain the same policy and count a successful re-admission only as an existing-record repair."
   ],
   "next_actions": [
-    "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
-    "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
-    "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
-    "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately.",
-    "Continue source-first work beyond GitHub with exact primary release identity; preserve unmatched papers even if they cite known datasets. Target2000 and4h/1440/80/80 gates remain unchanged.",
-    "Use observed ordinary public metadata/API routes for exact data statements and complete manifests; only sample when native quartet, manual intervals and access/use conditions are demonstrated.",
-    "Preserve the complete current1108-query comparison scope: SHHS8080 plus separately bound328/65/3 views, all5542MESA/MrOS references and prior1630public representations with lineage. Old negative screens are not new evidence.",
-    "Keep final admission HOLD and current final count/remaining unknown until full validation and binding checks pass. A prepared or switched runner and18controls do not complete clinical comparison.",
-    "Retain the original source-QC followup for the two existing iSLEEPS holds; the stricter any-EDF-endpoint candidate is not an adopted policy."
+    "Seek an independent site with paired flow and explicit scoring provenance, preferably independent or multi-expert reference. Sample a matched original only after a source clears the public-access gate. Archive unresolved leads at the reporting cutoff."
   ],
-  "latest_source_screening_evidence": "acquisition_robustness/search_results.json",
+  "latest_source_screening_evidence": "acquisition_robustness/mentor_20261206/updated_search.json",
   "latest_bounded_qc_review": "evidence/round243_bounded_qc_review.json",
   "latest_blocked_audit": "evidence/round244_blocked_audit.json",
   "latest_non_github_reassessment": "evidence/round255_asia_source_access.json",
@@ -575,17 +186,6 @@
     "new_original_nights_obtained_for_sampling": 0,
     "new_original_records_finally_admitted": 0
   },
-  "near_term_cohort_milestones": {
-    "effective_round": 275,
-    "sequence": [
-      1,
-      2
-    ],
-    "new_independent_cohort_ids": [],
-    "confirmed_unique_new_cohorts": 0,
-    "current_target": 1,
-    "scope": "Credit a cohort once, from the effective round, after acquiring and validating at least one real original night against its track and verifying independence from cohorts already used. One cohort verified for both tracks receives one milestone credit."
-  },
   "acquisition_results_by_track": {
     "manual_respiratory_events": {
       "new_independent_cohorts_confirmed": 0,
@@ -610,5 +210,525 @@
       "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
       "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
     ]
+  },
+  "secondary_training_workplan": {
+    "goal": 2000,
+    "tasks": [
+      {
+        "id": "find_first_then_second_new_independent_cohort",
+        "priority": 1,
+        "evidence": "evidence/round275_parallel_source_search.json",
+        "current_cohort_target": 1,
+        "tracks": [
+          "manual_respiratory_events",
+          "whole_night_ahi_and_sleep_stages"
+        ],
+        "status": "DISCOVERY_IN_PROGRESS",
+        "record_level_results_by_track": {
+          "manual_respiratory_events": {
+            "new_independent_cohorts_confirmed": 0,
+            "new_original_nights_obtained_for_sampling": 0,
+            "new_original_records_finally_admitted": 0
+          },
+          "whole_night_ahi_and_sleep_stages": {
+            "new_independent_cohorts_confirmed": 0,
+            "new_original_nights_obtained_for_sampling": 0,
+            "new_original_nights_verified_for_ahi_and_stages": 0
+          }
+        }
+      },
+      {
+        "id": "v2_reaudit_1475",
+        "status": "COMPLETE",
+        "evidence": "../../experiment_ready/training_ready_v2/README.md",
+        "automatic_dispatch": false
+      },
+      {
+        "id": "v2_publication_readback",
+        "status": "COMPLETE",
+        "evidence": "evidence/training_v2_publication_readback.json",
+        "automatic_dispatch": false
+      },
+      {
+        "id": "review_unpublished_round149_evidence",
+        "status": "COMPLETE",
+        "goal_count": 0,
+        "evidence": "evidence/round151_training_v2_source_reviews.json",
+        "automatic_dispatch": false
+      },
+      {
+        "id": "reassess_held_paper_attached_originals_with_complete_quartet_and_events",
+        "status": "DREAMS_CURRENT_PROVIDER_TERMS_UNCHANGED_OTHER_SOURCES_PENDING",
+        "note": "Investigate independent public sources and explicit private-rebuild permissions; do not treat source licensing or manual clock ambiguity as resolved by user transfer permission.",
+        "latest_evidence": "evidence/round152_training_v2_source_reviews.json",
+        "automatic_dispatch": false
+      },
+      {
+        "id": "new_primary_repository_discovery",
+        "status": "ACTIVE_CONCRETE_NATIVE_RELEASE_DISCOVERY",
+        "latest_evidence": "evidence/round275_parallel_source_search.json",
+        "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
+        "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
+        "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
+        "latest_OSF_provider_evidence": "evidence/round219_OSF_content_scope.json",
+        "latest_metadata_routing_evidence": "evidence/round240_source_screening_scope.json",
+        "latest_OSF_routing_evidence": "evidence/round219_OSF_queue_routing_scope.json",
+        "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
+        "latest_primary_content_evidence": "evidence/round275_parallel_source_search.json",
+        "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
+        "automatic_dispatch": true,
+        "source_policy": "SEARCH_POLICY.json",
+        "latest_metadata_priority_scope": "evidence/round239_metadata_priority_scope.json",
+        "latest_code_search_scope": "evidence/round244_search_scope.json",
+        "note": "Start with the provider official object listing, file manifest or archive member inventory. Link a named native signal and a human respiratory event timeline to the same original study night. Recognize embedded annotations and same-container native streams as valid layouts."
+      },
+      {
+        "id": "verify_new_candidates_in_native_clock_then_v2",
+        "status": "15THERMAL_ADAPTATIONS_FORMALLY_ADMITTED",
+        "latest_evidence": "evidence/round161_progress.json",
+        "inspector": "../../scripts/inspect_candidate_training_quality.py",
+        "automatic_dispatch": false
+      },
+      {
+        "id": "legacy1167_pending_batch",
+        "status": "EXCLUDED_FAILS_V2_DURATION",
+        "note": "Do not execute the old index finalizer or admit from legacy technical PASS.",
+        "evidence": "evidence/training_v2_pending_legacy1167_rejection.json",
+        "automatic_dispatch": false
+      },
+      {
+        "id": "dreem_all81_complete_archive_and_schema",
+        "status": "STOPPED_CURRENT_RELEASE_SOURCE_GATE_FAILED",
+        "latest_evidence": "evidence/round234_strategy_migration.json",
+        "goal_count": 0,
+        "current_worker_pid": null,
+        "completed_DODH_worker_pid": 3770376,
+        "completed_increment_worker_pid": 53114,
+        "automatic_dispatch": false,
+        "stopped_worker_pid": 3706532,
+        "remaining_members_not_required": 7
+      },
+      {
+        "id": "dcsm_all255_complete_edf_annotation_scope",
+        "status": "COMPLETE_ALL255_NATIVE_ANNOTATIONS_STAGE_ONLY_NO_EVENT_ADMISSION",
+        "latest_evidence": "evidence/round227_dcsm_completion_scope.json",
+        "goal_count": 0,
+        "current_worker_pid": null,
+        "completed_worker_pid": 3936809,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "isruc_all_original_annotation_scope",
+        "status": "COMPLETE_HELD_NO_NATIVE_RESPIRATORY_INTERVALS",
+        "latest_evidence": "evidence/round171_isruc_complete_annotation_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "mnc_remaining_embedded_native_annotation_scope",
+        "status": "COMPLETE_ALL68_NATIVE_TAL_HELD_NO_RESPIRATORY_INTERVALS",
+        "candidate_containers": 68,
+        "latest_evidence": "evidence/round173_fhc_complete_native_annotation_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "mendeley_swallow_sm2jjn4rjz_normal_delivery",
+        "status": "WAIT_PROVIDER_DELIVERY_RESTORATION_NO_VERIFIED_ORIGINAL",
+        "latest_evidence": "evidence/round174_training_v2_source_reviews.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "manuel_lemus_cpAp_rdata_schema",
+        "status": "HOLD_DATA_ONLY_PARSE_UNRESOLVED_NO_NATIVE_QUARTET",
+        "latest_evidence": "evidence/round175_repository_payload_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "hf_round176_priority10",
+        "status": "COMPLETE_ALL10_REVIEWED_ZERO_ADMISSIONS",
+        "latest_evidence": "evidence/round177_hf_source_reviews.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "swiss_apneasense486_author_release",
+        "status": "HOLD_PUBLIC_ORIGINAL_RELEASE_UNLOCATED",
+        "latest_evidence": "evidence/round177_training_v2_source_reviews.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "mnc_dhc827_matrix_headers_and_empty_dat",
+        "status": "COMPLETE_HEADER_SCOPE_ONLY_BIN_UNTYPED",
+        "latest_evidence": "evidence/round179_mnc_dhc_matrix_header_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "wearable_belts104_native_workbook_review",
+        "status": "COMPLETE_EXCLUDED_NO_QUARTET_EVENTS_OR_DURATION",
+        "latest_evidence": "evidence/round180_wearable_belt_all_workbooks_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "dreem31_fixed_prefix_member_schemas",
+        "status": "COMPLETE31_NOT_ADMITTED_NO_QUARTET_EVENTS_FULL_ARCHIVE_MD5_PENDING",
+        "latest_evidence": "evidence/round181_dreem_complete_prefix_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "datacite569_primary_metadata_routing",
+        "status": "PARKED_METADATA_POOL_NOT_AUTOMATIC_DOWNLOAD_QUEUE",
+        "latest_evidence": "evidence/round232_metadata_family_routing_scope.json",
+        "goal_count": 0,
+        "metadata_DOIs": 4349,
+        "families": 2997,
+        "known_families": 347,
+        "unresolved_families": 2650,
+        "historical_round182_confirmed_new_source_reviews": 3,
+        "historical_round182_explicit_alias_bindings": 9,
+        "metadata_families": 2997,
+        "required_input_snapshots": [
+          "round182/datacite_primary_discovery.json",
+          "round183/channel_metadata_discovery.json",
+          "round208/non_dataset_metadata_discovery.json",
+          "round209/non_dataset_pagination_discovery.json"
+        ],
+        "historical_round182_families": 442,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "dreem4_incremental_prefix_member_schemas_round183",
+        "status": "COMPLETE4_NOT_ADMITTED_NO_QUARTET_EVENTS",
+        "latest_evidence": "evidence/round183_dreem_increment_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "arzi2012_native_documentation_and_public_archive_schema_round184",
+        "status": "COMPLETE_SOURCE_EXCLUDED_MISSING_REQUIRED_EFFORT_CHANNELS",
+        "latest_evidence": "evidence/round184_arzi_archive_schema_review.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "osf_learning_all30_native_headers_markers_round185",
+        "status": "COMPLETE60_SIDECARS_NOT_ADMITTED_NO_QUARTET",
+        "latest_evidence": "evidence/round185_sleep_learning_native_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "dreem4_incremental_prefix_member_schemas_round186",
+        "status": "COMPLETE4_NOT_ADMITTED_NO_QUARTET_EVENTS",
+        "latest_evidence": "evidence/round186_dreem_increment_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "gamma_sleep93_native_header_scope_round187",
+        "status": "COMPLETE93_HEADERS_NOT_ADMITTED_NO_RESPIRATORY_QUARTET",
+        "latest_evidence": "evidence/round187_gamma_native_header_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "dreem_two_new_complete_schemas_round188",
+        "status": "COMPLETE_TWO_SCHEMAS_NOT_ADMITTED_NO_QUARTET_EVENTS",
+        "latest_evidence": "evidence/round188_dreem_increment_scope.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "five_new_native_recordings_review_round189",
+        "status": "COMPLETE_TWO_EDF_AND_THREE_HDF_NOT_ADMITTED",
+        "latest_evidence": "evidence/round189_training_v2_source_reviews.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "PSG_AUDIO_remaining259_hold_bounds_reconciliation_round190",
+        "status": "COMPLETE_NO_UNPROCESSED_VIABLE_THERMAL_CANDIDATE_WITHIN_EXISTING_BOUNDS",
+        "latest_evidence": "evidence/round190_psg_audio_hold_bounds_reconciliation.json",
+        "goal_count": 0,
+        "automatic_dispatch": false
+      },
+      {
+        "id": "datacite_non_dataset_primary_pagination_208",
+        "status": "COMPLETE_SPECIFIC_QUERY3117_UNIQUE_DOIS_NOT_NATIVE_VALIDATION",
+        "query": "(polysomnograph* OR polygraphy) AND NOT types.resourceTypeGeneral:Dataset",
+        "sort": "-created",
+        "page_size": 500,
+        "next_page": null,
+        "unretrieved_at_snapshot": 0,
+        "latest_evidence": "evidence/round209_non_dataset_pagination_scope.json",
+        "next_step": "Continue native-file reviews within expanded queue; do not repeat this unchanged query or call metadata pagination global dataset exhaustion.",
+        "automatic_dispatch": false
+      },
+      {
+        "id": "provider_manifest_content_queue210",
+        "status": "COMPLETE31_BOUNDED_SOURCE_DECISIONS_NOT_RAW_ADMISSIONS",
+        "latest_evidence": "evidence/round211_provider_content_queue_scope.json",
+        "remaining": 0,
+        "next_step": "Five clinicalpaper entries remain HOLD for originalaccess. Wholebatch content/provenance routing complete; no declaration that every underlying cohort was obtained.",
+        "automatic_dispatch": false
+      },
+      {
+        "id": "complete_SHHS_waveform_comparison",
+        "status": "FULL_SCOPE_PENDING_USE_TIMESTAMPED_RUNTIME_EVIDENCE",
+        "automatic_dispatch": true,
+        "evidence": "evidence/round252_reference_and_runtime.json",
+        "required_scope": {
+          "SHHS_current_frozen_references": 8080,
+          "additional_reference_views": {
+            "previously_converted": 328,
+            "held33_candidate_views": 65,
+            "quarantine2_content_group_candidate_views": 3
+          },
+          "additional_views_bound_to_current_run": false,
+          "quarantine_person_identity_resolved": false,
+          "MESA_MrOS_references": 5542,
+          "prior_public_representations": 1630,
+          "prior_public_canonical_originals": 1615,
+          "all_current_query_representations": 1108,
+          "public_inventory_not_universal_final_ceiling": true,
+          "two_old_quality_hold_reference_candidates_not_training_admitted": 2,
+          "old_negative_screen_results_count_as_new_evidence": false
+        },
+        "goal_count_contribution_new": 0,
+        "runtime_snapshot": {
+          "schema": "round250_reference_and_runtime_v1",
+          "round": 250,
+          "checked_UTC": "2026-12-03T12:56:27.206982+00:00",
+          "historical_training_quality_records": 1108,
+          "numeric_gap_to_goal": 892,
+          "new_original_records": 0,
+          "existing_record_repairs": 0,
+          "full_cross_cohort_validation_complete": false,
+          "SHHS_screen": {
+            "run_id": "36e9efe4d4e7cd6fad4d4c3bc3d40267e47906d4c61d42a19a5c15226ffb8c35",
+            "status": "RUNNING",
+            "matching_process_verified": true,
+            "workers": 4,
+            "completed_controls": 18,
+            "expected_control_batches": 18,
+            "running_batch": 0,
+            "total_query_batches": 18,
+            "completed_result_receipts_in_batch0": 478,
+            "expected_reference_rows_per_batch": 8080,
+            "review_hit_entries_in_completed_results": 0,
+            "strong_hit_entries_in_completed_results": 0,
+            "full_SHHS_comparison_complete": false,
+            "remaining_queries_and_references_not_assumed_pass": true
+          },
+          "separate_reference_preparation": {
+            "existing_frozen361_initial_pass": 328,
+            "remaining33_originals_converted": 33,
+            "remaining33_candidate_representations": 65,
+            "pilot_originals": 3,
+            "pilot_candidates": 5,
+            "new_bounded_batches_originals": [
+              20,
+              10
+            ],
+            "new_bounded_batches_candidates": [
+              40,
+              20
+            ],
+            "both_batches_exit_code": 0,
+            "all60_new_HDF_container_SHA_independently_recomputed": true,
+            "all_receipt_HDF_channel_metadata_and_clock_checks_passed": true,
+            "model_use_allowed": false,
+            "new_training_records": 0,
+            "not_yet_bound_into_running8080_plan": true,
+            "sensor_identity_resolved": false
+          },
+          "quarantine_content_audit": {
+            "original_path_entries": 3,
+            "existing_canonical_identifiers": 2,
+            "current_complete_EDF_content_groups": 2,
+            "aliases_per_content_group": [
+              1,
+              2
+            ],
+            "whole_original_bytes_hashed_in_execution": 137136724,
+            "signals_converted": false,
+            "identity_resolved": false,
+            "preferred_identity_selected": false,
+            "training_selection_evaluation_allowed": false
+          },
+          "reader_benchmark": {
+            "reference_cases": 3,
+            "window_and_native_curve_traces_bitwise_equal": true,
+            "native_peaks_checked": 19604,
+            "speedups_including_complete_read_and_hash": [
+              2.6485175989426124,
+              2.8013315343070917,
+              2.702159818698255
+            ],
+            "production_reader_changed": false,
+            "new_version_controls_passed": false,
+            "new_version_deployed": false,
+            "scope": "Three existing completed references; method candidate and resource guards require separate review and execution before replacement."
+          },
+          "MESA_MrOS_and_prior_public_reference_reaudit": "Required across original full scope; metadata inventory in progress, old negative screens not treated as completed new evidence.",
+          "evidence_bindings": {
+            "screen_runtime_inspection_SHA": "a1d772afe624ae20e79f1965c236086b8875f03587dd0632257d8685c571a491",
+            "reader_benchmark_SHA": "660c68be75e18aa1e986d477065d29ef70436a32bed13fc82c2d906f46f23dda",
+            "batch0_review_SHA": "8ba09ebf422eedd58236f73bfc0ad9e9249f409397bce84eb8e647c2b128461a",
+            "batch1_review_SHA": "6ab00d386703a24a90cbb854921fde1c77e34114731c1bdea96926e3d38cb099",
+            "pilot_review_SHA": "654884b805441e431f733eb64732019a4b0e42131df78475c1b5ebf157e0f2ac"
+          },
+          "limits": [
+            "Reference conversion and content grouping are not completed overlap screens.",
+            "Completed subset without hits cannot establish all1108 unique or independent participants.",
+            "Protected record identifiers, original file paths and per-record content fingerprints are not published."
+          ]
+        }
+      },
+      {
+        "id": "reaudit_all_current_waveform_dedup_after_phase_fix",
+        "status": "FULL_SCOPE_PENDING_USE_TIMESTAMPED_RUNTIME_EVIDENCE",
+        "automatic_dispatch": true,
+        "targets": "All current1108 exact source-bound representations; no admission gain from this audit.",
+        "references": "Preserve prior MESA/MrOS and public-reference scope, and extend SHHS to all available raw identities with unresolved identity groups kept separate.",
+        "requirements": [
+          "Pass all controls under a separately frozen phase-complete coarse wrapper with unchanged native thresholds.",
+          "Revalidate coverage and every candidate. Do not reuse old negative-screen results as new completed evidence.",
+          "Preserve exact-byte hash evidence and previously demonstrated positive matches; the new defect concerns coarse-screen false negatives."
+        ],
+        "evidence": "evidence/round252_reference_and_runtime.json",
+        "new_original_records": 0,
+        "required_scope": {
+          "SHHS_current_frozen_references": 8080,
+          "additional_reference_views": {
+            "previously_converted": 328,
+            "held33_candidate_views": 65,
+            "quarantine2_content_group_candidate_views": 3
+          },
+          "additional_views_bound_to_current_run": false,
+          "quarantine_person_identity_resolved": false,
+          "MESA_MrOS_references": 5542,
+          "prior_public_representations": 1630,
+          "prior_public_canonical_originals": 1615,
+          "all_current_query_representations": 1108,
+          "public_inventory_not_universal_final_ceiling": true,
+          "two_old_quality_hold_reference_candidates_not_training_admitted": 2,
+          "old_negative_screen_results_count_as_new_evidence": false
+        }
+      },
+      {
+        "id": "review_two_existing_isleeps_holds_under_original_QC",
+        "status": "PENDING_EVIDENCE_REVIEW_NO_REBUILD_OR_RELEASE",
+        "scope": "Exactly the2 pre-existing iSLEEPS source-qualityHOLD originals, identified in private candidate bindings; no new-record credit.",
+        "action": "Revisit the exact original HOLD trigger, continuous EDF-encoding-endpoint episode durations/proportions and association with original manual annotations. Under the previously applied source-QC criteria, determine whether an adapter or decision false positive is supported by actual original evidence.",
+        "limits": [
+          "The new any-endpoint mask has not been adopted.",
+          "Its conditional failure does not establish that all reasonable repairs are impossible.",
+          "Do not rebuild, alter masks/labels, release holds or count repairs from this task entry alone."
+        ],
+        "evidence": [
+          "evidence/isleeps_adc_candidate_results_public.json",
+          "evidence/isleeps_ADC_rule_scope_public.json",
+          "evidence/isleeps_EDF_endpoint_hardware_provenance_public.json"
+        ],
+        "new_original_records": 0,
+        "repairs_completed": 0,
+        "training_admissions": 0
+      }
+    ],
+    "active_tasks": [
+      {
+        "id": "frozen_model_acquisition_conditions",
+        "stage": "EXPAND_EXTERNAL_ROSTER",
+        "priority": 1,
+        "objective": "Measure frozen TimeBase performance under heterogeneous real sleep acquisition conditions",
+        "evidence": "acquisition_robustness/publication_summary.json",
+        "protocol": "acquisition_robustness/evaluation_protocol.json",
+        "report": "acquisition_robustness/README.md",
+        "next_actions": [
+          "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
+          "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
+          "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
+          "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
+        ]
+      },
+      {
+        "id": "bounded_primary_discovery",
+        "stage": "REQUIRE_CONCRETE_NATIVE_RELEASE",
+        "evidence": "evidence/round252_source_discovery.json",
+        "next_steps": [
+          "Continue source-first work beyond GitHub with exact primary release identity; preserve unmatched papers even if they cite known datasets. Target2000 and4h/1440/80/80 gates remain unchanged.",
+          "Use observed ordinary public metadata/API routes for exact data statements and complete manifests; only sample when native quartet, manual intervals and access/use conditions are demonstrated."
+        ]
+      },
+      {
+        "id": "phase10_and_cross_cohort_reaudit",
+        "stage": "RUNNING",
+        "evidence": "evidence/round252_reference_and_runtime.json",
+        "next_steps": [
+          "Preserve the complete current1108-query comparison scope: SHHS8080 plus separately bound328/65/3 views, all5542MESA/MrOS references and prior1630public representations with lineage. Old negative screens are not new evidence.",
+          "Keep final admission HOLD and current final count/remaining unknown until full validation and binding checks pass. A prepared or switched runner and18controls do not complete clinical comparison.",
+          "Retain the original source-QC followup for the two existing iSLEEPS holds; the stricter any-EDF-endpoint candidate is not an adopted policy."
+        ]
+      }
+    ],
+    "next_steps": [
+      "Continue source-first work beyond GitHub with exact primary release identity; preserve unmatched papers even if they cite known datasets. Target2000 and4h/1440/80/80 gates remain unchanged.",
+      "Use observed ordinary public metadata/API routes for exact data statements and complete manifests; only sample when native quartet, manual intervals and access/use conditions are demonstrated.",
+      "Preserve the complete current1108-query comparison scope: SHHS8080 plus separately bound328/65/3 views, all5542MESA/MrOS references and prior1630public representations with lineage. Old negative screens are not new evidence.",
+      "Keep final admission HOLD and current final count/remaining unknown until full validation and binding checks pass. A prepared or switched runner and18controls do not complete clinical comparison.",
+      "Retain the original source-QC followup for the two existing iSLEEPS holds; the stricter any-EDF-endpoint candidate is not an adopted policy."
+    ],
+    "next_actions": [
+      "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
+      "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
+      "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
+      "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately.",
+      "Continue source-first work beyond GitHub with exact primary release identity; preserve unmatched papers even if they cite known datasets. Target2000 and4h/1440/80/80 gates remain unchanged.",
+      "Use observed ordinary public metadata/API routes for exact data statements and complete manifests; only sample when native quartet, manual intervals and access/use conditions are demonstrated.",
+      "Preserve the complete current1108-query comparison scope: SHHS8080 plus separately bound328/65/3 views, all5542MESA/MrOS references and prior1630public representations with lineage. Old negative screens are not new evidence.",
+      "Keep final admission HOLD and current final count/remaining unknown until full validation and binding checks pass. A prepared or switched runner and18controls do not complete clinical comparison.",
+      "Retain the original source-QC followup for the two existing iSLEEPS holds; the stricter any-EDF-endpoint candidate is not an adopted policy."
+    ],
+    "current_blocker": "Final admission remainsHOLD until complete reference coverage and pending validation are resolved. No inferred permission/source-exhaustion blockage.",
+    "near_term_cohort_milestones": {
+      "effective_round": 275,
+      "sequence": [
+        1,
+        2
+      ],
+      "new_independent_cohort_ids": [],
+      "confirmed_unique_new_cohorts": 0,
+      "current_target": 1,
+      "scope": "Credit a cohort once, from the effective round, after acquiring and validating at least one real original night against its track and verifying independence from cohorts already used. One cohort verified for both tracks receives one milestone credit."
+    }
+  },
+  "primary_goal_id": "frozen_timebase_real_acquisition_conditions",
+  "active_milestone": {
+    "id": "frozen_timebase_real_acquisition_conditions",
+    "objective": "验证冻结的 TimeBase H64 在真实成人睡眠监测的不同采集条件下，哪些时段能给出呼吸事件预测、预测有多准。2026 年 12 月 6 日导师汇报为首个里程碑：用已完成去重及冻结验证的 17 个中等覆盖夜作为外部证据；优先核验 APSAA 全部 32 个候选夜，在同一受试者、同一时间、相同血氧、胸腹带及人工标签下比较鼻压与口鼻热敏。逐夜记录训练重叠、共同可评分窗口、各自覆盖率及标记阳性留存，报告配对召回率、阳性 F1、AP 和按人不确定性；以实际跑通数和明确的未完成原因交付一页中文汇报、复现代码及来源证据。之后再扩展到真实掉线、削顶和其他设备。2,000 夜扩库列为次要长期任务，原训练准入规则和数据使用条件继续适用。",
+    "milestone_date": "2026-12-06",
+    "timezone": "Asia/Shanghai",
+    "worklist": "acquisition_robustness/mentor_20261206/WORKLIST.json",
+    "acceptance": [
+      "冻结模型、解码阈值、名单及各来源人工标签，保存实际训练集重叠审查和独立计算证据。",
+      "对 APSAA 32 个候选夜逐夜登记；已放行夜在相同人工标签和时间窗下配对比较鼻压与热敏，记录未放行、不能输出及标签未知的夜和窗口。",
+      "报告按夜及合并的识别性能、两种传感器可输出覆盖率和已标阳性留存；说明评分使用过鼻压、样本量及跨来源比较的局限。",
+      "首个里程碑交付可直接给导师的一页中文材料、可复现汇总和逐夜核验状态，后续扩展到真实丢失、削顶及不同设备。"
+    ],
+    "priority": 1
+  },
+  "training_acquisition_priority": "BACKLOG",
+  "reporting_milestone": {
+    "date": "2026-12-06",
+    "status": "BRIEF_AVAILABLE",
+    "report": "acquisition_robustness/mentor_20261206/README.md",
+    "worklist": "acquisition_robustness/mentor_20261206/WORKLIST.json"
   }
 }

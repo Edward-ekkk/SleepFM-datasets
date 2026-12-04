@@ -1,0 +1,1884 @@
+{
+  "status": "complete",
+  "analysis_type": "Post hoc within-record bandwidth sensitivity. Specification fixed before evaluating the reduced-pressure arm.",
+  "protocol_sha256": "282108ac20ed8a12addd05129dc235b8c3d938cf1261b8f47cfe4e4787600e77",
+  "script_sha256": "85c32a2f3528764619b33ad9ff20e1b106cd0093529f4d3cf781c5e081dd56ef",
+  "frozen_checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "frozen_threshold": 0.519871711730957,
+  "source_archive_verified_flow_members": 32,
+  "dedup_gate_sha256": "17fcb240811309c57a9bff483aac6307861c406e750bed75f51cb92e0a0a1001",
+  "paired_main_analysis_sha256": "cdc67dfdc8d3515653be3a475f69d847e5cfad51087a54f7ea4188a165dfb943",
+  "fir_coefficients_float64_sha256": "3112d3c2a43c952396ae34764a8d72b647c36c683d8531d3a0c751b9c344567a",
+  "all_nights_original_both_arms_replayed_exactly": true,
+  "nights": 32,
+  "main_windows": 74260,
+  "common_three_arm_windows": 74260,
+  "common_three_arm_positive": 18341,
+  "metrics": {
+    "pressure_50Hz": {
+      "tn": 46965,
+      "fp": 8954,
+      "fn": 2461,
+      "tp": 15880,
+      "windows": 74260,
+      "positive_windows": 18341,
+      "sensitivity": 0.8658197481053378,
+      "precision": 0.6394459209148747,
+      "specificity": 0.8398755342549045,
+      "positive_f1": 0.7356108859293573,
+      "macro_f1": 0.8136263172349335,
+      "average_precision": 0.8365025041721057
+    },
+    "pressure_10Hz": {
+      "tn": 46967,
+      "fp": 8952,
+      "fn": 2460,
+      "tp": 15881,
+      "windows": 74260,
+      "positive_windows": 18341,
+      "sensitivity": 0.8658742707595005,
+      "precision": 0.6395119397575807,
+      "specificity": 0.83991130027361,
+      "positive_f1": 0.7356742483902349,
+      "macro_f1": 0.8136727515563842,
+      "average_precision": 0.8365051929716871
+    },
+    "thermal_10Hz": {
+      "tn": 48134,
+      "fp": 7785,
+      "fn": 3514,
+      "tp": 14827,
+      "windows": 74260,
+      "positive_windows": 18341,
+      "sensitivity": 0.8084073932719045,
+      "precision": 0.6557137802936494,
+      "specificity": 0.8607807721883438,
+      "positive_f1": 0.7240983566527482,
+      "macro_f1": 0.8095284238198805,
+      "average_precision": 0.7945716423511926
+    }
+  },
+  "paired_contrasts": {
+    "pressure_50Hz_minus_pressure_10Hz": {
+      "point": {
+        "positive_f1": -6.336246087756958e-05,
+        "sensitivity": -5.452265416272528e-05,
+        "average_precision": -2.688799581429535e-06
+      },
+      "paired_cluster_percentile_95": {
+        "positive_f1": {
+          "defined_draws": 5000,
+          "interval": [
+            -0.0002687008723947726,
+            0.00012763416954438827
+          ]
+        },
+        "sensitivity": {
+          "defined_draws": 5000,
+          "interval": [
+            -0.00033035328680630914,
+            0.00017942979489476705
+          ]
+        },
+        "average_precision": {
+          "defined_draws": 5000,
+          "interval": [
+            -3.719963001971305e-05,
+            2.786673143622408e-05
+          ]
+        }
+      }
+    },
+    "pressure_10Hz_minus_thermal_10Hz": {
+      "point": {
+        "positive_f1": 0.011575891737486632,
+        "sensitivity": 0.057466877487596046,
+        "average_precision": 0.04193355062049453
+      },
+      "paired_cluster_percentile_95": {
+        "positive_f1": {
+          "defined_draws": 5000,
+          "interval": [
+            0.004960469891056282,
+            0.01937638526923196
+          ]
+        },
+        "sensitivity": {
+          "defined_draws": 5000,
+          "interval": [
+            0.04147186480568749,
+            0.0788983937818188
+          ]
+        },
+        "average_precision": {
+          "defined_draws": 5000,
+          "interval": [
+            0.033036695688831504,
+            0.054641629663949476
+          ]
+        }
+      }
+    },
+    "pressure_50Hz_minus_thermal_10Hz": {
+      "point": {
+        "positive_f1": 0.011512529276609063,
+        "sensitivity": 0.05741235483343332,
+        "average_precision": 0.0419308618209131
+      },
+      "paired_cluster_percentile_95": {
+        "positive_f1": {
+          "defined_draws": 5000,
+          "interval": [
+            0.004957662206818445,
+            0.01929304655954277
+          ]
+        },
+        "sensitivity": {
+          "defined_draws": 5000,
+          "interval": [
+            0.04145638368922409,
+            0.07888305808147811
+          ]
+        },
+        "average_precision": {
+          "defined_draws": 5000,
+          "interval": [
+            0.033051707963409754,
+            0.054610734519599094
+          ]
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "record_id": "20210919A",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2321,
+      "triple_windows": 2321,
+      "positive_windows": 206,
+      "new_pressure_probability_sha256": "904f7ea6e53b3b7a83cd0db4954e655a7cac20822ced4e72e96e423cd0fbd48f",
+      "common_window_starts_sha256": "eb7409291e77af4e2f0bc762ce9650a476bdf576c690a5659a45c6734d14ad15",
+      "common_reference_sha256": "2d1b39b2b1043906bddf023341befee46bb04d86a96e1f90cbe5b4dee3bcc583",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1745,
+          "fp": 370,
+          "fn": 33,
+          "tp": 173,
+          "windows": 2321,
+          "positive_windows": 206,
+          "sensitivity": 0.8398058252427184,
+          "precision": 0.31860036832412525,
+          "specificity": 0.8250591016548463,
+          "positive_f1": 0.46194926568758343,
+          "macro_f1": 0.6792150643875883,
+          "average_precision": 0.6224160649857722
+        },
+        "pressure_10Hz": {
+          "tn": 1745,
+          "fp": 370,
+          "fn": 33,
+          "tp": 173,
+          "windows": 2321,
+          "positive_windows": 206,
+          "sensitivity": 0.8398058252427184,
+          "precision": 0.31860036832412525,
+          "specificity": 0.8250591016548463,
+          "positive_f1": 0.46194926568758343,
+          "macro_f1": 0.6792150643875883,
+          "average_precision": 0.6228166841503885
+        },
+        "thermal_10Hz": {
+          "tn": 1784,
+          "fp": 331,
+          "fn": 40,
+          "tp": 166,
+          "windows": 2321,
+          "positive_windows": 206,
+          "sensitivity": 0.8058252427184466,
+          "precision": 0.33400402414486924,
+          "specificity": 0.8434988179669031,
+          "positive_f1": 0.4722617354196302,
+          "macro_f1": 0.689037696854268,
+          "average_precision": 0.6354770075775635
+        }
+      }
+    },
+    {
+      "record_id": "20210919B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2412,
+      "triple_windows": 2412,
+      "positive_windows": 36,
+      "new_pressure_probability_sha256": "a253ea11bec4e32a3c55afa35e8a875e2a34155b89b8e4ce7da50a5d4a925eab",
+      "common_window_starts_sha256": "6c9c101e0b77afbbee6a49953d46e298492ee9aea746a6cfd4758673cb203c1e",
+      "common_reference_sha256": "0aa47f9652f1d4343cdb0afd4577e1324c3527295f108eb9fcd5eba500a6737d",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 2312,
+          "fp": 64,
+          "fn": 23,
+          "tp": 13,
+          "windows": 2412,
+          "positive_windows": 36,
+          "sensitivity": 0.3611111111111111,
+          "precision": 0.16883116883116883,
+          "specificity": 0.9730639730639731,
+          "positive_f1": 0.23008849557522124,
+          "macro_f1": 0.6058105394454327,
+          "average_precision": 0.29478010550938927
+        },
+        "pressure_10Hz": {
+          "tn": 2312,
+          "fp": 64,
+          "fn": 23,
+          "tp": 13,
+          "windows": 2412,
+          "positive_windows": 36,
+          "sensitivity": 0.3611111111111111,
+          "precision": 0.16883116883116883,
+          "specificity": 0.9730639730639731,
+          "positive_f1": 0.23008849557522124,
+          "macro_f1": 0.6058105394454327,
+          "average_precision": 0.2929981933295475
+        },
+        "thermal_10Hz": {
+          "tn": 2319,
+          "fp": 57,
+          "fn": 25,
+          "tp": 11,
+          "windows": 2412,
+          "positive_windows": 36,
+          "sensitivity": 0.3055555555555556,
+          "precision": 0.16176470588235295,
+          "specificity": 0.976010101010101,
+          "positive_f1": 0.21153846153846154,
+          "macro_f1": 0.5970827900912646,
+          "average_precision": 0.25029299179981
+        }
+      }
+    },
+    {
+      "record_id": "20210923A",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2445,
+      "triple_windows": 2445,
+      "positive_windows": 699,
+      "new_pressure_probability_sha256": "84cdd614b08653d88b9b3603a2f7eadd4ba1a99f0279b6ff58cafd69b72d5200",
+      "common_window_starts_sha256": "d8388ec3061988eeb7f514dda9015b4415eb28cd97cddb7a688fa260a5601834",
+      "common_reference_sha256": "b16422e0f727c37a411c3b4798eaafc3ce68fa8e6d97ea1ba7cdec14dbf3b79e",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1439,
+          "fp": 307,
+          "fn": 115,
+          "tp": 584,
+          "windows": 2445,
+          "positive_windows": 699,
+          "sensitivity": 0.8354792560801144,
+          "precision": 0.6554433221099888,
+          "specificity": 0.8241695303550973,
+          "positive_f1": 0.7345911949685534,
+          "macro_f1": 0.8033562035448827,
+          "average_precision": 0.7945238933005633
+        },
+        "pressure_10Hz": {
+          "tn": 1438,
+          "fp": 308,
+          "fn": 115,
+          "tp": 584,
+          "windows": 2445,
+          "positive_windows": 699,
+          "sensitivity": 0.8354792560801144,
+          "precision": 0.6547085201793722,
+          "specificity": 0.8235967926689576,
+          "positive_f1": 0.7341294783155248,
+          "macro_f1": 0.8029544026921668,
+          "average_precision": 0.794362720128411
+        },
+        "thermal_10Hz": {
+          "tn": 1454,
+          "fp": 292,
+          "fn": 131,
+          "tp": 568,
+          "windows": 2445,
+          "positive_windows": 699,
+          "sensitivity": 0.8125894134477826,
+          "precision": 0.6604651162790698,
+          "specificity": 0.8327605956471936,
+          "positive_f1": 0.7286722257857601,
+          "macro_f1": 0.8008416667806014,
+          "average_precision": 0.7909191440167348
+        }
+      }
+    },
+    {
+      "record_id": "20210926B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2220,
+      "triple_windows": 2220,
+      "positive_windows": 311,
+      "new_pressure_probability_sha256": "e03804811807777828a3a630f7c8c3a0a41b7a2f6a7b6742b4fc452408d2db84",
+      "common_window_starts_sha256": "40e26839319a9fc7a7570781536e60ee426cf24e92e2b7d541abf4121abe2d45",
+      "common_reference_sha256": "4dbece89e1ec6e003d19d8830471d19b3723e66b32e8d008a07c9db531f04b66",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1700,
+          "fp": 209,
+          "fn": 54,
+          "tp": 257,
+          "windows": 2220,
+          "positive_windows": 311,
+          "sensitivity": 0.8263665594855305,
+          "precision": 0.5515021459227468,
+          "specificity": 0.8905185961236249,
+          "positive_f1": 0.6615186615186616,
+          "macro_f1": 0.7948597948597949,
+          "average_precision": 0.7675982740998138
+        },
+        "pressure_10Hz": {
+          "tn": 1700,
+          "fp": 209,
+          "fn": 54,
+          "tp": 257,
+          "windows": 2220,
+          "positive_windows": 311,
+          "sensitivity": 0.8263665594855305,
+          "precision": 0.5515021459227468,
+          "specificity": 0.8905185961236249,
+          "positive_f1": 0.6615186615186616,
+          "macro_f1": 0.7948597948597949,
+          "average_precision": 0.7674014357758042
+        },
+        "thermal_10Hz": {
+          "tn": 1721,
+          "fp": 188,
+          "fn": 68,
+          "tp": 243,
+          "windows": 2220,
+          "positive_windows": 311,
+          "sensitivity": 0.7813504823151125,
+          "precision": 0.5638051044083526,
+          "specificity": 0.9015191199580932,
+          "positive_f1": 0.6549865229110512,
+          "macro_f1": 0.7928799569666127,
+          "average_precision": 0.7013365857326405
+        }
+      }
+    },
+    {
+      "record_id": "20210928B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2639,
+      "triple_windows": 2639,
+      "positive_windows": 219,
+      "new_pressure_probability_sha256": "fd7b20d78fe46ab8a56e964e5eb6906c6a79298ffcee1613e8f84355e7d6592e",
+      "common_window_starts_sha256": "0ca7f5f7da07bac4edc7d15ac4c98c94f55c059a5a43b031eead9c76dec8d6eb",
+      "common_reference_sha256": "07c58aa389bfab94e0b7fee833ab4014f1d279b32e478ddf3d3d5bbd73d354c8",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 2316,
+          "fp": 104,
+          "fn": 97,
+          "tp": 122,
+          "windows": 2639,
+          "positive_windows": 219,
+          "sensitivity": 0.5570776255707762,
+          "precision": 0.5398230088495575,
+          "specificity": 0.9570247933884297,
+          "positive_f1": 0.5483146067415731,
+          "macro_f1": 0.7533627658164724,
+          "average_precision": 0.6114027229506294
+        },
+        "pressure_10Hz": {
+          "tn": 2316,
+          "fp": 104,
+          "fn": 97,
+          "tp": 122,
+          "windows": 2639,
+          "positive_windows": 219,
+          "sensitivity": 0.5570776255707762,
+          "precision": 0.5398230088495575,
+          "specificity": 0.9570247933884297,
+          "positive_f1": 0.5483146067415731,
+          "macro_f1": 0.7533627658164724,
+          "average_precision": 0.6114221528997563
+        },
+        "thermal_10Hz": {
+          "tn": 2337,
+          "fp": 83,
+          "fn": 114,
+          "tp": 105,
+          "windows": 2639,
+          "positive_windows": 219,
+          "sensitivity": 0.4794520547945205,
+          "precision": 0.5585106382978723,
+          "specificity": 0.965702479338843,
+          "positive_f1": 0.515970515970516,
+          "macro_f1": 0.7377635375993004,
+          "average_precision": 0.5792943049981637
+        }
+      }
+    },
+    {
+      "record_id": "20211001B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2263,
+      "triple_windows": 2263,
+      "positive_windows": 283,
+      "new_pressure_probability_sha256": "715cb97b7df89638a91bbce4db0be531dd8e2bc1d2c4272eb6ca4ceec4a407f1",
+      "common_window_starts_sha256": "8c21d4f30bc14f35bef42a136160130c64ad2168a73966ca01040580b7899641",
+      "common_reference_sha256": "bd08109acab2b1ee67111749565228918e734d3ba0dd641e58b412e06c65350d",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1835,
+          "fp": 145,
+          "fn": 102,
+          "tp": 181,
+          "windows": 2263,
+          "positive_windows": 283,
+          "sensitivity": 0.6395759717314488,
+          "precision": 0.5552147239263804,
+          "specificity": 0.9267676767676768,
+          "positive_f1": 0.5944170771756979,
+          "macro_f1": 0.7656793070330876,
+          "average_precision": 0.6539002386171587
+        },
+        "pressure_10Hz": {
+          "tn": 1835,
+          "fp": 145,
+          "fn": 102,
+          "tp": 181,
+          "windows": 2263,
+          "positive_windows": 283,
+          "sensitivity": 0.6395759717314488,
+          "precision": 0.5552147239263804,
+          "specificity": 0.9267676767676768,
+          "positive_f1": 0.5944170771756979,
+          "macro_f1": 0.7656793070330876,
+          "average_precision": 0.6539188772229526
+        },
+        "thermal_10Hz": {
+          "tn": 1845,
+          "fp": 135,
+          "fn": 116,
+          "tp": 167,
+          "windows": 2263,
+          "positive_windows": 283,
+          "sensitivity": 0.5901060070671378,
+          "precision": 0.5529801324503312,
+          "specificity": 0.9318181818181818,
+          "positive_f1": 0.5709401709401709,
+          "macro_f1": 0.7536253760054825,
+          "average_precision": 0.5980193449921306
+        }
+      }
+    },
+    {
+      "record_id": "20211004D",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2426,
+      "triple_windows": 2426,
+      "positive_windows": 76,
+      "new_pressure_probability_sha256": "22f97a6e3bc29a5384357474cce1b3bce7ed7e1a8e5ae64911ad00b09178868d",
+      "common_window_starts_sha256": "87a0a959bd5fe3b3e5529edf014798fa656d6824aad7e3ba6e6f0a346d4ecf1a",
+      "common_reference_sha256": "2ecc1b62a2bc01f2c3c8e8c00e742c3717a4f3cbf80337bee321062fb581d804",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 2217,
+          "fp": 133,
+          "fn": 11,
+          "tp": 65,
+          "windows": 2426,
+          "positive_windows": 76,
+          "sensitivity": 0.8552631578947368,
+          "precision": 0.3282828282828283,
+          "specificity": 0.943404255319149,
+          "positive_f1": 0.4744525547445255,
+          "macro_f1": 0.7214988854980819,
+          "average_precision": 0.5523092232532353
+        },
+        "pressure_10Hz": {
+          "tn": 2217,
+          "fp": 133,
+          "fn": 11,
+          "tp": 65,
+          "windows": 2426,
+          "positive_windows": 76,
+          "sensitivity": 0.8552631578947368,
+          "precision": 0.3282828282828283,
+          "specificity": 0.943404255319149,
+          "positive_f1": 0.4744525547445255,
+          "macro_f1": 0.7214988854980819,
+          "average_precision": 0.5521022307095693
+        },
+        "thermal_10Hz": {
+          "tn": 2248,
+          "fp": 102,
+          "fn": 11,
+          "tp": 65,
+          "windows": 2426,
+          "positive_windows": 76,
+          "sensitivity": 0.8552631578947368,
+          "precision": 0.38922155688622756,
+          "specificity": 0.9565957446808511,
+          "positive_f1": 0.5349794238683128,
+          "macro_f1": 0.7552310875036943,
+          "average_precision": 0.4957964853317355
+        }
+      }
+    },
+    {
+      "record_id": "20211005C",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2290,
+      "triple_windows": 2290,
+      "positive_windows": 409,
+      "new_pressure_probability_sha256": "048de4afb51caf6fe29b324c521d05bb83863d675d31986dfebec31a29b54b21",
+      "common_window_starts_sha256": "52a8376506f5eac08fe9732001cf2ff243f90350f0b5f9c767cdb5a82fab38d0",
+      "common_reference_sha256": "c2ad746efb465b4be8e16d7709354c1f016c65fe2af7e85af2e4148ef945a9e7",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1493,
+          "fp": 388,
+          "fn": 120,
+          "tp": 289,
+          "windows": 2290,
+          "positive_windows": 409,
+          "sensitivity": 0.706601466992665,
+          "precision": 0.42688330871491875,
+          "specificity": 0.7937267410951622,
+          "positive_f1": 0.5322283609576427,
+          "macro_f1": 0.693418130106755,
+          "average_precision": 0.564339794662276
+        },
+        "pressure_10Hz": {
+          "tn": 1495,
+          "fp": 386,
+          "fn": 120,
+          "tp": 289,
+          "windows": 2290,
+          "positive_windows": 409,
+          "sensitivity": 0.706601466992665,
+          "precision": 0.42814814814814817,
+          "specificity": 0.7947900053163212,
+          "positive_f1": 0.533210332103321,
+          "macro_f1": 0.694236744999029,
+          "average_precision": 0.5638537910862749
+        },
+        "thermal_10Hz": {
+          "tn": 1598,
+          "fp": 283,
+          "fn": 182,
+          "tp": 227,
+          "windows": 2290,
+          "positive_windows": 409,
+          "sensitivity": 0.5550122249388753,
+          "precision": 0.44509803921568625,
+          "specificity": 0.8495481127060075,
+          "positive_f1": 0.4940152339499456,
+          "macro_f1": 0.6835003785155356,
+          "average_precision": 0.4416841140919752
+        }
+      }
+    },
+    {
+      "record_id": "20211011D",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2667,
+      "triple_windows": 2667,
+      "positive_windows": 1035,
+      "new_pressure_probability_sha256": "220fae06c24b71a5c601e463c28b4fd3dfbc23028931c753182eaa2b313aed66",
+      "common_window_starts_sha256": "989c410673a8d77bc6f0c30fb078d87193235dbeb01c3810a2d53231296397c0",
+      "common_reference_sha256": "1be71f19d079506b75e927fdd7690a7f608f5fa2f205f539792e9aff0a9f787a",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1124,
+          "fp": 508,
+          "fn": 59,
+          "tp": 976,
+          "windows": 2667,
+          "positive_windows": 1035,
+          "sensitivity": 0.9429951690821256,
+          "precision": 0.6576819407008087,
+          "specificity": 0.6887254901960784,
+          "positive_f1": 0.7749106788408099,
+          "macro_f1": 0.7867448598466926,
+          "average_precision": 0.8875156765325868
+        },
+        "pressure_10Hz": {
+          "tn": 1124,
+          "fp": 508,
+          "fn": 59,
+          "tp": 976,
+          "windows": 2667,
+          "positive_windows": 1035,
+          "sensitivity": 0.9429951690821256,
+          "precision": 0.6576819407008087,
+          "specificity": 0.6887254901960784,
+          "positive_f1": 0.7749106788408099,
+          "macro_f1": 0.7867448598466926,
+          "average_precision": 0.8874256758447199
+        },
+        "thermal_10Hz": {
+          "tn": 1199,
+          "fp": 433,
+          "fn": 86,
+          "tp": 949,
+          "windows": 2667,
+          "positive_windows": 1035,
+          "sensitivity": 0.9169082125603865,
+          "precision": 0.6866859623733719,
+          "specificity": 0.7346813725490197,
+          "positive_f1": 0.7852709971038477,
+          "macro_f1": 0.8036742369818176,
+          "average_precision": 0.8556551600729523
+        }
+      }
+    },
+    {
+      "record_id": "20211019A",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2525,
+      "triple_windows": 2525,
+      "positive_windows": 860,
+      "new_pressure_probability_sha256": "b8dc338af7c61dd904999e00bbe9073a6b36f810c4e88fd624f07f20b2cff0ab",
+      "common_window_starts_sha256": "4c74c4a06bdf5a00bd06d729000d813183be12f469a5b861177339945e6a6099",
+      "common_reference_sha256": "4398d2db260ea1d8faae75891e3f0a7aed9527d1e5fb49094aba017f734cc149",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1143,
+          "fp": 522,
+          "fn": 69,
+          "tp": 791,
+          "windows": 2525,
+          "positive_windows": 860,
+          "sensitivity": 0.9197674418604651,
+          "precision": 0.6024371667936025,
+          "specificity": 0.6864864864864865,
+          "positive_f1": 0.728025770823746,
+          "macro_f1": 0.76130172795619,
+          "average_precision": 0.7886521256069
+        },
+        "pressure_10Hz": {
+          "tn": 1143,
+          "fp": 522,
+          "fn": 69,
+          "tp": 791,
+          "windows": 2525,
+          "positive_windows": 860,
+          "sensitivity": 0.9197674418604651,
+          "precision": 0.6024371667936025,
+          "specificity": 0.6864864864864865,
+          "positive_f1": 0.728025770823746,
+          "macro_f1": 0.76130172795619,
+          "average_precision": 0.7884603006376152
+        },
+        "thermal_10Hz": {
+          "tn": 1174,
+          "fp": 491,
+          "fn": 98,
+          "tp": 762,
+          "windows": 2525,
+          "positive_windows": 860,
+          "sensitivity": 0.8860465116279069,
+          "precision": 0.6081404628890662,
+          "specificity": 0.7051051051051052,
+          "positive_f1": 0.7212494084240416,
+          "macro_f1": 0.7603523174227801,
+          "average_precision": 0.7545266083721561
+        }
+      }
+    },
+    {
+      "record_id": "20211022A",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2480,
+      "triple_windows": 2480,
+      "positive_windows": 326,
+      "new_pressure_probability_sha256": "69e60c7b2cb35415e873ec9c81c36f126ab1458d21103d6a575518e48177ce95",
+      "common_window_starts_sha256": "0744a1a9b84340a1f8ad942c0522ca9bd2f61ac9904e31613114d87db22a2a6e",
+      "common_reference_sha256": "9e3f2b8b95bd6bcc8bc9c67d05daa26094aeb3d6cca41128542332bb3e18068e",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1743,
+          "fp": 411,
+          "fn": 82,
+          "tp": 244,
+          "windows": 2480,
+          "positive_windows": 326,
+          "sensitivity": 0.7484662576687117,
+          "precision": 0.37251908396946565,
+          "specificity": 0.8091922005571031,
+          "positive_f1": 0.49745158002038736,
+          "macro_f1": 0.6867755512567381,
+          "average_precision": 0.581202945758699
+        },
+        "pressure_10Hz": {
+          "tn": 1742,
+          "fp": 412,
+          "fn": 82,
+          "tp": 244,
+          "windows": 2480,
+          "positive_windows": 326,
+          "sensitivity": 0.7484662576687117,
+          "precision": 0.3719512195121951,
+          "specificity": 0.8087279480037141,
+          "positive_f1": 0.4969450101832994,
+          "macro_f1": 0.6863810018236758,
+          "average_precision": 0.5812983649848462
+        },
+        "thermal_10Hz": {
+          "tn": 1780,
+          "fp": 374,
+          "fn": 89,
+          "tp": 237,
+          "windows": 2480,
+          "positive_windows": 326,
+          "sensitivity": 0.7269938650306749,
+          "precision": 0.3878887070376432,
+          "specificity": 0.8263695450324977,
+          "positive_f1": 0.5058697972251868,
+          "macro_f1": 0.6953907773100828,
+          "average_precision": 0.5423816410812308
+        }
+      }
+    },
+    {
+      "record_id": "20211022B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2541,
+      "triple_windows": 2541,
+      "positive_windows": 337,
+      "new_pressure_probability_sha256": "118a708172abcd6e4e199a8768edc25714ffbbf954c6e51d9bc729049178c9ed",
+      "common_window_starts_sha256": "5dc183b20a807a2ff03ac2572ce22b916a3f0c886f343a0c1b60c465825c47b1",
+      "common_reference_sha256": "cd59158bd8177335b1acb2378d802e27825910ae3fb62f405d7341f0a16e91e1",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 2003,
+          "fp": 201,
+          "fn": 105,
+          "tp": 232,
+          "windows": 2541,
+          "positive_windows": 337,
+          "sensitivity": 0.6884272997032641,
+          "precision": 0.535796766743649,
+          "specificity": 0.9088021778584392,
+          "positive_f1": 0.6025974025974026,
+          "macro_f1": 0.7658163265306122,
+          "average_precision": 0.6464474697123285
+        },
+        "pressure_10Hz": {
+          "tn": 2003,
+          "fp": 201,
+          "fn": 104,
+          "tp": 233,
+          "windows": 2541,
+          "positive_windows": 337,
+          "sensitivity": 0.6913946587537092,
+          "precision": 0.5368663594470046,
+          "specificity": 0.9088021778584392,
+          "positive_f1": 0.6044098573281452,
+          "macro_f1": 0.7668303056067773,
+          "average_precision": 0.6465435491549929
+        },
+        "thermal_10Hz": {
+          "tn": 2012,
+          "fp": 192,
+          "fn": 123,
+          "tp": 214,
+          "windows": 2541,
+          "positive_windows": 337,
+          "sensitivity": 0.6350148367952523,
+          "precision": 0.5270935960591133,
+          "specificity": 0.9128856624319419,
+          "positive_f1": 0.576043068640646,
+          "macro_f1": 0.7517228479870666,
+          "average_precision": 0.5977049964275598
+        }
+      }
+    },
+    {
+      "record_id": "20211025C",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2362,
+      "triple_windows": 2362,
+      "positive_windows": 785,
+      "new_pressure_probability_sha256": "cccd0f69868af6cafe98585f5b235f2d62043ed635b8db9adeff988c2f85c6ab",
+      "common_window_starts_sha256": "b6ba27841e385a8327cedf2143feede2784ac53af1597bf767759d385c9f4cb1",
+      "common_reference_sha256": "ffa889f44ae220c7b53e56b90535cf832312d551e551f2a7da24b6fcabc9152c",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1224,
+          "fp": 353,
+          "fn": 59,
+          "tp": 726,
+          "windows": 2362,
+          "positive_windows": 785,
+          "sensitivity": 0.9248407643312102,
+          "precision": 0.6728452270620945,
+          "specificity": 0.7761572606214331,
+          "positive_f1": 0.778969957081545,
+          "macro_f1": 0.8174570065128005,
+          "average_precision": 0.8688299962789843
+        },
+        "pressure_10Hz": {
+          "tn": 1224,
+          "fp": 353,
+          "fn": 59,
+          "tp": 726,
+          "windows": 2362,
+          "positive_windows": 785,
+          "sensitivity": 0.9248407643312102,
+          "precision": 0.6728452270620945,
+          "specificity": 0.7761572606214331,
+          "positive_f1": 0.778969957081545,
+          "macro_f1": 0.8174570065128005,
+          "average_precision": 0.8689879060726233
+        },
+        "thermal_10Hz": {
+          "tn": 1246,
+          "fp": 331,
+          "fn": 94,
+          "tp": 691,
+          "windows": 2362,
+          "positive_windows": 785,
+          "sensitivity": 0.8802547770700637,
+          "precision": 0.6761252446183953,
+          "specificity": 0.7901077996195307,
+          "positive_f1": 0.7648035417819591,
+          "macro_f1": 0.8095529536129542,
+          "average_precision": 0.805075981702567
+        }
+      }
+    },
+    {
+      "record_id": "20211026B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2186,
+      "triple_windows": 2186,
+      "positive_windows": 325,
+      "new_pressure_probability_sha256": "7cf5a72bfd829136bdf05f3daa5df5dff732fc324d2f2ed123135db538693805",
+      "common_window_starts_sha256": "08127f4ca050f6a97c10ae3173ff8daaaee6620a8b478ea7a376b6536e24ce86",
+      "common_reference_sha256": "45b72525432e1331796fdf65950287dfce065d32ba42f370403d90eaa1aec5f4",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1599,
+          "fp": 262,
+          "fn": 58,
+          "tp": 267,
+          "windows": 2186,
+          "positive_windows": 325,
+          "sensitivity": 0.8215384615384616,
+          "precision": 0.504725897920605,
+          "specificity": 0.8592154755507792,
+          "positive_f1": 0.6252927400468384,
+          "macro_f1": 0.7671659834401332,
+          "average_precision": 0.7806581255336382
+        },
+        "pressure_10Hz": {
+          "tn": 1599,
+          "fp": 262,
+          "fn": 58,
+          "tp": 267,
+          "windows": 2186,
+          "positive_windows": 325,
+          "sensitivity": 0.8215384615384616,
+          "precision": 0.504725897920605,
+          "specificity": 0.8592154755507792,
+          "positive_f1": 0.6252927400468384,
+          "macro_f1": 0.7671659834401332,
+          "average_precision": 0.7808290703768189
+        },
+        "thermal_10Hz": {
+          "tn": 1633,
+          "fp": 228,
+          "fn": 70,
+          "tp": 255,
+          "windows": 2186,
+          "positive_windows": 325,
+          "sensitivity": 0.7846153846153846,
+          "precision": 0.5279503105590062,
+          "specificity": 0.8774852229983879,
+          "positive_f1": 0.6311881188118812,
+          "macro_f1": 0.7737871009323154,
+          "average_precision": 0.7457945771771719
+        }
+      }
+    },
+    {
+      "record_id": "20211104C",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2436,
+      "triple_windows": 2436,
+      "positive_windows": 1279,
+      "new_pressure_probability_sha256": "f9610022b186af58cd5bb667d3bf55555e109d4f11b3d48338e2c9444a1b7528",
+      "common_window_starts_sha256": "01988635243848ec95ca41606e2d921665c89202875bd01cd6dca92b23c5869c",
+      "common_reference_sha256": "e3efa1dad2dc16da3f704d2d2913f10dad790f4366ff3418db2b47d287d795c9",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 859,
+          "fp": 298,
+          "fn": 43,
+          "tp": 1236,
+          "windows": 2436,
+          "positive_windows": 1279,
+          "sensitivity": 0.9663799843627834,
+          "precision": 0.8057366362451108,
+          "specificity": 0.742437337942956,
+          "positive_f1": 0.8787771062922147,
+          "macro_f1": 0.8565813651907892,
+          "average_precision": 0.9367133327474692
+        },
+        "pressure_10Hz": {
+          "tn": 860,
+          "fp": 297,
+          "fn": 43,
+          "tp": 1236,
+          "windows": 2436,
+          "positive_windows": 1279,
+          "sensitivity": 0.9663799843627834,
+          "precision": 0.8062622309197651,
+          "specificity": 0.7433016421780466,
+          "positive_f1": 0.8790896159317212,
+          "macro_f1": 0.8570205361212004,
+          "average_precision": 0.9365997969878089
+        },
+        "thermal_10Hz": {
+          "tn": 894,
+          "fp": 263,
+          "fn": 72,
+          "tp": 1207,
+          "windows": 2436,
+          "positive_windows": 1279,
+          "sensitivity": 0.9437060203283816,
+          "precision": 0.8210884353741497,
+          "specificity": 0.7726879861711322,
+          "positive_f1": 0.878137504547108,
+          "macro_f1": 0.8601709661218819,
+          "average_precision": 0.9165296335497455
+        }
+      }
+    },
+    {
+      "record_id": "20211107B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2339,
+      "triple_windows": 2339,
+      "positive_windows": 695,
+      "new_pressure_probability_sha256": "9b48bedcb4921a55817d63f7424a619b8a6f205ce2f5b17dc443d75605848173",
+      "common_window_starts_sha256": "887180fc6ce1e3e6a5bc363480903fa239651882563453efbef325de780c0746",
+      "common_reference_sha256": "371010c15d55d6bf4c0eee3fac4380cb57b4b50b9f9e7c215fd5df277ca5222f",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1273,
+          "fp": 371,
+          "fn": 91,
+          "tp": 604,
+          "windows": 2339,
+          "positive_windows": 695,
+          "sensitivity": 0.8690647482014389,
+          "precision": 0.6194871794871795,
+          "specificity": 0.774330900243309,
+          "positive_f1": 0.7233532934131737,
+          "macro_f1": 0.7848814339406294,
+          "average_precision": 0.81955553727594
+        },
+        "pressure_10Hz": {
+          "tn": 1275,
+          "fp": 369,
+          "fn": 91,
+          "tp": 604,
+          "windows": 2339,
+          "positive_windows": 695,
+          "sensitivity": 0.8690647482014389,
+          "precision": 0.6207605344295992,
+          "specificity": 0.7755474452554745,
+          "positive_f1": 0.7242206235011991,
+          "macro_f1": 0.7856983516177092,
+          "average_precision": 0.8194803817843126
+        },
+        "thermal_10Hz": {
+          "tn": 1411,
+          "fp": 233,
+          "fn": 255,
+          "tp": 440,
+          "windows": 2339,
+          "positive_windows": 695,
+          "sensitivity": 0.6330935251798561,
+          "precision": 0.6537890044576523,
+          "specificity": 0.8582725060827251,
+          "positive_f1": 0.6432748538011696,
+          "macro_f1": 0.7479214148159926,
+          "average_precision": 0.6926279504320818
+        }
+      }
+    },
+    {
+      "record_id": "20211107C",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 1961,
+      "triple_windows": 1961,
+      "positive_windows": 524,
+      "new_pressure_probability_sha256": "67e88e27f5383448de345ce4a980b84d7204e7e710d6121cc68b680a8a65012d",
+      "common_window_starts_sha256": "8b9db111cba51c8f32439123c6595359a8b0093ab870be17b501b0d8285a1804",
+      "common_reference_sha256": "10e9124b969b122e5c6936788810d4435a7b9abfc33062ff7f20ff30fd08c5e3",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1063,
+          "fp": 374,
+          "fn": 117,
+          "tp": 407,
+          "windows": 1961,
+          "positive_windows": 524,
+          "sensitivity": 0.7767175572519084,
+          "precision": 0.5211267605633803,
+          "specificity": 0.7397355601948504,
+          "positive_f1": 0.6237547892720307,
+          "macro_f1": 0.7180676888660498,
+          "average_precision": 0.6448617311898821
+        },
+        "pressure_10Hz": {
+          "tn": 1063,
+          "fp": 374,
+          "fn": 117,
+          "tp": 407,
+          "windows": 1961,
+          "positive_windows": 524,
+          "sensitivity": 0.7767175572519084,
+          "precision": 0.5211267605633803,
+          "specificity": 0.7397355601948504,
+          "positive_f1": 0.6237547892720307,
+          "macro_f1": 0.7180676888660498,
+          "average_precision": 0.6448140276666879
+        },
+        "thermal_10Hz": {
+          "tn": 1117,
+          "fp": 320,
+          "fn": 184,
+          "tp": 340,
+          "windows": 1961,
+          "positive_windows": 524,
+          "sensitivity": 0.648854961832061,
+          "precision": 0.5151515151515151,
+          "specificity": 0.7773138482950591,
+          "positive_f1": 0.5743243243243243,
+          "macro_f1": 0.6951241782322863,
+          "average_precision": 0.5785241039761362
+        }
+      }
+    },
+    {
+      "record_id": "20211109B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2294,
+      "triple_windows": 2294,
+      "positive_windows": 198,
+      "new_pressure_probability_sha256": "635e1a15e6d89cb09a21be2bd54bc8477e168910eb0c31ecd72f47e99e526d12",
+      "common_window_starts_sha256": "b558666fea55786b54160c7597b15410941ffd77bd5f0a3eb10ec2e9ec02a509",
+      "common_reference_sha256": "43f77d505f761f40c6679323a98101f25f23235780f2414ad0526e6d1f892ed1",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1990,
+          "fp": 106,
+          "fn": 103,
+          "tp": 95,
+          "windows": 2294,
+          "positive_windows": 198,
+          "sensitivity": 0.4797979797979798,
+          "precision": 0.472636815920398,
+          "specificity": 0.9494274809160306,
+          "positive_f1": 0.47619047619047616,
+          "macro_f1": 0.7131489501983653,
+          "average_precision": 0.5637120474191929
+        },
+        "pressure_10Hz": {
+          "tn": 1990,
+          "fp": 106,
+          "fn": 103,
+          "tp": 95,
+          "windows": 2294,
+          "positive_windows": 198,
+          "sensitivity": 0.4797979797979798,
+          "precision": 0.472636815920398,
+          "specificity": 0.9494274809160306,
+          "positive_f1": 0.47619047619047616,
+          "macro_f1": 0.7131489501983653,
+          "average_precision": 0.5637857561703423
+        },
+        "thermal_10Hz": {
+          "tn": 2007,
+          "fp": 89,
+          "fn": 109,
+          "tp": 89,
+          "windows": 2294,
+          "positive_windows": 198,
+          "sensitivity": 0.4494949494949495,
+          "precision": 0.5,
+          "specificity": 0.9575381679389313,
+          "positive_f1": 0.4734042553191489,
+          "macro_f1": 0.7131978541553009,
+          "average_precision": 0.5228304061340774
+        }
+      }
+    },
+    {
+      "record_id": "20211111C",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2114,
+      "triple_windows": 2114,
+      "positive_windows": 483,
+      "new_pressure_probability_sha256": "e0e659811151e0c6b7b9380700617d59b92f7e243dffc21586a1e23179ba3bf0",
+      "common_window_starts_sha256": "4efbdeb471da5131a06f57e43665cd06a1049c212b3cd8d86a12c5b4cb001b3f",
+      "common_reference_sha256": "5c80b23cb621a3e148f2ea6d981c50e10d6745bc8f411277e18cb5773e2983fc",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1388,
+          "fp": 243,
+          "fn": 69,
+          "tp": 414,
+          "windows": 2114,
+          "positive_windows": 483,
+          "sensitivity": 0.8571428571428571,
+          "precision": 0.6301369863013698,
+          "specificity": 0.8510116492949111,
+          "positive_f1": 0.7263157894736842,
+          "macro_f1": 0.8126397600218163,
+          "average_precision": 0.8115340456295621
+        },
+        "pressure_10Hz": {
+          "tn": 1388,
+          "fp": 243,
+          "fn": 68,
+          "tp": 415,
+          "windows": 2114,
+          "positive_windows": 483,
+          "sensitivity": 0.8592132505175983,
+          "precision": 0.6306990881458967,
+          "specificity": 0.8510116492949111,
+          "positive_f1": 0.7274320771253286,
+          "macro_f1": 0.8133435085982976,
+          "average_precision": 0.811591162709601
+        },
+        "thermal_10Hz": {
+          "tn": 1485,
+          "fp": 146,
+          "fn": 148,
+          "tp": 335,
+          "windows": 2114,
+          "positive_windows": 483,
+          "sensitivity": 0.6935817805383023,
+          "precision": 0.6964656964656964,
+          "specificity": 0.9104843654199878,
+          "positive_f1": 0.6950207468879668,
+          "macro_f1": 0.802473608738101,
+          "average_precision": 0.7660102754360816
+        }
+      }
+    },
+    {
+      "record_id": "20211212D",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2464,
+      "triple_windows": 2464,
+      "positive_windows": 995,
+      "new_pressure_probability_sha256": "4db3817c4910e98e2ec79266ea9852d21c137039b0cac231d7a35700fedc75ec",
+      "common_window_starts_sha256": "e35479faebe68f11fccaf1a737410c966cc49d350bfd74a420d886c27c108d3e",
+      "common_reference_sha256": "cb97caaa0485edc4033054c4e30dd0cf68b0557d8e70f5a2631a836d1bc0083b",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1087,
+          "fp": 382,
+          "fn": 142,
+          "tp": 853,
+          "windows": 2464,
+          "positive_windows": 995,
+          "sensitivity": 0.857286432160804,
+          "precision": 0.6906882591093118,
+          "specificity": 0.7399591558883595,
+          "positive_f1": 0.7650224215246637,
+          "macro_f1": 0.7854022411552155,
+          "average_precision": 0.8326477967083437
+        },
+        "pressure_10Hz": {
+          "tn": 1086,
+          "fp": 383,
+          "fn": 142,
+          "tp": 853,
+          "windows": 2464,
+          "positive_windows": 995,
+          "sensitivity": 0.857286432160804,
+          "precision": 0.6901294498381877,
+          "specificity": 0.7392784206943499,
+          "positive_f1": 0.764679515912147,
+          "macro_f1": 0.7850093908815463,
+          "average_precision": 0.8325309935257075
+        },
+        "thermal_10Hz": {
+          "tn": 1095,
+          "fp": 374,
+          "fn": 191,
+          "tp": 804,
+          "windows": 2464,
+          "positive_windows": 995,
+          "sensitivity": 0.8080402010050252,
+          "precision": 0.6825127334465195,
+          "specificity": 0.7454050374404356,
+          "positive_f1": 0.7399907961343765,
+          "macro_f1": 0.7674545632214532,
+          "average_precision": 0.7860936253540568
+        }
+      }
+    },
+    {
+      "record_id": "20211214D",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2435,
+      "triple_windows": 2435,
+      "positive_windows": 431,
+      "new_pressure_probability_sha256": "a08f48c632afd6964786f32fd828939fbb2c1ff9976d4989ce0859bfb0d53014",
+      "common_window_starts_sha256": "1b1b4e4c6df85b3b0d327503895aa25b271a98c2f758e7e4be746996e6806310",
+      "common_reference_sha256": "3f90f03ae6a60913ad746dfd8abed09e2df0d536d2e4eb23d48237b9ed7d706d",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1820,
+          "fp": 184,
+          "fn": 19,
+          "tp": 412,
+          "windows": 2435,
+          "positive_windows": 431,
+          "sensitivity": 0.9559164733178654,
+          "precision": 0.6912751677852349,
+          "specificity": 0.908183632734531,
+          "positive_f1": 0.8023369036027264,
+          "macro_f1": 0.8747567942421646,
+          "average_precision": 0.9168862474522051
+        },
+        "pressure_10Hz": {
+          "tn": 1820,
+          "fp": 184,
+          "fn": 19,
+          "tp": 412,
+          "windows": 2435,
+          "positive_windows": 431,
+          "sensitivity": 0.9559164733178654,
+          "precision": 0.6912751677852349,
+          "specificity": 0.908183632734531,
+          "positive_f1": 0.8023369036027264,
+          "macro_f1": 0.8747567942421646,
+          "average_precision": 0.916832982276983
+        },
+        "thermal_10Hz": {
+          "tn": 1824,
+          "fp": 180,
+          "fn": 24,
+          "tp": 407,
+          "windows": 2435,
+          "positive_windows": 431,
+          "sensitivity": 0.9443155452436195,
+          "precision": 0.6933560477001703,
+          "specificity": 0.9101796407185628,
+          "positive_f1": 0.7996070726915521,
+          "macro_f1": 0.8733237855669598,
+          "average_precision": 0.8754447257093046
+        }
+      }
+    },
+    {
+      "record_id": "20211220D",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2565,
+      "triple_windows": 2565,
+      "positive_windows": 389,
+      "new_pressure_probability_sha256": "01d5390a70e8dacb8b311c0a7e974afcbaad0f203899586d2bce879f2eb2c5f4",
+      "common_window_starts_sha256": "74b58cfda186e708a25f08314392c1eb8a9f7abf030eadae1f596f0d6f95b4a7",
+      "common_reference_sha256": "644b8f2a5e4041fee673ab12cf01870d6c615a7c2d878045ce5ff00e55118947",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1902,
+          "fp": 274,
+          "fn": 67,
+          "tp": 322,
+          "windows": 2565,
+          "positive_windows": 389,
+          "sensitivity": 0.8277634961439588,
+          "precision": 0.540268456375839,
+          "specificity": 0.8740808823529411,
+          "positive_f1": 0.6538071065989848,
+          "macro_f1": 0.7857696570389375,
+          "average_precision": 0.7396139734744176
+        },
+        "pressure_10Hz": {
+          "tn": 1902,
+          "fp": 274,
+          "fn": 67,
+          "tp": 322,
+          "windows": 2565,
+          "positive_windows": 389,
+          "sensitivity": 0.8277634961439588,
+          "precision": 0.540268456375839,
+          "specificity": 0.8740808823529411,
+          "positive_f1": 0.6538071065989848,
+          "macro_f1": 0.7857696570389375,
+          "average_precision": 0.7399375947426089
+        },
+        "thermal_10Hz": {
+          "tn": 1941,
+          "fp": 235,
+          "fn": 94,
+          "tp": 295,
+          "windows": 2565,
+          "positive_windows": 389,
+          "sensitivity": 0.7583547557840618,
+          "precision": 0.5566037735849056,
+          "specificity": 0.8920036764705882,
+          "positive_f1": 0.6420021762785637,
+          "macro_f1": 0.7819367328792486,
+          "average_precision": 0.6885850219413484
+        }
+      }
+    },
+    {
+      "record_id": "20220105D",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2426,
+      "triple_windows": 2426,
+      "positive_windows": 933,
+      "new_pressure_probability_sha256": "0b7ccad9ef38dfa77ce62fea25b1f8e4d78f109abd80443e575d82e59e9f025c",
+      "common_window_starts_sha256": "2a4925b2c384686d875a52ca0a0f13c88e6a10585e269867369fc333e138dbb4",
+      "common_reference_sha256": "94f273ef883146ced30601be684dc0ef7b4794fbacffdc979060548c6fffaaa7",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1111,
+          "fp": 382,
+          "fn": 96,
+          "tp": 837,
+          "windows": 2426,
+          "positive_windows": 933,
+          "sensitivity": 0.8971061093247589,
+          "precision": 0.6866283839212469,
+          "specificity": 0.7441393168117884,
+          "positive_f1": 0.7778810408921933,
+          "macro_f1": 0.8004220019275782,
+          "average_precision": 0.8809072862206777
+        },
+        "pressure_10Hz": {
+          "tn": 1111,
+          "fp": 382,
+          "fn": 96,
+          "tp": 837,
+          "windows": 2426,
+          "positive_windows": 933,
+          "sensitivity": 0.8971061093247589,
+          "precision": 0.6866283839212469,
+          "specificity": 0.7441393168117884,
+          "positive_f1": 0.7778810408921933,
+          "macro_f1": 0.8004220019275782,
+          "average_precision": 0.8810086566883109
+        },
+        "thermal_10Hz": {
+          "tn": 1132,
+          "fp": 361,
+          "fn": 158,
+          "tp": 775,
+          "windows": 2426,
+          "positive_windows": 933,
+          "sensitivity": 0.8306538049303323,
+          "precision": 0.6822183098591549,
+          "specificity": 0.7582049564634963,
+          "positive_f1": 0.7491541807636539,
+          "macro_f1": 0.7813323904177594,
+          "average_precision": 0.8381482027047147
+        }
+      }
+    },
+    {
+      "record_id": "20220116A",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2052,
+      "triple_windows": 2052,
+      "positive_windows": 269,
+      "new_pressure_probability_sha256": "85ffae41eaf1de9f404631f83ec485c7d65573fb341db59a94e57be28263fd01",
+      "common_window_starts_sha256": "e65ba87a5cb11830dd124b608683c11c0e5da8f351be74f1862f17d003bed25c",
+      "common_reference_sha256": "e994cf11fe1edf46d63e2cb09da56c56138eda23b17224a5e6869ce0f55a600a",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1621,
+          "fp": 162,
+          "fn": 59,
+          "tp": 210,
+          "windows": 2052,
+          "positive_windows": 269,
+          "sensitivity": 0.7806691449814126,
+          "precision": 0.5645161290322581,
+          "specificity": 0.9091418956814358,
+          "positive_f1": 0.6552262090483619,
+          "macro_f1": 0.7957043548851397,
+          "average_precision": 0.7195081183129933
+        },
+        "pressure_10Hz": {
+          "tn": 1622,
+          "fp": 161,
+          "fn": 59,
+          "tp": 210,
+          "windows": 2052,
+          "positive_windows": 269,
+          "sensitivity": 0.7806691449814126,
+          "precision": 0.5660377358490566,
+          "specificity": 0.9097027481772294,
+          "positive_f1": 0.65625,
+          "macro_f1": 0.7963698036951501,
+          "average_precision": 0.7194089418233491
+        },
+        "thermal_10Hz": {
+          "tn": 1664,
+          "fp": 119,
+          "fn": 92,
+          "tp": 177,
+          "windows": 2052,
+          "positive_windows": 269,
+          "sensitivity": 0.6579925650557621,
+          "precision": 0.597972972972973,
+          "specificity": 0.9332585530005608,
+          "positive_f1": 0.6265486725663717,
+          "macro_f1": 0.7834636552998573,
+          "average_precision": 0.6548793070945422
+        }
+      }
+    },
+    {
+      "record_id": "20220116B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2116,
+      "triple_windows": 2116,
+      "positive_windows": 858,
+      "new_pressure_probability_sha256": "f598ab21e59c318d609efe378e41186c958b12948ebef191813eeb797a765d0d",
+      "common_window_starts_sha256": "ec72f17a92c25bef0623786ac88b2b89648c8be7dae7839be2f3893345413b3c",
+      "common_reference_sha256": "78e343e1efc4e1ebed299222c1909c9e7ac4766e25d8903f7f828b41a2dbe1f7",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 955,
+          "fp": 303,
+          "fn": 79,
+          "tp": 779,
+          "windows": 2116,
+          "positive_windows": 858,
+          "sensitivity": 0.9079254079254079,
+          "precision": 0.7199630314232902,
+          "specificity": 0.7591414944356121,
+          "positive_f1": 0.8030927835051547,
+          "macro_f1": 0.818213058419244,
+          "average_precision": 0.8400556185544411
+        },
+        "pressure_10Hz": {
+          "tn": 955,
+          "fp": 303,
+          "fn": 79,
+          "tp": 779,
+          "windows": 2116,
+          "positive_windows": 858,
+          "sensitivity": 0.9079254079254079,
+          "precision": 0.7199630314232902,
+          "specificity": 0.7591414944356121,
+          "positive_f1": 0.8030927835051547,
+          "macro_f1": 0.818213058419244,
+          "average_precision": 0.8400520380536125
+        },
+        "thermal_10Hz": {
+          "tn": 1017,
+          "fp": 241,
+          "fn": 145,
+          "tp": 713,
+          "windows": 2116,
+          "positive_windows": 858,
+          "sensitivity": 0.831002331002331,
+          "precision": 0.7473794549266247,
+          "specificity": 0.8084260731319555,
+          "positive_f1": 0.7869757174392936,
+          "macro_f1": 0.8137357926039444,
+          "average_precision": 0.8168980111385056
+        }
+      }
+    },
+    {
+      "record_id": "20220121A",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2311,
+      "triple_windows": 2311,
+      "positive_windows": 874,
+      "new_pressure_probability_sha256": "8e13dc7b2d27317133eebe8e0e764930c989a65f5b56d45c6781b232ea09f8b9",
+      "common_window_starts_sha256": "8a377c7a9b407979bcaa49945d950c4c6f36609bf7e5fc3a1160cb0f9b3c1e1d",
+      "common_reference_sha256": "6ed2fde2477992586f0e460e2d4021cd11994b8a2372af9b4bbc6e3175804d00",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1054,
+          "fp": 383,
+          "fn": 137,
+          "tp": 737,
+          "windows": 2311,
+          "positive_windows": 874,
+          "sensitivity": 0.8432494279176201,
+          "precision": 0.6580357142857143,
+          "specificity": 0.7334725121781489,
+          "positive_f1": 0.7392176529588766,
+          "macro_f1": 0.7706742754900928,
+          "average_precision": 0.8517326507264512
+        },
+        "pressure_10Hz": {
+          "tn": 1054,
+          "fp": 383,
+          "fn": 138,
+          "tp": 736,
+          "windows": 2311,
+          "positive_windows": 874,
+          "sensitivity": 0.8421052631578947,
+          "precision": 0.6577301161751564,
+          "specificity": 0.7334725121781489,
+          "positive_f1": 0.738585047666834,
+          "macro_f1": 0.770205418470161,
+          "average_precision": 0.8517094533714487
+        },
+        "thermal_10Hz": {
+          "tn": 1077,
+          "fp": 360,
+          "fn": 171,
+          "tp": 703,
+          "windows": 2311,
+          "positive_windows": 874,
+          "sensitivity": 0.8043478260869565,
+          "precision": 0.6613358419567262,
+          "specificity": 0.7494780793319415,
+          "positive_f1": 0.7258647392875581,
+          "macro_f1": 0.7640496880795333,
+          "average_precision": 0.8089960487728655
+        }
+      }
+    },
+    {
+      "record_id": "20220123A",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2517,
+      "triple_windows": 2517,
+      "positive_windows": 1064,
+      "new_pressure_probability_sha256": "ec71e55fb2d3bffc2731cb04acc15d47ed9abacdf137a2cf544b80a090491ae2",
+      "common_window_starts_sha256": "9b3aa6554a47f9e41985bce97af6e9fbf5f88541a8423a9668f23b0ba4e2fd54",
+      "common_reference_sha256": "bc8c23f20a41f12295dacf1727fb106c731726415d420ef72a93ca291c8d3247",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1178,
+          "fp": 275,
+          "fn": 11,
+          "tp": 1053,
+          "windows": 2517,
+          "positive_windows": 1064,
+          "sensitivity": 0.9896616541353384,
+          "precision": 0.7929216867469879,
+          "specificity": 0.8107364074328974,
+          "positive_f1": 0.8804347826086957,
+          "macro_f1": 0.8860917289273607,
+          "average_precision": 0.9692376319344178
+        },
+        "pressure_10Hz": {
+          "tn": 1178,
+          "fp": 275,
+          "fn": 11,
+          "tp": 1053,
+          "windows": 2517,
+          "positive_windows": 1064,
+          "sensitivity": 0.9896616541353384,
+          "precision": 0.7929216867469879,
+          "specificity": 0.8107364074328974,
+          "positive_f1": 0.8804347826086957,
+          "macro_f1": 0.8860917289273607,
+          "average_precision": 0.9692189246287436
+        },
+        "thermal_10Hz": {
+          "tn": 1194,
+          "fp": 259,
+          "fn": 26,
+          "tp": 1038,
+          "windows": 2517,
+          "positive_windows": 1064,
+          "sensitivity": 0.9755639097744361,
+          "precision": 0.8003084040092521,
+          "specificity": 0.8217481073640743,
+          "positive_f1": 0.8792884371029225,
+          "macro_f1": 0.8863333319072413,
+          "average_precision": 0.9506395502407667
+        }
+      }
+    },
+    {
+      "record_id": "20220124A",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2385,
+      "triple_windows": 2385,
+      "positive_windows": 1410,
+      "new_pressure_probability_sha256": "e06866b596ac228bee1b85b692e94e271480ca7b6ae0e9ff593108ec62e10a9d",
+      "common_window_starts_sha256": "3b6dc12fa18d952aba4b5a3645ac8d3c9ff82118764767803069bea6f9255a95",
+      "common_reference_sha256": "ed08ae467c9fc38146e01c953472c2ce1f53bac6327e2a8b18013dd6f9b34cb2",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 737,
+          "fp": 238,
+          "fn": 118,
+          "tp": 1292,
+          "windows": 2385,
+          "positive_windows": 1410,
+          "sensitivity": 0.9163120567375886,
+          "precision": 0.8444444444444444,
+          "specificity": 0.7558974358974359,
+          "positive_f1": 0.8789115646258503,
+          "macro_f1": 0.8421880227500836,
+          "average_precision": 0.9466118940102157
+        },
+        "pressure_10Hz": {
+          "tn": 737,
+          "fp": 238,
+          "fn": 118,
+          "tp": 1292,
+          "windows": 2385,
+          "positive_windows": 1410,
+          "sensitivity": 0.9163120567375886,
+          "precision": 0.8444444444444444,
+          "specificity": 0.7558974358974359,
+          "positive_f1": 0.8789115646258503,
+          "macro_f1": 0.8421880227500836,
+          "average_precision": 0.9466176205010818
+        },
+        "thermal_10Hz": {
+          "tn": 734,
+          "fp": 241,
+          "fn": 153,
+          "tp": 1257,
+          "windows": 2385,
+          "positive_windows": 1410,
+          "sensitivity": 0.8914893617021277,
+          "precision": 0.8391188251001335,
+          "specificity": 0.7528205128205128,
+          "positive_f1": 0.8645116918844566,
+          "macro_f1": 0.8264556311194571,
+          "average_precision": 0.9280660465584278
+        }
+      }
+    },
+    {
+      "record_id": "20220125B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2580,
+      "triple_windows": 2580,
+      "positive_windows": 1296,
+      "new_pressure_probability_sha256": "da3f36573666a215f37a4a3c27e6b35060abe7181640446cc1e412a0febcddf4",
+      "common_window_starts_sha256": "39f8d6842c9b72d00619228006a9412b197722793ef05758504c854d57dd4c94",
+      "common_reference_sha256": "1a6aeb8b4e5840297563554e878b1078b5a4d88976554cc6af5f86e375388f22",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1019,
+          "fp": 265,
+          "fn": 154,
+          "tp": 1142,
+          "windows": 2580,
+          "positive_windows": 1296,
+          "sensitivity": 0.8811728395061729,
+          "precision": 0.8116560056858564,
+          "specificity": 0.793613707165109,
+          "positive_f1": 0.8449870514243433,
+          "macro_f1": 0.8372269404455863,
+          "average_precision": 0.9338529784970415
+        },
+        "pressure_10Hz": {
+          "tn": 1019,
+          "fp": 265,
+          "fn": 154,
+          "tp": 1142,
+          "windows": 2580,
+          "positive_windows": 1296,
+          "sensitivity": 0.8811728395061729,
+          "precision": 0.8116560056858564,
+          "specificity": 0.793613707165109,
+          "positive_f1": 0.8449870514243433,
+          "macro_f1": 0.8372269404455863,
+          "average_precision": 0.933864553171362
+        },
+        "thermal_10Hz": {
+          "tn": 1043,
+          "fp": 241,
+          "fn": 225,
+          "tp": 1071,
+          "windows": 2580,
+          "positive_windows": 1296,
+          "sensitivity": 0.8263888888888888,
+          "precision": 0.8163109756097561,
+          "specificity": 0.8123052959501558,
+          "positive_f1": 0.821319018404908,
+          "macro_f1": 0.8193585687635825,
+          "average_precision": 0.9100485482103705
+        }
+      }
+    },
+    {
+      "record_id": "20220130C",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2213,
+      "triple_windows": 2213,
+      "positive_windows": 391,
+      "new_pressure_probability_sha256": "4003254358270985119097b20f6c021bbb3a194a81163219b128194ca481939b",
+      "common_window_starts_sha256": "a60c5a94b9cd02a205eac8a2062bd5cf8de12544e6450cca0e093d55ecd17251",
+      "common_reference_sha256": "944793a0bf8eb3d3a21dac68a90d51cbeb09af6709c569c6507db1c0b575c243",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1550,
+          "fp": 272,
+          "fn": 104,
+          "tp": 287,
+          "windows": 2213,
+          "positive_windows": 391,
+          "sensitivity": 0.7340153452685422,
+          "precision": 0.5134168157423972,
+          "specificity": 0.8507135016465422,
+          "positive_f1": 0.6042105263157894,
+          "macro_f1": 0.7480201078069166,
+          "average_precision": 0.6777157328449148
+        },
+        "pressure_10Hz": {
+          "tn": 1549,
+          "fp": 273,
+          "fn": 105,
+          "tp": 286,
+          "windows": 2213,
+          "positive_windows": 391,
+          "sensitivity": 0.731457800511509,
+          "precision": 0.5116279069767442,
+          "specificity": 0.8501646542261251,
+          "positive_f1": 0.6021052631578947,
+          "macro_f1": 0.7466797892314214,
+          "average_precision": 0.6777128347124409
+        },
+        "thermal_10Hz": {
+          "tn": 1593,
+          "fp": 229,
+          "fn": 129,
+          "tp": 262,
+          "windows": 2213,
+          "positive_windows": 391,
+          "sensitivity": 0.670076726342711,
+          "precision": 0.5336048879837068,
+          "specificity": 0.8743139407244785,
+          "positive_f1": 0.5941043083900227,
+          "macro_f1": 0.7465442535178104,
+          "average_precision": 0.627802277021221
+        }
+      }
+    },
+    {
+      "record_id": "20220206C",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 964,
+      "triple_windows": 964,
+      "positive_windows": 167,
+      "new_pressure_probability_sha256": "5a32d976ffd8cced2a35cadc5a010112e004d85a0fe9ce1c49f6645a4ed309a7",
+      "common_window_starts_sha256": "7733ae4e5749afa3e8fed3bbf9483682a7f728bb7ef874eaa4c532e1d6a9da1c",
+      "common_reference_sha256": "2a327f8a52b7070333c556702a6f2adce79e9ef67b6af54a288304b240f6d1f6",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 665,
+          "fp": 132,
+          "fn": 24,
+          "tp": 143,
+          "windows": 964,
+          "positive_windows": 167,
+          "sensitivity": 0.8562874251497006,
+          "precision": 0.52,
+          "specificity": 0.8343789209535759,
+          "positive_f1": 0.6470588235294118,
+          "macro_f1": 0.7710395059773574,
+          "average_precision": 0.7855233871482992
+        },
+        "pressure_10Hz": {
+          "tn": 665,
+          "fp": 132,
+          "fn": 24,
+          "tp": 143,
+          "windows": 964,
+          "positive_windows": 167,
+          "sensitivity": 0.8562874251497006,
+          "precision": 0.52,
+          "specificity": 0.8343789209535759,
+          "positive_f1": 0.6470588235294118,
+          "macro_f1": 0.7710395059773574,
+          "average_precision": 0.7847009150623461
+        },
+        "thermal_10Hz": {
+          "tn": 705,
+          "fp": 92,
+          "fn": 34,
+          "tp": 133,
+          "windows": 964,
+          "positive_windows": 167,
+          "sensitivity": 0.7964071856287425,
+          "precision": 0.5911111111111111,
+          "specificity": 0.8845671267252195,
+          "positive_f1": 0.6785714285714286,
+          "macro_f1": 0.7982700892857143,
+          "average_precision": 0.7549835728034958
+        }
+      }
+    },
+    {
+      "record_id": "20220211B",
+      "verified_original_probability_hashes": true,
+      "original_known_pair_windows": 2311,
+      "triple_windows": 2311,
+      "positive_windows": 178,
+      "new_pressure_probability_sha256": "4f5711d363cb8cca497672cf18495d57669a9e0737c839ce76cb3a709e6bca63",
+      "common_window_starts_sha256": "4e512bbe4a239e7ba55828401eeb053a15e6727b618e3e0372ae4c72cedc8709",
+      "common_reference_sha256": "c6e584feac523a6e75be91d73ec4efa5eac27f99824056f6e6ef6f319e859bdf",
+      "metrics": {
+        "pressure_50Hz": {
+          "tn": 1800,
+          "fp": 333,
+          "fn": 41,
+          "tp": 137,
+          "windows": 2311,
+          "positive_windows": 178,
+          "sensitivity": 0.7696629213483146,
+          "precision": 0.29148936170212764,
+          "specificity": 0.8438818565400844,
+          "positive_f1": 0.4228395061728395,
+          "macro_f1": 0.6643638899762033,
+          "average_precision": 0.5804315451642923
+        },
+        "pressure_10Hz": {
+          "tn": 1800,
+          "fp": 333,
+          "fn": 40,
+          "tp": 138,
+          "windows": 2311,
+          "positive_windows": 178,
+          "sensitivity": 0.7752808988764045,
+          "precision": 0.2929936305732484,
+          "specificity": 0.8438818565400844,
+          "positive_f1": 0.4252696456086287,
+          "macro_f1": 0.6656929652659302,
+          "average_precision": 0.5803909355027483
+        },
+        "thermal_10Hz": {
+          "tn": 1851,
+          "fp": 282,
+          "fn": 57,
+          "tp": 121,
+          "windows": 2311,
+          "positive_windows": 178,
+          "sensitivity": 0.6797752808988764,
+          "precision": 0.3002481389578164,
+          "specificity": 0.8677918424753868,
+          "positive_f1": 0.4165232358003442,
+          "macro_f1": 0.6663165547969798,
+          "average_precision": 0.539464911037948
+        }
+      }
+    }
+  ],
+  "interpretation": "Changing the nominal sampling rate of pressure cannot reproduce thermistor physiology, device-specific analog filtering, or scoring from pressure."
+}
