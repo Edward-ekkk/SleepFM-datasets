@@ -12,8 +12,8 @@
   "since_cutover": {
     "new_original_records": 0,
     "existing_record_repairs": 0,
-    "excluded_sources": 28,
-    "freshly_discovered_excluded_sources": 25,
+    "excluded_sources": 30,
+    "freshly_discovered_excluded_sources": 27,
     "carryover_sources_closed_without_redownload": 3,
     "source_confirmation_passed": 0,
     "native_sample_passed": 0,
@@ -21,7 +21,7 @@
     "related_artifacts_stopped_without_distinct_source_credit": 46,
     "tracked_known_source_hits_skipped": 74,
     "new_source_holds": 5,
-    "new_alias_routes": 16
+    "new_alias_routes": 19
   },
   "excluded_source_ids": [
     "PRIMARY-SNOREFOX_SCREENING_3364",
@@ -51,7 +51,9 @@
     "PRIMARY260_DORMOTECH_VLAB_03250",
     "PRIMARY261_WROCLAW_199_2023_03775",
     "PRIMARY261_ZHONGSHAN_PSG884_CRJ70188",
-    "PRIMARY262_SOMNIA_2017_SUBSET_198"
+    "PRIMARY262_SOMNIA_2017_SUBSET_198",
+    "PRIMARY263_SLEEP_REVOLUTION_ISRCTN17539031",
+    "PRIMARY263_SLEEP_REVOLUTION_50X10_PSG"
   ],
   "source_exclusions_evidence": [
     "evidence/round234_source_screening_scope.json",
@@ -76,7 +78,8 @@
     "evidence/round259_provider_access_and_study_identity.json",
     "evidence/round260_control_bindings_and_publication_access.json",
     "evidence/round261_shhs_batch12_and_source_routes.json",
-    "evidence/round262_non_github_primary_sources.json"
+    "evidence/round262_non_github_primary_sources.json",
+    "evidence/round263_additional_shhs_first_batch_and_access.json"
   ],
   "count_scope": "No historical exclusions, stopped old jobs, aliases or unresolved metadata included in new exclusion counter. Repairs are not new acquisition discovery. Records admitted only from registry.",
   "related_artifact_ids": [
@@ -513,6 +516,18 @@
       "native_sample_passed": 0,
       "bulk_batches_started": 0,
       "evidence": "evidence/round262_non_github_primary_sources.json"
+    },
+    {
+      "round": 263,
+      "checked_UTC": "2026-12-04T06:17:07.051376+00:00",
+      "new_original_records": 0,
+      "existing_record_repairs": 0,
+      "new_distinct_source_exclusions": 2,
+      "new_alias_routes": 3,
+      "source_confirmation_passed": 0,
+      "native_sample_passed": 0,
+      "bulk_batches_started": 0,
+      "evidence": "evidence/round263_additional_shhs_first_batch_and_access.json"
     }
   ],
   "held_source_ids": [
