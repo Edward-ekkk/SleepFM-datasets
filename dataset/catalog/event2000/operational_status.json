@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_DISCOVERY_AND_FINAL_VALIDATION_HOLD",
-  "checked_at_UTC": "2026-12-04T09:23:10.256936+00:00",
+  "checked_at_UTC": "2026-12-04T09:58:34.103917+00:00",
   "goal_completed": false,
   "target_event_records": 2000,
   "admitted_event_records_at_check": null,
@@ -8,7 +8,7 @@
   "inference_records_not_target": 1613,
   "source_scope": "public_download_without_individual_application_or_research_authorization",
   "count_unit": "unique canonical original acquisition record/night usable for respiratory-event supervision; no windows, versions, mirrors, features or predictions",
-  "worklist_entries_including_aliases": 1715,
+  "worklist_entries_including_aliases": 1721,
   "pending_GitHub_candidates": 0,
   "known_acquisition_jobs_running": 0,
   "consecutive_no_progress_goal_turns": 0,
@@ -24,12 +24,12 @@
   "resume_procedure": "On a resumed goal, audit blockers afresh. Bind specific new source evidence before reopening a held item; predeclare at most3 samples and then at most20 originals per passing batch. Do not lower the policy or count metadata.",
   "scope_change_requested": false,
   "permission_request_pending": false,
-  "goal_engine_status_confirmed": "active",
+  "goal_engine_status_confirmed": "paused",
   "resumption_evidence": "evidence/github_round116_117_source_reviews.json",
-  "current_action": "Finish the remaining cross-cohort comparisons and trace independent primary releases.",
+  "current_action": "Check official manifests for paired signal and human event files and verify new independent cohorts.",
   "next_queue": "training_v2_workplan.json",
   "completed_primary_reviews_round120": 6,
-  "latest_review_evidence": "evidence/round272_primary_release_and_cross_cohort_checks.json",
+  "latest_review_evidence": "evidence/round273_manifest_first_discovery.json",
   "known_validation_jobs_running": null,
   "known_queue_coordinators_running": 0,
   "old_workers_OS_stopped": true,
@@ -38,7 +38,7 @@
   "user_authorized_required_file_transfers": true,
   "search_not_limited_to_GitHub": true,
   "old_dedup_workers_OS_stopped": true,
-  "latest_acquisition_evidence": "evidence/round234_strategy_migration.json",
+  "latest_acquisition_evidence": "evidence/round273_manifest_first_discovery.json",
   "historical_pending_original_candidates_before_v2": 10,
   "historical_repository_reviews_count_before_round155": 258,
   "pending_prioritized_HF_candidates": 0,
@@ -104,5 +104,10 @@
     "missing_AIRFLOW_views": 0,
     "latest_status": "CONTAINER_AND_CHANNEL_COVERAGE_PASS_SCREEN_PENDING",
     "evidence": "evidence/round256_cross_cohort_validation.json"
+  },
+  "acquisition_round_metrics": {
+    "new_independent_cohorts_confirmed": 0,
+    "new_original_nights_obtained_for_sampling": 0,
+    "new_original_records_finally_admitted": 0
   }
 }
