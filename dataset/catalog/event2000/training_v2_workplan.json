@@ -20,6 +20,29 @@
   ],
   "tasks": [
     {
+      "id": "find_first_then_second_new_independent_cohort",
+      "priority": 1,
+      "evidence": "evidence/round275_parallel_source_search.json",
+      "current_cohort_target": 1,
+      "tracks": [
+        "manual_respiratory_events",
+        "whole_night_ahi_and_sleep_stages"
+      ],
+      "status": "DISCOVERY_IN_PROGRESS",
+      "record_level_results_by_track": {
+        "manual_respiratory_events": {
+          "new_independent_cohorts_confirmed": 0,
+          "new_original_nights_obtained_for_sampling": 0,
+          "new_original_records_finally_admitted": 0
+        },
+        "whole_night_ahi_and_sleep_stages": {
+          "new_independent_cohorts_confirmed": 0,
+          "new_original_nights_obtained_for_sampling": 0,
+          "new_original_nights_verified_for_ahi_and_stages": 0
+        }
+      }
+    },
+    {
       "id": "v2_reaudit_1475",
       "status": "COMPLETE",
       "evidence": "../../experiment_ready/training_ready_v2/README.md",
@@ -48,7 +71,7 @@
     {
       "id": "new_primary_repository_discovery",
       "status": "ACTIVE_CONCRETE_NATIVE_RELEASE_DISCOVERY",
-      "latest_evidence": "evidence/round274_manifest_first_discovery.json",
+      "latest_evidence": "evidence/round275_parallel_source_search.json",
       "metadata_queue": "evidence/round182_datacite_discovery_and_routing.json",
       "latest_channel_metadata_evidence": "evidence/round183_channel_discovery_and_aliases.json",
       "latest_OSF_metadata_evidence": "evidence/round186_osf_discovery_and_manifests.json",
@@ -56,7 +79,7 @@
       "latest_metadata_routing_evidence": "evidence/round240_source_screening_scope.json",
       "latest_OSF_routing_evidence": "evidence/round219_OSF_queue_routing_scope.json",
       "latest_OSF_archive_review": "evidence/round217_OSF_archive_scope.json",
-      "latest_primary_content_evidence": "evidence/round274_manifest_first_discovery.json",
+      "latest_primary_content_evidence": "evidence/round275_parallel_source_search.json",
       "latest_description_priority_evidence": "evidence/round231_discovery_priority_scope.json",
       "automatic_dispatch": true,
       "source_policy": "SEARCH_POLICY.json",
@@ -432,7 +455,7 @@
     "duplicate_releases"
   ],
   "old_download_workers": "The reviewed next7 download, native-candidate and coordinator jobs completed. Both obsolete dedup workers remain OS-stopped. No automatic admission/publication.",
-  "latest_completed_search_round": 274,
+  "latest_completed_search_round": 275,
   "github_pending_queue": "evidence/github_round169_pending_candidates.json",
   "latest_completed_recovery_round": 161,
   "latest_recovery_evidence": "evidence/round161_progress.json",
@@ -483,7 +506,7 @@
     "Keep final admission HOLD and current final count/remaining unknown until full validation and binding checks pass. A prepared or switched runner and18controls do not complete clinical comparison.",
     "Retain the original source-QC followup for the two existing iSLEEPS holds; the stricter any-EDF-endpoint candidate is not an adopted policy."
   ],
-  "latest_source_screening_evidence": "evidence/round274_manifest_first_discovery.json",
+  "latest_source_screening_evidence": "evidence/round275_parallel_source_search.json",
   "latest_bounded_qc_review": "evidence/round243_bounded_qc_review.json",
   "latest_blocked_audit": "evidence/round244_blocked_audit.json",
   "latest_non_github_reassessment": "evidence/round255_asia_source_access.json",
@@ -532,5 +555,28 @@
     "new_independent_cohorts_confirmed": 0,
     "new_original_nights_obtained_for_sampling": 0,
     "new_original_records_finally_admitted": 0
+  },
+  "near_term_cohort_milestones": {
+    "effective_round": 275,
+    "sequence": [
+      1,
+      2
+    ],
+    "new_independent_cohort_ids": [],
+    "confirmed_unique_new_cohorts": 0,
+    "current_target": 1,
+    "scope": "Credit a cohort once, from the effective round, after acquiring and validating at least one real original night against its track and verifying independence from cohorts already used. One cohort verified for both tracks receives one milestone credit."
+  },
+  "acquisition_results_by_track": {
+    "manual_respiratory_events": {
+      "new_independent_cohorts_confirmed": 0,
+      "new_original_nights_obtained_for_sampling": 0,
+      "new_original_records_finally_admitted": 0
+    },
+    "whole_night_ahi_and_sleep_stages": {
+      "new_independent_cohorts_confirmed": 0,
+      "new_original_nights_obtained_for_sampling": 0,
+      "new_original_nights_verified_for_ahi_and_stages": 0
+    }
   }
 }

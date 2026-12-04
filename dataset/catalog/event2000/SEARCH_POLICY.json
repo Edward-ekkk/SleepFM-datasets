@@ -87,5 +87,48 @@
       "new_original_records_finally_admitted": "New unique original nights admitted through the final training registry after all existing record-level checks."
     },
     "existing_data": "Report baseline repairs, overlap screening, and exclusions separately from new acquisition results."
+  },
+  "near_term_cohort_milestones": {
+    "sequence": [
+      1,
+      2
+    ],
+    "effective_round": 275,
+    "minimum_native_verified_original_nights_per_cohort": 1,
+    "cohort_eligibility": "Independent of previously used cohorts; verify native paired signals and track labels.",
+    "cross_track_identity": "One canonical acquisition cohort per milestone credit."
+  },
+  "independent_acquisition_tracks": {
+    "manual_respiratory_events": {
+      "policy": "training_ready_v2_4h_80_80",
+      "long_term_target_final_original_nights": 2000
+    },
+    "whole_night_ahi_and_sleep_stages": {
+      "checks": [
+        "application_free_compatible_use",
+        "adult_original_night",
+        "measured_flow_spo2_thor_abdo",
+        "official_whole_night_ahi",
+        "same_night_synchronized_stages",
+        "unique_original_identity"
+      ],
+      "sample_checks": [
+        "native_original_integrity",
+        "adult_native_quartet",
+        "official_ahi_linked_to_original_night",
+        "scored_sleep_stage_clock_alignment",
+        "original_identity_and_dedup",
+        "waveform_and_label_read",
+        "signal_window_coverage"
+      ],
+      "minimum_signal_window_coverage": 0.8,
+      "coverage_definition": "Valid native-quartet 80 s input windows / all possible 80 s windows at 10 s stride after trimming 900 s at each end, following the event training policy input geometry. Event target duration, event-supervised window counts and event-label coverage are inapplicable to this night-level label.",
+      "preflight": "ahi_stage_gate.py",
+      "labels": "Official numeric full-night AHI with units/denominator and provider staging with scored epoch times or epoch origin/length aligned to the native recording.",
+      "source_confirmation": "Demonstrate native quartet, labels and same-night linkage using provider files, documentation, access and original cohort identity.",
+      "record_verification": "Read the complete original and both provider label sources, verify record identity, quartet integrity, timing, stage alignment and AHI semantics. Count each canonical night once.",
+      "sample_selection": "Pilot up to three representative original nights per released format before bulk acquisition.",
+      "counts_toward_event_target": false
+    }
   }
 }

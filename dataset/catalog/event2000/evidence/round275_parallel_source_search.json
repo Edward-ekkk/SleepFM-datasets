@@ -1,0 +1,713 @@
+{
+  "primary_manifest_audit": {
+    "workbook_and_quartet_checks": {
+      "checked_utc": "2026-12-04T17:04:04.859109+00:00",
+      "reviews": [
+        {
+          "work_id": "DC-29bf1679ac4f",
+          "source_url": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+          "study": "Respiration in insomnia",
+          "author_release": "10.17632/zt4rgyf5yf.2",
+          "source_license": "CC BY 4.0",
+          "inventory": "82 previously signal-only nights; local author workbook read, SHA256 over original bytes",
+          "file": "Demographics_Subjective_Objective information.xlsx",
+          "bytes": 36034,
+          "sha256": "d49383d8f6d05283e3566ca7e54cb1b8689a5e2c80ccaa449828aae1bcb67a9b",
+          "workbook_sheet_xml_row_counts": {
+            "xl/worksheets/sheet2.xml": 83,
+            "xl/worksheets/sheet1.xml": 142
+          },
+          "clinical_fields": {
+            "AV1": "TST",
+            "BH1": "Pos.TE.sup",
+            "BI1": "Pos.TEi.sup",
+            "BJ1": "Pos.TE.notS",
+            "BK1": "Pos.TEi.notS"
+          },
+          "conclusion": "Published workbook has TST, supine/non-supine event counts and indices. No named whole-night AHI in either worksheet or author-supplied definition supporting equivalence of positional totals. Stage start vs signal clock also unresolved.",
+          "next_evidence": "Author whole-night AHI keyed to PSG, and independent stage-to-signal origin.",
+          "newly_downloaded_nights": 0,
+          "ahi_passed_nights": 0
+        },
+        {
+          "work_id": "DC-415822108ed1",
+          "study": "RichSleep",
+          "source_url": "https://data.mendeley.com/datasets/35dp3db8yj/1",
+          "author_release": "10.17632/35dp3db8yj.1",
+          "source_license": "CC BY 4.0",
+          "adult_age_range": "18-24 per author",
+          "original_archive": "RichSleep.zip",
+          "archive_member_inventory": {
+            "directory": 1,
+            "txt": 10,
+            "edf": 24,
+            "xlsx": 24
+          },
+          "read_edf_headers": 24,
+          "raw_quartets_in_headers": 24,
+          "edf_with_annotation_channel": 0,
+          "author_metadata_members_read": 34,
+          "whole_night_ahi_labels_found_in_provided_metadata": false,
+          "conclusion": "No official numerical night AHI found in the original label workbooks, text or archive index. Healthy screening is not a zero-valued AHI. Prior staging origin also unresolved. No new waveform-body download or AHl-ready sample.",
+          "next_evidence": "Official night AHI matched to raw IDs and a documented first-stage time.",
+          "newly_downloaded_nights": 0,
+          "ahi_passed_nights": 0,
+          "full_scoring_workbooks_inspected": 24,
+          "full_text_members_inspected": 10
+        }
+      ]
+    },
+    "known_cohort_labels_and_timing": {
+      "ucddb": {
+        "work_id": "DC-e4e46329657d",
+        "cohort_id": "UCDDB",
+        "disposition": "held_stage_epoch_origin",
+        "release_doi": "10.13026/C26C7D",
+        "official_release": "https://physionet.org/content/ucddb/1.0.0/",
+        "official_files": [
+          "https://physionet.org/files/ucddb/1.0.0/SubjectDetails.xls",
+          "https://physionet.org/files/ucddb/1.0.0/SHA256SUMS.txt",
+          "https://archive.physionet.org/physiobank/database/ucddb/"
+        ],
+        "access_and_source": "Open Data Commons Attribution License v1.0. One overnight study each for 25 adult patients of St Vincent’s University Hospital, Dublin.",
+        "clinical_file_sha256": "6229a4ceb2f25d3c785f43d1ec4534c3ef80d1fbdcf4900c6ee78d48e8ef9baf",
+        "headings_used": [
+          "Study Number",
+          "PSG Start Time",
+          "PSG AHI",
+          "Study Duration (hr)",
+          "Sleep Efficiency (%)",
+          "No of data blocks in EDF"
+        ],
+        "same_night_psg_ahi_verified_by_id_start_clock_and_block_count": 25,
+        "ahi_semantics": "Provider PSG AHI in events/hour of sleep for the diagnostic night, published at integer precision. The release does not specify the exact event inclusions, hypopnea desaturation/arousal thresholds or TST calculation that produced the clinical scalar. Preserve the native field; AHI3A and AHI4 equivalence is unestablished.",
+        "stage_evidence": "Same-stem scalar stage files, R&K scorer and 0–7 code mapping documented. The publication and current/archived provider descriptions reviewed do not state the first epoch origin; direct inspection finds one code per line without a clock or epoch length. At a candidate 30 seconds/line the residual is only 1–30 seconds. Duration fit does not identify stage zero. Raw code 8 in two stages files is absent from the provider codebook and must remain unknown.",
+        "reopen_on": "A publisher/scorer epoch origin and duration, or a native same-night timestamped staging export. Keep code 8 unknown until defined or safely masked.",
+        "verified_clinical_nights": 25,
+        "complete_quartet_originals_read": 3
+      },
+      "isleeps": {
+        "work_id": "HINT252_SCIDATA_06747",
+        "other_existing_release_work_ids": [
+          "DC-9da47b956563",
+          "DC-31cf25eaedba"
+        ],
+        "cohort_id": "isleeps_combined",
+        "disposition": "held_official_clinical_row_to_night_link",
+        "paper_doi": "10.1038/s41597-026-06747-w",
+        "official_paper": "https://www.nature.com/articles/s41597-026-06747-w",
+        "release_urls": [
+          "https://api.figshare.com/v2/articles/29253068/versions/2",
+          "https://zenodo.org/api/records/14873844"
+        ],
+        "official_clinical_file": "https://ndownloader.figshare.com/files/55163861",
+        "clinical_file_sha256": "72eae47b1c62aad9fb1f709bb0c5f5753a26ca8430b418e6af03f743b51cc78f",
+        "clinical_rows": 100,
+        "clinical_field": "BK: AHI_1_B",
+        "finite_nonnegative_numeric_ahi_cells": 100,
+        "numeric_string_cells": 0,
+        "clinical_cell_types": {
+          "float": 89,
+          "int": 11
+        },
+        "unique_declared_anonymous_ids": 100,
+        "normalized_exact_identifier_overlaps": {
+          "release_edf_file_id": 0,
+          "edf_patient_field": 0,
+          "edf_recording_field": 0,
+          "edf_header_whitespace_tokens": 0
+        },
+        "native_edf_headers_read": 100,
+        "native_annotation_workbooks_rehashed": 100,
+        "with_sleep_profile_sheet": 100,
+        "with_flow_events_sheet": 100,
+        "native_workbooks_with_AHI_or_apnea_index_labels": [],
+        "non_shared_string_workbooks": [],
+        "workbooks_with_inline_strings": [],
+        "annotation_scan_scope": "All SN workbooks: sheet labels, shared strings and inline strings checked for AHI and apnea/hypopnea index patterns. No unlabeled numerical value was assumed to be the clinical AHI.",
+        "figshare_v2_other_assets": "Of the 203 provider entries, 97 are original EDFs, 100 are SN annotation workbooks, one is subject_description.xlsx, three are .DS_Store and two are temporary Excel lockfiles. No crosswalk file in the complete v2 manifest.",
+        "reopen_on": "Provider-issued SN-to-clinical-row crosswalk or same-night original AHI report keyed by SN. Neither row order, participant demographics nor a recomputed AHI were used to connect records. The existing SN15/SN28 duplicate remains a single acquisition."
+      }
+    },
+    "institutional_file_and_data_statement_checks": {
+      "schema": "sleepfm.round275.institutional_ahi_stage_source_receipt.v1",
+      "review_date_utc": "2026-12-04",
+      "last_remote_byte_check_utc": "2026-12-04T17:04:19.477888Z",
+      "scope": "Application-free official clinical night-level AHI paired to time-stamped PSG sleep staging and four native respiratory signals. This source review inspects release files and published aggregate documents; no phenotype rows are reproduced.",
+      "independent_new_sources": 0,
+      "new_ahi_stage_nights": 0,
+      "new_event_nights": 0,
+      "repairs_completed": 0,
+      "sources": [
+        {
+          "work_id": "DC-c47686a00049",
+          "dataset_id": "COVISLEEP",
+          "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
+          "state": "STOP_CURRENT_RELEASE_NO_PUBLIC_PAIRED_NIGHTLY_AHI_FOUND",
+          "doi": "10.5281/zenodo.10527276",
+          "access": "Open; CC BY 4.0",
+          "official_manifest": "https://zenodo.org/records/10527276",
+          "published_files": [
+            "metadata_EN.csv",
+            "annotations.zip",
+            "raw_edfs.zip",
+            "COVISLEEP_preprocessed.zip"
+          ],
+          "full_metadata_get": {
+            "url": "https://zenodo.org/records/10527276/files/metadata_EN.csv?download=1",
+            "retrieved_utc": "2026-12-04T17:04:19.477888Z",
+            "byte_length": 5304,
+            "sha256": "f32c4cfe103a3bddabf8e499b2711708a5bf288bf8c4a488de968dfb79b0aec3",
+            "md5_matches_deposit": "6adecb0d6fc87900ebf6b120a19ae485",
+            "rows": 93,
+            "distinct_subject_ids": 93,
+            "columns": [
+              "",
+              "Subject_ID",
+              "Test_date",
+              "Age",
+              "BMI",
+              "Height",
+              "Weight",
+              "Sex",
+              "Insomnia_diagnostic"
+            ],
+            "diagnostic_cells_with_ahi_iah_apnea_or_hypopnea_lexeme": 0
+          },
+          "native_quartet": {
+            "prior_public_receipt": "dataset/catalog/event2000/evidence/covisleep_all93_header_review.json",
+            "receipt_sha256": "92e8d35fb08c1d640056da0ba14eeb94c68f55f062a2951334ed9d4922846d1b",
+            "raw_headers": 93,
+            "headers_with_required_four_names": 74,
+            "scope": "Header identity only. Full cohort signal quality and timeline were not re-qualified."
+          },
+          "stages": {
+            "prior_public_receipt": "dataset/catalog/event2000/evidence/covisleep_annotations_and_two_original_pilots.json",
+            "receipt_sha256": "328fa48d283a9825a2b827d134df783f3ab494df2530435266f41a9ed6ab664d",
+            "archive_url": "https://zenodo.org/records/10527276/files/annotations.zip?download=1",
+            "archive_sha256": "38f3403eb6e9d3288c4c6fef45495866e06e967d96d92d6e8404222512ee9481",
+            "non_checkpoint_csvs": 93,
+            "crc_verified": true,
+            "official_archive_md5_verified": true,
+            "columns_across_all_members": [
+              "Time",
+              "Sleep Stage",
+              "Epoch ID (not present in every member)"
+            ],
+            "description": "The deposit describes physician AASM scoring with a matching CSV per EDF. Full per-night alignment for this separate track is untested."
+          },
+          "associated_study": {
+            "doi": "10.1016/j.sleep.2023.11.456",
+            "title": "An AI-based approach for detecting COVID-19 long-haul patients through sleep polysomnography analysis: the pandore-IA project",
+            "url": "https://worldsleepsociety.org/wp-content/uploads/2023/12/WS2023_by_topic_title.pdf#page=415",
+            "evidence": "The authors describe 31 long-COVID and 62 control patients, the release's group sizes. This conference report focuses on EEG and contains no per-night AHI table. The lack of another diagnosed sleep disorder cannot supply a numeric AHI.",
+            "publisher_doi_metadata": "https://api.crossref.org/works/10.1016/j.sleep.2023.11.456",
+            "crossref_sha256": "a44c6385f37863d2d31c58eac38edf1e9afcde284e5e48c268db5092c23e9e8d",
+            "crossref_checked_utc": "2026-12-04T17:04:19.107651Z",
+            "crossref_result": "Page S159; empty relation object. The two registered links are versions of the article text. No public supplementary night-indexed AHI file located in the checked sources."
+          },
+          "restart_if": "An official public release supplies a keyed table of numerical reference AHI, with whole-night scoring definition. Run per-night four-channel QC, stage alignment and deduplication before any admission."
+        },
+        {
+          "work_id": "DC-52931fdacc67",
+          "dataset_id": "ISRUC",
+          "title": "ISRUC-Sleep",
+          "article_doi": "10.1016/j.cmpb.2015.10.013",
+          "state": "HOLD_NO_VERIFIABLE_OFFICIAL_WHOLE_NIGHT_AHI_FILE",
+          "official_details_page": "https://sleeptight.isr.uc.pt/index.html@page_id=57.html",
+          "official_download_page": "https://sleeptight.isr.uc.pt/index.html@page_id=48.html",
+          "details_files": [
+            "http://dataset.isr.uc.pt/ISRUC_Sleep/Details/Details_subgroup_I_Submission.xlsx",
+            "http://dataset.isr.uc.pt/ISRUC_Sleep/Details/Details_subgroup_II_Submission.xlsx",
+            "http://dataset.isr.uc.pt/ISRUC_Sleep/Details/Details_subgroup_III_Submission.xlsx"
+          ],
+          "access_status": "The author site's details index returned HTML (10683 bytes) and enumerated demographics, diagnosis, scoring summaries and other clinical information. The HTTPS workbook requests for groups I, II and III timed out during TLS connection. The HTTP test for group I also timed out. The workbook contents and night-level AHI availability remain unknown.",
+          "origin": "University of Coimbra; subject pages give the original PSG and independent expert scores. These are separate from the subgroup clinical details workbooks.",
+          "original_pilot": {
+            "receipt_sha256": "6d8936df98530cd1f4dc22c88673941f77f566887e8f0c7685687b9ec6eec6e3",
+            "original_header_sha256": "8d1a166ec922d5337014e2996121c1e1531594588a10aa2a72ecb83407ee87e5",
+            "scope": "Group I record 1, raw REC header and both original scorer workbooks. Sleep scores use 30 s epochs. The original header includes SaO2 and generically named X/DC channels. Per-night montage proof for two separate belts and airflow is pending. The expert epoch scores do not establish the published nightly numerical AHI."
+          },
+          "pairing": "No verified nightly numerical AHI-to-original link. No full per-night quartet or alignment admission.",
+          "restart_if": "An official subgroup workbook or clinically sourced, provenance-preserving mirror becomes readable and provides a numerical nightly reference AHI. Inspect exact montage definitions and matching for each night before sampling."
+        },
+        {
+          "work_id": "DC-29bf1679ac4f",
+          "canonical_dataset_id": "respiration_insomnia",
+          "title": "Respiration in insomnia",
+          "doi": "10.17632/zt4rgyf5yf.2",
+          "state": "CORROBORATION_EXISTING_SOURCE_DEMOGRAPHIC_WORKBOOK_NO_EXPLICIT_NIGHTLY_AHI",
+          "official_manifest": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+          "evidence": {
+            "original_file": "Demographics_Subjective_Objective information.xlsx",
+            "bytes": 36034,
+            "sha256": "d49383d8f6d05283e3566ca7e54cb1b8689a5e2c80ccaa449828aae1bcb67a9b",
+            "sheets": [
+              "Variable",
+              "Demographic information"
+            ],
+            "verified_method": "Inspected workbook XML, shared strings, variable dictionary and data column headers.",
+            "position_variables": [
+              "Pos.TE.sup",
+              "Pos.TEi.sup",
+              "Pos.TE.notS",
+              "Pos.TEi.notS"
+            ],
+            "result": "TST, SE, stage fractions and supine/non-supine total event counts and rates are present. This workbook does not label a whole-night AHI or establish that these positional counts use the apnea-plus-hypopnea definition and sleep denominator. No AHI recomputed.",
+            "native_waveform_provenance": "dataset/experiment_ready/datasets/respiration_insomnia/README.md",
+            "prior_waveform_channels": [
+              "FlowTh (32 Hz)",
+              "SpO2 (4 Hz)",
+              "Thorax (32 Hz)",
+              "Abdom (32 Hz)"
+            ],
+            "released_stage_resources": [
+              "Sleep profile_txt.rar",
+              "Sleep Profile Reliability_txt.rar"
+            ],
+            "scope": "Second review of the same workbook and cohort as the main team's check; no new source, admission or completed repair."
+          },
+          "restart_if": "An independent official, same-night whole-night AHI table is identified and its scoring definition, stage synchronization and file keys are verified."
+        }
+      ]
+    },
+    "isleeps_author_code_review": {
+      "source_url": "https://api.github.com/repos/suvadeepmaiti/iSLEEPS/git/trees/main?recursive=1",
+      "commit": "02391ac35f623f4823db71126fcd9d8ebc1a582a",
+      "archive_sha256": "864b10267657f09468ee47bd6c240e6b3caccf56b84af9dcfc1a166925c20846",
+      "members": [
+        "README.md",
+        "iSLEEPS_preprocess_v2/__init__.py",
+        "iSLEEPS_preprocess_v2/channel_mapping.py",
+        "iSLEEPS_preprocess_v2/config.py",
+        "iSLEEPS_preprocess_v2/main.py",
+        "iSLEEPS_preprocess_v2/numpy_subjects.py",
+        "iSLEEPS_preprocess_v2/staging_preprocess.py",
+        "images/Ch5_AHI Distribution by Gender.png",
+        "images/Ch5_Age_distribution.png",
+        "images/Ch5_ConfMat_CNNModelwithrawEEGinput.png",
+        "images/Ch5_ConfMat_LSTMModelwithrawEEGinput.png",
+        "images/Ch5_ConfMat_TransformerModelwithrawEEGinput.png",
+        "images/Ch5_HypnogramSN1.png",
+        "images/Ch5_ahi_distribution_by_apnea_severity.png",
+        "images/Ch5_apneaRateVsPatients.png",
+        "images/Ch5_events.png",
+        "images/Ch5_hypopneaRateVsPatients.png",
+        "images/Ch5_percentageDistOfSleepStages.png",
+        "images/Ch5_sleepStageDistribution.png",
+        "images/hypnograms.png",
+        "preprocess/__init__.py",
+        "preprocess/channel_mapping.py",
+        "preprocess/config.py",
+        "preprocess/main.py",
+        "preprocess/numpy_subjects.py",
+        "preprocess/staging_preprocess.py",
+        "requirements.txt"
+      ],
+      "selected_terms_in_author_code": {
+        "README.md": [
+          "ahi"
+        ]
+      }
+    },
+    "teaching_release_check": {
+      "schema": "public_teaching_source_manifest_review_v1",
+      "checked_UTC": "2026-12-04T17:09:19.594925+00:00",
+      "work_id": "PRIMARY_SFRMS_POLYSOMNOGRAPH_E",
+      "canonical_source": "SFRMS-linked Polysomnograph-e PSG teaching platform and society scoring atlas, France",
+      "existing_worklist_hits": [],
+      "existing_identity_keys": {},
+      "searched_identity_terms": [
+        "sfrms-app.fr",
+        "polysomnograph-e.fr",
+        "10.1016/j.msom.2022.04.004",
+        "10.1016/j.msom.2019.01.109"
+      ],
+      "disposition": "stopped_current_public_release",
+      "official_paper_doi": "10.1016/j.msom.2022.04.004",
+      "official_paper": "https://www.sciencedirect.com/science/article/pii/S1769449322002126",
+      "official_sfrms_index": "https://sfrms-app.fr/index.php/lecture-psg/",
+      "platform": "https://polysomnograph-e.fr/",
+      "atlas": "https://sfrms-app.fr/index.php/atlas-polysomnographique/",
+      "respiratory_case_page": "https://sfrms-app.fr/index.php/2022/02/19/evenements-respiratoires/",
+      "case_attachment": {
+        "name": "image-26.png",
+        "url": "https://sfrms-app.fr/wp-content/uploads/2021/12/image-26.png",
+        "http": 200,
+        "content_type": "image/png",
+        "bytes": 152159,
+        "signature_hex": "89504e470d0a1a0a",
+        "png_dimensions": [
+          575,
+          739
+        ],
+        "sha256": "25556f67ebb647c53dc8a308e41b12176b1ecd3c45cde605b14885664af1e294"
+      },
+      "inspection": "Checked the teaching paper and SFRMS directory, followed both the atlas respiratory-events article and the linked original e-learning service. Parsed public case-page links/embed/object sources and read the PNG payload signature and dimensions. No waveform file, annotation file, or full-night AHI record is linked from the respiratory case article. The separate public platform homepage advertises complete PSG scoring exercises and displays a login/registration interface, with no downloadable PSG or scoring reference linked there. No account creation or non-public endpoints were used.",
+      "training_gate": "No anonymously obtainable native real adult quartet bonded to source-scored event times, or to official whole-night AHI plus synchronized staging. The public illustration and paper do not identify an independently acquired raw cohort. Learner counts are not original nights. Access to an educational application alone would not establish research data use rights.",
+      "reopen_on": "Publicly released and explicitly research-usable deidentified native study, exact raw/label files, and a study-level independence and source clock check.",
+      "metrics": {
+        "new_independent_cohorts_confirmed": 0,
+        "new_original_nights_obtained_for_sampling": 0,
+        "new_event_admissions": 0,
+        "new_original_nights_verified_for_ahi_and_stages": 0
+      }
+    },
+    "existing_psg_ipa_s3": {
+      "checked_utc": "2026-12-04T17:09:43.311999+00:00",
+      "work_id": "DC-7b86b871a036",
+      "cohort": "PSG-IPA",
+      "official_signal_source": "https://physionet.org/content/psg-ipa/1.0.0/",
+      "supplement": "https://doi.org/10.1371/journal.pone.0275530.s003",
+      "measurement": "PLOS S3 Appendix, Table C6 (manual column only): author-published night-specific median of 12 human-scored AHIs, different from a single clinical adjudication. Values independently tabulated in the source. Computation from event rows is an ancillary audit, never the source label.",
+      "checks": "Complete five respiratory-task cached EDF SHA256s, 60 source manual plain-text files verified against provider hashes; checked stage clock, linked author SN IDs within the respiratory scoring task. Five have signal coverage below the previously applied 80% minimum. No repeated scorer, new waveform or admitted night credited.",
+      "raw_table_bytes": 45252,
+      "raw_table_sha256": "bc86e036123299229a3f2892de85a72dbd5e85f2b6722f855417156514f084b9",
+      "matched_clinical_scoring_task_nights": 5,
+      "nightly_manual_ahi_reference_found": 5,
+      "new_waveform_nights": 0,
+      "newly_admitted": 0,
+      "track": "whole_night_ahi_and_sleep_stages",
+      "cached_nights_newly_linked_to_official_ahi_and_time_aligned_stages": 5,
+      "official_ahi_reference": "Published per-night median of 12 human scorer AHIs, Table C6 manual column.",
+      "native_edfs_verified": 5,
+      "provider_manual_score_files_verified": 60,
+      "minimum_observed_signal_window_coverage": 0.08453993460999533,
+      "maximum_observed_signal_window_coverage": 0.7305039787798409,
+      "required_signal_window_coverage": 0.8,
+      "passed_signal_window_coverage": 0,
+      "record_level_new_uses": 0
+    },
+    "psg_audio_top_level_provider_listing": {
+      "url": "https://www.scidb.cn/api/gin-sdb-filetree/public/file/childrenFileListByPath",
+      "version": "V3",
+      "sha256": "cc0c780260fbb1eaea1c97e70a1ca556d24eeef61747d1351406e924138dba96",
+      "files": [
+        {
+          "fileName": "APNEA",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "APNEA_DATA",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "APNEA_DATASET",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "APNEA_EDF",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "APNEA_RML",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "APNEA_RML_clean",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "CHANGE_ME_REMOTE_DIR",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "DataSet",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "Dataset",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "PSG-Audio",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "V3",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "data",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "dataset",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "path",
+          "dir": true,
+          "size": 0,
+          "md5": ""
+        },
+        {
+          "fileName": "CPAP_pressure.txt",
+          "dir": false,
+          "size": 1025,
+          "md5": "5077d52808856ec40024ec9e314b2d15"
+        },
+        {
+          "fileName": "README.txt",
+          "dir": false,
+          "size": 4099,
+          "md5": "0638603107CF502EC84E33569B4D5E22"
+        },
+        {
+          "fileName": "code.rar",
+          "dir": false,
+          "size": 6737,
+          "md5": "6e6c31905ca7ea0c6e1d19c8d75f3ade"
+        }
+      ]
+    }
+  },
+  "round": 275,
+  "checked_UTC": "2026-12-04T17:09:43.311999+00:00",
+  "searches": [
+    {
+      "routes": [
+        "Official provider clinical workbooks and manifests",
+        "Source paper supplement tables",
+        "Author code and staging releases",
+        "Society teaching platform and clinical scoring atlas"
+      ],
+      "new_source_route": "https://sfrms-app.fr/index.php/lecture-psg/",
+      "pilot_reuse": "First three UCDDB .rec studies selected by ascending study ID before inspecting signal values. Existing raw cache and release checksums; no raw data transferred. All 25 clinical rows checked separately.",
+      "event_work": "Both event and AHI/stage availability screened on the new public teaching route; this round otherwise concentrated on actual AHI/stage label and waveform checks."
+    }
+  ],
+  "reviews": [
+    {
+      "work_id": "PRIMARY_SFRMS_POLYSOMNOGRAPH_E",
+      "title": "SFRMS-linked Polysomnograph-e PSG teaching platform and society scoring atlas, France",
+      "url": "https://sfrms-app.fr/index.php/lecture-psg/",
+      "identity_keys": [
+        "doi:10.1016/j.msom.2022.04.004",
+        "url:sfrms-app.fr/index.php/lecture-psg",
+        "url:polysomnograph-e.fr"
+      ],
+      "finding": "Checked the teaching paper and SFRMS directory, followed both the atlas respiratory-events article and the linked original e-learning service. Parsed public case-page links/embed/object sources and read the PNG payload signature and dimensions. No waveform file, annotation file, or full-night AHI record is linked from the respiratory case article. The separate public platform homepage advertises complete PSG scoring exercises and displays a login/registration interface, with no downloadable PSG or scoring reference linked there. No account creation or non-public endpoints were used.",
+      "files": [
+        "image-26.png"
+      ],
+      "manifest_urls": [
+        "https://sfrms-app.fr/index.php/2022/02/19/evenements-respiratoires/",
+        "https://polysomnograph-e.fr/"
+      ],
+      "disposition": "new_artifact",
+      "status": "STOP_PUBLIC_TEACHING_CASE_PNG_NO_ORIGINAL_NIGHT_MANIFEST",
+      "next_step": "Publicly released and explicitly research-usable deidentified native study, exact raw/label files, and a study-level independence and source clock check."
+    }
+  ],
+  "acquisition_results": {
+    "new_independent_cohorts_confirmed": 0,
+    "new_original_nights_obtained_for_sampling": 0,
+    "new_original_records_finally_admitted": 0
+  },
+  "existing_record_repairs": 0,
+  "stock_validation": {
+    "reviewed_this_round": false
+  },
+  "sampled_waveform_and_event_sha256": [],
+  "resolved_existing_leads": 0,
+  "worklist_entries_added": 1,
+  "review_dispositions": {
+    "new_artifact": 1
+  },
+  "final_verified_count": null,
+  "ahi_reviews": [
+    {
+      "work_id": "DC-29bf1679ac4f",
+      "title": "Respiration in insomnia",
+      "url": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+      "outcome": "stopped_current_release",
+      "identity_keys": [
+        "doi:10.17632/zt4rgyf5yf.2",
+        "url:data.mendeley.com/datasets/zt4rgyf5yf/2"
+      ],
+      "finding": "Published workbook has TST, supine/non-supine event counts and indices. No named whole-night AHI in either worksheet or author-supplied definition supporting equivalence of positional totals. Stage start vs signal clock also unresolved.",
+      "material_evidence_needed": "Author whole-night AHI keyed to PSG, and independent stage-to-signal origin.",
+      "receipt": "root_ahi.json",
+      "additional_receipt": "institution.json"
+    },
+    {
+      "work_id": "DC-415822108ed1",
+      "title": "RichSleep",
+      "url": "https://data.mendeley.com/datasets/35dp3db8yj/1",
+      "outcome": "stopped_current_release",
+      "identity_keys": [
+        "doi:10.17632/35dp3db8yj.1",
+        "url:data.mendeley.com/datasets/35dp3db8yj/1"
+      ],
+      "finding": "No official numerical night AHI found in the original label workbooks, text or archive index. Healthy screening is not a zero-valued AHI. Prior staging origin also unresolved. No new waveform-body download or AHl-ready sample.",
+      "material_evidence_needed": "Official night AHI matched to raw IDs and a documented first-stage time.",
+      "receipt": "root_ahi.json"
+    },
+    {
+      "work_id": "DC-e4e46329657d",
+      "title": "UCDDB",
+      "url": "https://physionet.org/content/ucddb/1.0.0/",
+      "outcome": "held",
+      "finding": "For all 25 original nights, the official numeric PSG AHI was bound by study ID, clock and recording length. Three previously obtained full native quartets were read. The time origin of the provided stage sequence and an authoritative epoch interpretation remain unresolved.",
+      "identity_keys": [
+        "doi:10.13026/c26c7d",
+        "url:physionet.org/content/ucddb/1.0.0"
+      ],
+      "material_evidence_needed": "A publisher/scorer epoch origin and duration, or a native same-night timestamped staging export. Keep code 8 unknown until defined or safely masked.",
+      "receipt": "known_ahi.json"
+    },
+    {
+      "work_id": "HINT252_SCIDATA_06747",
+      "title": "isleeps_combined",
+      "url": "https://www.nature.com/articles/s41597-026-06747-w",
+      "outcome": "held",
+      "finding": "The official clinical workbook contains 100 numerical AHI values. Its row identifiers do not match the original nights in any of the four tested identifier fields. The 100 published study annotation workbooks supply no official AHI value keyed to those nights. The 27-member author code archive at the bound revision provided no clinical-to-record crosswalk.",
+      "identity_keys": [
+        "doi:10.1038/s41597-026-06747-w",
+        "url:www.nature.com/articles/s41597-026-06747-w"
+      ],
+      "material_evidence_needed": "Provider-issued SN-to-clinical-row crosswalk or same-night original AHI report keyed by SN. Neither row order, participant demographics nor a recomputed AHI were used to connect records. The existing SN15/SN28 duplicate remains a single acquisition.",
+      "receipt": "known_ahi.json",
+      "additional_receipt": "author_sources.json"
+    },
+    {
+      "work_id": "DC-c47686a00049",
+      "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
+      "url": "https://zenodo.org/records/10527276",
+      "outcome": "stopped_current_release",
+      "finding": "All 93 rows of the official participant metadata and its field names were checked; no individual whole-night numeric AHI was located in that file or the checked study publication. Of 93 previously examined original headers, 74 show the four required channel names.",
+      "identity_keys": [
+        "doi:10.5281/zenodo.10527276",
+        "url:zenodo.org/records/10527276"
+      ],
+      "material_evidence_needed": "An official public release supplies a keyed table of numerical reference AHI, with whole-night scoring definition. Run per-night four-channel QC, stage alignment and deduplication before any admission.",
+      "receipt": "institution.json"
+    },
+    {
+      "work_id": "DC-52931fdacc67",
+      "title": "ISRUC-Sleep",
+      "url": "https://sleeptight.isr.uc.pt/index.html@page_id=57.html",
+      "outcome": "held",
+      "finding": "The provider lists subgroup clinical workbooks, but their contents could not be verified during this check. Neither an individual numeric AHI linked to the night nor the required native quartet is established. The original scorer workbooks in the earlier bounded pilot provide 30-second stage labels.",
+      "identity_keys": [
+        "doi:10.1016/j.cmpb.2015.10.013",
+        "url:sleeptight.isr.uc.pt/index.html@page_id=57.html"
+      ],
+      "material_evidence_needed": "An official subgroup workbook or clinically sourced, provenance-preserving mirror becomes readable and provides a numerical nightly reference AHI. Inspect exact montage definitions and matching for each night before sampling.",
+      "receipt": "institution.json"
+    },
+    {
+      "work_id": "PRIMARY_SFRMS_POLYSOMNOGRAPH_E",
+      "title": "SFRMS-linked Polysomnograph-e PSG teaching platform and society scoring atlas, France",
+      "url": "https://sfrms-app.fr/index.php/lecture-psg/",
+      "identity_keys": [
+        "doi:10.1016/j.msom.2022.04.004",
+        "url:sfrms-app.fr/index.php/lecture-psg",
+        "url:polysomnograph-e.fr"
+      ],
+      "finding": "Checked the teaching paper and SFRMS directory, followed both the atlas respiratory-events article and the linked original e-learning service. Parsed public case-page links/embed/object sources and read the PNG payload signature and dimensions. No waveform file, annotation file, or full-night AHI record is linked from the respiratory case article. The separate public platform homepage advertises complete PSG scoring exercises and displays a login/registration interface, with no downloadable PSG or scoring reference linked there. No account creation or non-public endpoints were used.",
+      "files": [
+        "image-26.png"
+      ],
+      "manifest_urls": [
+        "https://sfrms-app.fr/index.php/2022/02/19/evenements-respiratoires/",
+        "https://polysomnograph-e.fr/"
+      ],
+      "outcome": "stopped_current_release",
+      "receipt": "educational_source.json",
+      "material_evidence_needed": "Publicly released and explicitly research-usable deidentified native study, exact raw/label files, and a study-level independence and source clock check."
+    },
+    {
+      "work_id": "DC-7b86b871a036",
+      "title": "PSG-IPA",
+      "url": "https://physionet.org/content/psg-ipa/1.0.0/",
+      "outcome": "held",
+      "identity_keys": [
+        "url:physionet.org/content/psg-ipa/1.0.0",
+        "doi:10.1371/journal.pone.0275530.s003"
+      ],
+      "finding": "The published Table C6 supplies an official per-night human-scorer median AHI for five original respiratory-task nights. Their checksummed stage annotations agree across 12 scorers and align at EDF onset. All five have valid quartet input coverage below 80%.",
+      "scope": "Five respiratory-task nights only. The staging-task studies were not credited or ruled out by this check.",
+      "receipt": "psg_ipa_s3.json"
+    },
+    {
+      "work_id": "DC-8a4d5d520925",
+      "title": "PSG-Audio",
+      "url": "https://doi.org/10.11922/sciencedb.00345",
+      "identity_keys": [],
+      "outcome": "held",
+      "finding": "The V3 root inventory and previously reviewed original RML files yielded no direct same-night official AHI label. Published cohort figures do not determine a per-night AHI. The inventory check is scoped to the reviewed entries.",
+      "receipt": "author_sources.json"
+    }
+  ],
+  "ahi_night_evidence_files": [],
+  "existing_verified_night_track_new_uses": 0,
+  "existing_verified_night_new_uses_by_track": {
+    "manual_respiratory_events": 0,
+    "whole_night_ahi_and_sleep_stages": 0
+  },
+  "existing_label_linkage_progress": {
+    "track": "whole_night_ahi_and_sleep_stages",
+    "work_id": "DC-7b86b871a036",
+    "cached_nights_newly_linked_to_official_ahi_and_time_aligned_stages": 5,
+    "official_ahi_reference": "Published per-night median of 12 human scorer AHIs, Table C6 manual column.",
+    "new_waveform_nights": 0,
+    "native_edfs_verified": 5,
+    "provider_manual_score_files_verified": 60,
+    "minimum_observed_signal_window_coverage": 0.08453993460999533,
+    "maximum_observed_signal_window_coverage": 0.7305039787798409,
+    "required_signal_window_coverage": 0.8,
+    "passed_signal_window_coverage": 0,
+    "record_level_new_uses": 0
+  },
+  "acquisition_results_by_track": {
+    "manual_respiratory_events": {
+      "new_independent_cohorts_confirmed": 0,
+      "new_original_nights_obtained_for_sampling": 0,
+      "new_original_records_finally_admitted": 0
+    },
+    "whole_night_ahi_and_sleep_stages": {
+      "new_independent_cohorts_confirmed": 0,
+      "new_original_nights_obtained_for_sampling": 0,
+      "new_original_nights_verified_for_ahi_and_stages": 0
+    }
+  },
+  "near_term_cohort_milestones": {
+    "effective_round": 275,
+    "sequence": [
+      1,
+      2
+    ],
+    "new_independent_cohort_ids": [],
+    "confirmed_unique_new_cohorts": 0,
+    "current_target": 1,
+    "scope": "Credit a cohort once, from the effective round, after acquiring and validating at least one real original night against its track and verifying independence from cohorts already used. One cohort verified for both tracks receives one milestone credit."
+  }
+}
