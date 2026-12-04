@@ -1,0 +1,557 @@
+{
+  "round": 267,
+  "checked_UTC": "2026-12-04T07:48:39.095724+00:00",
+  "DataCite_queries": {
+    "scope": "Four query expressions against DataCite with the required second page. DOI identifiers include release versions.",
+    "docs": "https://support.datacite.org/docs/api-queries",
+    "distinct_DOIs": 124,
+    "pages": [
+      {
+        "url": "https://api.datacite.org/dois?query=%28titles.title%3Apolysomnograph%2A+OR+descriptions.description%3Apolysomnograph%2A%29+AND+descriptions.description%3A%28%22respiratory+events%22+OR+%22apnea+events%22+OR+hypopnea%29&resource-type-id=dataset&page%5Bsize%5D=100",
+        "returned": 100,
+        "advertised_total": 110,
+        "response_sha256": "f31d35581a03b828a224fd088dddea05b8a1587461f95525290d4909e1921529"
+      },
+      {
+        "url": "https://api.datacite.org/dois?query=%28titles.title%3Aapnea+OR+titles.title%3Aapnoea%29+AND+descriptions.description%3A%28thorax+OR+thoracic+OR+abdomen%29&resource-type-id=dataset&page%5Bsize%5D=100",
+        "returned": 6,
+        "advertised_total": 6,
+        "response_sha256": "39d405501a1eaee089261f2fd4e975fbc7edd786d366f8b2808f7a333cafc8cd"
+      },
+      {
+        "url": "https://api.datacite.org/dois?query=descriptions.description%3A%28%22sleep-disordered+breathing%22+AND+%28EDF+OR+RML+OR+waveforms+OR+%22raw+data%22%29%29&resource-type-id=dataset&page%5Bsize%5D=100",
+        "returned": 4,
+        "advertised_total": 4,
+        "response_sha256": "974de70b9b626f549d51f59b959e06eef87552f1289747a68e04ef09e23d50a1"
+      },
+      {
+        "url": "https://api.datacite.org/dois?query=%28titles.title%3Asleep+OR+titles.title%3Apolygraph%2A%29+AND+descriptions.description%3A%28%22nasal+pressure%22+OR+%22nasal+airflow%22%29&resource-type-id=dataset&page%5Bsize%5D=100",
+        "returned": 9,
+        "advertised_total": 9,
+        "response_sha256": "fc67ed1b3d8ca5fecabd203cbe87a664a31936259f0d981d49e31423a5dcea49"
+      }
+    ],
+    "first_query_second_page": {
+      "official_url": "https://api.datacite.org/dois?query=%28titles.title%3Apolysomnograph%2A+OR+descriptions.description%3Apolysomnograph%2A%29+AND+descriptions.description%3A%28%22respiratory+events%22+OR+%22apnea+events%22+OR+hypopnea%29&resource-type-id=dataset&page%5Bsize%5D=100&page%5Bnumber%5D=2",
+      "http_status": 200,
+      "response_sha256": "13e15eb30af47aedb04ed40cfc7e20468dc787d8fa6a2daf9a13d478564ea48e",
+      "advertised_total": 110,
+      "rows": [
+        {
+          "doi": "10.6084/m9.figshare.5931451.v1",
+          "provider": "SciELO journals",
+          "url": "https://scielo.figshare.com/articles/Volumetric_evaluation_of_pharyngeal_segments_in_obstructive_sleep_apnea_patients_/5931451/1",
+          "title": "Volumetric evaluation of pharyngeal segments in obstructive sleep apnea patients,"
+        },
+        {
+          "doi": "10.6084/m9.figshare.5931451",
+          "provider": "SciELO journals",
+          "url": "https://scielo.figshare.com/articles/Volumetric_evaluation_of_pharyngeal_segments_in_obstructive_sleep_apnea_patients_/5931451",
+          "title": "Volumetric evaluation of pharyngeal segments in obstructive sleep apnea patients,"
+        },
+        {
+          "doi": "10.6084/m9.figshare.6683807.v1",
+          "provider": "figshare",
+          "url": "https://figshare.com/articles/sleepData_mat/6683807/1",
+          "title": "sleepData.mat"
+        },
+        {
+          "doi": "10.6084/m9.figshare.6683807.v2",
+          "provider": "figshare",
+          "url": "https://figshare.com/articles/sleepData_mat/6683807/2",
+          "title": "sleepData.mat"
+        },
+        {
+          "doi": "10.6084/m9.figshare.6683807",
+          "provider": "figshare",
+          "url": "https://figshare.com/articles/sleepData_mat/6683807",
+          "title": "sleepData.mat"
+        },
+        {
+          "doi": "10.6084/m9.figshare.6833444",
+          "provider": "Karger Publishers",
+          "url": "https://karger.figshare.com/articles/Supplementary_Material_for_Obstructive_Sleep_Apnea_Is_Closely_Related_to_Cardiovascular_Risk_Factors_but_Not_to_Clinical_Recurrence_of_Atrial_Fibrillation_after_Catheter_Ablation_An_Analysis_of_Atrial_Fibrillation_Patients/6833444",
+          "title": "Supplementary Material for: Obstructive Sleep Apnea Is Closely Related to Cardiovascular Risk Factors, but Not to Clinical Recurrence of Atrial Fibrillation after Catheter Ablation: An Analysis of Atrial Fibrillation Patients"
+        },
+        {
+          "doi": "10.6084/m9.figshare.7103063.v1",
+          "provider": "SciELO journals",
+          "url": "https://scielo.figshare.com/articles/Evaluation_of_choroidal_thickness_in_patients_with_obstructive_sleep_apnea_hypopnea_syndrome/7103063/1",
+          "title": "Evaluation of choroidal thickness in patients with obstructive sleep apnea/hypopnea syndrome"
+        },
+        {
+          "doi": "10.6084/m9.figshare.7103063",
+          "provider": "SciELO journals",
+          "url": "https://scielo.figshare.com/articles/Evaluation_of_choroidal_thickness_in_patients_with_obstructive_sleep_apnea_hypopnea_syndrome/7103063",
+          "title": "Evaluation of choroidal thickness in patients with obstructive sleep apnea/hypopnea syndrome"
+        },
+        {
+          "doi": "10.6084/m9.figshare.11761839",
+          "provider": "Karger Publishers",
+          "url": "https://karger.figshare.com/articles/Supplementary_Material_for_Reliability_of_Home_Nocturnal_Oximetry_in_the_Diagnosis_of_Overlap_Syndrome_in_COPD/11761839",
+          "title": "Supplementary Material for: Reliability of Home Nocturnal Oximetry in the Diagnosis of Overlap Syndrome in COPD"
+        },
+        {
+          "doi": "10.5281/zenodo.2650141",
+          "provider": "Zenodo",
+          "url": "https://zenodo.org/record/2650141",
+          "title": "The DREAMS Databases and Assessment Algorithm"
+        }
+      ],
+      "first_query_page_overlap": 0,
+      "first_query_distinct_dois_across_two_pages": 110,
+      "two_pages_match_paging_total": true,
+      "across_all_queries_distinct_dois": 124
+    }
+  },
+  "Figshare_related_artifacts_stopped": [
+    {
+      "article_id": 23584991,
+      "official_manifest": "https://api.figshare.com/v2/articles/23584991",
+      "http_status": 200,
+      "response_sha256": "7f4fbedec7e4ab3d72e1556421c1fc1133762c22c5652ec9c8085f4ddbab3ab0",
+      "title": "Is maxillomandibular advancement an effective treatment for obstructive sleep apnea? Systematic literature review and meta-analysis",
+      "doi": "10.6084/m9.figshare.23584991.v1",
+      "public_url": "https://scielo.figshare.com/articles/dataset/Is_maxillomandibular_advancement_an_effective_treatment_for_obstructive_sleep_apnea_Systematic_literature_review_and_meta-analysis/23584991",
+      "version": 1,
+      "is_embargoed": false,
+      "is_confidential": false,
+      "release_files": [
+        {
+          "id": 41373875,
+          "name": "6a5bb6dfeb0a5e4eff4512ead61eec76cbb8a3ac.tif",
+          "size": 1076980,
+          "computed_md5": "045cddfa02e9bff838f915ae8bdb7c97",
+          "is_link_only": false
+        },
+        {
+          "id": 41373878,
+          "name": "e3a90b2ee55694a2fd97b8057900a627a3ed9fbb.png",
+          "size": 975628,
+          "computed_md5": "88513b40269fa3982c29b9dad0ff44dd",
+          "is_link_only": false
+        },
+        {
+          "id": 41373881,
+          "name": "f7a861c3de89ca634dd71c6cf0e346a56c96a811.jpg",
+          "size": 4206,
+          "computed_md5": "d2e4fbed9eba2927cc9842d3d31263db",
+          "is_link_only": false
+        },
+        {
+          "id": 41373884,
+          "name": "09dabe692a539164ab18e8874ece86711e7d4d31.tif",
+          "size": 423788,
+          "computed_md5": "a59c8f6a7135067421545fac2ac5cdfd",
+          "is_link_only": false
+        },
+        {
+          "id": 41373887,
+          "name": "343d13c7b75ff4bc37c2f23c9871eda6688a0fcc.png",
+          "size": 410853,
+          "computed_md5": "06f348500f211f961f7aef829801bf47",
+          "is_link_only": false
+        },
+        {
+          "id": 41373890,
+          "name": "4a744323550d64513ed23b8547aaafc7465db9ec.jpg",
+          "size": 6116,
+          "computed_md5": "e53c35f9fb7e717ad722f47bd25ba95b",
+          "is_link_only": false
+        }
+      ],
+      "work_id": "FIGSHARE-23584991",
+      "disposition": "The complete release contains six figure images for a systematic review. This release does not establish paired native quartet and manual respiratory-event files."
+    },
+    {
+      "article_id": 11761839,
+      "official_manifest": "https://api.figshare.com/v2/articles/11761839",
+      "http_status": 200,
+      "response_sha256": "6b2e385f3d8a93e3a03299666afc26010282f2b74eb6f002fa431cd0b904d75c",
+      "title": "Supplementary Material for: Reliability of Home Nocturnal Oximetry in the Diagnosis of Overlap Syndrome in COPD",
+      "doi": "10.6084/m9.figshare.11761839.v1",
+      "public_url": "https://karger.figshare.com/articles/dataset/Supplementary_Material_for_Reliability_of_Home_Nocturnal_Oximetry_in_the_Diagnosis_of_Overlap_Syndrome_in_COPD/11761839",
+      "version": 1,
+      "is_embargoed": false,
+      "is_confidential": false,
+      "release_files": [
+        {
+          "id": 21434883,
+          "name": "RES505299_SM1.docx",
+          "size": 20759,
+          "computed_md5": "56fc0c8b65678fc4f160aa08d6c34aa8",
+          "is_link_only": false
+        }
+      ],
+      "work_id": "FIGSHARE-11761839",
+      "disposition": "The checksummed Word supplement has three clinical summary tables and no embedded media or data file. This release does not establish paired native quartet and manual respiratory-event files."
+    },
+    {
+      "article_id": 19961991,
+      "official_manifest": "https://api.figshare.com/v2/articles/19961991",
+      "http_status": 200,
+      "response_sha256": "b2085e3ba3325b17d9b333cc4f4bce4be6d1e6451362c9ea356a4ea0efb3bfd3",
+      "title": "Polysonographic changes in obese patients with indication of bariatric surgery",
+      "doi": "10.6084/m9.figshare.19961991.v1",
+      "public_url": "https://scielo.figshare.com/articles/dataset/Polysonographic_changes_in_obese_patients_with_indication_of_bariatric_surgery/19961991",
+      "version": 1,
+      "is_embargoed": false,
+      "is_confidential": false,
+      "release_files": [
+        {
+          "id": 35526396,
+          "name": "Table_1.xls",
+          "size": 9728,
+          "computed_md5": "701277fb333beec835d151f52ed0307b",
+          "is_link_only": false
+        },
+        {
+          "id": 35526399,
+          "name": "Table_2.xls",
+          "size": 5632,
+          "computed_md5": "67bdf6fab8f03c66a1481176f9c3c046",
+          "is_link_only": false
+        },
+        {
+          "id": 35526402,
+          "name": "Table_3.xls",
+          "size": 5632,
+          "computed_md5": "8a02bd813cff5c43fd3d71cd206cb70e",
+          "is_link_only": false
+        },
+        {
+          "id": 35526405,
+          "name": "Table_4.xls",
+          "size": 5632,
+          "computed_md5": "b527f090e06fd4ed1b080a4509a2d34b",
+          "is_link_only": false
+        },
+        {
+          "id": 35526408,
+          "name": "Table_5.xls",
+          "size": 5632,
+          "computed_md5": "6228f849e68d0b5403c98fd7967849b8",
+          "is_link_only": false
+        },
+        {
+          "id": 35526411,
+          "name": "Table_6.xls",
+          "size": 5632,
+          "computed_md5": "aa0eabe8f48d178afca1093a24cf3f65",
+          "is_link_only": false
+        },
+        {
+          "id": 35526414,
+          "name": "Table_7.xls",
+          "size": 9728,
+          "computed_md5": "6774b37792b1650410b9729b8b8dd963",
+          "is_link_only": false
+        },
+        {
+          "id": 35526417,
+          "name": "Table_8.xls",
+          "size": 5632,
+          "computed_md5": "43a196b495bd8ae9d0b155c447dbfd59",
+          "is_link_only": false
+        },
+        {
+          "id": 35526420,
+          "name": "Table_9.xls",
+          "size": 5632,
+          "computed_md5": "06d154d14b91b4e7063fed44b298f1f2",
+          "is_link_only": false
+        },
+        {
+          "id": 35526423,
+          "name": "Table_10.xls",
+          "size": 5632,
+          "computed_md5": "6b9fbc745383a81379e08b1c194a8829",
+          "is_link_only": false
+        },
+        {
+          "id": 35526426,
+          "name": "Table_11.xls",
+          "size": 5632,
+          "computed_md5": "7179e6be3126669a7b878e44cee3876c",
+          "is_link_only": false
+        },
+        {
+          "id": 35526429,
+          "name": "Table_12.xls",
+          "size": 5632,
+          "computed_md5": "3eebc0192f07e963eccd03740681990e",
+          "is_link_only": false
+        }
+      ],
+      "work_id": "FIGSHARE-19961991",
+      "disposition": "The complete manifest lists twelve small numbered paper-table spreadsheets (75,776 bytes total). Workbook payloads were not decoded. This release does not establish paired native quartet and manual respiratory-event files."
+    },
+    {
+      "article_id": 20178758,
+      "official_manifest": "https://api.figshare.com/v2/articles/20178758",
+      "http_status": 200,
+      "response_sha256": "a05ecec3335390ef9b9a54c209a3ced11fdc977c114bd04ebb2bf858fbcae9c9",
+      "title": "How obesity affects nasal function in obstructive sleep apnea: anatomic and volumetric parameters",
+      "doi": "10.6084/m9.figshare.20178758.v1",
+      "public_url": "https://scielo.figshare.com/articles/dataset/How_obesity_affects_nasal_function_in_obstructive_sleep_apnea_anatomic_and_volumetric_parameters/20178758",
+      "version": 1,
+      "is_embargoed": false,
+      "is_confidential": false,
+      "release_files": [
+        {
+          "id": 36079499,
+          "name": "d78fa63c951dfa5b1780f3f0974f068abb1d884f.tif",
+          "size": 1319928,
+          "computed_md5": "799ba096baccfaec0c7564d29b9a3739",
+          "is_link_only": false
+        },
+        {
+          "id": 36079502,
+          "name": "80ebb550c24acea98ee71a9e5aae61a393d69c6a.png",
+          "size": 521292,
+          "computed_md5": "559dd489471496a1a5a3d643420daab1",
+          "is_link_only": false
+        },
+        {
+          "id": 36079505,
+          "name": "69b4aafa15915602d145bd7eb10a851c9443a2de.jpg",
+          "size": 7650,
+          "computed_md5": "b7f327559f2715f10c3cebb4df6e3f34",
+          "is_link_only": false
+        },
+        {
+          "id": 36079508,
+          "name": "2535a159d123b28386c087c1ddec44471549cd17.tif",
+          "size": 1149096,
+          "computed_md5": "5de27523913ec26d59ff2bfc496cde70",
+          "is_link_only": false
+        },
+        {
+          "id": 36079511,
+          "name": "64d4250b55fec1e8ead01b1682d81c1a00a5bbd3.png",
+          "size": 458861,
+          "computed_md5": "6c66ffb30d1adef0e34c6d09082a04b9",
+          "is_link_only": false
+        },
+        {
+          "id": 36079514,
+          "name": "d7bb72e0485c8dc89395005a430be8b315fbfc1b.jpg",
+          "size": 6863,
+          "computed_md5": "1c5ed240c3818d3dcb53473e925df6b8",
+          "is_link_only": false
+        }
+      ],
+      "work_id": "FIGSHARE-20178758",
+      "disposition": "The complete release contains six figure images. This release does not establish paired native quartet and manual respiratory-event files."
+    },
+    {
+      "article_id": 30327375,
+      "official_manifest": "https://api.figshare.com/v2/articles/30327375",
+      "http_status": 200,
+      "response_sha256": "25a4fc8ec29fc7e983c934bef63751dfdea4da79ed8938eac95625c3c4e2b9cc",
+      "title": "Easy blood oxygen accumulation distribution area index (EBOADAI) integrating apneic events and hypoxemic burden: association with testosterone deficiency and sexual health in adult males",
+      "doi": "10.6084/m9.figshare.30327375.v1",
+      "public_url": "https://tandf.figshare.com/articles/dataset/Easy_blood_oxygen_accumulation_distribution_area_index_EBOADAI_integrating_apneic_events_and_hypoxemic_burden_association_with_testosterone_deficiency_and_sexual_health_in_adult_males/30327375",
+      "version": 1,
+      "is_embargoed": false,
+      "is_confidential": false,
+      "release_files": [
+        {
+          "id": 58617244,
+          "name": "itam_a_2568139_sm2110.csv",
+          "size": 43996,
+          "computed_md5": "923070799db5e4c89e467c8c37987f10",
+          "is_link_only": false
+        }
+      ],
+      "work_id": "FIGSHARE-30327375",
+      "disposition": "The checksummed CSV has 172 rows of clinical and sleep summary metrics, including event counts and total duration. It contains neither sampled PSG nor separate respiratory event intervals. This release does not establish paired native quartet and manual respiratory-event files."
+    },
+    {
+      "article_id": 25127507,
+      "official_manifest": "https://api.figshare.com/v2/articles/25127507",
+      "http_status": 200,
+      "response_sha256": "e744254070d089a18c2012ad2c876575df5543bbf15baf2f99fcf5156cfc8c3c",
+      "title": "Supplementary Material for: Impaired sleep in patients with post-COVID-19 syndrome compared to healthy controls: A cross-sectional trial.",
+      "doi": "10.6084/m9.figshare.25127507.v1",
+      "public_url": "https://karger.figshare.com/articles/dataset/Supplementary_Material_for_Impaired_sleep_in_patients_with_post-COVID-19_syndrome_compared_to_healthy_controls_A_cross-sectional_trial_/25127507",
+      "version": 1,
+      "is_embargoed": false,
+      "is_confidential": false,
+      "release_files": [
+        {
+          "id": 44359859,
+          "name": "Supplementary material-Figure_S1.jpg",
+          "size": 259822,
+          "computed_md5": "e8f27eb4e8ef36e60f8638570e6fd5dc",
+          "is_link_only": false
+        }
+      ],
+      "work_id": "FIGSHARE-25127507",
+      "disposition": "The complete release contains one image. This release does not establish paired native quartet and manual respiratory-event files."
+    }
+  ],
+  "supplementary_file_schema_verification": {
+    "checked_UTC": "2026-12-04T07:48:39.095724+00:00",
+    "checked_figshare_supplements": [
+      {
+        "article_id": 30327375,
+        "official_download": "https://api.figshare.com/v2/file/download/58617244",
+        "provider_md5_pass": true,
+        "content_sha256": "282f95e822350e14ed462827227cad0bf0050e523edeb21cbd66b09434418160",
+        "bytes_verified": 43996,
+        "columns": [
+          "No",
+          "AUC",
+          "TST",
+          "EOAAI",
+          "BOADAI",
+          "Age",
+          "Age_level",
+          "ESS",
+          "Hypertension",
+          "Diatabets",
+          "Smoking",
+          "Drinking",
+          "BMI",
+          "BMI_level",
+          "Hyperlipidemia",
+          "Liver",
+          "CKD",
+          "CVD",
+          "AMS score",
+          "AMS",
+          "AMS Psychology",
+          "AMS Physiological ",
+          "AMS Sexual function",
+          "IIEF",
+          "TST",
+          "REM%",
+          "NREM%",
+          "SWS%",
+          "CNS-frequency",
+          "CNS-TIME-TOTAL",
+          "CNS-SPO2",
+          "CNS-SPO2-TIME",
+          "OSA-frequency",
+          "OSA-TIME-TOTAL",
+          "OSA-SPO2",
+          "OSA-SPO2-TIME",
+          "MIX-frequency",
+          "MIX-Time-TOTAL",
+          "MIX-SPO2",
+          "MIX-SPO2-TIME",
+          "Hypopnea-frequency",
+          "Hypopnea-TIME-TOTAL",
+          "Hypopnea-SPO2",
+          "Hypopnea-SPO2-TOTAL",
+          "HR-AWAKE",
+          "HR-REM",
+          "HR-NREM",
+          "HR-S",
+          "RDI",
+          "OSA",
+          "OSA_level",
+          "OAI",
+          "Max-STOP",
+          "Micro-Wake",
+          "AVG-O2",
+          "SPO2",
+          "ODI",
+          "ODI_Frequency",
+          "Max_OD",
+          "Max_OD_time",
+          "SIT90",
+          "Tes",
+          "Low Tes",
+          "Low Tes"
+        ],
+        "data_row_width_counts": {
+          "64": 172
+        }
+      },
+      {
+        "article_id": 11761839,
+        "official_download": "https://api.figshare.com/v2/file/download/21434883",
+        "provider_md5_pass": true,
+        "content_sha256": "9434fa876a2b863127849ca077b65e22ad65a896dcd8b3bfbec21f39d4eeb291",
+        "bytes_verified": 20759,
+        "embedded_payloads": [],
+        "table_count": 3,
+        "paragraphs_count": 154,
+        "table_and_figure_caption_prefixes": [
+          "Supplementary  file",
+          "Table 1 S : Baseline clinical characteristics  in patients suspected of hav",
+          "Table 2S :  Pulmonary  function tests results  in patients with suspicion o",
+          "Table 3 S : Compar ison  of nocturnal  home  oximetry results  in patients "
+        ]
+      }
+    ],
+    "original_clinical_waveform_downloads": 0
+  },
+  "known_reference_route_in_search": {
+    "official_url": "https://figshare.com/articles/dataset/sleepData_mat/6683807",
+    "work_id": "PRIMARY-SLEEP_PPG43",
+    "prior_review": "evidence/sleep43_mat_channel_review.json",
+    "new_native_download": false
+  },
+  "public_reference_scope": {
+    "first_batch_alignment_recovery": {
+      "alternate_native_shift_outcomes": {
+        "ALTERNATE_CHECKED_BELOW_THRESHOLD": 3406222
+      },
+      "checked_UTC": "2026-12-04T07:38:46.497309+00:00",
+      "coarse_and_pair_scope_counts": {
+        "alternate_window_count": 4526,
+        "coarse_count": 8817,
+        "distinct_canonical_pairs_with_hits": 0,
+        "distinct_canonical_pairs_with_unresolved_positions": 0,
+        "normal_window_candidate_peaks": 0,
+        "normal_window_count": 4291,
+        "same_canonical_pairs_with_hits": 0
+      },
+      "complete_recovery_inventory_verified": false,
+      "new_admitted_records": 0,
+      "ordered_verified_result_sha256": "9b060a981574a07516b2cf3028475d7713280ef1344487e0a41aab98de9ec443",
+      "original_or_record_identifiers_exported": false,
+      "query_records_per_view": 64,
+      "recovery_status_at_snapshot": "RUNNING",
+      "reference_views_expected": 122,
+      "result_files_independently_verified": 3,
+      "scope": "Recomputed coarse positions and original eligibility, validated bound receipts and every recorded lag interval. Candidate adjudication and other public batches remain outstanding.",
+      "status": "PUBLIC_RECOVERY_ARTIFACTS_REVIEWED",
+      "unresolved_positions_remain_unresolved": true
+    },
+    "second_full_screen_batch": {
+      "alternate_native_shift_outcomes": {
+        "ALTERNATE_CHECKED_BELOW_THRESHOLD": 5969876
+      },
+      "checked_UTC": "2026-12-04T07:40:07.847973+00:00",
+      "coarse_and_pair_scope_counts": {
+        "alternate_window_count": 7860,
+        "coarse_count": 209709,
+        "distinct_canonical_pairs_with_hits": 0,
+        "distinct_canonical_pairs_with_unresolved_positions": 0,
+        "normal_window_candidate_peaks": 0,
+        "normal_window_count": 201849,
+        "same_canonical_pairs_with_hits": 0
+      },
+      "complete_recovery_inventory_verified": false,
+      "new_admitted_records": 0,
+      "ordered_verified_result_sha256": "9aa344eb9cc26fc65f4d0950cc1f3e298e5bbabefb171d1f3ccf9b04b5c3de8b",
+      "original_or_record_identifiers_exported": false,
+      "query_records_per_view": 64,
+      "recovery_status_at_snapshot": "RUNNING",
+      "reference_views_expected": 1630,
+      "result_files_independently_verified": 93,
+      "scope": "Recomputed coarse positions and original eligibility, validated bound receipts and every recorded lag interval. Candidate adjudication and other public batches remain outstanding.",
+      "status": "SECOND_PUBLIC_BATCH_ARTIFACTS_REVIEWED",
+      "unresolved_positions_remain_unresolved": true
+    }
+  },
+  "new_original_records": 0,
+  "existing_record_repairs": 0,
+  "new_distinct_source_exclusions": 0,
+  "final_training_ready_count": null,
+  "global_search_exhausted": false
+}
