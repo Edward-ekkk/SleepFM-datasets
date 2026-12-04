@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-05T04:20:00+08:00",
+  "planned_end": "2026-12-05T12:20:00+08:00",
+  "interim_checkpoint": "2026-12-05T08:20:00+08:00",
+  "milestone_date": "2026-12-06",
+  "objective": "验证冻结 TimeBase H64 在真实成人睡眠监测不同采集条件下的呼吸事件窗口表现与可输出覆盖。以 2026 年 12 月 6 日导师汇报为首个里程碑。围绕 APSAA 的 32 夜配对结果，优先回答鼻压相对热敏的召回差异在独立中心及采用不同人工评分依据时能否复现。北京时间 12 月 5 日 04:20 至 12:20 为八小时自主研究时段。先定向检索论文附件、机构仓库和公开数据平台，核对同夜双气流、实测血氧和胸腹带、原始波形、人工事件、评分时使用的传感器、访问条件与既有来源身份；满足条件才抽样并按原时钟适配及去重。并行使用已持有的 PSG-IPA 五个呼吸评分夜及至多十二位专家的原始人工标注，同夜共用冻结预测和可评窗口，量化评分者选择导致的 F1、召回率与 AP 变化。保留所有夜、缺损和不可评分分母；若有可靠第二中心配对数据，优先扩大跨中心复现。每个结论注明测量与标注局限，产出可复核清单、代码、证据和更新的中文导师汇报，例行选择自行处理。搜索无新原件时切换到已验证数据，不重复下载或用窗口充作新夜。2,000 个公开训练夜为次要扩库任务，维持训练准入和数据使用条件。",
+  "tasks": [
+    {
+      "id": "independent_public_reference",
+      "action": "定向查找公开的同夜双气流原件及人工事件，登记评分时查看的传感器和是否独立。",
+      "track": "source_discovery",
+      "stage": "IN_PROGRESS"
+    },
+    {
+      "id": "isleeps_paired_five",
+      "action": "以既有外部名单中的五个 iSLEEPS 夜为固定分母，重读鼻压与热敏并核对人工参考。",
+      "track": "existing_cohort_extension",
+      "stage": "IN_PROGRESS"
+    },
+    {
+      "id": "ipa_reader_variability",
+      "action": "核验五个 PSG-IPA 呼吸评分夜与拟合名单的重叠，再用同一组冻结预测分别对照十二名专家。",
+      "track": "existing_cohort_extension",
+      "stage": "IN_PROGRESS"
+    },
+    {
+      "id": "athens_paired_expansion",
+      "action": "从现有 PSG-Audio 清单核实更多可逐夜绑定的双气流原件，先固定名单和时间再计算性能。",
+      "track": "existing_cohort_extension",
+      "stage": "IN_PROGRESS"
+    },
+    {
+      "id": "mentor_checkpoint",
+      "action": "整理分中心的阳性召回、误报、可输出覆盖及人工参考差异，更新导师材料。",
+      "track": "report",
+      "stage": "QUEUED"
+    }
+  ],
+  "fixed_checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "fixed_threshold": 0.519871711730957,
+  "window": "80 s, 10 s stride, center [40,50) s, 5 successive positive seconds, first and last 900 s omitted.",
+  "source_gate": "Open direct access under eligible terms, original raw signals and manual respiratory intervals. At most three inventory samples of a new source before bulk. Known mirrors and unchanged leads close on first review.",
+  "paired_analysis": "Report both native masks and their common known centers. Preserve unsupervised centers and zero-positive nights. Do not infer the scoring sensor from channel names. Aggregate uncertainty at subject or night level as supported by the release.",
+  "accounting": "Training admissions require the original training criteria and authorization. Inference on an existing cohort, a second sensor, a new reader and copies are not additional training or acquisition nights.",
+  "publication": "Derived evidence, code and approved aggregate outputs only. Keep private training identifiers, original patient data and private server locations outside public releases."
+}

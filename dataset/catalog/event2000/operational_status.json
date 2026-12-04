@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE_REAL_ACQUISITION_EVALUATION",
-  "checked_at_UTC": "2026-12-04T19:49:45.742497+00:00",
+  "checked_at_UTC": "2026-12-04T20:20:00Z",
   "goal_completed": false,
   "target_event_records": 2000,
   "admitted_event_records_at_check": null,
@@ -26,8 +26,8 @@
   "permission_request_pending": false,
   "goal_engine_status_confirmed": "paused",
   "resumption_evidence": "evidence/github_round116_117_source_reviews.json",
-  "current_action": "Resolve the prespecified follow-up tests in the current worklist.",
-  "next_queue": "acquisition_robustness/mentor_20261206/WORKLIST.json",
+  "current_action": "按八小时清单并行核查独立公开来源、iSLEEPS 双传感器和 PSG-IPA 多评分者。",
+  "next_queue": "acquisition_robustness/overnight_20261205/protocol.json",
   "completed_primary_reviews_round120": 6,
   "latest_review_evidence": "acquisition_robustness/mentor_20261206/README.md",
   "known_validation_jobs_running": null,
@@ -154,17 +154,18 @@
   "primary_goal_id": "frozen_timebase_real_acquisition_conditions",
   "active_milestone": {
     "id": "frozen_timebase_real_acquisition_conditions",
-    "objective": "验证冻结的 TimeBase H64 在真实成人睡眠监测的不同采集条件下，哪些时段能给出呼吸事件预测、预测有多准。2026 年 12 月 6 日导师汇报为首个里程碑：用已完成去重及冻结验证的 17 个中等覆盖夜作为外部证据；优先核验 APSAA 全部 32 个候选夜，在同一受试者、同一时间、相同血氧、胸腹带及人工标签下比较鼻压与口鼻热敏。逐夜记录训练重叠、共同可评分窗口、各自覆盖率及标记阳性留存，报告配对召回率、阳性 F1、AP 和按人不确定性；以实际跑通数和明确的未完成原因交付一页中文汇报、复现代码及来源证据。之后再扩展到真实掉线、削顶和其他设备。2,000 夜扩库列为次要长期任务，原训练准入规则和数据使用条件继续适用。",
+    "objective": "验证冻结 TimeBase H64 在真实成人睡眠监测不同采集条件下的呼吸事件窗口表现与可输出覆盖。以 2026 年 12 月 6 日导师汇报为首个里程碑。围绕 APSAA 的 32 夜配对结果，优先回答鼻压相对热敏的召回差异在独立中心及采用不同人工评分依据时能否复现。北京时间 12 月 5 日 04:20 至 12:20 为八小时自主研究时段。先定向检索论文附件、机构仓库和公开数据平台，核对同夜双气流、实测血氧和胸腹带、原始波形、人工事件、评分时使用的传感器、访问条件与既有来源身份；满足条件才抽样并按原时钟适配及去重。并行使用已持有的 PSG-IPA 五个呼吸评分夜及至多十二位专家的原始人工标注，同夜共用冻结预测和可评窗口，量化评分者选择导致的 F1、召回率与 AP 变化。保留所有夜、缺损和不可评分分母；若有可靠第二中心配对数据，优先扩大跨中心复现。每个结论注明测量与标注局限，产出可复核清单、代码、证据和更新的中文导师汇报，例行选择自行处理。搜索无新原件时切换到已验证数据，不重复下载或用窗口充作新夜。2,000 个公开训练夜为次要扩库任务，维持训练准入和数据使用条件。",
     "milestone_date": "2026-12-06",
     "timezone": "Asia/Shanghai",
     "worklist": "acquisition_robustness/mentor_20261206/WORKLIST.json",
     "acceptance": [
-      "冻结模型、解码阈值、名单及各来源人工标签，保存实际训练集重叠审查和独立计算证据。",
-      "对 APSAA 32 个候选夜逐夜登记；已放行夜在相同人工标签和时间窗下配对比较鼻压与热敏，记录未放行、不能输出及标签未知的夜和窗口。",
-      "报告按夜及合并的识别性能、两种传感器可输出覆盖率和已标阳性留存；说明评分使用过鼻压、样本量及跨来源比较的局限。",
-      "首个里程碑交付可直接给导师的一页中文材料、可复现汇总和逐夜核验状态，后续扩展到真实丢失、削顶及不同设备。"
+      "逐夜冻结名单、检查与实际训练记录重叠；各传感器采用同夜原始时钟、相同的其他三通道与相同的人工目标。",
+      "各中心单独报告共同可评分窗口的识别表现，同时保留所有原始夜、不可输出窗口、未能判定的标签和阳性留存。",
+      "同一夜以相同预测分别对照人工评分者；明确数据能否区分评分依据、设备与算法的影响。",
+      "交付可核验的代码、清单、聚合结果及中文汇报。另记新增公开原始夜、既有队列复用或修复，以及排除来源。"
     ],
-    "priority": 1
+    "priority": 1,
+    "overnight_protocol": "acquisition_robustness/overnight_20261205/protocol.json"
   },
   "reporting_milestone": {
     "date": "2026-12-06",
