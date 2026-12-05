@@ -117,17 +117,16 @@
   },
   "latest_followup": {
     "status": "COMPLETE",
-    "evidence": "acquisition_robustness/overnight_20261205/ucddb/results.json",
-    "training_overlap_evidence": "acquisition_robustness/overnight_20261205/ucddb/training_gate.json",
-    "scored_nights": 25,
-    "eligible_known": 57093,
-    "known_positive": 6196,
-    "true_positive": 4631,
-    "distinct_new_training_admissions": 0,
+    "registered_previously_evaluated_nights": 270,
+    "paired_scored_nights": 245,
+    "all_known_hypopnea_only_centers": 22358,
+    "paired_hypopnea_only": 6161,
     "new_public_original_nights": 0,
     "existing_record_repairs": 0,
-    "sensor_comparison_scope": "single clinical thermal airflow",
-    "source_review": "acquisition_robustness/overnight_20261205/ucddb/source_review.json"
+    "new_training_admissions": 0,
+    "evidence": "acquisition_robustness/overnight_20261205/athens_reference_support/results.json",
+    "source_review": "acquisition_robustness/overnight_20261205/athens_reference_support/source_review.json",
+    "scope": "shared clinical reference, descriptive oxygen and arousal stratification"
   },
   "current_research_worklist": [
     {
@@ -145,7 +144,7 @@
       "status": "OPEN_ON_NEW_SOURCE_EVIDENCE",
       "evidence": "acquisition_robustness/overnight_20261205/recheck/source_review.json",
       "priority_candidate": "PRIMARY279_LAVAL_TRIPLE_RESPIRATORY_SCORING",
-      "latest_screen": "acquisition_robustness/overnight_20261205/ucddb/source_review.json",
+      "latest_screen": "acquisition_robustness/overnight_20261205/athens_reference_support/source_review.json",
       "reopen_only_on": "Open original lab PSG and matched independent event times, or a new direct download with documented separate scoring.",
       "additional_priority_candidate": "PRIMARY282_BARCELONA_PRONG_THERMISTOR_27"
     },
@@ -163,6 +162,11 @@
       "item": "Dublin legacy thermal-only clinical reference: all 25 nights, fitted and related overlap checks, full and eligible denominators",
       "status": "COMPLETE",
       "evidence": "acquisition_robustness/overnight_20261205/ucddb/results.json"
+    },
+    {
+      "item": "Stratify original Athens hypopnea-only labels by reported oxygen decrease and post-event arousal; verify native exposure and fixed matched detections",
+      "status": "COMPLETE",
+      "evidence": "acquisition_robustness/overnight_20261205/athens_reference_support/results.json"
     }
   ]
 }

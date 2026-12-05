@@ -1,0 +1,16 @@
+{
+  "design": "Exploratory reference-support analysis specified after seeing aggregate Athens results and before reading subgroup prediction counts.",
+  "parent_hashes": {
+    "roster.json": "231cafaa134e759935be2b218e06989561943bef26a4467ece06cdd67748f81f",
+    "final_context.json": "1e8666e5efe67d269759d5d8f36b849fbc5286a807570618fdb18e1b5f1c64db",
+    "final_matched.json": "c57f98d49851a058325028b7fddc3a8852470eb52b2f575e5698a65d1e034871",
+    "context/native_summary.json": "26c131b7324022a0440361324eba45166cbee353c8303cc8ea1fe8233e9e75d1"
+  },
+  "roster": "All 270 previously frozen, training-gated nights. All stages in the original protocol; preserve known positive hypopnea-only centers before signal filtering and paired scored centers, including nights with none.",
+  "index_unit": "80 s input, 10 s center at the original start +40 s, 10 s hop, contiguous 160/320 samples. For each center of prior hypopnea-only support, match original human Hypopnea intervals spanning at least 160 center samples. Separate unsupported union-only centers, differing categories across qualifying events, and unavailable oxygen values.",
+  "oxygen": "Publisher event fields O2Before minus O2Min, in saturation percentage points. Accept only finite 0 < min <= before <= 100; split as >=4, 3 to <4, 0 to <3, and unknown. These are exported values. Time-of-nadir, oximeter lag and signal quality are not independently adjudicated.",
+  "arousal": "Neuro/Arousal human or unmarked onset in original file between the hypopnea end and 5 seconds later inclusive. Absence means no matching tagged onset in that time interval. If no eligible arousal annotation in the entire night, mark unknown. Agreement across source events is required on each dimension separately.",
+  "prediction": "Reuse only previously hash-bound paired starts, targets and float32 pressure and thermal predictions at 0.519871711730957, no fitting or retuning. Report counts, pooled recall, direction of discordance and paired coverage by oxygen group. No causal or independent-scorer claim.",
+  "reconciliation": "Reproduce published native and paired hypopnea-only totals and both detectors' TP from final_context. Separately compare direct interval intersections to the search-based mapping for all hypopnea-only centers.",
+  "counts": "No new original recordings, repairs or training admissions from this analysis."
+}
