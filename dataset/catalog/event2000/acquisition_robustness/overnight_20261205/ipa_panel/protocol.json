@@ -1,0 +1,11 @@
+{
+  "scope": "Post hoc secondary reference-sensitivity analysis of all five PSG-IPA respiratory nights. Prior single-reader metrics and aggregate vote counts were known before this plan. No optimization of signal admission, score threshold, or reader selection.",
+  "source_result_sha256_lf": "2805b97162b60a4d55630f6c565750d261c547a04d36ce4a357bf26e1160f757",
+  "source_audit_sha256_lf": "7d6805d28ba4292b418ce9cf8fa7e94e38af862f16133b32f06775609bb4a8af",
+  "full_training_reconciliation_sha256_lf": "1b67f758f1ff43441fec197426f1a61a727f9dfdca22e46740260df270e30f97",
+  "nights": 5,
+  "readers": 12,
+  "comparison": "Use the same 3836 original known sleep centers and the unchanged per-night float32 probability vectors. For each of 12 manual readers compare their own binary call and the fixed model call separately against a strict majority of the 11 other readers (>=6 of 11). A reader never contributes to their own reference. Provide per-night counts, per-reader counts pooled across nights, positive F1, recall, precision, paired F1 difference, and model AP. Human binary votes receive no ranking metric.",
+  "full_panel": "Strict majority >=7 of 12 is primary. Predefine two tie sensitivity checks: count six-six votes as positive (>=6 of 12) or omit exactly six votes from evaluation. For each reference, count all known sleep positive centers, those with valid four-channel inputs, and actual detected centers. Report coverage, conditional sensitivity, and detected fraction of all known positives, plus F1 and AP on eligible centers. Keep every study night even if an endpoint is undefined.",
+  "reporting": "Treat windows as windows, not unique events. Report descriptive pooled metrics and each night's counts. The 12 partially overlapping panels are dependent; do not compute independent-reader tests or p-values. Only nasal pressure is available in the exported four-channel respiratory data; PSG panel agreement does not test thermal performance or independent sensor-specific scoring."
+}
