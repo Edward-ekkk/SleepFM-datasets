@@ -1,0 +1,139 @@
+{
+  "source": "Athens PSG-Audio",
+  "roster": 270,
+  "measurement_not_verifiable_in_this_coverage_table": 0,
+  "definition": "Joint fraction of geometric contexts with valid 80-second inputs for both sensors. Measured before gating by label or model outcome.",
+  "interpretation": "The familiar 70% and 80% lines are descriptive strata; this is not a threshold optimization. All registered nights remain in the main evaluation flow. Metrics use identical common known centers.",
+  "by_recording_coverage": {
+    "all": {
+      "measurement_evaluable_nights": 270,
+      "model_scored_nights": 245,
+      "geometric_contexts": 424100,
+      "joint_valid_contexts": 114280,
+      "geometric_known_positive_on_measured_nights": null,
+      "common_known_positives_on_measured_nights": 22544,
+      "conditional_on_common_known_model_windows": {
+        "pressure": {
+          "tn": 83436,
+          "fp": 8233,
+          "fn": 3848,
+          "tp": 18696,
+          "conditional_recall": 0.8293115684882896,
+          "positive_f1": 0.7558061973197502
+        },
+        "thermal": {
+          "tn": 86182,
+          "fp": 5487,
+          "fn": 5931,
+          "tp": 16613,
+          "conditional_recall": 0.7369144783534421,
+          "positive_f1": 0.7442433473703073
+        }
+      }
+    },
+    "below_50": {
+      "measurement_evaluable_nights": 220,
+      "model_scored_nights": 195,
+      "geometric_contexts": 337840,
+      "joint_valid_contexts": 57176,
+      "geometric_known_positive_on_measured_nights": null,
+      "common_known_positives_on_measured_nights": 12082,
+      "conditional_on_common_known_model_windows": {
+        "pressure": {
+          "tn": 40942,
+          "fp": 4113,
+          "fn": 1770,
+          "tp": 10312,
+          "conditional_recall": 0.8535010759807978,
+          "positive_f1": 0.7780586260233145
+        },
+        "thermal": {
+          "tn": 42315,
+          "fp": 2740,
+          "fn": 2793,
+          "tp": 9289,
+          "conditional_recall": 0.7688296639629201,
+          "positive_f1": 0.7705196798141927
+        }
+      }
+    },
+    "50_to_below_70": {
+      "measurement_evaluable_nights": 32,
+      "model_scored_nights": 32,
+      "geometric_contexts": 53621,
+      "joint_valid_contexts": 31984,
+      "geometric_known_positive_on_measured_nights": 10607,
+      "common_known_positives_on_measured_nights": 6075,
+      "conditional_on_common_known_model_windows": {
+        "pressure": {
+          "tn": 23521,
+          "fp": 2361,
+          "fn": 1137,
+          "tp": 4938,
+          "conditional_recall": 0.8128395061728395,
+          "positive_f1": 0.7384477344100493
+        },
+        "thermal": {
+          "tn": 24350,
+          "fp": 1532,
+          "fn": 1744,
+          "tp": 4331,
+          "conditional_recall": 0.7129218106995885,
+          "positive_f1": 0.7255821745686044
+        }
+      }
+    },
+    "70_to_below_80": {
+      "measurement_evaluable_nights": 13,
+      "model_scored_nights": 13,
+      "geometric_contexts": 24934,
+      "joint_valid_contexts": 18633,
+      "geometric_known_positive_on_measured_nights": 3046,
+      "common_known_positives_on_measured_nights": 2176,
+      "conditional_on_common_known_model_windows": {
+        "pressure": {
+          "tn": 15577,
+          "fp": 879,
+          "fn": 669,
+          "tp": 1507,
+          "conditional_recall": 0.6925551470588235,
+          "positive_f1": 0.6606751424813678
+        },
+        "thermal": {
+          "tn": 15909,
+          "fp": 547,
+          "fn": 977,
+          "tp": 1199,
+          "conditional_recall": 0.5510110294117647,
+          "positive_f1": 0.6114227434982152
+        }
+      }
+    },
+    "80_or_more": {
+      "measurement_evaluable_nights": 5,
+      "model_scored_nights": 5,
+      "geometric_contexts": 7705,
+      "joint_valid_contexts": 6487,
+      "geometric_known_positive_on_measured_nights": 2531,
+      "common_known_positives_on_measured_nights": 2211,
+      "conditional_on_common_known_model_windows": {
+        "pressure": {
+          "tn": 3396,
+          "fp": 880,
+          "fn": 272,
+          "tp": 1939,
+          "conditional_recall": 0.8769787426503844,
+          "positive_f1": 0.7709741550695826
+        },
+        "thermal": {
+          "tn": 3608,
+          "fp": 668,
+          "fn": 417,
+          "tp": 1794,
+          "conditional_recall": 0.8113975576662144,
+          "positive_f1": 0.7678151080676225
+        }
+      }
+    }
+  }
+}

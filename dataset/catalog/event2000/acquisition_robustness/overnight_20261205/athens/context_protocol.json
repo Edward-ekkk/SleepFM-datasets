@@ -1,0 +1,10 @@
+{
+  "scope": "Descriptive sensitivity of a binary respiratory-event model on real measured data; analysis fixed after the public roster and before inspecting expanded Athens score metrics.",
+  "cohort": "All 270 prespecified current public Athens V3 recordings, including the two previously reported pilot nights. Report score contributions and held states separately.",
+  "source": "Use the original V3 APNEA_RML, not the corrected/clean RML. Verify the registry's specific annotated artifact and native time axis for each record.",
+  "scoring_grid": "First and last 900 seconds omitted, 80-second context, 10-second stride, center [40,50) s and minimum 160 consecutive positive samples at 32 Hz. Original reader decides known/unknown.",
+  "stage_subgroups": "On the center 10 seconds, classify wholly NREM, wholly REM, wholly wake, wholly sleep of mixed stages, or other/unknown/transition. Report the number of windows and conditional recall, F1 and AP where defined. Do not infer stage for APSAA breathing polygraphy.",
+  "event_subgroups": "Among reference-positive centers, test the 5-second criterion separately within the union of apnea subtypes and within the union of hypopnea subtypes. Report only apnea-supported, only hypopnea-supported, both, and adjacent/mixed residual. All are predictions of the same binary outcome. No event-subtype diagnosis is inferred.",
+  "denominators": "For all original label clocks, give counts before four-channel quality. For paired recordings give pressure, thermal, common, single-side and unavailable coverage. For individually overlap-released matched centers give TP/FN per subgroup. Missing original, unresolved gate or no positives remain visible.",
+  "inference": "Existing frozen H64 scores; no fitting, no threshold changes, no stage-specific decisions. Descriptive subgroup analysis without independent-population claims."
+}

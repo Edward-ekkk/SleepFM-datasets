@@ -1,0 +1,1571 @@
+{
+  "fixed_roster_sha256": "b0f4ee09fe21bd80405c5a16fe91a3b226d3de68f88b6393266c7ec2f0e762a4",
+  "paired_result_sha256": "9313df830cef728b604cab89d3e62a8764fd3195e3e81deac65fa2a29c889022",
+  "policy_sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+  "existing_training_manifest_sha256": "190d41860106edb3d3a08a2908b60add218d5b148664810a6ca296280f49e476",
+  "existing_training_allmetrics_sha256": "8043be10884919eec535f00a2deba88999ae268c59e18305b3abd28f4b819c9a",
+  "duration_table_sha256": "e42156e57f55349811ff07bad30b205a51623a0d1ace65ed723aef492e0c0ee4",
+  "policy_id": "training_ready_v2_4h_80_80",
+  "record_counts": [
+    {
+      "validation_disposition": "scored",
+      "strict_training_status": "already_admitted",
+      "nights": 31
+    },
+    {
+      "validation_disposition": "scored",
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "nights": 52
+    },
+    {
+      "validation_disposition": "source_held",
+      "strict_training_status": "no_prior_technical_plan",
+      "nights": 12
+    }
+  ],
+  "policy": {
+    "minimum_unique_supervised_target_seconds": 14400,
+    "minimum_supervised_windows": 1440,
+    "minimum_signal_window_coverage": 0.8,
+    "minimum_known_label_fraction_of_signal_windows": 0.8
+  },
+  "records": [
+    {
+      "record_id": "SN1",
+      "validation_disposition": "source_held",
+      "source_seconds": 21515.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan",
+        "required_paired_airflow_missing_or_whole_night_constant"
+      ]
+    },
+    {
+      "record_id": "SN2",
+      "validation_disposition": "source_held",
+      "source_seconds": 33530.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN3",
+      "validation_disposition": "scored",
+      "source_seconds": 29218.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9879297732260425,
+      "source_thermal_known_fraction": 0.8818955942243614,
+      "common_windows": 2382,
+      "exposure_positive_windows": 519,
+      "exposure_negative_windows": 1863,
+      "unique_supervised_center_seconds": 23820,
+      "common_known_input_union_seconds": 25550,
+      "thermal_four_channel_valid_seconds": 28958,
+      "reasons": []
+    },
+    {
+      "record_id": "SN4",
+      "validation_disposition": "scored",
+      "source_seconds": 30779.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 1.0,
+      "source_thermal_known_fraction": 0.9328719723183391,
+      "common_windows": 2696,
+      "exposure_positive_windows": 742,
+      "exposure_negative_windows": 1954,
+      "unique_supervised_center_seconds": 26960,
+      "common_known_input_union_seconds": 28270,
+      "thermal_four_channel_valid_seconds": 30243,
+      "reasons": []
+    },
+    {
+      "record_id": "SN6",
+      "validation_disposition": "scored",
+      "source_seconds": 28458.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9514672686230248,
+      "source_thermal_known_fraction": 0.6741795175958877,
+      "common_windows": 1705,
+      "exposure_positive_windows": 55,
+      "exposure_negative_windows": 1650,
+      "unique_supervised_center_seconds": 17050,
+      "common_known_input_union_seconds": 18800,
+      "thermal_four_channel_valid_seconds": 28372,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN7",
+      "validation_disposition": "scored",
+      "source_seconds": 28425.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9725047080979284,
+      "source_thermal_known_fraction": 0.8687064291247095,
+      "common_windows": 2243,
+      "exposure_positive_windows": 109,
+      "exposure_negative_windows": 2134,
+      "unique_supervised_center_seconds": 22430,
+      "common_known_input_union_seconds": 24010,
+      "thermal_four_channel_valid_seconds": 28388,
+      "reasons": []
+    },
+    {
+      "record_id": "SN8",
+      "validation_disposition": "scored",
+      "source_seconds": 32790.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.5950840879689522,
+      "source_thermal_known_fraction": 0.8777173913043478,
+      "common_windows": 1615,
+      "exposure_positive_windows": 258,
+      "exposure_negative_windows": 1357,
+      "unique_supervised_center_seconds": 16150,
+      "common_known_input_union_seconds": 22220,
+      "thermal_four_channel_valid_seconds": 32255,
+      "reasons": [
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN9",
+      "validation_disposition": "scored",
+      "source_seconds": 25799.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9765886287625418,
+      "source_thermal_known_fraction": 0.639554794520548,
+      "common_windows": 1494,
+      "exposure_positive_windows": 119,
+      "exposure_negative_windows": 1375,
+      "unique_supervised_center_seconds": 14940,
+      "common_known_input_union_seconds": 16040,
+      "thermal_four_channel_valid_seconds": 25420,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN10",
+      "validation_disposition": "scored",
+      "source_seconds": 28681.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.26855650876538606,
+      "source_thermal_known_fraction": 0.8041666666666667,
+      "common_windows": 579,
+      "exposure_positive_windows": 61,
+      "exposure_negative_windows": 518,
+      "unique_supervised_center_seconds": 5790,
+      "common_known_input_union_seconds": 12500,
+      "thermal_four_channel_valid_seconds": 27942,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN11",
+      "validation_disposition": "source_held",
+      "source_seconds": 29152.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN12",
+      "validation_disposition": "scored",
+      "source_seconds": 27901.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9416058394160584,
+      "source_thermal_known_fraction": 0.9583843329253366,
+      "common_windows": 2349,
+      "exposure_positive_windows": 107,
+      "exposure_negative_windows": 2242,
+      "unique_supervised_center_seconds": 23490,
+      "common_known_input_union_seconds": 24860,
+      "thermal_four_channel_valid_seconds": 27743,
+      "reasons": []
+    },
+    {
+      "record_id": "SN13",
+      "validation_disposition": "scored",
+      "source_seconds": 25438.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9966044142614601,
+      "source_thermal_known_fraction": 0.8364565587734242,
+      "common_windows": 1964,
+      "exposure_positive_windows": 441,
+      "exposure_negative_windows": 1523,
+      "unique_supervised_center_seconds": 19640,
+      "common_known_input_union_seconds": 20540,
+      "thermal_four_channel_valid_seconds": 25435,
+      "reasons": []
+    },
+    {
+      "record_id": "SN14",
+      "validation_disposition": "source_held",
+      "source_seconds": 32996.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN15",
+      "validation_disposition": "scored",
+      "source_seconds": 26405.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.7684467998369343,
+      "source_thermal_known_fraction": 0.6562334217506631,
+      "common_windows": 1237,
+      "exposure_positive_windows": 47,
+      "exposure_negative_windows": 1190,
+      "unique_supervised_center_seconds": 12370,
+      "common_known_input_union_seconds": 13670,
+      "thermal_four_channel_valid_seconds": 22396,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN16",
+      "validation_disposition": "scored",
+      "source_seconds": 31028.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.641852487135506,
+      "source_thermal_known_fraction": 0.9358631747728487,
+      "common_windows": 1751,
+      "exposure_positive_windows": 192,
+      "exposure_negative_windows": 1559,
+      "unique_supervised_center_seconds": 17510,
+      "common_known_input_union_seconds": 22000,
+      "thermal_four_channel_valid_seconds": 30783,
+      "reasons": [
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN17",
+      "validation_disposition": "scored",
+      "source_seconds": 32318.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.8058475689881734,
+      "source_thermal_known_fraction": 0.9152058703628211,
+      "common_windows": 2245,
+      "exposure_positive_windows": 149,
+      "exposure_negative_windows": 2096,
+      "unique_supervised_center_seconds": 22450,
+      "common_known_input_union_seconds": 26120,
+      "thermal_four_channel_valid_seconds": 29926,
+      "reasons": []
+    },
+    {
+      "record_id": "SN18",
+      "validation_disposition": "source_held",
+      "source_seconds": 21427.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN19",
+      "validation_disposition": "source_held",
+      "source_seconds": 30540.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN20",
+      "validation_disposition": "source_held",
+      "source_seconds": 27478.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN21",
+      "validation_disposition": "scored",
+      "source_seconds": 27518.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.967628705148206,
+      "source_thermal_known_fraction": 0.4723901652559452,
+      "common_windows": 1172,
+      "exposure_positive_windows": 423,
+      "exposure_negative_windows": 749,
+      "unique_supervised_center_seconds": 11720,
+      "common_known_input_union_seconds": 12870,
+      "thermal_four_channel_valid_seconds": 27041,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN22",
+      "validation_disposition": "scored",
+      "source_seconds": 29890.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.7569593147751607,
+      "source_thermal_known_fraction": 0.6770391324846771,
+      "common_windows": 1436,
+      "exposure_positive_windows": 391,
+      "exposure_negative_windows": 1045,
+      "unique_supervised_center_seconds": 14360,
+      "common_known_input_union_seconds": 17000,
+      "thermal_four_channel_valid_seconds": 28576,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN23",
+      "validation_disposition": "scored",
+      "source_seconds": 28337.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 1.0,
+      "source_thermal_known_fraction": 0.6179138321995464,
+      "common_windows": 1635,
+      "exposure_positive_windows": 184,
+      "exposure_negative_windows": 1451,
+      "unique_supervised_center_seconds": 16350,
+      "common_known_input_union_seconds": 16680,
+      "thermal_four_channel_valid_seconds": 28326,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN24",
+      "validation_disposition": "scored",
+      "source_seconds": 26162.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9967064635652532,
+      "source_thermal_known_fraction": 0.8703015282940934,
+      "common_windows": 2107,
+      "exposure_positive_windows": 483,
+      "exposure_negative_windows": 1624,
+      "unique_supervised_center_seconds": 21070,
+      "common_known_input_union_seconds": 22470,
+      "thermal_four_channel_valid_seconds": 26160,
+      "reasons": []
+    },
+    {
+      "record_id": "SN25",
+      "validation_disposition": "scored",
+      "source_seconds": 31019.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9927934111187371,
+      "source_thermal_known_fraction": 0.6073280331835464,
+      "common_windows": 1757,
+      "exposure_positive_windows": 221,
+      "exposure_negative_windows": 1536,
+      "unique_supervised_center_seconds": 17570,
+      "common_known_input_union_seconds": 19140,
+      "thermal_four_channel_valid_seconds": 30956,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN26",
+      "validation_disposition": "scored",
+      "source_seconds": 27083.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 1.0,
+      "source_thermal_known_fraction": 0.9369297897659659,
+      "common_windows": 2362,
+      "exposure_positive_windows": 945,
+      "exposure_negative_windows": 1417,
+      "unique_supervised_center_seconds": 23620,
+      "common_known_input_union_seconds": 24740,
+      "thermal_four_channel_valid_seconds": 27082,
+      "reasons": []
+    },
+    {
+      "record_id": "SN27",
+      "validation_disposition": "source_held",
+      "source_seconds": 32146.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN28",
+      "validation_disposition": "source_held",
+      "source_seconds": 26405.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "published_duplicate_alias",
+        "MESA_MrOS_gate_DUPLICATE_ALIAS",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN29",
+      "validation_disposition": "scored",
+      "source_seconds": 28933.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 1.0,
+      "source_thermal_known_fraction": 0.5539541759053954,
+      "common_windows": 1499,
+      "exposure_positive_windows": 615,
+      "exposure_negative_windows": 884,
+      "unique_supervised_center_seconds": 14990,
+      "common_known_input_union_seconds": 16080,
+      "thermal_four_channel_valid_seconds": 28921,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN30",
+      "validation_disposition": "scored",
+      "source_seconds": 29850.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9703359542530379,
+      "source_thermal_known_fraction": 0.9613259668508287,
+      "common_windows": 2610,
+      "exposure_positive_windows": 128,
+      "exposure_negative_windows": 2482,
+      "unique_supervised_center_seconds": 26100,
+      "common_known_input_union_seconds": 27320,
+      "thermal_four_channel_valid_seconds": 29641,
+      "reasons": []
+    },
+    {
+      "record_id": "SN31",
+      "validation_disposition": "scored",
+      "source_seconds": 31275.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.6996598639455782,
+      "source_thermal_known_fraction": 0.7637335926105979,
+      "common_windows": 1571,
+      "exposure_positive_windows": 185,
+      "exposure_negative_windows": 1386,
+      "unique_supervised_center_seconds": 15710,
+      "common_known_input_union_seconds": 17920,
+      "thermal_four_channel_valid_seconds": 27912,
+      "reasons": [
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN32",
+      "validation_disposition": "scored",
+      "source_seconds": 30390.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.8408134642356241,
+      "source_thermal_known_fraction": 0.6330275229357798,
+      "common_windows": 1518,
+      "exposure_positive_windows": 219,
+      "exposure_negative_windows": 1299,
+      "unique_supervised_center_seconds": 15180,
+      "common_known_input_union_seconds": 17780,
+      "thermal_four_channel_valid_seconds": 29618,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN33",
+      "validation_disposition": "scored",
+      "source_seconds": 27865.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.8857252789534437,
+      "source_thermal_known_fraction": 0.5955690703735882,
+      "common_windows": 1371,
+      "exposure_positive_windows": 162,
+      "exposure_negative_windows": 1209,
+      "unique_supervised_center_seconds": 13710,
+      "common_known_input_union_seconds": 16230,
+      "thermal_four_channel_valid_seconds": 25219,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN34",
+      "validation_disposition": "scored",
+      "source_seconds": 28595.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 1.0,
+      "source_thermal_known_fraction": 1.0,
+      "common_windows": 2672,
+      "exposure_positive_windows": 1024,
+      "exposure_negative_windows": 1648,
+      "unique_supervised_center_seconds": 26720,
+      "common_known_input_union_seconds": 26790,
+      "thermal_four_channel_valid_seconds": 28594,
+      "reasons": []
+    },
+    {
+      "record_id": "SN35",
+      "validation_disposition": "scored",
+      "source_seconds": 27213.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9763220205209155,
+      "source_thermal_known_fraction": 0.8637833468067906,
+      "common_windows": 2137,
+      "exposure_positive_windows": 314,
+      "exposure_negative_windows": 1823,
+      "unique_supervised_center_seconds": 21370,
+      "common_known_input_union_seconds": 22440,
+      "thermal_four_channel_valid_seconds": 26854,
+      "reasons": []
+    },
+    {
+      "record_id": "SN36",
+      "validation_disposition": "scored",
+      "source_seconds": 23603.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9493787390704096,
+      "source_thermal_known_fraction": 0.7799321376635967,
+      "common_windows": 1609,
+      "exposure_positive_windows": 132,
+      "exposure_negative_windows": 1477,
+      "unique_supervised_center_seconds": 16090,
+      "common_known_input_union_seconds": 17510,
+      "thermal_four_channel_valid_seconds": 23479,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN37",
+      "validation_disposition": "scored",
+      "source_seconds": 14153.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9454397394136808,
+      "source_thermal_known_fraction": 0.6632213608957795,
+      "common_windows": 770,
+      "exposure_positive_windows": 238,
+      "exposure_negative_windows": 532,
+      "unique_supervised_center_seconds": 7700,
+      "common_known_input_union_seconds": 8750,
+      "thermal_four_channel_valid_seconds": 13776,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN38",
+      "validation_disposition": "scored",
+      "source_seconds": 28706.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9698099142750652,
+      "source_thermal_known_fraction": 0.9093005380476556,
+      "common_windows": 2366,
+      "exposure_positive_windows": 38,
+      "exposure_negative_windows": 2328,
+      "unique_supervised_center_seconds": 23660,
+      "common_known_input_union_seconds": 25490,
+      "thermal_four_channel_valid_seconds": 28684,
+      "reasons": []
+    },
+    {
+      "record_id": "SN39",
+      "validation_disposition": "scored",
+      "source_seconds": 29662.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.5174523209787694,
+      "source_thermal_known_fraction": 0.8094575799721836,
+      "common_windows": 1164,
+      "exposure_positive_windows": 304,
+      "exposure_negative_windows": 860,
+      "unique_supervised_center_seconds": 11640,
+      "common_known_input_union_seconds": 15730,
+      "thermal_four_channel_valid_seconds": 26080,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN40",
+      "validation_disposition": "scored",
+      "source_seconds": 30621.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9735652173913043,
+      "source_thermal_known_fraction": 0.8070739549839229,
+      "common_windows": 2259,
+      "exposure_positive_windows": 379,
+      "exposure_negative_windows": 1880,
+      "unique_supervised_center_seconds": 22590,
+      "common_known_input_union_seconds": 23800,
+      "thermal_four_channel_valid_seconds": 30203,
+      "reasons": []
+    },
+    {
+      "record_id": "SN41",
+      "validation_disposition": "scored",
+      "source_seconds": 26502.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.857896873731222,
+      "source_thermal_known_fraction": 0.8509228584950308,
+      "common_windows": 1798,
+      "exposure_positive_windows": 9,
+      "exposure_negative_windows": 1789,
+      "unique_supervised_center_seconds": 17980,
+      "common_known_input_union_seconds": 19600,
+      "thermal_four_channel_valid_seconds": 26076,
+      "reasons": []
+    },
+    {
+      "record_id": "SN42",
+      "validation_disposition": "source_held",
+      "source_seconds": 27891.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN43",
+      "validation_disposition": "scored",
+      "source_seconds": 30909.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9149156045470204,
+      "source_thermal_known_fraction": 0.4928463855421687,
+      "common_windows": 1309,
+      "exposure_positive_windows": 650,
+      "exposure_negative_windows": 659,
+      "unique_supervised_center_seconds": 13090,
+      "common_known_input_union_seconds": 13930,
+      "thermal_four_channel_valid_seconds": 29729,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN44",
+      "validation_disposition": "scored",
+      "source_seconds": 28502.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.944048066090875,
+      "source_thermal_known_fraction": 0.5783611774065235,
+      "common_windows": 1454,
+      "exposure_positive_windows": 585,
+      "exposure_negative_windows": 869,
+      "unique_supervised_center_seconds": 14540,
+      "common_known_input_union_seconds": 16440,
+      "thermal_four_channel_valid_seconds": 27744,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN45",
+      "validation_disposition": "scored",
+      "source_seconds": 31789.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.972584419926446,
+      "source_thermal_known_fraction": 0.7277414919216225,
+      "common_windows": 2117,
+      "exposure_positive_windows": 54,
+      "exposure_negative_windows": 2063,
+      "unique_supervised_center_seconds": 21170,
+      "common_known_input_union_seconds": 22810,
+      "thermal_four_channel_valid_seconds": 31011,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN46",
+      "validation_disposition": "scored",
+      "source_seconds": 26423.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9372708757637475,
+      "source_thermal_known_fraction": 0.3959148196436332,
+      "common_windows": 911,
+      "exposure_positive_windows": 612,
+      "exposure_negative_windows": 299,
+      "unique_supervised_center_seconds": 9110,
+      "common_known_input_union_seconds": 10160,
+      "thermal_four_channel_valid_seconds": 26156,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN47",
+      "validation_disposition": "scored",
+      "source_seconds": 30453.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.8925822253324003,
+      "source_thermal_known_fraction": 0.9349274794198353,
+      "common_windows": 2385,
+      "exposure_positive_windows": 272,
+      "exposure_negative_windows": 2113,
+      "unique_supervised_center_seconds": 23850,
+      "common_known_input_union_seconds": 25700,
+      "thermal_four_channel_valid_seconds": 29760,
+      "reasons": []
+    },
+    {
+      "record_id": "SN48",
+      "validation_disposition": "scored",
+      "source_seconds": 27765.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.5264580919273851,
+      "source_thermal_known_fraction": 0.7982391782831988,
+      "common_windows": 1088,
+      "exposure_positive_windows": 157,
+      "exposure_negative_windows": 931,
+      "unique_supervised_center_seconds": 10880,
+      "common_known_input_union_seconds": 15810,
+      "thermal_four_channel_valid_seconds": 25792,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN49",
+      "validation_disposition": "scored",
+      "source_seconds": 34294.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.2665021591610117,
+      "source_thermal_known_fraction": 0.7175925925925926,
+      "common_windows": 620,
+      "exposure_positive_windows": 246,
+      "exposure_negative_windows": 374,
+      "unique_supervised_center_seconds": 6200,
+      "common_known_input_union_seconds": 9000,
+      "thermal_four_channel_valid_seconds": 26934,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN50",
+      "validation_disposition": "scored",
+      "source_seconds": 29057.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.6758646063281825,
+      "source_thermal_known_fraction": 0.9090909090909091,
+      "common_windows": 1670,
+      "exposure_positive_windows": 226,
+      "exposure_negative_windows": 1444,
+      "unique_supervised_center_seconds": 16700,
+      "common_known_input_union_seconds": 20820,
+      "thermal_four_channel_valid_seconds": 27673,
+      "reasons": [
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN51",
+      "validation_disposition": "scored",
+      "source_seconds": 32052.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9880715705765407,
+      "source_thermal_known_fraction": 0.6073105298457411,
+      "common_windows": 1811,
+      "exposure_positive_windows": 133,
+      "exposure_negative_windows": 1678,
+      "unique_supervised_center_seconds": 18110,
+      "common_known_input_union_seconds": 19950,
+      "thermal_four_channel_valid_seconds": 31772,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN52",
+      "validation_disposition": "scored",
+      "source_seconds": 24682.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9237176676896098,
+      "source_thermal_known_fraction": 0.9473184622686284,
+      "common_windows": 1996,
+      "exposure_positive_windows": 126,
+      "exposure_negative_windows": 1870,
+      "unique_supervised_center_seconds": 19960,
+      "common_known_input_union_seconds": 21210,
+      "thermal_four_channel_valid_seconds": 23769,
+      "reasons": []
+    },
+    {
+      "record_id": "SN53",
+      "validation_disposition": "scored",
+      "source_seconds": 27030.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9554848966613673,
+      "source_thermal_known_fraction": 0.5524126455906821,
+      "common_windows": 1328,
+      "exposure_positive_windows": 0,
+      "exposure_negative_windows": 1328,
+      "unique_supervised_center_seconds": 13280,
+      "common_known_input_union_seconds": 14820,
+      "thermal_four_channel_valid_seconds": 26177,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN54",
+      "validation_disposition": "scored",
+      "source_seconds": 26575.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9781376518218623,
+      "source_thermal_known_fraction": 0.8770695364238411,
+      "common_windows": 2119,
+      "exposure_positive_windows": 693,
+      "exposure_negative_windows": 1426,
+      "unique_supervised_center_seconds": 21190,
+      "common_known_input_union_seconds": 23110,
+      "thermal_four_channel_valid_seconds": 26486,
+      "reasons": []
+    },
+    {
+      "record_id": "SN55",
+      "validation_disposition": "scored",
+      "source_seconds": 25794.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.8085284280936454,
+      "source_thermal_known_fraction": 0.7011375387797312,
+      "common_windows": 1356,
+      "exposure_positive_windows": 285,
+      "exposure_negative_windows": 1071,
+      "unique_supervised_center_seconds": 13560,
+      "common_known_input_union_seconds": 16990,
+      "thermal_four_channel_valid_seconds": 25010,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN56",
+      "validation_disposition": "scored",
+      "source_seconds": 28584.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9936353425683264,
+      "source_thermal_known_fraction": 0.8809344385832706,
+      "common_windows": 2338,
+      "exposure_positive_windows": 186,
+      "exposure_negative_windows": 2152,
+      "unique_supervised_center_seconds": 23380,
+      "common_known_input_union_seconds": 24980,
+      "thermal_four_channel_valid_seconds": 28569,
+      "reasons": []
+    },
+    {
+      "record_id": "SN57",
+      "validation_disposition": "source_held",
+      "source_seconds": 31059.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN58",
+      "validation_disposition": "scored",
+      "source_seconds": 26111.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9414191419141914,
+      "source_thermal_known_fraction": 0.5815074496056091,
+      "common_windows": 1327,
+      "exposure_positive_windows": 200,
+      "exposure_negative_windows": 1127,
+      "unique_supervised_center_seconds": 13270,
+      "common_known_input_union_seconds": 14500,
+      "thermal_four_channel_valid_seconds": 24716,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN59",
+      "validation_disposition": "scored",
+      "source_seconds": 28879.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.5477777777777778,
+      "source_thermal_known_fraction": 0.9350912778904665,
+      "common_windows": 1383,
+      "exposure_positive_windows": 254,
+      "exposure_negative_windows": 1129,
+      "unique_supervised_center_seconds": 13830,
+      "common_known_input_union_seconds": 18850,
+      "thermal_four_channel_valid_seconds": 27057,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN60",
+      "validation_disposition": "scored",
+      "source_seconds": 29580.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.980873330927463,
+      "source_thermal_known_fraction": 0.8623988226637234,
+      "common_windows": 2344,
+      "exposure_positive_windows": 79,
+      "exposure_negative_windows": 2265,
+      "unique_supervised_center_seconds": 23440,
+      "common_known_input_union_seconds": 25250,
+      "thermal_four_channel_valid_seconds": 29534,
+      "reasons": []
+    },
+    {
+      "record_id": "SN61",
+      "validation_disposition": "scored",
+      "source_seconds": 35345.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9073797430534807,
+      "source_thermal_known_fraction": 0.4662495884096148,
+      "common_windows": 1416,
+      "exposure_positive_windows": 135,
+      "exposure_negative_windows": 1281,
+      "unique_supervised_center_seconds": 14160,
+      "common_known_input_union_seconds": 16280,
+      "thermal_four_channel_valid_seconds": 34088,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN62",
+      "validation_disposition": "scored",
+      "source_seconds": 25015.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.5484010371650822,
+      "source_thermal_known_fraction": 0.9156816390858944,
+      "common_windows": 1162,
+      "exposure_positive_windows": 67,
+      "exposure_negative_windows": 1095,
+      "unique_supervised_center_seconds": 11620,
+      "common_known_input_union_seconds": 15120,
+      "thermal_four_channel_valid_seconds": 22538,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN63",
+      "validation_disposition": "scored",
+      "source_seconds": 31438.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.8366035182679297,
+      "source_thermal_known_fraction": 0.8285483218762636,
+      "common_windows": 2049,
+      "exposure_positive_windows": 23,
+      "exposure_negative_windows": 2026,
+      "unique_supervised_center_seconds": 20490,
+      "common_known_input_union_seconds": 21920,
+      "thermal_four_channel_valid_seconds": 27456,
+      "reasons": []
+    },
+    {
+      "record_id": "SN64",
+      "validation_disposition": "scored",
+      "source_seconds": 30605.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9509223807866342,
+      "source_thermal_known_fraction": 0.6174963396778916,
+      "common_windows": 1687,
+      "exposure_positive_windows": 357,
+      "exposure_negative_windows": 1330,
+      "unique_supervised_center_seconds": 16870,
+      "common_known_input_union_seconds": 19370,
+      "thermal_four_channel_valid_seconds": 30247,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN65",
+      "validation_disposition": "scored",
+      "source_seconds": 28197.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.28685410334346506,
+      "source_thermal_known_fraction": 0.7721854304635761,
+      "common_windows": 583,
+      "exposure_positive_windows": 291,
+      "exposure_negative_windows": 292,
+      "unique_supervised_center_seconds": 5830,
+      "common_known_input_union_seconds": 11330,
+      "thermal_four_channel_valid_seconds": 26195,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN66",
+      "validation_disposition": "scored",
+      "source_seconds": 28066.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.8888888888888888,
+      "source_thermal_known_fraction": 0.7946735395189003,
+      "common_windows": 1850,
+      "exposure_positive_windows": 544,
+      "exposure_negative_windows": 1306,
+      "unique_supervised_center_seconds": 18500,
+      "common_known_input_union_seconds": 20890,
+      "thermal_four_channel_valid_seconds": 27227,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN68",
+      "validation_disposition": "scored",
+      "source_seconds": 28888.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9477971121806739,
+      "source_thermal_known_fraction": 0.792578125,
+      "common_windows": 2029,
+      "exposure_positive_windows": 272,
+      "exposure_negative_windows": 1757,
+      "unique_supervised_center_seconds": 20290,
+      "common_known_input_union_seconds": 22260,
+      "thermal_four_channel_valid_seconds": 28111,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN69",
+      "validation_disposition": "scored",
+      "source_seconds": 30243.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.46528022559041243,
+      "source_thermal_known_fraction": 0.8,
+      "common_windows": 1056,
+      "exposure_positive_windows": 183,
+      "exposure_negative_windows": 873,
+      "unique_supervised_center_seconds": 10560,
+      "common_known_input_union_seconds": 17490,
+      "thermal_four_channel_valid_seconds": 29434,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN70",
+      "validation_disposition": "scored",
+      "source_seconds": 25004.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9848681366191094,
+      "source_thermal_known_fraction": 0.7919227392449517,
+      "common_windows": 1804,
+      "exposure_positive_windows": 613,
+      "exposure_negative_windows": 1191,
+      "unique_supervised_center_seconds": 18040,
+      "common_known_input_union_seconds": 20260,
+      "thermal_four_channel_valid_seconds": 24976,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN71",
+      "validation_disposition": "scored",
+      "source_seconds": 29515.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.23950795947901593,
+      "source_thermal_known_fraction": 0.7386706948640483,
+      "common_windows": 489,
+      "exposure_positive_windows": 148,
+      "exposure_negative_windows": 341,
+      "unique_supervised_center_seconds": 4890,
+      "common_known_input_union_seconds": 9760,
+      "thermal_four_channel_valid_seconds": 25205,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN72",
+      "validation_disposition": "scored",
+      "source_seconds": 32492.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9820378837361202,
+      "source_thermal_known_fraction": 0.8979048885932823,
+      "common_windows": 2700,
+      "exposure_positive_windows": 831,
+      "exposure_negative_windows": 1869,
+      "unique_supervised_center_seconds": 27000,
+      "common_known_input_union_seconds": 28870,
+      "thermal_four_channel_valid_seconds": 32249,
+      "reasons": []
+    },
+    {
+      "record_id": "SN73",
+      "validation_disposition": "scored",
+      "source_seconds": 25460.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.6752861381941501,
+      "source_thermal_known_fraction": 0.8148148148148148,
+      "common_windows": 1298,
+      "exposure_positive_windows": 202,
+      "exposure_negative_windows": 1096,
+      "unique_supervised_center_seconds": 12980,
+      "common_known_input_union_seconds": 15840,
+      "thermal_four_channel_valid_seconds": 21704,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN74",
+      "validation_disposition": "scored",
+      "source_seconds": 30800.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.8686484618043553,
+      "source_thermal_known_fraction": 0.8818145642658177,
+      "common_windows": 2216,
+      "exposure_positive_windows": 216,
+      "exposure_negative_windows": 2000,
+      "unique_supervised_center_seconds": 22160,
+      "common_known_input_union_seconds": 24050,
+      "thermal_four_channel_valid_seconds": 29337,
+      "reasons": []
+    },
+    {
+      "record_id": "SN75",
+      "validation_disposition": "scored",
+      "source_seconds": 34995.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9507850241545893,
+      "source_thermal_known_fraction": 0.8196252778659892,
+      "common_windows": 2581,
+      "exposure_positive_windows": 244,
+      "exposure_negative_windows": 2337,
+      "unique_supervised_center_seconds": 25810,
+      "common_known_input_union_seconds": 28200,
+      "thermal_four_channel_valid_seconds": 34432,
+      "reasons": []
+    },
+    {
+      "record_id": "SN76",
+      "validation_disposition": "scored",
+      "source_seconds": 24995.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.5756920415224913,
+      "source_thermal_known_fraction": 0.898572501878287,
+      "common_windows": 1196,
+      "exposure_positive_windows": 302,
+      "exposure_negative_windows": 894,
+      "unique_supervised_center_seconds": 11960,
+      "common_known_input_union_seconds": 13530,
+      "thermal_four_channel_valid_seconds": 17203,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN77",
+      "validation_disposition": "scored",
+      "source_seconds": 27040.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9582836710369488,
+      "source_thermal_known_fraction": 0.9738805970149254,
+      "common_windows": 2349,
+      "exposure_positive_windows": 927,
+      "exposure_negative_windows": 1422,
+      "unique_supervised_center_seconds": 23490,
+      "common_known_input_union_seconds": 24250,
+      "thermal_four_channel_valid_seconds": 26614,
+      "reasons": []
+    },
+    {
+      "record_id": "SN78",
+      "validation_disposition": "scored",
+      "source_seconds": 32152.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.3371862615587847,
+      "source_thermal_known_fraction": 0.7688540646425074,
+      "common_windows": 785,
+      "exposure_positive_windows": 30,
+      "exposure_negative_windows": 755,
+      "unique_supervised_center_seconds": 7850,
+      "common_known_input_union_seconds": 10550,
+      "thermal_four_channel_valid_seconds": 25542,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN79",
+      "validation_disposition": "scored",
+      "source_seconds": 26262.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.933169331693317,
+      "source_thermal_known_fraction": 0.4806678383128295,
+      "common_windows": 1094,
+      "exposure_positive_windows": 144,
+      "exposure_negative_windows": 950,
+      "unique_supervised_center_seconds": 10940,
+      "common_known_input_union_seconds": 12130,
+      "thermal_four_channel_valid_seconds": 25745,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN80",
+      "validation_disposition": "scored",
+      "source_seconds": 29855.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.8420300214438885,
+      "source_thermal_known_fraction": 0.9057724957555179,
+      "common_windows": 2134,
+      "exposure_positive_windows": 755,
+      "exposure_negative_windows": 1379,
+      "unique_supervised_center_seconds": 21340,
+      "common_known_input_union_seconds": 23350,
+      "thermal_four_channel_valid_seconds": 27521,
+      "reasons": []
+    },
+    {
+      "record_id": "SN81",
+      "validation_disposition": "scored",
+      "source_seconds": 30677.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9972222222222222,
+      "source_thermal_known_fraction": 0.8227715877437326,
+      "common_windows": 2363,
+      "exposure_positive_windows": 1120,
+      "exposure_negative_windows": 1243,
+      "unique_supervised_center_seconds": 23630,
+      "common_known_input_union_seconds": 25150,
+      "thermal_four_channel_valid_seconds": 30675,
+      "reasons": []
+    },
+    {
+      "record_id": "SN82",
+      "validation_disposition": "scored",
+      "source_seconds": 29890.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9835831548893648,
+      "source_thermal_known_fraction": 0.6531204644412192,
+      "common_windows": 1800,
+      "exposure_positive_windows": 63,
+      "exposure_negative_windows": 1737,
+      "unique_supervised_center_seconds": 18000,
+      "common_known_input_union_seconds": 19140,
+      "thermal_four_channel_valid_seconds": 29584,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN83",
+      "validation_disposition": "scored",
+      "source_seconds": 33307.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 1.0,
+      "source_thermal_known_fraction": 0.981228125994273,
+      "common_windows": 3084,
+      "exposure_positive_windows": 73,
+      "exposure_negative_windows": 3011,
+      "unique_supervised_center_seconds": 30840,
+      "common_known_input_union_seconds": 31220,
+      "thermal_four_channel_valid_seconds": 33305,
+      "reasons": []
+    },
+    {
+      "record_id": "SN84",
+      "validation_disposition": "scored",
+      "source_seconds": 32315.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.8616951379763469,
+      "source_thermal_known_fraction": 0.7064430041936713,
+      "common_windows": 1853,
+      "exposure_positive_windows": 207,
+      "exposure_negative_windows": 1646,
+      "unique_supervised_center_seconds": 18530,
+      "common_known_input_union_seconds": 19530,
+      "thermal_four_channel_valid_seconds": 31758,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN85",
+      "validation_disposition": "scored",
+      "source_seconds": 25856.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9662218515429525,
+      "source_thermal_known_fraction": 0.8144151920586966,
+      "common_windows": 1887,
+      "exposure_positive_windows": 69,
+      "exposure_negative_windows": 1818,
+      "unique_supervised_center_seconds": 18870,
+      "common_known_input_union_seconds": 20830,
+      "thermal_four_channel_valid_seconds": 25534,
+      "reasons": []
+    },
+    {
+      "record_id": "SN87",
+      "validation_disposition": "scored",
+      "source_seconds": 33008.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9277224542242211,
+      "source_thermal_known_fraction": 0.8936980609418282,
+      "common_windows": 2581,
+      "exposure_positive_windows": 59,
+      "exposure_negative_windows": 2522,
+      "unique_supervised_center_seconds": 25810,
+      "common_known_input_union_seconds": 26910,
+      "thermal_four_channel_valid_seconds": 31603,
+      "reasons": []
+    },
+    {
+      "record_id": "SN88",
+      "validation_disposition": "scored",
+      "source_seconds": 27172.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9569169960474309,
+      "source_thermal_known_fraction": 0.6294919454770755,
+      "common_windows": 1524,
+      "exposure_positive_windows": 269,
+      "exposure_negative_windows": 1255,
+      "unique_supervised_center_seconds": 15240,
+      "common_known_input_union_seconds": 16310,
+      "thermal_four_channel_valid_seconds": 26912,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN89",
+      "validation_disposition": "source_held",
+      "source_seconds": 27006.0,
+      "strict_training_status": "no_prior_technical_plan",
+      "reasons": [
+        "MESA_MrOS_gate_HOLD",
+        "no_admitted_native_manual_event_plan"
+      ]
+    },
+    {
+      "record_id": "SN90",
+      "validation_disposition": "scored",
+      "source_seconds": 29553.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.2351878612716763,
+      "source_thermal_known_fraction": 0.9662058371735791,
+      "common_windows": 629,
+      "exposure_positive_windows": 170,
+      "exposure_negative_windows": 459,
+      "unique_supervised_center_seconds": 6290,
+      "common_known_input_union_seconds": 13050,
+      "thermal_four_channel_valid_seconds": 25013,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN91",
+      "validation_disposition": "scored",
+      "source_seconds": 27245.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.7158060701616082,
+      "source_thermal_known_fraction": 0.6426211453744494,
+      "common_windows": 1167,
+      "exposure_positive_windows": 155,
+      "exposure_negative_windows": 1012,
+      "unique_supervised_center_seconds": 11670,
+      "common_known_input_union_seconds": 14240,
+      "thermal_four_channel_valid_seconds": 25141,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN93",
+      "validation_disposition": "scored",
+      "source_seconds": 31133.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.9719753930280246,
+      "source_thermal_known_fraction": 0.9054149085794655,
+      "common_windows": 2575,
+      "exposure_positive_windows": 1188,
+      "exposure_negative_windows": 1387,
+      "unique_supervised_center_seconds": 25750,
+      "common_known_input_union_seconds": 27130,
+      "thermal_four_channel_valid_seconds": 30764,
+      "reasons": []
+    },
+    {
+      "record_id": "SN94",
+      "validation_disposition": "scored",
+      "source_seconds": 32426.0,
+      "strict_training_status": "already_admitted",
+      "source_thermal_strict_context_coverage": 0.8379705400981997,
+      "source_thermal_known_fraction": 0.930078125,
+      "common_windows": 2381,
+      "exposure_positive_windows": 874,
+      "exposure_negative_windows": 1507,
+      "unique_supervised_center_seconds": 23810,
+      "common_known_input_union_seconds": 26490,
+      "thermal_four_channel_valid_seconds": 31550,
+      "reasons": []
+    },
+    {
+      "record_id": "SN95",
+      "validation_disposition": "scored",
+      "source_seconds": 28037.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9965596330275229,
+      "source_thermal_known_fraction": 0.7610280015343307,
+      "common_windows": 1984,
+      "exposure_positive_windows": 299,
+      "exposure_negative_windows": 1685,
+      "unique_supervised_center_seconds": 19840,
+      "common_known_input_union_seconds": 21900,
+      "thermal_four_channel_valid_seconds": 28023,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN96",
+      "validation_disposition": "scored",
+      "source_seconds": 25251.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9349871685201027,
+      "source_thermal_known_fraction": 0.5782250686184812,
+      "common_windows": 1264,
+      "exposure_positive_windows": 431,
+      "exposure_negative_windows": 833,
+      "unique_supervised_center_seconds": 12640,
+      "common_known_input_union_seconds": 13630,
+      "thermal_four_channel_valid_seconds": 24448,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN97",
+      "validation_disposition": "scored",
+      "source_seconds": 27602.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9968907889623008,
+      "source_thermal_known_fraction": 0.7859649122807018,
+      "common_windows": 2016,
+      "exposure_positive_windows": 266,
+      "exposure_negative_windows": 1750,
+      "unique_supervised_center_seconds": 20160,
+      "common_known_input_union_seconds": 21240,
+      "thermal_four_channel_valid_seconds": 27598,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN98",
+      "validation_disposition": "scored",
+      "source_seconds": 29123.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.9860550458715597,
+      "source_thermal_known_fraction": 0.7800521027167845,
+      "common_windows": 2096,
+      "exposure_positive_windows": 630,
+      "exposure_negative_windows": 1466,
+      "unique_supervised_center_seconds": 20960,
+      "common_known_input_union_seconds": 23500,
+      "thermal_four_channel_valid_seconds": 28817,
+      "reasons": [
+        "KNOWN_LABEL_FRACTION_LT_80PCT"
+      ]
+    },
+    {
+      "record_id": "SN100",
+      "validation_disposition": "scored",
+      "source_seconds": 25198.0,
+      "strict_training_status": "not_admitted_quantitative_policy",
+      "source_thermal_strict_context_coverage": 0.4725557461406518,
+      "source_thermal_known_fraction": 0.8702359346642469,
+      "common_windows": 959,
+      "exposure_positive_windows": 104,
+      "exposure_negative_windows": 855,
+      "unique_supervised_center_seconds": 9590,
+      "common_known_input_union_seconds": 12990,
+      "thermal_four_channel_valid_seconds": 21010,
+      "reasons": [
+        "SUPERVISION_LT_4H",
+        "SUPERVISED_WINDOWS_LT_1440",
+        "SIGNAL_WINDOW_COVERAGE_LT_80PCT"
+      ]
+    }
+  ],
+  "interpretation": "These roles describe distinct uses: a frozen external comparison versus eligibility under the pre-existing strict training policy. The training registry and cohort count have not been changed."
+}

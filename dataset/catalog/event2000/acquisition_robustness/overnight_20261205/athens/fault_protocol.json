@@ -1,0 +1,8 @@
+{
+  "question": "Which original device channel-failure annotations overlap jointly known positive centers whose 80-second inputs are usable with only one of the two airflow sensors?",
+  "denominators": "All 270 registered Athens nights, all native known labels and, separately, the subset with both sensor masks reproduced. Keep unavailable, no-common and unscored nights. Report actual lengths of the device-flagged periods as well as the number of 80-second contexts affected.",
+  "source": "Original V3 APNEA_RML SHA-256 and publisher MD5. Require User/ChannelFail machine-flagged entries, decode the recorded EdfSignal index through that night's ChannelConfig, retain pressure (CanFlow), thermal (TFlow), SpO2, THO and ABD, and count other devices separately. Real observed flags, not synthetic dropout.",
+  "clock": "Use half-open source-time intervals and the same 80-second H64 context with central [40,50)-second binary respiratory target. Register overlap with the context and the ten-second center separately.",
+  "analysis": "Summarize each flag set vs pressure-only, thermal-only, jointly valid and neither-valid known positive and negative centers. Record flagged and still-usable contexts and the converse. A temporal association with a device flag is not sufficient to establish the cause of each unavailable sample.",
+  "distribution": "Pseudonymous source-night aggregate, durations and counts only. No raw RML, absolute clock, serial number, waveform or personal identifier."
+}

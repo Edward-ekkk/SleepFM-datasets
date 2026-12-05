@@ -1,0 +1,105 @@
+{
+  "study": "Exploratory descriptive paired bootstrap, specified after an interim 48-night look, before full-cohort results. Source-person keys are resampled together across sensor views. This describes uncertainty under within-cohort resampling; it cannot establish a causal sensor difference.",
+  "source_result_sha256": "d600c9775532e9ba7e59babe1ff33a1c780ff8367684b8c158535faf762a87a9",
+  "draws": 5000,
+  "seed": 5120526,
+  "source_person_keys": 270,
+  "metrics": {
+    "positive_coverage": {
+      "pressure": 0.23947336903519428,
+      "thermal": 0.407180864715041,
+      "pressure_minus_thermal": -0.16770749567984672,
+      "descriptive_source_key_bootstrap_pressure": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          0.20835899494384316,
+          0.2713300517888906
+        ]
+      },
+      "descriptive_source_key_bootstrap_thermal": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          0.36786513253632674,
+          0.4456810296045472
+        ]
+      },
+      "descriptive_paired_pressure_minus_thermal": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          -0.19679867807113013,
+          -0.1396375707717963
+        ]
+      },
+      "source_keys_direction": {
+        "pressure_higher": 59,
+        "thermal_higher": 202,
+        "equal": 8,
+        "undefined": 1
+      }
+    },
+    "conditional_recall": {
+      "pressure": 0.827278248133462,
+      "thermal": 0.7940206315524088,
+      "pressure_minus_thermal": 0.033257616581053195,
+      "descriptive_source_key_bootstrap_pressure": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          0.7990606865544625,
+          0.8523007526940789
+        ]
+      },
+      "descriptive_source_key_bootstrap_thermal": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          0.7646846250810024,
+          0.8203458554829746
+        ]
+      },
+      "descriptive_paired_pressure_minus_thermal": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          0.01456674011162161,
+          0.05028497843149262
+        ]
+      },
+      "source_keys_direction": {
+        "pressure_higher": 183,
+        "thermal_higher": 52,
+        "equal": 4,
+        "undefined": 31
+      }
+    },
+    "detected_over_all_known_positive": {
+      "pressure": 0.19811110921005357,
+      "thermal": 0.32331000735709275,
+      "pressure_minus_thermal": -0.1251988981470392,
+      "descriptive_source_key_bootstrap_pressure": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          0.1708543401266902,
+          0.2258451331129253
+        ]
+      },
+      "descriptive_source_key_bootstrap_thermal": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          0.2896216203658175,
+          0.35641651703885585
+        ]
+      },
+      "descriptive_paired_pressure_minus_thermal": {
+        "draws_defined": 5000,
+        "percentile_2_5_to_97_5": [
+          -0.15237449955310234,
+          -0.09897202525429807
+        ]
+      },
+      "source_keys_direction": {
+        "pressure_higher": 87,
+        "thermal_higher": 170,
+        "equal": 12,
+        "undefined": 1
+      }
+    }
+  }
+}

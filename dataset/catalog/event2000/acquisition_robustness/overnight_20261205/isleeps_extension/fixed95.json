@@ -1,0 +1,1567 @@
+{
+  "schema": "isleeps_full_nonpilot_extension_v1",
+  "population": "All remaining 95 release IDs from the complete NIMHANS 100-night public collection; historical five fixed nights analyzed separately.",
+  "registration_stage": "Fixed before any nonpilot model scoring; no ranked or sampled ID selection.",
+  "pilot_ids": [
+    "SN5",
+    "SN67",
+    "SN86",
+    "SN92",
+    "SN99"
+  ],
+  "pilot_protocol_sha256": "956ebbde43e0b97a4e4ad12670e5a2a61ffd8964b6282d7ec10a5aa5a1af0a8f",
+  "public_source_descriptor": "https://doi.org/10.1038/s41597-026-06747-w",
+  "catalog_sha256": "8d4d6177ee603d3ff4dfa0918920ebba970986dc8aff21a76dff9b89fc5d69f6",
+  "native_registry_sha256": "94f0333997b9ce9de496b11bb5da8353023d0cffc24dbfb08daea0717de2b9df",
+  "audited_native_events_sha256": "0309c9ac7d4bb3324e7b045d81215bcc71569fef76fe6638871f9be442212dcc",
+  "mesa_mros_waveform_gate_sha256": "85a3797cba840b42da953ef1f3b5fd8b0010496ffdc9c90b39c2520d5fbb6c6f",
+  "model_checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "threshold": 0.519871711730957,
+  "seed": 42,
+  "screening": "Keep every listed ID and reason. Original raw EDF/XLSX, measured Pressure Flow and Flow Th, same-clock oximetry and separate thoracic and abdominal effort, native supervised reader/hash and canonical MESA/MrOS no-match required. No guessed sensor mappings or label clock. Require the prior SHHS protocol to separately release the source record against the 6173 fitted nights and 122 additional visits before inference. Preserve supervised zero-positive nights, channel outages and zero common-window nights in their respective denominators.",
+  "pairing": "Original flow-specific sample rates, 32 Hz model input, 80 s context, common 10 s center, 10 s stride, 900 s edge trim. Same workbook labels and unchanged companion values on compared centers. Preserve each view's own eligible windows and all four prescribed source-adapter measurements.",
+  "scope": "Descriptive external paired-sensor experiment. Do not change training-ready status. Report coverage <70%, [70%,80%) and >=80% descriptively using thermal baseline. Evaluate on the same local GPU within the comparison; present counts, positive F1, recall, precision and AP, plus per-night values and positive contributions. The selected pilot five are excluded from this denominator.",
+  "records": [
+    {
+      "record_id": "SN1",
+      "publisher_EDF_SHA256": "f406eb95f370a2fb6cffaeff07940afbdb8528980334fa1c7b1f5d61757157c5",
+      "publisher_XLSX_SHA256": "925dab5c404a762282e8429de70581bbc8372ec4ad07e386564323a9ab4e2ffe",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164521",
+        "https://ndownloader.figshare.com/files/55164131"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "entire_required_channel_constant:Flow,SpO2,Thor,Abdo",
+        "SpO2_physical_unit_not_percentage_requires_calibration_review"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN1"
+    },
+    {
+      "record_id": "SN2",
+      "publisher_EDF_SHA256": "baf5675dbf1d5f96824c59a1ecf9f3d53538c4a6050ca61de6fd2fa7efd24d78",
+      "publisher_XLSX_SHA256": "041aeb879624b9451f7a3f077f52eed6d5ff1e48b9298df0b36858c1a4900453",
+      "public_file_urls": [
+        "https://zenodo.org/api/records/14873844/files/SN2.edf/content",
+        "https://ndownloader.figshare.com/files/55164170"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "SpO2_physical_unit_not_percentage_requires_calibration_review"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN2"
+    },
+    {
+      "record_id": "SN3",
+      "publisher_EDF_SHA256": "85607d19fd7bf24014f979b6d96100497b455f82856e2ecb8c93490e4f0d4e0c",
+      "publisher_XLSX_SHA256": "009d84ab966df37c3a994d2abb0b39f824d00ba13f82d3bbef479a281ba19540",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164290",
+        "https://ndownloader.figshare.com/files/55164164"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "40bc405ac68fc07e526eca06740ff56c787655b4948212ffee931ea32944e5e0",
+      "source_registered_plan_SHA256": "4f06677e94bfd28a6a420a7e4ddf1e3fcb32193d7b3f26a545f2d090777f4a52",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN3"
+    },
+    {
+      "record_id": "SN4",
+      "publisher_EDF_SHA256": "a70fee94fef214191b8ca7863fdcf9456179125e457a29a7790c24c60fc0af56",
+      "publisher_XLSX_SHA256": "d819b1fe90b3e532eda3ac8fc9875bcb5d954dc13b2554d447e65d4d8099f4e3",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164239",
+        "https://ndownloader.figshare.com/files/55164155"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "e51639fedb53b9254ef10b93f4ce2626493babf42a7fdd299ee6c4ef6cbc55ec",
+      "source_registered_plan_SHA256": "53373b7723410d5cbcb14b87b8afdc0f57fcd597ca0b0ee05b64084727d26396",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN4"
+    },
+    {
+      "record_id": "SN6",
+      "publisher_EDF_SHA256": "fdd09d3634e8e5597fe5b52f77c47460d4f862bc14c5c238acf7a2719503a586",
+      "publisher_XLSX_SHA256": "0ad2a41b6714a27805486f943898a64d162eb5efbd561420e935a212c3a21b9a",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164356",
+        "https://ndownloader.figshare.com/files/55164137"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "be72b26f957880f35534db275f14b8b19b7b3f42ac79be6c1ff29f13035215d1",
+      "source_registered_plan_SHA256": "8bb4e6ed4ac6f7d8a8c54f3c19e46a122667fb0d59cf0bfca077499c80743a5f",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN6"
+    },
+    {
+      "record_id": "SN7",
+      "publisher_EDF_SHA256": "7417c524f9a0c704f9be5c354f54e6b731f3f623034172980d6b046115b69098",
+      "publisher_XLSX_SHA256": "4ff404fdc548b89fe5d05d0c73832c598e8ab6f2ed4f065f8b09de6845e48eff",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164302",
+        "https://ndownloader.figshare.com/files/55164134"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "c18174e73918c347c345b3235c4eea487e57048dadb75f5345bcc0dba14c3abf",
+      "source_registered_plan_SHA256": "73c79b64581adc708c83080932cd362f0e0c0678146e4a65371f4ab9ca07a749",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN7"
+    },
+    {
+      "record_id": "SN8",
+      "publisher_EDF_SHA256": "37c7780d57bee3e32fdf221f6058307e3f086a9aeb6892842ca89cd0446688a4",
+      "publisher_XLSX_SHA256": "088d1b9f624422248efe63e56e7807fb4d20fae4c4eabe23884f6cb30b600dfb",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164425",
+        "https://ndownloader.figshare.com/files/55164143"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "7e32341e9ec009bd740663543f838d037aeca761da1784801d12227e97c89c26",
+      "source_registered_plan_SHA256": "ab0a9632319b6978450b63726130e3371c3385dfb4697216d77336b36f6ddb64",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN8"
+    },
+    {
+      "record_id": "SN9",
+      "publisher_EDF_SHA256": "e42eebf60df396f4dd9418ab12708304f41c35f7581b76eec1d11c28195a93dd",
+      "publisher_XLSX_SHA256": "ef5619a5615cfb1fa90c5481f6898685f591b9f6adc008fc82402c438e84c0d7",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164224",
+        "https://ndownloader.figshare.com/files/55164146"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "0335bfd46a162cc3b91a9b9ff52ab44a22f3588aa94fb9d8768aa998c8503c71",
+      "source_registered_plan_SHA256": "6567bf40546fdc64d64fa67c3ef8892bd7f0f1dfc5126282c0c9e5311f14fd84",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN9"
+    },
+    {
+      "record_id": "SN10",
+      "publisher_EDF_SHA256": "b4ae49e69658e772ad327f95feda411ad683ccd852ebccb1da0bfa7e9949b2e4",
+      "publisher_XLSX_SHA256": "1c05edb5a9dcb994f3f81666a45752fc4d32dc7a0de27d5aaa9b488059e3f8fb",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164254",
+        "https://ndownloader.figshare.com/files/55164140"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "5a8df826e0cecc0d0b25155dacb16aa20aa4c0075ac115ccfa63b0552bc4bbfb",
+      "source_registered_plan_SHA256": "c8d21bbb8a3003e92ff85daff94d03dbac25f710c05813580bb0e89339d1653b",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN10"
+    },
+    {
+      "record_id": "SN11",
+      "publisher_EDF_SHA256": "fb33ff73699ae9bffea27c6fb12bea7b96e09f6648c5da7578cb32d3bc8602db",
+      "publisher_XLSX_SHA256": "829dc52b886317e6de0a96e9be2def4f730cbd556e6f06ee783334232e86d4bc",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164266",
+        "https://ndownloader.figshare.com/files/55164152"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "missing_required_channels:Abdo"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN11"
+    },
+    {
+      "record_id": "SN12",
+      "publisher_EDF_SHA256": "faccbc89986e3567ad972575b597e765afd4eba42df68e33569f962a332d27c1",
+      "publisher_XLSX_SHA256": "2b75bd25415332286b6b7586e40d721743462a72baff4f7e3d454a82da28a9ca",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164434",
+        "https://ndownloader.figshare.com/files/55164122"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "01f1cff09c04c6be8e7466c773749e84f9a2e338ff7a33f6b0617b5b5085aa3d",
+      "source_registered_plan_SHA256": "57905c94c50ad38a0e22e769a81c7151a6c3d153dbf77a273bab99977dc085e4",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN12"
+    },
+    {
+      "record_id": "SN13",
+      "publisher_EDF_SHA256": "f8bab47aa886a0e43c61b7faa4994d88a81fd27bb6579a97731e8915f6165a33",
+      "publisher_XLSX_SHA256": "e89f753abfa6ac9e2610d282bc5bda00c69002611683fdb3cea867ef8d505002",
+      "public_file_urls": [
+        "https://zenodo.org/api/records/14873844/files/SN13.edf/content",
+        "https://ndownloader.figshare.com/files/55164116"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "80583421eedeb5eb90204fe0c425f8425d912b479214b64d5a3895db3934df57",
+      "source_registered_plan_SHA256": "4a24dc8161d5ba4d4f52685bde0278e6529970550517d2711e69f0b204ac6416",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN13"
+    },
+    {
+      "record_id": "SN14",
+      "publisher_EDF_SHA256": "5f5d46f68caf7c14b11080a6a191713afe0d481f681021002777b6590afba95f",
+      "publisher_XLSX_SHA256": "b7e1824f2bd90e060ee179793a0c82048ffea23f398644d12f19646ea85a9fb1",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164284",
+        "https://ndownloader.figshare.com/files/55164119"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "missing_required_channels:Abdo"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN14"
+    },
+    {
+      "record_id": "SN15",
+      "publisher_EDF_SHA256": "e4e4aacc6c3f9f0b5ba573049cb0f92497c2f6e8b221694ea87444817d2234fb",
+      "publisher_XLSX_SHA256": "7bcdcb7a9583db362ac2423d2e27d5575ac12f80662c91ed82517cc41df5f670",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164374",
+        "https://ndownloader.figshare.com/files/55164113"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "7b4eb1d6a21b6c74efd706f774989160a646e233998bbb728ecaa21d39048b59",
+      "source_registered_plan_SHA256": "df8e8d231a7c7dea182895d8b00dfc5a80d8032dc4fc2a87b74b55842eff9105",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN15"
+    },
+    {
+      "record_id": "SN16",
+      "publisher_EDF_SHA256": "3da9e5cba406d9861c95a0836c2fb733a6d2120fd936d76d897d77b25b34bee5",
+      "publisher_XLSX_SHA256": "d1192ec199a72d1595dc8459613d55743a398bed956202b57c55dea8c743376e",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164371",
+        "https://ndownloader.figshare.com/files/55164167"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "682a26722c7d719c14b4f32a9d712495a82609142c001691a2d1bc46935226a6",
+      "source_registered_plan_SHA256": "7942f06bff513de775aee2c81140bec4b81d61144eded08ac00921d1c5c5be56",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN16"
+    },
+    {
+      "record_id": "SN17",
+      "publisher_EDF_SHA256": "c1152af43d84a575b2eacfda6db94b57875e2b9f3a6a98c4886be3bc5d135cd1",
+      "publisher_XLSX_SHA256": "415bd38d18d42fc7804d0213e1df0e113562cfe9b7319881f9d0aa8de29dce86",
+      "public_file_urls": [
+        "https://zenodo.org/api/records/14873844/files/SN17.edf/content",
+        "https://ndownloader.figshare.com/files/55164161"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "3d77eb3257d9e6822144f61d08776107cfd39251898451bbe524db94b2cbed27",
+      "source_registered_plan_SHA256": "0678c827c330539e8c919139eec0f19d14f4562c73beb61d069576b619aa5412",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN17"
+    },
+    {
+      "record_id": "SN18",
+      "publisher_EDF_SHA256": "02a6ee5d2eeecffe905ed8fa308a596428bce058b314bf29548a0a117942585f",
+      "publisher_XLSX_SHA256": "2bff150a75c1dac46b829d0478db09220483e3685009b5910e31e8362158f48a",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164218",
+        "https://ndownloader.figshare.com/files/55164125"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "missing_required_channels:Abdo"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN18"
+    },
+    {
+      "record_id": "SN19",
+      "publisher_EDF_SHA256": "182fd7612196605edd25c30188fcaa62b544f3e844ff553705263b652259064f",
+      "publisher_XLSX_SHA256": "4c086b95748cc7a79365bce5e38fbf557ccbe761d3d46420bbfa98560842477a",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164299",
+        "https://ndownloader.figshare.com/files/55164110"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "missing_required_channels:Abdo"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN19"
+    },
+    {
+      "record_id": "SN20",
+      "publisher_EDF_SHA256": "3df3a6410e1f27a4f1ebd5d0ceb468149d37b9b4903d3ec92cf901afd707b2b6",
+      "publisher_XLSX_SHA256": "6cdfc7237975824c9f41a6da1c0ccefb34cb1c096d461d0bb9af346c2204379a",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164236",
+        "https://ndownloader.figshare.com/files/55164158"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "missing_required_channels:Abdo"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN20"
+    },
+    {
+      "record_id": "SN21",
+      "publisher_EDF_SHA256": "8bee297dcb3198c33125bba5d8172e06dad183b65c134df5bd6471a7f66ae187",
+      "publisher_XLSX_SHA256": "bb578e6588c2ace56e5137052510ed582efb7ccf10464539e525b218c38771c9",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164305",
+        "https://ndownloader.figshare.com/files/55163921"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "3bd2166a0b1544fadd1fa205f9dc951fb0e82bb326f18794264bf03b983e388a",
+      "source_registered_plan_SHA256": "946c52be586e4557a552694362ea6e70c2cbf2d4c0ff69758e8f5b644d27613c",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN21"
+    },
+    {
+      "record_id": "SN22",
+      "publisher_EDF_SHA256": "ea9adb38b3c8bef709ed693ae071b51968f5ddc2e9e2b19a799f079fa772ca9c",
+      "publisher_XLSX_SHA256": "747a76633df6a99867056f83916f74ad205185ad41348b82a782b702307852b4",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164419",
+        "https://ndownloader.figshare.com/files/55163873"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "807b7adcc4b2605c13b97c97d10dc715eade6b97872b3b7f279528bf4cf022fb",
+      "source_registered_plan_SHA256": "bbb5bccb92ecc0a441ed6292cc7e14870a9b52e3ff0ded2ee4ebb71f787f1974",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN22"
+    },
+    {
+      "record_id": "SN23",
+      "publisher_EDF_SHA256": "4c6a913521191fb0017f1d0ee0046e808d181457e4e661a3e4ce6202480dfa14",
+      "publisher_XLSX_SHA256": "0a050c9c8ce17f457dc81bee4cd72f3dc5e20f8ad2f6cfe3ec3b4f5f3f84270f",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164347",
+        "https://ndownloader.figshare.com/files/55163876"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "923604e1ed72a83bb2b550e25c61e158cb376cfb906962da9e582ca7a0a4a778",
+      "source_registered_plan_SHA256": "43df89e4d204acbf3ff21df423b8c7d0f029f59788fad384715e648b8ecf3119",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN23"
+    },
+    {
+      "record_id": "SN24",
+      "publisher_EDF_SHA256": "1c44fb77dc06a76d1610e99382c69ffdb8910ad0d28ea965a35f1d7d0a29ecd6",
+      "publisher_XLSX_SHA256": "0cc3e591986e4b9bece274f5057b08b00f8a567d66798b0ad146f05209ca3fc2",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164257",
+        "https://ndownloader.figshare.com/files/55163894"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "c77d6a5a3eaf5e7b606aaf8498a7d914b136c09ca1fbea8240a36d791bfe0229",
+      "source_registered_plan_SHA256": "e21cd48e3cdbd6d03aa5461558ded3494f658723dcab24db95263bc68d15f525",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN24"
+    },
+    {
+      "record_id": "SN25",
+      "publisher_EDF_SHA256": "717fa260e6e267f3dbc9d43511f40054b4db2e098a6e6c1c1d3a15e6a965e9e6",
+      "publisher_XLSX_SHA256": "1a1ac1bef61d73669c72302dd7f4f66723f681c0532e98bb524e44e5e5dcdb84",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164437",
+        "https://ndownloader.figshare.com/files/55163891"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "7b5a92c1d98d672a33f2b74741d1eba307d68c27f73eec9cdc4d6acded0469f8",
+      "source_registered_plan_SHA256": "383ad82bfe88c0830f2044ab7f6c3d2a1be17707a88c8c836350972beff6f6ef",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN25"
+    },
+    {
+      "record_id": "SN26",
+      "publisher_EDF_SHA256": "47c1bf0809e935e7c0410a06b7d6f38be087e3fc0c894b02c064b12d4e4ced8b",
+      "publisher_XLSX_SHA256": "caaf79ef84b10d476fa775a031a6c8a8cd938b0de2288f83196f09782ad051b5",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164281",
+        "https://ndownloader.figshare.com/files/55163906"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "fe7d44278327861ace26ed69f9422b35f8fd6a30be8d247855761c281c53c681",
+      "source_registered_plan_SHA256": "f916ef3fdea5c838e6c97646dc57818d4eaff2bd75492dcb31c5da2bc3bf1dba",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN26"
+    },
+    {
+      "record_id": "SN27",
+      "publisher_EDF_SHA256": "1ad3b039bc6bbc1f3e599a2200332a1eb145de082eb4d33c629820b27cc9df38",
+      "publisher_XLSX_SHA256": "cd9a54eb6e3590b3e545656d79cea4cdde3b1d743be1a7ce02ce56bd25dd97ac",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164278",
+        "https://ndownloader.figshare.com/files/55163897"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "missing_required_channels:Abdo"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN27"
+    },
+    {
+      "record_id": "SN28",
+      "publisher_EDF_SHA256": "6f20743b96e2c382d90d5482f39e1f958771abc3c912c508f8ff03051aaaab06",
+      "publisher_XLSX_SHA256": "bd1f2c323d0d2a2b450f5d8f297c55e74e4047efaac2f1661351a053b37c3bfe",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164275",
+        "https://ndownloader.figshare.com/files/55163924"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "excluded_duplicate_of:SN15"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "DUPLICATE_ALIAS",
+      "canonical_id": "SN15"
+    },
+    {
+      "record_id": "SN29",
+      "publisher_EDF_SHA256": "a83ccd68229d1ba49b18ecb70bafb6cb26d77bda41c22069f34f244916a7d0bb",
+      "publisher_XLSX_SHA256": "6224fd22d7d422bfd31b367e0f88e181e012de433d1ed922ac132f78e0894735",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164383",
+        "https://ndownloader.figshare.com/files/55163888"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "0413c27f2164c4171129756a18f4164282ca55a3a58eba194a1968b2984d0470",
+      "source_registered_plan_SHA256": "23cb76d39ae776307e942183863c2cc20657c3fc623d74ccd3f8547469e4b571",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN29"
+    },
+    {
+      "record_id": "SN30",
+      "publisher_EDF_SHA256": "2261f93e65dff86aca97dcbfb8bcb32a66dea1f949cc70450e7a17368b67d223",
+      "publisher_XLSX_SHA256": "d45cada3b058d772b5a05abc9defe9767de3005a5b04d6b19ff9765ee21d6c1e",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164380",
+        "https://ndownloader.figshare.com/files/55163909"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "2198deb3473258f8ba01fb7a8498767133f3dca199685ed2135e45bf324111be",
+      "source_registered_plan_SHA256": "5a58761b35c0260cb325436234cf096276ce2b7f6eae474084f6e5f14971e193",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN30"
+    },
+    {
+      "record_id": "SN31",
+      "publisher_EDF_SHA256": "2f80298a5a021e5286ad3acf396877770e044ae97015f53280783b0a6a21964d",
+      "publisher_XLSX_SHA256": "3ca59ecf85e2043e2da29706a8f4c425855ac19760cd02986a1a4b49682bd8c0",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164443",
+        "https://ndownloader.figshare.com/files/55163900"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "d71a31b92486216cf073180f08702084dcc12744cc8fe2ddff1363dadc4f762f",
+      "source_registered_plan_SHA256": "8d982a2cf92148fc72ae2694d503611d7dc4a7d8378c645e7344c2d10c59074e",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN31"
+    },
+    {
+      "record_id": "SN32",
+      "publisher_EDF_SHA256": "756b2e17bda9e754db45032aefaea428800e20c3f5053e20ae532c334793f70c",
+      "publisher_XLSX_SHA256": "3af697cbf53bb84c55b8b714cafa635d8beacbb8b49291cb61bd47947d7524b7",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164416",
+        "https://ndownloader.figshare.com/files/55163903"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "49d04c1d8a50a6097eebf2c484ddf450b2db1f09327f897fc183dfb607142326",
+      "source_registered_plan_SHA256": "5ab8764d2f776d580665a9fb2c27b0ee6f58a97c47a5b3c52704206ddc12fcb9",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN32"
+    },
+    {
+      "record_id": "SN33",
+      "publisher_EDF_SHA256": "4f7b00a037373972fc50cc7d105527ab0a778648c962af0fa00e03d58d47c36d",
+      "publisher_XLSX_SHA256": "a0a6a4d6a08c6c84e0474f5929fe5a4979452126844ae9d407e6fef12fb226b2",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164308",
+        "https://ndownloader.figshare.com/files/55163885"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "03e3e34a138238d1cd778e66a33c4a576055500f616c4eef57de86658e54ad76",
+      "source_registered_plan_SHA256": "ed16bc53f7eec426b9c2883af019b082bfdc6e97d59446f91df56dc52f40bb5c",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN33"
+    },
+    {
+      "record_id": "SN34",
+      "publisher_EDF_SHA256": "107fbfa158d0b6f4c30b249779e3d994ce13a340aa4d060996480e2e27016690",
+      "publisher_XLSX_SHA256": "5a5d30835ad28ae28727b54aee2f66f19e10b5c2a428dc6433881d2a269f4d33",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164362",
+        "https://ndownloader.figshare.com/files/55163879"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "b70d038ddb4d58eb8071a2c3f78552a24ac743bede27cd8ce04efd9c761d4390",
+      "source_registered_plan_SHA256": "3eecc950f77ec48961bf4e813242e0a0bb835f3dcd68691d6838ab3181873c90",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN34"
+    },
+    {
+      "record_id": "SN35",
+      "publisher_EDF_SHA256": "ceeb2b9f521b57f8ac6e78f188219afb095f2875711a8f76ae6e0b71fc861179",
+      "publisher_XLSX_SHA256": "436ed456db5250ed2276433319ed295e89bce0f23a2ac2b4dc94be64929b1133",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164296",
+        "https://ndownloader.figshare.com/files/55163870"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "8cb9420365768061476ae0b7a2430de337a73ef48a32b9b95fd9a9f743c88478",
+      "source_registered_plan_SHA256": "0d9aeadf0017bcf4fdc9d9ccb8c45736975ae721624b63cba06dc1cbe5331852",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN35"
+    },
+    {
+      "record_id": "SN36",
+      "publisher_EDF_SHA256": "688da10af0145e60bf96dd84471fdf432e271be3a05654ef49f94dc37a9f0069",
+      "publisher_XLSX_SHA256": "10e43ac78cc4c85122ddb44ae0e3d9f5c2375eca7c249cdeb0256d7c78125502",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164230",
+        "https://ndownloader.figshare.com/files/55163918"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "91bf7ff3d0723ac57b08da01a4c0b9d2e8b03d4e692510f2af022e71920f0227",
+      "source_registered_plan_SHA256": "9ecb74e0dc514d85b8566ed589789ded21843d6f32122da4e3b05df1738e17bf",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN36"
+    },
+    {
+      "record_id": "SN37",
+      "publisher_EDF_SHA256": "2820471c5c08cdb5893f5d215f8c2c08dbe47547059ee564764a89390db7d563",
+      "publisher_XLSX_SHA256": "73e470dbd092aacef1feb0457a25a72b7edb1ce5fb21cb0ae579f16a7d12c8f5",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164206",
+        "https://ndownloader.figshare.com/files/55163912"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "68b5530db101161a5a6af63548826bbde12a0b6f2e94d205a813995bb7409e60",
+      "source_registered_plan_SHA256": "03e6f269addd9c1a0a844921d891b6a77e77202ff99d2b9c8ba545450c1c3b9e",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN37"
+    },
+    {
+      "record_id": "SN38",
+      "publisher_EDF_SHA256": "65962e2a5efdb1f812e9007cb595dab6a32b9736e8f28659783cb548681c19b1",
+      "publisher_XLSX_SHA256": "6833888c19880c4257b848731c6eb3c969d1cd4ebba33478b9d23c48c69ddc66",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164368",
+        "https://ndownloader.figshare.com/files/55163882"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "f9c38d6335809bb6e98ac31605b0dbd7283e66ad3bcceb8123c471da51124f6e",
+      "source_registered_plan_SHA256": "3027a89368c7384376209714568bb485e242c362aa6a7c22e71849f131ad9378",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN38"
+    },
+    {
+      "record_id": "SN39",
+      "publisher_EDF_SHA256": "63ad927c6c480de3d91a47896197ec285a6f35a874d76885afb718292f97f3a8",
+      "publisher_XLSX_SHA256": "180bb6ac7b2b6ca3096b7004dbf9058c1448ac0d3c8b21eddd907779b6a5ec5c",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164392",
+        "https://ndownloader.figshare.com/files/55163867"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "8df92af87a258d26fe9399dbd91426083ee59717604d997595dba8cf01a1d72b",
+      "source_registered_plan_SHA256": "de971671c9092fcc2e51ce7013969cc99964bc65dda8adebcba75a8f3ad06c06",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN39"
+    },
+    {
+      "record_id": "SN40",
+      "publisher_EDF_SHA256": "bfe927f2b7228fd8d2152be9d351a6cfe97cb75279e61f9fca05622a07589f6f",
+      "publisher_XLSX_SHA256": "a393a52d4c327986b418099dfb1c8cb32ef95a6cf0ca022058ad5eb0322a4d2e",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164413",
+        "https://ndownloader.figshare.com/files/55163915"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "f0812af4c67ee2ad0b8c47f6e23d0dd026c00ff9f32a00d361bd8e1913b48291",
+      "source_registered_plan_SHA256": "cd97dea740c45f96b4340a49a21c37e0c2ba98041167e2eecfe58eb89bf67643",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN40"
+    },
+    {
+      "record_id": "SN41",
+      "publisher_EDF_SHA256": "e9653574a2d47afab66cddb160951966c6e3e752354b6359316ceb905a8db184",
+      "publisher_XLSX_SHA256": "beba10475eba90a05d8b3933fa36b8ec0c7e2c3daf4717f47162e43a9fda72f0",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164338",
+        "https://ndownloader.figshare.com/files/55164104"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "05ba2ae9e11f6c81459b1b0fda132f36c49b66b17a51f18929dc740551f3df6b",
+      "source_registered_plan_SHA256": "f277e304f52f750e4e0f43a37af919c9ba7fe29f61f31bfa798faaa84aa82cec",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN41"
+    },
+    {
+      "record_id": "SN42",
+      "publisher_EDF_SHA256": "44d2182586508a588a908e4599ce25c471460bd9c80dd307dc5a21f30b24d164",
+      "publisher_XLSX_SHA256": "0360e8f8471ec6ca2342e6f808f1e97b74aa901d2b591dabe6fcf79e7b1bbe73",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164386",
+        "https://ndownloader.figshare.com/files/55164050"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN42"
+    },
+    {
+      "record_id": "SN43",
+      "publisher_EDF_SHA256": "68c1e58de0eaf385eda42845814d713795575d9f5699545c0e0b676282887595",
+      "publisher_XLSX_SHA256": "34745bd072ff69bc36698ea426e100172b0a1701a125ee726b318aabd5018b00",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164497",
+        "https://ndownloader.figshare.com/files/55164062"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "1088cc3922d86bbb50807dfcddc4d7297a6681f7f23ede23e8ade047313cfc46",
+      "source_registered_plan_SHA256": "3e9d37bce4717343ab65f5725001d7dbaec521470d45f7e5c7e136ea654332c1",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN43"
+    },
+    {
+      "record_id": "SN44",
+      "publisher_EDF_SHA256": "7e94a9f786dd71a7868fb30e6a9f1b094f08404a2a4679111f286ec961ca7568",
+      "publisher_XLSX_SHA256": "15022925c6f098723a0b6ce92bc48c8137f5330986c382115d4a458a9f0c891c",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164428",
+        "https://ndownloader.figshare.com/files/55164074"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "1fd9807342a037432563e7feb495bd3d460e910e65c8dab12ae7f28919ecad01",
+      "source_registered_plan_SHA256": "ec8bc0a59e7b8e379183d2c9a31257102ee83255c9781cf2ff0b2efdb0fd4f5e",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN44"
+    },
+    {
+      "record_id": "SN45",
+      "publisher_EDF_SHA256": "41bf353b30f0301450779f9b38c0c210226dead5658df7ab868ad5a918eb9416",
+      "publisher_XLSX_SHA256": "425bd120e860b27d3229a71f05be3938e396013129db506825f7e515700678dd",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164506",
+        "https://ndownloader.figshare.com/files/55164071"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "d154d33e91446af81ec48c44a768f7dda839d5f6f40fb9ca7889b23618854dff",
+      "source_registered_plan_SHA256": "5b2d628bd02bec8de4e8b9f2162bed4cffc850fb6d0e977c173cc2fd0a02b3ac",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN45"
+    },
+    {
+      "record_id": "SN46",
+      "publisher_EDF_SHA256": "fa00c1ac9382b38057af12983f728d288dceeeb595f7358d9588d54a3ce0b736",
+      "publisher_XLSX_SHA256": "cd23c4e504d2efadb4b16190391c566f692d9e673fe7540e86a258ff37665b99",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164314",
+        "https://ndownloader.figshare.com/files/55164089"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "597b769da6f8a54ca55c63919cfb0fe3d2b5eb08e67cf2506f7c202aef2d32b0",
+      "source_registered_plan_SHA256": "be899373eacebcbc388b1447934ce0dc8910eb9a1581502caa9e1548c59261f3",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN46"
+    },
+    {
+      "record_id": "SN47",
+      "publisher_EDF_SHA256": "fa15dfd91e83ccea544cb87924a6ba9688c81c8347eb401c7029c58625593259",
+      "publisher_XLSX_SHA256": "d86437ea1dce84182fee8190e29b4eb68d6c58e9002b427ca2f084385dd021d3",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164470",
+        "https://ndownloader.figshare.com/files/55164098"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "a1720aa9ec52091fe158014c18a25b25043802783c71f847a4314bafabc1a317",
+      "source_registered_plan_SHA256": "f122a5568f0a9fe8a8073c8eb2a4e76e5699dcfaf24e6091914f45fc76517cc9",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN47"
+    },
+    {
+      "record_id": "SN48",
+      "publisher_EDF_SHA256": "9e5505e3fb26a0cf191473e08dd25e3c8dfdafeb6b626b9ddc8999d3ab49a03b",
+      "publisher_XLSX_SHA256": "280b3171c4b7928c56563b6a308b8bf55b8413391eb2f3a1ed2e58dcfc94faa2",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164404",
+        "https://ndownloader.figshare.com/files/55164068"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "1ea724392830a28623c4bee22faf4a684452e061531190fe06e38ffd85f4e908",
+      "source_registered_plan_SHA256": "0b6b96b9d4ec4356000d6f06b2da40763a6087a1e1f68f3d69d51587303315b5",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN48"
+    },
+    {
+      "record_id": "SN49",
+      "publisher_EDF_SHA256": "6ec6c5fadd98678c2a3f0fd6aced3e6026db8a55c76a6391b372f7ecde5aa763",
+      "publisher_XLSX_SHA256": "12392a65cf0d31cf3dd99e6f517e37f367b01f02f7ff788e8aae4807fc80be47",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164518",
+        "https://ndownloader.figshare.com/files/55164083"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "b8694bff195e7e826d7b4c0037976e93fa7aba1af64b855f9e7f154b018fccf4",
+      "source_registered_plan_SHA256": "383572245b366fa35aa204cdd8a6cc615cf1ae012d16a0d01f9a99bc09c76644",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN49"
+    },
+    {
+      "record_id": "SN50",
+      "publisher_EDF_SHA256": "2d467c2d4448eab7accbf60946315ec99eea3f059793fbb80e690244836197f3",
+      "publisher_XLSX_SHA256": "c139d8909624360d71bb8dd54eb26f65c15193a4adb9f2cb6ad2457364ffb0f7",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164455",
+        "https://ndownloader.figshare.com/files/55164086"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "3fcfbc46dcf24d92b52a0c5bbcf47d38cf79e8e31302dda4ee9f0f0b48746943",
+      "source_registered_plan_SHA256": "cb8339d6366d572b8e2f4680ce340e5aa2f4915c132d6c3f19c80d805625fdb5",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN50"
+    },
+    {
+      "record_id": "SN51",
+      "publisher_EDF_SHA256": "29b709f5aecc531e572e691e283a782f1c90d3019d8b63125044f1c4dc37a017",
+      "publisher_XLSX_SHA256": "77b29cbe8af1aae86912a538c21d20c6f28f1bef1bb2da23dd7a76998cb3e40a",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164509",
+        "https://ndownloader.figshare.com/files/55164095"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "8b2da01c09510609105c05dd96970d3f0818f35a9b5faa1b07e9ce5c529daca0",
+      "source_registered_plan_SHA256": "bdaab355618270fb85c10477c1d0a740d0d8b00926e08e4db8d0475ad3c39477",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN51"
+    },
+    {
+      "record_id": "SN52",
+      "publisher_EDF_SHA256": "2fb0e97f9a0fff03967f5a77983545403dd6a2a4d5d90a7eec8aa2ab81036945",
+      "publisher_XLSX_SHA256": "0e44807a022d660738e1730383681e1471af767ccb5a03efada93ab52446fea7",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164248",
+        "https://ndownloader.figshare.com/files/55164077"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "33ef9129bcd8c7fca8236e37d89ce329ef238ead6014222cb1844b68e01ed70f",
+      "source_registered_plan_SHA256": "0b5e694c5bd644bcb0fa582cb4fec518ea0491ee545ffd86fbd357f640af118f",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN52"
+    },
+    {
+      "record_id": "SN53",
+      "publisher_EDF_SHA256": "c4ee2d66f1d9761fe3f257918c900fbdcc338779f71621f0a703faa2a391b91e",
+      "publisher_XLSX_SHA256": "0aa120ada0e1a0339ad7ddf6c9707d122b24e1e683e11e30d52a984816619ee4",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164365",
+        "https://ndownloader.figshare.com/files/55164080"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "547a498845246a0f6d3dda67a30e671f14e908b14789e54626a9689b61a42996",
+      "source_registered_plan_SHA256": "64477a61a8ed803fadff1b82b09225bad545dd47e6b54afbcbfa4a08c6f19ee1",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN53"
+    },
+    {
+      "record_id": "SN54",
+      "publisher_EDF_SHA256": "2efa3bff7a817e50aa2a9d76c169217c46c9ca0c52aff6001e599b4006d5b4b5",
+      "publisher_XLSX_SHA256": "54215cd56282c40b4fb08345b9dfbc037e906450a86d95d0299db56d9ea61033",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164353",
+        "https://ndownloader.figshare.com/files/55164044"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "0164c246cc8d2febcff312cbd34b2c4975aac00b19e5903ea6731d41d474701d",
+      "source_registered_plan_SHA256": "1c1d03ceecf4130c6a9652a6ed90a5e64b93f776da65a74fd34a1d5473e30cae",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN54"
+    },
+    {
+      "record_id": "SN55",
+      "publisher_EDF_SHA256": "3b70031055a146ac9bf9b6e9532b0f2d78fdee04a21c1439d761a4d5e3462724",
+      "publisher_XLSX_SHA256": "70f11084b60ab7466046028302744817567a24603adaf34a31c81aca96eff845",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164287",
+        "https://ndownloader.figshare.com/files/55164059"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "fa04f48a7f124cdd5bafe871d7691c1d7cb9b1791e177fdafb5bd737ea954c63",
+      "source_registered_plan_SHA256": "48df5240c91ec4c939f6487b9d3cf5fed9b7fec9bdabeea912d3051bfb21736f",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN55"
+    },
+    {
+      "record_id": "SN56",
+      "publisher_EDF_SHA256": "4251f9126211ec27a73c126a54771a9bd146cd62cc3d2799879de6f13250bd15",
+      "publisher_XLSX_SHA256": "5279da5c06eebbc8a3560cdf7a2c8334f56c79c520b6f53887c9be75999b5d9e",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164431",
+        "https://ndownloader.figshare.com/files/55164092"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "bf5781f62c74b013a2e2f02a73e720bb82dd8eba1453d5edf5eecd18dbb4a739",
+      "source_registered_plan_SHA256": "e0922ff09d3811e0cf16b76aa9bec02fb6cd53398a7d511616f73ef81e035d60",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN56"
+    },
+    {
+      "record_id": "SN57",
+      "publisher_EDF_SHA256": "0a7b654cbf728893f436f6d3ef52dc253b9a9323ba241bce90eab53abca135b7",
+      "publisher_XLSX_SHA256": "f49626fa93b2955e38cb0523ad97cab47cc7ccdbe07f1db20d5cd7c7d23952d6",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164500",
+        "https://ndownloader.figshare.com/files/55164107"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN57"
+    },
+    {
+      "record_id": "SN58",
+      "publisher_EDF_SHA256": "6d8c5944e0217d0c5595d361c1b3793d01eb9d8bc24ea8e6b331482079cf4251",
+      "publisher_XLSX_SHA256": "6ad709e59e5caa8f365f47dc7ae52bc39b484f06872465bf5aa265598f2f5897",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164320",
+        "https://ndownloader.figshare.com/files/55164053"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "63610d1a02d38b006a5f477cdbd92a6ca0be24d551b44cc2fd439b69f7e84fc1",
+      "source_registered_plan_SHA256": "9cc711a27b13c079d0ab5f346e4a9b9b037082b742487b624cdc31db8bac15b4",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN58"
+    },
+    {
+      "record_id": "SN59",
+      "publisher_EDF_SHA256": "8e31623aad8a84a9c7e230c1aeefa79ca29c3da43f705588fa51a97279762cf7",
+      "publisher_XLSX_SHA256": "b407b128a443c719111e2a2055bfd51f874b2b70e700ccbc7f94d2fd882d0236",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164452",
+        "https://ndownloader.figshare.com/files/55164056"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "890fce58afb87cb62e4012b6885fb8691efec13132530d6270a4e97acf05816e",
+      "source_registered_plan_SHA256": "b665334a6b74e952afae214052f98f0775a15f7d29d1d4ee1ff339304bfc4a4c",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN59"
+    },
+    {
+      "record_id": "SN60",
+      "publisher_EDF_SHA256": "bfba09c4ee987145eb0c90239d12cba354f0a5b81ea11af4891bbd3eb2d083db",
+      "publisher_XLSX_SHA256": "48d04146a561941d930af899afe02b32a9f34f605ae3cf9e0268e215cb9f9b2f",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164485",
+        "https://ndownloader.figshare.com/files/55164101"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "d72247685d09a63bf0480140618a90c70ba376c79f2dd018d91adc65d68af7e7",
+      "source_registered_plan_SHA256": "f68f32128a587a6119cdb548e1a49bf58020b140505e8461083961288476651f",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN60"
+    },
+    {
+      "record_id": "SN61",
+      "publisher_EDF_SHA256": "687c793e5948828d93ceae55ebee26ca562c5aff9084b621ae48fa8c0301fae8",
+      "publisher_XLSX_SHA256": "708671504634b8fb404ada1ee32cc67e6a15db060a23a5df35ad1f5567117eb1",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164515",
+        "https://ndownloader.figshare.com/files/55164041"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "a6a08b05c16d37ca3e8615de5239a72a90819c0bfe80010e402252dfc558ea48",
+      "source_registered_plan_SHA256": "07944648daaf7b3325b98427c98fc659e8048d2702673c52bf5025176bda4743",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN61"
+    },
+    {
+      "record_id": "SN62",
+      "publisher_EDF_SHA256": "2e3353ed4668b262a64eb45511b23326b25031c829fe85423372b17a6a28e114",
+      "publisher_XLSX_SHA256": "b3b457992919bc51a13c6378e42aff3d78bd0ae493612db7f1d85eaa9d92ef23",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164263",
+        "https://ndownloader.figshare.com/files/55163993"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "36ef32fd7721010389056c44fcb0f54cf0822f4b86acc4313167c6e94e138070",
+      "source_registered_plan_SHA256": "89c1f20ef7d29c43f77232d556924e4a68fb2a82393c8e812768acfe7a5f5a0f",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN62"
+    },
+    {
+      "record_id": "SN63",
+      "publisher_EDF_SHA256": "7a2b05cd3d787689c8f2cfa43f8b585464bdcf95fa67760520175087c715e98a",
+      "publisher_XLSX_SHA256": "1c784fe4b755ba8a8d89536519337ac30a72e84718f76b9b1c0459f868c7e67c",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164494",
+        "https://ndownloader.figshare.com/files/55163999"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "32c86b4be3bbf3bbd17c65e96dd17ab4e1e8f9d22a7be698b47a1567d99890fd",
+      "source_registered_plan_SHA256": "3ee32ec71ffd9bbc1aa936cd97c8210967bcc5c41049ddfa4c930704d4f326dc",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN63"
+    },
+    {
+      "record_id": "SN64",
+      "publisher_EDF_SHA256": "2f0c723bf101b19bf315d0753ad17c2943998d610dde75cfb4329fe0d2c24261",
+      "publisher_XLSX_SHA256": "d68d59398a2322238503b992e99f52dd3cec8fece441a970f5a8bbb97d634efb",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164473",
+        "https://ndownloader.figshare.com/files/55164011"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "5a7f6e8355459f2b14a67b97898bd872a0b02de6bf3e8f8f4e8897973de18543",
+      "source_registered_plan_SHA256": "16283da086824ae54aa8c0b0d79048d9ea8340c941ce24e5414b9f1ce7bc03f8",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN64"
+    },
+    {
+      "record_id": "SN65",
+      "publisher_EDF_SHA256": "d7c03d02114b471fd751d793f53d1f0e8f68b98e2bdcedf73adc2cb0b0013ad4",
+      "publisher_XLSX_SHA256": "0f2d7afe99bf78f6872df0a25571d83a783d065bb1d6f00136954aee9726d24d",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164395",
+        "https://ndownloader.figshare.com/files/55164020"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "f9c180a1d04eda23380a9354cc8f2db95d6663bcf71e818ea2541394ceddecf3",
+      "source_registered_plan_SHA256": "1dd3060999e67aaf3768583349de84b2a8980ffc367180627043b2b8b7b433b7",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN65"
+    },
+    {
+      "record_id": "SN66",
+      "publisher_EDF_SHA256": "73a5da1cd826d3034f7f966623f8ea3b685f83f5cf012323663bb2c990bac245",
+      "publisher_XLSX_SHA256": "16612b15e7d185daed9eb842d0fd8c79caffd15b68b4f36b11365e303e2d7a21",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164389",
+        "https://ndownloader.figshare.com/files/55164029"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "37827738dac66bd63a815b67954b01c76734dfcceefe49ff39a93541c1dd4392",
+      "source_registered_plan_SHA256": "6d19f3cf8e11298ce74dfdf9e558cbb8337603dcac5b2bf7fccb57a793c32003",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN66"
+    },
+    {
+      "record_id": "SN68",
+      "publisher_EDF_SHA256": "f563bc2b3732fd250a5244dece9bb5745c8ed941e00d029d88ea9a32a098a5c7",
+      "publisher_XLSX_SHA256": "d09967f30f2e80b99029eb7753efadd049312104917a9e78ba02e819232ffed9",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164407",
+        "https://ndownloader.figshare.com/files/55164014"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "ecb251d3c82ed3ec693cccf40ccb75429db9b45dc252ebb940bb02aaade049fc",
+      "source_registered_plan_SHA256": "7cee09b6f99c1bd2e0a23b00095c5ea4deee66186d5a9286de5e62a3e852471f",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN68"
+    },
+    {
+      "record_id": "SN69",
+      "publisher_EDF_SHA256": "59f1f8d7abfb8a60ffdc7ba441abd20f7a5efd1fbafb5d97f978982465818a9f",
+      "publisher_XLSX_SHA256": "363ed534e4c71bf412e63c97f6a74451f2ecef69b6a085e7bb4c5f79e5d67f11",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164458",
+        "https://ndownloader.figshare.com/files/55164017"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "6167da6a9ba10d604119d7f6fc89edf74f6ab86e9eb672e26a72f83d3e83f45a",
+      "source_registered_plan_SHA256": "8c3c9c6c0d9c89e2086019e8d37ef357c1e440281b87a460e0266a69965035dc",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN69"
+    },
+    {
+      "record_id": "SN70",
+      "publisher_EDF_SHA256": "ef601a23ff5821a27a97976146fd5f01e573f554c7f8a6e1da12dbad0b6e5ec3",
+      "publisher_XLSX_SHA256": "85581d6fc00f962ce868129ae00213d5cd706ee039d687b40c88d66c1804978c",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164251",
+        "https://ndownloader.figshare.com/files/55164023"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "2ef429686577ab75e99b850553718b4500e50e2d4198a9b3ae87c307bc7664eb",
+      "source_registered_plan_SHA256": "e5bcfbdac8f150b63dabfdeca8f9b62a40ca8d9992b677d81c5f1bb38152aaa0",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN70"
+    },
+    {
+      "record_id": "SN71",
+      "publisher_EDF_SHA256": "96d6deb14a25109eeeb7a0d82b8fd5a06797db10dbc855a819dd8ea2050aa215",
+      "publisher_XLSX_SHA256": "1234707381608ead9b4410253e1233ebfa4145c1cad48e93a775af64ddd4d5cb",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164446",
+        "https://ndownloader.figshare.com/files/55164032"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "0d353633cbfde4b3a0041b0d808eec189c0cfa5db7c353d8c827845041f2d0d6",
+      "source_registered_plan_SHA256": "3ec0487b48012dae85a6707b0d7ca9720a328420f22944171a2afb504a9736e4",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN71"
+    },
+    {
+      "record_id": "SN72",
+      "publisher_EDF_SHA256": "ad3d4c81c798d9d14705e92513467553d440cce90f612eadfb6762ebccd856d2",
+      "publisher_XLSX_SHA256": "db5963d441d707e6029d3838f13c8e0ede39f7fdd47dad51f702e189dae92652",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164503",
+        "https://ndownloader.figshare.com/files/55164005"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "a3c708aa5a2f8cc27ef73e37fd11b5a4a734883557d6fe546e5fb8ef15696ec5",
+      "source_registered_plan_SHA256": "51680080cd17bbb026d6799b4f35eb3859936b854a8b611ef665eb5dcd65552e",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN72"
+    },
+    {
+      "record_id": "SN73",
+      "publisher_EDF_SHA256": "e8e33dc65ca5c4be91bca603bf5d9f240a6bb6f64537abc722863fa0c062aa12",
+      "publisher_XLSX_SHA256": "c142dfa36e500fed0bc9a67207bac614e2b8e7f8eaaab5c1a1450fffef527d5b",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164272",
+        "https://ndownloader.figshare.com/files/55164026"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "fcb16d87e1492a0d371dbba6f359705473104784a7f4081ff31e9297731f0f06",
+      "source_registered_plan_SHA256": "d8e30af1dfcd86e58bc86a9f8da13748d64a326ce73d07b8ffcc78af8fcb3de8",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN73"
+    },
+    {
+      "record_id": "SN74",
+      "publisher_EDF_SHA256": "9152f947f7e8aa2fd65d1e0217f593df0c2d05aa7614e9cac585a62f10724652",
+      "publisher_XLSX_SHA256": "a6d36797a443f859ad27ae92fcb463575536ce9b56335ba7b8cd907fb6eabfa2",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164482",
+        "https://ndownloader.figshare.com/files/55163990"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "d67044c681fe20489d26cad1eff6911d593c3688f5cb27a8a808475de2e45c0b",
+      "source_registered_plan_SHA256": "931fba82985e8ef4a6b887252f9eecdc62912c794515f659632a717577bf7c18",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN74"
+    },
+    {
+      "record_id": "SN75",
+      "publisher_EDF_SHA256": "75547ddbe224e0e37c7cd8b0753a31e3cd4aa35f3d2deba3390bd5a6b138c7f0",
+      "publisher_XLSX_SHA256": "5f0e63176a42fce50257614b10cb2e753b9880c9e1c432654bb040347c547300",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164512",
+        "https://ndownloader.figshare.com/files/55163996"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "d79db206032f7ff63034af338aac88b2701ecfe161f170a81ea4c7a648d9ff08",
+      "source_registered_plan_SHA256": "ab15fd5f4ce5305fe6364ec8427353ff32b6e4286997ee6f69bdacab0ebcd8c1",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN75"
+    },
+    {
+      "record_id": "SN76",
+      "publisher_EDF_SHA256": "45eb832662608597d2471dfda05bec6a4c0286b2d77ba5b41a5a3b911fdbd140",
+      "publisher_XLSX_SHA256": "34debbfd4722918b17b8fc57a2d2d91b98ecaa6bed7fb34cbaa9c9683ae96366",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164260",
+        "https://ndownloader.figshare.com/files/55164038"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "ea71491d2bb14759ea663f23de672ff8a741c69b29194d7d644ad1d297d908ca",
+      "source_registered_plan_SHA256": "38f6caa1ebff4e001bf94304f4858de00e74bea479e2214bcb39320211d76aad",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN76"
+    },
+    {
+      "record_id": "SN77",
+      "publisher_EDF_SHA256": "fe28400b5e3776fd4aa29104923dda4814db0fa52ae4ba330899c22d4419e9a6",
+      "publisher_XLSX_SHA256": "a7dd80b3e15a1436be452ff27c373c3853261ca4ae93a0e0af1a5728153fbb40",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164359",
+        "https://ndownloader.figshare.com/files/55164047"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "197e022bcadeafb314eb74e7c75952c631ce325cfe77ee93094910f7bd9eeb47",
+      "source_registered_plan_SHA256": "426de159c90203aa966b3772259303b4cea105ca0804d822cd02679cbdbb7b5e",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN77"
+    },
+    {
+      "record_id": "SN78",
+      "publisher_EDF_SHA256": "5cbe8a60003f0df2cdc2043f4402531f06d5a60a4b5562b337cc005cd787ad50",
+      "publisher_XLSX_SHA256": "ee3e93f6fd96bb5944bbee4c7e23dbb4339a86e907f2207c59da276fac28a4d5",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164491",
+        "https://ndownloader.figshare.com/files/55163987"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "0eaeab3e6fa865600b928052fe71d5b9a34286c3a07816b443517bc92854d466",
+      "source_registered_plan_SHA256": "9e0f256b265b09eec2b2fb9570a0a173fa716032c8a9d1e174207ccc38b86e7d",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN78"
+    },
+    {
+      "record_id": "SN79",
+      "publisher_EDF_SHA256": "3d33b61b7eaa6e11943e5d68d252b63c2a23bb76ed06b59ba5212f5b27b4f637",
+      "publisher_XLSX_SHA256": "721086b0229806dfda41804a66defe191329229b4b322eb20e6d300d4931d483",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164293",
+        "https://ndownloader.figshare.com/files/55164002"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "709eb132ff0b0d80740767be7f7c802b50beb38af6e481aeb57e2e19e1b36ff9",
+      "source_registered_plan_SHA256": "00e26dbf9027d1e4053c0a1977f0ab1af2e94bc8cf84d0441d65d0924a0ddb70",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN79"
+    },
+    {
+      "record_id": "SN80",
+      "publisher_EDF_SHA256": "da18641987a59c47b724248cc78e452afde6b85003af072a5de91beaed72714f",
+      "publisher_XLSX_SHA256": "0202aa5cbc3bd592df9093589d0194e0b73e2f18cf76956f653f3af7d9b4ca3b",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164461",
+        "https://ndownloader.figshare.com/files/55164008"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "cc564a3108c21048e115aa0fffcafa4a758129c82a5a78801385f326ef049144",
+      "source_registered_plan_SHA256": "a71ba4b622d08bf9e6a8b5dda41f9a183fa385e1f4b27077b0d21cba62441bf6",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN80"
+    },
+    {
+      "record_id": "SN81",
+      "publisher_EDF_SHA256": "fd4c5ab2b7fe7adbd600d265e22f1f8f04ced6055fd08f71998ac98e297e8a4a",
+      "publisher_XLSX_SHA256": "0af9bf662f6a4611bb1e2604254718a830405b523d018959ceef25dbfc70784d",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164449",
+        "https://ndownloader.figshare.com/files/55163930"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "719538e3c47acf315ced36644b26e54335e2ec67763ea9285925992537045a96",
+      "source_registered_plan_SHA256": "592cde0f7ef70bd29b6dc4bf4b222d52abf383ac6d7d1f7b7b54d75ee09fefff",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN81"
+    },
+    {
+      "record_id": "SN82",
+      "publisher_EDF_SHA256": "d7e6b8196bc1833ebea64548caef4c4bf6f1947edb0d10cb6417f486ea01ed48",
+      "publisher_XLSX_SHA256": "796f994a3421b26cbf4b7ab5c6393b2072d9c445b4e986fab6392842625f90ee",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164440",
+        "https://ndownloader.figshare.com/files/55163978"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "f111a14f1275edf69cd1b70818343671cd9014aab714955e3021c305da248b9c",
+      "source_registered_plan_SHA256": "afdf13986b7dda19777e10e35c5f21ec361608a35a1e8e656472e620d3384707",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN82"
+    },
+    {
+      "record_id": "SN83",
+      "publisher_EDF_SHA256": "35ce94e5b518d632ef57d6a32f81804c9513fbb8dfea1028f5231f4f0e3843f4",
+      "publisher_XLSX_SHA256": "ccda335dcd271a4fa8eeff8ce0301df7cc5e2419b8da6d727dc14f7d3605cb7d",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164488",
+        "https://ndownloader.figshare.com/files/55163960"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "1dde7c10e9d02551a12be93f9f6768c60a095cb2ced77a5cca1ccebd982967e0",
+      "source_registered_plan_SHA256": "3c43bd2379b307d80927ca668a22e0c901d1d6869a0b5c30e071abb1516e064a",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN83"
+    },
+    {
+      "record_id": "SN84",
+      "publisher_EDF_SHA256": "36d82d93c457b8fa5f8c650fa489ccb4f69e093dc6c510392f8145e99e0d3db1",
+      "publisher_XLSX_SHA256": "179bc065c2a46ddd6e46647f3807fd314a5fbe6720d495979d02aa70b1c79ada",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164467",
+        "https://ndownloader.figshare.com/files/55163954"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "7b0df505a3d73b2e3ecd1f8f32698fa31b0bef3926e2ddbebd2683131bfff45d",
+      "source_registered_plan_SHA256": "c6579410257b1c7a52cf5c46f04d852856450891f96f45616060dac22cbd06ee",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN84"
+    },
+    {
+      "record_id": "SN85",
+      "publisher_EDF_SHA256": "054a47af39ef2c4cf50a397581d5573537dde99516dbe2795741d95376cde8aa",
+      "publisher_XLSX_SHA256": "8127fa12dc65653a8f97ba5d55f2504d886c316082752f308d567c90ed511bbc",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164269",
+        "https://ndownloader.figshare.com/files/55163966"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "03d08d6e72a5a12c196fe893580fef57cde485840c28fda08d0ce346961ea507",
+      "source_registered_plan_SHA256": "e69faf64e026e2ecbd652e70528a7e6f6d2546038c5c6314458d8cd75b9f49f9",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN85"
+    },
+    {
+      "record_id": "SN87",
+      "publisher_EDF_SHA256": "24d20bcccc121194ca45433bf4d762c8020fb8ad6525ff5a06a8b81f165bd593",
+      "publisher_XLSX_SHA256": "8a7eeca42492f549be37a87720f72c3f07f74da4e0387acb5ec23a7c04899a3f",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164479",
+        "https://ndownloader.figshare.com/files/55163933"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "a1a550baaa240590fa318d513d88de0909593674bb5c230a74396f622f5dbd2e",
+      "source_registered_plan_SHA256": "a3c4dd7e04708b8dc3a54c80b4c83a0e7ae816b5fccd3bebaa553cec45ff6a07",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN87"
+    },
+    {
+      "record_id": "SN88",
+      "publisher_EDF_SHA256": "1306066aa5e177959a589c2e23f937d123ab6be3328741bbcdf64e18292f6067",
+      "publisher_XLSX_SHA256": "26f4c0b1d1acf09581e4edcd79e4ebebdd613b269a13ddee9a64d8031262e0a7",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164341",
+        "https://ndownloader.figshare.com/files/55163945"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "3f74e46a2aa5c3b2e5cd564ee529e6ab3dac8930a6cb550c6cc3b9500805b7c3",
+      "source_registered_plan_SHA256": "e0686c6379e24e2a91e2e562aff32c5e5453bf996f143ccd5d8cf2e491451849",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN88"
+    },
+    {
+      "record_id": "SN89",
+      "publisher_EDF_SHA256": "175811149db3e79fdc59c3963ed91669c78cf922a1320373e12e53c29b936fdd",
+      "publisher_XLSX_SHA256": "417884a471c2d6d8233e882830cdb566c56244f0572af42eda9ef419f69eee60",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164227",
+        "https://ndownloader.figshare.com/files/55163969"
+      ],
+      "original_native_thermal_adapter_status": false,
+      "original_adapter_issues": [
+        "missing_required_channels:Abdo"
+      ],
+      "source_technical_registry_present": false,
+      "source_registered_signal_SHA256": null,
+      "source_registered_plan_SHA256": null,
+      "MESA_MrOS_record_gate": "HOLD",
+      "canonical_id": "SN89"
+    },
+    {
+      "record_id": "SN90",
+      "publisher_EDF_SHA256": "9c63ba58bb496c452b61bf95ac2155c883ea4c19050b3646e22925ffa9ba0cd8",
+      "publisher_XLSX_SHA256": "07a43a5c17f89ce6797762d9a8f8695d7e0a17c2e590af804ecc9350c7508bfd",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164401",
+        "https://ndownloader.figshare.com/files/55163942"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "c88db3bbacb9959a0a4aea563b61be030f0ee90da6caf3163fdba73ab95c664d",
+      "source_registered_plan_SHA256": "2519b8be5d6e61b09f4519cc7da22c1c8ba068f87b70df8e2923986d870b20d6",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN90"
+    },
+    {
+      "record_id": "SN91",
+      "publisher_EDF_SHA256": "1ddd065d7606624b6a6acefa434e81bbc6c63e2a2fd7eec39de60396193e8ecb",
+      "publisher_XLSX_SHA256": "99234aa2d1c278b391bcf4226b2312499e1728740d652ffc2d63a9123208d435",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164311",
+        "https://ndownloader.figshare.com/files/55163939"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "2ddefefbffcb50644187c20a609f3e7113b921204e3da09e8c2d79eddd752b55",
+      "source_registered_plan_SHA256": "5674e312652171fd51d6d583e9d23dd5d85da2a3b5c8c1ba8c34bce439848a63",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN91"
+    },
+    {
+      "record_id": "SN93",
+      "publisher_EDF_SHA256": "1416e510aff9b6d346d1fe813648e00bc0cd6e5732fe1c6c234f89c4a67b7b3c",
+      "publisher_XLSX_SHA256": "2a8fcb5cfdcec0d933e0ae11a6f1c0d05b0a11d9a889d3123f0454500a4a9aed",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164464",
+        "https://ndownloader.figshare.com/files/55163948"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "3d77e76961e78ee00d4b2bc273495f74d544f98cbbba42b3ccfbfaf27afeccc0",
+      "source_registered_plan_SHA256": "e4af3ad947dbc54b304a6a9601be9e3b4bd37e6f1c73953964462eed6aeedb69",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN93"
+    },
+    {
+      "record_id": "SN94",
+      "publisher_EDF_SHA256": "c063ab9ce2ce0484a168b053ec33cb8c4252798e2cdda8ceb9d52d80d35ae0a2",
+      "publisher_XLSX_SHA256": "72aeb2551cb90ad62f3abff77be301d250efa377f17a8c9adec64ae71a25daf2",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164476",
+        "https://ndownloader.figshare.com/files/55163984"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "a6f4708c16dd7a103d05d93b65e71956285e33bc8bba839b0495148bbf440ac0",
+      "source_registered_plan_SHA256": "c54100c5ca9c90cd6fc568c159e3d321a22306673849a11d6b8dfa7da3ad7261",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN94"
+    },
+    {
+      "record_id": "SN95",
+      "publisher_EDF_SHA256": "34f8dd5e809d0a2512b01c21c536ca74d1b92aed899ac91c046088b3a1ba03a3",
+      "publisher_XLSX_SHA256": "f237534548ed877ea9942648d88ded8b78fb5277b7e2e55ad1bb99424b0183f3",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164377",
+        "https://ndownloader.figshare.com/files/55163951"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "a6d8e5873775007ce6d5f8db0e0fa3a2d6160ffa96bc8cb30a4bf1c8442f8552",
+      "source_registered_plan_SHA256": "0e502de515c170fa3bfe795f76eacd7b0ae8399ee7c75f66ff76dd3ea4f99515",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN95"
+    },
+    {
+      "record_id": "SN96",
+      "publisher_EDF_SHA256": "380af6bf65bde357838696b9836f2bb645d843cc0bdc5b9325486871e774091a",
+      "publisher_XLSX_SHA256": "838b385daa4e11d1566402be1cbd01c42ccab55f1348a29e5599b1387ba9369e",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164245",
+        "https://ndownloader.figshare.com/files/55163936"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "9bdf9a61dc6270cd083fbc1276b6af0c827123b955553c22cdd0d9db27895d29",
+      "source_registered_plan_SHA256": "8b90b0958094af669423012bae3811958b0d1a0d840475d7bd0f3498fb87a625",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN96"
+    },
+    {
+      "record_id": "SN97",
+      "publisher_EDF_SHA256": "0cbd91e7386891d740bdd3d7a6ba4294092b8491f81a9fa8bc541a4b934144fe",
+      "publisher_XLSX_SHA256": "fdaaca8e8d665997deab32999e22b83fa3c9687bdd228bb5182998802cc289dc",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164350",
+        "https://ndownloader.figshare.com/files/55163927"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "1d3835ca17525e9bdb51b1a21c8e8871e402919a30d95898ceff1e9aa6f674d5",
+      "source_registered_plan_SHA256": "b038bb5b856e4ed8d82f5591fd3dc498242f7fb94e0b0384fb0721811aa99e24",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN97"
+    },
+    {
+      "record_id": "SN98",
+      "publisher_EDF_SHA256": "54284603215b581521e52d7f48c10b8d07789248554de0e036643e45ada82d51",
+      "publisher_XLSX_SHA256": "f51b6a4410c5d9081a2ecb772bdc031703d0224755702c811613dd426888a0a8",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164422",
+        "https://ndownloader.figshare.com/files/55163981"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "0550878a2efdfc22226cd11c627b52a06a1eb3f439c0dbe6f47e16196093ae87",
+      "source_registered_plan_SHA256": "9342402cd4703859b12b620736763566d10908413f4758aff237a1208fcbc904",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN98"
+    },
+    {
+      "record_id": "SN100",
+      "publisher_EDF_SHA256": "104ed3bbcf81b471b30982a4e7a48cab6a84c7df3eb5521733dedc5f349082b2",
+      "publisher_XLSX_SHA256": "90bfce29f63a1721cc7f5c6ce4f4d9656b0b9b59c2b17a95096ca42a105a06cc",
+      "public_file_urls": [
+        "https://ndownloader.figshare.com/files/55164242",
+        "https://ndownloader.figshare.com/files/55163957"
+      ],
+      "original_native_thermal_adapter_status": true,
+      "original_adapter_issues": [],
+      "source_technical_registry_present": true,
+      "source_registered_signal_SHA256": "5fe13c51d949eaa44fed198901decd3ee618a60d17a0882824eb8002ccdf8412",
+      "source_registered_plan_SHA256": "4ad1e8bd05ce34f8b6bc5f8528f0f78b3162aa4a1f5afbb61ad34d5c6a5d7a3f",
+      "MESA_MrOS_record_gate": "PASS",
+      "canonical_id": "SN100"
+    }
+  ]
+}

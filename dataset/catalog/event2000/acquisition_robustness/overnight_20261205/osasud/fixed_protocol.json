@@ -1,0 +1,17 @@
+{
+  "cohort": "All 30 existing OSASUD source recordings, patient_1 through patient_30, one published source record each. Prior patient_11 and patient_22 belong to this set.",
+  "source": "https://doi.org/10.6084/m9.figshare.19214289.v1",
+  "paper": "https://www.nature.com/articles/s41597-022-01272-y",
+  "question": "How many expert-positive 10-second centers can the four-input model observe and correctly flag in the presence of observed native oxygen gaps?",
+  "input": "The canonical remaining_v1 adult_stroke_nasal_pressure_1s_labels reader, fixed four-lead order Flow, SpO2, Thor, Abdo, 32 Hz, 80-second context, center [40,50) seconds, 10-second stride, trim 900 seconds from each end.",
+  "label": "Native 1-second expert apnea/hypopnea bins. The center is positive if it contains at least five consecutive positive seconds. Count all known centers on the full trimmed grid before any four-channel validity filter. No sleep-stage restriction because reference sleep stages are unavailable.",
+  "missingness": "Use native SpO2 validity plus measured finite values in (0,100]. Any invalid oxygen second in the required 80-second context blocks output. Validity of the other three leads and native resampling support are also enforced. No missing value imputation.",
+  "primary_numbers": ["all known reference-positive centers", "known positive centers with a valid four-channel model output", "true positive centers detected by the fixed model"],
+  "rates": ["observable-positive fraction=observable positives / all known positives", "recall among observable positives=TP / observable positives", "effective coverage-adjusted detection=TP / all known positives"],
+  "model_checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "decoder_sha256": "156dac37e1b6b9395ff51fc09a33e23f269fd7da74ba3a685c37d0427b13177c",
+  "train_manifest_sha256": "84a0010ee7bf16fcb3ddeb01d429efb641d245db222038991b46c55add80f9c8",
+  "threshold": 0.519871711730957,
+  "seed": 42,
+  "scope": "Apply the existing frozen threshold without optimization after the training-waveform gate releases each record. Reuse exact prior pilot prediction receipts for patient_11 and patient_22 after independently checking the full denominator, labels, canonical inputs and model hashes. No transfer of physiological time series. Keep the record, rather than the window or event, as the independent case. Report data completeness without inferring hardware failure from missing exports."
+}

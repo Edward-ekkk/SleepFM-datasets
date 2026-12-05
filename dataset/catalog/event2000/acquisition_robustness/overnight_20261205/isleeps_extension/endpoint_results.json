@@ -1,0 +1,469 @@
+{
+  "status": "complete",
+  "source_rail_report_sha256": "7db1da07bbd425392dc48ecd0ca487f3feaf37b632815ffe96dc6879013ef865",
+  "frozen_report_sha256": "9313df830cef728b604cab89d3e62a8764fd3195e3e81deac65fa2a29c889022",
+  "fixed95_sha256": "b0f4ee09fe21bd80405c5a16fe91a3b226d3de68f88b6393266c7ec2f0e762a4",
+  "protocol_sha256": "5ff6bddcce765a9fbd549b751135d31bcd7ccac91c083de3c392e90add64f6b5",
+  "scored_nights": 83,
+  "native_endpoint_runs": {
+    "pressure": {
+      "1": {
+        "records_any_run": 1,
+        "runs_by_side": {
+          "upper": 0,
+          "lower": 2
+        },
+        "seconds": 2.13671875,
+        "longest_run_seconds": 1.13671875
+      },
+      "10": {
+        "records_any_run": 0,
+        "runs_by_side": {
+          "upper": 0,
+          "lower": 0
+        },
+        "seconds": 0.0,
+        "longest_run_seconds": 0.0
+      }
+    },
+    "thermal": {
+      "1": {
+        "records_any_run": 14,
+        "runs_by_side": {
+          "upper": 66,
+          "lower": 19
+        },
+        "seconds": 95.21875,
+        "longest_run_seconds": 1.4375
+      },
+      "10": {
+        "records_any_run": 0,
+        "runs_by_side": {
+          "upper": 0,
+          "lower": 0
+        },
+        "seconds": 0.0,
+        "longest_run_seconds": 0.0
+      }
+    }
+  },
+  "exposure_and_performance": {
+    "rail_1s_input": {
+      "neither": {
+        "geometric_windows": 222574,
+        "supervised_windows": 144074,
+        "positive_windows": 26179,
+        "nights_with_supervised_window": 83,
+        "nights_with_positive_window": 82,
+        "sensor_metrics": {
+          "pressure": {
+            "tn": 112922,
+            "fp": 4973,
+            "fn": 13876,
+            "tp": 12303,
+            "windows": 144074,
+            "positive_windows": 26179,
+            "sensitivity": 0.4699568356316131,
+            "precision": 0.712144014818245,
+            "specificity": 0.9578183977267908,
+            "positive_f1": 0.5662409389023128,
+            "macro_f1": 0.74460486009576,
+            "average_precision": 0.6594170243722642
+          },
+          "thermal": {
+            "tn": 114210,
+            "fp": 3685,
+            "fn": 16414,
+            "tp": 9765,
+            "windows": 144074,
+            "positive_windows": 26179,
+            "sensitivity": 0.37300890026357003,
+            "precision": 0.7260223048327138,
+            "specificity": 0.9687433733406845,
+            "positive_f1": 0.49282091397713795,
+            "macro_f1": 0.7059729049301751,
+            "average_precision": 0.6255610654927672
+          }
+        },
+        "pressure_minus_thermal": {
+          "positive_f1": 0.0734200249251748,
+          "sensitivity": 0.09694793536804308,
+          "average_precision": 0.033855958879496995
+        }
+      },
+      "pressure_only": {
+        "geometric_windows": 16,
+        "supervised_windows": 10,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 1,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": {
+          "pressure": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0,
+            "windows": 10,
+            "positive_windows": 0,
+            "sensitivity": null,
+            "precision": null,
+            "specificity": 1.0,
+            "positive_f1": null,
+            "macro_f1": null,
+            "average_precision": null
+          },
+          "thermal": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0,
+            "windows": 10,
+            "positive_windows": 0,
+            "sensitivity": null,
+            "precision": null,
+            "specificity": 1.0,
+            "positive_f1": null,
+            "macro_f1": null,
+            "average_precision": null
+          }
+        },
+        "pressure_minus_thermal": {
+          "positive_f1": null,
+          "sensitivity": null,
+          "average_precision": null
+        }
+      },
+      "thermal_only": {
+        "geometric_windows": 579,
+        "supervised_windows": 186,
+        "positive_windows": 33,
+        "nights_with_supervised_window": 10,
+        "nights_with_positive_window": 7,
+        "sensor_metrics": {
+          "pressure": {
+            "tn": 143,
+            "fp": 10,
+            "fn": 13,
+            "tp": 20,
+            "windows": 186,
+            "positive_windows": 33,
+            "sensitivity": 0.6060606060606061,
+            "precision": 0.6666666666666666,
+            "specificity": 0.934640522875817,
+            "positive_f1": 0.6349206349206349,
+            "macro_f1": 0.780243488981353,
+            "average_precision": 0.6935274175670457
+          },
+          "thermal": {
+            "tn": 147,
+            "fp": 6,
+            "fn": 22,
+            "tp": 11,
+            "windows": 186,
+            "positive_windows": 33,
+            "sensitivity": 0.3333333333333333,
+            "precision": 0.6470588235294118,
+            "specificity": 0.9607843137254902,
+            "positive_f1": 0.44,
+            "macro_f1": 0.6765217391304348,
+            "average_precision": 0.546362688248786
+          }
+        },
+        "pressure_minus_thermal": {
+          "positive_f1": 0.19492063492063488,
+          "sensitivity": 0.27272727272727276,
+          "average_precision": 0.14716472931825975
+        }
+      },
+      "both": {
+        "geometric_windows": 0,
+        "supervised_windows": 0,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 0,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": null,
+        "pressure_minus_thermal": null
+      }
+    },
+    "rail_1s_center": {
+      "neither": {
+        "geometric_windows": 223080,
+        "supervised_windows": 144243,
+        "positive_windows": 26208,
+        "nights_with_supervised_window": 83,
+        "nights_with_positive_window": 82,
+        "sensor_metrics": {
+          "pressure": {
+            "tn": 113055,
+            "fp": 4980,
+            "fn": 13888,
+            "tp": 12320,
+            "windows": 144243,
+            "positive_windows": 26208,
+            "sensitivity": 0.4700854700854701,
+            "precision": 0.7121387283236994,
+            "specificity": 0.9578091244122506,
+            "positive_f1": 0.5663326284821182,
+            "macro_f1": 0.7446567337889369,
+            "average_precision": 0.6594593737169726
+          },
+          "thermal": {
+            "tn": 114344,
+            "fp": 3691,
+            "fn": 16433,
+            "tp": 9775,
+            "windows": 144243,
+            "positive_windows": 26208,
+            "sensitivity": 0.37297771672771673,
+            "precision": 0.7259022723897223,
+            "specificity": 0.9687296140975135,
+            "positive_f1": 0.49276604325250795,
+            "macro_f1": 0.705942849930355,
+            "average_precision": 0.6254116605013824
+          }
+        },
+        "pressure_minus_thermal": {
+          "positive_f1": 0.07356658522961024,
+          "sensitivity": 0.09710775335775335,
+          "average_precision": 0.03404771321559019
+        }
+      },
+      "pressure_only": {
+        "geometric_windows": 2,
+        "supervised_windows": 1,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 1,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": {
+          "pressure": {
+            "tn": 1,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0,
+            "windows": 1,
+            "positive_windows": 0,
+            "sensitivity": null,
+            "precision": null,
+            "specificity": 1.0,
+            "positive_f1": null,
+            "macro_f1": null,
+            "average_precision": null
+          },
+          "thermal": {
+            "tn": 1,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0,
+            "windows": 1,
+            "positive_windows": 0,
+            "sensitivity": null,
+            "precision": null,
+            "specificity": 1.0,
+            "positive_f1": null,
+            "macro_f1": null,
+            "average_precision": null
+          }
+        },
+        "pressure_minus_thermal": {
+          "positive_f1": null,
+          "sensitivity": null,
+          "average_precision": null
+        }
+      },
+      "thermal_only": {
+        "geometric_windows": 87,
+        "supervised_windows": 26,
+        "positive_windows": 4,
+        "nights_with_supervised_window": 9,
+        "nights_with_positive_window": 3,
+        "sensor_metrics": {
+          "pressure": {
+            "tn": 19,
+            "fp": 3,
+            "fn": 1,
+            "tp": 3,
+            "windows": 26,
+            "positive_windows": 4,
+            "sensitivity": 0.75,
+            "precision": 0.5,
+            "specificity": 0.8636363636363636,
+            "positive_f1": 0.6,
+            "macro_f1": 0.7523809523809524,
+            "average_precision": 0.5325757575757576
+          },
+          "thermal": {
+            "tn": 22,
+            "fp": 0,
+            "fn": 3,
+            "tp": 1,
+            "windows": 26,
+            "positive_windows": 4,
+            "sensitivity": 0.25,
+            "precision": 1.0,
+            "specificity": 1.0,
+            "positive_f1": 0.4,
+            "macro_f1": 0.6680851063829787,
+            "average_precision": 0.4806818181818182
+          }
+        },
+        "pressure_minus_thermal": {
+          "positive_f1": 0.19999999999999996,
+          "sensitivity": 0.5,
+          "average_precision": 0.05189393939393938
+        }
+      },
+      "both": {
+        "geometric_windows": 0,
+        "supervised_windows": 0,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 0,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": null,
+        "pressure_minus_thermal": null
+      }
+    },
+    "rail_10s_input": {
+      "neither": {
+        "geometric_windows": 223169,
+        "supervised_windows": 144270,
+        "positive_windows": 26212,
+        "nights_with_supervised_window": 83,
+        "nights_with_positive_window": 82,
+        "sensor_metrics": {
+          "pressure": {
+            "tn": 113075,
+            "fp": 4983,
+            "fn": 13889,
+            "tp": 12323,
+            "windows": 144270,
+            "positive_windows": 26212,
+            "sensitivity": 0.4701281855638639,
+            "precision": 0.7120651797064602,
+            "specificity": 0.9577919327788036,
+            "positive_f1": 0.5663403649064754,
+            "macro_f1": 0.7446593548540834,
+            "average_precision": 0.6594046808076299
+          },
+          "thermal": {
+            "tn": 114367,
+            "fp": 3691,
+            "fn": 16436,
+            "tp": 9776,
+            "windows": 144270,
+            "positive_windows": 26212,
+            "sensitivity": 0.3729589500991912,
+            "precision": 0.7259226256775823,
+            "specificity": 0.9687357061783192,
+            "positive_f1": 0.492754353688349,
+            "macro_f1": 0.7059389402381977,
+            "average_precision": 0.625381425333985
+          }
+        },
+        "pressure_minus_thermal": {
+          "positive_f1": 0.07358601121812641,
+          "sensitivity": 0.09716923546467265,
+          "average_precision": 0.03402325547364493
+        }
+      },
+      "pressure_only": {
+        "geometric_windows": 0,
+        "supervised_windows": 0,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 0,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": null,
+        "pressure_minus_thermal": null
+      },
+      "thermal_only": {
+        "geometric_windows": 0,
+        "supervised_windows": 0,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 0,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": null,
+        "pressure_minus_thermal": null
+      },
+      "both": {
+        "geometric_windows": 0,
+        "supervised_windows": 0,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 0,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": null,
+        "pressure_minus_thermal": null
+      }
+    },
+    "rail_10s_center": {
+      "neither": {
+        "geometric_windows": 223169,
+        "supervised_windows": 144270,
+        "positive_windows": 26212,
+        "nights_with_supervised_window": 83,
+        "nights_with_positive_window": 82,
+        "sensor_metrics": {
+          "pressure": {
+            "tn": 113075,
+            "fp": 4983,
+            "fn": 13889,
+            "tp": 12323,
+            "windows": 144270,
+            "positive_windows": 26212,
+            "sensitivity": 0.4701281855638639,
+            "precision": 0.7120651797064602,
+            "specificity": 0.9577919327788036,
+            "positive_f1": 0.5663403649064754,
+            "macro_f1": 0.7446593548540834,
+            "average_precision": 0.6594046808076299
+          },
+          "thermal": {
+            "tn": 114367,
+            "fp": 3691,
+            "fn": 16436,
+            "tp": 9776,
+            "windows": 144270,
+            "positive_windows": 26212,
+            "sensitivity": 0.3729589500991912,
+            "precision": 0.7259226256775823,
+            "specificity": 0.9687357061783192,
+            "positive_f1": 0.492754353688349,
+            "macro_f1": 0.7059389402381977,
+            "average_precision": 0.625381425333985
+          }
+        },
+        "pressure_minus_thermal": {
+          "positive_f1": 0.07358601121812641,
+          "sensitivity": 0.09716923546467265,
+          "average_precision": 0.03402325547364493
+        }
+      },
+      "pressure_only": {
+        "geometric_windows": 0,
+        "supervised_windows": 0,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 0,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": null,
+        "pressure_minus_thermal": null
+      },
+      "thermal_only": {
+        "geometric_windows": 0,
+        "supervised_windows": 0,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 0,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": null,
+        "pressure_minus_thermal": null
+      },
+      "both": {
+        "geometric_windows": 0,
+        "supervised_windows": 0,
+        "positive_windows": 0,
+        "nights_with_supervised_window": 0,
+        "nights_with_positive_window": 0,
+        "sensor_metrics": null,
+        "pressure_minus_thermal": null
+      }
+    }
+  },
+  "scope": "Exact native EDF digital boundaries, not independent equipment-failure labels. The four exposure groups partition the same pair-comparable scored patient windows. Very small positive counts are retained; input and center conditions are distinct, overlapping views of the same records."
+}

@@ -1,0 +1,8 @@
+{
+  "fixed95_sha256": "b0f4ee09fe21bd80405c5a16fe91a3b226d3de68f88b6393266c7ec2f0e762a4",
+  "stage": "Added after input and label verification and before any extension inference",
+  "primary": "Report counts and window-pooled positive recall, precision, F1 and average precision on identical common centers. For paired differences, count pressure minus thermal on unchanged event-positive and event-negative centers. The same precomputed shared target is used by both views.",
+  "secondary": "At completion, compute per-night macro recall across nights with an observed positive, with equal weight for each such night, and leave-one-night-out pooled recall contrasts. Describe prespecified thermal quality coverage strata using frozen boundaries 70% and 80%. Preserve every night with no eligible center and every eligible all-negative night.",
+  "uncertainty": "Only for the full prespecified extension, present empirical paired 95% night-resampling intervals for pooled differences in recall, precision, and positive F1, 10000 draws with fixed seed 42; retain the same sampled records for both sensors. The unit is one canonical release recording. These intervals describe recording variability within this cohort, without a guarantee of person-level independence or representativeness.",
+  "partial_batch": "Never release partial batches as final site results. Display each pending, held, and released reason. Prior technical coverage or existing SHHS gate availability might bias a partial batch. Do not omit an existing zero-positive or high-loss night."
+}

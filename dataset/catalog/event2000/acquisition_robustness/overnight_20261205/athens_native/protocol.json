@@ -1,0 +1,10 @@
+{
+  "question": "What fraction of known positive centers is detected by the frozen model when each real airflow sensor is used under its own observed quality and its source-native four-channel normalization?",
+  "roster": "Same 270 source nights and same per-night training-overlap gate as the paired Athens evaluation. Keep nights without a given flow or without any scorable center in the denominator table. The two earlier pilot nights are identifiable.",
+  "reference": "Use the same original RML clinical reference. Known, unknown and geometric time remain separate. Only real measured waveforms and masks enter inference.",
+  "comparison": "Primary matched experiment isolates airflow by holding companions fixed on common centers. This companion analysis mirrors deployment: for each observed view separately use its original four signals, native robust-95 preprocessing and every strictly valid known center, including those unavailable on the other view.",
+  "exposure": "For each sensor report geometric known positive centers, positive centers on which it can emit a score, true positive among those scores, and known positives with no eligible output. Report conditional recall and detected/all-known-positive separately. Unobserved positives are a separate count, with no fabricated prediction. Only form rates on equal verified label denominators; disclose records unable to reconstruct source inputs.",
+  "quality": "Retain eligible windows in the formal evaluation regardless of whether airflow varies over the 80-s context. Tabulate exactly constant normalized flow among eligible centers as a secondary observed signal characteristic; no new threshold or signal repair.",
+  "model": "TimeBase H64 checkpoint 7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da, cutoff 0.519871711730957. No model variation or tuning.",
+  "outputs": "Source-night and patient-key summaries, real sensor coverage and failure exposure; only aggregate statistics and hashes for distribution. Source repository rows are not new training acquisitions."
+}

@@ -1,0 +1,88 @@
+{
+  "research_date_beijing": "2026-12-05",
+  "scope": "No-application adult PSG, measured airflow, SpO2, thoracic and abdominal effort, time-resolved human respiratory annotations. Paired-sensor replication additionally requires time-aligned pressure and thermal signals in the same night.",
+  "public_worklist_before_round": 1731,
+  "round278_new_paper_or_source_ids": 10,
+  "public_worklist_at_audit": 1741,
+  "round278_dispositions": {
+    "HOLD": 7,
+    "STOP": 3
+  },
+  "registry_queries": 14,
+  "registry_hits_returned_including_repeats": 293,
+  "registry_identifiers_before_study_family_dedup": 270,
+  "europepmc": {
+    "query_families_and_returned_items": {
+      "paired_airflow": 100,
+      "external_sensors": 97,
+      "public_deposit": 100,
+      "respiratory_scoring": 5,
+      "airflow_artifact": 40
+    },
+    "returned_items_including_repeats": 342,
+    "unique_papers_by_pmcid": 324,
+    "full_texts_processed_automatically": 311,
+    "metadata_only_in_automated_first_pass": 13,
+    "papers_with_broad_repository_links": 27,
+    "papers_with_possible_waveform_or_archive_filename": 13,
+    "candidate_metadata_sha256": "4a2f41b304820ebf0ab42773bcd088e63b7ce356863c3685313c68503ce48c93",
+    "query_receipt_sha256": "f9ac4abfbc289555ac81b6a01db88f9735983804cb22dd3b40518a08cdc458b4",
+    "screening_note": "Repository links and archive file names can denote derived data, software, an existing cohort or a paper figure. No claim of individual manual adjudication of all 324 papers. Broad matches were not added to the source worklist.",
+    "automated_followup_export": "No completed citation-section review export was found at closeout. Targeted manual checks are itemized separately."
+  },
+  "manually_rechecked_at_closeout": [
+    {
+      "pmcid": "PMC9522290",
+      "article": "https://doi.org/10.1371/journal.pone.0275530",
+      "source": "https://physionet.org/content/psg-ipa/1.0.0/",
+      "decision": "ALIAS_EXISTING_PSG_IPA",
+      "evidence": "The paper labels its ZIP as scoring EDF+ annotation files. PhysioNet explicitly names this paper as the study for which its 20 Haaglanden recordings were used. The paper and the public release cannot be counted as two cohorts."
+    },
+    {
+      "pmcid": "PMC12939127",
+      "article": "https://doi.org/10.3390/diagnostics16040577",
+      "source": "https://www.mdpi.com/2075-4418/16/4/577",
+      "decision": "ALIAS_ATHENS_AND_REQUEST_ONLY_BEIJING",
+      "evidence": "The authors distinguish the public PSG-Audio training cohort at Sismanoglio from the external Beijing Tongren cohort. The study's data availability statement requires a corresponding-author request. Existing worklist row PAPER246_TONGREN_DIAGNOSTICS16040577."
+    },
+    {
+      "pmcid": "PMC12999980",
+      "article": "https://doi.org/10.1038/s41467-026-69163-z",
+      "source": "https://zenodo.org/records/15900394",
+      "decision": "ALIAS_PREVIOUSLY_SCREENED_DREEM_AND_ABED",
+      "evidence": "The original paper designates DREEM as its public PSG source and describes the other source cohorts as access-restricted. Canonical DREEM_DOD already documents 74 source files checked without the required quartet/events. The ABED software sample already has a separate transformed-record hold."
+    },
+    {
+      "pmcid": "PMC9570824",
+      "article": "https://doi.org/10.3390/s22197177",
+      "source": "https://www.mdpi.com/1424-8220/22/19/7177",
+      "decision": "NO_PUBLIC_PAIRED_ORIGINALS_VERIFIED",
+      "evidence": "The 44-record Korean PSG/radar study describes its sole supplement as a radar-processing flow figure. Its data-availability statement supplies no public recordings or event file link."
+    },
+    {
+      "pmcid": "PMC5469467",
+      "article": "https://doi.org/10.1371/journal.pone.0179030",
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179030",
+      "decision": "SYNTHETIC_EXAMPLE_AND_CODE",
+      "evidence": "The authors identify the first supplemental file as a simulated signal and the second as their breath-detection MATLAB source. Neither provides full native four-channel PSG with manual respiratory-event intervals."
+    },
+    {
+      "pmcid": "PMC10964089",
+      "article": "https://doi.org/10.2147/NSS.S450578",
+      "source": "https://www.tandfonline.com/doi/full/10.2147/NSS.S450578",
+      "decision": "REQUIRES_REQUEST_AND_APPROVAL",
+      "evidence": "The Chinese Clinical Sleep Database has relevant clinical PSG and annotations. Its authors explain that database credentials are provided after internal review. It does not qualify under the no-application rule."
+    },
+    {
+      "pmcid": "PMC12274427",
+      "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12274427/",
+      "source": "https://doi.org/10.57760/sciencedb.19070",
+      "decision": "ALIAS_EXISTING_SHENZHEN_PSG_AUDIO50",
+      "evidence": "The exact data DOI resolves in the canonical index to DC-fddff3404d69 and PRIMARY-SHENZHEN_PSG_AUDIO50. The publicly documented retained channels omit the thoracic and abdominal effort signals."
+    }
+  ],
+  "new_independent_public_original_nights_verified": 0,
+  "existing_source_record_repairs_from_search": 0,
+  "new_experiment_ready_nights": 0,
+  "accounting": "The ten formal worklist entries and the closed cases below describe paper/deposit decisions. Changing a label reference, recording format, scorer count or sensor arm supplies no additional person-night."
+}
