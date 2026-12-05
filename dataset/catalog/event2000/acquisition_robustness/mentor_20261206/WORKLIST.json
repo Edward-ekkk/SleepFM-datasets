@@ -117,11 +117,12 @@
   },
   "latest_followup": {
     "status": "COMPLETE",
-    "evidence": "acquisition_robustness/overnight_20261205/ipa_workflow/verification.json",
-    "source_review": "acquisition_robustness/overnight_20261205/ipa_workflow/source_review.json",
-    "existing_nights_analyzed": 5,
-    "raw_annotation_pairs": 125,
-    "scored_windows": 3836,
+    "evidence": "acquisition_robustness/overnight_20261205/india_roster/verification.json",
+    "source_review": "acquisition_robustness/overnight_20261205/india_roster/source_review.json",
+    "released_ids": 95,
+    "unique_nights": 94,
+    "source_held_unique": 11,
+    "held_positive_centers": 1391,
     "new_public_original_nights": 0,
     "existing_record_repairs": 0,
     "new_training_admissions": 0
@@ -142,9 +143,13 @@
       "status": "OPEN_ON_NEW_SOURCE_EVIDENCE",
       "evidence": "acquisition_robustness/overnight_20261205/recheck/source_review.json",
       "priority_candidate": "PRIMARY279_LAVAL_TRIPLE_RESPIRATORY_SCORING",
-      "latest_screen": "acquisition_robustness/overnight_20261205/ipa_workflow/source_review.json",
+      "latest_screen": "acquisition_robustness/overnight_20261205/india_roster/source_review.json",
       "reopen_only_on": "Open original lab PSG and matched independent event times, or a new direct download with documented separate scoring.",
-      "additional_priority_candidate": "PRIMARY282_BARCELONA_PRONG_THERMISTOR_27"
+      "additional_priority_candidate": "PRIMARY282_BARCELONA_PRONG_THERMISTOR_27",
+      "priority_candidates": [
+        "PRIMARY279_LAVAL_TRIPLE_RESPIRATORY_SCORING",
+        "PRIMARY287_SLEEP_AHEAD_60_SENSOR_SCORINGS"
+      ]
     },
     {
       "item": "Describe matched apnea and hypopnea window recall, separately by center",
@@ -180,6 +185,11 @@
       "item": "Compare identical frozen predictions to manual and assisted rescoring by the same twelve Dutch technicians",
       "status": "COMPLETE",
       "evidence": "acquisition_robustness/overnight_20261205/ipa_workflow/README.md"
+    },
+    {
+      "item": "Reconcile every fixed India release ID, original signal duplicates, and withheld-night reference denominators",
+      "status": "COMPLETE",
+      "evidence": "acquisition_robustness/overnight_20261205/india_roster/verification.json"
     }
   ]
 }
