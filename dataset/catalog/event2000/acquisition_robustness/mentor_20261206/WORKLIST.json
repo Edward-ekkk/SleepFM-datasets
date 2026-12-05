@@ -114,5 +114,36 @@
       "Complete the shared-visible waveform overlap audit of heavily masked PSG-IPA against the full training and related-visit inventory.",
       "Reopen new acquisition leads only on actual accessible original four-signal files and human interval references; continue seeking an independent blinded airflow reference."
     ]
-  }
+  },
+  "latest_followup": {
+    "status": "NO_DETECTED_SAME_RECORD_OVERLAP_IN_FULL_FITTED_AND_RELATED_80S_SCREEN",
+    "source_nights": 5,
+    "fitted_nights": 6173,
+    "additional_canonical_visits": 122,
+    "separate_comparison_reference_views": 5542,
+    "unresolved_two_lead_matches": 0,
+    "cross_source_person_identity": "UNDETERMINABLE",
+    "evidence": "acquisition_robustness/overnight_20261205/recheck/full_reconciliation.json",
+    "followup_search_round": 279,
+    "followup_source_review": "acquisition_robustness/overnight_20261205/recheck/source_review.json",
+    "new_training_admissions": 0
+  },
+  "current_research_worklist": [
+    {
+      "item": "PSG-IPA five nights: complete fitted and linked-visit waveform check",
+      "status": "COMPLETE",
+      "evidence": "acquisition_robustness/overnight_20261205/recheck/full_reconciliation.json"
+    },
+    {
+      "item": "MESA/MrOS reference check for the same five nights",
+      "status": "COMPLETE",
+      "evidence": "acquisition_robustness/overnight_20261205/recheck/comparator_reconciliation.json"
+    },
+    {
+      "item": "Seek public adult dual-airflow PSG with separately scored sensors or independent same-night flow reference; review four signals, clocks, human event times and training overlap",
+      "status": "OPEN_ON_NEW_SOURCE_EVIDENCE",
+      "evidence": "acquisition_robustness/overnight_20261205/recheck/source_review.json",
+      "priority_candidate": "PRIMARY279_LAVAL_TRIPLE_RESPIRATORY_SCORING"
+    }
+  ]
 }
