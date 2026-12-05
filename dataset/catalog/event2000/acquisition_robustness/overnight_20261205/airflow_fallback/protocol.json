@@ -1,0 +1,15 @@
+{
+  "question": "How much whole-night coverage, detection and false-positive burden does the existing four-channel model gain by using the other real airflow sensor only when its nominated primary view cannot produce a score?",
+  "design": "Post hoc after the two single-view outcomes were known. Compute both symmetric policies regardless of which appears preferable, at the original fixed threshold. Selection uses only each native view's complete 80-second input-quality mask before looking at any labels or scores; do not fuse probabilities, choose a higher probability or impute.",
+  "sensors": ["Pressure", "Thermistor"],
+  "cutoff": 0.519871711730957,
+  "checkpoint": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "athens_native_sha256": "d600c9775532e9ba7e59babe1ff33a1c780ff8367684b8c158535faf762a87a9",
+  "source_faults_sha256": "e7372ee23434938e84b3f0a999883d6b435f9c505e4c35dae21e31bbb5414c07",
+  "roster_sha256": "231cafaa134e759935be2b218e06989561943bef26a4467ece06cdd67748f81f",
+  "fitted_training_manifest_sha256": "84a0010ee7bf16fcb3ddeb01d429efb641d245db222038991b46c55add80f9c8",
+  "scope": "All 270 registered Athens nights from the previously released two-view study, including zero-common nights. Count unknown targets, unavailable positive and negative windows, detected positives, misses and false positives separately. Also check the coverage identity for the previously scored Spanish 32 and Indian nonpilot 83 nights; retain 12 held Indian nights as unverified.",
+  "faults": "Re-read original RML User/Machine=true ChannelFail for CanFlow and TFlow and match half-open intervals to the original complete 80 seconds and central 10 seconds. Partition selected-primary unavailable positive centers into sensor-flag at center, in context only, and no matching flag. Count fallback-only detections and false positives within the same bands. Signal-quality failure and device labels overlap by design. Missing device flag cannot establish a physical cause.",
+  "uncertainty": "5000 source-person paired resamples of 270 keys with replacement, seed 28512. Describe gain against each policy's named single-sensor baseline, as percentage of all known positive centers, and conditional precision of backup-only calls.",
+  "interpretation": "Retrospective with whole-record native normalization; each view retains its own normalization of all companions. Not a prospective alarm system, event count, fit or new data admission."
+}

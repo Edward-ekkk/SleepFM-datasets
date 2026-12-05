@@ -117,22 +117,13 @@
   },
   "latest_followup": {
     "status": "COMPLETE",
-    "evidence": "acquisition_robustness/overnight_20261205/paired_roc/comparison.json",
-    "source_review": "acquisition_robustness/overnight_20261205/paired_roc/source_review.json",
+    "evidence": "acquisition_robustness/overnight_20261205/airflow_fallback/verification.json",
+    "source_review": "acquisition_robustness/overnight_20261205/airflow_fallback/source_review.json",
+    "athens_nights": 270,
+    "other_scored_nights_with_no_sensor_exclusive_windows": 115,
     "new_public_original_nights": 0,
     "existing_record_repairs": 0,
-    "new_training_admissions": 0,
-    "paired_scored_nights": {
-      "Spain": 32,
-      "Greece": 245,
-      "India": 83
-    },
-    "common_fpr_percent": [
-      1,
-      5,
-      10
-    ],
-    "primary_fpr_percent": 5
+    "new_training_admissions": 0
   },
   "current_research_worklist": [
     {
@@ -150,7 +141,7 @@
       "status": "OPEN_ON_NEW_SOURCE_EVIDENCE",
       "evidence": "acquisition_robustness/overnight_20261205/recheck/source_review.json",
       "priority_candidate": "PRIMARY279_LAVAL_TRIPLE_RESPIRATORY_SCORING",
-      "latest_screen": "acquisition_robustness/overnight_20261205/paired_roc/source_review.json",
+      "latest_screen": "acquisition_robustness/overnight_20261205/airflow_fallback/source_review.json",
       "reopen_only_on": "Open original lab PSG and matched independent event times, or a new direct download with documented separate scoring.",
       "additional_priority_candidate": "PRIMARY282_BARCELONA_PRONG_THERMISTOR_27"
     },
@@ -178,6 +169,11 @@
       "item": "Three-center matched-FPR discrimination and actual whole-night known-positive capture with native inputs",
       "status": "COMPLETE",
       "evidence": "acquisition_robustness/overnight_20261205/paired_roc/comparison.json"
+    },
+    {
+      "item": "Compare quality-only primary and backup airflow choices, lost and recovered positives, false positives and original device fault exposure",
+      "status": "COMPLETE",
+      "evidence": "acquisition_robustness/overnight_20261205/airflow_fallback/verification.json"
     }
   ]
 }
