@@ -1,0 +1,99 @@
+{
+  "method": "Keep previously predicted, observed-interval event cluster count unchanged and divide by the full native scored sleep hours. This covers different time in numerator and denominator; it diagnoses sensitivity only and is not a matched-domain manual-stage score. full_tst_high_correct includes ambiguous scored stages as sleep.",
+  "aligned_cohort_full_tst_only": {
+    "India_worksheet_thermal": {
+      "n": 88,
+      "full_tst_correct": 35
+    },
+    "India_official_thermal": {
+      "n": 83,
+      "full_tst_correct": 32
+    },
+    "India_worksheet_pressure": {
+      "n": 88,
+      "full_tst_correct": 45
+    },
+    "India_official_pressure": {
+      "n": 83,
+      "full_tst_correct": 38
+    },
+    "IPA_clinical": {
+      "n": 5,
+      "full_tst_correct": 3
+    },
+    "IPA_panel": {
+      "n": 5,
+      "full_tst_correct": 1
+    },
+    "Iran_aligned_thermal": {
+      "n": 66,
+      "full_tst_correct": 52
+    },
+    "Iran_aligned_pressure": {
+      "n": 66,
+      "full_tst_correct": 50
+    }
+  },
+  "datasets": {
+    "UCDDB": {
+      "n": 25,
+      "auto_correct": 20,
+      "full_tst_correct": 20,
+      "corrected": 0,
+      "worsened": 0,
+      "full_tst_high_correct": 20,
+      "pred_grade_sensitive_to_unknown_sleep": 0,
+      "median_full_sleep_hours": 5.716666666666667,
+      "median_auto_observed_sleep_minus_full_sleep_hours": 0.06944444444444445,
+      "median_prediction_change_per_hour": 0.10981971263841928,
+      "median_qc_coverage": 0.9208967851099831,
+      "max_abs_sleep_minutes_vs_published_duration_times_efficiency": 3.980000000000018
+    },
+    "Iran_insomnia_pressure": {
+      "n": 78,
+      "auto_correct": 59,
+      "full_tst_correct": 59,
+      "corrected": 5,
+      "worsened": 5,
+      "full_tst_high_correct": 59,
+      "pred_grade_sensitive_to_unknown_sleep": 0,
+      "median_full_sleep_hours": 7.15,
+      "median_auto_observed_sleep_minus_full_sleep_hours": -2.4611111111111112,
+      "median_prediction_change_per_hour": -0.4683131290093091,
+      "median_qc_coverage": 0.6384338305017165
+    },
+    "Iran_respiration_insomnia": {
+      "n": 78,
+      "auto_correct": 60,
+      "full_tst_correct": 61,
+      "corrected": 2,
+      "worsened": 1,
+      "full_tst_high_correct": 62,
+      "pred_grade_sensitive_to_unknown_sleep": 1,
+      "median_full_sleep_hours": 7.15,
+      "median_auto_observed_sleep_minus_full_sleep_hours": -2.225,
+      "median_prediction_change_per_hour": -0.2206000389036441,
+      "median_qc_coverage": 0.6743855742894147
+    },
+    "Pediatric_PSG9_numeric_only": {
+      "n": 8,
+      "auto_correct": 5,
+      "full_tst_correct": 3,
+      "corrected": 0,
+      "worsened": 2,
+      "full_tst_high_correct": 3,
+      "pred_grade_sensitive_to_unknown_sleep": 0,
+      "median_full_sleep_hours": 4.0875,
+      "median_auto_observed_sleep_minus_full_sleep_hours": -1.3194444444444444,
+      "median_prediction_change_per_hour": -7.143395812675498,
+      "median_qc_coverage": 0.8166617039718067
+    }
+  },
+  "ineligible": {
+    "APSAA": "No PSG sleep reference; adult polygraph recording-time index.",
+    "OSASUD": "No independent cumulative PSG sleep; published respiratory index normalizes by recording time.",
+    "APNEA_ECG": "Eight four-signal records have official numeric AHI; the physiological minute annotation is apnea occurrence, and an independent sleep hypnogram or total sleep hours are unavailable.",
+    "RICHSLEEP": "24 source sleep profiles, no concomitant individual reference AHI or respiratory events.",
+    "neonatal_robin": "19 records with event markers, no independent staging or TST."
+  }
+}

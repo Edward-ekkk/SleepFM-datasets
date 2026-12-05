@@ -1,0 +1,90 @@
+{
+  "measure": "Exact source-staged sleep seconds inside signal-valid and manual-known 10s centers / source-staged sleep seconds over the whole released recording. The thresholds are descriptive strata, not admission rules. Resample individual nights for descriptive manual minus auto grade correctness.",
+  "groups": {
+    "all": {
+      "n": 993,
+      "common_n": 993,
+      "correct": {
+        "auto_all": 503,
+        "denom_only": 536,
+        "manual": 555,
+        "oracle_observed": 954
+      },
+      "auto_to_manual_correctness": {
+        "corrected": 74,
+        "worsened": 22,
+        "paired_change_fraction": 0.05236656596173213,
+        "bootstrap_descriptive_95": [
+          0.03323262839879154,
+          0.07150050352467271
+        ]
+      },
+      "source_grade_counts": [
+        141,
+        286,
+        421,
+        145
+      ],
+      "event_count_bias_median": 28.0,
+      "source_sleep_covered_aggregate": 0.9515010192751099
+    },
+    "less_50": {
+      "n": 0,
+      "common_n": 0
+    },
+    "50_to_under_80": {
+      "n": 4,
+      "common_n": 4,
+      "correct": {
+        "auto_all": 2,
+        "denom_only": 0,
+        "manual": 1,
+        "oracle_observed": 4
+      },
+      "auto_to_manual_correctness": {
+        "corrected": 0,
+        "worsened": 1,
+        "paired_change_fraction": -0.25,
+        "bootstrap_descriptive_95": [
+          -0.75,
+          0.0
+        ]
+      },
+      "source_grade_counts": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "event_count_bias_median": 26.5,
+      "source_sleep_covered_aggregate": 0.694257242430843
+    },
+    "at_least_80": {
+      "n": 989,
+      "common_n": 989,
+      "correct": {
+        "auto_all": 501,
+        "denom_only": 536,
+        "manual": 554,
+        "oracle_observed": 950
+      },
+      "auto_to_manual_correctness": {
+        "corrected": 74,
+        "worsened": 21,
+        "paired_change_fraction": 0.05358948432760364,
+        "bootstrap_descriptive_95": [
+          0.034378159757330634,
+          0.07280080889787664
+        ]
+      },
+      "source_grade_counts": [
+        140,
+        286,
+        418,
+        145
+      ],
+      "event_count_bias_median": 28.0,
+      "source_sleep_covered_aggregate": 0.9523081394228232
+    }
+  }
+}

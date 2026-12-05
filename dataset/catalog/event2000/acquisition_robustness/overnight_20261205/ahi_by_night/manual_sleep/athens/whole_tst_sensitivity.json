@@ -1,0 +1,40 @@
+{
+  "nights": 249,
+  "units": "events/hr",
+  "reference": "source full diagnostic events / full diagnostic TST",
+  "numerator_scope": "previous frozen count, limited to QC-valid signal",
+  "denominator_scope": "entire published diagnostic record manual TST",
+  "interpretation": "Mismatched exposure sensitivity. Counts are not extrapolated over missing sleep.",
+  "Pressure": {
+    "auto_count": {
+      "n": 249,
+      "correct": 44,
+      "accuracy": 0.17670682730923695,
+      "mean_absolute_error_per_hour": 44.324925357518936,
+      "mean_signed_error_per_hour": -44.24955405289998
+    },
+    "manual_count": {
+      "n": 249,
+      "correct": 45,
+      "accuracy": 0.18072289156626506,
+      "mean_absolute_error_per_hour": 43.68859236860601,
+      "mean_signed_error_per_hour": -43.555222468632074
+    }
+  },
+  "Thermistor": {
+    "auto_count": {
+      "n": 249,
+      "correct": 68,
+      "accuracy": 0.27309236947791166,
+      "mean_absolute_error_per_hour": 38.61567403790226,
+      "mean_signed_error_per_hour": -38.61567403790226
+    },
+    "manual_count": {
+      "n": 249,
+      "correct": 76,
+      "accuracy": 0.30522088353413657,
+      "mean_absolute_error_per_hour": 37.514067564393365,
+      "mean_signed_error_per_hour": -37.479492038478945
+    }
+  }
+}
