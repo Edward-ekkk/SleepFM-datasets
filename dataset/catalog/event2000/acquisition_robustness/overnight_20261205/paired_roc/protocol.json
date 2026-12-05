@@ -1,0 +1,18 @@
+{
+  "question": "On identical paired, known windows, does the recall ordering persist at the same false-positive fraction of known negative windows? Compare to the original whole-night available capture using the fixed operating point.",
+  "design": "Exploratory after seeing the original fixed-threshold metrics. Budgets and methods fixed before computing matched-FPR curves.",
+  "negative_window_false_positive_percent": [1, 5, 10],
+  "primary_budget_percent": 5,
+  "method": "Separate empirical ROC for each sensor within each center. Include positive scores above the crossing negative score, with linear interpolation within equal-score blocks, including vertical steps. Descriptive evaluation of ranking on that center, never a deployment threshold or alarm episodes per hour.",
+  "resample": "2000 paired resamples, seed 28405, over scored source persons (one night per key within each analysis). Re-estimate both empirical ROC points in every resample and report the percentile interval of within-draw differences. Primary 5%, sensitivity at 1% and 10%. No pooling by center.",
+  "coverage": "Preserve all 32 Spanish nights, 270 Greek nights and 95 prespecified nonpilot Indian nights. ROC denominator only has known common predictions; Greek 25 no common-known rows, Indian 12 held. Separate whole-night table uses each native input's known positive exposure on verified references. No filling held nights or transferring coverage between centers.",
+  "frozen_cut": 0.519871711730957,
+  "checkpoint": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "public_results_sha256": {
+    "Spain": "cdc67dfdc8d3515653be3a475f69d847e5cfad51087a54f7ea4188a165dfb943",
+    "Greece": "c57f98d49851a058325028b7fddc3a8852470eb52b2f575e5698a65d1e034871",
+    "India": "9313df830cef728b604cab89d3e62a8764fd3195e3e81deac65fa2a29c889022"
+  },
+  "India_replay_sha256": "ee79960dd4bbea936852fdf514f70633db1f0d45cad22646d810f24a29669022",
+  "access": "No new nights, repairs or training admissions; native clinical reference remains pressure-informed in Spain and full-montage in Greece and India."
+}

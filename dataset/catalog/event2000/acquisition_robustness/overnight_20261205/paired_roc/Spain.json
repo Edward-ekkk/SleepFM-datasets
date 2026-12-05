@@ -1,0 +1,96 @@
+{
+  "center": "Spain",
+  "roster": 32,
+  "matched_scored_persons": 32,
+  "matched_positive": 18341,
+  "matched_negative": 55919,
+  "fixed_threshold": {
+    "pressure": {
+      "tn": 46965,
+      "fp": 8954,
+      "fn": 2461,
+      "tp": 15880,
+      "fpr": 0.1601244657450956,
+      "sensitivity": 0.8658197481053378
+    },
+    "thermal": {
+      "tn": 48134,
+      "fp": 7785,
+      "fn": 3514,
+      "tp": 14827,
+      "fpr": 0.13921922781165613,
+      "sensitivity": 0.8084073932719045
+    }
+  },
+  "matched_fpr": [
+    {
+      "fpr_percent": 1,
+      "pressure": 0.39091434491031024,
+      "thermal": 0.311430674445232,
+      "delta_pp": 7.948367046507826,
+      "paired_percentile95_pp": [
+        6.318166521196832,
+        10.07649345164318
+      ]
+    },
+    {
+      "fpr_percent": 5,
+      "pressure": 0.6908558693637206,
+      "thermal": 0.6102120931246933,
+      "delta_pp": 8.064377623902729,
+      "paired_percentile95_pp": [
+        6.344240617110616,
+        10.21928737455357
+      ]
+    },
+    {
+      "fpr_percent": 10,
+      "pressure": 0.7993021100267161,
+      "thermal": 0.7473561323553466,
+      "delta_pp": 5.194597767136955,
+      "paired_percentile95_pp": [
+        3.5353412638968926,
+        7.054981063127695
+      ]
+    }
+  ],
+  "bootstrap_draws": 2000,
+  "checked_nights": [
+    "20210919A",
+    "20210919B",
+    "20210923A",
+    "20210926B",
+    "20210928B",
+    "20211001B",
+    "20211004D",
+    "20211005C",
+    "20211011D",
+    "20211019A",
+    "20211022A",
+    "20211022B",
+    "20211025C",
+    "20211026B",
+    "20211104C",
+    "20211107B",
+    "20211107C",
+    "20211109B",
+    "20211111C",
+    "20211212D",
+    "20211214D",
+    "20211220D",
+    "20220105D",
+    "20220116A",
+    "20220116B",
+    "20220121A",
+    "20220123A",
+    "20220124A",
+    "20220125B",
+    "20220130C",
+    "20220206C",
+    "20220211B"
+  ],
+  "public_results_sha256": "cdc67dfdc8d3515653be3a475f69d847e5cfad51087a54f7ea4188a165dfb943",
+  "protocol_sha256": "c16d2d476593213a913cee598e7f7c5a9730a435b0e2427ea760f35576f15a78",
+  "analysis_sha256": "c4c4a05b7bfbc758e9a1a42f6e79a34b3bddc108a5bb8ebb981a08a95fc7b276",
+  "verification": "Both sensor prediction vectors and labels matched the established digests per night, and the original per-night fixed-threshold counts were recovered. An independent ROC construction checked every pooled point and three paired bootstrap draws."
+}

@@ -261,7 +261,7 @@
     "isleeps_combined": 31
   },
   "count_authority_rule": "FINAL admission plus verified registry and policy bindings; HOLD means final count/remaining unknown, historical quality counts are separate.",
-  "latest_source_review_evidence": "acquisition_robustness/overnight_20261205/athens_reference_support/source_review.json",
+  "latest_source_review_evidence": "acquisition_robustness/overnight_20261205/paired_roc/source_review.json",
   "latest_runtime_evidence": "evidence/round274_manifest_first_discovery.json",
   "additional_SHHS_reference_scope": {
     "reference_views": 541,
@@ -399,7 +399,26 @@
       "evidence": "acquisition_robustness/overnight_20261205/athens_reference_support/results.json",
       "source_review": "acquisition_robustness/overnight_20261205/athens_reference_support/source_review.json",
       "scope": "shared clinical reference, descriptive oxygen and arousal stratification"
+    },
+    "three_center_equal_fpr": {
+      "status": "COMPLETE",
+      "evidence": "acquisition_robustness/overnight_20261205/paired_roc/comparison.json",
+      "source_review": "acquisition_robustness/overnight_20261205/paired_roc/source_review.json",
+      "new_public_original_nights": 0,
+      "existing_record_repairs": 0,
+      "new_training_admissions": 0,
+      "paired_scored_nights": {
+        "Spain": 32,
+        "Greece": 245,
+        "India": 83
+      },
+      "common_fpr_percent": [
+        1,
+        5,
+        10
+      ],
+      "primary_fpr_percent": 5
     }
   },
-  "worklist_entries_including_aliases": 1752
+  "worklist_entries_including_aliases": 1755
 }
