@@ -116,16 +116,12 @@
     ]
   },
   "latest_followup": {
-    "status": "NO_DETECTED_SAME_RECORD_OVERLAP_IN_FULL_FITTED_AND_RELATED_80S_SCREEN",
-    "source_nights": 5,
-    "fitted_nights": 6173,
-    "additional_canonical_visits": 122,
-    "separate_comparison_reference_views": 5542,
-    "unresolved_two_lead_matches": 0,
-    "cross_source_person_identity": "UNDETERMINABLE",
-    "evidence": "acquisition_robustness/overnight_20261205/recheck/full_reconciliation.json",
-    "followup_search_round": 279,
-    "followup_source_review": "acquisition_robustness/overnight_20261205/recheck/source_review.json",
+    "status": "COMPLETE_DESCRIPTIVE_COMMON_POSITIVE_WINDOW_BREAKDOWN",
+    "evidence": "acquisition_robustness/overnight_20261205/event_families/comparison.json",
+    "source_review_evidence": "acquisition_robustness/overnight_20261205/event_families/source_review.json",
+    "independently_scored_dual_sensor_dataset_verified": false,
+    "new_original_nights": 0,
+    "existing_record_repairs": 0,
     "new_training_admissions": 0
   },
   "current_research_worklist": [
@@ -143,7 +139,14 @@
       "item": "Seek public adult dual-airflow PSG with separately scored sensors or independent same-night flow reference; review four signals, clocks, human event times and training overlap",
       "status": "OPEN_ON_NEW_SOURCE_EVIDENCE",
       "evidence": "acquisition_robustness/overnight_20261205/recheck/source_review.json",
-      "priority_candidate": "PRIMARY279_LAVAL_TRIPLE_RESPIRATORY_SCORING"
+      "priority_candidate": "PRIMARY279_LAVAL_TRIPLE_RESPIRATORY_SCORING",
+      "latest_screen": "acquisition_robustness/overnight_20261205/event_families/source_review.json",
+      "reopen_only_on": "Open original lab PSG and matched independent event times, or a new direct download with documented separate scoring."
+    },
+    {
+      "item": "Describe matched apnea and hypopnea window recall, separately by center",
+      "status": "COMPLETE",
+      "evidence": "acquisition_robustness/overnight_20261205/event_families/comparison.json"
     }
   ]
 }

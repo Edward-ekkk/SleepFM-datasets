@@ -2,7 +2,7 @@
 
 首个里程碑为 2026 年 12 月 6 日导师汇报。17 夜外部验证、APSAA 的 32 夜同夜传感器配对验证及 OSASUD 的 30 夜血氧缺失核查均已完成。鼻压与热敏在共同窗口上的阳性召回率分别为 86.58% 和 80.84%。2,000 个公开训练夜列入后续扩库工作，历史 1,108 个质量候选的正式准入仍待补审。
 
-[当前工作清单](acquisition_robustness/mentor_20261206/WORKLIST.json) · [导师汇报](acquisition_robustness/mentor_20261206/导师汇报.pdf)
+[按呼吸暂停与低通气分别复核的三中心结果](acquisition_robustness/overnight_20261205/event_families/README.md) · [当前工作清单](acquisition_robustness/mentor_20261206/WORKLIST.json) · [导师汇报](acquisition_robustness/mentor_20261206/导师汇报.pdf)
 
 [12 月 5 日八小时验证计划](acquisition_robustness/overnight_20261205/protocol.json)。本班次优先验证外部中心的传感器差异及人工评分者分歧。
 
