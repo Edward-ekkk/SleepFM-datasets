@@ -130,7 +130,7 @@
   "latest_runtime_evidence": "evidence/round274_manifest_first_discovery.json",
   "current_admission_status": "HOLD_FINAL_VALIDATION_PENDING",
   "validation_hold_evidence": "evidence/round251_validation_hold.json",
-  "latest_source_evidence": "acquisition_robustness/overnight_20261205/ipa_panel/source_review.json",
+  "latest_source_evidence": "acquisition_robustness/overnight_20261205/ucddb/source_review.json",
   "count_authority_rule": "FINAL admission plus verified registry and policy bindings; HOLD means final count/remaining unknown, historical quality counts are separate.",
   "additional_SHHS_reference_scope": {
     "reference_views": 541,
@@ -260,6 +260,20 @@
       "public_original_nights_added": 0,
       "existing_record_repairs": 0,
       "new_training_admissions": 0
+    },
+    "ucddb_thermal25": {
+      "status": "COMPLETE",
+      "evidence": "acquisition_robustness/overnight_20261205/ucddb/results.json",
+      "training_overlap_evidence": "acquisition_robustness/overnight_20261205/ucddb/training_gate.json",
+      "scored_nights": 25,
+      "eligible_known": 57093,
+      "known_positive": 6196,
+      "true_positive": 4631,
+      "distinct_new_training_admissions": 0,
+      "new_public_original_nights": 0,
+      "existing_record_repairs": 0,
+      "sensor_comparison_scope": "single clinical thermal airflow",
+      "source_review": "acquisition_robustness/overnight_20261205/ucddb/source_review.json"
     }
   }
 }

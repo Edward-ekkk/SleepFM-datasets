@@ -1,5 +1,7 @@
 # UCDDB：当前准入状态
 
+[冻结模型在都柏林热敏记录上的整夜验证](../../../catalog/event2000/acquisition_robustness/overnight_20261205/ucddb/README.md)。25 夜均已与完整训练集及相关访视复核。6,196 个已知阳性窗均可出分，模型检出 4,631 个（74.74%）。
+
 2026-12-02新标准：**25条训练质量准入**；旧技术事件池25条，历史信号推理池25条。只以新registry计数。
 
 [逐记录原始/有效时长、窗口数与排除原因](../../training_ready_v2/records/UCDDB.md) · [新标准与读取器](../../training_ready_v2/README.md)。

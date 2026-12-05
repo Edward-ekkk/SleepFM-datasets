@@ -1,0 +1,13 @@
+{
+  "roster": "All 25 adult UCDDB v1.0.0 recordings in the authoritative original-data registry, fixed before reviewing any model scores. Keep all records in the reporting denominator.",
+  "model": "TimeBase H64 7ccce9bf08a499c2",
+  "checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "training_manifest_sha256": "84a0010ee7bf16fcb3ddeb01d429efb641d245db222038991b46c55add80f9c8",
+  "threshold": 0.519871711730957,
+  "measurement": "Jaeger-Toennies PSG; the publisher documents oronasal thermal airflow, finger SpO2, chest and abdominal movement. One native airflow trace. No second same-night flow or separately scored pressure reference.",
+  "reference": "Native manual respiratory events; mask POSSIBLE and periodic breathing using registered source intervals. Use the official registered four-channel supervised reader. Independently rebuild all trimmed geometric center targets from the source events before applying the signal mask; compare with the official plan on valid input windows. Keep unknowns separate. No EEG-stage restriction or clinical AHI calculation.",
+  "primary": "Within the trimmed annotation timeline, report detected / all known positive centers, input-eligible / all known positive centers, and detected / eligible positive centers, with separate missing-input and model-miss counts. Secondary conditional endpoints are F1, precision, average precision and descriptive apnea-only and hypopnea-only window detection. Retain mixed or adjacent families.",
+  "gate": "Bind raw signals, labels, four-lead normalized inputs, window plan, MESA/MrOS 5542-reference screen and original plus related SHHS waveform-screen receipts to each included recording. Unresolved comparable-waveform alerts hold that night. Store SHA256 of predictions, evaluate at the fixed cutoff. Do not count reanalysis of known records as new originals or training admissions.",
+  "reporting_unit": "Centered 10-second windows at 10-second stride within 80-second inputs. Conditional and full-timeline counts are descriptive for this single cohort. Window counts are not unique events. Zero denominators remain undefined.",
+  "source": "https://physionet.org/content/ucddb/1.0.0/"
+}
