@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "original_exporter_sha256": "4889dbd909578b09fd76badfadc56ae50dcca0108631ba9f6be3efeac6ea3a50",
+  "io_launcher_sha256": "5979feff386621233b8e46465283071aab4f02407a02875a2a56422110470b31",
+  "full_night_output_file_hashes_equal": true,
+  "compared_files": [
+    "signal_samples32.npy",
+    "signal_valid32.npy",
+    "starts_frozen.npy",
+    "starts_short_rail.npy"
+  ],
+  "full_source_binding_equal": true,
+  "all_policy_and_count_fields_equal": true,
+  "edf_segments": 5,
+  "native_pressure_samples_verified": 1490100,
+  "elapsed_seconds": 76.09623244695831,
+  "memory_available_bytes": 376489308160,
+  "completed_utc": "2026-12-05T10:04:21.078070+00:00",
+  "change": "Original EDF metadata parsing and all export logic retained; each EDF payload is loaded sequentially into one NumPy array instead of demand paging the strided memmap."
+}

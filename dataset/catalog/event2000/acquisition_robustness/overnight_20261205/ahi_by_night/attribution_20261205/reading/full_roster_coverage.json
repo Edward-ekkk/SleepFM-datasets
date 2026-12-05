@@ -1,0 +1,75 @@
+{
+  "status": "verified_aggregate_consistency",
+  "fixed_paired_nights": 249,
+  "source_edf_segments": 1361,
+  "source_manual_sleep_seconds": 4070727,
+  "coverage": {
+    "source_manual_sleep": {
+      "sleep_seconds": 4070727,
+      "sleep_hours": 1130.7575,
+      "percent_of_full_source_manual_sleep": 100.0
+    },
+    "source_edf_present": {
+      "sleep_seconds": 4070070,
+      "sleep_hours": 1130.575,
+      "percent_of_full_source_manual_sleep": 99.98386037678281
+    },
+    "pressure_32hz_valid_samples": {
+      "sleep_seconds": 3639626.375,
+      "sleep_hours": 1011.0073263888889,
+      "percent_of_full_source_manual_sleep": 89.40973872725928
+    },
+    "all_four_32hz_valid_samples": {
+      "sleep_seconds": 3181881.625,
+      "sleep_hours": 883.8560069444444,
+      "percent_of_full_source_manual_sleep": 78.16494756342048
+    },
+    "after_15min_end_trim": {
+      "sleep_seconds": 3714298,
+      "sleep_hours": 1031.7494444444444,
+      "percent_of_full_source_manual_sleep": 91.24409472804244
+    },
+    "geometric_fully_staged_target_centers": {
+      "sleep_seconds": 3697620,
+      "sleep_hours": 1027.1166666666666,
+      "percent_of_full_source_manual_sleep": 90.83438904156432
+    },
+    "all_four_valid_in_center_10_seconds": {
+      "sleep_seconds": 2379820,
+      "sleep_hours": 661.0611111111111,
+      "percent_of_full_source_manual_sleep": 58.4617931882929
+    },
+    "all_four_valid_in_context_80_seconds": {
+      "sleep_seconds": 1371480,
+      "sleep_hours": 380.96666666666664,
+      "percent_of_full_source_manual_sleep": 33.69127922358832
+    },
+    "additional_loss_due_to_80s_context": {
+      "sleep_seconds": 1008340,
+      "sleep_hours": 280.09444444444443,
+      "percent_of_full_source_manual_sleep": 24.770513964704584
+    }
+  },
+  "source_gap_seconds": 657,
+  "source_gap_nights": 1,
+  "definitions": {
+    "sample_based": "Untrimmed original source clock; fraction of 32 Hz samples labeled manual sleep and satisfying the stated source/cached validity condition.",
+    "center_based": "Existing frozen grid after 15 min trimming at both ends; each accepted 80 s input contributes only its center 10 s of known manual sleep. Centers do not overlap.",
+    "interpretation": "Physical EDF presence, one-channel point validity, joint point validity and complete context validity are different requirements. 33.69% does not mean 66.31% of original signal files were missing.",
+    "audit_scope": "Full 249-night clock/header/device-flag and cached-mask decomposition; independent raw-waveform replay is separately reported for diagnostic samples, with all-249 pressure raw revalidation in the sensitivity export."
+  },
+  "source_files": [
+    {
+      "file": "source_flag_funnel.json",
+      "original_local_path": "outputs/ahi_deep_20261205/athens/source_flag_funnel.json",
+      "original_server_path": "/mnt/data2/home_yimiao_store/sleep_public_event2000_20261130/ahi_deep_20261205/athens/source_flag_funnel.json",
+      "sha256": "c32d266b22255f8f35b5fdd37a05cccfaad10198fe43037f8751ff370fdb6368"
+    },
+    {
+      "file": "mask_funnel_check.json",
+      "original_local_path": "outputs/ahi_deep_20261205/athens/mask_funnel_check.json",
+      "original_server_path": "/mnt/data2/home_yimiao_store/sleep_public_event2000_20261130/ahi_deep_20261205/athens/mask_funnel_check.json",
+      "sha256": "803da1229167638363bf8fbb4ef274f8e62bbedb0908e32d9ea74f2cbf2f891f"
+    }
+  ]
+}

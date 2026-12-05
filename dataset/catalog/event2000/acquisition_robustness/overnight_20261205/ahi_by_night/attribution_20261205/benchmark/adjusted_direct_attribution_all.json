@@ -1,0 +1,3907 @@
+{
+  "schema": "adjusted_xml_direct_ahi_diagnostic_v1",
+  "source_rows_sha256": "88b8be37f4bbf83c88ffac6b8c291c212015e54305f2fa1f4bec7279e35e382a",
+  "script_sha256": "e14100614c2b79e636f07df8406b3521628c9fc5de6f4342660b28615d54ed62",
+  "private_rows_sha256": "9ee66fe3b9f0b66007442d926786b9452c23b17355f8a3d5781e2d5d70a691d5",
+  "elapsed_seconds": 320.34778571128845,
+  "scope": {
+    "requested": "all",
+    "pilot_limit": 0,
+    "registered_nights": 6337,
+    "failed": 0
+  },
+  "groups": {
+    "shhs1": {
+      "registered_nights": 545,
+      "official_reference_nights": 545,
+      "eligible_successful_nights": 545,
+      "unreadable_or_failed": 0,
+      "failures": {},
+      "against_official_reference": {
+        "original_auto": {
+          "n": 545,
+          "valid": 545,
+          "correct": 406,
+          "acc": 0.744954128440367,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.708256880733945,
+            0.781651376146789
+          ],
+          "ahi_mae": 3.848761916698305,
+          "ahi_bias": -1.339818978191072,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              76,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              44,
+              156,
+              13,
+              0,
+              0
+            ],
+            [
+              1,
+              42,
+              97,
+              16,
+              0
+            ],
+            [
+              0,
+              2,
+              9,
+              77,
+              0
+            ]
+          ]
+        },
+        "manual_sleep": {
+          "n": 545,
+          "valid": 545,
+          "correct": 415,
+          "acc": 0.7614678899082569,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.726605504587156,
+            0.7963302752293578
+          ],
+          "ahi_mae": 3.479550361702987,
+          "ahi_bias": -1.5815298643275872,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              76,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              47,
+              156,
+              10,
+              0,
+              0
+            ],
+            [
+              1,
+              42,
+              104,
+              9,
+              0
+            ],
+            [
+              0,
+              3,
+              6,
+              79,
+              0
+            ]
+          ]
+        },
+        "hdf_window_oracle": {
+          "n": 545,
+          "valid": 545,
+          "correct": 496,
+          "acc": 0.9100917431192661,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8862385321100917,
+            0.9339449541284404
+          ],
+          "ahi_mae": 1.3396856243018893,
+          "ahi_bias": -0.7844550402319685,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              84,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              191,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              138,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              83,
+              0
+            ]
+          ]
+        },
+        "hdf_count_full_sleep": {
+          "n": 545,
+          "valid": 545,
+          "correct": 493,
+          "acc": 0.9045871559633027,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8807339449541285,
+            0.9302752293577982
+          ],
+          "ahi_mae": 1.548868841946578,
+          "ahi_bias": -1.1582060187223595,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              84,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              18,
+              191,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              136,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              82,
+              0
+            ]
+          ]
+        },
+        "adjusted_direct_full_sleep": {
+          "n": 545,
+          "valid": 545,
+          "correct": 466,
+          "acc": 0.8550458715596331,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8275229357798165,
+            0.8844036697247707
+          ],
+          "ahi_mae": 2.059818256725771,
+          "ahi_bias": 1.2590106311326266,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              73,
+              13,
+              2,
+              0,
+              0
+            ],
+            [
+              11,
+              180,
+              22,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              127,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              86,
+              0
+            ]
+          ]
+        },
+        "raw_direct_full_sleep": {
+          "n": 545,
+          "valid": 545,
+          "correct": 132,
+          "acc": 0.24220183486238533,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.20733944954128442,
+            0.27889908256880735
+          ],
+          "ahi_mae": 23.459586664885272,
+          "ahi_bias": 23.459586664885272,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              3,
+              43,
+              32,
+              10,
+              0
+            ],
+            [
+              0,
+              21,
+              105,
+              87,
+              0
+            ],
+            [
+              0,
+              0,
+              20,
+              136,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              88,
+              0
+            ]
+          ]
+        },
+        "raw_unique_type_full_sleep": {
+          "n": 545,
+          "valid": 545,
+          "correct": 132,
+          "acc": 0.24220183486238533,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.20733944954128442,
+            0.27889908256880735
+          ],
+          "ahi_mae": 23.459586664885272,
+          "ahi_bias": 23.459586664885272,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              3,
+              43,
+              32,
+              10,
+              0
+            ],
+            [
+              0,
+              21,
+              105,
+              87,
+              0
+            ],
+            [
+              0,
+              0,
+              20,
+              136,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              88,
+              0
+            ]
+          ]
+        },
+        "raw_unique_interval_full_sleep": {
+          "n": 545,
+          "valid": 545,
+          "correct": 132,
+          "acc": 0.24220183486238533,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.20733944954128442,
+            0.27889908256880735
+          ],
+          "ahi_mae": 23.459586664885272,
+          "ahi_bias": 23.459586664885272,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              3,
+              43,
+              32,
+              10,
+              0
+            ],
+            [
+              0,
+              21,
+              105,
+              87,
+              0
+            ],
+            [
+              0,
+              0,
+              20,
+              136,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              88,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_type_full_sleep": {
+          "n": 545,
+          "valid": 545,
+          "correct": 466,
+          "acc": 0.8550458715596331,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8275229357798165,
+            0.8844036697247707
+          ],
+          "ahi_mae": 2.059818256725771,
+          "ahi_bias": 1.2590106311326266,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              73,
+              13,
+              2,
+              0,
+              0
+            ],
+            [
+              11,
+              180,
+              22,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              127,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              86,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_interval_full_sleep": {
+          "n": 545,
+          "valid": 545,
+          "correct": 466,
+          "acc": 0.8550458715596331,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8275229357798165,
+            0.8844036697247707
+          ],
+          "ahi_mae": 2.059818256725771,
+          "ahi_bias": 1.2590106311326266,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              73,
+              13,
+              2,
+              0,
+              0
+            ],
+            [
+              11,
+              180,
+              22,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              127,
+              22,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              86,
+              0
+            ]
+          ]
+        }
+      },
+      "pairwise_reference_agreement": {
+        "adjusted_direct_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 545,
+          "grade_agree": 151,
+          "grade_agreement": 0.27706422018348625,
+          "ahi_mean_abs_difference": 22.20057603375264,
+          "mean_signed_ahi_difference": -22.20057603375264
+        },
+        "hdf_window_oracle_vs_adjusted_direct_full_sleep": {
+          "n": 545,
+          "grade_agree": 481,
+          "grade_agreement": 0.8825688073394495,
+          "ahi_mean_abs_difference": 2.0924522442097344,
+          "mean_signed_ahi_difference": -2.0434656713645953
+        },
+        "hdf_count_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 545,
+          "grade_agree": 478,
+          "grade_agreement": 0.8770642201834863,
+          "ahi_mean_abs_difference": 2.4172166498549865,
+          "mean_signed_ahi_difference": -2.4172166498549865
+        },
+        "raw_unique_type_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 545,
+          "grade_agree": 545,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "raw_unique_interval_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 545,
+          "grade_agree": 545,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_type_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 545,
+          "grade_agree": 545,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_interval_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 545,
+          "grade_agree": 545,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        }
+      },
+      "paired_accuracy_changes_pp": {
+        "adjusted_direct_full_sleep_minus_raw_direct_full_sleep": {
+          "value": 61.28440366972477,
+          "cluster_bootstrap_95ci": [
+            57.24770642201835,
+            65.50917431192659
+          ]
+        },
+        "hdf_window_oracle_minus_adjusted_direct_full_sleep": {
+          "value": 5.504587155963303,
+          "cluster_bootstrap_95ci": [
+            2.5688073394495414,
+            8.256880733944953
+          ]
+        },
+        "hdf_count_full_sleep_minus_adjusted_direct_full_sleep": {
+          "value": 4.954128440366972,
+          "cluster_bootstrap_95ci": [
+            2.018348623853211,
+            7.889908256880734
+          ]
+        },
+        "hdf_window_oracle_minus_hdf_count_full_sleep": {
+          "value": 0.5504587155963303,
+          "cluster_bootstrap_95ci": [
+            -0.5504587155963303,
+            1.651376146788991
+          ]
+        }
+      },
+      "event_change_counts": {
+        "added_hypopnea_without_identical_raw_hypopnea_or_unsure": 0,
+        "adjusted_category_changed_on_existing_interval": 0,
+        "adjusted_interval_without_identical_raw_candidate": 0,
+        "adjusted_named_AH": 62188,
+        "duplicate_adjusted_named_events": 0,
+        "duplicate_adjusted_named_intervals": 0,
+        "duplicate_raw_named_events": 0,
+        "duplicate_raw_named_intervals": 0,
+        "invalid_raw_unsure_excluded_from_candidate_analysis": 0,
+        "named_AH_added_without_identical_raw_named_AH": 0,
+        "raw_apnea_removed": 0,
+        "raw_hypopnea_removed": 72063,
+        "raw_named_AH": 134251,
+        "raw_unsure": 131,
+        "unsure_converted_to_hypopnea": 0
+      },
+      "raw_event_categories": {
+        "hypopnea": 114197,
+        "obstructive apnea": 17808,
+        "central apnea": 2208,
+        "mixed apnea": 38,
+        "unsure": 131
+      },
+      "adjusted_event_categories": {
+        "hypopnea": 42134,
+        "obstructive apnea": 17808,
+        "central apnea": 2208,
+        "mixed apnea": 38
+      },
+      "hdf_minus_adjusted_event_count": {
+        "mean": -14.077064220183486,
+        "median": -7.0,
+        "p05": -50.599999999999994,
+        "p95": 0.0
+      },
+      "observed_sleep_fraction": {
+        "mean": 0.9792009247360755,
+        "median": 0.9834183673469388,
+        "p05": 0.9433024375450169,
+        "p95": 1.0
+      },
+      "participant_count": 545
+    },
+    "SHHS_development": {
+      "registered_nights": 795,
+      "official_reference_nights": 795,
+      "eligible_successful_nights": 795,
+      "unreadable_or_failed": 0,
+      "failures": {},
+      "against_official_reference": {
+        "original_auto": {
+          "n": 795,
+          "valid": 795,
+          "correct": 597,
+          "acc": 0.7509433962264151,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7204574332909784,
+            0.7798333820934117
+          ],
+          "ahi_mae": 3.7111178548384522,
+          "ahi_bias": -0.8050892231128931,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              109,
+              19,
+              0,
+              0,
+              0
+            ],
+            [
+              53,
+              226,
+              27,
+              1,
+              0
+            ],
+            [
+              1,
+              58,
+              145,
+              23,
+              0
+            ],
+            [
+              0,
+              2,
+              14,
+              117,
+              0
+            ]
+          ]
+        },
+        "manual_sleep": {
+          "n": 795,
+          "valid": 795,
+          "correct": 613,
+          "acc": 0.7710691823899372,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7410700455832891,
+            0.7997559449311639
+          ],
+          "ahi_mae": 3.2792962181117065,
+          "ahi_bias": -0.998060365407239,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              109,
+              19,
+              0,
+              0,
+              0
+            ],
+            [
+              56,
+              229,
+              22,
+              0,
+              0
+            ],
+            [
+              1,
+              55,
+              156,
+              15,
+              0
+            ],
+            [
+              0,
+              3,
+              11,
+              119,
+              0
+            ]
+          ]
+        },
+        "hdf_window_oracle": {
+          "n": 795,
+          "valid": 795,
+          "correct": 716,
+          "acc": 0.9006289308176101,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8787079651059735,
+            0.9211624990750005
+          ],
+          "ahi_mae": 1.4368790425503482,
+          "ahi_bias": -0.9509690119134784,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              122,
+              6,
+              0,
+              0,
+              0
+            ],
+            [
+              22,
+              279,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              26,
+              195,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              13,
+              120,
+              0
+            ]
+          ]
+        },
+        "hdf_count_full_sleep": {
+          "n": 795,
+          "valid": 795,
+          "correct": 713,
+          "acc": 0.8968553459119497,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8740519906716941,
+            0.9176033522735364
+          ],
+          "ahi_mae": 1.6006600112792284,
+          "ahi_bias": -1.243148313078071,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              123,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              23,
+              279,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              30,
+              193,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              15,
+              118,
+              0
+            ]
+          ]
+        },
+        "adjusted_direct_full_sleep": {
+          "n": 795,
+          "valid": 795,
+          "correct": 687,
+          "acc": 0.8641509433962264,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8385876418663304,
+            0.8877715034892845
+          ],
+          "ahi_mae": 1.8652604945671527,
+          "ahi_bias": 0.6247753162182529,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              112,
+              14,
+              2,
+              0,
+              0
+            ],
+            [
+              15,
+              268,
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              184,
+              23,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              123,
+              0
+            ]
+          ]
+        },
+        "raw_direct_full_sleep": {
+          "n": 795,
+          "valid": 795,
+          "correct": 228,
+          "acc": 0.28679245283018867,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.2553184865265891,
+            0.31891356932782067
+          ],
+          "ahi_mae": 19.51593068484007,
+          "ahi_bias": 19.51593068484007,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              7,
+              74,
+              37,
+              10,
+              0
+            ],
+            [
+              0,
+              42,
+              171,
+              94,
+              0
+            ],
+            [
+              0,
+              0,
+              46,
+              181,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              133,
+              0
+            ]
+          ]
+        },
+        "raw_unique_type_full_sleep": {
+          "n": 795,
+          "valid": 795,
+          "correct": 228,
+          "acc": 0.28679245283018867,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.2553184865265891,
+            0.31891356932782067
+          ],
+          "ahi_mae": 19.51593068484007,
+          "ahi_bias": 19.51593068484007,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              7,
+              74,
+              37,
+              10,
+              0
+            ],
+            [
+              0,
+              42,
+              171,
+              94,
+              0
+            ],
+            [
+              0,
+              0,
+              46,
+              181,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              133,
+              0
+            ]
+          ]
+        },
+        "raw_unique_interval_full_sleep": {
+          "n": 795,
+          "valid": 795,
+          "correct": 228,
+          "acc": 0.28679245283018867,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.2553184865265891,
+            0.31891356932782067
+          ],
+          "ahi_mae": 19.51593068484007,
+          "ahi_bias": 19.51593068484007,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              7,
+              74,
+              37,
+              10,
+              0
+            ],
+            [
+              0,
+              42,
+              171,
+              94,
+              0
+            ],
+            [
+              0,
+              0,
+              46,
+              181,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              133,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_type_full_sleep": {
+          "n": 795,
+          "valid": 795,
+          "correct": 687,
+          "acc": 0.8641509433962264,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8385876418663304,
+            0.8877715034892845
+          ],
+          "ahi_mae": 1.8652604945671527,
+          "ahi_bias": 0.6247753162182529,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              112,
+              14,
+              2,
+              0,
+              0
+            ],
+            [
+              15,
+              268,
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              184,
+              23,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              123,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_interval_full_sleep": {
+          "n": 795,
+          "valid": 795,
+          "correct": 687,
+          "acc": 0.8641509433962264,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8385876418663304,
+            0.8877715034892845
+          ],
+          "ahi_mae": 1.8652604945671527,
+          "ahi_bias": 0.6247753162182529,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              112,
+              14,
+              2,
+              0,
+              0
+            ],
+            [
+              15,
+              268,
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              184,
+              23,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              123,
+              0
+            ]
+          ]
+        }
+      },
+      "pairwise_reference_agreement": {
+        "adjusted_direct_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 795,
+          "grade_agree": 229,
+          "grade_agreement": 0.2880503144654088,
+          "ahi_mean_abs_difference": 18.891155368621824,
+          "mean_signed_ahi_difference": -18.891155368621824
+        },
+        "hdf_window_oracle_vs_adjusted_direct_full_sleep": {
+          "n": 795,
+          "grade_agree": 726,
+          "grade_agreement": 0.9132075471698113,
+          "ahi_mean_abs_difference": 1.6233460658259764,
+          "mean_signed_ahi_difference": -1.5757443281317312
+        },
+        "hdf_count_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 795,
+          "grade_agree": 723,
+          "grade_agreement": 0.909433962264151,
+          "ahi_mean_abs_difference": 1.867923629296324,
+          "mean_signed_ahi_difference": -1.867923629296324
+        },
+        "raw_unique_type_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 795,
+          "grade_agree": 795,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "raw_unique_interval_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 795,
+          "grade_agree": 795,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_type_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 795,
+          "grade_agree": 795,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_interval_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 795,
+          "grade_agree": 795,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        }
+      },
+      "paired_accuracy_changes_pp": {
+        "adjusted_direct_full_sleep_minus_raw_direct_full_sleep": {
+          "value": 57.735849056603776,
+          "cluster_bootstrap_95ci": [
+            53.72005044136192,
+            61.69262107828205
+          ]
+        },
+        "hdf_window_oracle_minus_adjusted_direct_full_sleep": {
+          "value": 3.647798742138365,
+          "cluster_bootstrap_95ci": [
+            1.7201581711634608,
+            5.6964773690988455
+          ]
+        },
+        "hdf_count_full_sleep_minus_adjusted_direct_full_sleep": {
+          "value": 3.270440251572327,
+          "cluster_bootstrap_95ci": [
+            1.2452912895051518,
+            5.354974648639032
+          ]
+        },
+        "hdf_window_oracle_minus_hdf_count_full_sleep": {
+          "value": 0.37735849056603776,
+          "cluster_bootstrap_95ci": [
+            -0.3783221559860904,
+            1.1614031422363358
+          ]
+        }
+      },
+      "event_change_counts": {
+        "added_hypopnea_without_identical_raw_hypopnea_or_unsure": 0,
+        "adjusted_category_changed_on_existing_interval": 0,
+        "adjusted_interval_without_identical_raw_candidate": 0,
+        "adjusted_named_AH": 88805,
+        "duplicate_adjusted_named_events": 0,
+        "duplicate_adjusted_named_intervals": 0,
+        "duplicate_raw_named_events": 0,
+        "duplicate_raw_named_intervals": 0,
+        "invalid_raw_unsure_excluded_from_candidate_analysis": 0,
+        "named_AH_added_without_identical_raw_named_AH": 0,
+        "raw_apnea_removed": 0,
+        "raw_hypopnea_removed": 90239,
+        "raw_named_AH": 179044,
+        "raw_unsure": 132,
+        "unsure_converted_to_hypopnea": 0
+      },
+      "raw_event_categories": {
+        "hypopnea": 152211,
+        "obstructive apnea": 22948,
+        "central apnea": 3843,
+        "mixed apnea": 42,
+        "unsure": 132
+      },
+      "adjusted_event_categories": {
+        "hypopnea": 61972,
+        "obstructive apnea": 22948,
+        "central apnea": 3843,
+        "mixed apnea": 42
+      },
+      "hdf_minus_adjusted_event_count": {
+        "mean": -10.90817610062893,
+        "median": -4.0,
+        "p05": -43.3,
+        "p95": 0.0
+      },
+      "observed_sleep_fraction": {
+        "mean": 0.9836271786718669,
+        "median": 1.0,
+        "p05": 0.9455661881977672,
+        "p95": 1.0
+      },
+      "participant_count": 552
+    },
+    "shhs2": {
+      "registered_nights": 250,
+      "official_reference_nights": 250,
+      "eligible_successful_nights": 250,
+      "unreadable_or_failed": 0,
+      "failures": {},
+      "against_official_reference": {
+        "original_auto": {
+          "n": 250,
+          "valid": 250,
+          "correct": 191,
+          "acc": 0.764,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.708,
+            0.816
+          ],
+          "ahi_mae": 3.411053799983972,
+          "ahi_bias": 0.36062164295753635,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              33,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              70,
+              14,
+              1,
+              0
+            ],
+            [
+              0,
+              16,
+              48,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              40,
+              0
+            ]
+          ]
+        },
+        "manual_sleep": {
+          "n": 250,
+          "valid": 250,
+          "correct": 198,
+          "acc": 0.792,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.74,
+            0.84
+          ],
+          "ahi_mae": 2.8427421850827135,
+          "ahi_bias": 0.2739031422391209,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              33,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              73,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              52,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              40,
+              0
+            ]
+          ]
+        },
+        "hdf_window_oracle": {
+          "n": 250,
+          "valid": 250,
+          "correct": 220,
+          "acc": 0.88,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.836,
+            0.916
+          ],
+          "ahi_mae": 1.6487606943319888,
+          "ahi_bias": -1.3139694701791695,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              38,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              88,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              14,
+              57,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              37,
+              0
+            ]
+          ]
+        },
+        "hdf_count_full_sleep": {
+          "n": 250,
+          "valid": 250,
+          "correct": 220,
+          "acc": 0.88,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.836,
+            0.92
+          ],
+          "ahi_mae": 1.713564760424406,
+          "ahi_bias": -1.4283225147735212,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              39,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              88,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              14,
+              57,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              9,
+              36,
+              0
+            ]
+          ]
+        },
+        "adjusted_direct_full_sleep": {
+          "n": 250,
+          "valid": 250,
+          "correct": 221,
+          "acc": 0.884,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.84,
+            0.924
+          ],
+          "ahi_mae": 1.4411245730613653,
+          "ahi_bias": -0.757857670295082,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              39,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              88,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              57,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              37,
+              0
+            ]
+          ]
+        },
+        "raw_direct_full_sleep": {
+          "n": 250,
+          "valid": 250,
+          "correct": 96,
+          "acc": 0.384,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.324,
+            0.444
+          ],
+          "ahi_mae": 10.918760648341559,
+          "ahi_bias": 10.918760648341559,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              4,
+              31,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              21,
+              66,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              26,
+              45,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              45,
+              0
+            ]
+          ]
+        },
+        "raw_unique_type_full_sleep": {
+          "n": 250,
+          "valid": 250,
+          "correct": 96,
+          "acc": 0.384,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.324,
+            0.444
+          ],
+          "ahi_mae": 10.918760648341559,
+          "ahi_bias": 10.918760648341559,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              4,
+              31,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              21,
+              66,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              26,
+              45,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              45,
+              0
+            ]
+          ]
+        },
+        "raw_unique_interval_full_sleep": {
+          "n": 250,
+          "valid": 250,
+          "correct": 96,
+          "acc": 0.384,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.324,
+            0.444
+          ],
+          "ahi_mae": 10.918760648341559,
+          "ahi_bias": 10.918760648341559,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              4,
+              31,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              21,
+              66,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              26,
+              45,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              45,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_type_full_sleep": {
+          "n": 250,
+          "valid": 250,
+          "correct": 221,
+          "acc": 0.884,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.84,
+            0.924
+          ],
+          "ahi_mae": 1.4411245730613653,
+          "ahi_bias": -0.757857670295082,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              39,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              88,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              57,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              37,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_interval_full_sleep": {
+          "n": 250,
+          "valid": 250,
+          "correct": 221,
+          "acc": 0.884,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.84,
+            0.924
+          ],
+          "ahi_mae": 1.4411245730613653,
+          "ahi_bias": -0.757857670295082,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              39,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              88,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              57,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              37,
+              0
+            ]
+          ]
+        }
+      },
+      "pairwise_reference_agreement": {
+        "adjusted_direct_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 250,
+          "grade_agree": 78,
+          "grade_agreement": 0.312,
+          "ahi_mean_abs_difference": 11.67661831863664,
+          "mean_signed_ahi_difference": -11.67661831863664
+        },
+        "hdf_window_oracle_vs_adjusted_direct_full_sleep": {
+          "n": 250,
+          "grade_agree": 245,
+          "grade_agreement": 0.98,
+          "ahi_mean_abs_difference": 0.6006945969493834,
+          "mean_signed_ahi_difference": -0.5561117998840877
+        },
+        "hdf_count_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 250,
+          "grade_agree": 245,
+          "grade_agreement": 0.98,
+          "ahi_mean_abs_difference": 0.6704648444784396,
+          "mean_signed_ahi_difference": -0.6704648444784396
+        },
+        "raw_unique_type_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 250,
+          "grade_agree": 250,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "raw_unique_interval_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 250,
+          "grade_agree": 250,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_type_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 250,
+          "grade_agree": 250,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_interval_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 250,
+          "grade_agree": 250,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        }
+      },
+      "paired_accuracy_changes_pp": {
+        "adjusted_direct_full_sleep_minus_raw_direct_full_sleep": {
+          "value": 50.0,
+          "cluster_bootstrap_95ci": [
+            42.0,
+            58.0
+          ]
+        },
+        "hdf_window_oracle_minus_adjusted_direct_full_sleep": {
+          "value": -0.4,
+          "cluster_bootstrap_95ci": [
+            -2.0,
+            1.2099999999999453
+          ]
+        },
+        "hdf_count_full_sleep_minus_adjusted_direct_full_sleep": {
+          "value": -0.4,
+          "cluster_bootstrap_95ci": [
+            -2.0099999999999993,
+            1.2
+          ]
+        },
+        "hdf_window_oracle_minus_hdf_count_full_sleep": {
+          "value": 0.0,
+          "cluster_bootstrap_95ci": [
+            -1.2,
+            1.2
+          ]
+        }
+      },
+      "event_change_counts": {
+        "added_hypopnea_without_identical_raw_hypopnea_or_unsure": 0,
+        "adjusted_category_changed_on_existing_interval": 0,
+        "adjusted_interval_without_identical_raw_candidate": 0,
+        "adjusted_named_AH": 26617,
+        "duplicate_adjusted_named_events": 0,
+        "duplicate_adjusted_named_intervals": 0,
+        "duplicate_raw_named_events": 0,
+        "duplicate_raw_named_intervals": 0,
+        "invalid_raw_unsure_excluded_from_candidate_analysis": 0,
+        "named_AH_added_without_identical_raw_named_AH": 0,
+        "raw_apnea_removed": 0,
+        "raw_hypopnea_removed": 18176,
+        "raw_named_AH": 44793,
+        "raw_unsure": 1,
+        "unsure_converted_to_hypopnea": 0
+      },
+      "raw_event_categories": {
+        "hypopnea": 38014,
+        "obstructive apnea": 5140,
+        "central apnea": 1635,
+        "mixed apnea": 4,
+        "unsure": 1
+      },
+      "adjusted_event_categories": {
+        "hypopnea": 19838,
+        "obstructive apnea": 5140,
+        "central apnea": 1635,
+        "mixed apnea": 4
+      },
+      "hdf_minus_adjusted_event_count": {
+        "mean": -4.0,
+        "median": -2.0,
+        "p05": -14.549999999999999,
+        "p95": 0.0
+      },
+      "observed_sleep_fraction": {
+        "mean": 0.9932764122518922,
+        "median": 1.0,
+        "p05": 0.958939954243068,
+        "p95": 1.0
+      },
+      "participant_count": 250
+    },
+    "mesa": {
+      "registered_nights": 1874,
+      "official_reference_nights": 1874,
+      "eligible_successful_nights": 1874,
+      "unreadable_or_failed": 0,
+      "failures": {},
+      "against_official_reference": {
+        "original_auto": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1371,
+          "acc": 0.731590181430096,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7118463180362861,
+            0.7518676627534685
+          ],
+          "ahi_mae": 4.854817564396885,
+          "ahi_bias": -1.9466312883186347,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              153,
+              39,
+              3,
+              0,
+              0
+            ],
+            [
+              102,
+              411,
+              67,
+              0,
+              0
+            ],
+            [
+              5,
+              140,
+              368,
+              53,
+              0
+            ],
+            [
+              0,
+              5,
+              89,
+              439,
+              0
+            ]
+          ]
+        },
+        "manual_sleep": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1385,
+          "acc": 0.7390608324439701,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7187833511205977,
+            0.7582710779082177
+          ],
+          "ahi_mae": 4.339724994372605,
+          "ahi_bias": -1.7759143577497118,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              164,
+              31,
+              0,
+              0,
+              0
+            ],
+            [
+              121,
+              398,
+              61,
+              0,
+              0
+            ],
+            [
+              6,
+              133,
+              380,
+              47,
+              0
+            ],
+            [
+              0,
+              4,
+              86,
+              443,
+              0
+            ]
+          ]
+        },
+        "hdf_window_oracle": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1350,
+          "acc": 0.7203842049092849,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.69957310565635,
+            0.7395944503735326
+          ],
+          "ahi_mae": 4.44679276520315,
+          "ahi_bias": -4.437833436857193,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              195,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              137,
+              443,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              218,
+              347,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              168,
+              365,
+              0
+            ]
+          ]
+        },
+        "hdf_count_full_sleep": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1334,
+          "acc": 0.7118463180362861,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.6910352187833512,
+            0.731590181430096
+          ],
+          "ahi_mae": 4.655040966069338,
+          "ahi_bias": -4.648507085913123,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              195,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              139,
+              441,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              226,
+              339,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              174,
+              359,
+              0
+            ]
+          ]
+        },
+        "adjusted_direct_full_sleep": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1394,
+          "acc": 0.743863393810032,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.724119530416222,
+            0.7630736392742796
+          ],
+          "ahi_mae": 3.8309742498011596,
+          "ahi_bias": -3.804826935486191,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              195,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              130,
+              450,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              197,
+              368,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              152,
+              381,
+              0
+            ]
+          ]
+        },
+        "raw_direct_full_sleep": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1094,
+          "acc": 0.583778014941302,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5613660618996799,
+            0.6045891141942369
+          ],
+          "ahi_mae": 8.797383816953811,
+          "ahi_bias": -0.468162094286085,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              77,
+              109,
+              9,
+              0,
+              0
+            ],
+            [
+              16,
+              313,
+              229,
+              22,
+              0
+            ],
+            [
+              12,
+              87,
+              353,
+              114,
+              0
+            ],
+            [
+              0,
+              16,
+              166,
+              351,
+              0
+            ]
+          ]
+        },
+        "raw_unique_type_full_sleep": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1094,
+          "acc": 0.583778014941302,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5613660618996799,
+            0.6045891141942369
+          ],
+          "ahi_mae": 8.797383816953811,
+          "ahi_bias": -0.468162094286085,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              77,
+              109,
+              9,
+              0,
+              0
+            ],
+            [
+              16,
+              313,
+              229,
+              22,
+              0
+            ],
+            [
+              12,
+              87,
+              353,
+              114,
+              0
+            ],
+            [
+              0,
+              16,
+              166,
+              351,
+              0
+            ]
+          ]
+        },
+        "raw_unique_interval_full_sleep": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1094,
+          "acc": 0.583778014941302,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5613660618996799,
+            0.6045891141942369
+          ],
+          "ahi_mae": 8.797383816953811,
+          "ahi_bias": -0.468162094286085,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              77,
+              109,
+              9,
+              0,
+              0
+            ],
+            [
+              16,
+              313,
+              229,
+              22,
+              0
+            ],
+            [
+              12,
+              87,
+              353,
+              114,
+              0
+            ],
+            [
+              0,
+              16,
+              166,
+              351,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_type_full_sleep": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1394,
+          "acc": 0.743863393810032,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.724119530416222,
+            0.7630736392742796
+          ],
+          "ahi_mae": 3.8309742498011596,
+          "ahi_bias": -3.804826935486191,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              195,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              130,
+              450,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              197,
+              368,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              152,
+              381,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_interval_full_sleep": {
+          "n": 1874,
+          "valid": 1874,
+          "correct": 1394,
+          "acc": 0.743863393810032,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.724119530416222,
+            0.7630736392742796
+          ],
+          "ahi_mae": 3.8309742498011596,
+          "ahi_bias": -3.804826935486191,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              195,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              130,
+              450,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              197,
+              368,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              152,
+              381,
+              0
+            ]
+          ]
+        }
+      },
+      "pairwise_reference_agreement": {
+        "adjusted_direct_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 1874,
+          "grade_agree": 927,
+          "grade_agreement": 0.49466382070437565,
+          "ahi_mean_abs_difference": 9.566853812404332,
+          "mean_signed_ahi_difference": -3.336664841200106
+        },
+        "hdf_window_oracle_vs_adjusted_direct_full_sleep": {
+          "n": 1874,
+          "grade_agree": 1818,
+          "grade_agreement": 0.9701173959445037,
+          "ahi_mean_abs_difference": 0.6983779498382627,
+          "mean_signed_ahi_difference": -0.633006501371002
+        },
+        "hdf_count_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 1874,
+          "grade_agree": 1814,
+          "grade_agreement": 0.967982924226254,
+          "ahi_mean_abs_difference": 0.8438718694435414,
+          "mean_signed_ahi_difference": -0.8436801504269322
+        },
+        "raw_unique_type_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 1874,
+          "grade_agree": 1874,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "raw_unique_interval_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 1874,
+          "grade_agree": 1874,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_type_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 1874,
+          "grade_agree": 1874,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_interval_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 1874,
+          "grade_agree": 1874,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        }
+      },
+      "paired_accuracy_changes_pp": {
+        "adjusted_direct_full_sleep_minus_raw_direct_full_sleep": {
+          "value": 16.008537886873,
+          "cluster_bootstrap_95ci": [
+            13.07230522945571,
+            18.996798292422625
+          ]
+        },
+        "hdf_window_oracle_minus_adjusted_direct_full_sleep": {
+          "value": -2.3479188900747063,
+          "cluster_bootstrap_95ci": [
+            -3.1483457844183564,
+            -1.6008537886873
+          ]
+        },
+        "hdf_count_full_sleep_minus_adjusted_direct_full_sleep": {
+          "value": -3.2017075773746,
+          "cluster_bootstrap_95ci": [
+            -4.00213447171825,
+            -2.5080042689434365
+          ]
+        },
+        "hdf_window_oracle_minus_hdf_count_full_sleep": {
+          "value": 0.8537886872998933,
+          "cluster_bootstrap_95ci": [
+            0.48025613660619,
+            1.2806830309498398
+          ]
+        }
+      },
+      "event_change_counts": {
+        "added_hypopnea_without_identical_raw_hypopnea_or_unsure": 0,
+        "adjusted_category_changed_on_existing_interval": 102422,
+        "adjusted_interval_without_identical_raw_candidate": 0,
+        "adjusted_named_AH": 225403,
+        "duplicate_adjusted_named_events": 0,
+        "duplicate_adjusted_named_intervals": 0,
+        "duplicate_raw_named_events": 0,
+        "duplicate_raw_named_intervals": 0,
+        "invalid_raw_unsure_excluded_from_candidate_analysis": 0,
+        "named_AH_added_without_identical_raw_named_AH": 102422,
+        "raw_apnea_removed": 0,
+        "raw_hypopnea_removed": 144348,
+        "raw_named_AH": 267329,
+        "raw_unsure": 155553,
+        "unsure_converted_to_hypopnea": 102422
+      },
+      "raw_event_categories": {
+        "hypopnea": 218436,
+        "unsure": 155553,
+        "obstructive apnea": 43150,
+        "central apnea": 5469,
+        "mixed apnea": 274
+      },
+      "adjusted_event_categories": {
+        "hypopnea": 176510,
+        "obstructive apnea": 43150,
+        "central apnea": 5469,
+        "mixed apnea": 274
+      },
+      "hdf_minus_adjusted_event_count": {
+        "mean": -5.102454642475987,
+        "median": -2.0,
+        "p05": -19.349999999999994,
+        "p95": 0.0
+      },
+      "observed_sleep_fraction": {
+        "mean": 0.9896817092538563,
+        "median": 1.0,
+        "p05": 0.955423508150968,
+        "p95": 1.0
+      },
+      "participant_count": 1874
+    },
+    "MESA_MrOS_pooled": {
+      "registered_nights": 5542,
+      "official_reference_nights": 5491,
+      "eligible_successful_nights": 5491,
+      "unreadable_or_failed": 0,
+      "failures": {},
+      "against_official_reference": {
+        "original_auto": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 4101,
+          "acc": 0.7468584957202695,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7345888179808368,
+            0.7590103779793406
+          ],
+          "ahi_mae": 4.418569295577533,
+          "ahi_bias": 0.37652240801375264,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              415,
+              178,
+              5,
+              1,
+              0
+            ],
+            [
+              185,
+              1253,
+              334,
+              5,
+              0
+            ],
+            [
+              6,
+              252,
+              1191,
+              249,
+              0
+            ],
+            [
+              0,
+              8,
+              167,
+              1242,
+              0
+            ]
+          ]
+        },
+        "manual_sleep": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 4203,
+          "acc": 0.7654343471134584,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7543347191506634,
+            0.7767222627279309
+          ],
+          "ahi_mae": 4.014223427951458,
+          "ahi_bias": 0.9162603347345993,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              463,
+              133,
+              3,
+              0,
+              0
+            ],
+            [
+              221,
+              1239,
+              315,
+              2,
+              0
+            ],
+            [
+              7,
+              214,
+              1221,
+              256,
+              0
+            ],
+            [
+              0,
+              7,
+              130,
+              1280,
+              0
+            ]
+          ]
+        },
+        "hdf_window_oracle": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 4503,
+          "acc": 0.8200692041522492,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8102342600929715,
+            0.8301271289329574
+          ],
+          "ahi_mae": 2.8587146686238487,
+          "ahi_bias": -2.276685042196168,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              583,
+              16,
+              0,
+              0,
+              0
+            ],
+            [
+              237,
+              1506,
+              34,
+              0,
+              0
+            ],
+            [
+              9,
+              381,
+              1279,
+              29,
+              0
+            ],
+            [
+              5,
+              2,
+              275,
+              1135,
+              0
+            ]
+          ]
+        },
+        "hdf_count_full_sleep": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 4487,
+          "acc": 0.8171553451101803,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8072959034856022,
+            0.8270851087920341
+          ],
+          "ahi_mae": 2.9408752758216683,
+          "ahi_bias": -2.382469741347217,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              583,
+              16,
+              0,
+              0,
+              0
+            ],
+            [
+              239,
+              1507,
+              31,
+              0,
+              0
+            ],
+            [
+              9,
+              391,
+              1271,
+              27,
+              0
+            ],
+            [
+              5,
+              2,
+              284,
+              1126,
+              0
+            ]
+          ]
+        },
+        "adjusted_direct_full_sleep": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 4575,
+          "acc": 0.8331815698415589,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.823529142820259,
+            0.8427565355605575
+          ],
+          "ahi_mae": 2.6426076147722246,
+          "ahi_bias": -1.7118059924751852,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              581,
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              219,
+              1517,
+              41,
+              0,
+              0
+            ],
+            [
+              9,
+              335,
+              1306,
+              48,
+              0
+            ],
+            [
+              5,
+              2,
+              239,
+              1171,
+              0
+            ]
+          ]
+        },
+        "raw_direct_full_sleep": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 3260,
+          "acc": 0.5936987798215261,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5809382207847689,
+            0.6065084353193688
+          ],
+          "ahi_mae": 7.52278581274664,
+          "ahi_bias": -1.6144365489332204,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              233,
+              348,
+              18,
+              0,
+              0
+            ],
+            [
+              81,
+              1119,
+              541,
+              36,
+              0
+            ],
+            [
+              28,
+              394,
+              1067,
+              209,
+              0
+            ],
+            [
+              8,
+              67,
+              501,
+              841,
+              0
+            ]
+          ]
+        },
+        "raw_unique_type_full_sleep": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 3260,
+          "acc": 0.5936987798215261,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5809382207847689,
+            0.6065084353193688
+          ],
+          "ahi_mae": 7.52278581274664,
+          "ahi_bias": -1.6144365489332204,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              233,
+              348,
+              18,
+              0,
+              0
+            ],
+            [
+              81,
+              1119,
+              541,
+              36,
+              0
+            ],
+            [
+              28,
+              394,
+              1067,
+              209,
+              0
+            ],
+            [
+              8,
+              67,
+              501,
+              841,
+              0
+            ]
+          ]
+        },
+        "raw_unique_interval_full_sleep": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 3260,
+          "acc": 0.5936987798215261,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5809382207847689,
+            0.6065084353193688
+          ],
+          "ahi_mae": 7.52278581274664,
+          "ahi_bias": -1.6144365489332204,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              233,
+              348,
+              18,
+              0,
+              0
+            ],
+            [
+              81,
+              1119,
+              541,
+              36,
+              0
+            ],
+            [
+              28,
+              394,
+              1067,
+              209,
+              0
+            ],
+            [
+              8,
+              67,
+              501,
+              841,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_type_full_sleep": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 4575,
+          "acc": 0.8331815698415589,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.823529142820259,
+            0.8427565355605575
+          ],
+          "ahi_mae": 2.6426076147722246,
+          "ahi_bias": -1.7118059924751852,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              581,
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              219,
+              1517,
+              41,
+              0,
+              0
+            ],
+            [
+              9,
+              335,
+              1306,
+              48,
+              0
+            ],
+            [
+              5,
+              2,
+              239,
+              1171,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_interval_full_sleep": {
+          "n": 5491,
+          "valid": 5491,
+          "correct": 4575,
+          "acc": 0.8331815698415589,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.823529142820259,
+            0.8427565355605575
+          ],
+          "ahi_mae": 2.6426076147722246,
+          "ahi_bias": -1.7118059924751852,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              581,
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              219,
+              1517,
+              41,
+              0,
+              0
+            ],
+            [
+              9,
+              335,
+              1306,
+              48,
+              0
+            ],
+            [
+              5,
+              2,
+              239,
+              1171,
+              0
+            ]
+          ]
+        }
+      },
+      "pairwise_reference_agreement": {
+        "adjusted_direct_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 5491,
+          "grade_agree": 3063,
+          "grade_agreement": 0.5578218903660536,
+          "ahi_mean_abs_difference": 7.7505561049360505,
+          "mean_signed_ahi_difference": -0.09736944354196488
+        },
+        "hdf_window_oracle_vs_adjusted_direct_full_sleep": {
+          "n": 5491,
+          "grade_agree": 5347,
+          "grade_agreement": 0.9737752686213804,
+          "ahi_mean_abs_difference": 0.5941606940941745,
+          "mean_signed_ahi_difference": -0.5648790497209828
+        },
+        "hdf_count_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 5491,
+          "grade_agree": 5337,
+          "grade_agreement": 0.9719541067200874,
+          "ahi_mean_abs_difference": 0.6708693992163773,
+          "mean_signed_ahi_difference": -0.6706637488720313
+        },
+        "raw_unique_type_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 5491,
+          "grade_agree": 5491,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "raw_unique_interval_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 5491,
+          "grade_agree": 5491,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_type_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 5491,
+          "grade_agree": 5491,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_interval_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 5491,
+          "grade_agree": 5491,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        }
+      },
+      "paired_accuracy_changes_pp": {
+        "adjusted_direct_full_sleep_minus_raw_direct_full_sleep": {
+          "value": 23.94827900200328,
+          "cluster_bootstrap_95ci": [
+            22.382897720614867,
+            25.54289070818347
+          ]
+        },
+        "hdf_window_oracle_minus_adjusted_direct_full_sleep": {
+          "value": -1.311236568930978,
+          "cluster_bootstrap_95ci": [
+            -1.742002236180033,
+            -0.8756611104746634
+          ]
+        },
+        "hdf_count_full_sleep_minus_adjusted_direct_full_sleep": {
+          "value": -1.602622473137862,
+          "cluster_bootstrap_95ci": [
+            -2.0329872370230095,
+            -1.1648384235333675
+          ]
+        },
+        "hdf_window_oracle_minus_hdf_count_full_sleep": {
+          "value": 0.291385904206884,
+          "cluster_bootstrap_95ci": [
+            0.10970526425221475,
+            0.4900203725367399
+          ]
+        }
+      },
+      "event_change_counts": {
+        "added_hypopnea_without_identical_raw_hypopnea_or_unsure": 0,
+        "adjusted_category_changed_on_existing_interval": 295309,
+        "adjusted_interval_without_identical_raw_candidate": 0,
+        "adjusted_named_AH": 669661,
+        "duplicate_adjusted_named_events": 0,
+        "duplicate_adjusted_named_intervals": 0,
+        "duplicate_raw_named_events": 0,
+        "duplicate_raw_named_intervals": 0,
+        "invalid_raw_unsure_excluded_from_candidate_analysis": 1,
+        "named_AH_added_without_identical_raw_named_AH": 295309,
+        "raw_apnea_removed": 0,
+        "raw_hypopnea_removed": 305099,
+        "raw_named_AH": 679451,
+        "raw_unsure": 435197,
+        "unsure_converted_to_hypopnea": 295309
+      },
+      "raw_event_categories": {
+        "hypopnea": 486845,
+        "unsure": 435197,
+        "obstructive apnea": 156335,
+        "central apnea": 35922,
+        "mixed apnea": 349
+      },
+      "adjusted_event_categories": {
+        "hypopnea": 477055,
+        "obstructive apnea": 156335,
+        "central apnea": 35922,
+        "mixed apnea": 349
+      },
+      "hdf_minus_adjusted_event_count": {
+        "mean": -4.000546348570388,
+        "median": -2.0,
+        "p05": -16.0,
+        "p95": 0.0
+      },
+      "observed_sleep_fraction": {
+        "mean": 0.9949033935281733,
+        "median": 1.0,
+        "p05": 0.9646660402474356,
+        "p95": 1.0
+      },
+      "participant_count": 4614
+    },
+    "mros1": {
+      "registered_nights": 2738,
+      "official_reference_nights": 2703,
+      "eligible_successful_nights": 2703,
+      "unreadable_or_failed": 0,
+      "failures": {},
+      "against_official_reference": {
+        "original_auto": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 2023,
+          "acc": 0.7484276729559748,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.731779504254532,
+            0.7650758416574177
+          ],
+          "ahi_mae": 4.215017125406313,
+          "ahi_bias": 1.982147378134223,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              191,
+              114,
+              2,
+              1,
+              0
+            ],
+            [
+              55,
+              615,
+              228,
+              4,
+              0
+            ],
+            [
+              1,
+              78,
+              608,
+              152,
+              0
+            ],
+            [
+              0,
+              2,
+              43,
+              609,
+              0
+            ]
+          ]
+        },
+        "manual_sleep": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 2080,
+          "acc": 0.7695153533111357,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7532371439141694,
+            0.7854236034036256
+          ],
+          "ahi_mae": 4.005797981442308,
+          "ahi_bias": 2.757598039365359,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              218,
+              87,
+              3,
+              0,
+              0
+            ],
+            [
+              64,
+              619,
+              218,
+              1,
+              0
+            ],
+            [
+              1,
+              52,
+              612,
+              174,
+              0
+            ],
+            [
+              0,
+              2,
+              21,
+              631,
+              0
+            ]
+          ]
+        },
+        "hdf_window_oracle": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 2425,
+          "acc": 0.8971513133555309,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8860432852386237,
+            0.9082500924898261
+          ],
+          "ahi_mae": 1.8438144087988992,
+          "ahi_bias": -0.7099229437183535,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              292,
+              16,
+              0,
+              0,
+              0
+            ],
+            [
+              58,
+              810,
+              34,
+              0,
+              0
+            ],
+            [
+              9,
+              77,
+              726,
+              27,
+              0
+            ],
+            [
+              5,
+              2,
+              50,
+              597,
+              0
+            ]
+          ]
+        },
+        "hdf_count_full_sleep": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 2424,
+          "acc": 0.8967813540510544,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8853126156122827,
+            0.9078801331853497
+          ],
+          "ahi_mae": 1.8635853904584516,
+          "ahi_bias": -0.7740923628401399,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              292,
+              16,
+              0,
+              0,
+              0
+            ],
+            [
+              58,
+              813,
+              31,
+              0,
+              0
+            ],
+            [
+              9,
+              79,
+              725,
+              26,
+              0
+            ],
+            [
+              5,
+              2,
+              53,
+              594,
+              0
+            ]
+          ]
+        },
+        "adjusted_direct_full_sleep": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 2429,
+          "acc": 0.8986311505734369,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8879023307436182,
+            0.9097299297077321
+          ],
+          "ahi_mae": 1.9391872252784557,
+          "ahi_bias": -0.1426535199256531,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              290,
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              49,
+              812,
+              41,
+              0,
+              0
+            ],
+            [
+              9,
+              66,
+              719,
+              45,
+              0
+            ],
+            [
+              5,
+              2,
+              39,
+              608,
+              0
+            ]
+          ]
+        },
+        "raw_direct_full_sleep": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 1668,
+          "acc": 0.6170921198668147,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5985941546429893,
+            0.6355900850906401
+          ],
+          "ahi_mae": 6.44882966388652,
+          "ahi_bias": -1.0934520152895308,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              102,
+              199,
+              7,
+              0,
+              0
+            ],
+            [
+              26,
+              597,
+              265,
+              14,
+              0
+            ],
+            [
+              12,
+              181,
+              562,
+              84,
+              0
+            ],
+            [
+              6,
+              19,
+              222,
+              407,
+              0
+            ]
+          ]
+        },
+        "raw_unique_type_full_sleep": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 1668,
+          "acc": 0.6170921198668147,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5985941546429893,
+            0.6355900850906401
+          ],
+          "ahi_mae": 6.44882966388652,
+          "ahi_bias": -1.0934520152895308,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              102,
+              199,
+              7,
+              0,
+              0
+            ],
+            [
+              26,
+              597,
+              265,
+              14,
+              0
+            ],
+            [
+              12,
+              181,
+              562,
+              84,
+              0
+            ],
+            [
+              6,
+              19,
+              222,
+              407,
+              0
+            ]
+          ]
+        },
+        "raw_unique_interval_full_sleep": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 1668,
+          "acc": 0.6170921198668147,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.5985941546429893,
+            0.6355900850906401
+          ],
+          "ahi_mae": 6.44882966388652,
+          "ahi_bias": -1.0934520152895308,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              102,
+              199,
+              7,
+              0,
+              0
+            ],
+            [
+              26,
+              597,
+              265,
+              14,
+              0
+            ],
+            [
+              12,
+              181,
+              562,
+              84,
+              0
+            ],
+            [
+              6,
+              19,
+              222,
+              407,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_type_full_sleep": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 2429,
+          "acc": 0.8986311505734369,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8879023307436182,
+            0.9097299297077321
+          ],
+          "ahi_mae": 1.9391872252784557,
+          "ahi_bias": -0.1426535199256531,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              290,
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              49,
+              812,
+              41,
+              0,
+              0
+            ],
+            [
+              9,
+              66,
+              719,
+              45,
+              0
+            ],
+            [
+              5,
+              2,
+              39,
+              608,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_interval_full_sleep": {
+          "n": 2703,
+          "valid": 2703,
+          "correct": 2429,
+          "acc": 0.8986311505734369,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.8879023307436182,
+            0.9097299297077321
+          ],
+          "ahi_mae": 1.9391872252784557,
+          "ahi_bias": -0.1426535199256531,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              290,
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              49,
+              812,
+              41,
+              0,
+              0
+            ],
+            [
+              9,
+              66,
+              719,
+              45,
+              0
+            ],
+            [
+              5,
+              2,
+              39,
+              608,
+              0
+            ]
+          ]
+        }
+      },
+      "pairwise_reference_agreement": {
+        "adjusted_direct_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 2703,
+          "grade_agree": 1636,
+          "grade_agreement": 0.6052534221235664,
+          "ahi_mean_abs_difference": 6.529257934229714,
+          "mean_signed_ahi_difference": 0.9507984953638776
+        },
+        "hdf_window_oracle_vs_adjusted_direct_full_sleep": {
+          "n": 2703,
+          "grade_agree": 2641,
+          "grade_agreement": 0.9770625231224566,
+          "ahi_mean_abs_difference": 0.580148712112949,
+          "mean_signed_ahi_difference": -0.5672694237927005
+        },
+        "hdf_count_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 2703,
+          "grade_agree": 2636,
+          "grade_agreement": 0.975212726600074,
+          "ahi_mean_abs_difference": 0.6317236910845491,
+          "mean_signed_ahi_difference": -0.6314388429144867
+        },
+        "raw_unique_type_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 2703,
+          "grade_agree": 2703,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "raw_unique_interval_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 2703,
+          "grade_agree": 2703,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_type_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 2703,
+          "grade_agree": 2703,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_interval_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 2703,
+          "grade_agree": 2703,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        }
+      },
+      "paired_accuracy_changes_pp": {
+        "adjusted_direct_full_sleep_minus_raw_direct_full_sleep": {
+          "value": 28.153903070662228,
+          "cluster_bootstrap_95ci": [
+            26.082130965593784,
+            30.26267110617832
+          ]
+        },
+        "hdf_window_oracle_minus_adjusted_direct_full_sleep": {
+          "value": -0.14798372179060304,
+          "cluster_bootstrap_95ci": [
+            -0.7029226785053644,
+            0.40695523492415836
+          ]
+        },
+        "hdf_count_full_sleep_minus_adjusted_direct_full_sleep": {
+          "value": -0.1849796522382538,
+          "cluster_bootstrap_95ci": [
+            -0.7769145394006659,
+            0.40695523492415836
+          ]
+        },
+        "hdf_window_oracle_minus_hdf_count_full_sleep": {
+          "value": 0.03699593044765076,
+          "cluster_bootstrap_95ci": [
+            -0.1849796522382538,
+            0.2589715131335553
+          ]
+        }
+      },
+      "event_change_counts": {
+        "added_hypopnea_without_identical_raw_hypopnea_or_unsure": 0,
+        "adjusted_category_changed_on_existing_interval": 137532,
+        "adjusted_interval_without_identical_raw_candidate": 0,
+        "adjusted_named_AH": 340585,
+        "duplicate_adjusted_named_events": 0,
+        "duplicate_adjusted_named_intervals": 0,
+        "duplicate_raw_named_events": 0,
+        "duplicate_raw_named_intervals": 0,
+        "invalid_raw_unsure_excluded_from_candidate_analysis": 0,
+        "named_AH_added_without_identical_raw_named_AH": 137532,
+        "raw_apnea_removed": 0,
+        "raw_hypopnea_removed": 123219,
+        "raw_named_AH": 326272,
+        "raw_unsure": 193644,
+        "unsure_converted_to_hypopnea": 137532
+      },
+      "raw_event_categories": {
+        "unsure": 193644,
+        "obstructive apnea": 93596,
+        "hypopnea": 206801,
+        "central apnea": 25823,
+        "mixed apnea": 52
+      },
+      "adjusted_event_categories": {
+        "hypopnea": 221114,
+        "obstructive apnea": 93596,
+        "central apnea": 25823,
+        "mixed apnea": 52
+      },
+      "hdf_minus_adjusted_event_count": {
+        "mean": -3.739918608953015,
+        "median": -1.0,
+        "p05": -15.0,
+        "p95": 0.0
+      },
+      "observed_sleep_fraction": {
+        "mean": 0.9970038025470395,
+        "median": 1.0,
+        "p05": 0.9796614420062696,
+        "p95": 1.0
+      },
+      "participant_count": 2703
+    },
+    "mros2": {
+      "registered_nights": 930,
+      "official_reference_nights": 914,
+      "eligible_successful_nights": 914,
+      "unreadable_or_failed": 0,
+      "failures": {},
+      "against_official_reference": {
+        "original_auto": {
+          "n": 914,
+          "valid": 914,
+          "correct": 707,
+          "acc": 0.7735229759299781,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7461706783369803,
+            0.7986870897155361
+          ],
+          "ahi_mae": 4.126088179828452,
+          "ahi_bias": 0.3913864481573656,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              71,
+              25,
+              0,
+              0,
+              0
+            ],
+            [
+              28,
+              227,
+              39,
+              1,
+              0
+            ],
+            [
+              0,
+              34,
+              215,
+              44,
+              0
+            ],
+            [
+              0,
+              1,
+              35,
+              194,
+              0
+            ]
+          ]
+        },
+        "manual_sleep": {
+          "n": 914,
+          "valid": 914,
+          "correct": 738,
+          "acc": 0.8074398249452954,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7811816192560175,
+            0.8315098468271335
+          ],
+          "ahi_mae": 3.3717552074273875,
+          "ahi_bias": 0.9906581007068702,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              81,
+              15,
+              0,
+              0,
+              0
+            ],
+            [
+              36,
+              222,
+              36,
+              1,
+              0
+            ],
+            [
+              0,
+              29,
+              229,
+              35,
+              0
+            ],
+            [
+              0,
+              1,
+              23,
+              206,
+              0
+            ]
+          ]
+        },
+        "hdf_window_oracle": {
+          "n": 914,
+          "valid": 914,
+          "correct": 728,
+          "acc": 0.7964989059080962,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7713347921225383,
+            0.8227571115973742
+          ],
+          "ahi_mae": 2.6040287269577957,
+          "ahi_bias": -2.479054692733118,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              96,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              42,
+              253,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              86,
+              206,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              57,
+              173,
+              0
+            ]
+          ]
+        },
+        "hdf_count_full_sleep": {
+          "n": 914,
+          "valid": 914,
+          "correct": 729,
+          "acc": 0.7975929978118161,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7724288840262582,
+            0.8238512035010941
+          ],
+          "ahi_mae": 2.612175118942721,
+          "ahi_bias": -2.4928527505245905,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              96,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              42,
+              253,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              86,
+              207,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              57,
+              173,
+              0
+            ]
+          ]
+        },
+        "adjusted_direct_full_sleep": {
+          "n": 914,
+          "valid": 914,
+          "correct": 752,
+          "acc": 0.8227571115973742,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7975929978118161,
+            0.8468271334792122
+          ],
+          "ahi_mae": 2.2863124711807945,
+          "ahi_bias": -2.060928406149978,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              96,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              219,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              48,
+              182,
+              0
+            ]
+          ]
+        },
+        "raw_direct_full_sleep": {
+          "n": 914,
+          "valid": 914,
+          "correct": 498,
+          "acc": 0.5448577680525164,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.513101750547046,
+            0.5765864332603938
+          ],
+          "ahi_mae": 8.085484730125922,
+          "ahi_bias": -5.505398827322308,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              54,
+              40,
+              2,
+              0,
+              0
+            ],
+            [
+              39,
+              209,
+              47,
+              0,
+              0
+            ],
+            [
+              4,
+              126,
+              152,
+              11,
+              0
+            ],
+            [
+              2,
+              32,
+              113,
+              83,
+              0
+            ]
+          ]
+        },
+        "raw_unique_type_full_sleep": {
+          "n": 914,
+          "valid": 914,
+          "correct": 498,
+          "acc": 0.5448577680525164,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.513101750547046,
+            0.5765864332603938
+          ],
+          "ahi_mae": 8.085484730125922,
+          "ahi_bias": -5.505398827322308,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              54,
+              40,
+              2,
+              0,
+              0
+            ],
+            [
+              39,
+              209,
+              47,
+              0,
+              0
+            ],
+            [
+              4,
+              126,
+              152,
+              11,
+              0
+            ],
+            [
+              2,
+              32,
+              113,
+              83,
+              0
+            ]
+          ]
+        },
+        "raw_unique_interval_full_sleep": {
+          "n": 914,
+          "valid": 914,
+          "correct": 498,
+          "acc": 0.5448577680525164,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.513101750547046,
+            0.5765864332603938
+          ],
+          "ahi_mae": 8.085484730125922,
+          "ahi_bias": -5.505398827322308,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              54,
+              40,
+              2,
+              0,
+              0
+            ],
+            [
+              39,
+              209,
+              47,
+              0,
+              0
+            ],
+            [
+              4,
+              126,
+              152,
+              11,
+              0
+            ],
+            [
+              2,
+              32,
+              113,
+              83,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_type_full_sleep": {
+          "n": 914,
+          "valid": 914,
+          "correct": 752,
+          "acc": 0.8227571115973742,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7975929978118161,
+            0.8468271334792122
+          ],
+          "ahi_mae": 2.2863124711807945,
+          "ahi_bias": -2.060928406149978,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              96,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              219,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              48,
+              182,
+              0
+            ]
+          ]
+        },
+        "adjusted_unique_interval_full_sleep": {
+          "n": 914,
+          "valid": 914,
+          "correct": 752,
+          "acc": 0.8227571115973742,
+          "accuracy_cluster_bootstrap_95ci": [
+            0.7975929978118161,
+            0.8468271334792122
+          ],
+          "ahi_mae": 2.2863124711807945,
+          "ahi_bias": -2.060928406149978,
+          "confusion_reference_by_prediction_with_failure": [
+            [
+              96,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              255,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              219,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              48,
+              182,
+              0
+            ]
+          ]
+        }
+      },
+      "pairwise_reference_agreement": {
+        "adjusted_direct_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 914,
+          "grade_agree": 500,
+          "grade_agreement": 0.5470459518599562,
+          "ahi_mean_abs_difference": 7.638331872576831,
+          "mean_signed_ahi_difference": 3.44447042117233
+        },
+        "hdf_window_oracle_vs_adjusted_direct_full_sleep": {
+          "n": 914,
+          "grade_agree": 888,
+          "grade_agreement": 0.9715536105032823,
+          "ahi_mean_abs_difference": 0.4219191733401606,
+          "mean_signed_ahi_difference": -0.4181262865831394
+        },
+        "hdf_count_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 914,
+          "grade_agree": 887,
+          "grade_agreement": 0.9704595185995624,
+          "ahi_mean_abs_difference": 0.43192434437461213,
+          "mean_signed_ahi_difference": -0.43192434437461213
+        },
+        "raw_unique_type_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 914,
+          "grade_agree": 914,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "raw_unique_interval_full_sleep_vs_raw_direct_full_sleep": {
+          "n": 914,
+          "grade_agree": 914,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_type_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 914,
+          "grade_agree": 914,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        },
+        "adjusted_unique_interval_full_sleep_vs_adjusted_direct_full_sleep": {
+          "n": 914,
+          "grade_agree": 914,
+          "grade_agreement": 1.0,
+          "ahi_mean_abs_difference": 0.0,
+          "mean_signed_ahi_difference": 0.0
+        }
+      },
+      "paired_accuracy_changes_pp": {
+        "adjusted_direct_full_sleep_minus_raw_direct_full_sleep": {
+          "value": 27.789934354485776,
+          "cluster_bootstrap_95ci": [
+            23.85120350109409,
+            31.728665207877462
+          ]
+        },
+        "hdf_window_oracle_minus_adjusted_direct_full_sleep": {
+          "value": -2.62582056892779,
+          "cluster_bootstrap_95ci": [
+            -3.719912472647702,
+            -1.638402625820584
+          ]
+        },
+        "hdf_count_full_sleep_minus_adjusted_direct_full_sleep": {
+          "value": -2.516411378555799,
+          "cluster_bootstrap_95ci": [
+            -3.719912472647702,
+            -1.4223194748358863
+          ]
+        },
+        "hdf_window_oracle_minus_hdf_count_full_sleep": {
+          "value": -0.10940919037199125,
+          "cluster_bootstrap_95ci": [
+            -0.437636761487965,
+            0.0
+          ]
+        }
+      },
+      "event_change_counts": {
+        "added_hypopnea_without_identical_raw_hypopnea_or_unsure": 0,
+        "adjusted_category_changed_on_existing_interval": 55355,
+        "adjusted_interval_without_identical_raw_candidate": 0,
+        "adjusted_named_AH": 103673,
+        "duplicate_adjusted_named_events": 0,
+        "duplicate_adjusted_named_intervals": 0,
+        "duplicate_raw_named_events": 0,
+        "duplicate_raw_named_intervals": 0,
+        "invalid_raw_unsure_excluded_from_candidate_analysis": 1,
+        "named_AH_added_without_identical_raw_named_AH": 55355,
+        "raw_apnea_removed": 0,
+        "raw_hypopnea_removed": 37532,
+        "raw_named_AH": 85850,
+        "raw_unsure": 86000,
+        "unsure_converted_to_hypopnea": 55355
+      },
+      "raw_event_categories": {
+        "hypopnea": 61608,
+        "unsure": 86000,
+        "obstructive apnea": 19589,
+        "central apnea": 4630,
+        "mixed apnea": 23
+      },
+      "adjusted_event_categories": {
+        "hypopnea": 79431,
+        "obstructive apnea": 19589,
+        "central apnea": 4630,
+        "mixed apnea": 23
+      },
+      "hdf_minus_adjusted_event_count": {
+        "mean": -2.512035010940919,
+        "median": -1.0,
+        "p05": -10.0,
+        "p95": 0.0
+      },
+      "observed_sleep_fraction": {
+        "mean": 0.9993979567142507,
+        "median": 1.0,
+        "p05": 0.9988599302744039,
+        "p95": 1.0
+      },
+      "participant_count": 914
+    }
+  },
+  "definitions": {
+    "adjusted_direct_full_sleep": "Count all existing adjusted XML named apnea/hypopnea events / previously verified complete manual TST * 3600.",
+    "raw_direct_full_sleep": "Count all original NSRR XML named apnea/hypopnea events, excluding Unsure / same complete manual TST * 3600.",
+    "hdf_window_oracle": "Existing frozen HDF positive 10-second window labels through unchanged decoder, manual sleep gating and observed 10-second-bin TST.",
+    "hdf_count_full_sleep": "Same HDF decoded event count divided by complete manual TST; numerator still observed-window scope.",
+    "raw_unique_type_full_sleep": "Raw named A/H, unique exact (category,start,duration) within night, divided by complete manual TST.",
+    "raw_unique_interval_full_sleep": "Raw named A/H, unique exact (start,duration) within night across categories, divided by complete manual TST.",
+    "adjusted_unique_type_full_sleep": "Adjusted named A/H, unique exact (category,start,duration) within night, divided by complete manual TST.",
+    "adjusted_unique_interval_full_sleep": "Adjusted named A/H, unique exact (start,duration) within night across categories, divided by complete manual TST."
+  },
+  "limitations": [
+    "Existing adjusted XML are project-derived labels, not newly adjudicated clinical events. Historical generator execution hash remains unproven.",
+    "Adjusted direct full-night vs HDF observed-window contrasts combine coverage, window labels, sleep gating and merging; they alone do not isolate event merging.",
+    "No raw signals, GPU, retraining, test-set threshold changes, or protected outcomes were used.",
+    "Paired changes are diagnostics and cannot be added as independent causal contributions."
+  ],
+  "bootstrap": {
+    "unit": "canonical participant",
+    "replicates": 2000,
+    "seed": 20261205
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "source_scope": "V3 270 raw PSG records, no patient identifiers or raw signal exported",
+  "counts": {
+    "raw_manual_events": 67195,
+    "original_edf_headers": 1461,
+    "raw_nights": 270,
+    "RML_seconds": 4747053,
+    "gap_seconds": 657,
+    "fixed_nights": 249
+  },
+  "segments_per_record": {
+    "5": 98,
+    "4": 61,
+    "7": 30,
+    "6": 57,
+    "3": 4,
+    "8": 18,
+    "9": 1,
+    "10": 1
+  },
+  "n_with_disk_gap": 1,
+  "lowest_disk_duty": 0.9797684301287184,
+  "header_fields": "transducer, unit, physical min/max, digital min/max, Hz",
+  "channel_header_profiles": {
+    "Pressure": {
+      "('Pressure', '', '-100', '100', '-32768', '32767', np.float64(100.0))": 1461
+    },
+    "Thermistor": {
+      "('Thermistor', '', '-100', '100', '-32768', '32767', np.float64(100.0))": 1461
+    },
+    "SpO2": {
+      "('', '%', '0', '102.3', '0', '1023', np.float64(1.0))": 1461
+    },
+    "Effort THO": {
+      "('', '', '-100', '100', '-32768', '32767', np.float64(100.0))": 1461
+    },
+    "Effort ABD": {
+      "('', '', '-100', '100', '-32768', '32767', np.float64(100.0))": 1461
+    }
+  },
+  "independent_grid": {
+    "Pressure": {
+      "checked_centers": 145134,
+      "eligible_own_only_all270": 30854,
+      "geometric_all270": 424100,
+      "eligible_own_only_fixed249": 28817,
+      "eligible_fixed249": 143095
+    },
+    "Thermistor": {
+      "checked_centers": 192979,
+      "eligible_own_only_all270": 78699,
+      "geometric_all270": 424100,
+      "eligible_own_only_fixed249": 77388,
+      "eligible_fixed249": 191666
+    }
+  },
+  "raw_waveform_sample": {
+    "records": 13,
+    "whole_view_signal_qc_plans": 26,
+    "verified_normalized_channel_samples": 59013888,
+    "source_segments": 70,
+    "verified_native_to_32hz_values": 58845696,
+    "raw_channel_hashes_including_shared_views": 560
+  },
+  "sampling": "all originally registered thermal, first per adapter, any documented internal gap, and per-sensor 10th/50th/90th percentile of strict valid-window counts"
+}

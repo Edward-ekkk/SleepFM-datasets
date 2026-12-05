@@ -1,5 +1,7 @@
 # 冻结 TimeBase 的夜级 AHI 四分级
 
+**2026-12-05 逐项核查更新：** 原自动结果已重放。参考定义、病例构成、原始读取、覆盖、人工睡眠及窗口合并分别复核，详见 [核查报告](attribution_20261205/README.md)、[Excel 表](attribution_20261205/AHI_ACC差距核查.xlsx) 和 [导师汇报补充](attribution_20261205/mentor_update.md)。
+
 人工睡眠复算已完成。雅典鼻压只能观察到全诊断段 26.4% 的人工事件；MGH 可观察到 95.9%，主要误差来自模型在这些时段内的事件计数。 [同夜分解与全部中心](manual_sleep/README.md)
 
 [导师汇报 PDF](../导师汇报.pdf) · [统一推理与参考方法](methods.md)

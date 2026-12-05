@@ -1,0 +1,23 @@
+{
+  "sample": {
+    "matched_32hz_validity_samples": 19780608,
+    "original_edf_segments": 23,
+    "raw_nights": 4,
+    "source_gap_seconds": 657
+  },
+  "per_channel_validity_samples": {
+    "Pressure": 2472576,
+    "Thermistor": 2472576,
+    "SpO2": 4945152,
+    "Effort THO": 4945152,
+    "Effort ABD": 4945152
+  },
+  "source_channel_failure_intersections_with_files": {
+    "Thermistor": 108,
+    "SpO2": 14,
+    "Effort THO": 39,
+    "Effort ABD": 15,
+    "Pressure": 44
+  },
+  "rule": "Use native rails for flow/belts, calibrated oxygen outside (1,100], per-channel RML failures, full antialias-filter footprint and two-second per-segment respiratory edges, preserving unseen gaps as invalid. Includes common belts/oxygen twice, once per sensor view."
+}

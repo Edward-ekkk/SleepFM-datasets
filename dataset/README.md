@@ -1,5 +1,7 @@
 # 数据目录：当前训练质量清单
 
+**2026-12-05 AHI ACC 核查更新：** 已完成基准身份、参考定义、时间轴、覆盖与事件合并对照。相同预测更换参考可显著改变 ACC，不能直接把跨中心差值解释为模型泛化下降。[完整核查与 Excel 表](https://github.com/Edward-ekkk/SleepFM-datasets/tree/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205)。
+
 > **第252轮更新：最终准入仍为 HOLD。** 1,108条是历史质量清单，当前最终数量及实际剩余数待完整补审。非 GitHub 原论文和机构附件已继续核查，本轮没有新增准入或修复成功。详见 [第252轮来源与路由核查](catalog/event2000/evidence/round252_source_discovery.json) 和 [运行证据](catalog/event2000/evidence/round252_reference_and_runtime.json)；4h/1,440/80%/80%标准及训练读取门禁不变。
 
 > **2026-12-03 当前状态：最终准入暂停。** 1,108条是保留的历史质量清单，当前最终完整验证数量待跨队列补审确定，目标仍为2,000条。`training_ready_v2/admission.json` 为 `HOLD_FINAL_VALIDATION_PENDING`；现有V2读取器应返回 `V2_ADMISSION_NOT_FINAL`，下方历史读取示例不能当作当前训练授权。不要改状态或绕过门禁。

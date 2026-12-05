@@ -1,0 +1,819 @@
+{
+  "dataset": "iran",
+  "frozen": {
+    "release": "D:\\Prof.Meng\\Sleep\\outputs\\overnight_20261205_0420\\isleeps\\model_local",
+    "decoder_sha256": "f3da2d4802f8ef1cbd9fa3c2266a4fe16eeda384155929407586288593984f09",
+    "label_code_sha256": "c184289f01b33098e3726fec721871ee0e536bc370fdc3fe5851a8db591194de",
+    "source_release_sha256": "d3e625893af7e16b4f807948bab82eaa44efd22ae09c6800ac42597249da6d8f",
+    "threshold": 0.519871711730957
+  },
+  "groups": {
+    "Iran_aligned_pressure": {
+      "nights": 66,
+      "reference_grade_counts": [
+        53,
+        13,
+        0,
+        0
+      ],
+      "readouts": {
+        "automatic": {
+          "valid": 66,
+          "correct": 52,
+          "accuracy_fixed_roster": 0.7878787878787878,
+          "accuracy_valid": 0.7878787878787878,
+          "confusion_reference_by_prediction": [
+            [
+              47,
+              5,
+              0,
+              1
+            ],
+            [
+              8,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 2.4453089159718298,
+          "mean_signed_error": 0.4563678109020155,
+          "median_signed_error": -0.44270888660826274
+        },
+        "manual_sleep_previous": {
+          "valid": 66,
+          "correct": 55,
+          "accuracy_fixed_roster": 0.8333333333333334,
+          "accuracy_valid": 0.8333333333333334,
+          "confusion_reference_by_prediction": [
+            [
+              48,
+              4,
+              0,
+              1
+            ],
+            [
+              6,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 2.490269052362301,
+          "mean_signed_error": 0.5288048370730772,
+          "median_signed_error": -0.3340496340948087
+        },
+        "model_window_clusters": {
+          "valid": 66,
+          "correct": 55,
+          "accuracy_fixed_roster": 0.8333333333333334,
+          "accuracy_valid": 0.8333333333333334,
+          "confusion_reference_by_prediction": [
+            [
+              48,
+              4,
+              0,
+              1
+            ],
+            [
+              6,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 2.490269052362301,
+          "mean_signed_error": 0.5288048370730772,
+          "median_signed_error": -0.3340496340948087
+        },
+        "source_window_clusters": {
+          "valid": 66,
+          "correct": 58,
+          "accuracy_fixed_roster": 0.8787878787878788,
+          "accuracy_valid": 0.8787878787878788,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              7,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.0610401245398715,
+          "mean_signed_error": -1.0222262181067463,
+          "median_signed_error": -0.7036585765741779
+        },
+        "source_event_onset_sleep": {
+          "valid": 66,
+          "correct": 55,
+          "accuracy_fixed_roster": 0.8333333333333334,
+          "accuracy_valid": 0.8333333333333334,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              10,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.3771250447976715,
+          "mean_signed_error": -1.3665277712137016,
+          "median_signed_error": -0.9998074891768552
+        },
+        "source_event_intersects_sleep": {
+          "valid": 66,
+          "correct": 57,
+          "accuracy_fixed_roster": 0.8636363636363636,
+          "accuracy_valid": 0.8636363636363636,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              8,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 0.9763763287492817,
+          "mean_signed_error": -0.8960634624141806,
+          "median_signed_error": -0.5317840113072071
+        },
+        "source_event_onset_all_known": {
+          "valid": 66,
+          "correct": 55,
+          "accuracy_fixed_roster": 0.8333333333333334,
+          "accuracy_valid": 0.8333333333333334,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              10,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.3764801387436785,
+          "mean_signed_error": -1.3603926331974083,
+          "median_signed_error": -0.9998074891768552
+        },
+        "source_event_midpoint_sleep": {
+          "valid": 66,
+          "correct": 55,
+          "accuracy_fixed_roster": 0.8333333333333334,
+          "accuracy_valid": 0.8333333333333334,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              10,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.3037351351774875,
+          "mean_signed_error": -1.2863851787326517,
+          "median_signed_error": -0.9297161896319583
+        },
+        "original_all_AH_window_clusters": {
+          "valid": 66,
+          "correct": 58,
+          "accuracy_fixed_roster": 0.8787878787878788,
+          "accuracy_valid": 0.8787878787878788,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              7,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.10264883016377,
+          "mean_signed_error": -0.8584063895415466,
+          "median_signed_error": -0.5435809632538291
+        }
+      },
+      "counts_totals": {
+        "model_window_clusters": 750,
+        "source_window_clusters": 600,
+        "onset_sleep": 516,
+        "intersects_sleep": 643,
+        "onset_all_known": 518,
+        "midpoint_sleep": 532,
+        "original_all_AH_window_clusters": 624,
+        "all_source_AH_intervals_before_reference_sleep_filter": 1668
+      },
+      "count_differences_totals": {
+        "source_window_minus_source_onset": 84,
+        "source_window_minus_source_intersection": -43,
+        "model_window_minus_source_window": 150,
+        "model_window_minus_source_intersection": 107
+      },
+      "exposure_totals": {
+        "qc_windows": 114136,
+        "stage_known_windows": 112675,
+        "common_known_windows": 112675,
+        "common_known_sleep_windows": 101385,
+        "common_known_sleep_seconds": 1013850.0,
+        "exact_manual_sleep_seconds": 1013244.25,
+        "common_known_center_seconds": 1126750,
+        "source_positive_windows": 1561,
+        "source_positive_sleep_windows": 1528
+      },
+      "boundaries_totals": {
+        "visible_event_onset_outside": 127,
+        "onset_vs_intersection_count_delta": 127
+      },
+      "source_window_graph_totals": {
+        "one_to_one": 594,
+        "visible_source_events": 643,
+        "clusters": 600,
+        "links": 604,
+        "events_crossing_selected_components": 1,
+        "source_events_intersecting_extra_components": 1,
+        "annotation_no_overlap": 40,
+        "merged_missing": 4,
+        "merge_components": 4,
+        "split_extra": 1,
+        "split_components": 1
+      },
+      "model_window_graph_totals": {},
+      "target_validation_totals": {},
+      "full_events": 1353,
+      "full_sleep_seconds": 1615230.0,
+      "exact_manual_sleep_coverage": 0.627306482668103,
+      "paired_against_source_event_onset_sleep": {
+        "nights": 66,
+        "source_window_grade_differs": 3,
+        "model_window_grade_differs": 8,
+        "source_window_mean_abs_ahi_difference": 0.35587999779106505,
+        "model_window_mean_abs_ahi_difference": 2.1405771972513885
+      },
+      "paired_against_source_event_intersects_sleep": {
+        "nights": 66,
+        "source_window_grade_differs": 1,
+        "model_window_grade_differs": 10,
+        "source_window_mean_abs_ahi_difference": 0.17219267514020659,
+        "model_window_mean_abs_ahi_difference": 2.0474445369677965
+      },
+      "original_all_AH_window_graph_totals": {
+        "one_to_one": 616,
+        "visible_source_events": 670,
+        "clusters": 624,
+        "links": 628,
+        "events_crossing_selected_components": 2,
+        "source_events_intersecting_extra_components": 2,
+        "annotation_no_overlap": 44,
+        "merged_missing": 4,
+        "merge_components": 4,
+        "split_extra": 2,
+        "split_components": 2
+      }
+    },
+    "Iran_aligned_thermal": {
+      "nights": 66,
+      "reference_grade_counts": [
+        53,
+        13,
+        0,
+        0
+      ],
+      "readouts": {
+        "automatic": {
+          "valid": 66,
+          "correct": 51,
+          "accuracy_fixed_roster": 0.7727272727272727,
+          "accuracy_valid": 0.7727272727272727,
+          "confusion_reference_by_prediction": [
+            [
+              50,
+              2,
+              0,
+              1
+            ],
+            [
+              12,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 2.336737011128992,
+          "mean_signed_error": -1.0285057652745082,
+          "median_signed_error": -1.2608183691492494
+        },
+        "manual_sleep_previous": {
+          "valid": 66,
+          "correct": 52,
+          "accuracy_fixed_roster": 0.7878787878787878,
+          "accuracy_valid": 0.7878787878787878,
+          "confusion_reference_by_prediction": [
+            [
+              51,
+              1,
+              0,
+              1
+            ],
+            [
+              12,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 2.879600269765841,
+          "mean_signed_error": -0.5179380410165058,
+          "median_signed_error": -1.2239172429626448
+        },
+        "model_window_clusters": {
+          "valid": 66,
+          "correct": 52,
+          "accuracy_fixed_roster": 0.7878787878787878,
+          "accuracy_valid": 0.7878787878787878,
+          "confusion_reference_by_prediction": [
+            [
+              51,
+              1,
+              0,
+              1
+            ],
+            [
+              12,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 2.879600269765841,
+          "mean_signed_error": -0.5179380410165058,
+          "median_signed_error": -1.2239172429626448
+        },
+        "source_window_clusters": {
+          "valid": 66,
+          "correct": 59,
+          "accuracy_fixed_roster": 0.8939393939393939,
+          "accuracy_valid": 0.8939393939393939,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              6,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.0116928685603441,
+          "mean_signed_error": -0.9803732237879141,
+          "median_signed_error": -0.5284766104611414
+        },
+        "source_event_onset_sleep": {
+          "valid": 66,
+          "correct": 55,
+          "accuracy_fixed_roster": 0.8333333333333334,
+          "accuracy_valid": 0.8333333333333334,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              10,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.3298339800194399,
+          "mean_signed_error": -1.3210489092257243,
+          "median_signed_error": -0.9491071327298937
+        },
+        "source_event_intersects_sleep": {
+          "valid": 66,
+          "correct": 58,
+          "accuracy_fixed_roster": 0.8787878787878788,
+          "accuracy_valid": 0.8787878787878788,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              7,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 0.9229648558580321,
+          "mean_signed_error": -0.8671512602696173,
+          "median_signed_error": -0.4286339926165983
+        },
+        "source_event_onset_all_known": {
+          "valid": 66,
+          "correct": 55,
+          "accuracy_fixed_roster": 0.8333333333333334,
+          "accuracy_valid": 0.8333333333333334,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              10,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.3264448374596953,
+          "mean_signed_error": -1.3121695347036795,
+          "median_signed_error": -0.9491071327298937
+        },
+        "source_event_midpoint_sleep": {
+          "valid": 66,
+          "correct": 56,
+          "accuracy_fixed_roster": 0.8484848484848485,
+          "accuracy_valid": 0.8484848484848485,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              9,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.230442350927017,
+          "mean_signed_error": -1.2180365608435537,
+          "median_signed_error": -0.7623753111527294
+        },
+        "original_all_AH_window_clusters": {
+          "valid": 66,
+          "correct": 59,
+          "accuracy_fixed_roster": 0.8939393939393939,
+          "accuracy_valid": 0.8939393939393939,
+          "confusion_reference_by_prediction": [
+            [
+              52,
+              1,
+              0,
+              0
+            ],
+            [
+              6,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mean_absolute_error": 1.0547506158120332,
+          "mean_signed_error": -0.8122788978141249,
+          "median_signed_error": -0.47131108753251727
+        }
+      },
+      "counts_totals": {
+        "model_window_clusters": 462,
+        "source_window_clusters": 625,
+        "onset_sleep": 541,
+        "intersects_sleep": 664,
+        "onset_all_known": 544,
+        "midpoint_sleep": 564,
+        "original_all_AH_window_clusters": 651,
+        "all_source_AH_intervals_before_reference_sleep_filter": 1668
+      },
+      "count_differences_totals": {
+        "source_window_minus_source_onset": 84,
+        "source_window_minus_source_intersection": -39,
+        "model_window_minus_source_window": -163,
+        "model_window_minus_source_intersection": -202
+      },
+      "exposure_totals": {
+        "qc_windows": 116725,
+        "stage_known_windows": 115216,
+        "common_known_windows": 115216,
+        "common_known_sleep_windows": 103642,
+        "common_known_sleep_seconds": 1036420.0,
+        "exact_manual_sleep_seconds": 1035791.25,
+        "common_known_center_seconds": 1152160,
+        "source_positive_windows": 1647,
+        "source_positive_sleep_windows": 1611
+      },
+      "boundaries_totals": {
+        "visible_event_onset_outside": 123,
+        "onset_vs_intersection_count_delta": 123
+      },
+      "source_window_graph_totals": {
+        "one_to_one": 619,
+        "visible_source_events": 664,
+        "clusters": 625,
+        "links": 629,
+        "events_crossing_selected_components": 1,
+        "source_events_intersecting_extra_components": 1,
+        "annotation_no_overlap": 36,
+        "merged_missing": 4,
+        "merge_components": 4,
+        "split_extra": 1,
+        "split_components": 1
+      },
+      "model_window_graph_totals": {},
+      "target_validation_totals": {},
+      "full_events": 1353,
+      "full_sleep_seconds": 1615230.0,
+      "exact_manual_sleep_coverage": 0.6412654854107465,
+      "paired_against_source_event_onset_sleep": {
+        "nights": 66,
+        "source_window_grade_differs": 4,
+        "model_window_grade_differs": 5,
+        "source_window_mean_abs_ahi_difference": 0.34580937527738226,
+        "model_window_mean_abs_ahi_difference": 1.8379464233716427
+      },
+      "paired_against_source_event_intersects_sleep": {
+        "nights": 66,
+        "source_window_grade_differs": 1,
+        "model_window_grade_differs": 8,
+        "source_window_mean_abs_ahi_difference": 0.15905847994304853,
+        "model_window_mean_abs_ahi_difference": 2.101609433781656
+      },
+      "original_all_AH_window_graph_totals": {
+        "one_to_one": 643,
+        "visible_source_events": 693,
+        "clusters": 651,
+        "links": 655,
+        "events_crossing_selected_components": 2,
+        "source_events_intersecting_extra_components": 2,
+        "annotation_no_overlap": 40,
+        "merged_missing": 4,
+        "merge_components": 4,
+        "split_extra": 2,
+        "split_components": 2
+      }
+    }
+  },
+  "cached_model_only": true,
+  "model_event_overlap_graph_available": false,
+  "method": "Original manually staged observation scope; exact 32 Hz source event-list diagnostic. No model retraining or new inference."
+}

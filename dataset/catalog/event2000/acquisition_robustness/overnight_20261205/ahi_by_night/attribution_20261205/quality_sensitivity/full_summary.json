@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "scope": "full",
+  "nights": 249,
+  "policy": {
+    "rail_duration_cutoff_seconds": 1.0,
+    "tolerated": "same-endpoint runs strictly shorter than 1 second",
+    "rejected": "same-endpoint runs of at least 1 second",
+    "original_device_flags_preserved": true,
+    "original_resampling_edges_preserved": true,
+    "companion_channels_identical": true,
+    "physical_values_identical": true,
+    "old_valid_subset_of_alternative": true,
+    "model_context_seconds": 80,
+    "trim_each_end_seconds": 900,
+    "normalization": "Not performed here; caller must retain original frozen-view normalization parameters."
+  },
+  "exporter_sha256": "4889dbd909578b09fd76badfadc56ae50dcca0108631ba9f6be3efeac6ea3a50",
+  "counts": {
+    "edf_segments": 1361,
+    "native_pressure_samples_verified": 442514800,
+    "native_short_rail_samples": 5371250,
+    "native_long_rail_samples": 691271,
+    "pressure32_mask_points_restored": 4499613,
+    "source_manual_sleep_s": 4070727,
+    "frozen_sleep_s": 1371480,
+    "alternative_sleep_s": 2273080,
+    "frozen_windows": 143095,
+    "alternative_windows": 240097,
+    "extra_windows": 97002
+  },
+  "frozen_sleep_coverage": 0.33691279223588316,
+  "alternative_sleep_coverage": 0.5583965714232372,
+  "no_predictions_or_outcome_dependent_selection": true,
+  "completed_utc": "2026-12-05T11:31:25.096509+00:00"
+}

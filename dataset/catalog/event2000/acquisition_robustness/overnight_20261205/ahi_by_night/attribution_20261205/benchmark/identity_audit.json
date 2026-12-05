@@ -1,0 +1,174 @@
+{
+  "schema": "baseline_identity_audit_v1",
+  "roles": {
+    "external": {
+      "records": 5542,
+      "ready_records": 0,
+      "people": 4642,
+      "ready_people": 0
+    },
+    "train": {
+      "records": 6224,
+      "ready_records": 6173,
+      "people": 4363,
+      "ready_people": 4316
+    },
+    "val_cal": {
+      "records": 806,
+      "ready_records": 799,
+      "people": 551,
+      "ready_people": 546
+    },
+    "val_select": {
+      "records": 803,
+      "ready_records": 795,
+      "people": 559,
+      "ready_people": 552
+    },
+    "reserved": {
+      "records": 122,
+      "ready_records": 0,
+      "people": 122,
+      "ready_people": 0
+    },
+    "cp_calibration": {
+      "records": 100,
+      "ready_records": 0,
+      "people": 100,
+      "ready_people": 0
+    },
+    "cp_evaluation": {
+      "records": 25,
+      "ready_records": 0,
+      "people": 25,
+      "ready_people": 0
+    }
+  },
+  "train_val_select_person_overlap": 0,
+  "val_cal_val_select_person_overlap": 0,
+  "external_any_fitting_person_overlap": 0,
+  "shhs_reported_role": "val_select",
+  "shhs_reported_scope": "CURRENT VAL_SELECT development, not independent test",
+  "shhs_development_result": {
+    "reference_kind": "official_ahi_a0h3a",
+    "nights": 795,
+    "eligible_reference_nights": 795,
+    "successful_nights": 795,
+    "failed_nights": 0,
+    "unknown_reference_nights": 0,
+    "accuracy": 0.7509433962264151,
+    "macro_f1": 0.760974190067413,
+    "confusion_with_reject_column": [
+      [
+        109,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        53,
+        226,
+        27,
+        1,
+        0
+      ],
+      [
+        1,
+        58,
+        145,
+        23,
+        0
+      ],
+      [
+        0,
+        2,
+        14,
+        117,
+        0
+      ]
+    ],
+    "ahi_mae": 3.7111178548384522,
+    "ahi_bias": -0.8050892231128931,
+    "ahi_n": 795,
+    "metric_scope": "fixed prediction population; failures count as diagnostic errors; continuous metrics require valid pairs"
+  },
+  "shhs_development_people": 552,
+  "current_independent_test_certified": false,
+  "independent_shhs_test_accuracy": null,
+  "independent_test_status": "No certified independent SHHS test identified in the frozen release, deployed external manifest or existing manual-sleep results. VAL_SELECT is checkpoint-selection development data.",
+  "protected_outcomes_opened_by_this_audit": false,
+  "provenance": {
+    "source_file:MANIFEST.json": "84a0010ee7bf16fcb3ddeb01d429efb641d245db222038991b46c55add80f9c8",
+    "source_file:SOURCE_BINDING.json": "de7ea763966b61241bad7cacce9ac7af108df2f4361356eec24f9000fb4134da",
+    "source_file:RESULT.json": "26bf400b5a47dc5ba991bf5e0efaad1f927d3d1cb6485bdf290750df76f48cf2",
+    "source_file:METHOD_CONTRACT.json": "51df7d953d23358b4643291050037acd583964f0055c9b84cdb8afdbd840779a",
+    "source_file:CURRENT.json": "229432e6f9ce524be9b8fb8899eb4a45d342329922fcaf91fe7bbf1eb6647f89"
+  },
+  "external_reference_sources": {
+    "mesa": {
+      "cohort": "mesa",
+      "file_name": "mesa-sleep-harmonized-dataset-0.7.0.csv",
+      "sha256": "b5b5923c978f7bec2e1b98cd2c86f98585cb32c2a6d1445731c40781c02dfc87",
+      "id_column": "mesaid",
+      "ahi_column": "nsrr_ahi_hp3r_aasm15",
+      "encoding": "latin1",
+      "denominator": "official_full_record_sleep_hours",
+      "event_definition": "All apnea events plus hypopneas meeting a 30-percent flow-reduction criterion with at least 3-percent desaturation or an arousal, divided by hours scored asleep; NSRR AASM 2012/2015 recommended harmonization.",
+      "definition_source_url": "https://sleepdata.org/datasets/mesa/variables/nsrr_ahi_hp3r_aasm15",
+      "definition_status": "NSRR_official_public_dictionary_verified_2026-11-15",
+      "same_AHI_definition_family_as_SHHS": true,
+      "exact_cross_cohort_scoring_equivalence_verified": false
+    },
+    "mros1": {
+      "cohort": "mros1",
+      "file_name": "mros-visit1-harmonized-0.6.0.csv",
+      "sha256": "7020a50945ad9507786e238737c3309c4d9bd13af438ba91c8c0a0625221c8b4",
+      "id_column": "nsrrid",
+      "ahi_column": "nsrr_ahi_hp3r_aasm15",
+      "encoding": "latin1",
+      "denominator": "official_full_record_sleep_hours",
+      "event_definition": "All apnea events plus hypopneas meeting a 30-percent flow-reduction criterion with at least 3-percent desaturation or an arousal, divided by hours scored asleep; NSRR AASM 2012/2015 recommended harmonization.",
+      "definition_source_url": "https://sleepdata.org/datasets/mros/variables?folder=Harmonized%2FPolysomnography%2FApnea-Hypopnea+Indices",
+      "definition_status": "NSRR_official_public_dictionary_verified_2026-11-15",
+      "same_AHI_definition_family_as_SHHS": true,
+      "exact_cross_cohort_scoring_equivalence_verified": false
+    },
+    "mros2": {
+      "cohort": "mros2",
+      "file_name": "mros-visit2-dataset-0.6.0.csv",
+      "sha256": "261ea733c60ba6a54f3bbba9b12f535776f8869e0056f0af46574f92cd008d8f",
+      "id_column": "nsrrid",
+      "ahi_column": "poahi3a",
+      "encoding": "latin1",
+      "denominator": "official_full_record_sleep_hours",
+      "event_definition": "Apneas irrespective of desaturation or arousal, plus hypopneas with greater-than-30-percent flow reduction and at least 3-percent desaturation or arousal, per hour scored asleep.",
+      "definition_source_url": "https://sleepdata.org/datasets/mros/variables/poahi3a",
+      "definition_status": "NSRR_official_public_dictionary_verified_2026-11-15",
+      "same_AHI_definition_family_as_SHHS": true,
+      "exact_cross_cohort_scoring_equivalence_verified": false
+    }
+  },
+  "external_manifest_sha256": "2a2689e0b420039dbdc1b9d29a93eaf028c28e075ee4a6004da83bf18e7e0bab",
+  "external_manifest_fit_overlap": 0,
+  "external_manifest_protected_overlap": 0,
+  "primary_reference_definitions": {
+    "SHHS_development": "official ahi_a0h3a; VAL_SELECT development used for checkpoint selection, not independent test",
+    "mesa": "official nsrr_ahi_hp3r_aasm15; historically inspected external evaluation",
+    "mros1": "official nsrr_ahi_hp3r_aasm15; historically inspected external evaluation",
+    "mros2": "official poahi3a; historically inspected external evaluation"
+  },
+  "label_source_audit_summary": {
+    "fixed_sample_nights": 10,
+    "each_cohort_nights": 2,
+    "sampled_cohorts": [
+      "shhs1",
+      "shhs2",
+      "mesa",
+      "mros1",
+      "mros2"
+    ],
+    "finding": "Existing adjusted XML reproduces all 12,238,752 sampled HDF label values exactly; changes relative to original XML are hypopnea filtering and Unsure->Hypopnea conversion with preserved event timing.",
+    "interpretation": "This establishes a training-label/reference-definition difference in the fixed sample; it does not quantify its causal contribution to new-center ACC."
+  }
+}

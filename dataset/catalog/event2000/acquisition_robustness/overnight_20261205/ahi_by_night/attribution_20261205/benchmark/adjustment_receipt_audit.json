@@ -1,0 +1,110 @@
+{
+  "schema": "historical_adjustment_receipts_fixed_sample_v1",
+  "sampling": "Same first two frozen records per cohort as the predeclared ten-night label audit.",
+  "groups": {
+    "mesa": {
+      "nights": 2,
+      "counts": {
+        "candidate_rows": 390,
+        "removed": 234,
+        "hypopnea_removed": 147,
+        "reason_no_qualifying_arousal_or_desaturation": 234,
+        "removed_drop_2p99_to_below_3_no_arousal": 64,
+        "unsure_removed": 87,
+        "kept": 156,
+        "hypopnea_kept": 50,
+        "reason_arousal": 94,
+        "reason_desaturation_ge_3pct": 29,
+        "unsure_kept": 106,
+        "reason_arousal+desaturation_ge_3pct": 33
+      },
+      "receipt_vs_adjusted_hypopnea_mismatches": 0,
+      "receipt_file_name": "xml_adjustment_audit.csv",
+      "receipt_bytes": 77022661,
+      "selected_receipt_rows_sha256": "d8a56cf647c6420b039f4eb58dd8c6a4825d159d7cb518d753c69600056eb29c"
+    },
+    "mros1": {
+      "nights": 2,
+      "counts": {
+        "candidate_rows": 212,
+        "kept": 81,
+        "unsure_kept": 40,
+        "reason_arousal": 13,
+        "removed": 131,
+        "unsure_removed": 22,
+        "reason_no_qualifying_arousal_or_desaturation": 118,
+        "removed_drop_2p99_to_below_3_no_arousal": 18,
+        "reason_no_nonwake_overlap": 13,
+        "hypopnea_removed": 109,
+        "hypopnea_kept": 41,
+        "reason_desaturation_ge_3pct": 44,
+        "reason_arousal+desaturation_ge_3pct": 24
+      },
+      "receipt_vs_adjusted_hypopnea_mismatches": 0,
+      "receipt_file_name": "xml_adjustment_audit.csv",
+      "receipt_bytes": 85383043,
+      "selected_receipt_rows_sha256": "4fb12488ed572dc47c998a87b0b332c3e2bdca87fb1ea7172b4fc3838f31e771"
+    },
+    "mros2": {
+      "nights": 2,
+      "counts": {
+        "candidate_rows": 326,
+        "removed": 219,
+        "hypopnea_removed": 120,
+        "reason_no_qualifying_arousal_or_desaturation": 219,
+        "kept": 107,
+        "unsure_kept": 69,
+        "reason_desaturation_ge_3pct": 62,
+        "unsure_removed": 99,
+        "reason_arousal": 27,
+        "hypopnea_kept": 38,
+        "removed_drop_2p99_to_below_3_no_arousal": 14,
+        "reason_arousal+desaturation_ge_3pct": 18
+      },
+      "receipt_vs_adjusted_hypopnea_mismatches": 0,
+      "receipt_file_name": "xml_adjustment_audit.csv",
+      "receipt_bytes": 31824377,
+      "selected_receipt_rows_sha256": "ae85c7f279529637f133b4a0b26e9e9258554b8b3cdacef3bd6b4ac19d082415"
+    },
+    "shhs1": {
+      "nights": 2,
+      "counts": {
+        "candidate_rows": 262,
+        "removed": 148,
+        "hypopnea_removed": 148,
+        "reason_no_qualifying_arousal_or_desaturation": 143,
+        "kept": 114,
+        "hypopnea_kept": 114,
+        "reason_desaturation_ge_3pct": 62,
+        "reason_arousal": 17,
+        "reason_arousal+desaturation_ge_3pct": 35,
+        "reason_no_nonwake_overlap": 5
+      },
+      "receipt_vs_adjusted_hypopnea_mismatches": 0,
+      "receipt_file_name": "xml_adjustment_audit.csv",
+      "receipt_bytes": 229107209,
+      "selected_receipt_rows_sha256": "32519659df61eca950428b67a452cec837273224856c2b8caf5b046c88b71389"
+    },
+    "shhs2": {
+      "nights": 2,
+      "counts": {
+        "candidate_rows": 297,
+        "kept": 199,
+        "hypopnea_kept": 199,
+        "reason_desaturation_ge_3pct": 130,
+        "removed": 98,
+        "hypopnea_removed": 98,
+        "reason_no_qualifying_arousal_or_desaturation": 97,
+        "reason_arousal": 31,
+        "reason_arousal+desaturation_ge_3pct": 38,
+        "reason_no_nonwake_overlap": 1
+      },
+      "receipt_vs_adjusted_hypopnea_mismatches": 0,
+      "receipt_file_name": "xml_adjustment_audit.csv",
+      "receipt_bytes": 77022880,
+      "selected_receipt_rows_sha256": "0114370422e146340d35cc6234de343bf4f9aaed105abd31d229840d059d2639"
+    }
+  },
+  "total_hypopnea_membership_mismatches": 0,
+  "scope": "Existing historical per-event decision receipts agree with current adjusted XML in sampled nights. Generator execution hash/time not recovered; no new clinical qualification performed."
+}

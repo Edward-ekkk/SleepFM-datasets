@@ -1,0 +1,55 @@
+{
+  "status": "pass",
+  "fresh_empty_output_replay": true,
+  "fresh_replay_equal_to_prior": true,
+  "original_read_nights": 10,
+  "original_read_edf_segments": 63,
+  "original_channels_checked": 252,
+  "independent_mask_check": {
+    "matched_32hz_validity_samples": 19780608,
+    "original_edf_segments": 23,
+    "raw_nights": 4,
+    "source_gap_seconds": 657
+  },
+  "sha256": {
+    "prior/audit_coverage.py": "7e274c2274470d1c024699fe2c93ee5299c975cd60f35efeb72e0d05b339ed7d",
+    "prior/raw_stratified.json": "19ec1ed2a868ade5b0e9ee87fca8bed25c26f477f563b1eee125b0503def77e0",
+    "raw_stratified.json": "19ec1ed2a868ade5b0e9ee87fca8bed25c26f477f563b1eee125b0503def77e0",
+    "verify_raw_mask.json": "acc07bad1308334744e35541c05ed598ef702bda73fb683f19befea136a4e721",
+    "raw_recheck.json": "0009a20c799f252f1f5fbcf5b72ff126edbef0fb5d176dd163dc20a8fccb1e68",
+    "raw_recheck.py": "e19d5b8be789a689b35465f4ed99c8b28bcd64c59e4b0e9354de41008fa26f15",
+    "verify_raw_mask.py": "72ec6fff8b55a9996d941636438f576411df02bb520a16ef74577578fd1619b5",
+    "audit_coverage.py": "7e274c2274470d1c024699fe2c93ee5299c975cd60f35efeb72e0d05b339ed7d",
+    "source_flag_funnel.json": "c32d266b22255f8f35b5fdd37a05cccfaad10198fe43037f8751ff370fdb6368",
+    "mask_funnel_check.json": "803da1229167638363bf8fbb4ef274f8e62bbedb0908e32d9ea74f2cbf2f891f",
+    "full_roster_coverage.json": "de2b0502e1cab70ed5e4d7d59ec298f3d0b562b62f8f802878a017f03715bcfa"
+  },
+  "scope_limit": "All 270 source nights: headers, source clock, manual events/stages and final input grids. All 249 fixed paired nights: original pressure digital samples, 32 Hz physical values and masks revalidated in the prespecified sensitivity export. Independent complete four-channel reread: 10 diagnostic nights; independent two-view original waveform/normalization: 13 diagnostic nights; integer FIR validity support: 4 adapter representatives. These are data consistency checks, not accuracy or clinical-validity claims.",
+  "independent_full_roster_header_clock_stage_event_grid": {
+    "raw_manual_events": 67195,
+    "original_edf_headers": 1461,
+    "raw_nights": 270,
+    "RML_seconds": 4747053,
+    "gap_seconds": 657,
+    "fixed_nights": 249
+  },
+  "independent_two_view_raw_and_normalization": {
+    "records": 13,
+    "whole_view_signal_qc_plans": 26,
+    "verified_normalized_channel_samples": 59013888,
+    "source_segments": 70,
+    "verified_native_to_32hz_values": 58845696,
+    "raw_channel_hashes_including_shared_views": 560
+  },
+  "full_roster_coverage_file": "full_roster_coverage.json",
+  "all_fixed_249_nights_pressure_original_reading": {
+    "status": "pass",
+    "nights": 249,
+    "edf_segments": 1361,
+    "native_pressure_samples_verified": 442514800,
+    "old_physical_values_reconstructed_exactly": true,
+    "new_physical_values_and_companion_channels_identical": true,
+    "proof_file": "../quality_sensitivity/full_consistency.json",
+    "proof_sha256": "73eae9c46bdfde80f4889c16d312e79b958f818f38f12e6430b6695b96852eb1"
+  }
+}

@@ -1,0 +1,825 @@
+{
+  "schema": "predeclared_short_pressure_rail_sensitivity_v1",
+  "updated_utc": "2026-12-05T11:32:00.278065+00:00",
+  "fixed_expected_nights": 249,
+  "completed_nights": 249,
+  "full_roster_complete": true,
+  "policy": "Allow pressure ADC endpoint runs strictly shorter than 1 s. Preserve all device flags, other channels, edge masks, 80 s context requirement and original normalization. Original window predictions reused bit-for-bit; only added contexts are inferred.",
+  "sample_definition": "Ten prespecified adapter/coverage audit nights, not representative of center prevalence.",
+  "prespecified_10": {
+    "n": 10,
+    "stages": {
+      "auto_all": {
+        "original": {
+          "n": 10,
+          "valid": 10,
+          "correct": 6,
+          "accuracy": 0.6,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              6
+            ]
+          ],
+          "mean_absolute_error": 18.06642743509582,
+          "mean_signed_error": -3.636341691230143
+        },
+        "alternative": {
+          "n": 10,
+          "valid": 10,
+          "correct": 6,
+          "accuracy": 0.6,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              6
+            ]
+          ],
+          "mean_absolute_error": 11.62210867710515,
+          "mean_signed_error": -1.9585508824342213
+        },
+        "corrected": 0,
+        "worsened": 0,
+        "accuracy_change_points": 0.0,
+        "paired_night_bootstrap_95_percentile_points": [
+          0.0,
+          0.0
+        ]
+      },
+      "manual": {
+        "original": {
+          "n": 10,
+          "valid": 10,
+          "correct": 6,
+          "accuracy": 0.6,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              6
+            ]
+          ],
+          "mean_absolute_error": 15.008673163938846,
+          "mean_signed_error": -8.728968908736665
+        },
+        "alternative": {
+          "n": 10,
+          "valid": 10,
+          "correct": 6,
+          "accuracy": 0.6,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              6
+            ]
+          ],
+          "mean_absolute_error": 9.625787248621798,
+          "mean_signed_error": -6.590146963125211
+        },
+        "corrected": 0,
+        "worsened": 0,
+        "accuracy_change_points": 0.0,
+        "paired_night_bootstrap_95_percentile_points": [
+          0.0,
+          0.0
+        ]
+      },
+      "oracle_observed": {
+        "original": {
+          "n": 10,
+          "valid": 10,
+          "correct": 6,
+          "accuracy": 0.6,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              6
+            ]
+          ],
+          "mean_absolute_error": 11.762429373188096,
+          "mean_signed_error": -8.402742921004569
+        },
+        "alternative": {
+          "n": 10,
+          "valid": 10,
+          "correct": 9,
+          "accuracy": 0.9,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              8
+            ]
+          ],
+          "mean_absolute_error": 6.025674603750658,
+          "mean_signed_error": -1.3460391007808705
+        },
+        "corrected": 3,
+        "worsened": 0,
+        "accuracy_change_points": 30.0,
+        "paired_night_bootstrap_95_percentile_points": [
+          10.0,
+          60.0
+        ]
+      }
+    },
+    "coverage": {
+      "original": {
+        "exact_manual_sleep_seconds": 80660.0,
+        "ratio": 0.4114256567202244,
+        "observed_centers": 8351.0,
+        "manual_events_observed": 932,
+        "model_events_on_manual_sleep": 809
+      },
+      "alternative": {
+        "exact_manual_sleep_seconds": 126440.0,
+        "ratio": 0.6449375159398113,
+        "observed_centers": 13084.0,
+        "manual_events_observed": 1760,
+        "model_events_on_manual_sleep": 1538
+      },
+      "source_manual_sleep_seconds": 196050.0
+    },
+    "technical_checks": {
+      "common_respiratory_decisions_changed": 0,
+      "common_sleep_decisions_changed": 0,
+      "max_original_replay_probability_difference": 0.00535351037979126,
+      "independent_original_replay_grade_mismatches": 0,
+      "independent_original_replay_count_mismatches": 0,
+      "independent_original_replay_sleep_mismatches": 1,
+      "independent_original_replay_respiratory_window_decision_changes": 2,
+      "independent_original_replay_sleep_window_decision_changes": 3
+    },
+    "reference_grade_counts": {
+      "3": 9,
+      "2": 1
+    }
+  },
+  "completed_subset": {
+    "n": 249,
+    "stages": {
+      "auto_all": {
+        "original": {
+          "n": 249,
+          "valid": 249,
+          "correct": 168,
+          "accuracy": 0.6746987951807228,
+          "confusion": [
+            [
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              12,
+              11,
+              2
+            ],
+            [
+              13,
+              24,
+              23,
+              150
+            ]
+          ],
+          "mean_absolute_error": 22.506031088023736,
+          "mean_signed_error": -4.920112037694564
+        },
+        "alternative": {
+          "n": 249,
+          "valid": 249,
+          "correct": 203,
+          "accuracy": 0.8152610441767069,
+          "confusion": [
+            [
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              2,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              15,
+              3
+            ],
+            [
+              1,
+              3,
+              25,
+              181
+            ]
+          ],
+          "mean_absolute_error": 13.008269681870956,
+          "mean_signed_error": 2.1211266490001663
+        },
+        "corrected": 36,
+        "worsened": 1,
+        "accuracy_change_points": 14.056224899598394,
+        "paired_night_bootstrap_95_percentile_points": [
+          9.63855421686747,
+          18.473895582329316
+        ]
+      },
+      "manual": {
+        "original": {
+          "n": 249,
+          "valid": 249,
+          "correct": 164,
+          "accuracy": 0.6586345381526104,
+          "confusion": [
+            [
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              5,
+              0,
+              0
+            ],
+            [
+              3,
+              15,
+              9,
+              2
+            ],
+            [
+              12,
+              23,
+              27,
+              148
+            ]
+          ],
+          "mean_absolute_error": 20.255362668481883,
+          "mean_signed_error": -8.775250061197868
+        },
+        "alternative": {
+          "n": 249,
+          "valid": 249,
+          "correct": 203,
+          "accuracy": 0.8152610441767069,
+          "confusion": [
+            [
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              15,
+              3
+            ],
+            [
+              1,
+              3,
+              26,
+              180
+            ]
+          ],
+          "mean_absolute_error": 11.168168286673954,
+          "mean_signed_error": -2.8022013144001607
+        },
+        "corrected": 40,
+        "worsened": 1,
+        "accuracy_change_points": 15.66265060240964,
+        "paired_night_bootstrap_95_percentile_points": [
+          10.843373493975903,
+          20.481927710843372
+        ]
+      },
+      "oracle_observed": {
+        "original": {
+          "n": 249,
+          "valid": 249,
+          "correct": 176,
+          "accuracy": 0.7068273092369478,
+          "confusion": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              14,
+              14,
+              1
+            ],
+            [
+              11,
+              23,
+              22,
+              154
+            ]
+          ],
+          "mean_absolute_error": 16.774229750152482,
+          "mean_signed_error": -8.780780857833356
+        },
+        "alternative": {
+          "n": 249,
+          "valid": 249,
+          "correct": 228,
+          "accuracy": 0.9156626506024096,
+          "confusion": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              26,
+              1
+            ],
+            [
+              0,
+              2,
+              15,
+              193
+            ]
+          ],
+          "mean_absolute_error": 6.808119025062974,
+          "mean_signed_error": 0.5827423801434073
+        },
+        "corrected": 53,
+        "worsened": 1,
+        "accuracy_change_points": 20.883534136546185,
+        "paired_night_bootstrap_95_percentile_points": [
+          16.06425702811245,
+          26.104417670682732
+        ]
+      }
+    },
+    "coverage": {
+      "original": {
+        "exact_manual_sleep_seconds": 1371480.0,
+        "ratio": 0.33691279223588316,
+        "observed_centers": 143095.0,
+        "manual_events_observed": 16385,
+        "model_events_on_manual_sleep": 15022
+      },
+      "alternative": {
+        "exact_manual_sleep_seconds": 2273080.0,
+        "ratio": 0.5583965714232372,
+        "observed_centers": 240097.0,
+        "manual_events_observed": 33437,
+        "model_events_on_manual_sleep": 30251
+      },
+      "source_manual_sleep_seconds": 4070727.0
+    },
+    "technical_checks": {
+      "common_respiratory_decisions_changed": 0,
+      "common_sleep_decisions_changed": 0,
+      "max_original_replay_probability_difference": 0.009845435619354248,
+      "independent_original_replay_grade_mismatches": 1,
+      "independent_original_replay_count_mismatches": 22,
+      "independent_original_replay_sleep_mismatches": 54,
+      "independent_original_replay_respiratory_window_decision_changes": 50,
+      "independent_original_replay_sleep_window_decision_changes": 79
+    },
+    "reference_grade_counts": {
+      "3": 210,
+      "0": 3,
+      "2": 29,
+      "1": 7
+    }
+  },
+  "full_roster": {
+    "n": 249,
+    "stages": {
+      "auto_all": {
+        "original": {
+          "n": 249,
+          "valid": 249,
+          "correct": 168,
+          "accuracy": 0.6746987951807228,
+          "confusion": [
+            [
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              12,
+              11,
+              2
+            ],
+            [
+              13,
+              24,
+              23,
+              150
+            ]
+          ],
+          "mean_absolute_error": 22.50603108802374,
+          "mean_signed_error": -4.9201120376945635
+        },
+        "alternative": {
+          "n": 249,
+          "valid": 249,
+          "correct": 203,
+          "accuracy": 0.8152610441767069,
+          "confusion": [
+            [
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              2,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              15,
+              3
+            ],
+            [
+              1,
+              3,
+              25,
+              181
+            ]
+          ],
+          "mean_absolute_error": 13.008269681870955,
+          "mean_signed_error": 2.1211266490001655
+        },
+        "corrected": 36,
+        "worsened": 1,
+        "accuracy_change_points": 14.056224899598394,
+        "paired_night_bootstrap_95_percentile_points": [
+          9.63855421686747,
+          18.87550200803213
+        ]
+      },
+      "manual": {
+        "original": {
+          "n": 249,
+          "valid": 249,
+          "correct": 164,
+          "accuracy": 0.6586345381526104,
+          "confusion": [
+            [
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              5,
+              0,
+              0
+            ],
+            [
+              3,
+              15,
+              9,
+              2
+            ],
+            [
+              12,
+              23,
+              27,
+              148
+            ]
+          ],
+          "mean_absolute_error": 20.25536266848188,
+          "mean_signed_error": -8.775250061197868
+        },
+        "alternative": {
+          "n": 249,
+          "valid": 249,
+          "correct": 203,
+          "accuracy": 0.8152610441767069,
+          "confusion": [
+            [
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              15,
+              3
+            ],
+            [
+              1,
+              3,
+              26,
+              180
+            ]
+          ],
+          "mean_absolute_error": 11.168168286673954,
+          "mean_signed_error": -2.8022013144001603
+        },
+        "corrected": 40,
+        "worsened": 1,
+        "accuracy_change_points": 15.66265060240964,
+        "paired_night_bootstrap_95_percentile_points": [
+          11.244979919678714,
+          20.481927710843372
+        ]
+      },
+      "oracle_observed": {
+        "original": {
+          "n": 249,
+          "valid": 249,
+          "correct": 176,
+          "accuracy": 0.7068273092369478,
+          "confusion": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              14,
+              14,
+              1
+            ],
+            [
+              11,
+              23,
+              22,
+              154
+            ]
+          ],
+          "mean_absolute_error": 16.774229750152482,
+          "mean_signed_error": -8.780780857833356
+        },
+        "alternative": {
+          "n": 249,
+          "valid": 249,
+          "correct": 228,
+          "accuracy": 0.9156626506024096,
+          "confusion": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              26,
+              1
+            ],
+            [
+              0,
+              2,
+              15,
+              193
+            ]
+          ],
+          "mean_absolute_error": 6.8081190250629735,
+          "mean_signed_error": 0.5827423801434073
+        },
+        "corrected": 53,
+        "worsened": 1,
+        "accuracy_change_points": 20.883534136546185,
+        "paired_night_bootstrap_95_percentile_points": [
+          15.66265060240964,
+          26.104417670682732
+        ]
+      }
+    },
+    "coverage": {
+      "original": {
+        "exact_manual_sleep_seconds": 1371480.0,
+        "ratio": 0.33691279223588316,
+        "observed_centers": 143095.0,
+        "manual_events_observed": 16385,
+        "model_events_on_manual_sleep": 15022
+      },
+      "alternative": {
+        "exact_manual_sleep_seconds": 2273080.0,
+        "ratio": 0.5583965714232372,
+        "observed_centers": 240097.0,
+        "manual_events_observed": 33437,
+        "model_events_on_manual_sleep": 30251
+      },
+      "source_manual_sleep_seconds": 4070727.0
+    },
+    "technical_checks": {
+      "common_respiratory_decisions_changed": 0,
+      "common_sleep_decisions_changed": 0,
+      "max_original_replay_probability_difference": 0.009845435619354248,
+      "independent_original_replay_grade_mismatches": 1,
+      "independent_original_replay_count_mismatches": 22,
+      "independent_original_replay_sleep_mismatches": 54,
+      "independent_original_replay_respiratory_window_decision_changes": 50,
+      "independent_original_replay_sleep_window_decision_changes": 79
+    },
+    "reference_grade_counts": {
+      "3": 210,
+      "2": 29,
+      "1": 7,
+      "0": 3
+    }
+  },
+  "warning": "Completed-subset accuracy is not full-roster accuracy; diagnostic true-label results are not model performance. No training-admission rule or frozen parameter changed.",
+  "protocol_sha256": "4d8375760a7c6a9c10a1af6f22fe22b0b651d5035e97c3cf3b81d8a999a93616",
+  "inference_identity": {
+    "script_sha256": "250ed4bb411c7ac8c78d321e95f851cdae8aef5e10b5287efc028e7a61254550",
+    "policy_sha256": "4d8375760a7c6a9c10a1af6f22fe22b0b651d5035e97c3cf3b81d8a999a93616",
+    "threshold": 0.519871711730957,
+    "model": "TimeBase H64 frozen respiratory and sleep",
+    "normalization": "original per-night parameters",
+    "manifest_sha256": null,
+    "started_utc": "2026-12-05T09:55:42.750464+00:00"
+  }
+}

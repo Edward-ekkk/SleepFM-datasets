@@ -1,0 +1,70 @@
+{
+  "schema": "adjusted_xml_label_audit_v1",
+  "sampling": "First two frozen sorted records per cohort (SHHS1, SHHS2, MESA, MrOS1, MrOS2), fixed before examining results.",
+  "nights": 10,
+  "with_adjusted_xml": 10,
+  "converter_sha256": "b903aaeaf577f19664df8548a1a8d375f8c13bbddd0cd7744c87fa49ed6a1423",
+  "converter_frozen_source_sha256": "b903aaeaf577f19664df8548a1a8d375f8c13bbddd0cd7744c87fa49ed6a1423",
+  "generator_current_sha256": "e4f92c7cdc5cbf697b391de6501fc82ec763ef669e024d193cdc82a78b72adba",
+  "generator_historical_invocation_provenance": "not established by this code read",
+  "exact_hdf_reproductions": 10,
+  "total_mismatch_samples": 0,
+  "total_binary_mismatch_samples": 0,
+  "total_samples": 12238752,
+  "counts": {
+    "raw_named_AH": 1178,
+    "adjusted_named_AH": 771,
+    "raw_hypopnea_removed": 622,
+    "unsure_converted_to_hypopnea": 215,
+    "added_hypopnea_without_same_time_raw_candidate": 0,
+    "adjusted_event_without_same_time_raw_candidate": 0,
+    "raw_apnea_removed": 0
+  },
+  "by_cohort": {
+    "mesa": {
+      "mismatch_samples": 0,
+      "binary_mismatch_samples": 0,
+      "raw_named_AH": 216,
+      "adjusted_named_AH": 175,
+      "raw_hypopnea_removed": 147,
+      "unsure_converted_to_hypopnea": 106,
+      "adjusted_event_without_same_time_raw_candidate": 0
+    },
+    "mros1": {
+      "mismatch_samples": 0,
+      "binary_mismatch_samples": 0,
+      "raw_named_AH": 152,
+      "adjusted_named_AH": 83,
+      "raw_hypopnea_removed": 109,
+      "unsure_converted_to_hypopnea": 40,
+      "adjusted_event_without_same_time_raw_candidate": 0
+    },
+    "mros2": {
+      "mismatch_samples": 0,
+      "binary_mismatch_samples": 0,
+      "raw_named_AH": 183,
+      "adjusted_named_AH": 132,
+      "raw_hypopnea_removed": 120,
+      "unsure_converted_to_hypopnea": 69,
+      "adjusted_event_without_same_time_raw_candidate": 0
+    },
+    "shhs1": {
+      "mismatch_samples": 0,
+      "binary_mismatch_samples": 0,
+      "raw_named_AH": 310,
+      "adjusted_named_AH": 162,
+      "raw_hypopnea_removed": 148,
+      "unsure_converted_to_hypopnea": 0,
+      "adjusted_event_without_same_time_raw_candidate": 0
+    },
+    "shhs2": {
+      "mismatch_samples": 0,
+      "binary_mismatch_samples": 0,
+      "raw_named_AH": 317,
+      "adjusted_named_AH": 219,
+      "raw_hypopnea_removed": 98,
+      "unsure_converted_to_hypopnea": 0,
+      "adjusted_event_without_same_time_raw_candidate": 0
+    }
+  }
+}

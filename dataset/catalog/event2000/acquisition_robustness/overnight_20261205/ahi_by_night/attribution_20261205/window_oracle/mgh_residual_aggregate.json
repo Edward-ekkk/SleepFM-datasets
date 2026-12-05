@@ -1,0 +1,412 @@
+{
+  "cohort": {
+    "definition": "Frozen original 993 nights subset by source grade moderate, automatic severe, and same-domain manually sleep-gated severe. Strictly positive duration intersection. Edge distance <=10 s is a descriptive one-center adjacency; expand-to-30 is sensitivity only. Individual native categories may overlap.",
+    "counts": {
+      "nights": 185,
+      "clusters": 40621,
+      "extra_no_ah": 16333,
+      "visible_ah_intervals": 27172,
+      "missed_ah_intervals": 2391,
+      "split_extra": 164,
+      "merged_shortfall": 656,
+      "rera": 6384,
+      "non_rera_label": 2,
+      "any_non_ah_label": 6386,
+      "within_10s_ah_including_touch": 954,
+      "within_30s_ah_including_touch": 5491,
+      "touch_ah": 0,
+      "rera_no_near_ah": 6119,
+      "rera_and_near_ah": 265,
+      "no_rera_near_ah": 689,
+      "other_only_not_near_ah": 2,
+      "unlabeled_not_near_ah": 9258
+    },
+    "exclusive_categories": [
+      "rera_no_near_ah",
+      "rera_and_near_ah",
+      "no_rera_near_ah",
+      "other_only_not_near_ah",
+      "unlabeled_not_near_ah"
+    ],
+    "non_ah_annotation_intersections": {
+      "arousal_rera": 6384,
+      "arousal_spontaneous": 0,
+      "arousal_plm": 0,
+      "resp_partialobstructive": 1,
+      "resp_hypoventilation": 1
+    },
+    "diagnostic_only_grade_counts": {
+      "remove_unmatched_rera": [
+        0,
+        0,
+        67,
+        118
+      ],
+      "remove_all_unmatched": [
+        0,
+        3,
+        182,
+        0
+      ]
+    },
+    "nightly_fraction_median": {
+      "rera": 0.3333333333333333,
+      "non_rera_label": 0.0,
+      "any_non_ah_label": 0.3333333333333333,
+      "within_10s_ah_including_touch": 0.04819277108433735,
+      "within_30s_ah_including_touch": 0.3333333333333333,
+      "touch_ah": 0.0,
+      "rera_no_near_ah": 0.3157894736842105,
+      "rera_and_near_ah": 0.00847457627118644,
+      "no_rera_near_ah": 0.03296703296703297,
+      "other_only_not_near_ah": 0.0,
+      "unlabeled_not_near_ah": 0.6166666666666667
+    }
+  },
+  "overlap_census": {
+    "stratum": "source moderate/auto severe/manual severe",
+    "total": {
+      "nights": 185,
+      "predicted_no_ah": 16333,
+      "predicted_with_ah": 24288,
+      "original_ah_intervals": 28130,
+      "overlaps_rera": 6384,
+      "overlaps_other_source_subtype": 2,
+      "overlaps_both_rera_and_other": 0,
+      "no_source_marker": 9947,
+      "nearest_ah_gap_le_10s": 954
+    },
+    "context_groups": {
+      "rera": {
+        "clusters": 6384,
+        "nearest_ah_gap_le_0s": 0,
+        "nearest_ah_gap_le_5s": 32,
+        "nearest_ah_gap_le_10s": 265,
+        "nearest_ah_gap_le_20s": 1398,
+        "nearest_ah_gap_le_30s": 2240
+      },
+      "no_rera_other_label": {
+        "clusters": 2,
+        "nearest_ah_gap_le_0s": 0,
+        "nearest_ah_gap_le_5s": 0,
+        "nearest_ah_gap_le_10s": 0,
+        "nearest_ah_gap_le_20s": 0,
+        "nearest_ah_gap_le_30s": 0
+      },
+      "no_source_label": {
+        "clusters": 9947,
+        "nearest_ah_gap_le_0s": 0,
+        "nearest_ah_gap_le_5s": 190,
+        "nearest_ah_gap_le_10s": 689,
+        "nearest_ah_gap_le_20s": 2164,
+        "nearest_ah_gap_le_30s": 3251
+      }
+    },
+    "non_ah_non_rera_markers_overlapping": {
+      "resp_partialobstructive": 1,
+      "resp_hypoventilation": 1
+    },
+    "overlap_graph": {
+      "annotation_no_overlap": 2391,
+      "one_to_one": 23300,
+      "merged_missing": 656,
+      "merge_components": 623,
+      "prediction_no_overlap": 16333,
+      "visible_source_intervals": 27172,
+      "predicted_clusters": 40621,
+      "submitted_links": 24965,
+      "full_source_events": 28130,
+      "marked_onsets_in_known_qc_centers": 27195,
+      "marked_onsets_in_manually_asleep_centers": 26522,
+      "split_extra": 164,
+      "split_components": 162,
+      "complex_net": -1,
+      "complex_components": 19
+    },
+    "definition": "A positive-duration intersection is required. Gap zero with no intersection means shared boundary. RERA, other labels and proximity need not be mutually exclusive except in the context_groups split."
+  },
+  "sampling": {
+    "seed": 20261205,
+    "generator": "NumPy Generator(PCG64)",
+    "registered_nights": 993,
+    "moderate_auto_severe": 226,
+    "moderate_auto_and_manual_severe": 185,
+    "subgroup_cluster_denominators": {
+      "no_ah_overlap": 16333,
+      "ah_overlap": 24288
+    },
+    "sampled_nights": 12,
+    "sampled_night_cluster_denominators": {
+      "no_ah_overlap": 1236,
+      "ah_overlap": 1537
+    },
+    "per_night_draw": {
+      "no_ah_overlap": 4,
+      "ah_overlap": 2
+    },
+    "sampled_no_ah": 48,
+    "sampled_with_ah": 24,
+    "insufficient_pool_nights": 0,
+    "weighting": "Equal night draw, equal draws per stratum per night. Counts in the sample describe sampled nights; not a cluster-weighted cohort estimate."
+  },
+  "segment_metrics": {
+    "fs_hz": 200,
+    "groups": {
+      "no_ah": {
+        "n": 48,
+        "rera_overlap": 26,
+        "other_native_mark_overlap": 0,
+        "any_native_overlap": 26,
+        "ah_distance_le_10s": 2,
+        "descriptive_airflow_amplitude_ratio_median": 0.9227442232183702,
+        "airflow_amplitude_ratio_le_0_70": 11,
+        "spo2_fall_ge_3pp_45s": 2,
+        "other_ah_onset_in_45s_after": 9,
+        "invalid_resp_sample_in_target": 0,
+        "constant_resp_channel_ge_2s_in_target": 0
+      },
+      "ah_overlap_controls": {
+        "n": 24,
+        "rera_overlap": 0,
+        "other_native_mark_overlap": 0,
+        "any_native_overlap": 24,
+        "ah_distance_le_10s": 24,
+        "descriptive_airflow_amplitude_ratio_median": 0.7097430713315429,
+        "airflow_amplitude_ratio_le_0_70": 12,
+        "spo2_fall_ge_3pp_45s": 8,
+        "other_ah_onset_in_45s_after": 17,
+        "invalid_resp_sample_in_target": 0,
+        "constant_resp_channel_ge_2s_in_target": 0
+      }
+    },
+    "scope": "Descriptive equal-per-night sample. Amplitude is median of 5s P95-P5 blocks relative to [-40,-10)s. Oxygen baseline is median [-20,0)s; nadir minimum one-second median from start to 45s after end, which may include other events. These do not constitute sleep-clinic rescoring."
+  },
+  "native_spectrum": {
+    "method": "Native 200 Hz AIRFLOW. Welch PSD with 10s Hann windows, 50% overlap, linear detrending and 0.1 Hz resolution. Denominator is all 0.1–100 Hz. No interpolation; invalid native samples exclude that scope. The named respiratory band is descriptive; band power is not a clinical event criterion.",
+    "groups": {
+      "no_ah": {
+        "slow_flow_amplitude_ratio_n": 48,
+        "slow_flow_amplitude_ratio_median": 0.7578789767330409,
+        "slow_flow_amplitude_ratio_le_0_70": 20,
+        "context": {
+          "valid_segments": 48,
+          "median_respiratory_fraction": 0.9044106830446482,
+          "median_over10_fraction": 0.014144514242469663,
+          "power_majority_over_10hz": 9,
+          "power_majority_0_1_to_1_hz": 39,
+          "peak_in_respiratory_band": 39,
+          "peak_above_10_hz": 9,
+          "peak_near_50_hz": 0,
+          "peak_near_60_hz": 9
+        },
+        "cluster": {
+          "valid_segments": 48,
+          "median_respiratory_fraction": 0.896536858588765,
+          "median_over10_fraction": 0.02514362110822967,
+          "power_majority_over_10hz": 11,
+          "power_majority_0_1_to_1_hz": 37,
+          "peak_in_respiratory_band": 37,
+          "peak_above_10_hz": 11,
+          "peak_near_50_hz": 0,
+          "peak_near_60_hz": 11
+        }
+      },
+      "ah_overlap_controls": {
+        "slow_flow_amplitude_ratio_n": 24,
+        "slow_flow_amplitude_ratio_median": 0.6521205377728938,
+        "slow_flow_amplitude_ratio_le_0_70": 13,
+        "context": {
+          "valid_segments": 24,
+          "median_respiratory_fraction": 0.9226165395803214,
+          "median_over10_fraction": 0.007517396488026585,
+          "power_majority_over_10hz": 2,
+          "power_majority_0_1_to_1_hz": 22,
+          "peak_in_respiratory_band": 22,
+          "peak_above_10_hz": 2,
+          "peak_near_50_hz": 0,
+          "peak_near_60_hz": 2
+        },
+        "cluster": {
+          "valid_segments": 24,
+          "median_respiratory_fraction": 0.8957337381158199,
+          "median_over10_fraction": 0.0335425384578988,
+          "power_majority_over_10hz": 3,
+          "power_majority_0_1_to_1_hz": 21,
+          "peak_in_respiratory_band": 19,
+          "peak_above_10_hz": 4,
+          "peak_near_50_hz": 0,
+          "peak_near_60_hz": 4
+        }
+      }
+    }
+  },
+  "actual_model_input_spectrum": {
+    "method": "The identical SHA256-verified normalized 32 Hz AIRFLOW array supplied to the frozen network, not a resampling approximation. Each target has its own 0.1–16 Hz denominator. Native-high-power means >50% of 200 Hz AIRFLOW power was >10 Hz. Target amplitude is median five-second P95–P5 divided by median five-second P95–P5 over all accepted manually asleep targets of that night.",
+    "groups": {
+      "no_ah": {
+        "source_highpower": {
+          "n": 11,
+          "peak_in_resp_band": 3,
+          "median_model_resp_fraction": 0.008742676692052117,
+          "median_model_10_to_16hz_fraction": 0.1425302751611602,
+          "model_amplitude_vs_night_median": 0.9854632751629004,
+          "model_amplitude_below_10pct_night": 0
+        },
+        "others": {
+          "n": 37,
+          "peak_in_resp_band": 37,
+          "median_model_resp_fraction": 0.9613624149953023,
+          "median_model_10_to_16hz_fraction": 0.00010655666695072308,
+          "model_amplitude_vs_night_median": 0.8873954415776895,
+          "model_amplitude_below_10pct_night": 0
+        }
+      },
+      "ah_overlap_controls": {
+        "source_highpower": {
+          "n": 3,
+          "peak_in_resp_band": 1,
+          "median_model_resp_fraction": 0.02470138442856356,
+          "median_model_10_to_16hz_fraction": 0.08736689469798574,
+          "model_amplitude_vs_night_median": 0.8561513731870647,
+          "model_amplitude_below_10pct_night": 0
+        },
+        "others": {
+          "n": 21,
+          "peak_in_resp_band": 20,
+          "median_model_resp_fraction": 0.9675803780325847,
+          "median_model_10_to_16hz_fraction": 0.0001339106850306762,
+          "model_amplitude_vs_night_median": 0.848881425530042,
+          "model_amplitude_below_10pct_night": 1
+        }
+      },
+      "both": {
+        "source_highpower": {
+          "n": 14,
+          "peak_in_resp_band": 4,
+          "median_model_resp_fraction": 0.013667619176456678,
+          "median_model_10_to_16hz_fraction": 0.11939964276092631,
+          "model_amplitude_vs_night_median": 0.9586686365256645,
+          "model_amplitude_below_10pct_night": 0
+        },
+        "others": {
+          "n": 58,
+          "peak_in_resp_band": 57,
+          "median_model_resp_fraction": 0.9626650243880565,
+          "median_model_10_to_16hz_fraction": 0.00011860750338035535,
+          "model_amplitude_vs_night_median": 0.8794889677610549,
+          "model_amplitude_below_10pct_night": 1
+        }
+      }
+    }
+  },
+  "ai_visual_summary": {
+    "definitions": {
+      "L": "Smaller or near-absent airflow oscillations are apparent in the marked interval relative to neighboring breaths.",
+      "B": "Prominent transition or recovery breaths, irregular oscillations or a baseline disturbance predominate.",
+      "P": "Ongoing airflow cycles without a clear sustained local reduction or dominant disturbance.",
+      "U": "Morphology ambiguous at this display or local baseline inadequate."
+    },
+    "counts": {
+      "all": {
+        "P": 15,
+        "L": 33,
+        "U": 11,
+        "B": 13
+      },
+      "no_AH_overlap": {
+        "P": 14,
+        "L": 14,
+        "U": 9,
+        "B": 11
+      },
+      "no_AH_no_RERA": {
+        "P": 8,
+        "L": 4,
+        "U": 4,
+        "B": 6
+      },
+      "AH_overlap_control": {
+        "L": 19,
+        "P": 1,
+        "U": 2,
+        "B": 2
+      },
+      "no_AH_RERA": {
+        "L": 10,
+        "U": 5,
+        "P": 6,
+        "B": 5
+      }
+    },
+    "second_read": {
+      "n": 24,
+      "same": 15,
+      "table": {
+        "BU": 1,
+        "LL": 13,
+        "LU": 3,
+        "PP": 2,
+        "PU": 2,
+        "UB": 1,
+        "UP": 2
+      },
+      "second_ratings_sha256": "20f84d712a47b3fc5ce73fb894e31fa1090ffb18bf9a64924c7871f63631e660"
+    },
+    "blind_ratings_sha256": "fba06a9fd65ae84cf2353eec142c844f21c2b62b41534eea17abed6b5fc8523c",
+    "interpretation": "Descriptive morphology on fixed 6-channel excerpt displays reviewed by an AI assistant before original annotation layers were shown. No independent clinical scorer."
+  },
+  "schema": "mgh_residual_published_aggregate_v1",
+  "status": "existing_audit_verified_and_repackaged",
+  "scope": "The original 185 source-moderate/automatic-severe/manual-sleep-severe nights, using the original manually sleep-gated observation scope. No extra registered-known exclusion.",
+  "source_url": "https://physionet.org/content/challenge-2018/1.0.0/",
+  "new_raw_signal_reads": false,
+  "new_waveform_ratings": false,
+  "clinical_rescoring_performed": false,
+  "interpretation_limits": [
+    "No positive-duration A/H overlap means disagreement with released annotations; it does not independently prove a clinical false positive.",
+    "RERA association does not establish the physiological identity of every prediction.",
+    "Removing predictions with the aid of human labels is a diagnostic count subtraction, not a deployable model result.",
+    "The equal-per-night sample is not an event-weighted sample of all 185 nights.",
+    "All sampled segments were model-positive; spectral association cannot estimate the causal effect of interference on false-positive risk.",
+    "Visual morphology review and its second reading were performed by AI, not by independent clinical scorers."
+  ],
+  "source_artifacts": {
+    "cohort": {
+      "relative_path": "mgh_cohort.json",
+      "sha256": "5ffcdcbca1c6e15f00c966e580fc3f1adb801dcc982301a2f21d38db46063892"
+    },
+    "overlap_census": {
+      "relative_path": "mgh/subgroup_census.json",
+      "sha256": "4710e65fdf387c777ccfc1563b707d51934d3b521999abcf1ea3815259ce525f"
+    },
+    "sampling": {
+      "relative_path": "mgh/sample_frame.json",
+      "sha256": "e38c1144abf255c967c8fee252220ceec65c3aa7a3f7db5f55285536bca33b4c"
+    },
+    "segment_metrics": {
+      "relative_path": "mgh/segment_metrics.json",
+      "sha256": "7e912eea8082058647921300c3aa90755bc1381a18d3d260ae8c62ee8b457cac"
+    },
+    "native_spectrum": {
+      "relative_path": "mgh/flow_spectrum_aggregate.json",
+      "sha256": "b3bed25d48de8bf7fa69297ca971eb0beead651d6629873913cb1a39f0287f1d"
+    },
+    "actual_model_input_spectrum": {
+      "relative_path": "mgh/model_input_aggregate.json",
+      "sha256": "dd31f32c94fc9cf44022f2effc222d15486291c807ba21b7545f1ffc21d14523"
+    },
+    "ai_visual_summary": {
+      "relative_path": "visual_summary.json",
+      "sha256": "605dcc25212b97add45c05c270e30e55a376260a9f902276702f8c94c9a42cc4"
+    }
+  },
+  "method_document_sha256": "9654e0a4d41440e721f3ee98991e721f02d212d804cf738dbf6c07e804ce6630",
+  "packaging_code_sha256": "880303ad76a277ba6885c39b5da4887ef00ff949f96bb9e6c0fa7bcbc17a2b20",
+  "private_derived_spectrum_verification": {
+    "segments_checked": 72,
+    "high_power_segments": 14,
+    "all_high_power_peaks_near_60_hz": true,
+    "derived_metadata_sha256": "d868567fa461fc6b3f6a2a68faea0e45c980d861da32551460587bf2938593d6",
+    "private_segment_ids_exported": false
+  }
+}

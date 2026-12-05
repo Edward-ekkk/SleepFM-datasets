@@ -1,0 +1,39 @@
+{
+  "status": "COMPLETE",
+  "records": 6337,
+  "groups": {
+    "shhs1": {
+      "records": 545,
+      "input_windows": 1552330,
+      "stage_known_windows": 1552267,
+      "nights_with_unknown_stage_windows": 6
+    },
+    "shhs2": {
+      "records": 250,
+      "input_windows": 856904,
+      "stage_known_windows": 856874,
+      "nights_with_unknown_stage_windows": 9
+    },
+    "mesa": {
+      "records": 1874,
+      "input_windows": 6790519,
+      "stage_known_windows": 6790507,
+      "nights_with_unknown_stage_windows": 3,
+      "nights_auto_known_event_count_differs": 1
+    },
+    "mros1": {
+      "records": 2738,
+      "input_windows": 10300641,
+      "stage_known_windows": 10212635,
+      "nights_with_unknown_stage_windows": 157,
+      "nights_auto_known_event_count_differs": 20
+    },
+    "mros2": {
+      "records": 930,
+      "input_windows": 4190939,
+      "stage_known_windows": 4188828,
+      "nights_with_unknown_stage_windows": 1
+    }
+  },
+  "interpretation": "When every original input window has known manual stage, auto_all and auto_stage_known use identical interval/probability arrays. Otherwise denominator-only is conditional on the known-stage restriction and cannot be compared directly to unrestricted auto_all."
+}

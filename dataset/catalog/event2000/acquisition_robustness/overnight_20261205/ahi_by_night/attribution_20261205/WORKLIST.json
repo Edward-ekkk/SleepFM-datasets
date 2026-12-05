@@ -1,0 +1,60 @@
+{
+  "objective": "Explain external AHI four-grade accuracy gaps by independently checking input reading, observation coverage, sleep estimation, window-to-event decoding, and remaining event prediction differences.",
+  "started_utc": "2026-12-05T09:42:46Z",
+  "deadline_utc": "2026-12-05T12:42:46Z",
+  "updated_utc": "2026-12-05T11:35:41.832637+00:00",
+  "updated_beijing": "2026-12-05T19:35:41.832637+08:00",
+  "elapsed_minutes": 112.93054395,
+  "frozen_protocol_sha256": "4d8375760a7c6a9c10a1af6f22fe22b0b651d5035e97c3cf3b81d8a999a93616",
+  "tasks": [
+    {
+      "id": "baseline",
+      "status": "complete",
+      "result": "6337 replayed nights; 6286 have official AHI, 51 external nights lack official AHI. SHHS is development only.",
+      "evidence": "benchmark/VALIDATION.json"
+    },
+    {
+      "id": "adjusted_xml",
+      "status": "complete",
+      "result": "6337 XML pairs checked for exact event duplicates; none found. MESA1874 respiratory windows match prior HDF-derived label hashes; sleep windows match prior manual-staging projection hashes. Frozen decoder counts match exactly.",
+      "evidence": "benchmark/adjusted_xml_audit.json"
+    },
+    {
+      "id": "reading",
+      "status": "complete",
+      "result": "All270 clocks/headers; independent raw replay 10 nights, two-view normalization13 nights, FIR masks4 adapters.",
+      "evidence": "reading/verification_manifest.json"
+    },
+    {
+      "id": "window_decoder",
+      "status": "complete",
+      "result": "Athens249 paired, MGH993 and India88/Iran66/IPA5+5. Counts overlap across views/references and are not additive.",
+      "evidence": "window_oracle/README.md"
+    },
+    {
+      "id": "quality_sensitivity",
+      "status": "complete",
+      "result": "雅典固定249夜的单项质控敏感性已完成：只放行鼻压不足1秒的短暂触顶，人工睡眠覆盖从33.69%变为55.84%，全自动ACC从67.47%变为81.53%（+14.06个百分点，配对95%区间+9.64至+18.88）。平均绝对AHI误差由22.51降至13.01次/小时。原权重、阈值、其他质控、标准化和所有原窗口概率保持固定；没有修改训练数据准入。这支持原质控策略是雅典偏低的重要来源之一；总体ACC仍低于本批全部判重度的84.34%，且新策略仍需独立验证。",
+      "evidence": "quality_sensitivity/aggregate.json"
+    },
+    {
+      "id": "report",
+      "status": "complete",
+      "result": "Chinese evidence table, workbook, report and mentor supplement validated; GitHub publication receipt is recorded separately.",
+      "evidence": "report_verification.json"
+    }
+  ],
+  "decisions": [
+    "SHHS selection-development score retained as labeled context; certified independent test remains unavailable.",
+    "Official AHI and raw event reconstruction are separated; no claim that clinical event definitions are harmonized.",
+    "No training, threshold tuning, new data admission, or extra original-sample count.",
+    "All old-window probabilities preserved exactly in quality-policy paired comparison.",
+    "MGH full-roster source analysis does not expand the prior 8-night complete-training waveform gate."
+  ],
+  "remaining": [
+    "Recover historical adjustment execution provenance and quantify near-3% numerical boundary sensitivity.",
+    "Independently harmonize event eligibility, reference sleep, and diagnostic/treatment segments before cross-center model claims.",
+    "Obtain clinical review of MGH high-disagreement segments; existing morphology review is AI-based.",
+    "Test any revised signal-quality policy on an independent development/evaluation split before changing admission."
+  ]
+}

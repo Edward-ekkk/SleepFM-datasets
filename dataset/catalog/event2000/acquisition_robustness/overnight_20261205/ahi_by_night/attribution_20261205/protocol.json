@@ -1,0 +1,38 @@
+{
+  "objective": "Explain external AHI four-grade accuracy gaps by independently checking input reading, observation coverage, sleep estimation, window-to-event decoding, and remaining event prediction differences.",
+  "started_utc": "2026-12-05T09:42:46Z",
+  "deadline_utc": "2026-12-05T12:42:46Z",
+  "primary_centers": ["MESA", "MrOS1", "MrOS2", "Athens_pressure", "Athens_thermal", "MGH"],
+  "SHHS": "Include only a verified participant-independent held-out test set; never training accuracy.",
+  "frozen_checkpoint_sha256": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+  "respiratory_threshold": 0.519871711730957,
+  "sleep_threshold": 0.5,
+  "quality_sensitivity_preregistered_utc": "2026-12-05T09:48:09Z",
+  "quality_sensitivity": {
+    "roster": "All original 249 paired Athens nights; original 10-night raw-audit sample used for technical verification only.",
+    "change": "For pressure only, permit ADC endpoint runs strictly shorter than 1 second. Continue rejecting runs at either endpoint of at least 1 second.",
+    "unchanged": ["source ChannelFail masks", "resampling boundary masks", "other three channels", "80-second four-channel all-valid requirement", "15-minute end trimming", "original per-night normalization parameters", "model weights", "decision thresholds", "event decoder"],
+    "interpretation": "Exploratory input-handling sensitivity, not a change to training admission or a policy selected by test accuracy. Preserve fixed roster and unavailable outputs."
+  },
+  "quality_precision_control": {
+    "recorded_utc": "2026-12-05T09:53:46Z",
+    "reason": "First technical replay reproduced the original count, sleep time and grade, but BF16 probabilities differed by up to 0.002523. The prior audit also documented batch precision variation.",
+    "method": "Verify original normalized inputs exactly by their bound SHA256. Keep original window probabilities bit-for-bit and infer only added contexts. Independently rerun original contexts and report numerical/decision differences. No sensitivity outcomes were examined to choose this control."
+  },
+  "controls": [
+    "Keep original per-center rosters and report missing predictions separately.",
+    "Do not tune model weights, thresholds, or event-merging rules against external accuracy.",
+    "Separate official AHI from reconstruction using source events and staging.",
+    "Use the identical observed timeline when comparing manual and model inputs.",
+    "Artificial-label controls are diagnostics, not model performance or guaranteed upper bounds.",
+    "Sequential accuracy differences are not additive causal contributions.",
+    "Publish only aggregate results and code; retain source identifiers and raw data privately."
+  ],
+  "worklist": [
+    {"id": "baseline", "owner": "benchmark", "status": "running", "output": "Verified reference identities, independent SHHS test status, baseline and severity-adjusted metrics"},
+    {"id": "reading", "owner": "reading", "status": "running", "output": "Independent raw EDF physical values, digital hashes, time alignment, resampling and quality-mask receipts"},
+    {"id": "window_decoder", "owner": "window_oracle", "status": "running", "output": "Manual events to original windows and frozen event decoder compared with direct manual counting and model predictions"},
+    {"id": "quality_sensitivity", "owner": "root", "status": "pending", "output": "Predeclared input-quality handling sensitivity if justified by verified raw-read audit and feasible before deadline"},
+    {"id": "report", "owner": "root", "status": "pending", "output": "Accuracy attribution table, supporting evidence and unresolved limitations, reproducible scripts and GitHub update"}
+  ]
+}

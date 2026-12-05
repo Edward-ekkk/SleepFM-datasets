@@ -1,5 +1,7 @@
 # 人工睡眠重算与整夜 AHI 误差来源
 
+**后续核查：** 已补齐原窗口标签和合并规则对照、MGH 分期边界审计，以及官方参考与原 XML 参考的分离比较。[最新核查](../attribution_20261205/README.md)。以下原人工睡眠复算数值保留。
+
 [导师汇报 PDF](../../导师汇报.pdf) · [统一计算方法](protocol.md) · [MESA 与 MrOS 对照](benchmark_comparison.json)
 
 ## 换成人工睡眠后，哪些差距仍然存在？

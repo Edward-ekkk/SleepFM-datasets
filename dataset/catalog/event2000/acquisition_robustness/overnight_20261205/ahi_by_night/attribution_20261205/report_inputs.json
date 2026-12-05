@@ -1,0 +1,6825 @@
+{
+  "asof_note": "2026-12-05，冻结模型与阈值。置信区间及详细混淆矩阵见随附JSON。",
+  "sources": [
+    {
+      "id": "SHHS_development_original_auto",
+      "dataset": "SHHS 开发组",
+      "method": "全自动模型",
+      "scope": "官方AHI参考",
+      "n": 795,
+      "valid": 795,
+      "correct": 597,
+      "mae": 3.7111178548384522,
+      "balanced": 0.776546154933905,
+      "majority": 0.38616352201257864,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7204574332909784,
+        0.7798333820934117
+      ],
+      "confusion": [
+        [
+          109,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          53,
+          226,
+          27,
+          1,
+          0
+        ],
+        [
+          1,
+          58,
+          145,
+          23,
+          0
+        ],
+        [
+          0,
+          2,
+          14,
+          117,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_denominator_only",
+      "dataset": "SHHS 开发组",
+      "method": "分期已知范围替换睡眠分母",
+      "scope": "官方AHI参考",
+      "n": 795,
+      "valid": 795,
+      "correct": 586,
+      "mae": 4.387260225525753,
+      "balanced": 0.7665072549401006,
+      "majority": 0.38616352201257864,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.705498359220821,
+        0.7677299960426169
+      ],
+      "confusion": [
+        [
+          106,
+          21,
+          1,
+          0,
+          0
+        ],
+        [
+          52,
+          218,
+          36,
+          1,
+          0
+        ],
+        [
+          1,
+          49,
+          142,
+          35,
+          0
+        ],
+        [
+          0,
+          3,
+          10,
+          120,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_manual_sleep",
+      "dataset": "SHHS 开发组",
+      "method": "人工睡眠＋模型事件",
+      "scope": "官方AHI参考",
+      "n": 795,
+      "valid": 795,
+      "correct": 613,
+      "mae": 3.2792962181117065,
+      "balanced": 0.7948630876177506,
+      "majority": 0.38616352201257864,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7410700455832891,
+        0.7997559449311639
+      ],
+      "confusion": [
+        [
+          109,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          56,
+          229,
+          22,
+          0,
+          0
+        ],
+        [
+          1,
+          55,
+          156,
+          15,
+          0
+        ],
+        [
+          0,
+          3,
+          11,
+          119,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_hdf_window_oracle",
+      "dataset": "SHHS 开发组",
+      "method": "历史派生窗口标签＋原合并规则",
+      "scope": "官方AHI参考",
+      "n": 795,
+      "valid": 795,
+      "correct": 716,
+      "mae": 1.4368790425503482,
+      "balanced": 0.9058015660939412,
+      "majority": 0.38616352201257864,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.8787079651059735,
+        0.9211624990750005
+      ],
+      "confusion": [
+        [
+          122,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          279,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          195,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          13,
+          120,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_auto_stage_known",
+      "dataset": "SHHS 开发组",
+      "method": "分期已知范围内模型",
+      "scope": "官方AHI参考",
+      "n": 795,
+      "valid": 795,
+      "correct": 597,
+      "mae": 3.7110161985692045,
+      "balanced": 0.776546154933905,
+      "majority": 0.38616352201257864,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7204574332909784,
+        0.7798333820934117
+      ],
+      "confusion": [
+        [
+          109,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          53,
+          226,
+          27,
+          1,
+          0
+        ],
+        [
+          1,
+          58,
+          145,
+          23,
+          0
+        ],
+        [
+          0,
+          2,
+          14,
+          117,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_original_auto",
+      "dataset": "MESA",
+      "method": "全自动模型",
+      "scope": "官方AHI参考",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1371,
+      "mae": 4.854817564396885,
+      "balanced": 0.7417631318937684,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7118463180362861,
+        0.7518676627534685
+      ],
+      "confusion": [
+        [
+          153,
+          39,
+          3,
+          0,
+          0
+        ],
+        [
+          102,
+          411,
+          67,
+          0,
+          0
+        ],
+        [
+          5,
+          140,
+          368,
+          53,
+          0
+        ],
+        [
+          0,
+          5,
+          89,
+          439,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_denominator_only",
+      "dataset": "MESA",
+      "method": "分期已知范围替换睡眠分母",
+      "scope": "官方AHI参考",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1346,
+      "mae": 5.55395849241506,
+      "balanced": 0.7248020935467998,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.6979722518676628,
+        0.7395944503735326
+      ],
+      "confusion": [
+        [
+          145,
+          46,
+          3,
+          1,
+          0
+        ],
+        [
+          98,
+          392,
+          88,
+          2,
+          0
+        ],
+        [
+          6,
+          110,
+          348,
+          102,
+          0
+        ],
+        [
+          0,
+          3,
+          69,
+          461,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_manual_sleep",
+      "dataset": "MESA",
+      "method": "人工睡眠＋模型事件",
+      "scope": "官方AHI参考",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1385,
+      "mae": 4.339724994372605,
+      "balanced": 0.7574387736852409,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7187833511205977,
+        0.7582710779082177
+      ],
+      "confusion": [
+        [
+          164,
+          31,
+          0,
+          0,
+          0
+        ],
+        [
+          121,
+          398,
+          61,
+          0,
+          0
+        ],
+        [
+          6,
+          133,
+          380,
+          47,
+          0
+        ],
+        [
+          0,
+          4,
+          86,
+          443,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_hdf_window_oracle",
+      "dataset": "MESA",
+      "method": "历史派生窗口标签＋原合并规则",
+      "scope": "官方AHI参考",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1350,
+      "mae": 4.44679276520315,
+      "balanced": 0.7654175775678612,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.69957310565635,
+        0.7395944503735326
+      ],
+      "confusion": [
+        [
+          195,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          137,
+          443,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          218,
+          347,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          168,
+          365,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_auto_stage_known",
+      "dataset": "MESA",
+      "method": "分期已知范围内模型",
+      "scope": "官方AHI参考",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1371,
+      "mae": 4.85484620069381,
+      "balanced": 0.7417631318937684,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7118463180362861,
+        0.7518676627534685
+      ],
+      "confusion": [
+        [
+          153,
+          39,
+          3,
+          0,
+          0
+        ],
+        [
+          102,
+          411,
+          67,
+          0,
+          0
+        ],
+        [
+          5,
+          140,
+          368,
+          53,
+          0
+        ],
+        [
+          0,
+          5,
+          89,
+          439,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_original_auto",
+      "dataset": "MrOS 访视1",
+      "method": "全自动模型",
+      "scope": "官方AHI参考",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 2023,
+      "mae": 4.215017125406313,
+      "balanced": 0.739453235335593,
+      "majority": 0.33370329263780985,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.731779504254532,
+        0.7650758416574177
+      ],
+      "confusion": [
+        [
+          191,
+          114,
+          2,
+          1,
+          0
+        ],
+        [
+          55,
+          615,
+          228,
+          4,
+          0
+        ],
+        [
+          1,
+          78,
+          608,
+          152,
+          0
+        ],
+        [
+          0,
+          2,
+          43,
+          609,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_denominator_only",
+      "dataset": "MrOS 访视1",
+      "method": "分期已知范围替换睡眠分母",
+      "scope": "官方AHI参考",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 1781,
+      "mae": 7.616353381516225,
+      "balanced": 0.6525998337354699,
+      "majority": 0.33370329263780985,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.6415094339622641,
+        0.6770347761746208
+      ],
+      "confusion": [
+        [
+          153,
+          145,
+          9,
+          1,
+          0
+        ],
+        [
+          34,
+          511,
+          342,
+          15,
+          0
+        ],
+        [
+          1,
+          36,
+          477,
+          325,
+          0
+        ],
+        [
+          0,
+          3,
+          11,
+          640,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_manual_sleep",
+      "dataset": "MrOS 访视1",
+      "method": "人工睡眠＋模型事件",
+      "scope": "官方AHI参考",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 2080,
+      "mae": 4.005797981442308,
+      "balanced": 0.77207914824724,
+      "majority": 0.33370329263780985,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7532371439141694,
+        0.7854236034036256
+      ],
+      "confusion": [
+        [
+          218,
+          87,
+          3,
+          0,
+          0
+        ],
+        [
+          64,
+          619,
+          218,
+          1,
+          0
+        ],
+        [
+          1,
+          52,
+          612,
+          174,
+          0
+        ],
+        [
+          0,
+          2,
+          21,
+          631,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_hdf_window_oracle",
+      "dataset": "MrOS 访视1",
+      "method": "历史派生窗口标签＋原合并规则",
+      "scope": "官方AHI参考",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 2425,
+      "mae": 1.8438144087988992,
+      "balanced": 0.9060540678860005,
+      "majority": 0.33370329263780985,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.8860432852386237,
+        0.9082500924898261
+      ],
+      "confusion": [
+        [
+          292,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          58,
+          810,
+          34,
+          0,
+          0
+        ],
+        [
+          9,
+          77,
+          726,
+          27,
+          0
+        ],
+        [
+          5,
+          2,
+          50,
+          597,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_auto_stage_known",
+      "dataset": "MrOS 访视1",
+      "method": "分期已知范围内模型",
+      "scope": "官方AHI参考",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 2023,
+      "mae": 4.214305955603178,
+      "balanced": 0.739453235335593,
+      "majority": 0.33370329263780985,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.731779504254532,
+        0.7650758416574177
+      ],
+      "confusion": [
+        [
+          191,
+          114,
+          2,
+          1,
+          0
+        ],
+        [
+          55,
+          615,
+          228,
+          4,
+          0
+        ],
+        [
+          1,
+          78,
+          608,
+          152,
+          0
+        ],
+        [
+          0,
+          2,
+          43,
+          609,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_original_auto",
+      "dataset": "MrOS 访视2",
+      "method": "全自动模型",
+      "scope": "官方AHI参考",
+      "n": 914,
+      "valid": 914,
+      "correct": 707,
+      "mae": 4.126088179828452,
+      "balanced": 0.771585378882766,
+      "majority": 0.3227571115973742,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7461706783369803,
+        0.7986870897155361
+      ],
+      "confusion": [
+        [
+          71,
+          25,
+          0,
+          0,
+          0
+        ],
+        [
+          28,
+          227,
+          39,
+          1,
+          0
+        ],
+        [
+          0,
+          34,
+          215,
+          44,
+          0
+        ],
+        [
+          0,
+          1,
+          35,
+          194,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_denominator_only",
+      "dataset": "MrOS 访视2",
+      "method": "分期已知范围替换睡眠分母",
+      "scope": "官方AHI参考",
+      "n": 914,
+      "valid": 914,
+      "correct": 650,
+      "mae": 7.016576455162425,
+      "balanced": 0.7134597115994845,
+      "majority": 0.3227571115973742,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.6805251641137856,
+        0.7407002188183808
+      ],
+      "confusion": [
+        [
+          62,
+          32,
+          2,
+          0,
+          0
+        ],
+        [
+          18,
+          194,
+          74,
+          9,
+          0
+        ],
+        [
+          0,
+          10,
+          174,
+          109,
+          0
+        ],
+        [
+          0,
+          1,
+          9,
+          220,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_manual_sleep",
+      "dataset": "MrOS 访视2",
+      "method": "人工睡眠＋模型事件",
+      "scope": "官方AHI参考",
+      "n": 914,
+      "valid": 914,
+      "correct": 738,
+      "mae": 3.3717552074273875,
+      "balanced": 0.8183786281661767,
+      "majority": 0.3227571115973742,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7811816192560175,
+        0.8315098468271335
+      ],
+      "confusion": [
+        [
+          81,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          36,
+          222,
+          36,
+          1,
+          0
+        ],
+        [
+          0,
+          29,
+          229,
+          35,
+          0
+        ],
+        [
+          0,
+          1,
+          23,
+          206,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_hdf_window_oracle",
+      "dataset": "MrOS 访视2",
+      "method": "历史派生窗口标签＋原合并规则",
+      "scope": "官方AHI参考",
+      "n": 914,
+      "valid": 914,
+      "correct": 728,
+      "mae": 2.6040287269577957,
+      "balanced": 0.8282181760106238,
+      "majority": 0.3227571115973742,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7713347921225383,
+        0.8227571115973742
+      ],
+      "confusion": [
+        [
+          96,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          42,
+          253,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          86,
+          206,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          57,
+          173,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_auto_stage_known",
+      "dataset": "MrOS 访视2",
+      "method": "分期已知范围内模型",
+      "scope": "官方AHI参考",
+      "n": 914,
+      "valid": 914,
+      "correct": 707,
+      "mae": 4.126088179828452,
+      "balanced": 0.771585378882766,
+      "majority": 0.3227571115973742,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.7461706783369803,
+        0.7986870897155361
+      ],
+      "confusion": [
+        [
+          71,
+          25,
+          0,
+          0,
+          0
+        ],
+        [
+          28,
+          227,
+          39,
+          1,
+          0
+        ],
+        [
+          0,
+          34,
+          215,
+          44,
+          0
+        ],
+        [
+          0,
+          1,
+          35,
+          194,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "athens_pressure_automatic",
+      "dataset": "雅典 鼻压",
+      "method": "全自动模型",
+      "scope": "原固定评估范围",
+      "n": 249,
+      "valid": 249,
+      "correct": 168,
+      "mae": 22.50603108802374,
+      "balanced": 0.6186371100164204,
+      "majority": 0.8433734939759037,
+      "coverage": 0.33691279223588316,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          4,
+          12,
+          11,
+          2
+        ],
+        [
+          13,
+          24,
+          23,
+          150
+        ]
+      ]
+    },
+    {
+      "id": "athens_pressure_manual_sleep_previous",
+      "dataset": "雅典 鼻压",
+      "method": "人工睡眠＋模型事件（原范围）",
+      "scope": "原固定评估范围",
+      "n": 249,
+      "valid": 249,
+      "correct": 164,
+      "mae": 20.25536266848188,
+      "balanced": 0.5990147783251232,
+      "majority": 0.8433734939759037,
+      "coverage": 0.33691279223588316,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          15,
+          9,
+          2
+        ],
+        [
+          12,
+          23,
+          27,
+          148
+        ]
+      ]
+    },
+    {
+      "id": "athens_pressure_model_window_clusters",
+      "dataset": "雅典 鼻压",
+      "method": "模型窗口＋人工睡眠（共同已知）",
+      "scope": "事件及分期共同已知",
+      "n": 249,
+      "valid": 249,
+      "correct": 164,
+      "mae": 20.282558887388245,
+      "balanced": 0.5990147783251232,
+      "majority": 0.8433734939759037,
+      "coverage": 0.3344586851439559,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          15,
+          9,
+          2
+        ],
+        [
+          12,
+          23,
+          27,
+          148
+        ]
+      ]
+    },
+    {
+      "id": "athens_pressure_source_window_clusters",
+      "dataset": "雅典 鼻压",
+      "method": "人工窗口＋原合并规则（共同已知）",
+      "scope": "事件及分期共同已知",
+      "n": 249,
+      "valid": 249,
+      "correct": 181,
+      "mae": 16.78684819516862,
+      "balanced": 0.6834975369458127,
+      "majority": 0.8433734939759037,
+      "coverage": 0.3344586851439559,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          13,
+          2
+        ],
+        [
+          7,
+          16,
+          27,
+          160
+        ]
+      ]
+    },
+    {
+      "id": "athens_pressure_source_event_onset_sleep",
+      "dataset": "雅典 鼻压",
+      "method": "人工事件起点（共同已知睡眠）",
+      "scope": "事件及分期共同已知",
+      "n": 249,
+      "valid": 249,
+      "correct": 176,
+      "mae": 16.7272963765806,
+      "balanced": 0.6849753694581281,
+      "majority": 0.8433734939759037,
+      "coverage": 0.3344586851439559,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          14,
+          1
+        ],
+        [
+          11,
+          22,
+          23,
+          154
+        ]
+      ]
+    },
+    {
+      "id": "athens_pressure_source_event_intersects_sleep",
+      "dataset": "雅典 鼻压",
+      "method": "人工事件相交（共同已知睡眠）",
+      "scope": "事件及分期共同已知",
+      "n": 249,
+      "valid": 249,
+      "correct": 185,
+      "mae": 19.58222999952284,
+      "balanced": 0.6956896551724138,
+      "majority": 0.8433734939759037,
+      "coverage": 0.3344586851439559,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          14,
+          2
+        ],
+        [
+          6,
+          13,
+          28,
+          163
+        ]
+      ]
+    },
+    {
+      "id": "athens_pressure_denominator_only",
+      "dataset": "雅典 鼻压",
+      "method": "分期已知范围替换睡眠分母",
+      "scope": "原固定评估范围",
+      "n": 249,
+      "valid": 249,
+      "correct": 163,
+      "mae": 20.358950753061276,
+      "balanced": 0.6126847290640394,
+      "majority": 0.8433734939759037,
+      "coverage": 0.33691279223588316,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/manual_sleep/athens/v3_results.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          15,
+          11,
+          0
+        ],
+        [
+          13,
+          25,
+          27,
+          145
+        ]
+      ]
+    },
+    {
+      "id": "athens_pressure_auto_stage_known",
+      "dataset": "雅典 鼻压",
+      "method": "分期已知范围内模型",
+      "scope": "原固定评估范围",
+      "n": 249,
+      "valid": 249,
+      "correct": 168,
+      "mae": 22.50603108802374,
+      "balanced": 0.6186371100164204,
+      "majority": 0.8433734939759037,
+      "coverage": 0.33691279223588316,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/manual_sleep/athens/v3_results.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          4,
+          12,
+          11,
+          2
+        ],
+        [
+          13,
+          24,
+          23,
+          150
+        ]
+      ]
+    },
+    {
+      "id": "athens_thermal_automatic",
+      "dataset": "雅典 热敏",
+      "method": "全自动模型",
+      "scope": "原固定评估范围",
+      "n": 249,
+      "valid": 249,
+      "correct": 171,
+      "mae": 20.261143166795854,
+      "balanced": 0.6820607553366175,
+      "majority": 0.8433734939759037,
+      "coverage": 0.44610950329019855,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          16,
+          8,
+          2
+        ],
+        [
+          9,
+          14,
+          32,
+          155
+        ]
+      ]
+    },
+    {
+      "id": "athens_thermal_manual_sleep_previous",
+      "dataset": "雅典 热敏",
+      "method": "人工睡眠＋模型事件（原范围）",
+      "scope": "原固定评估范围",
+      "n": 249,
+      "valid": 249,
+      "correct": 172,
+      "mae": 16.798794416433125,
+      "balanced": 0.6906814449917899,
+      "majority": 0.8433734939759037,
+      "coverage": 0.44610950329019855,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          16,
+          9,
+          1
+        ],
+        [
+          8,
+          16,
+          31,
+          155
+        ]
+      ]
+    },
+    {
+      "id": "athens_thermal_model_window_clusters",
+      "dataset": "雅典 热敏",
+      "method": "模型窗口＋人工睡眠（共同已知）",
+      "scope": "事件及分期共同已知",
+      "n": 249,
+      "valid": 249,
+      "correct": 172,
+      "mae": 16.80414345789662,
+      "balanced": 0.6906814449917899,
+      "majority": 0.8433734939759037,
+      "coverage": 0.4450212455907753,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          16,
+          9,
+          1
+        ],
+        [
+          8,
+          16,
+          31,
+          155
+        ]
+      ]
+    },
+    {
+      "id": "athens_thermal_source_window_clusters",
+      "dataset": "雅典 热敏",
+      "method": "人工窗口＋原合并规则（共同已知）",
+      "scope": "事件及分期共同已知",
+      "n": 249,
+      "valid": 249,
+      "correct": 212,
+      "mae": 11.502398125480841,
+      "balanced": 0.764983579638752,
+      "majority": 0.8433734939759037,
+      "coverage": 0.4450212455907753,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          19,
+          4
+        ],
+        [
+          5,
+          5,
+          15,
+          185
+        ]
+      ]
+    },
+    {
+      "id": "athens_thermal_source_event_onset_sleep",
+      "dataset": "雅典 热敏",
+      "method": "人工事件起点（共同已知睡眠）",
+      "scope": "事件及分期共同已知",
+      "n": 249,
+      "valid": 249,
+      "correct": 212,
+      "mae": 10.623116876979193,
+      "balanced": 0.7798440065681445,
+      "majority": 0.8433734939759037,
+      "coverage": 0.4450212455907753,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          21,
+          3
+        ],
+        [
+          5,
+          4,
+          18,
+          183
+        ]
+      ]
+    },
+    {
+      "id": "athens_thermal_source_event_intersects_sleep",
+      "dataset": "雅典 热敏",
+      "method": "人工事件相交（共同已知睡眠）",
+      "scope": "事件及分期共同已知",
+      "n": 249,
+      "valid": 249,
+      "correct": 213,
+      "mae": 12.842395972499116,
+      "balanced": 0.7736042692939245,
+      "majority": 0.8433734939759037,
+      "coverage": 0.4450212455907753,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/athens_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          20,
+          4
+        ],
+        [
+          5,
+          4,
+          16,
+          185
+        ]
+      ]
+    },
+    {
+      "id": "athens_thermal_denominator_only",
+      "dataset": "雅典 热敏",
+      "method": "分期已知范围替换睡眠分母",
+      "scope": "原固定评估范围",
+      "n": 249,
+      "valid": 249,
+      "correct": 162,
+      "mae": 18.489370674321833,
+      "balanced": 0.6368226600985221,
+      "majority": 0.8433734939759037,
+      "coverage": 0.44610950329019855,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/manual_sleep/athens/v3_results.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          18,
+          8,
+          0
+        ],
+        [
+          10,
+          19,
+          34,
+          147
+        ]
+      ]
+    },
+    {
+      "id": "athens_thermal_auto_stage_known",
+      "dataset": "雅典 热敏",
+      "method": "分期已知范围内模型",
+      "scope": "原固定评估范围",
+      "n": 249,
+      "valid": 249,
+      "correct": 171,
+      "mae": 20.261143166795854,
+      "balanced": 0.6820607553366175,
+      "majority": 0.8433734939759037,
+      "coverage": 0.44610950329019855,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/manual_sleep/athens/v3_results.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          16,
+          8,
+          2
+        ],
+        [
+          9,
+          14,
+          32,
+          155
+        ]
+      ]
+    },
+    {
+      "id": "mgh_automatic",
+      "dataset": "MGH 气流",
+      "method": "全自动模型",
+      "scope": "原固定评估范围",
+      "n": 993,
+      "valid": 993,
+      "correct": 503,
+      "mae": 8.455271698418532,
+      "balanced": 0.5726250204497852,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9515010192751099,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          83,
+          43,
+          14,
+          1
+        ],
+        [
+          8,
+          120,
+          138,
+          20
+        ],
+        [
+          1,
+          20,
+          174,
+          226
+        ],
+        [
+          0,
+          5,
+          14,
+          126
+        ]
+      ]
+    },
+    {
+      "id": "mgh_manual_sleep_previous",
+      "dataset": "MGH 气流",
+      "method": "人工睡眠＋模型事件（原范围）",
+      "scope": "原固定评估范围",
+      "n": 993,
+      "valid": 993,
+      "correct": 555,
+      "mae": 7.596537245003757,
+      "balanced": 0.6124344137867908,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9515010192751099,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          87,
+          41,
+          13,
+          0
+        ],
+        [
+          6,
+          131,
+          132,
+          17
+        ],
+        [
+          1,
+          16,
+          210,
+          194
+        ],
+        [
+          1,
+          4,
+          13,
+          127
+        ]
+      ]
+    },
+    {
+      "id": "mgh_model_window_clusters",
+      "dataset": "MGH 气流",
+      "method": "模型窗口＋人工睡眠（共同已知）",
+      "scope": "事件及分期共同已知",
+      "n": 993,
+      "valid": 993,
+      "correct": 508,
+      "mae": 8.746346200084918,
+      "balanced": 0.5802132198306629,
+      "majority": 0.42396777442094663,
+      "coverage": 0.909245126686874,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          85,
+          43,
+          13,
+          0
+        ],
+        [
+          6,
+          120,
+          138,
+          22
+        ],
+        [
+          1,
+          14,
+          175,
+          231
+        ],
+        [
+          1,
+          4,
+          12,
+          128
+        ]
+      ]
+    },
+    {
+      "id": "mgh_source_window_clusters",
+      "dataset": "MGH 气流",
+      "method": "人工窗口＋原合并规则（共同已知）",
+      "scope": "事件及分期共同已知",
+      "n": 993,
+      "valid": 993,
+      "correct": 919,
+      "mae": 1.2181501299635482,
+      "balanced": 0.9364601729787074,
+      "majority": 0.42396777442094663,
+      "coverage": 0.909245126686874,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          138,
+          3,
+          0,
+          0
+        ],
+        [
+          7,
+          265,
+          14,
+          0
+        ],
+        [
+          0,
+          7,
+          380,
+          34
+        ],
+        [
+          0,
+          0,
+          9,
+          136
+        ]
+      ]
+    },
+    {
+      "id": "mgh_source_event_onset_sleep",
+      "dataset": "MGH 气流",
+      "method": "人工事件起点（共同已知睡眠）",
+      "scope": "事件及分期共同已知",
+      "n": 993,
+      "valid": 993,
+      "correct": 941,
+      "mae": 0.9900754143704051,
+      "balanced": 0.9523853412892804,
+      "majority": 0.42396777442094663,
+      "coverage": 0.909245126686874,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          139,
+          2,
+          0,
+          0
+        ],
+        [
+          13,
+          271,
+          2,
+          0
+        ],
+        [
+          0,
+          14,
+          395,
+          12
+        ],
+        [
+          0,
+          0,
+          9,
+          136
+        ]
+      ]
+    },
+    {
+      "id": "mgh_source_event_intersects_sleep",
+      "dataset": "MGH 气流",
+      "method": "人工事件相交（共同已知睡眠）",
+      "scope": "事件及分期共同已知",
+      "n": 993,
+      "valid": 993,
+      "correct": 918,
+      "mae": 1.2376133617098801,
+      "balanced": 0.9423679293226175,
+      "majority": 0.42396777442094663,
+      "coverage": 0.909245126686874,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          138,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          264,
+          19,
+          0
+        ],
+        [
+          0,
+          3,
+          374,
+          44
+        ],
+        [
+          0,
+          0,
+          3,
+          142
+        ]
+      ]
+    },
+    {
+      "id": "mgh_denominator_only",
+      "dataset": "MGH 气流",
+      "method": "分期已知范围替换睡眠分母",
+      "scope": "原固定评估范围",
+      "n": 993,
+      "valid": 993,
+      "correct": 536,
+      "mae": 8.323028133591091,
+      "balanced": 0.5845080470323795,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9515010192751099,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/manual_sleep/mgh/aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          88,
+          38,
+          14,
+          1
+        ],
+        [
+          14,
+          140,
+          117,
+          15
+        ],
+        [
+          3,
+          42,
+          199,
+          177
+        ],
+        [
+          1,
+          10,
+          25,
+          109
+        ]
+      ]
+    },
+    {
+      "id": "mgh_auto_stage_known",
+      "dataset": "MGH 气流",
+      "method": "分期已知范围内模型",
+      "scope": "原固定评估范围",
+      "n": 993,
+      "valid": 993,
+      "correct": 502,
+      "mae": 8.46804877176402,
+      "balanced": 0.5717508945756593,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9515010192751099,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/manual_sleep/mgh/aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          83,
+          44,
+          13,
+          1
+        ],
+        [
+          8,
+          119,
+          139,
+          20
+        ],
+        [
+          1,
+          20,
+          174,
+          226
+        ],
+        [
+          0,
+          5,
+          14,
+          126
+        ]
+      ]
+    },
+    {
+      "id": "geometric_AH_list_original_stage_scope_model_window_clusters",
+      "dataset": "MGH 原人工分期范围",
+      "method": "模型窗口＋人工睡眠（共同已知）",
+      "scope": "geometric_AH_list_original_stage_scope",
+      "n": 993,
+      "valid": 993,
+      "correct": 555,
+      "mae": 7.596537245003757,
+      "balanced": 0.6124344137867908,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9515010192751131,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_unknown_audit.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          87,
+          41,
+          13,
+          0
+        ],
+        [
+          6,
+          131,
+          132,
+          17
+        ],
+        [
+          1,
+          16,
+          210,
+          194
+        ],
+        [
+          1,
+          4,
+          13,
+          127
+        ]
+      ]
+    },
+    {
+      "id": "geometric_AH_list_original_stage_scope_source_window_clusters",
+      "dataset": "MGH 原人工分期范围",
+      "method": "人工窗口＋原合并规则（共同已知）",
+      "scope": "geometric_AH_list_original_stage_scope",
+      "n": 993,
+      "valid": 993,
+      "correct": 950,
+      "mae": 0.9262606614395464,
+      "balanced": 0.9557983452959777,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9515010192751131,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_unknown_audit.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          140,
+          1,
+          0,
+          0
+        ],
+        [
+          10,
+          272,
+          4,
+          0
+        ],
+        [
+          0,
+          11,
+          405,
+          5
+        ],
+        [
+          0,
+          0,
+          12,
+          133
+        ]
+      ]
+    },
+    {
+      "id": "geometric_AH_list_original_stage_scope_source_event_onset_sleep",
+      "dataset": "MGH 原人工分期范围",
+      "method": "人工事件起点（共同已知睡眠）",
+      "scope": "geometric_AH_list_original_stage_scope",
+      "n": 993,
+      "valid": 993,
+      "correct": 940,
+      "mae": 0.916741246916746,
+      "balanced": 0.9498202984199536,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9515010192751131,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_unknown_audit.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          139,
+          2,
+          0,
+          0
+        ],
+        [
+          14,
+          268,
+          4,
+          0
+        ],
+        [
+          0,
+          13,
+          398,
+          10
+        ],
+        [
+          0,
+          0,
+          10,
+          135
+        ]
+      ]
+    },
+    {
+      "id": "native_defined_model_window_clusters",
+      "dataset": "MGH 去除分期导出差异屏蔽",
+      "method": "模型窗口＋人工睡眠（共同已知）",
+      "scope": "native_defined",
+      "n": 993,
+      "valid": 993,
+      "correct": 555,
+      "mae": 7.595110230473106,
+      "balanced": 0.6124344137867908,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9514265326818543,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_unknown_audit.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          87,
+          41,
+          13,
+          0
+        ],
+        [
+          6,
+          131,
+          132,
+          17
+        ],
+        [
+          1,
+          16,
+          210,
+          194
+        ],
+        [
+          1,
+          4,
+          13,
+          127
+        ]
+      ]
+    },
+    {
+      "id": "native_defined_source_window_clusters",
+      "dataset": "MGH 去除分期导出差异屏蔽",
+      "method": "人工窗口＋原合并规则（共同已知）",
+      "scope": "native_defined",
+      "n": 993,
+      "valid": 993,
+      "correct": 950,
+      "mae": 0.9251831701033846,
+      "balanced": 0.9557983452959777,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9514265326818543,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_unknown_audit.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          140,
+          1,
+          0,
+          0
+        ],
+        [
+          10,
+          272,
+          4,
+          0
+        ],
+        [
+          0,
+          11,
+          405,
+          5
+        ],
+        [
+          0,
+          0,
+          12,
+          133
+        ]
+      ]
+    },
+    {
+      "id": "native_defined_source_event_onset_sleep",
+      "dataset": "MGH 去除分期导出差异屏蔽",
+      "method": "人工事件起点（共同已知睡眠）",
+      "scope": "native_defined",
+      "n": 993,
+      "valid": 993,
+      "correct": 940,
+      "mae": 0.9193828727893093,
+      "balanced": 0.9498202984199536,
+      "majority": 0.42396777442094663,
+      "coverage": 0.9514265326818543,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/mgh_unknown_audit.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          139,
+          2,
+          0,
+          0
+        ],
+        [
+          14,
+          268,
+          4,
+          0
+        ],
+        [
+          0,
+          13,
+          398,
+          10
+        ],
+        [
+          0,
+          0,
+          10,
+          135
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_raw_automatic",
+      "dataset": "SHHS 开发组",
+      "method": "同一预测对照原XML参考",
+      "scope": "仅更换参考",
+      "n": 795,
+      "valid": 795,
+      "correct": 237,
+      "mae": 20.44896929200431,
+      "balanced": 0.46915155239318895,
+      "majority": null,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.2644056901513042,
+        0.33206142877718564
+      ],
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          74,
+          40,
+          2,
+          0,
+          0
+        ],
+        [
+          58,
+          145,
+          50,
+          1,
+          0
+        ],
+        [
+          24,
+          120,
+          134,
+          140,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_raw_manual_sleep_previous",
+      "dataset": "SHHS 开发组",
+      "method": "同一预测对照原XML参考",
+      "scope": "仅更换参考",
+      "n": 795,
+      "valid": 795,
+      "correct": 232,
+      "mae": 20.543712220231594,
+      "balanced": 0.4665472876152814,
+      "majority": null,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.2587869200986015,
+        0.32674506461635167
+      ],
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          76,
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          57,
+          146,
+          51,
+          0,
+          0
+        ],
+        [
+          26,
+          120,
+          138,
+          134,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_raw_model_window_clusters",
+      "dataset": "SHHS 开发组",
+      "method": "模型窗口＋人工睡眠（共同已知），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 795,
+      "valid": 795,
+      "correct": 232,
+      "mae": 20.543712220231594,
+      "balanced": 0.4665472876152814,
+      "majority": null,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          76,
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          57,
+          146,
+          51,
+          0,
+          0
+        ],
+        [
+          26,
+          120,
+          138,
+          134,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_raw_source_window_clusters",
+      "dataset": "SHHS 开发组",
+      "method": "人工窗口＋原合并规则（共同已知），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 795,
+      "valid": 795,
+      "correct": 691,
+      "mae": 6.4076216536396355,
+      "balanced": 0.9195995567374735,
+      "majority": null,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.84643937914877,
+        0.8916562889165629
+      ],
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          112,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          31,
+          223,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          67,
+          349,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_raw_source_event_onset_sleep",
+      "dataset": "SHHS 开发组",
+      "method": "人工事件起点（共同已知睡眠），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 795,
+      "valid": 795,
+      "correct": 693,
+      "mae": 5.8894400653974,
+      "balanced": 0.9211694719173963,
+      "majority": null,
+      "coverage": 0.9835547975180532,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.8493640671712995,
+        0.8942201565327755
+      ],
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          111,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          228,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          69,
+          347,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_raw_automatic",
+      "dataset": "MESA",
+      "method": "同一预测对照原XML参考",
+      "scope": "仅更换参考",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 938,
+      "mae": 10.135021768523368,
+      "balanced": 0.5483495381394523,
+      "majority": null,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.47705442902881534,
+        0.5229455709711847
+      ],
+      "confusion": [
+        [
+          70,
+          22,
+          13,
+          0,
+          0
+        ],
+        [
+          133,
+          276,
+          99,
+          17,
+          0
+        ],
+        [
+          47,
+          241,
+          293,
+          176,
+          0
+        ],
+        [
+          10,
+          56,
+          122,
+          299,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_raw_manual_sleep_previous",
+      "dataset": "MESA",
+      "method": "同一预测对照原XML参考",
+      "scope": "仅更换参考",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 944,
+      "mae": 10.338183457870507,
+      "balanced": 0.5574034903076647,
+      "majority": null,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.4807897545357524,
+        0.5266808964781217
+      ],
+      "confusion": [
+        [
+          74,
+          23,
+          8,
+          0,
+          0
+        ],
+        [
+          144,
+          267,
+          96,
+          18,
+          0
+        ],
+        [
+          59,
+          223,
+          303,
+          172,
+          0
+        ],
+        [
+          14,
+          53,
+          120,
+          300,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_raw_model_window_clusters",
+      "dataset": "MESA",
+      "method": "模型窗口＋人工睡眠（共同已知），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 944,
+      "mae": 10.338183457870507,
+      "balanced": 0.5574034903076647,
+      "majority": null,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          74,
+          23,
+          8,
+          0,
+          0
+        ],
+        [
+          144,
+          267,
+          96,
+          18,
+          0
+        ],
+        [
+          59,
+          223,
+          303,
+          172,
+          0
+        ],
+        [
+          14,
+          53,
+          120,
+          300,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_raw_source_window_clusters",
+      "dataset": "MESA",
+      "method": "人工窗口＋原合并规则（共同已知），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1830,
+      "mae": 0.6312044472699558,
+      "balanced": 0.977559693504347,
+      "majority": null,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.9695837780149413,
+        0.9829242262540021
+      ],
+      "confusion": [
+        [
+          103,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          524,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          736,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          20,
+          467,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_raw_source_event_onset_sleep",
+      "dataset": "MESA",
+      "method": "人工事件起点（共同已知睡眠），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1852,
+      "mae": 0.25840953437627123,
+      "balanced": 0.9872797768075517,
+      "majority": null,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.9829242262540021,
+        0.9925293489861259
+      ],
+      "confusion": [
+        [
+          103,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          522,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          745,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          482,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_raw_automatic",
+      "dataset": "MrOS 访视1",
+      "method": "同一预测对照原XML参考",
+      "scope": "仅更换参考",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 1568,
+      "mae": 7.859404895501563,
+      "balanced": 0.5998135890602594,
+      "majority": null,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.5608583055863855,
+        0.5993433222345542
+      ],
+      "confusion": [
+        [
+          78,
+          47,
+          13,
+          8,
+          0
+        ],
+        [
+          153,
+          551,
+          255,
+          37,
+          0
+        ],
+        [
+          15,
+          199,
+          530,
+          312,
+          0
+        ],
+        [
+          1,
+          12,
+          83,
+          409,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_raw_manual_sleep_previous",
+      "dataset": "MrOS 访视1",
+      "method": "同一预测对照原XML参考",
+      "scope": "仅更换参考",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 1533,
+      "mae": 8.345159090424202,
+      "balanced": 0.5993268655550156,
+      "majority": null,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.5479097299297078,
+        0.5860247872733999
+      ],
+      "confusion": [
+        [
+          82,
+          42,
+          13,
+          9,
+          0
+        ],
+        [
+          180,
+          521,
+          259,
+          36,
+          0
+        ],
+        [
+          20,
+          181,
+          512,
+          343,
+          0
+        ],
+        [
+          1,
+          16,
+          70,
+          418,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_raw_model_window_clusters",
+      "dataset": "MrOS 访视1",
+      "method": "模型窗口＋人工睡眠（共同已知），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 1533,
+      "mae": 8.345159090424202,
+      "balanced": 0.5993268655550156,
+      "majority": null,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          82,
+          42,
+          13,
+          9,
+          0
+        ],
+        [
+          180,
+          521,
+          259,
+          36,
+          0
+        ],
+        [
+          20,
+          181,
+          512,
+          343,
+          0
+        ],
+        [
+          1,
+          16,
+          70,
+          418,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_raw_source_window_clusters",
+      "dataset": "MrOS 访视1",
+      "method": "人工窗口＋原合并规则（共同已知），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 2543,
+      "mae": 0.90560023401283,
+      "balanced": 0.9439842685322749,
+      "majority": null,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.9322974472807991,
+        0.9493155752867185
+      ],
+      "confusion": [
+        [
+          146,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          974,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          68,
+          987,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          68,
+          436,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_raw_source_event_onset_sleep",
+      "dataset": "MrOS 访视1",
+      "method": "人工事件起点（共同已知睡眠），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 2487,
+      "mae": 1.2287273144106423,
+      "balanced": 0.9252451977125423,
+      "majority": null,
+      "coverage": 0.9970336853963517,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.9100998890122086,
+        0.9293377728449871
+      ],
+      "confusion": [
+        [
+          146,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          26,
+          970,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          98,
+          956,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          89,
+          415,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_raw_automatic",
+      "dataset": "MrOS 访视2",
+      "method": "同一预测对照原XML参考",
+      "scope": "仅更换参考",
+      "n": 914,
+      "valid": 914,
+      "correct": 464,
+      "mae": 9.166674144289093,
+      "balanced": 0.5611606259390511,
+      "majority": null,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.474808533916849,
+        0.5404814004376368
+      ],
+      "confusion": [
+        [
+          51,
+          38,
+          8,
+          2,
+          0
+        ],
+        [
+          41,
+          199,
+          125,
+          42,
+          0
+        ],
+        [
+          7,
+          48,
+          139,
+          120,
+          0
+        ],
+        [
+          0,
+          2,
+          17,
+          75,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_raw_manual_sleep_previous",
+      "dataset": "MrOS 访视2",
+      "method": "同一预测对照原XML参考",
+      "scope": "仅更换参考",
+      "n": 914,
+      "valid": 914,
+      "correct": 466,
+      "mae": 9.741092245019283,
+      "balanced": 0.5829460726973941,
+      "majority": null,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.47702407002188185,
+        0.5437636761487965
+      ],
+      "confusion": [
+        [
+          57,
+          34,
+          5,
+          3,
+          0
+        ],
+        [
+          52,
+          186,
+          127,
+          42,
+          0
+        ],
+        [
+          8,
+          44,
+          144,
+          118,
+          0
+        ],
+        [
+          0,
+          3,
+          12,
+          79,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_raw_model_window_clusters",
+      "dataset": "MrOS 访视2",
+      "method": "模型窗口＋人工睡眠（共同已知），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 914,
+      "valid": 914,
+      "correct": 466,
+      "mae": 9.741092245019283,
+      "balanced": 0.5829460726973941,
+      "majority": null,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          57,
+          34,
+          5,
+          3,
+          0
+        ],
+        [
+          52,
+          186,
+          127,
+          42,
+          0
+        ],
+        [
+          8,
+          44,
+          144,
+          118,
+          0
+        ],
+        [
+          0,
+          3,
+          12,
+          79,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_raw_source_window_clusters",
+      "dataset": "MrOS 访视2",
+      "method": "人工窗口＋原合并规则（共同已知），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 914,
+      "valid": 914,
+      "correct": 895,
+      "mae": 0.2748150281754304,
+      "balanced": 0.972374621785111,
+      "majority": null,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.9693654266958425,
+        0.9879649890590809
+      ],
+      "confusion": [
+        [
+          99,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          404,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          305,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          87,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_raw_source_event_onset_sleep",
+      "dataset": "MrOS 访视2",
+      "method": "人工事件起点（共同已知睡眠），原XML参考",
+      "scope": "原XML命名A/H诊断对照",
+      "n": 914,
+      "valid": 914,
+      "correct": 906,
+      "mae": 0.12257885337363526,
+      "balanced": 0.9880403848759994,
+      "majority": null,
+      "coverage": 0.9993936792975844,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json",
+      "confidence95": [
+        0.9857768052516411,
+        0.9967177242888403
+      ],
+      "confusion": [
+        [
+          99,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          407,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          309,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          91,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "India_official_pressure_original_automatic",
+      "dataset": "印度 鼻压（官方83夜）",
+      "method": "全自动模型",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 48,
+      "mae": 10.62195327271422,
+      "balanced": 0.5741502192982456,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          8,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          9,
+          5,
+          2
+        ],
+        [
+          2,
+          7,
+          10,
+          1
+        ],
+        [
+          1,
+          2,
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "India_official_pressure_model_with_manual_sleep",
+      "dataset": "印度 鼻压（官方83夜）",
+      "method": "人工睡眠＋模型事件",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 48,
+      "mae": 10.78611769790962,
+      "balanced": 0.5828673245614034,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          8,
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          8,
+          5,
+          2
+        ],
+        [
+          2,
+          5,
+          13,
+          0
+        ],
+        [
+          1,
+          5,
+          7,
+          19
+        ]
+      ]
+    },
+    {
+      "id": "India_official_pressure_manual_windows_original_all_AH_scope",
+      "dataset": "印度 鼻压（官方83夜）",
+      "method": "原全A/H窗口＋原合并规则",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 59,
+      "mae": 8.489523502921882,
+      "balanced": 0.6805372807017545,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          0,
+          4,
+          1
+        ],
+        [
+          2,
+          10,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          16,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "India_official_pressure_manual_windows_AHI_reference_sleep_event_scope",
+      "dataset": "印度 鼻压（官方83夜）",
+      "method": "旧AHI睡眠事件范围窗口＋原合并规则",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 59,
+      "mae": 8.602094633717408,
+      "balanced": 0.6805372807017545,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          0,
+          4,
+          1
+        ],
+        [
+          2,
+          10,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          16,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "India_official_pressure_manual_event_onset_in_sleep",
+      "dataset": "印度 鼻压（官方83夜）",
+      "method": "人工事件起点（人工睡眠内）",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 60,
+      "mae": 7.9807321512264195,
+      "balanced": 0.6890076754385965,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          11,
+          1,
+          6
+        ],
+        [
+          1,
+          2,
+          15,
+          2
+        ],
+        [
+          1,
+          1,
+          3,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "India_official_thermal_original_automatic",
+      "dataset": "印度 热敏（官方83夜）",
+      "method": "全自动模型",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 36,
+      "mae": 13.55764821825243,
+      "balanced": 0.4573464912280702,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          3,
+          1,
+          1
+        ],
+        [
+          6,
+          8,
+          3,
+          2
+        ],
+        [
+          3,
+          8,
+          9,
+          0
+        ],
+        [
+          2,
+          6,
+          12,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "India_official_thermal_model_with_manual_sleep",
+      "dataset": "印度 热敏（官方83夜）",
+      "method": "人工睡眠＋模型事件",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 36,
+      "mae": 13.487568596032746,
+      "balanced": 0.45200109649122805,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          3,
+          2,
+          0
+        ],
+        [
+          7,
+          7,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          9,
+          0
+        ],
+        [
+          2,
+          9,
+          8,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "India_official_thermal_manual_windows_original_all_AH_scope",
+      "dataset": "印度 热敏（官方83夜）",
+      "method": "原全A/H窗口＋原合并规则",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 59,
+      "mae": 8.489523502921882,
+      "balanced": 0.6805372807017545,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          0,
+          4,
+          1
+        ],
+        [
+          2,
+          10,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          16,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "India_official_thermal_manual_windows_AHI_reference_sleep_event_scope",
+      "dataset": "印度 热敏（官方83夜）",
+      "method": "旧AHI睡眠事件范围窗口＋原合并规则",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 59,
+      "mae": 8.602094633717408,
+      "balanced": 0.6805372807017545,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          0,
+          4,
+          1
+        ],
+        [
+          2,
+          10,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          16,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "India_official_thermal_manual_event_onset_in_sleep",
+      "dataset": "印度 热敏（官方83夜）",
+      "method": "人工事件起点（人工睡眠内）",
+      "scope": "official_PSG_AHI",
+      "n": 83,
+      "valid": 83,
+      "correct": 60,
+      "mae": 7.9807321512264195,
+      "balanced": 0.6890076754385965,
+      "majority": 0.3855421686746988,
+      "coverage": 0.8370714516426726,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          7,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          11,
+          1,
+          6
+        ],
+        [
+          1,
+          2,
+          15,
+          2
+        ],
+        [
+          1,
+          1,
+          3,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_pressure_original_automatic",
+      "dataset": "印度 鼻压（工作表88夜）",
+      "method": "全自动模型",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 57,
+      "mae": 7.978845033482798,
+      "balanced": 0.6829954954954955,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          8,
+          6,
+          0
+        ],
+        [
+          2,
+          7,
+          14,
+          1
+        ],
+        [
+          0,
+          3,
+          10,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_pressure_model_with_manual_sleep",
+      "dataset": "印度 鼻压（工作表88夜）",
+      "method": "人工睡眠＋模型事件",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 57,
+      "mae": 8.076571447618953,
+      "balanced": 0.6903153153153153,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          8,
+          5,
+          0
+        ],
+        [
+          2,
+          6,
+          16,
+          0
+        ],
+        [
+          0,
+          4,
+          11,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_pressure_manual_windows_original_all_AH_scope",
+      "dataset": "印度 鼻压（工作表88夜）",
+      "method": "原全A/H窗口＋原合并规则",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 79,
+      "mae": 2.85651137328519,
+      "balanced": 0.9193412162162162,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          21,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_pressure_manual_windows_AHI_reference_sleep_event_scope",
+      "dataset": "印度 鼻压（工作表88夜）",
+      "method": "旧AHI睡眠事件范围窗口＋原合并规则",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 79,
+      "mae": 3.0243954789195793,
+      "balanced": 0.9193412162162162,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          21,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_pressure_manual_event_onset_in_sleep",
+      "dataset": "印度 鼻压（工作表88夜）",
+      "method": "人工事件起点（人工睡眠内）",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 82,
+      "mae": 1.4873983124382086,
+      "balanced": 0.9273008804258804,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          10,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          22,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_thermal_original_automatic",
+      "dataset": "印度 热敏（工作表88夜）",
+      "method": "全自动模型",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 44,
+      "mae": 11.587119861107045,
+      "balanced": 0.5734157452907453,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          10,
+          1,
+          0,
+          0
+        ],
+        [
+          5,
+          9,
+          2,
+          0
+        ],
+        [
+          3,
+          11,
+          10,
+          0
+        ],
+        [
+          1,
+          6,
+          15,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_thermal_model_with_manual_sleep",
+      "dataset": "印度 热敏（工作表88夜）",
+      "method": "人工睡眠＋模型事件",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 39,
+      "mae": 11.580565933907764,
+      "balanced": 0.5182355651105651,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          10,
+          1,
+          0,
+          0
+        ],
+        [
+          6,
+          7,
+          3,
+          0
+        ],
+        [
+          5,
+          10,
+          9,
+          0
+        ],
+        [
+          1,
+          9,
+          14,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_thermal_manual_windows_original_all_AH_scope",
+      "dataset": "印度 热敏（工作表88夜）",
+      "method": "原全A/H窗口＋原合并规则",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 79,
+      "mae": 2.85651137328519,
+      "balanced": 0.9193412162162162,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          21,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_thermal_manual_windows_AHI_reference_sleep_event_scope",
+      "dataset": "印度 热敏（工作表88夜）",
+      "method": "旧AHI睡眠事件范围窗口＋原合并规则",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 79,
+      "mae": 3.0243954789195793,
+      "balanced": 0.9193412162162162,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          21,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "India_worksheet_thermal_manual_event_onset_in_sleep",
+      "dataset": "印度 热敏（工作表88夜）",
+      "method": "人工事件起点（人工睡眠内）",
+      "scope": "worksheet_sleep_event_AHI",
+      "n": 88,
+      "valid": 88,
+      "correct": 82,
+      "mae": 1.4873983124382086,
+      "balanced": 0.9273008804258804,
+      "majority": 0.42045454545454547,
+      "coverage": 0.8360569026625173,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          10,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          22,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_pressure_original_automatic",
+      "dataset": "伊朗 鼻压（对齐66夜）",
+      "method": "全自动模型",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 52,
+      "mae": 2.4453089159718298,
+      "balanced": 0.6357039187227866,
+      "majority": 0.803030303030303,
+      "coverage": 0.627306482668103,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          47,
+          5,
+          0,
+          1
+        ],
+        [
+          8,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_pressure_model_with_manual_sleep",
+      "dataset": "伊朗 鼻压（对齐66夜）",
+      "method": "人工睡眠＋模型事件",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 55,
+      "mae": 2.490269052362301,
+      "balanced": 0.7220609579100146,
+      "majority": 0.803030303030303,
+      "coverage": 0.627306482668103,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          48,
+          4,
+          0,
+          1
+        ],
+        [
+          6,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_pressure_manual_windows_original_all_AH_scope",
+      "dataset": "伊朗 鼻压（对齐66夜）",
+      "method": "原全A/H窗口＋原合并规则",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 58,
+      "mae": 1.10264883016377,
+      "balanced": 0.7213352685050798,
+      "majority": 0.803030303030303,
+      "coverage": 0.627306482668103,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          52,
+          1,
+          0,
+          0
+        ],
+        [
+          7,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_pressure_manual_windows_AHI_reference_sleep_event_scope",
+      "dataset": "伊朗 鼻压（对齐66夜）",
+      "method": "旧AHI睡眠事件范围窗口＋原合并规则",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 58,
+      "mae": 1.0610401245398715,
+      "balanced": 0.7213352685050798,
+      "majority": 0.803030303030303,
+      "coverage": 0.627306482668103,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          52,
+          1,
+          0,
+          0
+        ],
+        [
+          7,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_pressure_manual_event_onset_in_sleep",
+      "dataset": "伊朗 鼻压（对齐66夜）",
+      "method": "人工事件起点（人工睡眠内）",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 55,
+      "mae": 1.3771250447976715,
+      "balanced": 0.6059506531204645,
+      "majority": 0.803030303030303,
+      "coverage": 0.627306482668103,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          52,
+          1,
+          0,
+          0
+        ],
+        [
+          10,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_thermal_original_automatic",
+      "dataset": "伊朗 热敏（对齐66夜）",
+      "method": "全自动模型",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 51,
+      "mae": 2.336737011128992,
+      "balanced": 0.5101596516690856,
+      "majority": 0.803030303030303,
+      "coverage": 0.6412654854107465,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          50,
+          2,
+          0,
+          1
+        ],
+        [
+          12,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_thermal_model_with_manual_sleep",
+      "dataset": "伊朗 热敏（对齐66夜）",
+      "method": "人工睡眠＋模型事件",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 52,
+      "mae": 2.879600269765841,
+      "balanced": 0.5195936139332366,
+      "majority": 0.803030303030303,
+      "coverage": 0.6412654854107465,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          51,
+          1,
+          0,
+          1
+        ],
+        [
+          12,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_thermal_manual_windows_original_all_AH_scope",
+      "dataset": "伊朗 热敏（对齐66夜）",
+      "method": "原全A/H窗口＋原合并规则",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 59,
+      "mae": 1.0547506158120332,
+      "balanced": 0.7597968069666183,
+      "majority": 0.803030303030303,
+      "coverage": 0.6412654854107465,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          52,
+          1,
+          0,
+          0
+        ],
+        [
+          6,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_thermal_manual_windows_AHI_reference_sleep_event_scope",
+      "dataset": "伊朗 热敏（对齐66夜）",
+      "method": "旧AHI睡眠事件范围窗口＋原合并规则",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 59,
+      "mae": 1.0116928685603441,
+      "balanced": 0.7597968069666183,
+      "majority": 0.803030303030303,
+      "coverage": 0.6412654854107465,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          52,
+          1,
+          0,
+          0
+        ],
+        [
+          6,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Iran_aligned_thermal_manual_event_onset_in_sleep",
+      "dataset": "伊朗 热敏（对齐66夜）",
+      "method": "人工事件起点（人工睡眠内）",
+      "scope": "source_sleep_event_AHI",
+      "n": 66,
+      "valid": 66,
+      "correct": 55,
+      "mae": 1.3298339800194399,
+      "balanced": 0.6059506531204645,
+      "majority": 0.803030303030303,
+      "coverage": 0.6412654854107465,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          52,
+          1,
+          0,
+          0
+        ],
+        [
+          10,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_panel_original_automatic",
+      "dataset": "PSG-IPA 12人评分中位数",
+      "method": "全自动模型",
+      "scope": "median_12_human_raters",
+      "n": 5,
+      "valid": 5,
+      "correct": 1,
+      "mae": 10.097835272892386,
+      "balanced": 0.16666666666666666,
+      "majority": 0.4,
+      "coverage": 0.358380851475673,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_panel_model_with_manual_sleep",
+      "dataset": "PSG-IPA 12人评分中位数",
+      "method": "人工睡眠＋模型事件",
+      "scope": "median_12_human_raters",
+      "n": 5,
+      "valid": 5,
+      "correct": 1,
+      "mae": 9.62174336329156,
+      "balanced": 0.16666666666666666,
+      "majority": 0.4,
+      "coverage": 0.358380851475673,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_panel_manual_windows_original_all_AH_scope",
+      "dataset": "PSG-IPA 12人评分中位数",
+      "method": "原全A/H窗口＋原合并规则",
+      "scope": "median_12_human_raters",
+      "n": 5,
+      "valid": 5,
+      "correct": 2,
+      "mae": 9.847450270416505,
+      "balanced": 0.3333333333333333,
+      "majority": 0.4,
+      "coverage": 0.358380851475673,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_panel_manual_windows_AHI_reference_sleep_event_scope",
+      "dataset": "PSG-IPA 12人评分中位数",
+      "method": "旧AHI睡眠事件范围窗口＋原合并规则",
+      "scope": "median_12_human_raters",
+      "n": 5,
+      "valid": 5,
+      "correct": 2,
+      "mae": 9.847450270416505,
+      "balanced": 0.3333333333333333,
+      "majority": 0.4,
+      "coverage": 0.358380851475673,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_panel_manual_event_onset_in_sleep",
+      "dataset": "PSG-IPA 12人评分中位数",
+      "method": "人工事件起点（人工睡眠内）",
+      "scope": "median_12_human_raters",
+      "n": 5,
+      "valid": 5,
+      "correct": 2,
+      "mae": 9.579669733049155,
+      "balanced": 0.3333333333333333,
+      "majority": 0.4,
+      "coverage": 0.358380851475673,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_clinical_original_automatic",
+      "dataset": "PSG-IPA 原临床评分",
+      "method": "全自动模型",
+      "scope": "original_clinical_scoring",
+      "n": 5,
+      "valid": 5,
+      "correct": 3,
+      "mae": 6.040016794977872,
+      "balanced": 0.5,
+      "majority": 0.4,
+      "coverage": 0.5074618984594087,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_clinical_model_with_manual_sleep",
+      "dataset": "PSG-IPA 原临床评分",
+      "method": "人工睡眠＋模型事件",
+      "scope": "original_clinical_scoring",
+      "n": 5,
+      "valid": 5,
+      "correct": 3,
+      "mae": 4.861328899394689,
+      "balanced": 0.5,
+      "majority": 0.4,
+      "coverage": 0.5074618984594087,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_clinical_manual_windows_original_all_AH_scope",
+      "dataset": "PSG-IPA 原临床评分",
+      "method": "原全A/H窗口＋原合并规则",
+      "scope": "original_clinical_scoring",
+      "n": 5,
+      "valid": 5,
+      "correct": 3,
+      "mae": 5.015314169418481,
+      "balanced": 0.5,
+      "majority": 0.4,
+      "coverage": 0.5074618984594087,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_clinical_manual_windows_AHI_reference_sleep_event_scope",
+      "dataset": "PSG-IPA 原临床评分",
+      "method": "旧AHI睡眠事件范围窗口＋原合并规则",
+      "scope": "original_clinical_scoring",
+      "n": 5,
+      "valid": 5,
+      "correct": 3,
+      "mae": 5.015314169418481,
+      "balanced": 0.5,
+      "majority": 0.4,
+      "coverage": 0.5074618984594087,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "IPA_clinical_manual_event_onset_in_sleep",
+      "dataset": "PSG-IPA 原临床评分",
+      "method": "人工事件起点（人工睡眠内）",
+      "scope": "original_clinical_scoring",
+      "n": 5,
+      "valid": 5,
+      "correct": 3,
+      "mae": 5.452340369751268,
+      "balanced": 0.5,
+      "majority": 0.4,
+      "coverage": 0.5074618984594087,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/window_oracle/extra_dataset_aggregate.json",
+      "confidence95": null,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_raw_direct_full_sleep",
+      "dataset": "SHHS 开发组",
+      "method": "原XML完整命名A/H",
+      "scope": "完整事件 / 完整人工睡眠",
+      "n": 795,
+      "valid": 795,
+      "correct": 228,
+      "mae": 19.51593068484007,
+      "balanced": 0.34853462234893595,
+      "majority": 0.38616352201257864,
+      "coverage": null,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.2553184865265891,
+        0.31891356932782067
+      ],
+      "confusion": [
+        [
+          7,
+          74,
+          37,
+          10,
+          0
+        ],
+        [
+          0,
+          42,
+          171,
+          94,
+          0
+        ],
+        [
+          0,
+          0,
+          46,
+          181,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          133,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "SHHS_development_adjusted_direct_full_sleep",
+      "dataset": "SHHS 开发组",
+      "method": "调整后XML完整事件",
+      "scope": "完整事件 / 完整人工睡眠",
+      "n": 795,
+      "valid": 795,
+      "correct": 687,
+      "mae": 1.8652604945671527,
+      "balanced": 0.8708372216702412,
+      "majority": 0.38616352201257864,
+      "coverage": null,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.8385876418663304,
+        0.8877715034892845
+      ],
+      "confusion": [
+        [
+          112,
+          14,
+          2,
+          0,
+          0
+        ],
+        [
+          15,
+          268,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          184,
+          23,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          123,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_raw_direct_full_sleep",
+      "dataset": "MESA",
+      "method": "原XML完整命名A/H",
+      "scope": "完整事件 / 完整人工睡眠",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1094,
+      "mae": 8.797383816953811,
+      "balanced": 0.5541846160780548,
+      "majority": 0.3094983991462113,
+      "coverage": null,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.5613660618996799,
+        0.6045891141942369
+      ],
+      "confusion": [
+        [
+          77,
+          109,
+          9,
+          0,
+          0
+        ],
+        [
+          16,
+          313,
+          229,
+          22,
+          0
+        ],
+        [
+          12,
+          87,
+          353,
+          114,
+          0
+        ],
+        [
+          0,
+          16,
+          166,
+          351,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_adjusted_direct_full_sleep",
+      "dataset": "MESA",
+      "method": "调整后XML完整事件",
+      "scope": "完整事件 / 完整人工睡眠",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1394,
+      "mae": 3.8309742498011596,
+      "balanced": 0.7852151277532495,
+      "majority": 0.3094983991462113,
+      "coverage": null,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.724119530416222,
+        0.7630736392742796
+      ],
+      "confusion": [
+        [
+          195,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          130,
+          450,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          197,
+          368,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          152,
+          381,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_raw_direct_full_sleep",
+      "dataset": "MrOS 访视1",
+      "method": "原XML完整命名A/H",
+      "scope": "完整事件 / 完整人工睡眠",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 1668,
+      "mae": 6.44882966388652,
+      "balanced": 0.5713001428854261,
+      "majority": 0.33370329263780985,
+      "coverage": null,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.5985941546429893,
+        0.6355900850906401
+      ],
+      "confusion": [
+        [
+          102,
+          199,
+          7,
+          0,
+          0
+        ],
+        [
+          26,
+          597,
+          265,
+          14,
+          0
+        ],
+        [
+          12,
+          181,
+          562,
+          84,
+          0
+        ],
+        [
+          6,
+          19,
+          222,
+          407,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros1_adjusted_direct_full_sleep",
+      "dataset": "MrOS 访视1",
+      "method": "调整后XML完整事件",
+      "scope": "完整事件 / 完整人工睡眠",
+      "n": 2703,
+      "valid": 2703,
+      "correct": 2429,
+      "mae": 1.9391872252784557,
+      "balanced": 0.9071040915058877,
+      "majority": 0.33370329263780985,
+      "coverage": null,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.8879023307436182,
+        0.9097299297077321
+      ],
+      "confusion": [
+        [
+          290,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          49,
+          812,
+          41,
+          0,
+          0
+        ],
+        [
+          9,
+          66,
+          719,
+          45,
+          0
+        ],
+        [
+          5,
+          2,
+          39,
+          608,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_raw_direct_full_sleep",
+      "dataset": "MrOS 访视2",
+      "method": "原XML完整命名A/H",
+      "scope": "完整事件 / 完整人工睡眠",
+      "n": 914,
+      "valid": 914,
+      "correct": 498,
+      "mae": 8.085484730125922,
+      "balanced": 0.5376538681366496,
+      "majority": 0.3227571115973742,
+      "coverage": null,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.513101750547046,
+        0.5765864332603938
+      ],
+      "confusion": [
+        [
+          54,
+          40,
+          2,
+          0,
+          0
+        ],
+        [
+          39,
+          209,
+          47,
+          0,
+          0
+        ],
+        [
+          4,
+          126,
+          152,
+          11,
+          0
+        ],
+        [
+          2,
+          32,
+          113,
+          83,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mros2_adjusted_direct_full_sleep",
+      "dataset": "MrOS 访视2",
+      "method": "调整后XML完整事件",
+      "scope": "完整事件 / 完整人工睡眠",
+      "n": 914,
+      "valid": 914,
+      "correct": 752,
+      "mae": 2.2863124711807945,
+      "balanced": 0.8507878501311615,
+      "majority": 0.3227571115973742,
+      "coverage": null,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.7975929978118161,
+        0.8468271334792122
+      ],
+      "confusion": [
+        [
+          96,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          40,
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          72,
+          219,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          48,
+          182,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mesa_adjusted_matched_source_event_onset_sleep",
+      "dataset": "MESA 同域对照",
+      "method": "调整后事件：起点落入",
+      "scope": "同一已知可观察人工睡眠",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1390,
+      "mae": 3.9141828155041924,
+      "balanced": 0.7833769638145811,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.7214514407684098,
+        0.7609391675560299
+      ],
+      "confusion": [
+        [
+          195,
+          0,
+          0,
+          0
+        ],
+        [
+          131,
+          449,
+          0,
+          0
+        ],
+        [
+          0,
+          197,
+          368,
+          1
+        ],
+        [
+          0,
+          0,
+          155,
+          378
+        ]
+      ]
+    },
+    {
+      "id": "mesa_adjusted_matched_source_event_intersects_sleep",
+      "dataset": "MESA 同域对照",
+      "method": "调整后事件：与睡眠相交",
+      "scope": "同一已知可观察人工睡眠",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1393,
+      "mae": 3.827627993229482,
+      "balanced": 0.7847020521538037,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.7235859124866596,
+        0.7625400213447172
+      ],
+      "confusion": [
+        [
+          195,
+          0,
+          0,
+          0
+        ],
+        [
+          131,
+          449,
+          0,
+          0
+        ],
+        [
+          0,
+          194,
+          371,
+          1
+        ],
+        [
+          0,
+          0,
+          155,
+          378
+        ]
+      ]
+    },
+    {
+      "id": "mesa_adjusted_matched_source_event_midpoint_sleep",
+      "dataset": "MESA 同域对照",
+      "method": "调整后事件：中点落入",
+      "scope": "同一已知可观察人工睡眠",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1358,
+      "mae": 4.160060087081421,
+      "balanced": 0.7691745606356721,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.7043756670224119,
+        0.7443970117395945
+      ],
+      "confusion": [
+        [
+          195,
+          0,
+          0,
+          0
+        ],
+        [
+          140,
+          440,
+          0,
+          0
+        ],
+        [
+          0,
+          214,
+          351,
+          1
+        ],
+        [
+          0,
+          0,
+          161,
+          372
+        ]
+      ]
+    },
+    {
+      "id": "mesa_adjusted_matched_source_window_clusters",
+      "dataset": "MESA 同域对照",
+      "method": "调整后窗口＋原合并",
+      "scope": "同一已知可观察人工睡眠",
+      "n": 1874,
+      "valid": 1874,
+      "correct": 1350,
+      "mae": 4.44679276520315,
+      "balanced": 0.7654175775678612,
+      "majority": 0.3094983991462113,
+      "coverage": 0.9898475535734822,
+      "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/adjusted_xml_audit.json",
+      "confidence95": [
+        0.69957310565635,
+        0.7395944503735326
+      ],
+      "confusion": [
+        [
+          195,
+          0,
+          0,
+          0
+        ],
+        [
+          137,
+          443,
+          0,
+          0
+        ],
+        [
+          0,
+          218,
+          347,
+          1
+        ],
+        [
+          0,
+          0,
+          168,
+          365
+        ]
+      ]
+    }
+  ],
+  "main": [
+    {
+      "dataset": "SHHS 开发组",
+      "auto": "SHHS_development_original_auto",
+      "manual": "SHHS_development_manual_sleep",
+      "note": "选模开发组，非独立测试"
+    },
+    {
+      "dataset": "MESA",
+      "auto": "mesa_original_auto",
+      "manual": "mesa_manual_sleep",
+      "note": "历史外部评估，官方AHI参考"
+    },
+    {
+      "dataset": "MrOS 访视1",
+      "auto": "mros1_original_auto",
+      "manual": "mros1_manual_sleep",
+      "note": "历史外部评估，官方AHI参考"
+    },
+    {
+      "dataset": "MrOS 访视2",
+      "auto": "mros2_original_auto",
+      "manual": "mros2_manual_sleep",
+      "note": "历史外部评估，官方AHI参考"
+    },
+    {
+      "dataset": "雅典 鼻压",
+      "auto": "athens_pressure_automatic",
+      "manual": "athens_pressure_manual_sleep_previous",
+      "note": "原始人工事件与分期重建参考"
+    },
+    {
+      "dataset": "雅典 热敏",
+      "auto": "athens_thermal_automatic",
+      "manual": "athens_thermal_manual_sleep_previous",
+      "note": "原始人工事件与分期重建参考"
+    },
+    {
+      "dataset": "MGH 气流",
+      "auto": "mgh_automatic",
+      "manual": "mgh_manual_sleep_previous",
+      "note": "原始人工事件与分期重建参考"
+    },
+    {
+      "dataset": "印度 鼻压（官方83夜）",
+      "auto": "India_official_pressure_original_automatic",
+      "manual": "India_official_pressure_model_with_manual_sleep",
+      "note": "官方AHI表；与工作表组重叠"
+    },
+    {
+      "dataset": "印度 热敏（官方83夜）",
+      "auto": "India_official_thermal_original_automatic",
+      "manual": "India_official_thermal_model_with_manual_sleep",
+      "note": "官方AHI表；与工作表组重叠"
+    },
+    {
+      "dataset": "印度 鼻压（工作表88夜）",
+      "auto": "India_worksheet_pressure_original_automatic",
+      "manual": "India_worksheet_pressure_model_with_manual_sleep",
+      "note": "工作表重建；包含官方83夜子集"
+    },
+    {
+      "dataset": "印度 热敏（工作表88夜）",
+      "auto": "India_worksheet_thermal_original_automatic",
+      "manual": "India_worksheet_thermal_model_with_manual_sleep",
+      "note": "工作表重建；包含官方83夜子集"
+    },
+    {
+      "dataset": "伊朗 鼻压（对齐66夜）",
+      "auto": "Iran_aligned_pressure_original_automatic",
+      "manual": "Iran_aligned_pressure_model_with_manual_sleep",
+      "note": "对齐后的66夜；仅正常/轻度"
+    },
+    {
+      "dataset": "伊朗 热敏（对齐66夜）",
+      "auto": "Iran_aligned_thermal_original_automatic",
+      "manual": "Iran_aligned_thermal_model_with_manual_sleep",
+      "note": "对齐后的66夜；仅正常/轻度"
+    },
+    {
+      "dataset": "PSG-IPA 12人评分中位数",
+      "auto": "IPA_panel_original_automatic",
+      "manual": "IPA_panel_model_with_manual_sleep",
+      "note": "5个原始夜；12人评分不增加样本数"
+    },
+    {
+      "dataset": "PSG-IPA 原临床评分",
+      "auto": "IPA_clinical_original_automatic",
+      "manual": "IPA_clinical_model_with_manual_sleep",
+      "note": "另一组5夜；原临床参考"
+    }
+  ],
+  "oracles": [
+    {
+      "dataset": "雅典 鼻压",
+      "model": "athens_pressure_model_window_clusters",
+      "window": "athens_pressure_source_window_clusters",
+      "events": "athens_pressure_source_event_onset_sleep",
+      "scope": "信号有效，人工事件和分期均已知",
+      "reference": "完整发布诊断段的人工重建AHI"
+    },
+    {
+      "dataset": "雅典 热敏",
+      "model": "athens_thermal_model_window_clusters",
+      "window": "athens_thermal_source_window_clusters",
+      "events": "athens_thermal_source_event_onset_sleep",
+      "scope": "信号有效，人工事件和分期均已知",
+      "reference": "完整发布诊断段的人工重建AHI"
+    },
+    {
+      "dataset": "MGH 注册已知范围",
+      "model": "mgh_model_window_clusters",
+      "window": "mgh_source_window_clusters",
+      "events": "mgh_source_event_onset_sleep",
+      "scope": "信号有效，人工事件和分期均已知",
+      "reference": "完整发布诊断段的人工重建AHI"
+    },
+    {
+      "dataset": "MGH 原人工分期范围",
+      "model": "geometric_AH_list_original_stage_scope_model_window_clusters",
+      "window": "geometric_AH_list_original_stage_scope_source_window_clusters",
+      "events": "geometric_AH_list_original_stage_scope_source_event_onset_sleep",
+      "scope": "原MAT已知分期范围；人工A/H几何敏感性",
+      "reference": "完整发布段人工重建AHI"
+    },
+    {
+      "dataset": "MGH 去除分期导出差异屏蔽",
+      "model": "native_defined_model_window_clusters",
+      "window": "native_defined_source_window_clusters",
+      "events": "native_defined_source_event_onset_sleep",
+      "scope": "保留真实未评分及未确定事件屏蔽",
+      "reference": "完整发布段人工重建AHI"
+    },
+    {
+      "dataset": "SHHS 开发组 原XML对照",
+      "model": "SHHS_development_raw_model_window_clusters",
+      "window": "SHHS_development_raw_source_window_clusters",
+      "events": "SHHS_development_raw_source_event_onset_sleep",
+      "scope": "按原XML命名A/H生成标签，保持同域",
+      "reference": "原XML全A/H重建，区别于官方AHI"
+    },
+    {
+      "dataset": "MESA 原XML对照",
+      "model": "mesa_raw_model_window_clusters",
+      "window": "mesa_raw_source_window_clusters",
+      "events": "mesa_raw_source_event_onset_sleep",
+      "scope": "按原XML命名A/H生成标签，保持同域",
+      "reference": "原XML全A/H重建，区别于官方AHI"
+    },
+    {
+      "dataset": "MrOS 访视1 原XML对照",
+      "model": "mros1_raw_model_window_clusters",
+      "window": "mros1_raw_source_window_clusters",
+      "events": "mros1_raw_source_event_onset_sleep",
+      "scope": "按原XML命名A/H生成标签，保持同域",
+      "reference": "原XML全A/H重建，区别于官方AHI"
+    },
+    {
+      "dataset": "MrOS 访视2 原XML对照",
+      "model": "mros2_raw_model_window_clusters",
+      "window": "mros2_raw_source_window_clusters",
+      "events": "mros2_raw_source_event_onset_sleep",
+      "scope": "按原XML命名A/H生成标签，保持同域",
+      "reference": "原XML全A/H重建，区别于官方AHI"
+    },
+    {
+      "dataset": "印度 鼻压（官方83夜）",
+      "model": "India_official_pressure_model_with_manual_sleep",
+      "window": "India_official_pressure_manual_windows_original_all_AH_scope",
+      "events": "India_official_pressure_manual_event_onset_in_sleep",
+      "scope": "保留原人工分期评估范围；源A/H几何诊断",
+      "reference": "official_PSG_AHI"
+    },
+    {
+      "dataset": "印度 热敏（官方83夜）",
+      "model": "India_official_thermal_model_with_manual_sleep",
+      "window": "India_official_thermal_manual_windows_original_all_AH_scope",
+      "events": "India_official_thermal_manual_event_onset_in_sleep",
+      "scope": "保留原人工分期评估范围；源A/H几何诊断",
+      "reference": "official_PSG_AHI"
+    },
+    {
+      "dataset": "印度 鼻压（工作表88夜）",
+      "model": "India_worksheet_pressure_model_with_manual_sleep",
+      "window": "India_worksheet_pressure_manual_windows_original_all_AH_scope",
+      "events": "India_worksheet_pressure_manual_event_onset_in_sleep",
+      "scope": "保留原人工分期评估范围；源A/H几何诊断",
+      "reference": "worksheet_sleep_event_AHI"
+    },
+    {
+      "dataset": "印度 热敏（工作表88夜）",
+      "model": "India_worksheet_thermal_model_with_manual_sleep",
+      "window": "India_worksheet_thermal_manual_windows_original_all_AH_scope",
+      "events": "India_worksheet_thermal_manual_event_onset_in_sleep",
+      "scope": "保留原人工分期评估范围；源A/H几何诊断",
+      "reference": "worksheet_sleep_event_AHI"
+    },
+    {
+      "dataset": "伊朗 鼻压（对齐66夜）",
+      "model": "Iran_aligned_pressure_model_with_manual_sleep",
+      "window": "Iran_aligned_pressure_manual_windows_original_all_AH_scope",
+      "events": "Iran_aligned_pressure_manual_event_onset_in_sleep",
+      "scope": "保留原人工分期评估范围；源A/H几何诊断",
+      "reference": "source_sleep_event_AHI"
+    },
+    {
+      "dataset": "伊朗 热敏（对齐66夜）",
+      "model": "Iran_aligned_thermal_model_with_manual_sleep",
+      "window": "Iran_aligned_thermal_manual_windows_original_all_AH_scope",
+      "events": "Iran_aligned_thermal_manual_event_onset_in_sleep",
+      "scope": "保留原人工分期评估范围；源A/H几何诊断",
+      "reference": "source_sleep_event_AHI"
+    },
+    {
+      "dataset": "PSG-IPA 12人评分中位数",
+      "model": "IPA_panel_model_with_manual_sleep",
+      "window": "IPA_panel_manual_windows_original_all_AH_scope",
+      "events": "IPA_panel_manual_event_onset_in_sleep",
+      "scope": "保留原人工分期评估范围；源A/H几何诊断",
+      "reference": "median_12_human_raters"
+    },
+    {
+      "dataset": "PSG-IPA 原临床评分",
+      "model": "IPA_clinical_model_with_manual_sleep",
+      "window": "IPA_clinical_manual_windows_original_all_AH_scope",
+      "events": "IPA_clinical_manual_event_onset_in_sleep",
+      "scope": "保留原人工分期评估范围；源A/H几何诊断",
+      "reference": "original_clinical_scoring"
+    }
+  ],
+  "reference_comparisons": [
+    {
+      "dataset": "SHHS 开发组",
+      "method": "全自动",
+      "official": "SHHS_development_original_auto",
+      "raw": "SHHS_development_raw_automatic"
+    },
+    {
+      "dataset": "SHHS 开发组",
+      "method": "人工睡眠＋模型事件",
+      "official": "SHHS_development_manual_sleep",
+      "raw": "SHHS_development_raw_manual_sleep_previous"
+    },
+    {
+      "dataset": "MESA",
+      "method": "全自动",
+      "official": "mesa_original_auto",
+      "raw": "mesa_raw_automatic"
+    },
+    {
+      "dataset": "MESA",
+      "method": "人工睡眠＋模型事件",
+      "official": "mesa_manual_sleep",
+      "raw": "mesa_raw_manual_sleep_previous"
+    },
+    {
+      "dataset": "MrOS 访视1",
+      "method": "全自动",
+      "official": "mros1_original_auto",
+      "raw": "mros1_raw_automatic"
+    },
+    {
+      "dataset": "MrOS 访视1",
+      "method": "人工睡眠＋模型事件",
+      "official": "mros1_manual_sleep",
+      "raw": "mros1_raw_manual_sleep_previous"
+    },
+    {
+      "dataset": "MrOS 访视2",
+      "method": "全自动",
+      "official": "mros2_original_auto",
+      "raw": "mros2_raw_automatic"
+    },
+    {
+      "dataset": "MrOS 访视2",
+      "method": "人工睡眠＋模型事件",
+      "official": "mros2_manual_sleep",
+      "raw": "mros2_raw_manual_sleep_previous"
+    }
+  ],
+  "sleep_comparisons": [
+    {
+      "dataset": "SHHS 开发组",
+      "auto": "SHHS_development_original_auto",
+      "known": "SHHS_development_auto_stage_known",
+      "denominator": "SHHS_development_denominator_only",
+      "manual": "SHHS_development_manual_sleep"
+    },
+    {
+      "dataset": "MESA",
+      "auto": "mesa_original_auto",
+      "known": "mesa_auto_stage_known",
+      "denominator": "mesa_denominator_only",
+      "manual": "mesa_manual_sleep"
+    },
+    {
+      "dataset": "MrOS 访视1",
+      "auto": "mros1_original_auto",
+      "known": "mros1_auto_stage_known",
+      "denominator": "mros1_denominator_only",
+      "manual": "mros1_manual_sleep"
+    },
+    {
+      "dataset": "MrOS 访视2",
+      "auto": "mros2_original_auto",
+      "known": "mros2_auto_stage_known",
+      "denominator": "mros2_denominator_only",
+      "manual": "mros2_manual_sleep"
+    },
+    {
+      "dataset": "雅典 鼻压",
+      "auto": "athens_pressure_automatic",
+      "known": "athens_pressure_auto_stage_known",
+      "denominator": "athens_pressure_denominator_only",
+      "manual": "athens_pressure_manual_sleep_previous"
+    },
+    {
+      "dataset": "雅典 热敏",
+      "auto": "athens_thermal_automatic",
+      "known": "athens_thermal_auto_stage_known",
+      "denominator": "athens_thermal_denominator_only",
+      "manual": "athens_thermal_manual_sleep_previous"
+    },
+    {
+      "dataset": "MGH 气流",
+      "auto": "mgh_automatic",
+      "known": "mgh_auto_stage_known",
+      "denominator": "mgh_denominator_only",
+      "manual": "mgh_manual_sleep_previous"
+    }
+  ],
+  "reasons": [
+    [
+      1,
+      "基准身份",
+      "已核验",
+      "SHHS 795夜属于VAL_SELECT选模开发组。MESA/MrOS与拟合人员清单不重叠。",
+      "SHHS 75.09%可作开发参照，不能称独立测试ACC。",
+      "当前未找到已认证的SHHS独立测试结果。"
+    ],
+    [
+      2,
+      "原始读取与时间轴",
+      "已核验",
+      "全270夜头文件和时轴检查，10夜四导重建、13夜两路标准化、4版独立FIR掩码检查通过。",
+      "已核验样本未发现通道、物理量、时轴或标准化实现不一致。",
+      "原始波形独立逐点核验为抽样，不证明所有处理规则临床适用。"
+    ],
+    [
+      3,
+      "人工参考与监督定义",
+      "差异已确认",
+      "固定10夜HDF零样点差异；MESA1874夜窗口标签逐夜SHA一致。调整后完整事件对官方等级也仅74.39%。",
+      "历史派生监督、官方AHI和新中心原人工事件是不同参考。",
+      "不能把标签差异直接换算成已解释的跨中心ACC百分点。"
+    ],
+    [
+      4,
+      "有效时段覆盖",
+      "已量化",
+      "雅典鼻压EDF覆盖99.98%睡眠，80秒四导全有效后仅33.69%。",
+      "质控放大短暂异常，局部时段难以代表完整诊断段。",
+      "覆盖增加并不保证模型识别或夜级分级改善。"
+    ],
+    [
+      5,
+      "睡眠预测",
+      "已复算",
+      "同夜只换睡眠时长，再用人工睡眠筛选模型事件，保留原事件合并规则。",
+      "MGH改善有限，雅典未出现普遍改善；睡眠误差不是全部原因。",
+      "替换顺序有交互影响，ACC差不能相加归因。"
+    ],
+    [
+      6,
+      "窗口转事件",
+      "已复算",
+      "MESA同域相交计数到窗口读出−2.29个百分点，含离散化与合并；MGH原范围人工窗口为95.67%。",
+      "窗口化确有损失，不能单独解释MGH模型加人工睡眠只有55.89%。",
+      "事件起点/中点/相交口径有差异；人工对照不是模型成绩或性能上限。"
+    ],
+    [
+      7,
+      "MGH标签未知边界",
+      "已核验",
+      "113,133个10秒窗因两份分期导出在单个5毫秒样点上不同而被屏蔽。保留原人工分期范围后，模型555/993，人工窗口950/993。",
+      "原自动AHI不使用此标签屏蔽。事件预测差异远大于此范围内人工窗口离散化误差。",
+      "原A/H列表几何对照不证明所有无标注时段都是临床阴性；保留真实未评分的敏感性同样为55.89%与95.67%。"
+    ],
+    [
+      8,
+      "参考定义与严重度构成",
+      "已重加权",
+      "官方参考基准按雅典/MGH构成加权为84.91%/72.68%；原XML参考分支为68.26%/53.10%。",
+      "评价参考显著改变所见差距；只调整病例比例不足以构成公平比较。",
+      "原XML重建不等于各中心逐事件临床标准已统一，不能证明泛化问题消失。"
+    ],
+    [
+      9,
+      "误差方向",
+      "已核验",
+      "雅典鼻压249夜中78夜分轻、3夜分重；MGH993夜中442夜分重、48夜分轻。",
+      "两个中心的主要错误方向不同，应分别检查覆盖不足和过多事件预测。",
+      "这些是分级偏差，不能仅凭方向证明信号缺失或噪声的因果贡献。"
+    ],
+    [
+      10,
+      "短触顶处理敏感性",
+      "249夜完成",
+      "仅放行鼻压不足1秒触顶，睡眠覆盖33.69%→55.84%，其他处理和模型固定。",
+      "全自动ACC67.47%→81.53%，净变化+14.06个百分点。",
+      "单项探索性对照，未改变训练准入；需要独立资料验证后再确定质控政策。"
+    ]
+  ],
+  "case_mix": {
+    "official": {
+      "Athens_observed": {
+        "weights": [
+          0.012048192771084338,
+          0.028112449799196786,
+          0.11646586345381527,
+          0.8433734939759037
+        ],
+        "expected_accuracy": 0.8490772142126889,
+        "cluster_bootstrap_95ci": [
+          0.8342550259269812,
+          0.8640570587124459
+        ],
+        "baseline_reference_kind": "official",
+        "baseline_nights": 5491,
+        "interpretation": "Descriptive reweighting of existing pooled MESA/MrOS per-grade recalls; not a causal prediction for another center. Official and raw-reference branches remain separate."
+      },
+      "MGH_observed": {
+        "weights": [
+          0.1419939577039275,
+          0.2880161127895267,
+          0.42396777442094663,
+          0.14602215508559918
+        ],
+        "expected_accuracy": 0.7268277121094989,
+        "cluster_bootstrap_95ci": [
+          0.7141823881443295,
+          0.7389394237358956
+        ],
+        "baseline_reference_kind": "official",
+        "baseline_nights": 5491,
+        "interpretation": "Descriptive reweighting of existing pooled MESA/MrOS per-grade recalls; not a causal prediction for another center. Official and raw-reference branches remain separate."
+      },
+      "uniform_severity": {
+        "weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "expected_accuracy": 0.743963858521312,
+        "cluster_bootstrap_95ci": [
+          0.7311270988224714,
+          0.75648316883768
+        ],
+        "baseline_reference_kind": "official",
+        "baseline_nights": 5491,
+        "interpretation": "Descriptive reweighting of existing pooled MESA/MrOS per-grade recalls; not a causal prediction for another center. Official and raw-reference branches remain separate."
+      }
+    },
+    "raw": {
+      "Athens_observed": {
+        "weights": [
+          0.012048192771084338,
+          0.028112449799196786,
+          0.11646586345381527,
+          0.8433734939759037
+        ],
+        "expected_accuracy": 0.6825533485872264,
+        "cluster_bootstrap_95ci": [
+          0.6605265917705697,
+          0.7047114102181353
+        ],
+        "baseline_reference_kind": "raw",
+        "baseline_nights": 5491,
+        "interpretation": "Descriptive reweighting of existing pooled MESA/MrOS per-grade recalls; not a causal prediction for another center. Official and raw-reference branches remain separate."
+      },
+      "MGH_observed": {
+        "weights": [
+          0.1419939577039275,
+          0.2880161127895267,
+          0.42396777442094663,
+          0.14602215508559918
+        ],
+        "expected_accuracy": 0.5310370924965574,
+        "cluster_bootstrap_95ci": [
+          0.517722952019346,
+          0.5444165604324241
+        ],
+        "baseline_reference_kind": "raw",
+        "baseline_nights": 5491,
+        "interpretation": "Descriptive reweighting of existing pooled MESA/MrOS per-grade recalls; not a causal prediction for another center. Official and raw-reference branches remain separate."
+      },
+      "uniform_severity": {
+        "weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "expected_accuracy": 0.5685009467305564,
+        "cluster_bootstrap_95ci": [
+          0.5523855894340408,
+          0.5845770832640911
+        ],
+        "baseline_reference_kind": "raw",
+        "baseline_nights": 5491,
+        "interpretation": "Descriptive reweighting of existing pooled MESA/MrOS per-grade recalls; not a causal prediction for another center. Official and raw-reference branches remain separate."
+      }
+    },
+    "official_recalls": [
+      0.6928213689482471,
+      0.7051209904333146,
+      0.7014134275618374,
+      0.876499647141849
+    ],
+    "raw_recalls": [
+      0.5685714285714286,
+      0.5321576763485477,
+      0.4522802068641279,
+      0.7209944751381215
+    ],
+    "source": "https://github.com/Edward-ekkk/SleepFM-datasets/blob/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205/benchmark/benchmark_attribution.json"
+  },
+  "quality": {
+    "schema": "predeclared_short_pressure_rail_sensitivity_v1",
+    "updated_utc": "2026-12-05T11:32:00.278065+00:00",
+    "fixed_expected_nights": 249,
+    "completed_nights": 249,
+    "full_roster_complete": true,
+    "policy": "Allow pressure ADC endpoint runs strictly shorter than 1 s. Preserve all device flags, other channels, edge masks, 80 s context requirement and original normalization. Original window predictions reused bit-for-bit; only added contexts are inferred.",
+    "sample_definition": "Ten prespecified adapter/coverage audit nights, not representative of center prevalence.",
+    "prespecified_10": {
+      "n": 10,
+      "stages": {
+        "auto_all": {
+          "original": {
+            "n": 10,
+            "valid": 10,
+            "correct": 6,
+            "accuracy": 0.6,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                1,
+                6
+              ]
+            ],
+            "mean_absolute_error": 18.06642743509582,
+            "mean_signed_error": -3.636341691230143
+          },
+          "alternative": {
+            "n": 10,
+            "valid": 10,
+            "correct": 6,
+            "accuracy": 0.6,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                6
+              ]
+            ],
+            "mean_absolute_error": 11.62210867710515,
+            "mean_signed_error": -1.9585508824342213
+          },
+          "corrected": 0,
+          "worsened": 0,
+          "accuracy_change_points": 0.0,
+          "paired_night_bootstrap_95_percentile_points": [
+            0.0,
+            0.0
+          ]
+        },
+        "manual": {
+          "original": {
+            "n": 10,
+            "valid": 10,
+            "correct": 6,
+            "accuracy": 0.6,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                6
+              ]
+            ],
+            "mean_absolute_error": 15.008673163938846,
+            "mean_signed_error": -8.728968908736665
+          },
+          "alternative": {
+            "n": 10,
+            "valid": 10,
+            "correct": 6,
+            "accuracy": 0.6,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                6
+              ]
+            ],
+            "mean_absolute_error": 9.625787248621798,
+            "mean_signed_error": -6.590146963125211
+          },
+          "corrected": 0,
+          "worsened": 0,
+          "accuracy_change_points": 0.0,
+          "paired_night_bootstrap_95_percentile_points": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_observed": {
+          "original": {
+            "n": 10,
+            "valid": 10,
+            "correct": 6,
+            "accuracy": 0.6,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                6
+              ]
+            ],
+            "mean_absolute_error": 11.762429373188096,
+            "mean_signed_error": -8.402742921004569
+          },
+          "alternative": {
+            "n": 10,
+            "valid": 10,
+            "correct": 9,
+            "accuracy": 0.9,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                8
+              ]
+            ],
+            "mean_absolute_error": 6.025674603750658,
+            "mean_signed_error": -1.3460391007808705
+          },
+          "corrected": 3,
+          "worsened": 0,
+          "accuracy_change_points": 30.0,
+          "paired_night_bootstrap_95_percentile_points": [
+            10.0,
+            60.0
+          ]
+        }
+      },
+      "coverage": {
+        "original": {
+          "exact_manual_sleep_seconds": 80660.0,
+          "ratio": 0.4114256567202244,
+          "observed_centers": 8351.0,
+          "manual_events_observed": 932,
+          "model_events_on_manual_sleep": 809
+        },
+        "alternative": {
+          "exact_manual_sleep_seconds": 126440.0,
+          "ratio": 0.6449375159398113,
+          "observed_centers": 13084.0,
+          "manual_events_observed": 1760,
+          "model_events_on_manual_sleep": 1538
+        },
+        "source_manual_sleep_seconds": 196050.0
+      },
+      "technical_checks": {
+        "common_respiratory_decisions_changed": 0,
+        "common_sleep_decisions_changed": 0,
+        "max_original_replay_probability_difference": 0.00535351037979126,
+        "independent_original_replay_grade_mismatches": 0,
+        "independent_original_replay_count_mismatches": 0,
+        "independent_original_replay_sleep_mismatches": 1,
+        "independent_original_replay_respiratory_window_decision_changes": 2,
+        "independent_original_replay_sleep_window_decision_changes": 3
+      },
+      "reference_grade_counts": {
+        "3": 9,
+        "2": 1
+      }
+    },
+    "completed_subset": {
+      "n": 249,
+      "stages": {
+        "auto_all": {
+          "original": {
+            "n": 249,
+            "valid": 249,
+            "correct": 168,
+            "accuracy": 0.6746987951807228,
+            "confusion": [
+              [
+                2,
+                0,
+                1,
+                0
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                4,
+                12,
+                11,
+                2
+              ],
+              [
+                13,
+                24,
+                23,
+                150
+              ]
+            ],
+            "mean_absolute_error": 22.506031088023736,
+            "mean_signed_error": -4.920112037694564
+          },
+          "alternative": {
+            "n": 249,
+            "valid": 249,
+            "correct": 203,
+            "accuracy": 0.8152610441767069,
+            "confusion": [
+              [
+                2,
+                0,
+                0,
+                1
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                11,
+                15,
+                3
+              ],
+              [
+                1,
+                3,
+                25,
+                181
+              ]
+            ],
+            "mean_absolute_error": 13.008269681870956,
+            "mean_signed_error": 2.1211266490001663
+          },
+          "corrected": 36,
+          "worsened": 1,
+          "accuracy_change_points": 14.056224899598394,
+          "paired_night_bootstrap_95_percentile_points": [
+            9.63855421686747,
+            18.473895582329316
+          ]
+        },
+        "manual": {
+          "original": {
+            "n": 249,
+            "valid": 249,
+            "correct": 164,
+            "accuracy": 0.6586345381526104,
+            "confusion": [
+              [
+                2,
+                0,
+                1,
+                0
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                3,
+                15,
+                9,
+                2
+              ],
+              [
+                12,
+                23,
+                27,
+                148
+              ]
+            ],
+            "mean_absolute_error": 20.255362668481883,
+            "mean_signed_error": -8.775250061197868
+          },
+          "alternative": {
+            "n": 249,
+            "valid": 249,
+            "correct": 203,
+            "accuracy": 0.8152610441767069,
+            "confusion": [
+              [
+                2,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                11,
+                15,
+                3
+              ],
+              [
+                1,
+                3,
+                26,
+                180
+              ]
+            ],
+            "mean_absolute_error": 11.168168286673954,
+            "mean_signed_error": -2.8022013144001607
+          },
+          "corrected": 40,
+          "worsened": 1,
+          "accuracy_change_points": 15.66265060240964,
+          "paired_night_bootstrap_95_percentile_points": [
+            10.843373493975903,
+            20.481927710843372
+          ]
+        },
+        "oracle_observed": {
+          "original": {
+            "n": 249,
+            "valid": 249,
+            "correct": 176,
+            "accuracy": 0.7068273092369478,
+            "confusion": [
+              [
+                2,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                14,
+                14,
+                1
+              ],
+              [
+                11,
+                23,
+                22,
+                154
+              ]
+            ],
+            "mean_absolute_error": 16.774229750152482,
+            "mean_signed_error": -8.780780857833356
+          },
+          "alternative": {
+            "n": 249,
+            "valid": 249,
+            "correct": 228,
+            "accuracy": 0.9156626506024096,
+            "confusion": [
+              [
+                2,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                26,
+                1
+              ],
+              [
+                0,
+                2,
+                15,
+                193
+              ]
+            ],
+            "mean_absolute_error": 6.808119025062974,
+            "mean_signed_error": 0.5827423801434073
+          },
+          "corrected": 53,
+          "worsened": 1,
+          "accuracy_change_points": 20.883534136546185,
+          "paired_night_bootstrap_95_percentile_points": [
+            16.06425702811245,
+            26.104417670682732
+          ]
+        }
+      },
+      "coverage": {
+        "original": {
+          "exact_manual_sleep_seconds": 1371480.0,
+          "ratio": 0.33691279223588316,
+          "observed_centers": 143095.0,
+          "manual_events_observed": 16385,
+          "model_events_on_manual_sleep": 15022
+        },
+        "alternative": {
+          "exact_manual_sleep_seconds": 2273080.0,
+          "ratio": 0.5583965714232372,
+          "observed_centers": 240097.0,
+          "manual_events_observed": 33437,
+          "model_events_on_manual_sleep": 30251
+        },
+        "source_manual_sleep_seconds": 4070727.0
+      },
+      "technical_checks": {
+        "common_respiratory_decisions_changed": 0,
+        "common_sleep_decisions_changed": 0,
+        "max_original_replay_probability_difference": 0.009845435619354248,
+        "independent_original_replay_grade_mismatches": 1,
+        "independent_original_replay_count_mismatches": 22,
+        "independent_original_replay_sleep_mismatches": 54,
+        "independent_original_replay_respiratory_window_decision_changes": 50,
+        "independent_original_replay_sleep_window_decision_changes": 79
+      },
+      "reference_grade_counts": {
+        "3": 210,
+        "0": 3,
+        "2": 29,
+        "1": 7
+      }
+    },
+    "full_roster": {
+      "n": 249,
+      "stages": {
+        "auto_all": {
+          "original": {
+            "n": 249,
+            "valid": 249,
+            "correct": 168,
+            "accuracy": 0.6746987951807228,
+            "confusion": [
+              [
+                2,
+                0,
+                1,
+                0
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                4,
+                12,
+                11,
+                2
+              ],
+              [
+                13,
+                24,
+                23,
+                150
+              ]
+            ],
+            "mean_absolute_error": 22.50603108802374,
+            "mean_signed_error": -4.9201120376945635
+          },
+          "alternative": {
+            "n": 249,
+            "valid": 249,
+            "correct": 203,
+            "accuracy": 0.8152610441767069,
+            "confusion": [
+              [
+                2,
+                0,
+                0,
+                1
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                11,
+                15,
+                3
+              ],
+              [
+                1,
+                3,
+                25,
+                181
+              ]
+            ],
+            "mean_absolute_error": 13.008269681870955,
+            "mean_signed_error": 2.1211266490001655
+          },
+          "corrected": 36,
+          "worsened": 1,
+          "accuracy_change_points": 14.056224899598394,
+          "paired_night_bootstrap_95_percentile_points": [
+            9.63855421686747,
+            18.87550200803213
+          ]
+        },
+        "manual": {
+          "original": {
+            "n": 249,
+            "valid": 249,
+            "correct": 164,
+            "accuracy": 0.6586345381526104,
+            "confusion": [
+              [
+                2,
+                0,
+                1,
+                0
+              ],
+              [
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                3,
+                15,
+                9,
+                2
+              ],
+              [
+                12,
+                23,
+                27,
+                148
+              ]
+            ],
+            "mean_absolute_error": 20.25536266848188,
+            "mean_signed_error": -8.775250061197868
+          },
+          "alternative": {
+            "n": 249,
+            "valid": 249,
+            "correct": 203,
+            "accuracy": 0.8152610441767069,
+            "confusion": [
+              [
+                2,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                11,
+                15,
+                3
+              ],
+              [
+                1,
+                3,
+                26,
+                180
+              ]
+            ],
+            "mean_absolute_error": 11.168168286673954,
+            "mean_signed_error": -2.8022013144001603
+          },
+          "corrected": 40,
+          "worsened": 1,
+          "accuracy_change_points": 15.66265060240964,
+          "paired_night_bootstrap_95_percentile_points": [
+            11.244979919678714,
+            20.481927710843372
+          ]
+        },
+        "oracle_observed": {
+          "original": {
+            "n": 249,
+            "valid": 249,
+            "correct": 176,
+            "accuracy": 0.7068273092369478,
+            "confusion": [
+              [
+                2,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                14,
+                14,
+                1
+              ],
+              [
+                11,
+                23,
+                22,
+                154
+              ]
+            ],
+            "mean_absolute_error": 16.774229750152482,
+            "mean_signed_error": -8.780780857833356
+          },
+          "alternative": {
+            "n": 249,
+            "valid": 249,
+            "correct": 228,
+            "accuracy": 0.9156626506024096,
+            "confusion": [
+              [
+                2,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                26,
+                1
+              ],
+              [
+                0,
+                2,
+                15,
+                193
+              ]
+            ],
+            "mean_absolute_error": 6.8081190250629735,
+            "mean_signed_error": 0.5827423801434073
+          },
+          "corrected": 53,
+          "worsened": 1,
+          "accuracy_change_points": 20.883534136546185,
+          "paired_night_bootstrap_95_percentile_points": [
+            15.66265060240964,
+            26.104417670682732
+          ]
+        }
+      },
+      "coverage": {
+        "original": {
+          "exact_manual_sleep_seconds": 1371480.0,
+          "ratio": 0.33691279223588316,
+          "observed_centers": 143095.0,
+          "manual_events_observed": 16385,
+          "model_events_on_manual_sleep": 15022
+        },
+        "alternative": {
+          "exact_manual_sleep_seconds": 2273080.0,
+          "ratio": 0.5583965714232372,
+          "observed_centers": 240097.0,
+          "manual_events_observed": 33437,
+          "model_events_on_manual_sleep": 30251
+        },
+        "source_manual_sleep_seconds": 4070727.0
+      },
+      "technical_checks": {
+        "common_respiratory_decisions_changed": 0,
+        "common_sleep_decisions_changed": 0,
+        "max_original_replay_probability_difference": 0.009845435619354248,
+        "independent_original_replay_grade_mismatches": 1,
+        "independent_original_replay_count_mismatches": 22,
+        "independent_original_replay_sleep_mismatches": 54,
+        "independent_original_replay_respiratory_window_decision_changes": 50,
+        "independent_original_replay_sleep_window_decision_changes": 79
+      },
+      "reference_grade_counts": {
+        "3": 210,
+        "2": 29,
+        "1": 7,
+        "0": 3
+      }
+    },
+    "warning": "Completed-subset accuracy is not full-roster accuracy; diagnostic true-label results are not model performance. No training-admission rule or frozen parameter changed.",
+    "protocol_sha256": "4d8375760a7c6a9c10a1af6f22fe22b0b651d5035e97c3cf3b81d8a999a93616",
+    "inference_identity": {
+      "script_sha256": "250ed4bb411c7ac8c78d321e95f851cdae8aef5e10b5287efc028e7a61254550",
+      "policy_sha256": "4d8375760a7c6a9c10a1af6f22fe22b0b651d5035e97c3cf3b81d8a999a93616",
+      "threshold": 0.519871711730957,
+      "model": "TimeBase H64 frozen respiratory and sleep",
+      "normalization": "original per-night parameters",
+      "manifest_sha256": null,
+      "started_utc": "2026-12-05T09:55:42.750464+00:00"
+    }
+  },
+  "label_chain": [
+    {
+      "dataset": "SHHS 开发组",
+      "method": "原XML完整命名A/H",
+      "source": "SHHS_development_raw_direct_full_sleep",
+      "scope": "完整人工睡眠",
+      "note": "原命名事件，未统一临床资格"
+    },
+    {
+      "dataset": "SHHS 开发组",
+      "method": "调整后XML完整事件",
+      "source": "SHHS_development_adjusted_direct_full_sleep",
+      "scope": "完整人工睡眠",
+      "note": "项目筛选资格，非官方逐事件重评"
+    },
+    {
+      "dataset": "SHHS 开发组",
+      "method": "HDF人工窗口＋原读出",
+      "source": "SHHS_development_hdf_window_oracle",
+      "scope": "原可观察人工睡眠",
+      "note": "观察范围和完整事件读出不同"
+    },
+    {
+      "dataset": "MESA",
+      "method": "原XML完整命名A/H",
+      "source": "mesa_raw_direct_full_sleep",
+      "scope": "完整人工睡眠",
+      "note": "原命名事件，未统一临床资格"
+    },
+    {
+      "dataset": "MESA",
+      "method": "调整后XML完整事件",
+      "source": "mesa_adjusted_direct_full_sleep",
+      "scope": "完整人工睡眠",
+      "note": "项目筛选资格，非官方逐事件重评"
+    },
+    {
+      "dataset": "MESA",
+      "method": "HDF人工窗口＋原读出",
+      "source": "mesa_hdf_window_oracle",
+      "scope": "原可观察人工睡眠",
+      "note": "观察范围和完整事件读出不同"
+    },
+    {
+      "dataset": "MrOS 访视1",
+      "method": "原XML完整命名A/H",
+      "source": "mros1_raw_direct_full_sleep",
+      "scope": "完整人工睡眠",
+      "note": "原命名事件，未统一临床资格"
+    },
+    {
+      "dataset": "MrOS 访视1",
+      "method": "调整后XML完整事件",
+      "source": "mros1_adjusted_direct_full_sleep",
+      "scope": "完整人工睡眠",
+      "note": "项目筛选资格，非官方逐事件重评"
+    },
+    {
+      "dataset": "MrOS 访视1",
+      "method": "HDF人工窗口＋原读出",
+      "source": "mros1_hdf_window_oracle",
+      "scope": "原可观察人工睡眠",
+      "note": "观察范围和完整事件读出不同"
+    },
+    {
+      "dataset": "MrOS 访视2",
+      "method": "原XML完整命名A/H",
+      "source": "mros2_raw_direct_full_sleep",
+      "scope": "完整人工睡眠",
+      "note": "原命名事件，未统一临床资格"
+    },
+    {
+      "dataset": "MrOS 访视2",
+      "method": "调整后XML完整事件",
+      "source": "mros2_adjusted_direct_full_sleep",
+      "scope": "完整人工睡眠",
+      "note": "项目筛选资格，非官方逐事件重评"
+    },
+    {
+      "dataset": "MrOS 访视2",
+      "method": "HDF人工窗口＋原读出",
+      "source": "mros2_hdf_window_oracle",
+      "scope": "原可观察人工睡眠",
+      "note": "观察范围和完整事件读出不同"
+    },
+    {
+      "dataset": "MESA 同域对照",
+      "method": "调整后事件：起点落入",
+      "source": "mesa_adjusted_matched_source_event_onset_sleep",
+      "scope": "同一组目标窗及人工睡眠",
+      "note": "呼吸窗口匹配HDF派生标签SHA，睡眠窗口匹配既有分期投影SHA；旧读出完全复现"
+    },
+    {
+      "dataset": "MESA 同域对照",
+      "method": "调整后事件：与睡眠相交",
+      "source": "mesa_adjusted_matched_source_event_intersects_sleep",
+      "scope": "同一组目标窗及人工睡眠",
+      "note": "呼吸窗口匹配HDF派生标签SHA，睡眠窗口匹配既有分期投影SHA；旧读出完全复现"
+    },
+    {
+      "dataset": "MESA 同域对照",
+      "method": "调整后事件：中点落入",
+      "source": "mesa_adjusted_matched_source_event_midpoint_sleep",
+      "scope": "同一组目标窗及人工睡眠",
+      "note": "呼吸窗口匹配HDF派生标签SHA，睡眠窗口匹配既有分期投影SHA；旧读出完全复现"
+    },
+    {
+      "dataset": "MESA 同域对照",
+      "method": "调整后窗口＋原合并",
+      "source": "mesa_adjusted_matched_source_window_clusters",
+      "scope": "同一组目标窗及人工睡眠",
+      "note": "呼吸窗口匹配HDF派生标签SHA，睡眠窗口匹配既有分期投影SHA；旧读出完全复现"
+    }
+  ],
+  "main_notes": [
+    "此表保留原质控结果；雅典249夜短触顶敏感性的81.53% ACC单列于“质控单项对照”，未替换主结果。",
+    "AHI误差单位为次/小时；平衡ACC为有参考样本等级的召回率平均，伊朗仅含两个等级。",
+    "人工睡眠列是诊断对照。各中心参考定义不同，不能把ACC差直接解释为设备或模型的因果效应。",
+    "鼻压/热敏固定同批夜，但各自可用时段不同；本表包含覆盖差异，不能直接视为传感器的纯效应。",
+    "雅典来源270夜：249夜双路出分，14夜仅鼻压、4夜仅热敏、3夜均无输出；此表固定原249配对夜。",
+    "SHHS独立测试结果未获证。MrOS重复访视的置信区间按同一受试者共同重采样。",
+    "MGH 993夜为来源内复算，原回执仅8夜完成完整训练波形去重；本轮未扩大去重认证范围。",
+    "印度83/88夜重叠，双气流是同批夜，不能相加计数；伊朗66夜不能直接与旧78夜百分比相减。"
+  ],
+  "oracle_notes": [
+    "本表所有模型/人工窗口对照均在各行同一时段计算，人工睡眠保持一致。",
+    "原XML对照使用全命名A/H重建参考，不能替代结果总表中的官方AHI。",
+    "MGH原注册共同已知范围与旧人工睡眠范围不同；另列保留原范围的几何对照和仅去除已确认分期导出差异的对照。"
+  ]
+}
