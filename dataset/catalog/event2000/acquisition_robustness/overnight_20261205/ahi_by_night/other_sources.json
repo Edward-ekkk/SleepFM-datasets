@@ -1,0 +1,631 @@
+{
+  "scope": "Eight additional datasets; second Iran flow is a paired view, not a new night. Strict prediction failures remain incorrect for accuracy on eligible reference nights.",
+  "input_and_output": {
+    "UCDDB": {
+      "input_nights": 25,
+      "model_output_nights": 25
+    },
+    "APNEA_ECG": {
+      "input_nights": 8,
+      "model_output_nights": 8
+    },
+    "OSASUD": {
+      "input_nights": 30,
+      "model_output_nights": 30
+    },
+    "PSG_IPA": {
+      "input_nights": 20,
+      "model_output_nights": 20
+    },
+    "respiration_insomnia": {
+      "input_nights": 82,
+      "model_output_nights": 82
+    },
+    "insomnia_pressure": {
+      "input_nights": 82,
+      "model_output_nights": 81
+    },
+    "RICHSLEEP": {
+      "input_nights": 24,
+      "model_output_nights": 24
+    },
+    "neonatal_robin": {
+      "input_nights": 19,
+      "model_output_nights": 19
+    },
+    "pediatric_psg9": {
+      "input_nights": 9,
+      "model_output_nights": 9
+    }
+  },
+  "metrics": {
+    "UCDDB": {
+      "eligible_reference_nights": 25,
+      "scored_nights": 25,
+      "correct": 20,
+      "acc_all_eligible": 0.8,
+      "acc_successful": 0.8,
+      "failures": {},
+      "reference_grade_counts": [
+        1,
+        10,
+        6,
+        8
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          6,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.860639729178421,
+        0.9208967851099831,
+        0.932310241723405
+      ]
+    },
+    "APNEA_ECG": {
+      "eligible_reference_nights": 8,
+      "scored_nights": 8,
+      "correct": 8,
+      "acc_all_eligible": 1.0,
+      "acc_successful": 1.0,
+      "failures": {},
+      "reference_grade_counts": [
+        4,
+        0,
+        0,
+        4
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.4204011228734738,
+        0.863334712288994,
+        0.9252669039145908
+      ]
+    },
+    "OSASUD": {
+      "eligible_reference_nights": 30,
+      "scored_nights": 30,
+      "correct": 19,
+      "acc_all_eligible": 0.6333333333333333,
+      "acc_successful": 0.6333333333333333,
+      "failures": {},
+      "reference_grade_counts": [
+        7,
+        7,
+        4,
+        12
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          4,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          12
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.2275614677527838,
+        0.8171924540802877,
+        0.9324620181781994
+      ]
+    },
+    "PSG_IPA_respiratory_panel": {
+      "eligible_reference_nights": 5,
+      "scored_nights": 5,
+      "correct": 1,
+      "acc_all_eligible": 0.2,
+      "acc_successful": 0.2,
+      "failures": {},
+      "reference_grade_counts": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.07774580129719513,
+        0.14541218907342002,
+        0.6643187958317252
+      ]
+    },
+    "PSG_IPA_limb_original_clinical_context": {
+      "eligible_reference_nights": 5,
+      "scored_nights": 5,
+      "correct": 3,
+      "acc_all_eligible": 0.6,
+      "acc_successful": 0.6,
+      "failures": {},
+      "reference_grade_counts": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.1824199204129073,
+        0.4660899790654501,
+        0.6498001712817585
+      ]
+    },
+    "PSG_IPA_ten_reference_nights": {
+      "eligible_reference_nights": 10,
+      "scored_nights": 10,
+      "correct": 4,
+      "acc_all_eligible": 0.4,
+      "acc_successful": 0.4,
+      "failures": {},
+      "reference_grade_counts": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.07774580129719513,
+        0.4621809599131701,
+        0.6643187958317252
+      ]
+    },
+    "insomnia_pressure_reference_known": {
+      "eligible_reference_nights": 79,
+      "scored_nights": 78,
+      "correct": 59,
+      "acc_all_eligible": 0.7468354430379747,
+      "acc_successful": 0.7564102564102564,
+      "failures": {
+        "no_valid_observation+zero_predicted_sleep": 1
+      },
+      "reference_grade_counts": [
+        63,
+        16,
+        0,
+        0
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          53,
+          8,
+          0,
+          1
+        ],
+        [
+          10,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.016044496737618996,
+        0.6384338305017165,
+        0.8770648582855156
+      ]
+    },
+    "insomnia_thermal_reference_known": {
+      "eligible_reference_nights": 79,
+      "scored_nights": 79,
+      "correct": 61,
+      "acc_all_eligible": 0.7721518987341772,
+      "acc_successful": 0.7721518987341772,
+      "failures": {},
+      "reference_grade_counts": [
+        63,
+        16,
+        0,
+        0
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          60,
+          2,
+          0,
+          1
+        ],
+        [
+          15,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.00556519461812944,
+        0.667269062347953,
+        0.9062771691879673
+      ]
+    },
+    "insomnia_pressure_paired": {
+      "eligible_reference_nights": 78,
+      "scored_nights": 78,
+      "correct": 59,
+      "acc_all_eligible": 0.7564102564102564,
+      "acc_successful": 0.7564102564102564,
+      "failures": {},
+      "reference_grade_counts": [
+        62,
+        16,
+        0,
+        0
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          53,
+          8,
+          0,
+          1
+        ],
+        [
+          10,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.016044496737618996,
+        0.6384338305017165,
+        0.8770648582855156
+      ]
+    },
+    "insomnia_thermal_paired": {
+      "eligible_reference_nights": 78,
+      "scored_nights": 78,
+      "correct": 60,
+      "acc_all_eligible": 0.7692307692307693,
+      "acc_successful": 0.7692307692307693,
+      "failures": {},
+      "reference_grade_counts": [
+        62,
+        16,
+        0,
+        0
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          59,
+          2,
+          0,
+          1
+        ],
+        [
+          15,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.016044496737618996,
+        0.6743855742894147,
+        0.9062771691879673
+      ]
+    },
+    "pediatric_psg9_numeric_bands_only": {
+      "eligible_reference_nights": 8,
+      "scored_nights": 8,
+      "correct": 5,
+      "acc_all_eligible": 0.625,
+      "acc_successful": 0.625,
+      "failures": {},
+      "reference_grade_counts": [
+        0,
+        0,
+        1,
+        7
+      ],
+      "confusion_rows_ref_columns_prediction": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          5
+        ]
+      ],
+      "coverage_fraction_min_median_max": [
+        0.6457312397906457,
+        0.8166617039718067,
+        0.9237728513215447
+      ]
+    }
+  },
+  "reference_sources": {
+    "UCDDB_subject_xls_sha256": "6229a4ceb2f25d3c785f43d1ec4534c3ef80d1fbdcf4900c6ee78d48e8ef9baf",
+    "Apnea_ECG_source_table_sha256": "25c86153fc254cff961541ee414d8174c9b5f29e3ec989cebc1103edd02b8ec9",
+    "OSASUD_original_article_xml_sha256": "c69e9169e67293461ed6dc1147f19c7878e6d4eead78d642804b70fde9eab705"
+  },
+  "ipa_reference": {
+    "manual_panel": 12,
+    "nightly_reference": "median manual-reader AHI, all original unique scored apnea/hypopnea intervals divided by the clinical sleep duration inside lights-off/on.",
+    "per_reader_correct_out_of_5": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      2,
+      0
+    ],
+    "per_reader_correct_min_max": [
+      0,
+      3
+    ],
+    "respiratory_panel_nights_with_reader_grade_disagreement": 4,
+    "ten_primary_grades_unchanged_restricting_event_onsets_to_sleep": true
+  },
+  "insomnia_reference": {
+    "reference": "Source flow-events and sleep-profile TXT on their own wall clocks. Original apnea/hypopnea episodes only; deduplicate identical interval. Uncertain Movement/A intervals bound TST and sleep events. Admit grade only when both extremes agree.",
+    "whole_night_start_time_alignment_to_waveforms_required": false,
+    "book_TST_as_hours_minutes_max_difference_vs_stage_minutes": 1.5,
+    "reference_ambiguous_nights": 3,
+    "paired_both_correct": 54,
+    "paired_pressure_only_correct": 5,
+    "paired_thermal_only_correct": 6,
+    "paired_both_wrong": 13
+  },
+  "non_pooled_reasons": {
+    "OSASUD": "Published Table 1 reports index based on recording hours. Supplementary agreement with recording-time reference.",
+    "APNEA_ECG": "Published AHI from the eight respiratory companion records. No mild or moderate references. Full training wave comparison unverified.",
+    "neonatal_robin": "No reference TST or validated night-level AHI. The analysis-start/stop and movement markers do not define sleep.",
+    "RICHSLEEP": "Source supplies hypnograms; no night-level apnea count or official AHI. Healthy recruitment does not establish a reference grade.",
+    "pediatric_psg9": "Only fixed numeric bins 5/15/30; no interpretation as pediatric severity. Eight complete same-night XDF records; one second EDF session missing.",
+    "PSG_IPA": "Five respiratory panel nights cleared actual training waveform comparison. Five clinical-context comparison nights kept separate. Sleep-stage/arousal tasks (10) do not contain respiratory event references.",
+    "respiration_insomnia": "Whole-night annotation aggregate only. Window-to-MAT clock anchor not established; do not admit as newly validated window supervision. Training-wave independence not certified."
+  },
+  "sources": {
+    "UCDDB": "https://physionet.org/content/ucddb/1.0.0/SubjectDetails.xls",
+    "APNEA_ECG": "https://physionet.org/content/apnea-ecg/1.0.0/additional-information.txt",
+    "OSASUD": "https://doi.org/10.1038/s41597-022-01272-y",
+    "PSG_IPA": "https://physionet.org/content/psg-ipa/1.0.0/",
+    "respiration_insomnia": "https://doi.org/10.17632/zt4rgyf5yf.2",
+    "pediatric_psg9": "https://doi.org/10.5281/zenodo.23222498",
+    "neonatal_robin": "https://doi.org/10.5281/zenodo.7711137",
+    "RICHSLEEP": "https://doi.org/10.17632/35dp3db8yj.1"
+  },
+  "additional_inventory_without_four_channels": {
+    "MITBIH_PSG": {
+      "source_items": 18,
+      "model_output_nights": 0,
+      "evaluable_nights": 0,
+      "reason": "No release record contains all four required inputs."
+    },
+    "APNIWAVE": {
+      "source_items": 1011,
+      "model_output_nights": 0,
+      "evaluable_nights": 0,
+      "reason": "Five radar range bins; 1011 released identifiers include two exact aliases. Units are segments."
+    },
+    "hugcdn2014_oxi": {
+      "source_items": 83,
+      "model_output_nights": 0,
+      "evaluable_nights": 0,
+      "reason": "RR / SpO2 only; no independent flow and respiratory effort pair."
+    },
+    "github_megawiz_hst_15": {
+      "source_items": 15,
+      "model_output_nights": 0,
+      "evaluable_nights": 0,
+      "reason": "Abdominal belt missing. Some containers duplicate the same capture."
+    },
+    "github_wearable_ppg_sleep_2p": {
+      "source_items": 4,
+      "model_output_nights": 0,
+      "evaluable_nights": 0,
+      "reason": "No airflow or thoracic/abdominal belts."
+    }
+  },
+  "apnea_ecg_scope": "70 ECG items in inventory, 8 with all required respiratory companion signals and 62 with no four-channel companion."
+}

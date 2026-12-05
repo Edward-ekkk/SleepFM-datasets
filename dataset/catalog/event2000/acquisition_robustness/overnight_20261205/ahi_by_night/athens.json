@@ -1,0 +1,166 @@
+{
+  "roster": 270,
+  "reference": {
+    "reconstructed_reference_available": 270,
+    "duplicate_nights": 0,
+    "duplicate_events": 0,
+    "manual_outside_sleep_nights": 65,
+    "manual_outside_sleep_events": 95,
+    "machine_nights": 5,
+    "machine_events": 8,
+    "manual_under_10s_nights": 3,
+    "manual_under_10s_events": 3,
+    "grade_changed_restrict_to_onset_sleep": 0,
+    "grade_changed_include_machine": 0,
+    "explicit_unscored_stage_nights": 1,
+    "found_summary_tag_names": []
+  },
+  "missing_score_files": {},
+  "paired_evaluable": 249,
+  "paired_reference_grade_counts": [
+    3,
+    7,
+    29,
+    210
+  ],
+  "paired_agreement": {
+    "10": 22,
+    "00": 56,
+    "11": 146,
+    "01": 25
+  },
+  "sensor": {
+    "Pressure": {
+      "scored_views": 270,
+      "failures": {
+        "zero_predicted_sleep": 3,
+        "no_valid_observation+zero_predicted_sleep": 4
+      },
+      "successful_with_reference": 263,
+      "correct_on_all_success": 175,
+      "paired_correct": 168,
+      "paired_accuracy": 0.6746987951807228,
+      "paired_confusion": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          4,
+          12,
+          11,
+          2
+        ],
+        [
+          13,
+          24,
+          23,
+          150
+        ]
+      ],
+      "paired_observed_hours": {
+        "q1": 0.4666666666666667,
+        "median": 1.35,
+        "q3": 2.4833333333333334
+      },
+      "paired_coverage": {
+        "q1": 0.1046167841710257,
+        "median": 0.2789384528514963,
+        "q3": 0.4792554176699389
+      },
+      "paired_sleep_hours": {
+        "q1": 0.37777777777777777,
+        "median": 1.1277777777777778,
+        "q3": 2.1444444444444444
+      }
+    },
+    "Thermistor": {
+      "scored_views": 270,
+      "failures": {
+        "no_valid_observation+zero_predicted_sleep": 16,
+        "zero_predicted_sleep": 1
+      },
+      "successful_with_reference": 253,
+      "correct_on_all_success": 175,
+      "paired_correct": 171,
+      "paired_accuracy": 0.6867469879518072,
+      "paired_confusion": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          16,
+          8,
+          2
+        ],
+        [
+          9,
+          14,
+          32,
+          155
+        ]
+      ],
+      "paired_observed_hours": {
+        "q1": 0.8472222222222222,
+        "median": 2.0944444444444446,
+        "q3": 3.1444444444444444
+      },
+      "paired_coverage": {
+        "q1": 0.18708083303918108,
+        "median": 0.42755017871872425,
+        "q3": 0.6172218730358265
+      },
+      "paired_sleep_hours": {
+        "q1": 0.7055555555555556,
+        "median": 1.5972222222222223,
+        "q3": 2.561111111111111
+      }
+    }
+  },
+  "reference_tst_hours": {
+    "q1": 3.725,
+    "median": 4.233333333333333,
+    "q3": 5.366666666666666
+  },
+  "grade_sensitivity_stable_both": 249,
+  "both_observed_at_least_four_hours": {
+    "n": 13,
+    "correct": {
+      "Pressure": 8,
+      "Thermistor": 5
+    }
+  },
+  "model_success_pattern_pressure_thermal": {
+    "00": 3,
+    "11": 249,
+    "10": 14,
+    "01": 4
+  },
+  "paired_accuracy_pressure_minus_thermistor": {
+    "difference": -0.012048192771084338,
+    "paired_night_bootstrap_95": [
+      -0.0642570281124498,
+      0.040160642570281124
+    ],
+    "n_resamples": 10000,
+    "seed": 30420
+  }
+}

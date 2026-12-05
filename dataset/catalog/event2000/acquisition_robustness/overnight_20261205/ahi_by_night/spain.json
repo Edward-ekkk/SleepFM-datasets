@@ -1,0 +1,166 @@
+{
+  "dataset": "APSAA",
+  "published_and_released_nights": 32,
+  "source": "https://zenodo.org/records/14096541",
+  "paper": "https://doi.org/10.1186/s13636-025-00410-9",
+  "archive_root_files": [
+    "Polygraph_Sampling_Rates.csv",
+    "README.txt"
+  ],
+  "paired_predicted": 32,
+  "prediction_available": {
+    "pressure": 32,
+    "thermal": 32
+  },
+  "independently_verified_per_night_clinical_AHI": 0,
+  "clinical_AHI_ACC": null,
+  "secondary_reference": "Published-segment recording-hour event rate: count each manually labeled obstructive/central/mixed apnea or hypopnea starting within the entire shared released signal span, divided by that same span in hours (to whole seconds). The publisher omitted the first and final hour before release. The paper has no case-level clinical AHI mapping and the polygraphs lack EEG staging. Model estimates use predicted sleep time only on usable target intervals, so this secondary agreement is between indices with different denominators.",
+  "out_of_span_event_onsets_excluded": 0,
+  "events_with_end_outside_span_but_onset_inside": 7,
+  "published_segment_event_rate_agreement": {
+    "paired_nights": 32,
+    "minimum_observed_10s_center_seconds_each": 0,
+    "pressure": {
+      "correct": 21,
+      "acc": 0.65625,
+      "median_observed_hours": 6.677777777777777,
+      "confusion_reference_by_predicted": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          17
+        ]
+      ]
+    },
+    "thermal": {
+      "correct": 21,
+      "acc": 0.65625,
+      "median_observed_hours": 6.677777777777777,
+      "confusion_reference_by_predicted": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          17
+        ]
+      ]
+    },
+    "paired_correctness": {
+      "both_correct": 20,
+      "pressure_only": 1,
+      "thermal_only": 1,
+      "both_incorrect": 10
+    },
+    "different_predicted_grade": 2
+  },
+  "published_segment_event_rate_agreement_both_observed_4h": {
+    "paired_nights": 31,
+    "minimum_observed_10s_center_seconds_each": 14400,
+    "pressure": {
+      "correct": 21,
+      "acc": 0.6774193548387096,
+      "median_observed_hours": 6.730555555555555,
+      "confusion_reference_by_predicted": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          17
+        ]
+      ]
+    },
+    "thermal": {
+      "correct": 21,
+      "acc": 0.6774193548387096,
+      "median_observed_hours": 6.730555555555555,
+      "confusion_reference_by_predicted": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          17
+        ]
+      ]
+    },
+    "paired_correctness": {
+      "both_correct": 20,
+      "pressure_only": 1,
+      "thermal_only": 1,
+      "both_incorrect": 9
+    },
+    "different_predicted_grade": 2
+  }
+}

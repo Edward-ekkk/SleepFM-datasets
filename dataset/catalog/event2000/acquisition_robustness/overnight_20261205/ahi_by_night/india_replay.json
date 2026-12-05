@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "night_count": 2,
+  "paired_night_sensor_runs": 4,
+  "selection": "Lowest-numbered released EDF in the five-night pilot and, separately, in the 95-ID extension. Fixed independently of labels and prediction results.",
+  "raw_input": "Original EDF bytes and native four-channel payload verified against existing release hashes; pressure and QC starts rebuilt into an empty temporary directory in the original signal-reader interpreter.",
+  "predictions": "Fresh GPU inference for respiratory and sleep heads; scores joined only at the final audit stage to the existing 88-night run.",
+  "frozen_weights_sha256": {
+    "respiratory": "7907cf40748054549bbf998f80537aa9ba7a3eb1058c232768feb3381e1ad8da",
+    "sleep": "a0889b01f8fe8b4aa236b9eb9847ca3334363306b872749083d97e3191760e3b"
+  },
+  "frozen_decoders_sha256": {
+    "respiratory": "156dac37e1b6b9395ff51fc09a33e23f269fd7da74ba3a685c37d0427b13177c",
+    "sleep": "fdc5efb2648849c54f88f1d4c9db6986bd4e98fcbaeed4dd1831d74b57080806"
+  },
+  "frozen_runner_sha256": "5fc25058c4c0fe3b5dbaad4a7889d757770f5954d189b7955badf8d4f7752e78",
+  "main_run_sha256": "74621fba6195a8a00aa9801e04ebe2f4ca11f618548d414e1b4f2f818d77227e",
+  "exact_matches_by_sensor_and_field": {
+    "pressure": {
+      "predicted_cluster_count": 2,
+      "predicted_event_count": 2,
+      "predicted_sleep_seconds": 2,
+      "observed_seconds": 2,
+      "predicted_ahi": 2,
+      "original_grade": 2
+    },
+    "thermal": {
+      "predicted_cluster_count": 2,
+      "predicted_event_count": 2,
+      "predicted_sleep_seconds": 2,
+      "observed_seconds": 2,
+      "predicted_ahi": 2,
+      "original_grade": 2
+    }
+  }
+}
