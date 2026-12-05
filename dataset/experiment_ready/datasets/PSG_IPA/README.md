@@ -1,5 +1,7 @@
 # PSG_IPA：当前准入状态
 
+荷兰五夜的 12 位技师先手工评分，再复核软件预标。同一组冻结预测的可评分窗召回率分别为 87.50% 和 69.23%。[逐人、逐夜结果与整夜覆盖](../../../catalog/event2000/acquisition_robustness/overnight_20261205/ipa_workflow/README.md)
+
 2026-12-02新标准：**0条训练质量准入**；旧技术事件池10条，历史信号推理池20条。只以新registry计数。
 
 [逐记录原始/有效时长、窗口数与排除原因](../../training_ready_v2/records/PSG_IPA.md) · [新标准与读取器](../../training_ready_v2/README.md)。
