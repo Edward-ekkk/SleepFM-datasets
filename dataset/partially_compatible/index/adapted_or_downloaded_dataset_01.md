@@ -23,3 +23,4 @@
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](../SIM_APNOEA/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [RichSleep](../RICHSLEEP/README.md) | 已有数据/适配材料，最终完整准入未通过 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](../UCDDB/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
+| [WoW - Wearable Respiration Monitoring Dataset](../WOW_RESPIRATION/README.md) | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |

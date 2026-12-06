@@ -1,19 +1,420 @@
 {
   "status": "STAGED_EXISTING_PUBLIC_CONTENT_IDS",
-  "files": 919,
+  "files": 5338,
   "sources": {
-    "UCDDB": 128,
-    "isleeps_combined": 99,
-    "neonatal_robin": 19,
-    "pediatric_psg9": 9,
-    "PSG_IPA": 25,
-    "OSASUD": 30,
-    "respiration_insomnia": 70,
-    "APNEA_ECG": 421,
+    "UCDDB": 153,
+    "isleeps_combined": 187,
+    "neonatal_robin": 76,
+    "pediatric_psg9": 27,
+    "PSG_IPA": 65,
+    "respiration_insomnia": 234,
+    "PHYSIONET_2018": 2979,
+    "PSG_AUDIO": 894,
+    "APNEA_ECG": 437,
+    "OSASUD": 120,
+    "RICHSLEEP": 48,
     "APNIWAVE": 2,
     "MITBIH_PSG": 115,
     "hugcdn2014_oxi": 1
   },
+  "shared_evidence_preserved_at_old_paths": [
+    {
+      "path": "dataset/experiment_ready/additional_v1/evidence/psg_exact_intervals.jsonl",
+      "reason": "Shared or ambiguous evidence; keep original public path and reader links."
+    },
+    {
+      "path": "dataset/experiment_ready/evidence/source_events.jsonl",
+      "reason": "Shared or ambiguous evidence; keep original public path and reader links."
+    },
+    {
+      "path": "dataset/experiment_ready/evidence/source_stages.jsonl",
+      "reason": "Shared or ambiguous evidence; keep original public path and reader links."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20210919B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20210923A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20210926B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20210928B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211004D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211011D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211022A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211022B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211025C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211026B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211104C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211107B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211107C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211109B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211111C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211212D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211214D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20211220D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20220105D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20220116A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20220116B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20220121A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20220125B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20220206C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/plans/APSAA/20220211B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20210919B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20210923A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20210926B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20210928B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211004D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211011D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211022A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211022B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211025C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211026B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211104C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211107B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211107C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211109B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211111C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211212D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211214D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20211220D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20220105D.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20220116A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20220116B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20220121A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20220125B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20220206C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/signals/APSAA/20220211B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20210919B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20210923A.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20210926B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20210928B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211004D.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211011D.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211022A.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211022B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211025C.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211026B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211104C.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211107B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211107C.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211109B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211111C.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211212D.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211214D.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20211220D.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20220105D.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20220116A.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20220116B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20220121A.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20220125B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20220206C.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b001/source_intervals/APSAA/20220211B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/plans/APSAA/20210919A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/plans/APSAA/20211001B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/plans/APSAA/20211005C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/plans/APSAA/20211019A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/plans/APSAA/20220123A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/plans/APSAA/20220124A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/plans/APSAA/20220130C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/signals/APSAA/20210919A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/signals/APSAA/20211001B.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/signals/APSAA/20211005C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/signals/APSAA/20211019A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/signals/APSAA/20220123A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/signals/APSAA/20220124A.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/signals/APSAA/20220130C.npz",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/source_intervals/APSAA/20210919A.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/source_intervals/APSAA/20211001B.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/source_intervals/APSAA/20211005C.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/source_intervals/APSAA/20211019A.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/source_intervals/APSAA/20220123A.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/source_intervals/APSAA/20220124A.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    },
+    {
+      "path": "dataset/experiment_ready/event2000_apsaa_b002/source_intervals/APSAA/20220130C.jsonl",
+      "reason": "Historical manifest entry is absent from current public Git tree; no file invented or promoted."
+    }
+  ],
   "new_original_record_credit": 0,
   "all_original_paths_preserved": true,
   "strict_training_admission_changed": false,

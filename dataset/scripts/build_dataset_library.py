@@ -135,6 +135,9 @@ def build():
     reviews_path = CAT / "source_reviews.json"
     reviews = read(reviews_path) if reviews_path.exists() else {}
     inputs = [("catalog/event2000/worklist.jsonl", "review"), ("catalog/discovery_source_index.jsonl", "discovery")]
+    additional = "catalog/two_tier/ADDITIONAL_SOURCES.jsonl"
+    if (ROOT / additional).exists():
+        inputs.append((additional, "additional"))
     items = []
     for rel, kind in inputs:
         items.extend((rel, n, row, kind) for n, row in enumerate(rows(ROOT / rel), 1))

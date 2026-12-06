@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3853 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round001/README.md)。卡片数不是原始记录数。
+归档保留 3854 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round002/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -27,6 +27,7 @@
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](SIM_APNOEA/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [RichSleep](RICHSLEEP/README.md) | 0 | 没有已准入的原生呼吸事件真值；分期起点和长度亦未完成证明。 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |
+| [WoW - Wearable Respiration Monitoring Dataset](WOW_RESPIRATION/README.md) | 0 | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |
 
 ## 全量来源索引
 

@@ -1,0 +1,56 @@
+{
+  "source_id": "WOW_RESPIRATION",
+  "folder_id": "WOW_RESPIRATION",
+  "title": "WoW - Wearable Respiration Monitoring Dataset",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/WOW_RESPIRATION/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/9h2y3z8x5r/1"
+  ],
+  "reason_labels": [
+    "全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/two_tier/ADDITIONAL_SOURCES.jsonl",
+      "line": 1,
+      "id": "MENDELEY-9h2y3z8x5r-v1"
+    }
+  ],
+  "latest_review": {
+    "date": "2026-12-06",
+    "round": "catalog/two_tier/round002",
+    "evidence": [
+      "WOW_download.json",
+      "WOW_native_audit.json"
+    ],
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false
+  },
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "record_id": "MENDELEY-9h2y3z8x5r-v1",
+      "dataset_id": "WOW_RESPIRATION",
+      "title": "WoW - Wearable Respiration Monitoring Dataset",
+      "source_url": "https://data.mendeley.com/datasets/9h2y3z8x5r/1",
+      "doi": "10.17632/9h2y3z8x5r.1",
+      "status": "DOWNLOADED_ALL_CSV_AUDITED_PARTIAL_ONLY",
+      "reason": "Thermistor and wearable respiratory sensors across posture/motion; no SpO2 or manual sleep apnea truth; irregular and repeated timestamps retained.",
+      "license": "CC-BY-4.0",
+      "checked_date": "2026-12-06",
+      "evidence": [
+        {
+          "path": "catalog/two_tier/round002/WOW_native_audit.json",
+          "meaning": "Complete official ZIP SHA256 and CRC, all 120 original CSV parsed, no pickle execution."
+        }
+      ]
+    }
+  ]
+}
