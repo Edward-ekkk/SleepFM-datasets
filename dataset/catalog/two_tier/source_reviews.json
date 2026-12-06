@@ -114,5 +114,135 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# LPSGM software release\n\n**部分符合目录中的候选或相关材料，不是已准入训练集。** 更新：2026-12-06。\n\n[官方 Zenodo 软件版本](https://zenodo.org/records/23521451)与 [GitHub](https://github.com/Deng-GuiFeng/LPSGM)属于同一项目，Apache-2.0。本轮取得 4,309,337 字节 ZIP，作者 MD5 与 ZIP CRC 均通过；审查 126 个文件成员，主要是 Python、脚本、图及小型表格，没有列出的原生生理波形容器。未执行下载的代码。归档为相关软件，不是独立数据集，不计原始夜、有效监督时长或窗口。无新增原始波形证据前不再重复下载这个版本。\n\n[本轮官方文件清单与审查证据](../../catalog/two_tier/round001/non_github_source_manifest_search.json)。\n\n[本轮汇总](../../catalog/two_tier/round001/README.md) · [历史审查及来源身份](metadata.json) · [返回目录](../README.md)\n"
+  },
+  "UCDDB": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过",
+      "包含别名/重复发布，不能计新增记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# St Vincent's / University College Dublin Sleep Apnea Database\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `UCDDB` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |\n| 历史质量候选 | 25 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://physionet.org/content/ucddb/1.0.0/)\n- [来源入口 2](https://osf.io/m8sz2/)\n- [来源入口 3](https://physionet.org/content/ucddb/)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\n爱尔兰都柏林成人睡眠呼吸暂停 PSG；25 个原始夜。\n\n**未完全符合的原因：**四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。\n\n**可以研究的方向：**原生人工事件窗口实验；低采样率、热敏采集条件研究。\n\n## 已有通道证据\n\n| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |\n|---|---|---:|\n| Flow | Flow（口鼻热敏） | 8 |\n| SpO2 | SpO2 | 8 |\n| Thor | ribcage | 8 |\n| Abdo | abdo | 8 |\n\n这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。\n\n## 读取、时间轴、标签及去重\n\n[逐来源详细说明与读取代码](../../experiment_ready/datasets/UCDDB/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。\n\n训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。\n\n## 已有逐项结论\n\n- **TRAINING_V2_RESCREENED**：Historical one-window admission superseded. Current v2 source count=25; immutable record registry is authoritative; do not sum duplicate source worklist rows.\n- **ALIAS_UCDDB_ALGORITHM_PAPER_NO_NEW_ORIGINAL_RELEASE**：Complete public node/provider tree contains only one458482B paper PDF; full publisher SHA256 and text extraction checked. Methods explicitly identify St Vincent/UCD Sleep Apnea Database, the existing UCDDB source. This is not a new acquisition cohort or new sample release.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "isleeps_combined": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过",
+      "包含别名/重复发布，不能计新增记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `isleeps_combined` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |\n| 历史质量候选 | 31 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://figshare.com/articles/dataset/iSLEEPS_Polysomnography_Dataset_for_Sleep_Analysis_in_Indian_Ischemic_Stroke_Patients/29253068/2)\n- [来源入口 2](https://zenodo.org/doi/10.5281/zenodo.14873844)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\n印度缺血性卒中患者 PSG；EDF 配专家 Excel 事件及分期。\n\n**未完全符合的原因：**跨平台镜像不重复计；SN28 是 SN15 的别名。来源内各记录的时长和信号质量不同，历史 31 条质量候选仍待终审。\n\n**可以研究的方向：**卒中人群外部评估、同夜气流传感器比较；按已核参考子集报告 AHI。\n\n## 已有通道证据\n\n| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |\n|---|---|---:|\n| Flow | Flow Th（热敏） | 32 |\n| SpO2 | SPO2 | 4 |\n| Thor | Thorax / RIP Thorax | 32 |\n| Abdo | Abdomen / RIP Abdomen | 32 |\n\n这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。\n\n## 读取、时间轴、标签及去重\n\n[逐来源详细说明与读取代码](../../experiment_ready/datasets/isleeps_combined/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。\n\n训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。\n\n## 已有逐项结论\n\n- **ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS**：Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition.\n- **ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS**：Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "neonatal_robin": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过",
+      "包含别名/重复发布，不能计新增记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# Cardiorespiratory polysomnography recordings of neonates with Robin sequence\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `neonatal_robin` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |\n| 历史质量候选 | 0 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://zenodo.org/record/7711137)\n- [来源入口 2](https://zenodo.org/records/7711137)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\nRobin 序列新生儿心肺多导；原始 EDF 与作者标注。\n\n**未完全符合的原因：**新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。\n\n**可以研究的方向：**单独的新生儿域方法研究；不能并入成人 2,000 夜。\n\n## 已有通道证据\n\n| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |\n|---|---|---:|\n| Flow | Nasal Pressure | 200（作者协议） |\n| SpO2 | SpO2 Radical | 2（作者协议） |\n| Thor | Thorax | 50（作者协议） |\n| Abdo | Abdomen | 50（作者协议） |\n\n这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。\n\n## 读取、时间轴、标签及去重\n\n[逐来源详细说明与读取代码](../../experiment_ready/datasets/neonatal_robin/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。\n\n训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。\n\n## 已有逐项结论\n\n- **ALIAS_PREVIOUSLY_ADMITTED_NEONATAL_ROBIN**：Robin sequence neonatal dataset description says 19 whole-night recordings, with apnea/hypopnea/hypoxia/movement timestamps. ZIP directory confirms 19 EDF and 19 TXT annotation files. Nineteen recordings is not independently confirmed to mean nineteen unique infants; the neonatal population differs from adult OSA.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "pediatric_psg9": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过",
+      "包含别名/重复发布，不能计新增记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `pediatric_psg9` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |\n| 历史质量候选 | 0 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://zenodo.org/doi/10.5281/zenodo.23222498)\n- [来源入口 2](https://zenodo.org/records/23222498)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\n新生儿及儿童 PSG 发布，9 条原始记录。\n\n**未完全符合的原因：**XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。\n\n**可以研究的方向：**四通道信号分析及儿童域适配准备。\n\n## 已有通道证据\n\n| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |\n|---|---|---:|\n| Flow | Thermistor | 200 |\n| SpO2 | SAO2 | 200（8 条）；25（1 条） |\n| Thor | Chest | 200 |\n| Abdo | Abdomen | 200 |\n\n这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。\n\n## 读取、时间轴、标签及去重\n\n[逐来源详细说明与读取代码](../../experiment_ready/datasets/pediatric_psg9/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。\n\n训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。\n\n## 已有逐项结论\n\n- **ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS**：Original OpenXDF structure rechecked without exporting identity/date/free-text fields. No newly verified EDF exporter clock-correction rule established. Observed SyncDelta maximum is not a proven total error bound; native events remain unwarped and no extra event admission is made.\n- **EXCLUDED_DECLARED_NEONATAL_PEDIATRIC_POPULATION_NO_ADULT_TRAINING**：Author release describes nine neonatal/young pediatric patients at Children's Mercy Hospital, Kansas City, exported with Polysmith. Concept23222497 resolves to version23222498. Public CC-BY4.0 manifest lists one 1,436,384,667-byte ZIP, but the population fails the frozen adult policy. Author-described channels/events are not a native waveform or label verification. No ZIP body downloaded, no record quality, timing, dedup or reader admission asserted.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "PSG_IPA": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# PolySomnoGraphic Inter-scorer Performance Assessment\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `PSG_IPA` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过 |\n| 历史质量候选 | 0 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://physionet.org/content/psg-ipa/1.0.0/)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\n荷兰临床 PSG；5 个呼吸评分夜有至多 12 位人工评分者，另有 5 个临床任务夜。\n\n**未完全符合的原因：**评分者不增加原始夜数。呼吸评分 5 夜的有效覆盖不满足历史训练门槛；它们的专项训练集去重不能推广到另一组 5 夜。\n\n**可以研究的方向：**冻结模型下的多评分者差异、有限覆盖和整夜指标分析。\n\n## 已有通道证据\n\n| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |\n|---|---|---:|\n| Flow | Resp nasal（鼻压力） | 256 |\n| SpO2 | SaO2 | 4 |\n| Thor | Resp chest | 32 |\n| Abdo | Resp abdomen | 32 |\n\n这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。\n\n## 读取、时间轴、标签及去重\n\n[逐来源详细说明与读取代码](../../experiment_ready/datasets/PSG_IPA/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。\n\n训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。\n\n## 已有逐项结论\n\n- **TRAINING_V2_RESCREENED**：Historical one-window admission superseded. Current v2 source count=0; immutable record registry is authoritative; do not sum duplicate source worklist rows.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "OSASUD": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# Obstructive Sleep Apnea Stroke Unit Dataset\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `OSASUD` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过 |\n| 历史质量候选 | 24 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://doi.org/10.6084/m9.figshare.c.5630890)\n- [来源入口 2](https://springernature.figshare.com/articles/dataset/Main_dataset_file/19214289)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\n卒中单元呼吸监测；30 个原始记录，发布逐秒专家事件参考。\n\n**未完全符合的原因：**实测血氧缺失与质量问题须逐夜记录；历史 24 条质量候选未获得当前最终准入。\n\n**可以研究的方向：**真实掉线、血氧覆盖与逐秒事件参考的条件评估。\n\n## 已有通道证据\n\n| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |\n|---|---|---:|\n| Flow | PSG_Flow（鼻压力） | 20 |\n| SpO2 | SpO2_ | 1 |\n| Thor | PSG_Thorax | 10 |\n| Abdo | PSG_Abdomen | 10 |\n\n这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。\n\n## 读取、时间轴、标签及去重\n\n[逐来源详细说明与读取代码](../../experiment_ready/datasets/OSASUD/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。\n\n训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。\n\n## 已有逐项结论\n\n- **TRAINING_V2_RESCREENED**：Historical one-window admission superseded. Current v2 source count=24; immutable record registry is authoritative; do not sum duplicate source worklist rows.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "respiration_insomnia": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过",
+      "包含别名/重复发布，不能计新增记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `respiration_insomnia` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |\n| 历史质量候选 | 0 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://data.mendeley.com/datasets/zt4rgyf5yf/2)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\n伊朗失眠/睡眠状态误感知研究；呼吸信号、血氧及配套标签。\n\n**未完全符合的原因：**历史严格监督因时钟依据不足暂停；后续 66 夜条件性对齐分析是单独实验，不能自动替代严格准入。\n\n**可以研究的方向：**保留信号推理与有条件的 AHI 对齐实验，明确对齐假设。\n\n## 已有通道证据\n\n| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |\n|---|---|---:|\n| Flow | FlowTh（热敏） | 32 |\n| SpO2 | SpO2 | 4 |\n| Thor | Thorax | 32 |\n| Abdo | Abdom | 32 |\n\n这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。\n\n## 读取、时间轴、标签及去重\n\n[逐来源详细说明与读取代码](../../experiment_ready/datasets/respiration_insomnia/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。\n\n训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。\n\n## 已有逐项结论\n\n- **ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS**：Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "APNEA_ECG": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# Apnea-ECG Database\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `APNEA_ECG` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过 |\n| 历史质量候选 | 0 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://physionet.org/content/apnea-ecg/1.0.0/)\n- [来源入口 2](https://physionet.org/content/apnea-ecg/)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\nPhysioNet Apnea-ECG；70 条 ECG 中有 8 条呼吸伴随记录。\n\n**未完全符合的原因：**只有分钟级呼吸暂停标签，不能伪造中心 10 秒精确事件真值。8 条呼吸记录是 70 条的子集，不能相加。\n\n**可以研究的方向：**四通道信号推理，或另行定义的 ECG/分钟级辅助任务。\n\n## 已有通道证据\n\n| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |\n|---|---|---:|\n| Flow | Resp N（热敏） | 100 |\n| SpO2 | SpO2 | 100 |\n| Thor | Resp C | 100 |\n| Abdo | Resp A | 100 |\n\n这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。\n\n## 读取、时间轴、标签及去重\n\n[逐来源详细说明与读取代码](../../experiment_ready/datasets/APNEA_ECG/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。\n\n训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。\n\n## 已有逐项结论\n\n- **SIGNAL_ONLY_VERIFIED_EVENT_SUPERVISION_HELD**：Frozen full-source, CURRENT and bounded-dedup audit already completed; event supervision remains held: minute_labels_cannot_define_current10s_scalar_truth; only_minute_presence_labels_no_event_onset_duration\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "APNIWAVE": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过",
+      "通道不齐或没有四通道发布证据"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# APNIWAVE radar sleep-apnea screening dataset\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `APNIWAVE` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |\n| 历史质量候选 | 0 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://zenodo.org/records/7703322)\n- [来源入口 2](https://zenodo.org/record/7703322)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\n睡眠呼吸暂停雷达数据；发布片段与原始整夜 PSG 不是同一单位。\n\n**未完全符合的原因：**没有发布可直接用于当前四通道模型的完整原始 PSG；不能把雷达片段数量当整夜数量。\n\n**可以研究的方向：**雷达模态研究或独立的辅助任务。\n\n## 已有逐项结论\n\n- **EXCLUDED_RADAR_SEGMENTS_NO_ORIGINAL_PSG_QUARTET**：Frozen audit decoded 1011 radar segments, 1009 unique, with two exact duplicate pairs; these are fragments from 11 participants, not 1011 original PSG nights. Native PSG quartet not available.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "MITBIH_PSG": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过",
+      "通道不齐或没有四通道发布证据"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# MIT-BIH Polysomnographic Database\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `MITBIH_PSG` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |\n| 历史质量候选 | 0 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://physionet.org/content/slpdb/1.0.0/)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\nMIT-BIH 多导睡眠数据，公开原始波形与标注。\n\n**未完全符合的原因：**已核原生记录没有同时满足当前模型的完整四通道组合。\n\n**可以研究的方向：**已有单通道/部分通道的辅助方法研究。\n\n## 已有逐项结论\n\n- **EXCLUDED_FULL_NATIVE_REVIEW_NO_COMPLETE_QUARTET**：All 18 source records were decoded in frozen inventory: no record has all four required channels; respiratory codes have 30-second epoch resolution. Split containers remain grouped.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
+  },
+  "hugcdn2014_oxi": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "已有数据/适配材料，最终完整准入未通过",
+      "通道不齐或没有四通道发布证据",
+      "包含别名/重复发布，不能计新增记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "scope": "Existing public data regrouping only, no admission change"
+    },
+    "readme_markdown": "# APNEA HRV+SPO2 DATASET\n\n归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。\n\n| 项目 | 当前记录 |\n|---|---|\n| 来源标识 | `hugcdn2014_oxi` |\n| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |\n| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |\n| 历史质量候选 | 0 条；不等于最终准入数量 |\n| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |\n| 目录整理日期 | 2026-12-06；不是重新验证日期 |\n\n## 来源与访问\n\n- [来源入口 1](https://data.mendeley.com/datasets/cdxs63gdzc/1)\n\n许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。\n\n## 采集内容与目前用途\n\n公开血氧来源，原始入口及许可见来源记录。\n\n**未完全符合的原因：**血氧数据本身不足以确认完整四通道和精确人工事件监督。\n\n**可以研究的方向：**血氧信号与质量研究，具体标签用途须再核。\n\n## 已有逐项结论\n\n- **ALIAS_EXISTING_HUGCDN_SOURCE_MISSING_RESPIRATORY_QUARTET**：Official Mendeley cdxs63gdzc.1 describes83 ECG/SpO2 recordings with minute labels, not the required respiratory quartet. Newly checked GitHub mirror contains83 RR/SAT/LABELS triplets; three C1 MAT bodies show cell-based RR and saturation exports with separate labels. Only the representative C1 triplet was decoded; no additional original cohort or all83 quality validation is claimed.\n\n原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。\n\n## 后续处理\n\n先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。\n\n[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)\n\n## 仓库中的实际文件\n\n历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。\n"
   }
 }
