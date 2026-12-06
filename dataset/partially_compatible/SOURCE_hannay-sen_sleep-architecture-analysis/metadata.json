@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_hannay-sen_sleep-architecture-analysis",
+  "folder_id": "SOURCE_hannay-sen_sleep-architecture-analysis",
+  "title": "hannay-sen/sleep-architecture-analysis",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_hannay-sen_sleep-architecture-analysis/README.md",
+  "source_urls": [
+    "https://github.com/hannay-sen/sleep-architecture-analysis"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1064,
+      "id": "GITHUB-hannay-sen/sleep-architecture-analysis"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-hannay-sen/sleep-architecture-analysis",
+      "dataset_id": "SOURCE_hannay-sen_sleep-architecture-analysis",
+      "title": "hannay-sen/sleep-architecture-analysis",
+      "source_url": "https://github.com/hannay-sen/sleep-architecture-analysis",
+      "status": "ALIAS_CAP_ANNOTATION_ANALYSIS",
+      "current_verified_conclusion": "The two tracked files are README and rbd_analysis.py. README downloads CAP scoring annotations separately to compare sleep stages. It supplies neither new native waveforms nor a new event-supervised cohort.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round158_training_v2_source_reviews.json",
+          "scope": "Complete pinned tree and hash-verified full README; additional data-directory/client documentation where specified. External scripts/models/notebooks not executed and no original physiology files downloaded from these repositories."
+        }
+      ]
+    }
+  ]
+}

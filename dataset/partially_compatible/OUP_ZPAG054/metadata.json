@@ -1,0 +1,81 @@
+{
+  "source_id": "OUP_ZPAG054",
+  "folder_id": "OUP_ZPAG054",
+  "title": "Automated sleep stage and event detection algorithms using quality-controlled polysomnography annotations",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/OUP_ZPAG054/README.md",
+  "source_urls": [
+    "https://academic.oup.com/sleepadvances/article/7/2/zpag054/8676646",
+    "https://www.medrxiv.org/content/10.64898/2025.12.15.25342334v3.full"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 360,
+      "id": "PRIMARY-OUP_ZPAG054"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1515,
+      "id": "PRIMARY-ACCELSTARS_QC_PSG_25342334"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-OUP_ZPAG054",
+      "dataset_id": "OUP_ZPAG054",
+      "title": "Automated sleep stage and event detection algorithms using quality-controlled polysomnography annotations",
+      "source_url": "https://academic.oup.com/sleepadvances/article/7/2/zpag054/8676646",
+      "status": "EXCLUDED_AUTHOR_REQUEST_REQUIRED",
+      "current_verified_conclusion": "The primary article Data availability section states that the underlying PSG cannot be shared publicly and is available on reasonable request. No waveform acquisition or admission; participant counts are not public download counts.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round54_62_source_reviews.json",
+          "meaning": "The primary article Data availability section states that the underlying PSG cannot be shared publicly and is available on reasonable request. No waveform acquisition or admission; participant counts are not public download counts."
+        },
+        {
+          "path": "catalog/event2000/evidence/round259_provider_access_and_study_identity.json",
+          "scope": "Exact preprint DOI named in published paper."
+        }
+      ],
+      "known_source_aliases": [
+        "PRIMARY-ACCELSTARS_QC_PSG_25342334"
+      ]
+    },
+    {
+      "work_id": "PRIMARY-ACCELSTARS_QC_PSG_25342334",
+      "dataset_id": "ACCELSTARS_QC_PSG_25342334",
+      "title": "Automated Sleep Stage and Event Detection Algorithms Using Quality-Controlled PSG Annotations",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2025.12.15.25342334v3.full",
+      "doi": "10.64898/2025.12.15.25342334",
+      "status": "ALIAS_PEER_REVIEWED_ARTICLE_SAME_WITHHELD_CLINICAL_SOURCE",
+      "current_verified_conclusion": "Complete420255B official author preprint HTML acquired/hash checked, native text and links inspected. Its Data Availability explicitly withholds data because of ethical, legal and contractual restrictions. Consensus scoring/evaluation tables and five-record event-consensus subset do not provide original signals or labels for download. No author contact or application.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round217_training_v2_source_reviews.json",
+          "scope": "Complete420255B official author preprint HTML acquired/hash checked, native text and links inspected. Its Data Availability explicitly withholds data because of ethical, legal and contractual restrictions. Consensus scoring/evaluation tables and five-record event-consensus subset do not provide original signals or labels for download. No author contact or application."
+        },
+        {
+          "path": "catalog/event2000/evidence/round259_provider_access_and_study_identity.json",
+          "scope": "Exact peer-reviewed article identity."
+        }
+      ],
+      "known_source_aliases": [],
+      "canonical_work_id": "PRIMARY-OUP_ZPAG054"
+    }
+  ]
+}

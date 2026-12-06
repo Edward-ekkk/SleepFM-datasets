@@ -1,0 +1,70 @@
+{
+  "source_id": "CPS",
+  "folder_id": "CPS",
+  "title": "Comprehensive Polysomnography Dataset",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/CPS/README.md",
+  "source_urls": [
+    "https://physionet.org/content/cps-dataset-sleep/1.0.0/"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 19,
+      "id": "CPS"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "CPS",
+      "dataset_id": "CPS",
+      "title": "Comprehensive Polysomnography Dataset",
+      "source_url": "https://physionet.org/content/cps-dataset-sleep/1.0.0/",
+      "status": "HOLD_CREDENTIALED_ACCESS",
+      "previous_license_note": "PhysioNet Credentialed Health Data License1.5.0；要求资质/CITI/DUA",
+      "current_verified_conclusion": "The complete ALPEC author paper identifies the already catalogued CPS dataset (10.13026/sxs0-h317). Its official PhysioNet page still requires credentialing, a signed DUA and CITI training. User confirmed no current certification. This is an alias/review of CPS, not a newly available application-free cohort; no restricted files acquired.",
+      "previous_limitations": "研究须符合原研究目的；256Hz统一采样不是每通道原生频率；部分EEG极性已知问题",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "checked_date": "2026-11-30",
+          "source_url": "https://physionet.org/content/cps-dataset-sleep/1.0.0/",
+          "finding": "Official source requires credentialing, training and DUA; no restricted payload fetched."
+        },
+        {
+          "path": "catalog/event2000/evidence/round220_training_v2_source_reviews.json",
+          "scope": "The complete ALPEC author paper identifies the already catalogued CPS dataset (10.13026/sxs0-h317). Its official PhysioNet page still requires credentialing, a signed DUA and CITI training. User confirmed no current certification. This is an alias/review of CPS, not a newly available application-free cohort; no restricted files acquired."
+        },
+        {
+          "path": "catalog/event2000/evidence/round220_training_v2_source_reviews.json",
+          "scope": "Official public landing page independently re-read; credentialed-only access, DUA and CITI requirements confirmed. Raw recording access not attempted."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "work_id": "CPS",
+          "doi": "10.48550/arxiv.2409.13367",
+          "source_url": "https://arxiv.org/abs/2409.13367",
+          "finding": "The complete ALPEC author paper identifies the already catalogued CPS dataset (10.13026/sxs0-h317). Its official PhysioNet page still requires credentialing, a signed DUA and CITI training. User confirmed no current certification. This is an alias/review of CPS, not a newly available application-free cohort; no restricted files acquired."
+        },
+        {
+          "work_id": "CPS",
+          "doi": "10.13026/sxs0-h317",
+          "source_url": "https://physionet.org/content/cps-dataset-sleep/1.0.0/",
+          "finding": "Official public landing page independently re-read; credentialed-only access, DUA and CITI requirements confirmed. Raw recording access not attempted."
+        }
+      ]
+    }
+  ]
+}

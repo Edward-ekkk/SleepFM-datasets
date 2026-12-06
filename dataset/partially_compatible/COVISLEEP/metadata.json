@@ -1,0 +1,92 @@
+{
+  "source_id": "COVISLEEP",
+  "folder_id": "COVISLEEP",
+  "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/COVISLEEP/README.md",
+  "source_urls": [
+    "https://zenodo.org/records/10527276",
+    "https://zenodo.org/doi/10.5281/zenodo.10527276"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 66,
+      "id": "DC-c47686a00049"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 9,
+      "id": "DC-c47686a00049"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-c47686a00049",
+      "dataset_id": "COVISLEEP",
+      "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
+      "source_url": "https://zenodo.org/records/10527276",
+      "status": "EXCLUDED_ALL_RELEASED_ANNOTATION_STREAMS_NO_RESPIRATORY_EVENT_REFERENCE",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "All93nativeEDFheaders were reviewed:37have EDF annotation channels and56do not. All37annotation-channel originals now have complete member SHA256/CRC/header/TAL rechecks by an independent parser (16252775914bytes;107973TALentries). All annotations contain only timekeeping, with zero nonempty text and zero timekeeping-step error. The entire released annotationZIP is also verified and contains93non-checkpoint sleep-stage CSVs. No respiratory-event reference exists in these inspected released streams. This is not a claim of apnea-free physiology; quartet signal quality, waveform dedup and CURRENT windows were not validated, so no experiment admission.",
+      "previous_limitations": "最多80通道不是每例必齐；未确认呼吸事件标注，不能直接作为AHI事件金标准",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/zenodo_file_access_hold.json",
+          "source_url": "https://zenodo.org/records/10527276",
+          "meaning": "Standard official Zenodo file requests returned HTTP 403 with an explicit unusual-network-traffic restriction. Repeated file requests stopped; no alternate IP/proxy used."
+        },
+        {
+          "path": "catalog/event2000/evidence/small_public_source_followups.json",
+          "source_url": "https://zenodo.org/records/10527276/files/annotations.zip?download=1",
+          "meaning": "Single ordinary retry after cooldown still HTTP403; stopped."
+        },
+        {
+          "path": "catalog/event2000/evidence/covisleep_annotations_and_two_original_pilots.json",
+          "meaning": "Verified recovered access, full staging archive and two full EDF pilot inspections; no whole-cohort absence claim."
+        },
+        {
+          "path": "catalog/event2000/evidence/covisleep_all93_header_review.json",
+          "meaning": "All93 original EDF headers checked individually; channel presence is not full waveform or label validation."
+        },
+        {
+          "path": "catalog/event2000/evidence/covisleep_annotation_expansion_progress.json",
+          "meaning": "One connection,37annotation-channel originals selected; one was a previous pilot,36require full additional member inspection. Progress is not admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/covisleep_independent_original_annotation_audit.json",
+          "meaning": "All93originalEDFheaders and the complete stage-CSVarchive were verified earlier. An independent second parser now fully reread31of37annotation-channel originals (12537817642bytes), rechecked SHA256/CRC/nativeheaders and parsed83203TALentries: no nonempty annotation text, zero clock-step error. Six originals remain outside this independent audit; the full37coverage gate correctly rejects this partial input. This is not signal-quality, waveform-dedup or CURRENT validation and provides no event-negative truth or new event admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/covisleep_independent_original_annotation_audit.json",
+          "meaning": "All93nativeEDFheaders were reviewed:37have EDF annotation channels and56do not. All37annotation-channel originals now have complete member SHA256/CRC/header/TAL rechecks by an independent parser (16252775914bytes;107973TALentries). All annotations contain only timekeeping, with zero nonempty text and zero timekeeping-step error. The entire released annotationZIP is also verified and contains93non-checkpoint sleep-stage CSVs. No respiratory-event reference exists in these inspected released streams. This is not a claim of apnea-free physiology; quartet signal quality, waveform dedup and CURRENT windows were not validated, so no experiment admission."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-c47686a00049",
+      "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.10527276",
+      "doi": "10.5281/zenodo.10527276",
+      "verdict": "waveform_members_listed_needs_content_review",
+      "reason": "COVISLEEP official description identifies 93 chronic-insomnia patients (31 long-COVID/62 other). The raw_edfs.zip central directory independently lists 93 EDF members. Sleep stage annotations are in a separate archive and have not been opened; respiratory event labels are not established.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

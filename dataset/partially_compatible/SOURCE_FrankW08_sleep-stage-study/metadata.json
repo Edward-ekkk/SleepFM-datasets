@@ -1,0 +1,46 @@
+{
+  "source_id": "SOURCE_FrankW08_sleep-stage-study",
+  "folder_id": "SOURCE_FrankW08_sleep-stage-study",
+  "title": "FrankW08/sleep-stage-study",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_FrankW08_sleep-stage-study/README.md",
+  "source_urls": [
+    "https://github.com/FrankW08/sleep-stage-study"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1084,
+      "id": "GITHUB-FrankW08/sleep-stage-study"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-FrankW08/sleep-stage-study",
+      "dataset_id": "SOURCE_FrankW08_sleep-stage-study",
+      "title": "FrankW08/sleep-stage-study",
+      "source_url": "https://github.com/FrankW08/sleep-stage-study",
+      "status": "ALIAS_SLEEPEDF_CODE_AND_METRIC_TABLES",
+      "current_verified_conclusion": "Twenty-five-file Sleep-EDF software project. All four small result CSVs downloaded and parsed; they contain evaluation metrics, not native physiological recordings.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round162_training_v2_source_reviews.json",
+          "scope": "Complete pinned Git tree and hash-verified full documentation; additional decoded arrays, CSVs or archive directories only where explicitly stated. No third-party code, models or notebooks executed. BYS device files not decoded. No new native-waveform or person dedup claimed."
+        }
+      ]
+    }
+  ]
+}

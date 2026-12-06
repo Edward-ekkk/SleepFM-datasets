@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_anjanakri_SRIP-Assessment",
+  "folder_id": "SOURCE_anjanakri_SRIP-Assessment",
+  "title": "anjanakri/SRIP-Assessment",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_anjanakri_SRIP-Assessment/README.md",
+  "source_urls": [
+    "https://github.com/anjanakri/SRIP-Assessment"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1116,
+      "id": "GITHUB-anjanakri/SRIP-Assessment"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-anjanakri/SRIP-Assessment",
+      "dataset_id": "SOURCE_anjanakri_SRIP-Assessment",
+      "title": "anjanakri/SRIP-Assessment",
+      "source_url": "https://github.com/anjanakri/SRIP-Assessment",
+      "status": "ALIAS_AP_FIVE_RECORD_EXACT_DATA_OBJECTS",
+      "current_verified_conclusion": "All25 raw export objects exactly match the prior canonical AP version under renamed paths. The package has Flow/Thor/SpO2 plus event and stage exports, without abdominal effort. Whole software repository is not claimed identical.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round164_training_v2_source_reviews.json",
+          "scope": "Complete pinned Git tree, verified full README objects and additional statically read code or decoded files only where stated. No third-party code/notebook execution, models or pickle loading. No native clinical waveform/person dedup beyond explicitly listed Git objects."
+        }
+      ]
+    }
+  ]
+}

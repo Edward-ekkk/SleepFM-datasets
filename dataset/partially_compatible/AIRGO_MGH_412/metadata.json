@@ -1,0 +1,57 @@
+{
+  "source_id": "AIRGO_MGH_412",
+  "folder_id": "AIRGO_MGH_412",
+  "title": "Sleep apnea and respiratory anomaly detection from a wearable band and oxygen saturation",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/AIRGO_MGH_412/README.md",
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8854446/"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1438,
+      "id": "PRIMARY-AIRGO_MGH_412"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-AIRGO_MGH_412",
+      "dataset_id": "AIRGO_MGH_412",
+      "title": "Sleep apnea and respiratory anomaly detection from a wearable band and oxygen saturation",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8854446/",
+      "doi": "10.1007/s11325-021-02465-2",
+      "status": "HOLD_PROMISED_TEN_PSG_REPOSITORY_NOT_ACCESSIBLE",
+      "current_verified_conclusion": "Complete36-page preprint and203472-byte published articleHTML checked. Study describes412PSGs/404patients atMGH2019-2020; experts/manual4% hypopnea labels are distinguished from automatic3%/4% labels. Both sources promise ten examplePSGs plus annotations/wearable signals at mghcdac/respiratory_event_detection_wearable. GitHubconnector returns404; exact repositorysearch returnsnoresults. No native file manifest obtained. Official supplementalDOCXrequest returnsHTTP200reCAPTCHA HTML21530B, notDOCX; challenge not bypassed. Do not count412,404or10.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round212_training_v2_source_reviews.json",
+          "scope": "Complete36-page preprint and203472-byte published articleHTML checked. Study describes412PSGs/404patients atMGH2019-2020; experts/manual4% hypopnea labels are distinguished from automatic3%/4% labels. Both sources promise ten examplePSGs plus annotations/wearable signals at mghcdac/respiratory_event_detection_wearable. GitHubconnector returns404; exact repositorysearch returnsnoresults. No native file manifest obtained. Official supplementalDOCXrequest returnsHTTP200reCAPTCHA HTML21530B, notDOCX; challenge not bypassed. Do not count412,404or10."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.48550/arxiv.2102.13473",
+          "source_url": "https://arxiv.org/abs/2102.13473",
+          "scope": "Same explicitly identified paper/preprint; not a new dataset or recording count."
+        },
+        {
+          "source_url": "https://github.com/mghcdac/respiratory_event_detection_wearable",
+          "scope": "Exact paper reference13/preprintreference10; currentconnector404, not raw access."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "source_id": "OSASUD",
+  "folder_id": "OSASUD",
+  "title": "Obstructive Sleep Apnea Stroke Unit Dataset",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/OSASUD/README.md",
+  "source_urls": [
+    "https://doi.org/10.6084/m9.figshare.c.5630890",
+    "https://springernature.figshare.com/articles/dataset/Main_dataset_file/19214289"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过"
+  ],
+  "historical_quality_candidates": 24,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 9,
+      "id": "OSASUD"
+    },
+    {
+      "path": "catalog/source_attributions_release.json",
+      "line": 0,
+      "id": "OSASUD"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "OSASUD",
+      "dataset_id": "OSASUD",
+      "title": "Obstructive Sleep Apnea Stroke Unit Dataset",
+      "source_url": "https://doi.org/10.6084/m9.figshare.c.5630890",
+      "status": "TRAINING_V2_RESCREENED",
+      "previous_license_note": "Figshare数据CC0",
+      "current_verified_conclusion": "Historical one-window admission superseded. Current v2 source count=24; immutable record registry is authoritative; do not sum duplicate source worklist rows.",
+      "previous_limitations": "没有EEG分期真值，不能直接用记录时长代替TST计算睡眠AHI；缺失和伪迹保留，32Hz目标采样须记录上采样来源",
+      "next_step": "Keep admitted registry authoritative. New repairs need a specific unsolved defect and changed evidence; no unchanged full-QC rerun or duplicate new-acquisition credit.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "experiment_ready/EXPERIMENT_INDEX.json",
+          "sha256": "bd6b1346698a759f9fb7b5fece7b262bd619eb113a3ce74f4b992d933f660747",
+          "meaning": "30 canonical event-supervised source records already included in published index; no new contribution from this worklist reconciliation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "OSASUD",
+      "title": "Obstructive Sleep Apnea Stroke Unit Dataset: Main dataset file",
+      "source_url": "https://springernature.figshare.com/articles/dataset/Main_dataset_file/19214289",
+      "version_doi": "10.6084/m9.figshare.19214289.v1",
+      "license_spdx_or_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "creators": [
+        "Nicola Saccomanno",
+        "Andrea Brunello",
+        "Andrea Bernardini",
+        "Gian Luigi Gigli",
+        "Angelo Montanari"
+      ]
+    }
+  ]
+}

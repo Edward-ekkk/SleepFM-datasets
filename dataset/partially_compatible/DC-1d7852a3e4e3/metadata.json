@@ -1,0 +1,65 @@
+{
+  "source_id": "DC-1d7852a3e4e3",
+  "folder_id": "DC-1d7852a3e4e3",
+  "title": "64-Channel Nap Polysomnography EEG-EOG-EMG",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DC-1d7852a3e4e3/README.md",
+  "source_urls": [
+    "https://www.kaggle.com/dsv/9073538"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 437,
+      "id": "DC-1d7852a3e4e3"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 214,
+      "id": "DC-1d7852a3e4e3"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-1d7852a3e4e3",
+      "dataset_id": "DC-1d7852a3e4e3",
+      "title": "64-Channel Nap Polysomnography EEG-EOG-EMG",
+      "source_url": "https://www.kaggle.com/dsv/9073538",
+      "status": "EXCLUDED_ALL37_BDF_HEADERS_NEUROPHYSIOLOGY_NO_RESPIRATORY_QUARTET",
+      "current_verified_conclusion": "Public API access recovered and both manifest pages were exhausted: 37 BDF containers, 39304608512 uncompressed bytes, version 1. Every file header was independently retrieved through a 65536-byte HTTP range of its official download ZIP and parsed: identical 70 labels, comprising 64 EEG, EXG1-EXG5 and Status. Primary article describes EEG with EOG and EMG during up-to-two-hour naps, without the required respiratory quartet. No separate event-annotation file appears in the complete 37-file manifest. Some filenames are A/B segments; 37 files is not a verified unique-acquisition count. No full waveform payload/checksum, physiological quality, native event clock or baseline waveform dedup pass is claimed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round82_source_reviews.json",
+          "meaning": "The primary Kaggle version URL resolves to parkmc/64-channel-nap-polysomnography-eeg-eog-emg/versions/1 but exposes no readable file manifest to this tool. Native waveform channels, original acquisition count, manual event reference and provenance remain unverified. No download/admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round128_kaggle_nap_all37_header_review.json",
+          "meaning": "Public API access recovered and both manifest pages were exhausted: 37 BDF containers, 39304608512 uncompressed bytes, version 1. Every file header was independently retrieved through a 65536-byte HTTP range of its official download ZIP and parsed: identical 70 labels, comprising 64 EEG, EXG1-EXG5 and Status. Primary article describes EEG with EOG and EMG during up-to-two-hour naps, without the required respiratory quartet. No separate event-annotation file appears in the complete 37-file manifest. Some filenames are A/B segments; 37 files is not a verified unique-acquisition count. No full waveform payload/checksum, physiological quality, native event clock or baseline waveform dedup pass is claimed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-1d7852a3e4e3",
+      "title": "64-Channel Nap Polysomnography EEG-EOG-EMG",
+      "source_url": "https://www.kaggle.com/dsv/9073538",
+      "doi": "10.34740/kaggle/dsv/9073538",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "原站页面/元数据已读，当前未取得可确认数据文件清单；不据此断定无数据",
+      "access": "unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

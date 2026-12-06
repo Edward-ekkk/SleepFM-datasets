@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_SURENRASIVAKUMAR_Sleep-Apnea",
+  "folder_id": "SOURCE_SURENRASIVAKUMAR_Sleep-Apnea",
+  "title": "SURENRASIVAKUMAR/Sleep-Apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_SURENRASIVAKUMAR_Sleep-Apnea/README.md",
+  "source_urls": [
+    "https://github.com/SURENRASIVAKUMAR/Sleep-Apnea"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 987,
+      "id": "GITHUB-SURENRASIVAKUMAR/Sleep-Apnea"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-SURENRASIVAKUMAR/Sleep-Apnea",
+      "dataset_id": "SOURCE_SURENRASIVAKUMAR_Sleep-Apnea",
+      "title": "SURENRASIVAKUMAR/Sleep-Apnea",
+      "source_url": "https://github.com/SURENRASIVAKUMAR/Sleep-Apnea",
+      "status": "EXCLUDED_GENERATED_RECORD_LIST_APPLICATION_NO_ORIGINAL_PSG",
+      "current_verified_conclusion": "Complete10150-blob tree is application/build/dependency code. The inspected trainedRecords.js generates2000 synthetic metadata entries with Array.from and identical declared duration/rate/size; these are not acquired PSG files. README references known Sleep-EDF, Apnea-ECG and UCDDB sources. No original quartet/manual-event payload is supplied.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round154_training_v2_source_reviews.json",
+          "scope": "Complete current recursive tree; listed full text objects downloaded and Git blob hashes verified. Source/data-related text inspected. No repository code or serialized models executed. Waveform/CSV/ZIP payloads and LFS data not acquired in this round; explicit pointer scope noted where relevant."
+        }
+      ]
+    }
+  ]
+}

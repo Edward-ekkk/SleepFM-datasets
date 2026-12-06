@@ -1,0 +1,37 @@
+{
+  "source_id": "github:450188796",
+  "folder_id": "github_450188796",
+  "title": "BSPC",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/github_450188796/README.md",
+  "source_urls": [
+    "https://github.com/ManuHCI/BSPC"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1886,
+      "id": "github:450188796"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "record_id": "github:450188796",
+      "title": "BSPC",
+      "url": "https://github.com/ManuHCI/BSPC",
+      "verdict": "表格或衍生",
+      "reason": "7个H5在trained models目录，README明确其为PTB-XL训练模型；不能列为波形数据。仓库另有5份CSV样例，原始连续波形与新队列未确认。 定向复核：已读到git-annex/LFS指针文本，不能把该git blob当实际波形；指针目标未下载。 模型H5指针不能按波形文件统计；建议候选signal count扣除这7份模型。 README明确使用：PTB-XL；不代表仓库所有材料来源均相同。",
+      "license": null
+    }
+  ]
+}

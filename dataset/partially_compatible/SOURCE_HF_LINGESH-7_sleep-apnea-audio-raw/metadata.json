@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_HF_LINGESH-7_sleep-apnea-audio-raw",
+  "folder_id": "SOURCE_HF_LINGESH-7_sleep-apnea-audio-raw",
+  "title": "LINGESH-7/sleep-apnea-audio-raw",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_HF_LINGESH-7_sleep-apnea-audio-raw/README.md",
+  "source_urls": [
+    "https://huggingface.co/datasets/LINGESH-7/sleep-apnea-audio-raw"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1250,
+      "id": "HF176-LINGESH-7/sleep-apnea-audio-raw"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "HF176-LINGESH-7/sleep-apnea-audio-raw",
+      "dataset_id": "SOURCE_HF_LINGESH-7_sleep-apnea-audio-raw",
+      "title": "LINGESH-7/sleep-apnea-audio-raw",
+      "source_url": "https://huggingface.co/datasets/LINGESH-7/sleep-apnea-audio-raw",
+      "status": "HOLD_AUDIO_FILES_NO_VERIFIED_QUARTET",
+      "current_verified_conclusion": "Complete3901-file tree lists3898 WAV,2 MP3 and.gitattributes. One complete320044-byte WAV passed published LFS SHA256 and full frame decode: one channel,16kHz,10seconds. No four physiological channels, acquisition identity or manual event clock established; sample parameters are not extrapolated to all audio.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round176_hf_source_reviews.json",
+          "scope": "Complete3901-file tree lists3898 WAV,2 MP3 and.gitattributes. One complete320044-byte WAV passed published LFS SHA256 and full frame decode: one channel,16kHz,10seconds. No four physiological channels, acquisition identity or manual event clock established; sample parameters are not extrapolated to all audio."
+        }
+      ]
+    }
+  ]
+}

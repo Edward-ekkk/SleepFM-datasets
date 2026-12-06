@@ -1,0 +1,63 @@
+{
+  "source_id": "SOURCE_stuartfogel_CountingSheepPSG",
+  "folder_id": "SOURCE_stuartfogel_CountingSheepPSG",
+  "title": "stuartfogel/CountingSheepPSG",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_stuartfogel_CountingSheepPSG/README.md",
+  "source_urls": [
+    "https://github.com/stuartfogel/CountingSheepPSG"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 261,
+      "id": "GITHUB-stuartfogel/CountingSheepPSG"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 2476,
+      "id": "github:579690026"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-stuartfogel/CountingSheepPSG",
+      "dataset_id": "SOURCE_stuartfogel_CountingSheepPSG",
+      "title": "stuartfogel/CountingSheepPSG",
+      "source_url": "https://github.com/stuartfogel/CountingSheepPSG",
+      "status": "EXCLUDED_COMPLETE_SAMPLE_MISSING_RESPIRATORY_QUARTET",
+      "current_verified_conclusion": "Author README identifies an EEG sleep-scoring tool. Complete bundled SampleSetUnscored.set verified against Git blob SHA and decoded: 7 channels LEOG/REOG/Fz/Cz/Pz/Oz/EMG, 931 seconds at 100 Hz; no respiratory quartet. See bounded payload proof.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/source_round19_21_reviews.json",
+          "meaning": "Author README identifies an EEG sleep-scoring tool. Complete bundled SampleSetUnscored.set verified against Git blob SHA and decoded: 7 channels LEOG/REOG/Fz/Cz/Pz/Oz/EMG, 931 seconds at 100 Hz; no respiratory quartet. See bounded payload proof."
+        }
+      ]
+    },
+    {
+      "record_id": "github:579690026",
+      "title": "Counting Sheep PSG",
+      "url": "https://github.com/stuartfogel/CountingSheepPSG",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      }
+    }
+  ]
+}

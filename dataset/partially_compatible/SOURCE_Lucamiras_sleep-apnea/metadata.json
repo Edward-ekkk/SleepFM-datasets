@@ -1,0 +1,58 @@
+{
+  "source_id": "SOURCE_Lucamiras_sleep-apnea",
+  "folder_id": "SOURCE_Lucamiras_sleep-apnea",
+  "title": "Lucamiras/sleep-apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_Lucamiras_sleep-apnea/README.md",
+  "source_urls": [
+    "https://github.com/Lucamiras/sleep-apnea"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 230,
+      "id": "GITHUB-Lucamiras/sleep-apnea"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1515,
+      "id": "github:816717907"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Lucamiras/sleep-apnea",
+      "dataset_id": "SOURCE_Lucamiras_sleep-apnea",
+      "title": "Lucamiras/sleep-apnea",
+      "source_url": "https://github.com/Lucamiras/sleep-apnea",
+      "status": "ALIAS_PSG_AUDIO_SPECTROGRAMS",
+      "current_verified_conclusion": "Author explicitly derives audio/spectrogram samples from PSG-Audio, drops central/mixed classes and performs augmentation. No extra original nights.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round13_15_documentation.json",
+          "meaning": "Author explicitly derives audio/spectrogram samples from PSG-Audio, drops central/mixed classes and performs augmentation. No extra original nights."
+        }
+      ]
+    },
+    {
+      "record_id": "github:816717907",
+      "title": "Sleep Apnea Classification Using Audio Recordings",
+      "url": "https://github.com/Lucamiras/sleep-apnea",
+      "verdict": "只有代码或无数据证据",
+      "reason": "当前README与可见文件树未找到明确候选数据文件或数据外链；不等同于确认没有数据。",
+      "license": null
+    }
+  ]
+}

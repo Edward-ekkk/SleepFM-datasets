@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_devyanshagrawal_Sleep-Apnea-Detection",
+  "folder_id": "SOURCE_devyanshagrawal_Sleep-Apnea-Detection",
+  "title": "devyanshagrawal/Sleep-Apnea-Detection",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_devyanshagrawal_Sleep-Apnea-Detection/README.md",
+  "source_urls": [
+    "https://github.com/devyanshagrawal/Sleep-Apnea-Detection"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1008,
+      "id": "GITHUB-devyanshagrawal/Sleep-Apnea-Detection"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-devyanshagrawal/Sleep-Apnea-Detection",
+      "dataset_id": "SOURCE_devyanshagrawal_Sleep-Apnea-Detection",
+      "title": "devyanshagrawal/Sleep-Apnea-Detection",
+      "source_url": "https://github.com/devyanshagrawal/Sleep-Apnea-Detection",
+      "status": "EXCLUDED_TRUNCATED_HDF5_AND_EXISTING_COHORT_ANALYSIS",
+      "current_verified_conclusion": "All three named HDF5 paths have the same96-byte Git object. One complete object was downloaded and hash verified; h5py rejects it as truncated because its stored EOF is2048bytes. The inspected notebook loads external ucddb002 MAT/annotation files and the metric code is a Dreem-named event scorer. No usable original quartet is released in this13-file tree; CSVs were not decoded.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round155_training_v2_source_reviews.json",
+          "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "source_id": "LOFTHF",
+  "folder_id": "LOFTHF",
+  "title": "Low Flow Nocturnal Oxygen Therapy in Heart Failure and Central Sleep Apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/LOFTHF/README.md",
+  "source_urls": [
+    "https://sleepdata.org/datasets/lofthf"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 57,
+      "id": "LOFTHF"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "LOFTHF",
+      "dataset_id": "LOFTHF",
+      "title": "Low Flow Nocturnal Oxygen Therapy in Heart Failure and Central Sleep Apnea",
+      "source_url": "https://sleepdata.org/datasets/lofthf",
+      "status": "EXCLUDED_PRIMARY_PUBLICATION_REQUIRES_APPROVED_NSrr_DUA",
+      "previous_license_note": "NSRR DAUA；仅非商业",
+      "current_verified_conclusion": "The primary SLEEP article10.1093/sleep/zsag202 Data availability section says deidentified LOFT-HF data/documentation will be available via NSRR after an approved online Data Use Agreement; source-available MATLAB analysis tools are separate. This resolves the earlier unavailable access-page check toward an explicit approval requirement. No originals downloaded or counted. Local article GET403 was retained; primary text read through the web tool, not via a proxy or repeated download.",
+      "previous_limitations": "98是随机人数而非全部原始信号人数；心衰中枢暂停人群，治疗对呼吸标签影响需单列",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/nsrr_current_access_page_review.json",
+          "meaning": "Individualprimary access-page requests recorded; HTTPfailure isnot evidence ofno dataset."
+        },
+        {
+          "path": "catalog/event2000/evidence/round183_training_v2_source_reviews.json",
+          "scope": "The primary SLEEP article10.1093/sleep/zsag202 Data availability section says deidentified LOFT-HF data/documentation will be available via NSRR after an approved online Data Use Agreement; source-available MATLAB analysis tools are separate. This resolves the earlier unavailable access-page check toward an explicit approval requirement. No originals downloaded or counted. Local article GET403 was retained; primary text read through the web tool, not via a proxy or repeated download."
+        }
+      ]
+    }
+  ]
+}

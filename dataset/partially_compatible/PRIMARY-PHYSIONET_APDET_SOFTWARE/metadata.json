@@ -1,0 +1,45 @@
+{
+  "source_id": "PRIMARY-PHYSIONET_APDET_SOFTWARE",
+  "folder_id": "PRIMARY-PHYSIONET_APDET_SOFTWARE",
+  "title": "PRIMARY-PHYSIONET_APDET_SOFTWARE",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/PRIMARY-PHYSIONET_APDET_SOFTWARE/README.md",
+  "source_urls": [
+    "https://physionet.org/content/apdet/1.0.0/"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 838,
+      "id": "PRIMARY-PHYSIONET_APDET_SOFTWARE"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-PHYSIONET_APDET_SOFTWARE",
+      "dataset_id": "PRIMARY-PHYSIONET_APDET_SOFTWARE",
+      "title": "PRIMARY-PHYSIONET_APDET_SOFTWARE",
+      "source_url": "https://physionet.org/content/apdet/1.0.0/",
+      "status": "EXCLUDED_ECG_APNEA_DETECTION_SOFTWARE_NOT_NEW_RECORDINGS",
+      "current_verified_conclusion": "Primary PhysioNet page explicitly provides apnea-detection software operating on existing Apnea-ECG RR intervals. Listed packages contain code/binaries/illustrations; predicted detection intervals are not new manual respiratory truth. No software executed and no new cohort counted.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round136_primary_source_review.json",
+          "meaning": "Primary PhysioNet page explicitly provides apnea-detection software operating on existing Apnea-ECG RR intervals. Listed packages contain code/binaries/illustrations; predicted detection intervals are not new manual respiratory truth. No software executed and no new cohort counted."
+        }
+      ]
+    }
+  ]
+}

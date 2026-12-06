@@ -1,0 +1,111 @@
+{
+  "source_id": "DC-20cb76b64d23",
+  "folder_id": "DC-20cb76b64d23",
+  "title": "\"Single-Subject Adult Polysomnography Summary Metrics: Sleep Architecture, Respiratory, Oximetry and Cardiac Indices\"",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/DC-20cb76b64d23/README.md",
+  "source_urls": [
+    "https://ieee-dataport.org/documents/single-subject-adult-polysomnography-summary-metrics-sleep-architecture-respiratory",
+    "https://github.com/itorne/psg-metrics-framework"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 351,
+      "id": "DC-20cb76b64d23"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 735,
+      "id": "GITHUB-itorne/psg-metrics-framework"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 93,
+      "id": "DC-20cb76b64d23"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1635,
+      "id": "github:1285632249"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-20cb76b64d23",
+      "dataset_id": "DC-20cb76b64d23",
+      "title": "\"Single-Subject Adult Polysomnography Summary Metrics: Sleep Architecture, Respiratory, Oximetry and Cardiac Indices\"",
+      "source_url": "https://ieee-dataport.org/documents/single-subject-adult-polysomnography-summary-metrics-sleep-architecture-respiratory",
+      "status": "EXCLUDED_SINGLE_SUBJECT_SUMMARY_METRICS",
+      "current_verified_conclusion": "Official DataCite description lists76summary metrics from one PSG in CSV/JSON. AHI,sleep architecture and saturation summaries do not contain four continuous original waveforms or event start-stop references.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round54_62_source_reviews.json",
+          "meaning": "Official DataCite description lists76summary metrics from one PSG in CSV/JSON. AHI,sleep architecture and saturation summaries do not contain four continuous original waveforms or event start-stop references."
+        }
+      ]
+    },
+    {
+      "work_id": "GITHUB-itorne/psg-metrics-framework",
+      "dataset_id": "GITHUB-itorne/psg-metrics-framework",
+      "title": "itorne/psg-metrics-framework",
+      "source_url": "https://github.com/itorne/psg-metrics-framework",
+      "status": "EXCLUDED_SINGLE_SUBJECT_SUMMARY_METRICS",
+      "current_verified_conclusion": "Complete 9-entry tree and README/CSV Git blobs verified. The 77-row CSV (header plus 76 metrics) describes one author-consented subject report, including total apnea counts and sleep architecture. No waveform samples or timed human event intervals. IEEE DataPort DOI 10.21227/23q6-b434 refers to the same described summary release, not a new waveform cohort.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round127_source_reviews.json",
+          "meaning": "Complete 9-entry tree and README/CSV Git blobs verified. The 77-row CSV (header plus 76 metrics) describes one author-consented subject report, including total apnea counts and sleep architecture. No waveform samples or timed human event intervals. IEEE DataPort DOI 10.21227/23q6-b434 refers to the same described summary release, not a new waveform cohort."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.21227/23q6-b434",
+          "source_url": "https://ieee-dataport.org/documents/single-subject-adult-polysomnography-summary-metrics-sleep-architecture-respiratory",
+          "basis": "Previously verified complete9-entry Git tree,README and77-rowCSV explicitly bind this IEEE DOI to the same single-subject summary release.",
+          "evidence": "catalog/event2000/evidence/round189_training_v2_source_reviews.json",
+          "added_round": 189
+        }
+      ]
+    },
+    {
+      "record_id": "DC-20cb76b64d23",
+      "title": "\"Single-Subject Adult Polysomnography Summary Metrics: Sleep Architecture, Respiratory, Oximetry and Cardiac Indices\"",
+      "source_url": "https://ieee-dataport.org/documents/single-subject-adult-polysomnography-summary-metrics-sleep-architecture-respiratory",
+      "doi": "10.21227/23q6-b434",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "页面出现通用访问条件文字，但未确认适用于当前文件；不据此断定须申请",
+      "access": "access_conditions_mentioned_unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    },
+    {
+      "record_id": "github:1285632249",
+      "title": "PSG Metrics Framework — Extraction, Packaging and Figures",
+      "url": "https://github.com/itorne/psg-metrics-framework",
+      "verdict": "表格或衍生",
+      "reason": "目录可见表格、标注或衍生数组候选；未逐个解析，不能确认是原始连续生理信号。",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      }
+    }
+  ]
+}

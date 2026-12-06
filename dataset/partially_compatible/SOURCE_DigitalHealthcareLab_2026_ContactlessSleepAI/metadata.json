@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_DigitalHealthcareLab_2026_ContactlessSleepAI",
+  "folder_id": "SOURCE_DigitalHealthcareLab_2026_ContactlessSleepAI",
+  "title": "DigitalHealthcareLab/2026_ContactlessSleepAI",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_DigitalHealthcareLab_2026_ContactlessSleepAI/README.md",
+  "source_urls": [
+    "https://github.com/DigitalHealthcareLab/2026_ContactlessSleepAI"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 666,
+      "id": "GITHUB-DigitalHealthcareLab/2026_ContactlessSleepAI"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-DigitalHealthcareLab/2026_ContactlessSleepAI",
+      "dataset_id": "SOURCE_DigitalHealthcareLab_2026_ContactlessSleepAI",
+      "title": "DigitalHealthcareLab/2026_ContactlessSleepAI",
+      "source_url": "https://github.com/DigitalHealthcareLab/2026_ContactlessSleepAI",
+      "status": "HOLD_AUTHOR_EXPLICITLY_EXCLUDES_PATIENT_DATA",
+      "current_verified_conclusion": "Complete 85-entry tree and author README checked. The reported 1,402 development, 156 internal-test and 402 external-test patients do not establish downloadable records. README explicitly excludes patient videos, audio, PSG reports and scoring exports; local PSG_DATA paths are required.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round118_source_reviews.json",
+          "meaning": "Complete 85-entry tree and author README checked. The reported 1,402 development, 156 internal-test and 402 external-test patients do not establish downloadable records. README explicitly excludes patient videos, audio, PSG reports and scoring exports; local PSG_DATA paths are required."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "source_id": "PHYSIONET_CHALLENGE2026",
+  "folder_id": "PHYSIONET_CHALLENGE2026",
+  "title": "PHYSIONET_CHALLENGE2026",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/PHYSIONET_CHALLENGE2026/README.md",
+  "source_urls": [
+    "https://moody-challenge.physionet.org/2026/"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 293,
+      "id": "PRIMARY-PHYSIONET_CHALLENGE2026"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-PHYSIONET_CHALLENGE2026",
+      "dataset_id": "PHYSIONET_CHALLENGE2026",
+      "title": "PHYSIONET_CHALLENGE2026",
+      "source_url": "https://moody-challenge.physionet.org/2026/",
+      "status": "HOLD_BDSP_REQUIRED_TRAINING_QUALIFICATION_NOT_MET",
+      "current_verified_conclusion": "Fresh official Kaggle metadata and organizer channel table reconfirm physiological signals and potential native quartet/manual resp intervals. Public metadata is accessible, but BDSP license clause7 requires current human-subject protection andHIPAA training. Current project eligibility does not meet that condition. No raw download, no admission. Small is a subset oflarge; parentHSP is not a new source. Organizer-level counts and channelaliases are not per-record verified eligibility or quality.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round30_reviews.json",
+          "meaning": "Organizer links official Kaggle small/large releases and documents physiological EDFs plus human respiratory intervals. Both anonymous metadata requests succeeded, but both release descriptions carry the BDSP Credentialed Health Data License: qualified requestors, current human-subject/HIPAA certification, research-only use and no access sharing. A public landing page is not evidence that these conditions are met. No waveform files were downloaded and no application-free eligible count is claimed. Small is a subset of large; neither is independent of the parent HSP cohort."
+        },
+        {
+          "path": "catalog/event2000/evidence/round184_training_v2_source_reviews.json",
+          "scope": "Fresh official Kaggle metadata and organizer channel table reconfirm physiological signals and potential native quartet/manual resp intervals. Public metadata is accessible, but BDSP license clause7 requires current human-subject protection andHIPAA training. Current project eligibility does not meet that condition. No raw download, no admission. Small is a subset oflarge; parentHSP is not a new source. Organizer-level counts and channelaliases are not per-record verified eligibility or quality."
+        }
+      ]
+    }
+  ]
+}

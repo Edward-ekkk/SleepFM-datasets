@@ -1,0 +1,64 @@
+{
+  "source_id": "SURREY_CEEGRID",
+  "folder_id": "SURREY_CEEGRID",
+  "title": "Surrey cEEGrid sleep dataset",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SURREY_CEEGRID/README.md",
+  "source_urls": [
+    "https://openneuro.org/datasets/ds005207",
+    "https://nemar.org/dataset/on005207?v=v1.0.0"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 33,
+      "id": "DC-140f59e8b079"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 50,
+      "id": "DC-140f59e8b079"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-140f59e8b079",
+      "dataset_id": "SURREY_CEEGRID",
+      "title": "Surrey cEEGrid sleep dataset",
+      "source_url": "https://openneuro.org/datasets/ds005207",
+      "status": "EXCLUDED_PUBLISHED_CHANNEL_MAPS_LACK_RESPIRATORY_QUARTET",
+      "previous_license_note": "CC0",
+      "current_verified_conclusion": "All 78 published channel map paths represented by completely read, hash-verified unique blobs. PSG/ear-EEG channel maps lack Flow/SpO2/Thor/Abdo. Full signal downloads and respiratory event alignment were not performed.",
+      "previous_limitations": "作者说明同步信息丢失，不能假定原始模态精确对齐；需使用并审计作者修正版本",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/ear_sleep_channel_metadata_review.json",
+          "meaning": "All 78 published channel map paths represented by completely read, hash-verified unique blobs. PSG/ear-EEG channel maps lack Flow/SpO2/Thor/Abdo. Full signal downloads and respiratory event alignment were not performed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-140f59e8b079",
+      "title": "Surrey cEEGrid sleep data set",
+      "source_url": "https://nemar.org/dataset/on005207?v=v1.0.0",
+      "doi": "10.82901/nemar.on005207.v1.0.0",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

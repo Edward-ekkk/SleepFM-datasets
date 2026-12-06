@@ -1,0 +1,52 @@
+{
+  "source_id": "DRESDEN_SLEEP_DATASET_AROUSAL",
+  "folder_id": "DRESDEN_SLEEP_DATASET_AROUSAL",
+  "title": "State-of-the-art sleep arousal detection evaluated on a comprehensive clinical dataset",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DRESDEN_SLEEP_DATASET_AROUSAL/README.md",
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11247076/"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1375,
+      "id": "PRIMARY-DSDS_AROUSAL_67022_9"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-DSDS_AROUSAL_67022_9",
+      "dataset_id": "DRESDEN_SLEEP_DATASET_AROUSAL",
+      "title": "State-of-the-art sleep arousal detection evaluated on a comprehensive clinical dataset",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11247076/",
+      "doi": "10.1038/s41598-024-67022-9",
+      "status": "HOLD_EXPLICIT_AUTHOR_REQUEST_NONPUBLIC_CLINICAL_PSG",
+      "current_verified_conclusion": "Complete204918-byte primary HTML parsed. Data Availability explicitly says DSDS recordings are not publicly available and require author request; the other datasets are SHHS/MESA/MrOS baselines. Public GitLab code/models are distinct from clinical recordings. No raw DSDS or GitLab tree inspected. Another Dresden study is not merged without participant evidence.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round204_training_v2_source_reviews.json",
+          "scope": "Complete204918-byte primary HTML parsed. Data Availability explicitly says DSDS recordings are not publicly available and require author request; the other datasets are SHHS/MESA/MrOS baselines. Public GitLab code/models are distinct from clinical recordings. No raw DSDS or GitLab tree inspected. Another Dresden study is not merged without participant evidence."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "source_url": "https://gitlab.com/sleep-is-all-you-need/arousaldetector",
+          "scope": "Code availability link in the exact primary article; code is not a new data acquisition."
+        }
+      ]
+    }
+  ]
+}

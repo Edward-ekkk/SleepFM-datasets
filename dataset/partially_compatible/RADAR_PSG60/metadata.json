@@ -1,0 +1,69 @@
+{
+  "source_id": "RADAR_PSG60",
+  "folder_id": "RADAR_PSG60",
+  "title": "Synchronized overnight PSG-radar dataset for 60 participants",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/RADAR_PSG60/README.md",
+  "source_urls": [
+    "https://www.nature.com/articles/s41597-026-08474-8",
+    "https://www.scidb.cn/detail?dataSetId=4d3cecbb86504334829bd31142a6732f"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 3,
+      "id": "DC-7afdc1eb10ce"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 51,
+      "id": "DC-7afdc1eb10ce"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-7afdc1eb10ce",
+      "dataset_id": "RADAR_PSG60",
+      "title": "Synchronized overnight PSG-radar dataset for 60 participants",
+      "source_url": "https://www.nature.com/articles/s41597-026-08474-8",
+      "status": "HOLD_PUBLISHED_REFERENCE_SCHEMA_MISSING_FLOW_SPO2",
+      "previous_license_note": "文章CC BY-NC-ND4.0；实际数据许可未核实",
+      "current_verified_conclusion": "Current publisher-indexed Data Records and Figure3 list Alice_Array fields ABD, HR, BR, SleepStage, EventsN, Events_name and Time_Compensated, plus radar arrays. The description does not establish release of native Flow or SpO2; no raw MAT files were downloaded this round. This is the existing ScienceDB010gz source. Earlier34 publisher-MD5 matches to Figshare remain prior evidence, not a new dedup calculation.",
+      "previous_limitations": "读取到原始论文摘要但未确认独立数据仓下载位置或完整清单，不算已可获取数据集",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "checked_date": "2026-11-30",
+          "source_url": "https://doi.org/10.57760/sciencedb.010gz",
+          "finding": "Official CC-BY4 ScienceDB V1 has60 MAT records. README lists Alice_Array ABD,HR,BR,SleepStage,EventsN,Events_name,Time_Compensated but does not document native Flow/SpO2; not current four-channel ready.34 MAT publisher MD5s exactly match the earlier Figshare35 release; never add them as independent cohorts."
+        },
+        {
+          "path": "catalog/event2000/evidence/round155_training_v2_source_reviews.json",
+          "scope": "Publisher-indexed paper Data Records, acquisition and synchronization sections reviewed. Direct article open redirected to an inaccessible identity-provider page; indexed publisher text was available. No claimed native parsing of all60records."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-7afdc1eb10ce",
+      "title": "Synchronized Overnight Polysomnography and IR-UWB Radar Dataset for Sleep Apnea-Hypopnea Analysis Synchronized Overnight Polysomnography and IR-UWB Radar Dataset for Sleep Apnea-Hypopnea Analysis",
+      "source_url": "https://www.scidb.cn/detail?dataSetId=4d3cecbb86504334829bd31142a6732f",
+      "doi": "10.57760/sciencedb.010gz",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "原站页面/元数据已读，当前未取得可确认数据文件清单；不据此断定无数据",
+      "access": "unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

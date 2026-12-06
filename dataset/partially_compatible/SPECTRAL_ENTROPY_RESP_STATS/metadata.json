@@ -1,0 +1,64 @@
+{
+  "source_id": "SPECTRAL_ENTROPY_RESP_STATS",
+  "folder_id": "SPECTRAL_ENTROPY_RESP_STATS",
+  "title": "Spectral power and sample entropy respiratory-event statistics",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SPECTRAL_ENTROPY_RESP_STATS/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/smfczbwgwj/2"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 139,
+      "id": "DC-636f8c8cb639"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 219,
+      "id": "DC-636f8c8cb639"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-636f8c8cb639",
+      "dataset_id": "SPECTRAL_ENTROPY_RESP_STATS",
+      "title": "Spectral power and sample entropy respiratory-event statistics",
+      "source_url": "https://data.mendeley.com/datasets/smfczbwgwj/2",
+      "status": "HOLD_STATISTICS_MANIFEST_NO_QUARTET_ESTABLISHED",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "checked_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/spectral_entropy_statistics_manifest_review.json",
+          "meaning": "Official119-entry manifest read. Statisticaltables andEEG summaries cannot be counted as raw PSGrecords; bodies not decoded."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-636f8c8cb639",
+      "title": "Data for: Role of Spectral Power and Sample Entropy of the EEG in Restoration of Stable Breathing from Respiratory Events in Sleep Apnea Hypopnea Syndrome",
+      "source_url": "https://data.mendeley.com/datasets/smfczbwgwj/2",
+      "doi": "10.17632/smfczbwgwj.2",
+      "verdict": "tabular_files_listed_needs_content_review",
+      "reason": "Manifest lists tables; these may contain summaries, labels, features or time series. Raw waveform presence is not established.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

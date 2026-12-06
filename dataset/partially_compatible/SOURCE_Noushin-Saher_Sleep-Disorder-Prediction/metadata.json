@@ -1,0 +1,59 @@
+{
+  "source_id": "SOURCE_Noushin-Saher_Sleep-Disorder-Prediction",
+  "folder_id": "SOURCE_Noushin-Saher_Sleep-Disorder-Prediction",
+  "title": "Noushin-Saher/Sleep-Disorder-Prediction",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_Noushin-Saher_Sleep-Disorder-Prediction/README.md",
+  "source_urls": [
+    "https://github.com/Noushin-Saher/Sleep-Disorder-Prediction"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 597,
+      "id": "GITHUB-Noushin-Saher/Sleep-Disorder-Prediction"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1491,
+      "id": "github:1019749944"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Noushin-Saher/Sleep-Disorder-Prediction",
+      "dataset_id": "SOURCE_Noushin-Saher_Sleep-Disorder-Prediction",
+      "title": "Noushin-Saher/Sleep-Disorder-Prediction",
+      "source_url": "https://github.com/Noushin-Saher/Sleep-Disorder-Prediction",
+      "status": "EXCLUDED_DUPLICATE_AND_REPEATED_LIFESTYLE_TABLES",
+      "current_verified_conclusion": "Both CSVs fully verified: original 374x13 is cell-identical to eight other repositories; balanced_3000 is 3000x13 with only 372 distinct full rows and 132 distinct rows excluding Person ID. Exact string matching excluding ID places 2580 rows in the original table. No numerical/value coercion or synthetic-generation mechanism inferred. Notebook loads lifestyle data; neither table contains native quartet/event timing.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round110_source_reviews.json",
+          "meaning": "Both CSVs fully verified: original 374x13 is cell-identical to eight other repositories; balanced_3000 is 3000x13 with only 372 distinct full rows and 132 distinct rows excluding Person ID. Exact string matching excluding ID places 2580 rows in the original table. No numerical/value coercion or synthetic-generation mechanism inferred. Notebook loads lifestyle data; neither table contains native quartet/event timing."
+        }
+      ]
+    },
+    {
+      "record_id": "github:1019749944",
+      "title": "Sleep Disorder Prediction",
+      "url": "https://github.com/Noushin-Saher/Sleep-Disorder-Prediction",
+      "verdict": "表格或衍生",
+      "reason": "目录可见表格、标注或衍生数组候选；未逐个解析，不能确认是原始连续生理信号。 已有队列提及仅是归属线索，未确认所有文件来源。",
+      "license": null
+    }
+  ]
+}

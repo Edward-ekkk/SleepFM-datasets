@@ -1,0 +1,81 @@
+{
+  "source_id": "PSG_IPA",
+  "folder_id": "PSG_IPA",
+  "title": "PolySomnoGraphic Inter-scorer Performance Assessment",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/PSG_IPA/README.md",
+  "source_urls": [
+    "https://physionet.org/content/psg-ipa/1.0.0/"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 36,
+      "id": "DC-7b86b871a036"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 76,
+      "id": "DC-7b86b871a036"
+    },
+    {
+      "path": "catalog/source_attributions_release.json",
+      "line": 0,
+      "id": "PSG_IPA"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-7b86b871a036",
+      "dataset_id": "PSG_IPA",
+      "title": "PolySomnoGraphic Inter-scorer Performance Assessment",
+      "source_url": "https://physionet.org/content/psg-ipa/1.0.0/",
+      "status": "TRAINING_V2_RESCREENED",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "Historical one-window admission superseded. Current v2 source count=0; immutable record registry is authoritative; do not sum duplicate source worklist rows.",
+      "previous_limitations": "不是20份均有12套分期；应按任务核查相应通道与注释",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "experiment_ready/EXPERIMENT_INDEX.json",
+          "sha256": "bd6b1346698a759f9fb7b5fece7b262bd619eb113a3ce74f4b992d933f660747",
+          "meaning": "10 canonical event-supervised source records already included in published index; no new contribution from this worklist reconciliation."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-7b86b871a036",
+      "title": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
+      "source_url": "https://physionet.org/content/psg-ipa/1.0.0/",
+      "doi": "10.13026/esx0-nw71",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": "license. License Creative Commons Attribution 4.0 International Public License Discovery DOI (v1.0.0) 10.13026/esx0-nw71 DOI (latest) 10.13026/7kvm-qe34 Cited by 18 publications Project Views Current Version 210 All Versions 21",
+      "checked_date": "2026-11-29"
+    },
+    {
+      "dataset_id": "PSG_IPA",
+      "title": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
+      "source_url": "https://physionet.org/content/psg-ipa/1.0.0/",
+      "version_doi": "10.13026/esx0-nw71",
+      "license_spdx_or_id": "CC-BY-4.0",
+      "license_url": "https://physionet.org/content/psg-ipa/view-license/1.0.0/",
+      "dataset_attribution": "Alvarez-Estevez D. (2026). PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database, version 1.0.0. PhysioNet. https://doi.org/10.13026/esx0-nw71",
+      "creators": [
+        "Diego Alvarez-Estevez"
+      ]
+    }
+  ]
+}

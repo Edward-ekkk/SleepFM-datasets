@@ -1,0 +1,97 @@
+{
+  "source_id": "USRP_RESPIRATORY_19235325",
+  "folder_id": "USRP_RESPIRATORY_19235325",
+  "title": "USRP Respiratory Data",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/USRP_RESPIRATORY_19235325/README.md",
+  "source_urls": [
+    "https://zenodo.org/records/19235325",
+    "https://zenodo.org/doi/10.5281/zenodo.19235325"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 272,
+      "id": "DC-a03c5c352acb"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1384,
+      "id": "PRIMARY-ZENODO_USRP_19235325"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 57,
+      "id": "DC-a03c5c352acb"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-a03c5c352acb",
+      "dataset_id": "USRP_RESPIRATORY_19235325",
+      "title": "USRP Respiratory Data",
+      "source_url": "https://zenodo.org/records/19235325",
+      "status": "EXCLUDED_RF_TENSECOND_CONTROLLED_BREATHING_SAMPLES",
+      "current_verified_conclusion": "Official metadata describes five healthy participants, USRP RF sensing with a single respiration belt, 10-second samples and processed CSI feature CSVs. The 32850 samples and 225 experimental recordings are not original overnight respiratory quartet records with clinical respiratory-event references.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round22_reviews.json",
+          "meaning": "Official metadata describes five healthy participants, USRP RF sensing with a single respiration belt, 10-second samples and processed CSI feature CSVs. The 32850 samples and 225 experimental recordings are not original overnight respiratory quartet records with clinical respiratory-event references."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-ZENODO_USRP_19235325",
+      "dataset_id": "USRP_CONTROLLED_RESPIRATORY_TRIALS",
+      "title": "USRP Respiratory Data",
+      "source_url": "https://zenodo.org/records/19235325",
+      "doi": "10.5281/zenodo.19235325",
+      "status": "EXCLUDED_TEN_SECOND_RF_TRIALS_NO_OVERNIGHT_QUARTET_EVENTS",
+      "current_verified_conclusion": "Official old-version metadata followed to current open CC-BY4 version19235325; not classified as currently access-restricted. Complete1084292-byte README PDF passes provider MD5/size; text on all10pages read. Five healthy volunteers, USRPX310 RF and reference respiration belt,3orientations/3instructed breathing patterns/5trials:225ten-second trials. Stated32850 processed CSV rows are derived representations, not original nights. No full-night native Flow/SpO2/Thor/Abdo quartet or manually scored PSG event intervals.162542694-byte ZIP inventoried but not downloaded; no CSV/waveform/person/baseline dedup claimed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round206_training_v2_source_reviews.json",
+          "scope": "Official old-version metadata followed to current open CC-BY4 version19235325; not classified as currently access-restricted. Complete1084292-byte README PDF passes provider MD5/size; text on all10pages read. Five healthy volunteers, USRPX310 RF and reference respiration belt,3orientations/3instructed breathing patterns/5trials:225ten-second trials. Stated32850 processed CSV rows are derived representations, not original nights. No full-night native Flow/SpO2/Thor/Abdo quartet or manually scored PSG event intervals.162542694-byte ZIP inventoried but not downloaded; no CSV/waveform/person/baseline dedup claimed."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.5281/zenodo.19040427",
+          "source_url": "https://zenodo.org/records/19040427",
+          "scope": "Older restricted version links to this latest now-open version through official links.latest; access status changed."
+        },
+        {
+          "doi": "10.5281/zenodo.19040426",
+          "source_url": "https://zenodo.org/records/19040426",
+          "scope": "Official shared concept identity; metadata family, not record-level dedup."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-a03c5c352acb",
+      "title": "USRP Respiratory Data",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.19235325",
+      "doi": "10.5281/zenodo.19235325",
+      "verdict": "archive_contents_unverified",
+      "reason": "Repository lists compressed containers; filenames/descriptions do not establish original waveforms, labels or independence.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

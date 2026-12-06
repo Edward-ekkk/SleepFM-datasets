@@ -1,0 +1,64 @@
+{
+  "source_id": "SLEEP_TIME_SERIES",
+  "folder_id": "SLEEP_TIME_SERIES",
+  "title": "Sleep Time Series Data",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SLEEP_TIME_SERIES/README.md",
+  "source_urls": [
+    "https://figshare.com/articles/dataset/Sleep_Time_Series_Data/20372172/1"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 303,
+      "id": "DC-df204067b360"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 48,
+      "id": "DC-df204067b360"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-df204067b360",
+      "dataset_id": "SLEEP_TIME_SERIES",
+      "title": "Sleep Time Series Data",
+      "source_url": "https://figshare.com/articles/dataset/Sleep_Time_Series_Data/20372172/1",
+      "status": "EXCLUDED_BRAIN_TIMESERIES_NO_RESPIRATORY_QUARTET",
+      "current_verified_conclusion": "Complete MAT passed publisher MD5. Its only variables are SC(90x90), TS(72 cells of90-row time series), and subject_class(72 entries;18 each of four classes). The description concerns simultaneous fMRI/EEG; the released matrix file contains no separately identifiable Flow/SpO2/Thor/Abdo streams or respiratory-event intervals.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round33_reviews.json",
+          "meaning": "Complete MAT passed publisher MD5. Its only variables are SC(90x90), TS(72 cells of90-row time series), and subject_class(72 entries;18 each of four classes). The description concerns simultaneous fMRI/EEG; the released matrix file contains no separately identifiable Flow/SpO2/Thor/Abdo streams or respiratory-event intervals."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-df204067b360",
+      "title": "Sleep Time Series Data",
+      "source_url": "https://figshare.com/articles/dataset/Sleep_Time_Series_Data/20372172/1",
+      "doi": "10.6084/m9.figshare.20372172.v1",
+      "verdict": "array_files_listed",
+      "reason": "原站列出数组文件，可能是波形、特征或模型产物，须查文件说明",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

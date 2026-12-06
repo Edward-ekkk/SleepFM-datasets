@@ -1,0 +1,49 @@
+{
+  "source_id": "GITHUB-Adithya-Sirigiri/sleep_apnea_detection_general",
+  "folder_id": "GITHUB-Adithya-Sirigiri_sleep_apnea_detection_general",
+  "title": "Adithya-Sirigiri/sleep_apnea_detection_general",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB-Adithya-Sirigiri_sleep_apnea_detection_general/README.md",
+  "source_urls": [
+    "https://github.com/Adithya-Sirigiri/sleep_apnea_detection_general"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 732,
+      "id": "GITHUB-Adithya-Sirigiri/sleep_apnea_detection_general"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Adithya-Sirigiri/sleep_apnea_detection_general",
+      "dataset_id": "GITHUB-Adithya-Sirigiri/sleep_apnea_detection_general",
+      "title": "Adithya-Sirigiri/sleep_apnea_detection_general",
+      "source_url": "https://github.com/Adithya-Sirigiri/sleep_apnea_detection_general",
+      "status": "EXCLUDED_ALL_FIVE_MOVEMENT_EXPORTS_ONE_SIGNAL_NO_ABDO",
+      "current_verified_conclusion": "Complete 52-entry tree, README and reader code checked. Downloaded all five thoracic_movement TXT files from pinned commit 910a4f3c5457c47b2bbcfe3bcf2abebc5ddc8565: all Git blob SHA1s and declared lengths match. Their 120400842 bytes contain 4227209 data rows, every row timestamp plus one numeric signal. Despite the README phrase referring to thoracic and abdominal movement, no independent abdominal series is released. The three-channel model and source parser confirm only Flow/movement/SpO2 inputs. No new quartet/event admission or waveform dedup pass.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round126_source_reviews.json",
+          "meaning": "Complete 52-entry tree, README and reader code checked. Downloaded all five thoracic_movement TXT files from pinned commit 910a4f3c5457c47b2bbcfe3bcf2abebc5ddc8565: all Git blob SHA1s and declared lengths match. Their 120400842 bytes contain 4227209 data rows, every row timestamp plus one numeric signal. Despite the README phrase referring to thoracic and abdominal movement, no independent abdominal series is released. The three-channel model and source parser confirm only Flow/movement/SpO2 inputs. No new quartet/event admission or waveform dedup pass."
+        },
+        {
+          "path": "catalog/event2000/evidence/round126_five_thoracic_native_schema_review.json",
+          "meaning": "All five complete thoracic_movement files contain exactly one timestamp and one numeric signal per row. There is no second independently sampled respiratory signal hidden in this TXT container. The repository presents Flow, this single movement signal, and SpO2; an independent abdominal channel is not released. No physical waveform QC, label alignment, CURRENT window or baseline dedup pass is claimed."
+        }
+      ]
+    }
+  ]
+}

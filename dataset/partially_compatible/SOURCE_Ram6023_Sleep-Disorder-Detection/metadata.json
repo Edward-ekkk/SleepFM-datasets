@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_Ram6023_Sleep-Disorder-Detection",
+  "folder_id": "SOURCE_Ram6023_Sleep-Disorder-Detection",
+  "title": "Ram6023/Sleep-Disorder-Detection",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_Ram6023_Sleep-Disorder-Detection/README.md",
+  "source_urls": [
+    "https://github.com/Ram6023/Sleep-Disorder-Detection"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 997,
+      "id": "GITHUB-Ram6023/Sleep-Disorder-Detection"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Ram6023/Sleep-Disorder-Detection",
+      "dataset_id": "SOURCE_Ram6023_Sleep-Disorder-Detection",
+      "title": "Ram6023/Sleep-Disorder-Detection",
+      "source_url": "https://github.com/Ram6023/Sleep-Disorder-Detection",
+      "status": "EXCLUDED_SYNTHETIC_LIFESTYLE_TABULAR_DATA_NO_PSG",
+      "current_verified_conclusion": "README identifies the374-row Sleep Health and Lifestyle table and explicitly describes it as synthetic and lacking objective PSG/time-series signals. Complete100-file tree supplies that CSV and model/application artifacts; clinical labels on table rows are not respiratory-event supervision on original nights.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round154_training_v2_source_reviews.json",
+          "scope": "Complete current recursive tree; listed full text objects downloaded and Git blob hashes verified. Source/data-related text inspected. No repository code or serialized models executed. Waveform/CSV/ZIP payloads and LFS data not acquired in this round; explicit pointer scope noted where relevant."
+        }
+      ]
+    }
+  ]
+}

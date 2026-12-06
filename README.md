@@ -1,13 +1,14 @@
-# SleepFM公开数据与实验清单
+# SleepFM 数据来源与模型适配目录
 
-原1,475条逐条复筛后，当前 **1,108条通过，367条未入选**；2,614,494个监督窗口，对应7,262.48小时不重复目标时间。目标2,000条，仍缺892条。其中15条为原未达标记录的实测热敏气流重新适配，每个原始夜晚仍只计一次。
+当前按两类阅读，每个来源都有独立 README：
 
-新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
+- [完全符合当前模型标准](dataset/fully_compatible/README.md)：只放已完成逐夜完整核验的来源子集。
+- [部分符合及待核来源](dataset/partially_compatible/README.md)：包括已适配待终审、缺通道/标签、质量不足、特殊人群和之前排除的来源。
 
-查看 [当前训练清单与逐记录时长](dataset/experiment_ready/training_ready_v2/README.md)、[新读取代码](dataset/experiment_ready/training_ready_v2/reader.py)、[逐数据集说明](dataset/experiment_ready/datasets/README.md)、[持久化搜索清单](dataset/catalog/event2000/README.md)。
+现有 15 个已持有数据/适配来源在部分符合目录首页展示。全量来源卡片还包含论文、镜像、待核线索和非数据命中，不能把卡片数当数据集数或原始夜数。
 
-当前1,108条均有绑定的逐记录读取证明：原1,093条沿用未变更的检查，新增准入15条已重新检查。原1,475条计划的初审保留，15个替代计划另行复核；当前367条排除记录均被新入口拒绝。[验证范围](dataset/experiment_ready/training_ready_v2/READER_VERIFICATION.json)。这不是新模型训练或泛化验证；978条MGH诊断/CPAP混合域需单独实验，不能把所有来源无条件合并进MESA/MrOS。
+**历史 1,108 条是质量候选，完整去重终审尚未结束；完全符合目录目前没有正式晋升条目。** 已完成的限定条件模型实验继续保留。
 
-这是独立公开仓库，不含原训练仓库的其他目录或历史。可再分发波形保存在Git LFS；APSAA的31条入选记录遵照作者条款从官方源重建私有缓存，GitHub不再分发其波形。数据分别适用[来源许可与归属](dataset/ATTRIBUTION.md)。
+[长期目标和工作清单](dataset/catalog/two_tier/WORKLIST.md) · [分类标准](dataset/catalog/two_tier/POLICY.md) · [目录统计](dataset/catalog/two_tier/SUMMARY.json) · [历史读取包](dataset/experiment_ready/README.md) · [数据署名与许可](dataset/ATTRIBUTION.md)
 
-原1,475条技术池和1,613条信号推理池保留作审计，不能当作当前训练质量准入数。旧批次证据与载荷字节保持不变；[首次公开发布验证](PUBLICATION.json)保留初始载荷回读证据，并记录新增30个热敏适配LFS对象的匿名完整回读；没有重新计数已有原始夜晚。
+本次重整不复制原始波形、不修改模型权重和训练划分、不增加样本数。数据下载和再分发按各来源条件执行，受限来源只公开说明与允许公开的材料。

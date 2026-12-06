@@ -1,0 +1,58 @@
+{
+  "source_id": "REDSD",
+  "folder_id": "REDSD",
+  "title": "Resting-state EEG dataset for sleep deprivation",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/REDSD/README.md",
+  "source_urls": [
+    "https://openneuro.org/datasets/ds004902"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 442,
+      "id": "PRIMARY-OPENNEURO_DS004902"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1647,
+      "id": "github:733875198"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-OPENNEURO_DS004902",
+      "dataset_id": "REDSD",
+      "title": "Resting-state EEG dataset for sleep deprivation",
+      "source_url": "https://openneuro.org/datasets/ds004902",
+      "status": "EXCLUDED_ALL218_CHANNEL_TABLES_EEG_ONLY",
+      "current_verified_conclusion": "All218 channel TSVs in complete treefd8c444dc1c1945b2d5add4d858e68df1c925854 share the same61-EEG-channel blob. README describes71participants under normal-sleep/sleep-deprivation conditions, not overnight respiratory PSG. Identical channel metadata across datasets are not waveform duplicate proof.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "All218 channel TSVs in complete treefd8c444dc1c1945b2d5add4d858e68df1c925854 share the same61-EEG-channel blob. README describes71participants under normal-sleep/sleep-deprivation conditions, not overnight respiratory PSG. Identical channel metadata across datasets are not waveform duplicate proof."
+        }
+      ]
+    },
+    {
+      "record_id": "github:733875198",
+      "title": "General information",
+      "url": "https://openneuro.org/datasets/ds004902",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 定向复核：Git树mode120000直接证明符号链接；只核实目录链接存在，目标载荷需从原数据站另外验证。 部分小文件/链接目标读取失败，保留错误，未当验证通过。 436个候选路径为符号链接，目标未下载。",
+      "license": null
+    }
+  ]
+}

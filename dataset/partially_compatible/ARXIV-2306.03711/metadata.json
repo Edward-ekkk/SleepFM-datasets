@@ -1,0 +1,94 @@
+{
+  "source_id": "ARXIV-2306.03711",
+  "folder_id": "ARXIV-2306.03711",
+  "title": "Near-infrared video sleep staging",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/ARXIV-2306.03711/README.md",
+  "source_urls": [
+    "https://arxiv.org/abs/2306.03711",
+    "https://arxiv.org/abs/2404.03831"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 756,
+      "id": "ARXIV-2306.03711"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1562,
+      "id": "PRIMARY-SLEEPVST_OSV_240403831"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "ARXIV-2306.03711",
+      "dataset_id": "ARXIV-2306.03711",
+      "title": "Near-infrared video sleep staging",
+      "source_url": "https://arxiv.org/abs/2306.03711",
+      "status": "HOLD_OSV_PUBLIC_ORIGINAL_PSG_EVENT_ROUTE_NOT_IDENTIFIED",
+      "current_verified_conclusion": "The full methods describe 50 healthy volunteer overnight vPSG/video recordings and sleep-stage scoring, with SHHS transfer learning. The checked paper and targeted release searches did not establish a downloadable original PSG quartet with manual respiratory intervals. This is an unresolved public-release gate, not proof that the underlying acquisition lacked PSG.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round132_paper_source_reviews.json",
+          "meaning": "The full methods describe 50 healthy volunteer overnight vPSG/video recordings and sleep-stage scoring, with SHHS transfer learning. The checked paper and targeted release searches did not establish a downloadable original PSG quartet with manual respiratory intervals. This is an unresolved public-release gate, not proof that the underlying acquisition lacked PSG."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-SLEEPVST_OSV_240403831",
+      "dataset_id": "SLEEPVST_OSV_240403831",
+      "title": "SleepVST and Oxford Sleep Volunteers video PSG",
+      "source_url": "https://arxiv.org/abs/2404.03831",
+      "doi": "10.1109/CVPR52733.2024.01186",
+      "status": "HOLD_OSV_PUBLIC_ORIGINAL_MANIFEST_NOT_ESTABLISHED",
+      "current_verified_conclusion": "Complete CVPR paper and supplement describe reuse of SHHS/MESA contact signals and Oxford Sleep Volunteers video PSG from 50 volunteers. The work uses derived cardiac/respiratory waveforms and 30-second sleep-stage labels. The fifty reported recordings are not publicly downloaded event-supervision records; no application-free original quartet/manual respiratory-event manifest was established. The CVPR article, supplement and preprint are one source family; SHHS/MESA remain existing baseline cohorts.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round220_training_v2_source_reviews.json",
+          "scope": "Complete CVPR paper and supplement describe reuse of SHHS/MESA contact signals and Oxford Sleep Volunteers video PSG from 50 volunteers. The work uses derived cardiac/respiratory waveforms and 30-second sleep-stage labels. The fifty reported recordings are not publicly downloaded event-supervision records; no application-free original quartet/manual respiratory-event manifest was established. The CVPR article, supplement and preprint are one source family; SHHS/MESA remain existing baseline cohorts."
+        },
+        {
+          "path": "catalog/event2000/evidence/round221_training_v2_source_reviews.json",
+          "scope": "Complete2023 CVPRW acquisition paper is the original50-volunteer source explicitly cited by the previously checked SleepVST paper and supplement. It describes adult overnight SOMNOscreen Plus vPSG, including RIP/EOG/EEG, separate850nm video at20fps and30-second expert sleep staging. No public original download manifest or native respiratory-event interval release was established in this additional paper. Same publication lineage is not50 additional records and no per-person dedup is claimed."
+        },
+        {
+          "path": "catalog/event2000/evidence/round221_training_v2_source_reviews.json",
+          "scope": "Complete2023 CVPRW acquisition paper is the original50-volunteer source explicitly cited by the previously checked SleepVST paper and supplement. It describes adult overnight SOMNOscreen Plus vPSG, including RIP/EOG/EEG, separate850nm video at20fps and30-second expert sleep staging. No public original download manifest or native respiratory-event interval release was established in this additional paper. Same publication lineage is not50 additional records and no per-person dedup is claimed."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.48550/arxiv.2404.03831",
+          "source_url": "https://arxiv.org/abs/2404.03831"
+        },
+        {
+          "work_id": "PRIMARY-SLEEPVST_OSV_240403831",
+          "doi": "10.48550/arxiv.2306.03711",
+          "source_url": "https://arxiv.org/abs/2306.03711",
+          "finding": "Complete2023 CVPRW acquisition paper is the original50-volunteer source explicitly cited by the previously checked SleepVST paper and supplement. It describes adult overnight SOMNOscreen Plus vPSG, including RIP/EOG/EEG, separate850nm video at20fps and30-second expert sleep staging. No public original download manifest or native respiratory-event interval release was established in this additional paper. Same publication lineage is not50 additional records and no per-person dedup is claimed."
+        },
+        {
+          "work_id": "PRIMARY-SLEEPVST_OSV_240403831",
+          "doi": "10.1109/CVPRW59228.2023.00632",
+          "source_url": "https://openaccess.thecvf.com/content/CVPR2023W/CVPM/papers/Carter_Deep_Learning-Enabled_Sleep_Staging_From_Vital_Signs_and_Activity_Measured_CVPRW_2023_paper.pdf",
+          "finding": "Complete2023 CVPRW acquisition paper is the original50-volunteer source explicitly cited by the previously checked SleepVST paper and supplement. It describes adult overnight SOMNOscreen Plus vPSG, including RIP/EOG/EEG, separate850nm video at20fps and30-second expert sleep staging. No public original download manifest or native respiratory-event interval release was established in this additional paper. Same publication lineage is not50 additional records and no per-person dedup is claimed."
+        }
+      ]
+    }
+  ]
+}

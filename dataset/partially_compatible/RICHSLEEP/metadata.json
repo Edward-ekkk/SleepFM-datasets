@@ -1,0 +1,89 @@
+{
+  "source_id": "RICHSLEEP",
+  "folder_id": "RICHSLEEP",
+  "title": "RichSleep",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/RICHSLEEP/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/35dp3db8yj/1"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 11,
+      "id": "DC-415822108ed1"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 78,
+      "id": "DC-415822108ed1"
+    },
+    {
+      "path": "catalog/source_attributions_release.json",
+      "line": 0,
+      "id": "RICHSLEEP"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-415822108ed1",
+      "dataset_id": "RICHSLEEP",
+      "title": "RichSleep",
+      "source_url": "https://data.mendeley.com/datasets/35dp3db8yj/1",
+      "status": "SIGNAL_ONLY_VERIFIED_EVENT_SUPERVISION_HELD",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "Frozen full-source, CURRENT and bounded-dedup audit already completed; event supervision remains held: hypnogram_origin_and_duration_unresolved; no_respiratory_event_truth",
+      "previous_limitations": "已列ZIP但未解压；呼吸信号不等于已提供呼吸事件标签，联合AHI尚不能确认",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "experiment_ready/remaining_v1/held_from_supervision.jsonl",
+          "sha256": "59f8011271a776ebdc753290899a9cc259972b85af922ca167721ff997838b7b",
+          "meaning": "Frozen full-source, CURRENT and bounded-dedup audit already completed; event supervision remains held: hypnogram_origin_and_duration_unresolved; no_respiratory_event_truth"
+        }
+      ]
+    },
+    {
+      "record_id": "DC-415822108ed1",
+      "title": "RichSleep",
+      "source_url": "https://data.mendeley.com/datasets/35dp3db8yj/1",
+      "doi": "10.17632/35dp3db8yj.1",
+      "verdict": "waveform_members_listed_needs_content_review",
+      "reason": "RichSleep description identifies 24 subjects and PSG channels including EEG/EOG/EMG/ECG, respiration, blood oxygen and chest/abdomen. ZIP directory lists 24 EDF, 24 XLSX and 10 TXT files. Member names are confirmed; stage/event label contents remain uninspected.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    },
+    {
+      "dataset_id": "RICHSLEEP",
+      "title": "RichSleep",
+      "source_url": "https://data.mendeley.com/datasets/35dp3db8yj/1",
+      "version_doi": "10.17632/35dp3db8yj.1",
+      "license_spdx_or_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_attribution": "liu, zhi; Zhang, Qinhan; Luo, Sixin; Qin, Meiqiao; Lei, Xu (2023), RichSleep, Mendeley Data, V1, doi:10.17632/35dp3db8yj.1.",
+      "creators": [
+        "zhi liu",
+        "Qinhan Zhang",
+        "Sixin Luo",
+        "Meiqiao Qin",
+        "Xu Lei"
+      ]
+    }
+  ]
+}

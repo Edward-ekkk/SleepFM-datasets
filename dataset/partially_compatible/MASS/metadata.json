@@ -1,0 +1,73 @@
+{
+  "source_id": "MASS",
+  "folder_id": "MASS",
+  "title": "Montreal Archive of Sleep Studies",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/MASS/README.md",
+  "source_urls": [
+    "https://ceams-carsm.ca/en/MASS/",
+    "https://borealisdata.ca/citation?persistentId=doi:10.5683/SP3/OVISPE"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 35,
+      "id": "DC-6b73b8c40344"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 81,
+      "id": "DC-6b73b8c40344"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-6b73b8c40344",
+      "dataset_id": "MASS",
+      "title": "Montreal Archive of Sleep Studies",
+      "source_url": "https://ceams-carsm.ca/en/MASS/",
+      "status": "EXCLUDED_OFFICIAL_MANIFEST_ALL_FILES_RESTRICTED",
+      "previous_license_note": "生物信号申请需获批准研究项目及本地伦理证明",
+      "current_verified_conclusion": "Official file manifest for 10.5683/SP3/OVISPE lists 53 PSG and 53 scoring files. All 106 files are access restricted.",
+      "previous_limitations": "摘要/衍生数据开放不等于生物信号匿名直下；不能自动包含所有呼吸事件",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "checked_date": "2026-11-30",
+      "current_review_date": "2026-12-04",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/final_priority_source_documentation_review.json",
+          "meaning": "Current primary landing access policy read; no restricted biosignals downloaded."
+        },
+        {
+          "path": "catalog/event2000/evidence/primary_round29_reviews.json",
+          "meaning": "Official Borealis API marks all106 files restricted (53 PSGs and53 stage files). Access terms explicitly require a locally approved research project and proof of ethics approval. Public annotations do not make these raw signals application-free."
+        },
+        {
+          "path": "catalog/event2000/evidence/round259_provider_access_and_study_identity.json",
+          "scope": "Official provider access flags checked per subset."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-6b73b8c40344",
+      "title": "SS1 Biosignals and Sleep stages SS1 Biosignaux et stades de sommeil",
+      "source_url": "https://borealisdata.ca/citation?persistentId=doi:10.5683/SP3/OVISPE",
+      "doi": "10.5683/sp3/ovispe",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "all_files_restricted",
+      "license": "This dataset is made available under a Creative Commons CC0 license with the following additional/modified terms and conditions: ",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

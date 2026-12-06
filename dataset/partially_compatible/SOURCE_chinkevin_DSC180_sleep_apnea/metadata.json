@@ -1,0 +1,58 @@
+{
+  "source_id": "SOURCE_chinkevin_DSC180_sleep_apnea",
+  "folder_id": "SOURCE_chinkevin_DSC180_sleep_apnea",
+  "title": "chinkevin/DSC180_sleep_apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_chinkevin_DSC180_sleep_apnea/README.md",
+  "source_urls": [
+    "https://github.com/chinkevin/DSC180_sleep_apnea"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 224,
+      "id": "GITHUB-chinkevin/DSC180_sleep_apnea"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1562,
+      "id": "github:435288704"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-chinkevin/DSC180_sleep_apnea",
+      "dataset_id": "SOURCE_chinkevin_DSC180_sleep_apnea",
+      "title": "chinkevin/DSC180_sleep_apnea",
+      "source_url": "https://github.com/chinkevin/DSC180_sleep_apnea",
+      "status": "ALIAS_EXISTING_SHHS_SLEEP_STAGING_CODE",
+      "current_verified_conclusion": "Read README and src/data.py; data pipeline explicitly selects SHHS visit 2 and clinical features for staging. No new cohort contribution.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round13_15_documentation.json",
+          "meaning": "Read README and src/data.py; data pipeline explicitly selects SHHS visit 2 and clinical features for staging. No new cohort contribution."
+        }
+      ]
+    },
+    {
+      "record_id": "github:435288704",
+      "title": "DSC180 Capstone Project",
+      "url": "https://github.com/chinkevin/DSC180_sleep_apnea",
+      "verdict": "表格或衍生",
+      "reason": "目录可见表格、标注或衍生数组候选；未逐个解析，不能确认是原始连续生理信号。",
+      "license": null
+    }
+  ]
+}

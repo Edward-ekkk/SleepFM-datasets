@@ -1,3 +1,9 @@
+<!-- two-tier-current -->
+# 当前归档状态：部分符合
+
+[新的来源 README](../../../partially_compatible/UCDDB/README.md)。本来源尚未获得全量完整训练终审，下面的质量准入与技术准入数字均为历史范围；专项外部评估按各自证据保留。
+<!-- /two-tier-current -->
+
 # UCDDB：当前准入状态
 
 [冻结模型在都柏林热敏记录上的整夜验证](../../../catalog/event2000/acquisition_robustness/overnight_20261205/ucddb/README.md)。25 夜均已与完整训练集及相关访视复核。6,196 个已知阳性窗均可出分，模型检出 4,631 个（74.74%）。

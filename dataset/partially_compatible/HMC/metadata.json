@@ -1,0 +1,63 @@
+{
+  "source_id": "HMC",
+  "folder_id": "HMC",
+  "title": "Haaglanden Medisch Centrum sleep staging database",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/HMC/README.md",
+  "source_urls": [
+    "https://physionet.org/content/hmc-sleep-staging/1.1/"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 13,
+      "id": "DC-513962c6b095"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 149,
+      "id": "DC-513962c6b095"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-513962c6b095",
+      "dataset_id": "HMC",
+      "title": "Haaglanden Medisch Centrum sleep staging database",
+      "source_url": "https://physionet.org/content/hmc-sleep-staging/1.1/",
+      "status": "EXCLUDED_DOCUMENTED_EEG_EOG_EMG_ECG_STAGE_RELEASE",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "Official Methods and Data Description list four EEG, two EOG, chin EMG and ECG, with hypnogram/lights markers. The released montage lacks the required respiratory quartet; no payload-level validation claimed.",
+      "previous_limitations": "公开版未提供完整呼吸导联，不能因PSG名称推定可直接做呼吸检测",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/physionet_release_documentation_checks.json",
+          "meaning": "Official Methods and Data Description list four EEG, two EOG, chin EMG and ECG, with hypnogram/lights markers. The released montage lacks the required respiratory quartet; no payload-level validation claimed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-513962c6b095",
+      "title": "Haaglanden Medisch Centrum sleep staging database",
+      "source_url": "https://physionet.org/content/hmc-sleep-staging/1.1/",
+      "doi": "10.13026/t79q-fr32",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": "license. License Creative Commons Attribution 4.0 International Public License Discovery DOI (v1.1) 10.13026/t79q-fr32 DOI (latest) 10.13026/t4w7-3k21 Topics edf inter-database generalization psg sleep staging deep learning Cit",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

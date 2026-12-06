@@ -1,0 +1,58 @@
+{
+  "source_id": "OPENNEURO_DS008108",
+  "folder_id": "OPENNEURO_DS008108",
+  "title": "A Comprehensive Multimodal Dataset for Investigating Cognitive Impairment in Obstructive Sleep Apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/OPENNEURO_DS008108/README.md",
+  "source_urls": [
+    "https://openneuro.org/datasets/ds008108/versions/1.0.0"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据",
+    "没有合适的精确人工呼吸事件标签"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 307,
+      "id": "PRIMARY-OPENNEURO_DS008108"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-OPENNEURO_DS008108",
+      "dataset_id": "OPENNEURO_DS008108",
+      "title": "A Comprehensive Multimodal Dataset for Investigating Cognitive Impairment in Obstructive Sleep Apnea",
+      "source_url": "https://openneuro.org/datasets/ds008108/versions/1.0.0",
+      "status": "EXCLUDED_RELEASED_CHANNEL_METADATA_NO_RESPIRATORY_QUARTET_STAGE_ONLY",
+      "current_verified_conclusion": "Pinned OpenNeuro1.0.0 complete Git tree has142EDF pointers and142sleep-event tables. All142channel sidecars belong to two content-identical groups except128/256Hz sampling: both list EEG/EOG/EMG/ECG/SPO2/Pulse and omit Flow/Thor/Abdo. Every event schema is the same sleep-stage-only schema. First full event TSV contains only30s stages. No respiratory quartet/event reference is established;142recordings do not add to the event goal. Source EDF bodies were not downloaded.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/openneuro_ds008108_pinned_release_review.json",
+          "meaning": "Pinned OpenNeuro1.0.0 complete Git tree has142EDF pointers and142sleep-event tables. All142channel sidecars belong to two content-identical groups except128/256Hz sampling: both list EEG/EOG/EMG/ECG/SPO2/Pulse and omit Flow/Thor/Abdo. Every event schema is the same sleep-stage-only schema. First full event TSV contains only30s stages. No respiratory quartet/event reference is established;142recordings do not add to the event goal. Source EDF bodies were not downloaded."
+        },
+        {
+          "path": "catalog/event2000/evidence/openneuro_ds008108_native_header_access_followup.json",
+          "meaning": "Attempted to verify whether the actual EDF contains extra channels beyond the published metadata. The first ordinary request to the publicly documented OpenNeuro S3 location returned HTTP403; stopped. Neither pilot header nor full physiological samples were read. Existing all142 metadata review remains the evidence for absent documented quartet and stage-only event schemas; do not upgrade this into a native-waveform absence claim or general withdrawal claim."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.18112/openneuro.ds008108.v1.0.0",
+          "source_url": "https://openneuro.org/datasets/ds008108/versions/1.0.0",
+          "basis": "Exact same pinned source URL in frozen DataCite record and previously reviewed142-record channel/event sidecars. Native EDF bodies unverified; prior access follow-up403 is retained.",
+          "evidence": "catalog/event2000/evidence/round189_training_v2_source_reviews.json",
+          "added_round": 189
+        }
+      ]
+    }
+  ]
+}

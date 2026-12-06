@@ -1,3 +1,9 @@
+<!-- two-tier-current -->
+# 当前归档状态：部分符合
+
+[新的来源 README](../../../partially_compatible/neonatal_robin/README.md)。本来源尚未获得全量完整训练终审，下面的质量准入与技术准入数字均为历史范围；专项外部评估按各自证据保留。
+<!-- /two-tier-current -->
+
 # neonatal_robin：当前准入状态
 
 2026-12-02新标准：**0条训练质量准入**；旧技术事件池19条，历史信号推理池19条。只以新registry计数。

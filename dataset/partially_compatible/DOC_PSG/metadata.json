@@ -1,0 +1,72 @@
+{
+  "source_id": "DOC_PSG",
+  "folder_id": "DOC_PSG",
+  "title": "PSG records of patients with disorders of consciousness",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DOC_PSG/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/6wx4n25h4v/1"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 37,
+      "id": "DC-f027a75585bc"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 36,
+      "id": "DC-f027a75585bc"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-f027a75585bc",
+      "dataset_id": "DOC_PSG",
+      "title": "PSG records of patients with disorders of consciousness",
+      "source_url": "https://data.mendeley.com/datasets/6wx4n25h4v/1",
+      "status": "EXCLUDED_ALL42_PUBLISHED_EDF_HEADERS_LACK_RESPIRATORY_QUARTET",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "All 42 listed EDF headers inspected. No Flow/SpO2/Thor/Abdo quartet. Some files include ECG or Pleth; these do not replace missing inputs. Full waveforms and events were not validated.",
+      "previous_limitations": "43与42冲突；不能用描述人数替代文件覆盖；不能列为已确认睡眠分期训练集",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/additional_primary_source_manifests.json",
+          "source_url": "https://data.mendeley.com/datasets/6wx4n25h4v/1",
+          "meaning": "Official description lists EEG/EOG/EMG; no required respiratory quartet or event truth. This is metadata review, not full EDF verification."
+        },
+        {
+          "path": "catalog/event2000/evidence/doc58_published_channel_headers.json",
+          "source_url": "https://data.mendeley.com/datasets/6wx4n25h4v/1",
+          "meaning": "All 42 listed EDF headers inspected. No Flow/SpO2/Thor/Abdo quartet. Some files include ECG or Pleth; these do not replace missing inputs. Full waveforms and events were not validated."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-f027a75585bc",
+      "title": "Polysomnographic records of  patients with disorders of consciousness",
+      "source_url": "https://data.mendeley.com/datasets/6wx4n25h4v/1",
+      "doi": "10.17632/6wx4n25h4v.1",
+      "verdict": "waveform_files_listed_count_conflict",
+      "reason": "DOC metadata claims 43 six-hour PSG records; official file manifest currently lists 42 EDF. Do not infer 43 downloaded recordings or 42 unique people. Sleep-stage ground truth and overlap with the same institution's later overnight 40-record collection are unconfirmed.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

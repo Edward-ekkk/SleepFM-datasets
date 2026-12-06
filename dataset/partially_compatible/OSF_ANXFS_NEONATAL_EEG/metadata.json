@@ -1,0 +1,61 @@
+{
+  "source_id": "OSF_ANXFS_NEONATAL_EEG",
+  "folder_id": "OSF_ANXFS_NEONATAL_EEG",
+  "title": "Neonatal EEG vigilance-state recordings",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/OSF_ANXFS_NEONATAL_EEG/README.md",
+  "source_urls": [
+    "https://osf.io/anxfs/"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 627,
+      "id": "PRIMARY-OSF_ANXFS_NEONATAL_EEG"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 721,
+      "id": "DC-0da94877f1f3"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-OSF_ANXFS_NEONATAL_EEG",
+      "dataset_id": "OSF_ANXFS_NEONATAL_EEG",
+      "title": "Neonatal EEG vigilance-state recordings",
+      "source_url": "https://osf.io/anxfs/",
+      "status": "HOLD_PRIMARY_MODALITIES_NO_VERIFIED_QUARTET_AND_PAYLOAD_UNAVAILABLE",
+      "current_verified_conclusion": "The linked author paper DOI 10.1093/sleep/zsy096 describes one-hour recordings with 11 EEG channels, EOG and respiratory movement in 115 infants; the directory describes 118 neonatal records. OSF landing retrieval returned403, so no manifest or original file count verified. A native Flow/SpO2/Thor/Abdo/manual-apnea reference is not established by accessible primary documentation. Preserve count/scope uncertainty; no source-access workaround attempted.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round112_source_reviews.json",
+          "meaning": "The linked author paper DOI 10.1093/sleep/zsy096 describes one-hour recordings with 11 EEG channels, EOG and respiratory movement in 115 infants; the directory describes 118 neonatal records. OSF landing retrieval returned403, so no manifest or original file count verified. A native Flow/SpO2/Thor/Abdo/manual-apnea reference is not established by accessible primary documentation. Preserve count/scope uncertainty; no source-access workaround attempted."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-0da94877f1f3",
+      "title": "Sleep-wake resting EEG epochs in human neonates",
+      "source_url": "https://osf.io/anxfs/",
+      "doi": "10.17605/osf.io/anxfs",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

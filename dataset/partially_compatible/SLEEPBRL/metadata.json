@@ -1,0 +1,63 @@
+{
+  "source_id": "SLEEPBRL",
+  "folder_id": "SLEEPBRL",
+  "title": "Sleep Bioradiolocation Database",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SLEEPBRL/README.md",
+  "source_urls": [
+    "https://physionet.org/content/sleepbrl/1.0.0/",
+    "https://physionet.org/content/sleepbrl/"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 24,
+      "id": "DC-01ea82f8716e"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 236,
+      "id": "DC-01ea82f8716e"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-01ea82f8716e",
+      "dataset_id": "SLEEPBRL",
+      "title": "Sleep Bioradiolocation Database",
+      "source_url": "https://physionet.org/content/sleepbrl/1.0.0/",
+      "status": "HOLD_RADAR_ONLY_NO_NATIVE_PSG_FOUR_CHANNELS_OR_RESPIRATORY_EVENTS",
+      "previous_license_note": "ODC Attribution1.0",
+      "previous_limitations": "公开原始PSG范围未确认；不把32recordings直接改写32人；呼吸事件标注未确认",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://physionet.org/content/sleepbrl/1.0.0/",
+          "meaning": "Primary source Files and Data Collection sections reviewed; no full signal download claimed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-01ea82f8716e",
+      "title": "Sleep Bioradiolocation Database",
+      "source_url": "https://physionet.org/content/sleepbrl/",
+      "doi": "10.13026/c29h4k",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": "license. License Open Data Commons Attribution License v1.0 Discovery DOI (v1.0.0) 10.13026/C29H4K Topics bioradar sleep polysomnography Cited by 1 publication Project Views Current Version 228 All Versions 228 View Details Cor",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

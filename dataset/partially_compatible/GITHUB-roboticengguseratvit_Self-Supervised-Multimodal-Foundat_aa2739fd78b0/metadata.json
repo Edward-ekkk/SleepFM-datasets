@@ -1,0 +1,45 @@
+{
+  "source_id": "GITHUB-roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+  "folder_id": "GITHUB-roboticengguseratvit_Self-Supervised-Multimodal-Foundat_aa2739fd78b0",
+  "title": "roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB-roboticengguseratvit_Self-Supervised-Multimodal-Foundat_aa2739fd78b0/README.md",
+  "source_urls": [
+    "https://github.com/roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 748,
+      "id": "GITHUB-roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+      "dataset_id": "GITHUB-roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+      "title": "roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+      "source_url": "https://github.com/roboticengguseratvit/Self-Supervised-Multimodal-Foundation-Model-for-Pediatric-Sleep-Analysis",
+      "status": "EXCLUDED_NCH_CODE_WITH_SIGNAL_THRESHOLD_SURROGATE_LABELS",
+      "current_verified_conclusion": "Complete 8-entry repository tree contains README and code only. README explicitly states that NCH source data is not distributed. Full preprocessing and model files verified: preprocessing selects EEG/EOG/EMG, while the OSA target in the model is generated from assumed channel indices using amplitude, saturation and variance thresholds. These are surrogate labels, not manual respiratory-event annotations. No raw originals are available from this repository. This finding concerns this repository and does not assert that all NCH releases lack human annotations. No third-party code was executed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round131_source_reviews.json",
+          "meaning": "Complete 8-entry repository tree contains README and code only. README explicitly states that NCH source data is not distributed. Full preprocessing and model files verified: preprocessing selects EEG/EOG/EMG, while the OSA target in the model is generated from assumed channel indices using amplitude, saturation and variance thresholds. These are surrogate labels, not manual respiratory-event annotations. No raw originals are available from this repository. This finding concerns this repository and does not assert that all NCH releases lack human annotations. No third-party code was executed."
+        }
+      ]
+    }
+  ]
+}

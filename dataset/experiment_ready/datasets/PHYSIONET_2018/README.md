@@ -1,3 +1,9 @@
+<!-- two-tier-current -->
+# 当前归档状态：部分符合
+
+[新的来源 README](../../../partially_compatible/PHYSIONET_2018/README.md)。本来源尚未获得全量完整训练终审，下面的质量准入与技术准入数字均为历史范围；专项外部评估按各自证据保留。
+<!-- /two-tier-current -->
+
 # PHYSIONET_2018：当前准入状态
 
 2026-12-02新标准：**978条训练质量准入**；旧技术事件池993条，历史信号推理池993条。只以新registry计数。

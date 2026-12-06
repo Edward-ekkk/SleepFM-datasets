@@ -1,0 +1,45 @@
+{
+  "source_id": "OPENNEURO_DS004577",
+  "folder_id": "OPENNEURO_DS004577",
+  "title": "Normative infant longitudinal sleep EEG",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/OPENNEURO_DS004577/README.md",
+  "source_urls": [
+    "https://openneuro.org/datasets/ds004577/"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 626,
+      "id": "PRIMARY-OPENNEURO_DS004577"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-OPENNEURO_DS004577",
+      "dataset_id": "OPENNEURO_DS004577",
+      "title": "Normative infant longitudinal sleep EEG",
+      "source_url": "https://openneuro.org/datasets/ds004577/",
+      "status": "EXCLUDED_RELEASE_METADATA_NO_DOCUMENTED_RESPIRATORY_QUARTET",
+      "current_verified_conclusion": "Complete current tree has 130 EEG objects from a README-described 103 infants. All 130 channel sidecars, spanning eight hash-verified objects, declare EEG channels and no documented Flow/SpO2/Thor/Abdo mapping. Generic numbered channels are not assigned respiratory semantics. Original EDF bodies/event tables were not downloaded; no native quartet or respiratory supervision established.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round112_source_reviews.json",
+          "meaning": "Complete current tree has 130 EEG objects from a README-described 103 infants. All 130 channel sidecars, spanning eight hash-verified objects, declare EEG channels and no documented Flow/SpO2/Thor/Abdo mapping. Generic numbered channels are not assigned respiratory semantics. Original EDF bodies/event tables were not downloaded; no native quartet or respiratory supervision established."
+        }
+      ]
+    }
+  ]
+}

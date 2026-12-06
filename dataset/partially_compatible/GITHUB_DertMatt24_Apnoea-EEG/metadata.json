@@ -1,0 +1,58 @@
+{
+  "source_id": "GITHUB_DertMatt24_Apnoea-EEG",
+  "folder_id": "GITHUB_DertMatt24_Apnoea-EEG",
+  "title": "Predicting Sleep Apnea from Polysomnography",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB_DertMatt24_Apnoea-EEG/README.md",
+  "source_urls": [
+    "https://github.com/DertMatt24/Apnoea-EEG"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 155,
+      "id": "github:1179937905"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1596,
+      "id": "github:1179937905"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "github:1179937905",
+      "dataset_id": "GITHUB_DertMatt24_Apnoea-EEG",
+      "title": "Predicting Sleep Apnea from Polysomnography",
+      "source_url": "https://github.com/DertMatt24/Apnoea-EEG",
+      "status": "HOLD_AUTHOR_DESCRIBED_EEG_AND_NIGHT_AHI_ONLY",
+      "current_verified_conclusion": "Author README describes Kaggle yfrite/polysom as 40 people with two EEG nights, six EEG channels and night-level AHI. It explicitly states labels are weak night-level labels rather than event windows. Primary Kaggle page supplied no readable body to this client, so raw release not claimed verified.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round4_documentation.json",
+          "source_url": "https://github.com/DertMatt24/Apnoea-EEG",
+          "meaning": "Author README describes Kaggle yfrite/polysom as 40 people with two EEG nights, six EEG channels and night-level AHI. It explicitly states labels are weak night-level labels rather than event windows. Primary Kaggle page supplied no readable body to this client, so raw release not claimed verified."
+        }
+      ]
+    },
+    {
+      "record_id": "github:1179937905",
+      "title": "Predicting Sleep Apnea from Polysomnography",
+      "url": "https://github.com/DertMatt24/Apnoea-EEG",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 定向复核：连接器拒绝二进制内容；这不代表文件不可访问，也不能推断其为有效波形。",
+      "license": null
+    }
+  ]
+}

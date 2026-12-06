@@ -1,0 +1,87 @@
+{
+  "source_id": "SHENZHEN_PSG_AUDIO50",
+  "folder_id": "SHENZHEN_PSG_AUDIO50",
+  "title": "50 PSG and audio recordings for sleep apnea research, Shenzhen",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SHENZHEN_PSG_AUDIO50/README.md",
+  "source_urls": [
+    "https://doi.org/10.57760/sciencedb.19070",
+    "https://www.scidb.cn/detail?dataSetId=7b5f1df9c3d4435baa0ff2dbecf487d9"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 127,
+      "id": "PRIMARY-SHENZHEN_PSG_AUDIO50"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 268,
+      "id": "DC-fddff3404d69"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 97,
+      "id": "DC-fddff3404d69"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-SHENZHEN_PSG_AUDIO50",
+      "dataset_id": "SHENZHEN_PSG_AUDIO50",
+      "title": "50 PSG and audio recordings for sleep apnea research, Shenzhen",
+      "source_url": "https://doi.org/10.57760/sciencedb.19070",
+      "status": "HOLD_DOCUMENTED_MISSING_THOR_ABDO",
+      "current_verified_conclusion": "The Data Records section describes retained oxygen saturation, heart rate, airflow (36 of 50), sleep stages, audio and event annotations. Thoracic and abdominal effort are not included in that retained-channel list. Therefore the documented release cannot satisfy the current four-channel input contract.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/shenzhen50_primary_paper_review.json",
+          "source_url": "https://doi.org/10.57760/sciencedb.19070",
+          "meaning": "The Data Records section describes retained oxygen saturation, heart rate, airflow (36 of 50), sleep stages, audio and event annotations. Thoracic and abdominal effort are not included in that retained-channel list. Therefore the documented release cannot satisfy the current four-channel input contract."
+        }
+      ]
+    },
+    {
+      "work_id": "DC-fddff3404d69",
+      "dataset_id": "SCIDB_19070",
+      "title": "Shenzhen multimodal sleep-apnea audio dataset",
+      "source_url": "https://doi.org/10.57760/sciencedb.19070",
+      "status": "ALIAS_OF_SHENZHEN_PSG_AUDIO50",
+      "current_verified_conclusion": "Same exact public source URL as PRIMARY-SHENZHEN_PSG_AUDIO50. The current source assessment is: The Data Records section describes retained oxygen saturation, heart rate, airflow (36 of 50), sleep stages, audio and event annotations. Thoracic and abdominal effort are not included in that retained-channel list. Therefore the documented release cannot satisfy the current four-channel input contract.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/source_round19_21_reviews.json",
+          "meaning": "Primary paper Data Records describes 50 patients with audio, stages, HR, SpO2 and annotations, and airflow for 36. Released PSG-derived physiological data are limited to oxygen, airflow and heart rate; chest/abdominal effort are not retained. Raw acquisition via full PSG does not establish a released respiratory quartet."
+        },
+        {
+          "path": "catalog/event2000/evidence/exact_source_url_alias_review.json",
+          "meaning": "Exact source-URL alias with PRIMARY-SHENZHEN_PSG_AUDIO50; this relationship is not a new waveform fingerprint comparison."
+        }
+      ],
+      "canonical_work_id": "PRIMARY-SHENZHEN_PSG_AUDIO50"
+    },
+    {
+      "record_id": "DC-fddff3404d69",
+      "title": "A multimodal dataset for training deep learning models aimed at detecting and analyzing sleep apnea A multimodal dataset for training deep learning models aimed at detecting and analyzing sleep apnea",
+      "source_url": "https://www.scidb.cn/detail?dataSetId=7b5f1df9c3d4435baa0ff2dbecf487d9",
+      "doi": "10.57760/sciencedb.19070",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "原站页面/元数据已读，当前未取得可确认数据文件清单；不据此断定无数据",
+      "access": "unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

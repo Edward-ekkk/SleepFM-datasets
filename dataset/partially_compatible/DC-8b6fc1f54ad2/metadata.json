@@ -1,0 +1,65 @@
+{
+  "source_id": "DC-8b6fc1f54ad2",
+  "folder_id": "DC-8b6fc1f54ad2",
+  "title": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DC-8b6fc1f54ad2/README.md",
+  "source_urls": [
+    "https://figshare.com/articles/dataset/MPD-DF_Multimodal_Phenotyping_Dataset_of_Driving_Fatigue_--_The_Raw_Dataset_and_Questionnaire_Information/28455737/2"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 350,
+      "id": "DC-8b6fc1f54ad2"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1271,
+      "id": "DC-8b6fc1f54ad2"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-8b6fc1f54ad2",
+      "dataset_id": "DC-8b6fc1f54ad2",
+      "title": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
+      "source_url": "https://figshare.com/articles/dataset/MPD-DF_Multimodal_Phenotyping_Dataset_of_Driving_Fatigue_--_The_Raw_Dataset_and_Questionnaire_Information/28455737/2",
+      "status": "EXCLUDED_ALL50_PSG_HEADERS_MISSING_FLOW_SPO2_ABDO",
+      "current_verified_conclusion": "All50original PSG EDF headers were individually fetched with exact HTTPContent-Range checks. Every header lists E1-M2,E2-M2,ECG,Thor only. Original EEG files and fatigue annotations cannot supply the missing Flow,SpO2,Abdo. Waveform bodies were not downloaded or QC-approved.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round57_manifest_reviews.json",
+          "meaning": "All50original PSG EDF headers were individually fetched with exact HTTPContent-Range checks. Every header lists E1-M2,E2-M2,ECG,Thor only. Original EEG files and fatigue annotations cannot supply the missing Flow,SpO2,Abdo. Waveform bodies were not downloaded or QC-approved."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-8b6fc1f54ad2",
+      "title": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
+      "source_url": "https://figshare.com/articles/dataset/MPD-DF_Multimodal_Phenotyping_Dataset_of_Driving_Fatigue_--_The_Raw_Dataset_and_Questionnaire_Information/28455737/2",
+      "doi": "10.6084/m9.figshare.28455737.v2",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

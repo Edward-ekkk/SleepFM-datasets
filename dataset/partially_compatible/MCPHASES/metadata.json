@@ -1,0 +1,46 @@
+{
+  "source_id": "MCPHASES",
+  "folder_id": "MCPHASES",
+  "title": "mcPHASES wearable menstrual-health data",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/MCPHASES/README.md",
+  "source_urls": [
+    "https://physionet.org/content/mcphases/1.0.1/"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足",
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 877,
+      "id": "PRIMARY-MCPHASES-1_0_1"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-MCPHASES-1_0_1",
+      "dataset_id": "MCPHASES",
+      "title": "mcPHASES wearable menstrual-health data",
+      "source_url": "https://physionet.org/content/mcphases/1.0.1/",
+      "status": "EXCLUDED_CREDENTIALED_TRAINING_DUA_AND_NO_RESP_QUARTET",
+      "current_verified_conclusion": "Latest 1.0.1 official page requires credentialed users, CITI training and a signed DUA. Fitbit, menstrual hormone, glucose and self-report modalities do not establish the required respiratory quartet/manual respiratory events. No login, training, application, DUA or restricted-file download performed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round140_source_reviews.json",
+          "meaning": "Latest 1.0.1 official page requires credentialed users, CITI training and a signed DUA. Fitbit, menstrual hormone, glucose and self-report modalities do not establish the required respiratory quartet/manual respiratory events. No login, training, application, DUA or restricted-file download performed."
+        }
+      ]
+    }
+  ]
+}

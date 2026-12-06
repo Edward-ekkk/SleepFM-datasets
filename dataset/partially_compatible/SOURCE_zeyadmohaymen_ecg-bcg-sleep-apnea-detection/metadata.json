@@ -1,0 +1,57 @@
+{
+  "source_id": "SOURCE_zeyadmohaymen_ecg-bcg-sleep-apnea-detection",
+  "folder_id": "SOURCE_zeyadmohaymen_ecg-bcg-sleep-apnea-detection",
+  "title": "zeyadmohaymen/ecg-bcg-sleep-apnea-detection",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_zeyadmohaymen_ecg-bcg-sleep-apnea-detection/README.md",
+  "source_urls": [
+    "https://github.com/zeyadmohaymen/ecg-bcg-sleep-apnea-detection"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 227,
+      "id": "GITHUB-zeyadmohaymen/ecg-bcg-sleep-apnea-detection"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1567,
+      "id": "github:582091217"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-zeyadmohaymen/ecg-bcg-sleep-apnea-detection",
+      "dataset_id": "SOURCE_zeyadmohaymen_ecg-bcg-sleep-apnea-detection",
+      "title": "zeyadmohaymen/ecg-bcg-sleep-apnea-detection",
+      "source_url": "https://github.com/zeyadmohaymen/ecg-bcg-sleep-apnea-detection",
+      "status": "HOLD_DOCUMENTED_ECG_BCG_ONLY",
+      "current_verified_conclusion": "README describes simultaneous ECG and ballistocardiography for heart-rate estimation. No native Flow/SpO2/Thor/Abdo plus event release established.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round13_15_documentation.json",
+          "meaning": "README describes simultaneous ECG and ballistocardiography for heart-rate estimation. No native Flow/SpO2/Thor/Abdo plus event release established."
+        }
+      ]
+    },
+    {
+      "record_id": "github:582091217",
+      "title": "zeyadmohaymen/ecg-bcg-sleep-apnea-detection",
+      "url": "https://github.com/zeyadmohaymen/ecg-bcg-sleep-apnea-detection",
+      "verdict": "只有代码或无数据证据",
+      "reason": "当前README与可见文件树未找到明确候选数据文件或数据外链；不等同于确认没有数据。",
+      "license": null
+    }
+  ]
+}

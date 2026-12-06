@@ -1,0 +1,69 @@
+{
+  "source_id": "SLEEP_DEPTH_AROUSAL_DERIVATIVES",
+  "folder_id": "SLEEP_DEPTH_AROUSAL_DERIVATIVES",
+  "title": "Blunted event-locked sleep-depth dynamics around arousals in obstructive sleep apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SLEEP_DEPTH_AROUSAL_DERIVATIVES/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/ffrsvwvky6/1"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 285,
+      "id": "DC-ac46bbaf4dec"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 5,
+      "id": "DC-ac46bbaf4dec"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-ac46bbaf4dec",
+      "dataset_id": "SLEEP_DEPTH_AROUSAL_DERIVATIVES",
+      "title": "Blunted event-locked sleep-depth dynamics around arousals in obstructive sleep apnea",
+      "source_url": "https://data.mendeley.com/datasets/ffrsvwvky6/1",
+      "status": "EXCLUDED_DERIVED_RESULTS_AND_SYNTHETIC_EXAMPLE_NO_RAW",
+      "current_verified_conclusion": "Current author landing page explicitly excludes rawNORMAL20/OSA24/UCDDB recordings and absolute event onset times. Local cohorts remain restricted and the example is generated; no new public originals established.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round29_reviews.json",
+          "meaning": "Author explicitly excludes raw NORMAL20, OSA24 and UCDDB EEG/PSG, sleep stages and absolute event onset times. The release contains aggregate/source-table metrics, analysis code and a generated example. NORMAL20 and OSA24 are restricted; reused UCDDB/CAP/CH2018 are not new cohorts."
+        },
+        {
+          "path": "catalog/event2000/evidence/round165_training_v2_source_reviews.json",
+          "scope": "Current primary Mendeley landing-page description reviewed; no file-body re-download or model execution."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-ac46bbaf4dec",
+      "title": "Blunted event-locked sleep-depth dynamics around arousals in obstructive sleep apnea",
+      "source_url": "https://data.mendeley.com/datasets/ffrsvwvky6/1",
+      "doi": "10.17632/ffrsvwvky6.1",
+      "verdict": "derived_or_analysis_only",
+      "reason": "Blunted event-locked sleep-depth OSA deposit expressly excludes raw EEG/PSG and original sleep-stage files. Complete ZIP directory contains results CSV, figures, code and a trained model; no recognized raw waveform format. References to NORMAL20/OSA24/UCDDB/CAP/CH2018 are sources/derivation, not new open recording cohorts.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

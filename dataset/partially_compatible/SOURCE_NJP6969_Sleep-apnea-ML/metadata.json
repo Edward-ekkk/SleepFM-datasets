@@ -1,0 +1,57 @@
+{
+  "source_id": "SOURCE_NJP6969_Sleep-apnea-ML",
+  "folder_id": "SOURCE_NJP6969_Sleep-apnea-ML",
+  "title": "NJP6969/Sleep-apnea-ML",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_NJP6969_Sleep-apnea-ML/README.md",
+  "source_urls": [
+    "https://github.com/NJP6969/Sleep-apnea-ML"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 244,
+      "id": "GITHUB-NJP6969/Sleep-apnea-ML"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 2045,
+      "id": "github:897486990"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-NJP6969/Sleep-apnea-ML",
+      "dataset_id": "SOURCE_NJP6969_Sleep-apnea-ML",
+      "title": "NJP6969/Sleep-apnea-ML",
+      "source_url": "https://github.com/NJP6969/Sleep-apnea-ML",
+      "status": "HOLD_PREPROCESSED_SINGLE_CHANNEL_WINDOWS",
+      "current_verified_conclusion": "README describes ApneaData.pkl as 6000 features plus binary label, model input (6000,1), credited to lakshmanmallidi/SleepApneaDetection. Window count cannot establish original nights; no pickle loaded.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round16_18_documentation.json",
+          "meaning": "README describes ApneaData.pkl as 6000 features plus binary label, model input (6000,1), credited to lakshmanmallidi/SleepApneaDetection. Window count cannot establish original nights; no pickle loaded."
+        }
+      ]
+    },
+    {
+      "record_id": "github:897486990",
+      "title": "Apnea CNN Classification Project",
+      "url": "https://github.com/NJP6969/Sleep-apnea-ML",
+      "verdict": "表格或衍生",
+      "reason": "目录可见表格、标注或衍生数组候选；未逐个解析，不能确认是原始连续生理信号。",
+      "license": null
+    }
+  ]
+}

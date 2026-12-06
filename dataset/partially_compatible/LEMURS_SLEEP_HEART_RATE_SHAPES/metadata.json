@@ -1,0 +1,74 @@
+{
+  "source_id": "LEMURS_SLEEP_HEART_RATE_SHAPES",
+  "folder_id": "LEMURS_SLEEP_HEART_RATE_SHAPES",
+  "title": "Dataset for \"The two fundamental shapes of sleep heart rate dynamics and their connection to mental health in college students\"",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/LEMURS_SLEEP_HEART_RATE_SHAPES/README.md",
+  "source_urls": [
+    "https://figshare.com/articles/dataset/Dataset_for_The_two_fundamental_shapes_of_sleep_heart_rate_dynamics_and_their_connection_to_mental_health_in_college_students_/25877302",
+    "https://figshare.com/articles/dataset/Dataset_for_The_two_fundamental_shapes_of_sleep_heart_rate_dynamics_and_their_connection_to_mental_health_in_college_students_/25877302/1"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1376,
+      "id": "PRIMARY-FIGSHARE_25877302"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 277,
+      "id": "DC-3efaeb13e52d"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_25877302",
+      "dataset_id": "LEMURS_SLEEP_HEART_RATE_SHAPES",
+      "title": "Dataset for \"The two fundamental shapes of sleep heart rate dynamics and their connection to mental health in college students\"",
+      "source_url": "https://figshare.com/articles/dataset/Dataset_for_The_two_fundamental_shapes_of_sleep_heart_rate_dynamics_and_their_connection_to_mental_health_in_college_students_/25877302",
+      "doi": "10.6084/m9.figshare.25877302.v1",
+      "status": "EXCLUDED_NATIVE_OURA_HEART_RATE_ONLY_NO_QUARTET_EVENTS",
+      "current_verified_conclusion": "Both complete files4766991bytes pass provider MD5; ZIP CRC and full native CSV parsing pass. Heart-rate CSV has20167rows/16columns:5-minute Oura estimates, plus30-value PAA summaries. Native vectors40-181values contain86372missing None entries, preserved;20167vector hashes distinct. Demography table15073rows/505pseudonyms is separate, not extra nights. Complete primary article confirms Oura Gen3 repeated measurements. No native Flow/SpO2/Thor/Abdo quartet or manual respiratory-event intervals; no person/baseline dedup or TimeBase admission. Individual cells not rehosted.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round205_training_v2_source_reviews.json",
+          "scope": "Both complete files4766991bytes pass provider MD5; ZIP CRC and full native CSV parsing pass. Heart-rate CSV has20167rows/16columns:5-minute Oura estimates, plus30-value PAA summaries. Native vectors40-181values contain86372missing None entries, preserved;20167vector hashes distinct. Demography table15073rows/505pseudonyms is separate, not extra nights. Complete primary article confirms Oura Gen3 repeated measurements. No native Flow/SpO2/Thor/Abdo quartet or manual respiratory-event intervals; no person/baseline dedup or TimeBase admission. Individual cells not rehosted."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.1159/000539487",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250749/",
+          "scope": "Primary article explicitly links this Figshare release; repeated Oura sleep periods are not a separate PSG cohort."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-3efaeb13e52d",
+      "title": "Dataset for \"The two fundamental shapes of sleep heart rate dynamics and their connection to mental health in college students\"",
+      "source_url": "https://figshare.com/articles/dataset/Dataset_for_The_two_fundamental_shapes_of_sleep_heart_rate_dynamics_and_their_connection_to_mental_health_in_college_students_/25877302/1",
+      "doi": "10.6084/m9.figshare.25877302.v1",
+      "verdict": "archive_files_listed",
+      "reason": "原站有压缩包，但没有据此认定包内为原始波形或独立队列；已读取所选ZIP中央目录，但未确认原始波形成员",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

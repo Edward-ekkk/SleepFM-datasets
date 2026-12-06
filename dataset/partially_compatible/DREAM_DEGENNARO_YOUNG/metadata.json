@@ -1,0 +1,67 @@
+{
+  "source_id": "DREAM_DEGENNARO_YOUNG",
+  "folder_id": "DREAM_DEGENNARO_YOUNG",
+  "title": "DeGennaro_YoungAdults",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DREAM_DEGENNARO_YOUNG/README.md",
+  "source_urls": [
+    "https://figshare.com/articles/dataset/DeGennaro_YoungAdults/14899506/1"
+  ],
+  "reason_labels": [
+    "没有合适的精确人工呼吸事件标签"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 78,
+      "id": "DC-059087ba46e0"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 68,
+      "id": "DC-059087ba46e0"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-059087ba46e0",
+      "dataset_id": "DREAM_DEGENNARO_YOUNG",
+      "title": "DeGennaro_YoungAdults",
+      "source_url": "https://figshare.com/articles/dataset/DeGennaro_YoungAdults/14899506/1",
+      "status": "HOLD_DOCUMENTED_EEG_DREAM_LABELS_NO_RESPIRATORY_REFERENCE",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "Official acquisition description and manifest concern EEG-based dream/awakening research with sleep/mentation labels. Required native respiratory quartet and apnea/hypopnea start-stop references are not established. Reported samples may be excerpts or awakenings; full archives were not downloaded or declared absent-channel verified.",
+      "previous_limitations": "没有全夜数据，不能视为65完整PSG；N1/N3缺失且选择无阶段转换片段",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+          "meaning": "Official acquisition description and manifest concern EEG-based dream/awakening research with sleep/mentation labels. Required native respiratory quartet and apnea/hypopnea start-stop references are not established. Reported samples may be excerpts or awakenings; full archives were not downloaded or declared absent-channel verified."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-059087ba46e0",
+      "title": "DeGennaro_YoungAdults",
+      "source_url": "https://figshare.com/articles/dataset/DeGennaro_YoungAdults/14899506/1",
+      "doi": "10.6084/m9.figshare.14899506.v1",
+      "verdict": "waveform_members_in_archive",
+      "reason": "已读取ZIP中央目录，包内有波形格式文件名；未解压、未解码波形或标签，也未验证独立性",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

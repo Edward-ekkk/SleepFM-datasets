@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_markus-marandi_signal-processing-CM2013-ss",
+  "folder_id": "SOURCE_markus-marandi_signal-processing-CM2013-ss",
+  "title": "markus-marandi/signal-processing-CM2013-ss",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_markus-marandi_signal-processing-CM2013-ss/README.md",
+  "source_urls": [
+    "https://github.com/markus-marandi/signal-processing-CM2013-ss"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 960,
+      "id": "GITHUB-markus-marandi/signal-processing-CM2013-ss"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-markus-marandi/signal-processing-CM2013-ss",
+      "dataset_id": "SOURCE_markus-marandi_signal-processing-CM2013-ss",
+      "title": "markus-marandi/signal-processing-CM2013-ss",
+      "source_url": "https://github.com/markus-marandi/signal-processing-CM2013-ss",
+      "status": "HOLD_NO_PUBLIC_EDF_XML_ORIGINALS",
+      "current_verified_conclusion": "README describes a 20-EDF course project, but the complete tree provides feature CSVs, plots and code. The reviewed gitignore excludes EDF, XML and MAT files, and the loader expects an external EDF_RawData.mat. Native source identity, public quartet and paired events remain unestablished.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round152_training_v2_source_reviews.json",
+          "scope": "Complete recursive current Git tree and listed full text files hash verified. Large binary/CSV/ZIP payloads not fully decoded; no original-record dedup claim."
+        }
+      ]
+    }
+  ]
+}

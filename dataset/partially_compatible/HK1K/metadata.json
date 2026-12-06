@@ -1,0 +1,66 @@
+{
+  "source_id": "HK1K",
+  "folder_id": "HK1K",
+  "title": "Helsinki Kids 1K",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/HK1K/README.md",
+  "source_urls": [
+    "https://zenodo.org/records/17138539",
+    "https://zenodo.org/doi/10.5281/zenodo.17138539"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 28,
+      "id": "DC-974d22db7c2b"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 359,
+      "id": "DC-974d22db7c2b"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-974d22db7c2b",
+      "dataset_id": "HK1K",
+      "title": "Helsinki Kids 1K",
+      "source_url": "https://zenodo.org/records/17138539",
+      "status": "EXCLUDED_CURRENT_EVENT_GOAL_PRIMARY_METADATA",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "Official release describes EEG and ECG at NREM onset, no required respiratory quartet or event supervision.",
+      "previous_limitations": "不能把睡眠采集自动视为有五分期标签；无已确认呼吸事件标注",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/additional_primary_source_manifests.json",
+          "source_url": "https://zenodo.org/records/17138539",
+          "meaning": "Official release describes EEG and ECG at NREM onset, no required respiratory quartet or event supervision."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-974d22db7c2b",
+      "title": "A dataset of EEG and ECG recordings  from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K).",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.17138539",
+      "doi": "10.5281/zenodo.17138539",
+      "verdict": "archive_contents_unverified",
+      "reason": "Repository lists compressed containers; filenames/descriptions do not establish original waveforms, labels or independence.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

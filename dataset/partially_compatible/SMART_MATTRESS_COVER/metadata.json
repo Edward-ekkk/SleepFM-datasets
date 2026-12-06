@@ -1,0 +1,77 @@
+{
+  "source_id": "SMART_MATTRESS_COVER",
+  "folder_id": "SMART_MATTRESS_COVER",
+  "title": "SMART_MATTRESS_COVER",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SMART_MATTRESS_COVER/README.md",
+  "source_urls": [
+    "https://zenodo.org/records/17176531",
+    "https://zenodo.org/doi/10.5281/zenodo.17176531"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 292,
+      "id": "PRIMARY-SMART_MATTRESS_COVER"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 770,
+      "id": "DC-a1f6ad9bab63"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-SMART_MATTRESS_COVER",
+      "dataset_id": "SMART_MATTRESS_COVER",
+      "title": "SMART_MATTRESS_COVER",
+      "source_url": "https://zenodo.org/records/17176531",
+      "status": "EXCLUDED_SENSOR_VALIDATION_NO_QUARTET_OR_SLEEP_EVENTS",
+      "current_verified_conclusion": "Official release describes 11-participant pressure/accelerometer sensor validation and reference heart/breathing rate, without a new quartet/manual sleep-event release. Current metadata only; no new payload download.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round30_reviews.json",
+          "meaning": "Official description:11 participants completed heart-rate, breathing-rate and movement/posture protocols with mattress pressure/accelerometers and Shimmer3 ECG reference. No full respiratory quartet or manually scored sleep-apnea intervals are documented. This review covers source documentation, not309MB archive integrity."
+        },
+        {
+          "path": "catalog/event2000/evidence/round124_alias_and_clock_rechecks.json",
+          "meaning": "Official release describes 11-participant pressure/accelerometer sensor validation and reference heart/breathing rate, without a new quartet/manual sleep-event release. Current metadata only; no new payload download."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.5281/zenodo.17176530",
+          "source_url": "https://zenodo.org/doi/10.5281/zenodo.17176530",
+          "basis": "Explicit DataCite HasVersion17176531 identifies the known11-person mattress-sensor validation release.",
+          "evidence": "catalog/event2000/evidence/round183_channel_discovery_and_aliases.json",
+          "added_round": 183
+        }
+      ]
+    },
+    {
+      "record_id": "DC-a1f6ad9bab63",
+      "title": "The Smart Mattress Cover System: a compact textile-based system for daily monitoring of sleep-related parameters",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.17176531",
+      "doi": "10.5281/zenodo.17176531",
+      "verdict": "archive_contents_unverified",
+      "reason": "Repository lists compressed containers; filenames/descriptions do not establish original waveforms, labels or independence.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

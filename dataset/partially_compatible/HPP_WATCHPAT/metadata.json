@@ -1,0 +1,56 @@
+{
+  "source_id": "HPP_WATCHPAT",
+  "folder_id": "HPP_WATCHPAT",
+  "title": "HPP WatchPAT21412nights",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/HPP_WATCHPAT/README.md",
+  "source_urls": [
+    "https://arxiv.org/html/2311.08979"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 120,
+      "id": "SOURCE-b9764c1f6e06"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "SOURCE-b9764c1f6e06",
+      "dataset_id": "HPP_WATCHPAT",
+      "title": "HPP WatchPAT21412nights",
+      "source_url": "https://arxiv.org/html/2311.08979",
+      "status": "HOLD_NONCURRENT_SENSORS_AND_ACCESS_SCOPE",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "source_url": "https://arxiv.org/html/2311.08979",
+          "finding": "Primarypaper AppendixA.2 lists PAT/PPG,actigraphy,onechestmotion,snore andSpO2 channels. No nativeairflow plus separate thoracic/abdominal belts.21,412nights cannot satisfy this four-channel task.",
+          "scope": "primary_source_documentation_only"
+        },
+        {
+          "path": "catalog/event2000/evidence/round209_primary_content_scope.json",
+          "scope": "Full86783-byteHPPWatchPAT article re-read;5-sensor montage lacks nativeFlow/separateThorAbdo; device algorithm labels do not establish manual respiratory-event truth. Existing21412night paper count remains excluded."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "source_url": "https://arxiv.org/abs/2311.08979",
+          "doi": "10.48550/arxiv.2311.08979",
+          "scope": "Full86783-byteHPPWatchPAT article re-read;5-sensor montage lacks nativeFlow/separateThorAbdo; device algorithm labels do not establish manual respiratory-event truth. Existing21412night paper count remains excluded."
+        }
+      ]
+    }
+  ]
+}

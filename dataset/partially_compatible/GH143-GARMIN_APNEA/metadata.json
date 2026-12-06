@@ -1,0 +1,59 @@
+{
+  "source_id": "GH143-GARMIN_APNEA",
+  "folder_id": "GH143-GARMIN_APNEA",
+  "title": "nibzard/apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/GH143-GARMIN_APNEA/README.md",
+  "source_urls": [
+    "https://github.com/nibzard/apnea"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 898,
+      "id": "GH143-GARMIN_APNEA"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1575,
+      "id": "github:990779030"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GH143-GARMIN_APNEA",
+      "dataset_id": "GH143-GARMIN_APNEA",
+      "title": "nibzard/apnea",
+      "source_url": "https://github.com/nibzard/apnea",
+      "status": "WEARABLE_HEURISTICS_NO_NATIVE_QUARTET",
+      "current_verified_conclusion": "Garmin export analysis uses SpO2/heart rate/derived respiration and heuristic desaturation detection. No independent native Flow, Thor and Abdo channels or human respiratory-event reference established. Personal JSON exports were not fetched to perform this source-contract review.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round143_source_reviews.json",
+          "meaning": "Garmin export analysis uses SpO2/heart rate/derived respiration and heuristic desaturation detection. No independent native Flow, Thor and Abdo channels or human respiratory-event reference established. Personal JSON exports were not fetched to perform this source-contract review."
+        }
+      ]
+    },
+    {
+      "record_id": "github:990779030",
+      "title": "Sleep Apnea & Low SpO2 Event Analyzer",
+      "url": "https://github.com/nibzard/apnea",
+      "verdict": "只有代码或无数据证据",
+      "reason": "当前README与可见文件树未找到明确候选数据文件或数据外链；不等同于确认没有数据。",
+      "license": null
+    }
+  ]
+}

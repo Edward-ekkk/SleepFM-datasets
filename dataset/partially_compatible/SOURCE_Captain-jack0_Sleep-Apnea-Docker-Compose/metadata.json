@@ -1,0 +1,62 @@
+{
+  "source_id": "SOURCE_Captain-jack0_Sleep-Apnea-Docker-Compose",
+  "folder_id": "SOURCE_Captain-jack0_Sleep-Apnea-Docker-Compose",
+  "title": "Captain-jack0/Sleep-Apnea-Docker-Compose",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_Captain-jack0_Sleep-Apnea-Docker-Compose/README.md",
+  "source_urls": [
+    "https://github.com/Captain-jack0/Sleep-Apnea-Docker-Compose"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 233,
+      "id": "GITHUB-Captain-jack0/Sleep-Apnea-Docker-Compose"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 2185,
+      "id": "github:991303706"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Captain-jack0/Sleep-Apnea-Docker-Compose",
+      "dataset_id": "SOURCE_Captain-jack0_Sleep-Apnea-Docker-Compose",
+      "title": "Captain-jack0/Sleep-Apnea-Docker-Compose",
+      "source_url": "https://github.com/Captain-jack0/Sleep-Apnea-Docker-Compose",
+      "status": "EXCLUDED_COMPLETE_PROJECT_TRACE_SPO2_BPM_ONLY",
+      "current_verified_conclusion": "The previously unresolved repository now has a complete currentGit tree:26167entries,21941blobs, of which21920are bundledSDK/dependency files and21application files. Four relevant originals passed fullGitSHA1/SHA256 checks. The complete501-row sensorJSONL contains only timestamp,SPO2,BPM, with488unique timestamps, negative ordered time steps and a143002s gap. Application code feeds SpO2 to a Keras model and generates predictions; no original Flow/Thor/Abdo or manual respiratory-event reference is established. Rows, predictions and dependency files are not canonical PSG nights. No cloud service was contacted and no model/pickle was executed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round13_15_documentation.json",
+          "meaning": "README fetch returned 404 and tree retrieval did not yield usable evidence; dataset content is unverified. Do not interpret failed README as proof the repository is absent."
+        },
+        {
+          "path": "catalog/event2000/evidence/captain_docker_complete_source_followup.json",
+          "meaning": "The previously unresolved repository now has a complete currentGit tree:26167entries,21941blobs, of which21920are bundledSDK/dependency files and21application files. Four relevant originals passed fullGitSHA1/SHA256 checks. The complete501-row sensorJSONL contains only timestamp,SPO2,BPM, with488unique timestamps, negative ordered time steps and a143002s gap. Application code feeds SpO2 to a Keras model and generates predictions; no original Flow/Thor/Abdo or manual respiratory-event reference is established. Rows, predictions and dependency files are not canonical PSG nights. No cloud service was contacted and no model/pickle was executed."
+        }
+      ]
+    },
+    {
+      "record_id": "github:991303706",
+      "title": "Captain-jack0/Sleep-Apnea-Docker-Compose",
+      "url": "https://github.com/Captain-jack0/Sleep-Apnea-Docker-Compose",
+      "verdict": "只有代码或无数据证据",
+      "reason": "当前README与可见文件树未找到明确候选数据文件或数据外链；不等同于确认没有数据。 仅根目录读取成功，子目录内容待核。 README缺失或读取失败，见尝试记录。",
+      "license": null
+    }
+  ]
+}

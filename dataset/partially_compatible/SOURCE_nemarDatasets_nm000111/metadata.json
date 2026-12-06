@@ -1,0 +1,58 @@
+{
+  "source_id": "SOURCE_nemarDatasets_nm000111",
+  "folder_id": "SOURCE_nemarDatasets_nm000111",
+  "title": "nemarDatasets/nm000111",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_nemarDatasets_nm000111/README.md",
+  "source_urls": [
+    "https://github.com/nemarDatasets/nm000111"
+  ],
+  "reason_labels": [
+    "没有合适的精确人工呼吸事件标签",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 683,
+      "id": "GITHUB-nemarDatasets/nm000111"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1661,
+      "id": "github:1166109208"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-nemarDatasets/nm000111",
+      "dataset_id": "SOURCE_nemarDatasets_nm000111",
+      "title": "nemarDatasets/nm000111",
+      "source_url": "https://github.com/nemarDatasets/nm000111",
+      "status": "ALIAS_ISRUC_STAGE_ONLY_BIDS_CONVERSION",
+      "current_verified_conclusion": "The complete tree, converter, one channel table and all 126 event TSVs were read. All 112373 rows are sleep-stage events, including 14 zero-duration rows and two shortened tail rows. No native respiratory-event reference is supplied by this conversion. The channel table assigns EEG/200 Hz to all channels including SaO2; these converted metadata are not proof of native sensor roles/rates. Original REC waveform dedup was not performed in this review.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round119_121_source_reviews.json"
+        }
+      ]
+    },
+    {
+      "record_id": "github:1166109208",
+      "title": "ISRUC-Sleep",
+      "url": "https://github.com/nemarDatasets/nm000111",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 已有队列提及仅是归属线索，未确认所有文件来源。 定向复核：已读到git-annex/LFS指针文本，不能把该git blob当实际波形；指针目标未下载。 部分小文件/链接目标读取失败，保留错误，未当验证通过。",
+      "license": null
+    }
+  ]
+}

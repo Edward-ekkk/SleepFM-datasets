@@ -1,0 +1,72 @@
+{
+  "source_id": "HINT245_SIESTA_HUMAN_PSG",
+  "folder_id": "HINT245_SIESTA_HUMAN_PSG",
+  "title": "SIESTA human polysomnography database: current public release unresolved",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/HINT245_SIESTA_HUMAN_PSG/README.md",
+  "source_urls": [
+    "https://www.ofai.at/siesta/database.html"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1653,
+      "id": "HINT245_SIESTA_HUMAN_PSG"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "HINT245_SIESTA_HUMAN_PSG",
+      "dataset_id": "HINT245_SIESTA_HUMAN_PSG",
+      "title": "SIESTA human polysomnography database: current public release unresolved",
+      "source_url": "https://www.ofai.at/siesta/database.html",
+      "status": "HOLD_CURRENT_PUBLIC_NATIVE_RELEASE_UNESTABLISHED",
+      "current_verified_conclusion": {
+        "candidate": "SIESTA historical human polysomnography database",
+        "known_identity_match": false,
+        "distinguish": "Not 2025 rodent automatic staging software also named SIESTA.",
+        "primary_article_url": "https://pubmed.ncbi.nlm.nih.gov/22256276/",
+        "primary_article_scope": "Indexed abstract describes a European multicentre database of roughly 200 healthy and100 selected-disorder participants. Not a downloaded record count.",
+        "supporting_source_url": "https://www.sleep.org.au/common/Uploaded%20files/Public%20Files/Professional%20resources/Sleep%20Documents/Guidelines%20for%20the%20Recording%20and%20Evaluation%20of%20Pharmaco%20sleep%20studies.pdf",
+        "supporting_scope": "IPEG guidelines table indexed text lists two consecutive PSG nights, respiratory flow/thorax/abdomen/SaO2 and respiratory-event reports, and historical access-request instruction; current release/permission not independently established.",
+        "primary_requests": [
+          {
+            "url": "https://www.ofai.at/siesta/database.html",
+            "result": "web tool inaccessible; not HTTP status proof"
+          },
+          {
+            "url": "https://www.thesiestagroup.com/",
+            "result": "web-reader current complete400-line homepage; services, own analysis software, contacts, no named original PSG/event manifest established"
+          },
+          {
+            "url": "http://www.ofai.at/siesta/database.html",
+            "result": "web tool resolves HTTPS and returns inaccessible; no bypass"
+          }
+        ],
+        "source_gate": false,
+        "native_samples_downloaded": 0,
+        "status": "HOLD_CURRENT_PUBLIC_NATIVE_RELEASE_UNESTABLISHED",
+        "scientific_exclusion": false,
+        "next_action": "Do not count historical paper participants or infer legal direct public access. A concrete currently public original-file manifest and annotation/access documentation is needed. No fourth unchanged request or author contact performed."
+      },
+      "next_step": "Require concrete primary native-file/access/provenance evidence before samples; unresolved status is not scientific exclusion.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round245_nongithub_reassessment.json",
+          "scope": "Bounded primary document/provider scope;no native record validation."
+        }
+      ]
+    }
+  ]
+}

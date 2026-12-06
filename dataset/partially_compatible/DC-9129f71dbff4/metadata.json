@@ -1,0 +1,67 @@
+{
+  "source_id": "DC-9129f71dbff4",
+  "folder_id": "DC-9129f71dbff4",
+  "title": "8-hour ECG in healthy persons during sleep from Movesense belt",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DC-9129f71dbff4/README.md",
+  "source_urls": [
+    "https://repod.icm.edu.pl/citation?persistentId=doi:10.18150/O7QQNQ"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 100,
+      "id": "DC-9129f71dbff4"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 248,
+      "id": "DC-9129f71dbff4"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-9129f71dbff4",
+      "dataset_id": "DC-9129f71dbff4",
+      "title": "8-hour ECG in healthy persons during sleep from Movesense belt",
+      "source_url": "https://repod.icm.edu.pl/citation?persistentId=doi:10.18150/O7QQNQ",
+      "status": "EXCLUDED_DOCUMENTED_SLEEP_ECG_ONLY",
+      "previous_license_note": null,
+      "current_verified_conclusion": "Official landing page describes six healthy-volunteer eight-hour single ECG recordings at 256 Hz. Local API fetch encountered a bot-check page; no four-channel waveform or respiratory event validation is claimed.",
+      "previous_limitations": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证 补充语义复核（独立保留来源和局限）：官方RepOD页面精确匹配DOI，6名健康志愿者各约8小时睡眠期ECG，Movesense256Hz，列齐6个EDF并提供文件MD5及下载项。页面未列逐期睡眠分期或暂停事件标注；适合ECG/HRV辅助，不能据题名当PSG监督集。未下载EDF。",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+          "meaning": "Official metadata request failed certificate verification. TLS verification was retained; no file access or data-quality conclusion is claimed."
+        },
+        {
+          "path": "catalog/event2000/evidence/primary_followup_reviews.json",
+          "meaning": "Official landing page describes six healthy-volunteer eight-hour single ECG recordings at 256 Hz. Local API fetch encountered a bot-check page; no four-channel waveform or respiratory event validation is claimed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-9129f71dbff4",
+      "title": "8-hour ECG in healthy persons during sleep from Movesense belt",
+      "source_url": "https://repod.icm.edu.pl/citation?persistentId=doi:10.18150/O7QQNQ",
+      "doi": "10.18150/o7qqnq",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证 补充语义复核（独立保留来源和局限）：官方RepOD页面精确匹配DOI，6名健康志愿者各约8小时睡眠期ECG，Movesense256Hz，列齐6个EDF并提供文件MD5及下载项。页面未列逐期睡眠分期或暂停事件标注；适合ECG/HRV辅助，不能据题名当PSG监督集。未下载EDF。",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

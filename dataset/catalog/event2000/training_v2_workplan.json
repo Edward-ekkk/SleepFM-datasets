@@ -1,6 +1,6 @@
 {
-  "status": "PRIORITIZE_REPORT_AND_PAIRED_EVALUATION",
-  "goal": "验证冻结 TimeBase H64 在真实成人睡眠监测不同采集条件下的呼吸事件窗口表现与可输出覆盖。以 2026 年 12 月 6 日导师汇报为首个里程碑。围绕 APSAA 的 32 夜配对结果，优先回答鼻压相对热敏的召回差异在独立中心及采用不同人工评分依据时能否复现。北京时间 12 月 5 日 04:20 至 12:20 为八小时自主研究时段。先定向检索论文附件、机构仓库和公开数据平台，核对同夜双气流、实测血氧和胸腹带、原始波形、人工事件、评分时使用的传感器、访问条件与既有来源身份；满足条件才抽样并按原时钟适配及去重。并行使用已持有的 PSG-IPA 五个呼吸评分夜及至多十二位专家的原始人工标注，同夜共用冻结预测和可评窗口，量化评分者选择导致的 F1、召回率与 AP 变化。保留所有夜、缺损和不可评分分母；若有可靠第二中心配对数据，优先扩大跨中心复现。每个结论注明测量与标注局限，产出可复核清单、代码、证据和更新的中文导师汇报，例行选择自行处理。搜索无新原件时切换到已验证数据，不重复下载或用窗口充作新夜。2,000 个公开训练夜为次要扩库任务，维持训练准入和数据使用条件。",
+  "status": "GOAL_DEFINITION_UPDATED_ENGINE_PAUSED",
+  "goal": "持续搜集与睡眠呼吸及真实采集条件研究有关的数据来源，不限于 GitHub，覆盖论文附件、机构仓库和公开数据平台。保留此前因通道、标签、时长、质量、人群、时间对齐或访问条件不满足而排除的来源；分为完全符合当前 TimeBase 模型标准和部分符合两个目录。每个数据集/候选来源单独提供 README，记录来源、采集条件、通道、标签、时钟、原始记录数、有效时长和监督窗口、去重、读取方式、许可、现有用途与缺项。可合法公开取得且有明确研究用途的部分模态数据也允许抽样、下载和适配，不再只因未达到完整训练门槛而从目录丢弃。访问受限或资质未满足的来源保留元数据与原因，不绕过条件或再分发受限原件。完全符合类须逐记录完成四个实测通道、人工事件时间轴、完整性、质量/时长、实际模型读取及完整训练集去重的核验；既有训练门槛不降低。来源不等于原始夜，镜像、评分者、传感器版本和窗口不重复计样本；保留每一原始夜的状态。继续服务于冻结 TimeBase 在不同设备、气流传感器及真实缺损条件下的验证，按条件、来源和可评范围报告结果。2,000 条无需新申请即可下载的独立成人事件监督原始记录仍为次要严格目标，部分符合和仅线索不计入；新增采集、既有修复、归档恢复与严格准入分开统计。",
   "admitted": null,
   "remaining": null,
   "policy": "../../experiment_ready/training_ready_v2/POLICY.json",
@@ -735,7 +735,7 @@
       "scope": "Credit a cohort once, from the effective round, after acquiring and validating at least one real original night against its track and verifying independence from cohorts already used. One cohort verified for both tracks receives one milestone credit."
     }
   },
-  "primary_goal_id": "frozen_timebase_real_acquisition_conditions",
+  "primary_goal_id": "broad_collection_two_tiers_v1",
   "active_milestone": {
     "id": "frozen_timebase_real_acquisition_conditions",
     "objective": "验证冻结 TimeBase H64 在真实成人睡眠监测不同采集条件下的呼吸事件窗口表现与可输出覆盖。以 2026 年 12 月 6 日导师汇报为首个里程碑。围绕 APSAA 的 32 夜配对结果，优先回答鼻压相对热敏的召回差异在独立中心及采用不同人工评分依据时能否复现。北京时间 12 月 5 日 04:20 至 12:20 为八小时自主研究时段。先定向检索论文附件、机构仓库和公开数据平台，核对同夜双气流、实测血氧和胸腹带、原始波形、人工事件、评分时使用的传感器、访问条件与既有来源身份；满足条件才抽样并按原时钟适配及去重。并行使用已持有的 PSG-IPA 五个呼吸评分夜及至多十二位专家的原始人工标注，同夜共用冻结预测和可评窗口，量化评分者选择导致的 F1、召回率与 AP 变化。保留所有夜、缺损和不可评分分母；若有可靠第二中心配对数据，优先扩大跨中心复现。每个结论注明测量与标注局限，产出可复核清单、代码、证据和更新的中文导师汇报，例行选择自行处理。搜索无新原件时切换到已验证数据，不重复下载或用窗口充作新夜。2,000 个公开训练夜为次要扩库任务，维持训练准入和数据使用条件。",
@@ -884,5 +884,12 @@
       "existing_record_repairs": 0,
       "new_training_admissions": 0
     }
-  }
+  },
+  "next_queue": "../two_tier/WORKLIST.json",
+  "active_worklist": "../two_tier/WORKLIST.json",
+  "collection_policy": "../two_tier/POLICY.md",
+  "catalog_summary": "../two_tier/SUMMARY.json",
+  "candidate_storage": "partially_compatible source cards; existing raw/derived/experiment_ready artifacts remain in place",
+  "current_action": "Review and publish the two-tier source catalogue; subsequent tasks follow the new worklist",
+  "goal_engine_status": "paused"
 }

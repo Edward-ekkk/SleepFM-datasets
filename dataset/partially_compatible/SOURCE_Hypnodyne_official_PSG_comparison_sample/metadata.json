@@ -1,0 +1,44 @@
+{
+  "source_id": "SOURCE_Hypnodyne_official_PSG_comparison_sample",
+  "folder_id": "SOURCE_Hypnodyne_official_PSG_comparison_sample",
+  "title": "Hypnodyne/official_PSG_comparison_sample",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_Hypnodyne_official_PSG_comparison_sample/README.md",
+  "source_urls": [
+    "https://hypnodynecorp.com/sampledatafiles.php"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 240,
+      "id": "GITHUB-Hypnodyne/official_PSG_comparison_sample"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Hypnodyne/official_PSG_comparison_sample",
+      "dataset_id": "SOURCE_Hypnodyne_official_PSG_comparison_sample",
+      "title": "Hypnodyne/official_PSG_comparison_sample",
+      "source_url": "https://hypnodynecorp.com/sampledatafiles.php",
+      "status": "EXCLUDED_ORIGINAL_PSG_SAMPLE_MISSING_FLOW_THOR_ABDO",
+      "current_verified_conclusion": "Complete archive CRC verified. Gold-standard EDF header has LOC,ROC,C3,C4,F4,O2,Chin,ECG,UBATT,SpO2,HR only; lacks Flow/Thor/Abdo. No event annotation payload in this archive. Header inspection is not full waveform QC.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_source_round13_rechecks.json",
+          "meaning": "Complete archive CRC verified. Gold-standard EDF header has LOC,ROC,C3,C4,F4,O2,Chin,ECG,UBATT,SpO2,HR only; lacks Flow/Thor/Abdo. No event annotation payload in this archive. Header inspection is not full waveform QC."
+        }
+      ]
+    }
+  ]
+}

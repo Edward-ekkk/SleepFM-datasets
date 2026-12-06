@@ -1,0 +1,80 @@
+{
+  "source_id": "SPLIT_COMORBID144",
+  "folder_id": "SPLIT_COMORBID144",
+  "title": "Identification of Comorbidities in OSA using diverse data and1D-CNN",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SPLIT_COMORBID144/README.md",
+  "source_urls": [
+    "https://www.mdpi.com/1424-8220/26/3/1056"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 449,
+      "id": "PRIMARY-SPLIT_COMORBID144"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1276,
+      "id": "PRIMARY-SLEEPLAB_SPLIT144_1056"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-SPLIT_COMORBID144",
+      "dataset_id": "SPLIT_COMORBID144",
+      "title": "Identification of Comorbidities in OSA using diverse data and1D-CNN",
+      "source_url": "https://www.mdpi.com/1424-8220/26/3/1056",
+      "status": "EXCLUDED_AUTHOR_STATES_RAW_DATA_NOT_PUBLIC",
+      "current_verified_conclusion": "Current primary Data Description and Data Availability explicitly retain the existing raw-data-not-public conclusion for144 clinical PSG patients. The PMC search hit is an alias, not an independent cohort.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round87_source_reviews.json",
+          "meaning": "Primary paper describes144patients from SleepLab KBC Split and explicitly states rawPSG/clinical data are not publicly available due to privacy/ethical restrictions. Published subject totals do not establish downloadable originals. No author contact or payload acquisition."
+        },
+        {
+          "path": "catalog/event2000/evidence/round170_training_v2_source_reviews.json",
+          "scope": "Publisher text only; PMC direct page returned a browser check, which was not bypassed."
+        },
+        {
+          "path": "catalog/event2000/evidence/round225_training_v2_source_reviews.json",
+          "scope": "Two existing metadata work entries refer to exactly the same publisher article,144patient SleepLabSplit study and raw-data-not-public conclusion. Bind later entry as historical alias of PRIMARY-SPLIT_COMORBID144,retain both evidence histories and zero contributions. This corrects duplicate source bookkeeping; no admitted registry record was removed and no new person-level dedup is claimed."
+        }
+      ],
+      "canonical_work_id": "PRIMARY-SPLIT_COMORBID144"
+    },
+    {
+      "work_id": "PRIMARY-SLEEPLAB_SPLIT144_1056",
+      "dataset_id": "SLEEPLAB_SPLIT144",
+      "title": "SleepLab Split 144-patient comorbidity study",
+      "source_url": "https://www.mdpi.com/1424-8220/26/3/1056",
+      "status": "ALIAS_EXISTING_PRIMARY_SPLIT_COMORBID144_NO_ADMISSION",
+      "current_verified_conclusion": "Two existing metadata work entries refer to exactly the same publisher article,144patient SleepLabSplit study and raw-data-not-public conclusion. Bind later entry as historical alias of PRIMARY-SPLIT_COMORBID144,retain both evidence histories and zero contributions. This corrects duplicate source bookkeeping; no admitted registry record was removed and no new person-level dedup is claimed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round182_training_v2_source_reviews.json",
+          "scope": "Publisher fulltext sections3.1 and Data Availability state that raw PSG/clinical data are not publicly available because of privacy and ethical restrictions. Clinical ALICE6 acquisition and a study count of144 do not establish a public EDF release. No original recordings downloaded; no quartet, event, quality or duplicate verification."
+        },
+        {
+          "path": "catalog/event2000/evidence/round225_training_v2_source_reviews.json",
+          "scope": "Two existing metadata work entries refer to exactly the same publisher article,144patient SleepLabSplit study and raw-data-not-public conclusion. Bind later entry as historical alias of PRIMARY-SPLIT_COMORBID144,retain both evidence histories and zero contributions. This corrects duplicate source bookkeeping; no admitted registry record was removed and no new person-level dedup is claimed."
+        }
+      ],
+      "canonical_work_id": "PRIMARY-SPLIT_COMORBID144"
+    }
+  ]
+}

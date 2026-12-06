@@ -1,0 +1,60 @@
+{
+  "source_id": "SANTA_FE_TIMESERIES",
+  "folder_id": "SANTA_FE_TIMESERIES",
+  "title": "Santa Fe Time Series Competition Data Set B",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SANTA_FE_TIMESERIES/README.md",
+  "source_urls": [
+    "https://physionet.org/content/santa-fe/"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 306,
+      "id": "DC-bc13a03164c0"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 44,
+      "id": "DC-bc13a03164c0"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-bc13a03164c0",
+      "dataset_id": "SANTA_FE_TIMESERIES",
+      "title": "Santa Fe Time Series Competition Data Set B",
+      "source_url": "https://physionet.org/content/santa-fe/",
+      "status": "EXCLUDED_MIT_BIH_SLP60_DERIVATIVE_MISSING_QUARTET",
+      "current_verified_conclusion": "PhysioNet explicitly identifies this as a two-part2Hz export of MIT-BIH record slp60, with heart rate, chest volume and uncalibrated oxygen sensor values. It is not a new record, lacks Flow/Abdo, and lacks a matching respiratory-event reference for CURRENT.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round33_reviews.json",
+          "meaning": "PhysioNet explicitly identifies this as a two-part2Hz export of MIT-BIH record slp60, with heart rate, chest volume and uncalibrated oxygen sensor values. It is not a new record, lacks Flow/Abdo, and lacks a matching respiratory-event reference for CURRENT."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-bc13a03164c0",
+      "title": "Santa Fe Time Series Competition Data Set B",
+      "source_url": "https://physionet.org/content/santa-fe/",
+      "doi": "10.13026/c20w2t",
+      "verdict": "other_files_listed",
+      "reason": "有文件目录证据，尚无可确认的原始生理波形格式",
+      "access": "public_file_links_listed",
+      "license": "license. License Open Data Commons Attribution License v1.0 Discovery DOI (v1.0.0) 10.13026/C20W2T Topics multiparameter sleep Project Views Current Version 262 All Versions 262 View Details Corresponding Author You must be log",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

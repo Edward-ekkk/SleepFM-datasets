@@ -1,0 +1,64 @@
+{
+  "source_id": "SLEEP_ACCEL",
+  "folder_id": "SLEEP_ACCEL",
+  "title": "Motion and heart rate from wrist wearable and labeled PSG sleep",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SLEEP_ACCEL/README.md",
+  "source_urls": [
+    "https://physionet.org/content/sleep-accel/1.0.0/",
+    "https://physionet.org/content/sleep-accel/"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 23,
+      "id": "DC-2c0d8324825c"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 228,
+      "id": "DC-2c0d8324825c"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-2c0d8324825c",
+      "dataset_id": "SLEEP_ACCEL",
+      "title": "Motion and heart rate from wrist wearable and labeled PSG sleep",
+      "source_url": "https://physionet.org/content/sleep-accel/1.0.0/",
+      "status": "EXCLUDED_WATCH_SIGNALS_AND_STAGE_LABELS",
+      "previous_license_note": "ODC Attribution1.0",
+      "current_verified_conclusion": "Official file categories are motion, heart rate, steps and PSG-derived stage labels. The paired PSG waveforms are not part of the listed release; 31 participants are not four-channel event records.",
+      "previous_limitations": "未列原始PSG或PPG波形；排除3名暂停患者且部分夜有电池数据缺失",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/physionet_release_documentation_checks.json",
+          "meaning": "Official file categories are motion, heart rate, steps and PSG-derived stage labels. The paired PSG waveforms are not part of the listed release; 31 participants are not four-channel event records."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-2c0d8324825c",
+      "title": "Motion and heart rate from a wrist-worn wearable and labeled sleep from polysomnography",
+      "source_url": "https://physionet.org/content/sleep-accel/",
+      "doi": "10.13026/50yh-tt09",
+      "verdict": "other_files_listed",
+      "reason": "有文件目录证据，尚无可确认的原始生理波形格式",
+      "access": "public_file_links_listed",
+      "license": "license. License Open Data Commons Attribution License v1.0 Discovery DOI (v1.0.0) 10.13026/hmhs-py35 DOI (latest) 10.13026/50yh-tt09 Topics sleep polysomnography Cited by 284 publications Website http://github.com/ojwalch/slee",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

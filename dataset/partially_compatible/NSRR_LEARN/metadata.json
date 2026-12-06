@@ -1,0 +1,50 @@
+{
+  "source_id": "NSRR_LEARN",
+  "folder_id": "NSRR_LEARN",
+  "title": "NSRR teaching data",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/NSRR_LEARN/README.md",
+  "source_urls": [
+    "https://sleepdata.org/datasets/learn"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 163,
+      "id": "PRIMARY-NSRR_LEARN"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-NSRR_LEARN",
+      "dataset_id": "NSRR_LEARN",
+      "title": "NSRR teaching data",
+      "source_url": "https://sleepdata.org/datasets/learn",
+      "status": "HOLD_RANDOMIZED_EDUCATIONAL_DATA_PROVENANCE_AND_TERMS",
+      "current_verified_conclusion": "Ordinary official HTTP access recovered: landing and all four followed directory pages returned 200 without credentials. Author describes three subjects with randomized data and provides the dataset solely for education. Public directory contains three EDFs and three Profusion XMLs plus an invalid-EDF subdirectory. This does not establish permission for current experimental use, unchanged native human acquisitions or authentic native event truth; no raw payload, signal or annotation validity is claimed. Kept out of event admission pending authoritative provenance and applicable usage evidence.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/small_public_source_followups.json",
+          "source_url": "https://sleepdata.org/datasets/learn",
+          "meaning": "Landing inaccessible to web tool; files page HTTP502. No waveform/event/access terms validated."
+        },
+        {
+          "path": "catalog/event2000/evidence/round126_nsrr_learn_access_recheck.json",
+          "meaning": "Ordinary official HTTP access recovered: landing and all four followed directory pages returned 200 without credentials. Author describes three subjects with randomized data and provides the dataset solely for education. Public directory contains three EDFs and three Profusion XMLs plus an invalid-EDF subdirectory. This does not establish permission for current experimental use, unchanged native human acquisitions or authentic native event truth; no raw payload, signal or annotation validity is claimed. Kept out of event admission pending authoritative provenance and applicable usage evidence."
+        }
+      ]
+    }
+  ]
+}

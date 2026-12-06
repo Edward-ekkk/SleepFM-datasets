@@ -1,0 +1,152 @@
+{
+  "policy_id": "source_first_acquisition_v1",
+  "effective_date": "2026-12-03",
+  "user_directive": "Confirm released native quartet and manual respiratory-event intervals before sampling; validate samples before bulk download; stop clearly unsuitable current releases; separate new acquisitions, repairs and excluded sources.",
+  "training_policy": "training_ready_v2_4h_80_80",
+  "training_policy_sha256": "30288b066c7762c49f5320ce8c63c55dc0716f2aae6bbfdca96c17e0fc8157f7",
+  "source_checks": [
+    "application_free_access",
+    "compatible_use_terms",
+    "adult_original_acquisitions",
+    "Flow",
+    "SpO2",
+    "Thor",
+    "Abdo",
+    "manual_respiratory_event_intervals",
+    "signal_annotation_record_linkage"
+  ],
+  "source_evidence_required": "Primary release documentation plus actual file manifest, with named signal and annotation files. Collection montage or paper cohort size alone is insufficient. Human scoring provenance and event onset/duration must be documented; sleep stages, AHI and model predictions do not substitute.",
+  "source_metadata_preview": {
+    "maximum_header_bytes_per_file": 32768,
+    "maximum_small_annotation_bytes": 1048576,
+    "purpose": "For an otherwise public, named original in a verified manifest, resolve undocumented channel names with a bounded header and inspect a small label schema. This is source confirmation, not a full signal sample. Stop immediately on structural failure; no whole recording or archive download. Qualification, access and use terms still apply."
+  },
+  "stages": [
+    "IDENTITY_SCREEN",
+    "SOURCE_CONFIRMATION",
+    "NATIVE_SAMPLE_VALIDATION",
+    "BOUNDED_BULK_ACQUISITION",
+    "PER_RECORD_ADMISSION"
+  ],
+  "initial_sample_limit": 3,
+  "sample_selection": "Predeclare up to three independent original nights covering published montage/annotation format strata and deterministic file IDs; all released strata must be covered before any bulk batch for those strata. Sample failure at record QC does not prove all records unusable, but blocks bulk pending a bounded documented diagnosis.",
+  "sample_checks": [
+    "native_quartet",
+    "manual_event_intervals",
+    "native_clock_alignment",
+    "quality_4h_80_80",
+    "original_identity_and_dedup",
+    "TimeBase_reader"
+  ],
+  "bulk_batch_limit": 20,
+  "bulk_scope": "Only strata demonstrated by passing native samples; every acquired night still requires full current admission gates and individual metrics. Download success never implies admission.",
+  "stop_conditions": [
+    "required_channel_absent_in_release",
+    "no_manual_respiratory_intervals_in_release",
+    "application_or_qualification_required_and_not_met",
+    "only_summary_software_predictions_or_protocols",
+    "existing_cohort_mirror_or_duplicate",
+    "incompatible_terms_or_unresolved_native_provenance"
+  ],
+  "reopen_requires": "Specific new primary release/version, missing channel/label artifact, authoritative provenance or access-restoration announcement. Record the changed evidence and old/new hashes. Elapsed time, another search hit, a renamed mirror or a new paper citing unchanged data is not a reopening trigger.",
+  "screening_budget": {
+    "new_candidates_per_batch": 10,
+    "primary_document_manifest_requests_per_candidate": 3,
+    "maximum_new_full_signal_nights_before_sample_pass": 3
+  },
+  "budget_scope": "Screening limits prioritize leads; unresolved leads are parked, not scientifically rejected. Provider pagination may be continued when necessary to resolve a promising manifest, with a recorded bounded rationale. No installer/model execution or full paper/large archive download solely to discover absence of a usable release.",
+  "accounting": {
+    "new_original_records": "New canonical acquisitions absent from the frozen 1475-record inventory AND passing all training gates.",
+    "existing_record_repairs": "Previously inventoried canonical acquisitions newly passing after documented channel/clock/reader correction; not new acquisition discovery.",
+    "excluded_sources": "Distinct source identities with an evidence-backed source-level failure; keep separate from aliases, unresolved leads and excluded record counts.",
+    "no_double_count": "One original can contribute to at most one gain category. Current final admitted count requires BOTH a FINAL admission with valid registry/policy bindings and the corresponding registry. While admission is HOLD, final count and actual remaining are unknown/null;1108 is the historical quality registry and892 only its arithmetic gap. Source, publication, attachment, patient and window counts are separate."
+  },
+  "standing_stops": {
+    "DREEM_DOD": "Stop remaining archive/schema work on current release. Existing 74/81 body proofs show absent quartet/empty event groups, with release documentation not establishing a different respiratory subset; remaining seven explicitly unverified. Retain files. Reopen only for new qualifying respiratory release evidence.",
+    "DCSM": "All255 native annotation scopes complete; stages only. No repeat body checks absent new manual respiratory labels.",
+    "PhysioNet2026": "User lacks required certification; no restricted acquisition, repeated qualification question or bypass."
+  },
+  "identity_routing": {
+    "required": "Exact publication DOI/PMCID, release identifier/version, or explicit primary file-release relation; preserve the exact work_id and evidence scope.",
+    "citation_boundary": "A new paper citing an existing dataset is not thereby the same source and may describe its own cohort. Route each explicitly identified release separately. Title or keyword matches alone remain unverified.",
+    "identity_is_not_waveform_dedup": true,
+    "actual_hit_audit_required": "Record each returned title/URL and confirmed relation or unresolved status. A provider/name marker may prioritize a lead but cannot close it."
+  },
+  "ordinary_public_metadata_access": {
+    "allowed": "Read exact primary article data statements and manifests via ordinary documented public APIs, including Europe PMC XML and BioStudies, or observed institutional HAL links. Anonymous HTTP is permitted within the existing authorized scope.",
+    "failure_boundary": "Transport errors, unavailable web-adapter views, absent API records and generic login widgets do not establish scientific absence or application-required access.",
+    "bounded_followthrough": "For a specific promising source, record why linked metadata/pagination requests are necessary. Do not guess credentials or bypass access controls; no raw download before source gates."
+  },
+  "manifest_first_discovery": {
+    "effective_round": 273,
+    "entry_point": "Start with the provider official object listing, file manifest or archive member inventory. Link a named native signal and a human respiratory event timeline to the same original study night. Recognize embedded annotations and same-container native streams as valid layouts.",
+    "followthrough": "Then consult the publication and release documentation for manual scoring, recording montage, adult provenance, legal public access and compatible use. Apply the existing source gate before sampling. Additional independent nights from an already catalogued cohort may qualify for sampling and per-night admission while adding zero new cohorts.",
+    "round_metrics": {
+      "new_independent_cohorts_confirmed": "Distinct newly confirmed independent acquisition cohorts passing the existing source checks, with paired official native signal and human event files.",
+      "new_original_nights_obtained_for_sampling": "Unique new original nights with both full native waveform and human event files actually obtained and integrity-verified for sampling.",
+      "new_original_records_finally_admitted": "New unique original nights admitted through the final training registry after all existing record-level checks."
+    },
+    "existing_data": "Report baseline repairs, overlap screening, and exclusions separately from new acquisition results."
+  },
+  "near_term_cohort_milestones": {
+    "sequence": [
+      1,
+      2
+    ],
+    "effective_round": 275,
+    "minimum_native_verified_original_nights_per_cohort": 1,
+    "cohort_eligibility": "Independent of previously used cohorts; verify native paired signals and track labels.",
+    "cross_track_identity": "One canonical acquisition cohort per milestone credit."
+  },
+  "independent_acquisition_tracks": {
+    "manual_respiratory_events": {
+      "policy": "training_ready_v2_4h_80_80",
+      "long_term_target_final_original_nights": 2000
+    },
+    "whole_night_ahi_and_sleep_stages": {
+      "checks": [
+        "application_free_compatible_use",
+        "adult_original_night",
+        "measured_flow_spo2_thor_abdo",
+        "official_whole_night_ahi",
+        "same_night_synchronized_stages",
+        "unique_original_identity"
+      ],
+      "sample_checks": [
+        "native_original_integrity",
+        "adult_native_quartet",
+        "official_ahi_linked_to_original_night",
+        "scored_sleep_stage_clock_alignment",
+        "original_identity_and_dedup",
+        "waveform_and_label_read",
+        "signal_window_coverage"
+      ],
+      "minimum_signal_window_coverage": 0.8,
+      "coverage_definition": "Valid native-quartet 80 s input windows / all possible 80 s windows at 10 s stride after trimming 900 s at each end, following the event training policy input geometry. Event target duration, event-supervised window counts and event-label coverage are inapplicable to this night-level label.",
+      "preflight": "ahi_stage_gate.py",
+      "labels": "Official numeric full-night AHI with units/denominator and provider staging with scored epoch times or epoch origin/length aligned to the native recording.",
+      "source_confirmation": "Demonstrate native quartet, labels and same-night linkage using provider files, documentation, access and original cohort identity.",
+      "record_verification": "Read the complete original and both provider label sources, verify record identity, quartet integrity, timing, stage alignment and AHI semantics. Count each canonical night once.",
+      "sample_selection": "Pilot up to three representative original nights per released format before bulk acquisition.",
+      "counts_toward_event_target": false
+    },
+    "frozen_acquisition_conditions": {
+      "goal": "External validation",
+      "contributes_to_training_target": false,
+      "protocol": "acquisition_robustness/evaluation_protocol.json"
+    }
+  },
+  "acquisition_condition_evaluation": {
+    "priority": 1,
+    "objective": "Measure frozen TimeBase performance under heterogeneous real sleep acquisition conditions",
+    "evidence": "acquisition_robustness/publication_summary.json",
+    "protocol": "acquisition_robustness/evaluation_protocol.json",
+    "report": "acquisition_robustness/README.md",
+    "next_actions": [
+      "Prioritize simultaneous nasal-pressure and thermal recordings. Bind both real traces, common clock, manual score and overlap gate. Compare the frozen model on identical eligible centers within each night.",
+      "Extend the roster with additional independent devices and sites, and fill the >=80%, 70–<80%, <70% and zero-output strata. Preserve the full night and window denominators and each source's reference definition.",
+      "Match real device flags to raw samples. Record the affected channel, interval, evidence class and nearby scored windows. Treat an absence of labels or of outputs as a distinct state.",
+      "Reopen the three publication leads only with a verified application-free waveform and annotation manifest. Discover new releases beyond GitHub and keep original acquisitions, repairs and study-only leads separately."
+    ]
+  }
+}

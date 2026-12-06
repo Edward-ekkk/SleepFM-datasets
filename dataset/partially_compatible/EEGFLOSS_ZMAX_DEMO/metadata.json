@@ -1,0 +1,79 @@
+{
+  "source_id": "EEGFLOSS_ZMAX_DEMO",
+  "folder_id": "EEGFLOSS_ZMAX_DEMO",
+  "title": "eegFloss software and Zmax signal example",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/EEGFLOSS_ZMAX_DEMO/README.md",
+  "source_urls": [
+    "https://github.com/Niloy333/eegFloss"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1571,
+      "id": "PRIMARY-EEGFLOSS_250706433"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 2475,
+      "id": "github:926585143"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-EEGFLOSS_250706433",
+      "dataset_id": "EEGFLOSS_ZMAX_DEMO",
+      "title": "eegFloss software and Zmax signal example",
+      "source_url": "https://github.com/Niloy333/eegFloss",
+      "doi": "10.48550/arxiv.2507.06433",
+      "status": "EXCLUDED_NATIVE_SAMPLE_LACKS_QUARTET_AND_MANUAL_RESPIRATORY_LABELS",
+      "current_verified_conclusion": "Complete55page paper, pinned44-entry/36blob Git tree and9 whole text files checked; all9 directory tree objects independently reconstructed. Seven complete EDFs104208384B are seven single-channel files within one Zmax example bundle, not seven nights. Native labels are EEG L, EEG R, NOISE, OXY_IR_AC, dX, dY, dZ. They lack Flow/SpO2/Thor/Abdo and native respiratory annotation channels. All seven original Gitblob hashes/lengths and native layouts verified. Complete Zenodo first-release ZIP69662404B has publisherMD5 and all memberCRC/SHA checks; its seven EDFs are byte-identical to the current Git example, not additional recordings. Dreamento file explicitly says autoscored and contains969 sleep-stage labels; usability outputs are model artifact predictions. Neither can substitute manual respiratory supervision. Paper181nights/15participants refers to EEG-artifact training, not released eligible respiratory records. No author model/code/pickle executed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round222_training_v2_source_reviews.json",
+          "scope": "Complete55page paper, pinned44-entry/36blob Git tree and9 whole text files checked; all9 directory tree objects independently reconstructed. Seven complete EDFs104208384B are seven single-channel files within one Zmax example bundle, not seven nights. Native labels are EEG L, EEG R, NOISE, OXY_IR_AC, dX, dY, dZ. They lack Flow/SpO2/Thor/Abdo and native respiratory annotation channels. All seven original Gitblob hashes/lengths and native layouts verified. Complete Zenodo first-release ZIP69662404B has publisherMD5 and all memberCRC/SHA checks; its seven EDFs are byte-identical to the current Git example, not additional recordings. Dreamento file explicitly says autoscored and contains969 sleep-stage labels; usability outputs are model artifact predictions. Neither can substitute manual respiratory supervision. Paper181nights/15participants refers to EEG-artifact training, not released eligible respiratory records. No author model/code/pickle executed."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "source_url": "https://arxiv.org/abs/2507.06433",
+          "scope": "Complete55page source paper."
+        },
+        {
+          "source_url": "https://doi.org/10.5281/zenodo.15823969",
+          "scope": "Concept DOI resolves to first software release15823970; complete provider-verified archive inspected."
+        },
+        {
+          "source_url": "https://doi.org/10.5281/zenodo.15823970",
+          "scope": "Version DOI for the same software/example; native EDF hashes compared to current Git sample."
+        }
+      ]
+    },
+    {
+      "record_id": "github:926585143",
+      "title": "*eegFloss*",
+      "url": "https://github.com/Niloy333/eegFloss",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    }
+  ]
+}

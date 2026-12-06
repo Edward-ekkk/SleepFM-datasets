@@ -1,0 +1,46 @@
+{
+  "source_id": "PRIMARY279_PVDF_PNEUMOTACH_2005",
+  "folder_id": "PRIMARY279_PVDF_PNEUMOTACH_2005",
+  "title": "Comparison of respiratory event detection by a polyvinylidene fluoride film airflow sensor and a pneumotachograph in sleep apnea patients.",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/PRIMARY279_PVDF_PNEUMOTACH_2005/README.md",
+  "source_urls": [
+    "https://doi.org/10.1378/chest.128.3.1331"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1744,
+      "id": "PRIMARY279_PVDF_PNEUMOTACH_2005"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY279_PVDF_PNEUMOTACH_2005",
+      "dataset_id": "PRIMARY279_PVDF_PNEUMOTACH_2005",
+      "title": "Comparison of respiratory event detection by a polyvinylidene fluoride film airflow sensor and a pneumotachograph in sleep apnea patients.",
+      "source_url": "https://doi.org/10.1378/chest.128.3.1331",
+      "doi": "10.1378/chest.128.3.1331",
+      "status": "STOP_WRONG_SENSOR_PAIR",
+      "current_verified_conclusion": "研究用 PVDF 薄膜与面罩气流计比较，并明确未对传统热敏电阻或热电偶进行头对头比较。两路不能映射为本实验所需的鼻压与热敏组合。",
+      "next_step": "Reopen on a new native download and matched manual respiratory event files, or materially changed sensor evidence.",
+      "current_review_date": "2026-12-05",
+      "evidence": [
+        {
+          "path": "catalog/event2000/acquisition_robustness/overnight_20261205/recheck/source_review.json",
+          "scope": "primary paper, direct access and reference design"
+        }
+      ]
+    }
+  ]
+}

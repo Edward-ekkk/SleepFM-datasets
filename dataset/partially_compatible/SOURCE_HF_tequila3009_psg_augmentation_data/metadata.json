@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_HF_tequila3009_psg_augmentation_data",
+  "folder_id": "SOURCE_HF_tequila3009_psg_augmentation_data",
+  "title": "tequila3009/psg_augmentation_data",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_HF_tequila3009_psg_augmentation_data/README.md",
+  "source_urls": [
+    "https://huggingface.co/datasets/tequila3009/psg_augmentation_data"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1260,
+      "id": "HF177-tequila3009/psg_augmentation_data"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "HF177-tequila3009/psg_augmentation_data",
+      "dataset_id": "SOURCE_HF_tequila3009_psg_augmentation_data",
+      "title": "tequila3009/psg_augmentation_data",
+      "source_url": "https://huggingface.co/datasets/tequila3009/psg_augmentation_data",
+      "status": "EXCLUDED_UNRELATED_IMAGE_SCENE_RELATIONS",
+      "current_verified_conclusion": "Complete163,993,913-byte JSON passes LFS SHA256 and full JSON parse:46,563 objects with image_id,objects,relations. Private examples contain image object bounding boxes and spatial/action relations. PSG here does not establish polysomnography; not a physiological dataset. Source scripts not executed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round177_hf_source_reviews.json",
+          "scope": "Complete163,993,913-byte JSON passes LFS SHA256 and full JSON parse:46,563 objects with image_id,objects,relations. Private examples contain image object bounding boxes and spatial/action relations. PSG here does not establish polysomnography; not a physiological dataset. Source scripts not executed."
+        }
+      ]
+    }
+  ]
+}

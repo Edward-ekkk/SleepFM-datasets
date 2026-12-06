@@ -1,0 +1,62 @@
+{
+  "source_id": "BIDSLEEP",
+  "folder_id": "BIDSLEEP",
+  "title": "Multi-Night Instantaneous HR and Accelerometry with EEG Sleep Labels",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/BIDSLEEP/README.md",
+  "source_urls": [
+    "https://physionet.org/content/bidsleep-dataset/1.0.1/"
+  ],
+  "reason_labels": [
+    "没有合适的精确人工呼吸事件标签"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 22,
+      "id": "BIDSLEEP"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 421,
+      "id": "DC-ec9a6e6a4248"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "BIDSLEEP",
+      "dataset_id": "BIDSLEEP",
+      "title": "Multi-Night Instantaneous HR and Accelerometry with EEG Sleep Labels",
+      "source_url": "https://physionet.org/content/bidsleep-dataset/1.0.1/",
+      "status": "HOLD_NO_RESPIRATORY_CHANNELS_OR_EVENT_LABELS",
+      "previous_license_note": "ODC Attribution1.0",
+      "previous_limitations": "人工标签与机器标签须分开使用；健康成人队列，不能验证全范围OSA/AHI",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "checked_date": "2026-11-30",
+          "source_url": "https://physionet.org/content/bidsleep-dataset/1.0.1/",
+          "finding": "Official data description specifies per-night motion.csv,hr.csv,labels.mat only.253 nights are wrist heart-rate/accelerometry with sleep-stage labels, not four-channel respiratory event records."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-ec9a6e6a4248",
+      "title": "A Multi-Night Instantaneous Heart Rate and Accelerometry Dataset with EEG Sleep Stage Labels",
+      "source_url": "https://physionet.org/content/bidsleep-dataset/1.0.1/",
+      "doi": "10.13026/rees-1092",
+      "verdict": "other_files_listed",
+      "reason": "有文件目录证据，尚无可确认的原始生理波形格式",
+      "access": "file_links_on_public_page",
+      "license": "license. License Open Data Commons Attribution License v1.0 Discovery DOI (v1.0.1) 10.13026/rees-1092 DOI (latest) 10.13026/hace-p847 Topics sleep staging wearable devices apple watch instantaneous heart rate accelerometry Cite",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

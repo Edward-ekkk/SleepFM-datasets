@@ -1,0 +1,58 @@
+{
+  "source_id": "SOURCE_akshithakuruganti_Obstructive-sleep-apnea",
+  "folder_id": "SOURCE_akshithakuruganti_Obstructive-sleep-apnea",
+  "title": "akshithakuruganti/Obstructive-sleep-apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_akshithakuruganti_Obstructive-sleep-apnea/README.md",
+  "source_urls": [
+    "https://github.com/akshithakuruganti/Obstructive-sleep-apnea"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 585,
+      "id": "GITHUB-akshithakuruganti/Obstructive-sleep-apnea"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1470,
+      "id": "github:856954460"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-akshithakuruganti/Obstructive-sleep-apnea",
+      "dataset_id": "SOURCE_akshithakuruganti_Obstructive-sleep-apnea",
+      "title": "akshithakuruganti/Obstructive-sleep-apnea",
+      "source_url": "https://github.com/akshithakuruganti/Obstructive-sleep-apnea",
+      "status": "EXCLUDED_LOCAL_CSV_MODEL_SCRIPT",
+      "current_verified_conclusion": "Complete tree contains only osa_minor.py. Full code loads a local Drive subject1.csv, trains classifiers and approximates apnea count per sample; no CSV, four-channel original or native manual respiratory-event stream is released.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round110_source_reviews.json",
+          "meaning": "Complete tree contains only osa_minor.py. Full code loads a local Drive subject1.csv, trains classifiers and approximates apnea count per sample; no CSV, four-channel original or native manual respiratory-event stream is released."
+        }
+      ]
+    },
+    {
+      "record_id": "github:856954460",
+      "title": "akshithakuruganti/Obstructive-sleep-apnea",
+      "url": "https://github.com/akshithakuruganti/Obstructive-sleep-apnea",
+      "verdict": "只有代码或无数据证据",
+      "reason": "当前README与可见文件树未找到明确候选数据文件或数据外链；不等同于确认没有数据。 README缺失或读取失败，见尝试记录。",
+      "license": null
+    }
+  ]
+}

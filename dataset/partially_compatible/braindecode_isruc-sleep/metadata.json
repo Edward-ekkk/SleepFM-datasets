@@ -1,0 +1,46 @@
+{
+  "source_id": "braindecode/isruc-sleep",
+  "folder_id": "braindecode_isruc-sleep",
+  "title": "ISRUC windowed EEG conversion",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/braindecode_isruc-sleep/README.md",
+  "source_urls": [
+    "https://huggingface.co/datasets/braindecode/isruc-sleep"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1625,
+      "id": "ARTIFACT-HF238_braindecode/isruc-sleep"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "ARTIFACT-HF238_braindecode/isruc-sleep",
+      "dataset_id": "braindecode/isruc-sleep",
+      "title": "ISRUC windowed EEG conversion",
+      "source_url": "https://huggingface.co/datasets/braindecode/isruc-sleep",
+      "doi": null,
+      "status": "STOPPED_CURRENT_RELEASE_NOT_ELIGIBLE_FOR_RESPIRATORY_TRAINING",
+      "current_verified_conclusion": "Pinned README describes 110 recordings as windowed EEG with six channels at 200 Hz, 98,480 windows, in Zarr. This is not evidence for the required respiratory quartet or manually timed respiratory-event labels. Manifest metadata and README only; Zarr chunks not downloaded.",
+      "next_step": "Reopen only on a specific public native respiratory quartet and manual interval release with provenance and access evidence; do not download or repeat the unchanged reviewed release.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round238_source_screening_scope.json",
+          "scope": "Complete official file manifest plus one complete pinned text file; no waveform/archive/Parquet/NPY/NPZ/Zarr payload inspection."
+        }
+      ]
+    }
+  ]
+}

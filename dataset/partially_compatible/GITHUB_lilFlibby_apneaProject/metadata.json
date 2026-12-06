@@ -1,0 +1,57 @@
+{
+  "source_id": "GITHUB_lilFlibby_apneaProject",
+  "folder_id": "GITHUB_lilFlibby_apneaProject",
+  "title": "lilFlibby/apneaProject",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB_lilFlibby_apneaProject/README.md",
+  "source_urls": [
+    "https://github.com/lilFlibby/apneaProject"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 208,
+      "id": "GITHUB-lilFlibby/apneaProject"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 2116,
+      "id": "github:1090842204"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-lilFlibby/apneaProject",
+      "dataset_id": "GITHUB_lilFlibby_apneaProject",
+      "title": "lilFlibby/apneaProject",
+      "source_url": "https://github.com/lilFlibby/apneaProject",
+      "status": "ALIAS_APNEA_ECG_NATIVE_HEADER_CONFIRMED",
+      "current_verified_conclusion": "Root includes Apnea-ECG/feature exports. Native a01.hea read and shows one 100Hz ECG channel; no new quartet source.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round7_12_documentation.json",
+          "meaning": "Root includes Apnea-ECG/feature exports. Native a01.hea read and shows one 100Hz ECG channel; no new quartet source."
+        }
+      ]
+    },
+    {
+      "record_id": "github:1090842204",
+      "title": "lilFlibby/apneaProject",
+      "url": "https://github.com/lilFlibby/apneaProject",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 README缺失或读取失败，见尝试记录。",
+      "license": null
+    }
+  ]
+}

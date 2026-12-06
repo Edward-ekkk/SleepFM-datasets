@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_HF_Feng613_MASS_EX",
+  "folder_id": "SOURCE_HF_Feng613_MASS_EX",
+  "title": "MASS-EX expert annotations for interpretable sleep staging",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_HF_Feng613_MASS_EX/README.md",
+  "source_urls": [
+    "https://huggingface.co/datasets/Feng613/MASS-EX"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1267,
+      "id": "HF178-Feng613/MASS-EX"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "HF178-Feng613/MASS-EX",
+      "dataset_id": "SOURCE_HF_Feng613_MASS_EX",
+      "title": "MASS-EX expert annotations for interpretable sleep staging",
+      "source_url": "https://huggingface.co/datasets/Feng613/MASS-EX",
+      "status": "EXCLUDED_EXISTING_MASS_STAGE_RATIONALES_WITHOUT_ORIGINAL_SIGNALS",
+      "current_verified_conclusion": "Complete74-file inventory and all62 annotation CSV bodies verified against pinned Gitblob/LFS hashes.59,317 rows have existing MASS SS3 subject IDs and contiguous epoch indices;59,193 have rule identifiers and5,006 have rationale text. README explicitly supplies stage annotations only, with raw PSG obtainable separately through MASS application/data-use conditions. Expert-reviewed model-assisted stage explanations are not manual respiratory-event intervals; original quartet and clock are not provided.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round178_mass_ex_annotation_scope.json",
+          "scope": "Complete74-file inventory and all62 annotation CSV bodies verified against pinned Gitblob/LFS hashes.59,317 rows have existing MASS SS3 subject IDs and contiguous epoch indices;59,193 have rule identifiers and5,006 have rationale text. README explicitly supplies stage annotations only, with raw PSG obtainable separately through MASS application/data-use conditions. Expert-reviewed model-assisted stage explanations are not manual respiratory-event intervals; original quartet and clock are not provided."
+        }
+      ]
+    }
+  ]
+}

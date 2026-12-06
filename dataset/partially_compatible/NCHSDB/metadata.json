@@ -1,0 +1,64 @@
+{
+  "source_id": "NCHSDB",
+  "folder_id": "NCHSDB",
+  "title": "NCH Sleep DataBank",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/NCHSDB/README.md",
+  "source_urls": [
+    "https://physionet.org/content/nch-sleep/3.1.0/",
+    "https://physionet.org/content/nch-sleep/0.1.0/"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 20,
+      "id": "DC-dbe4c9f0a549"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 650,
+      "id": "DC-dbe4c9f0a549"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-dbe4c9f0a549",
+      "dataset_id": "NCHSDB",
+      "title": "NCH Sleep DataBank",
+      "source_url": "https://physionet.org/content/nch-sleep/3.1.0/",
+      "status": "HOLD_CREDENTIALED_DUA_TRAINING_REQUIRED",
+      "previous_license_note": "PhysioNet Credentialed Health Data License1.5.0；资质/CITI/DUA",
+      "current_verified_conclusion": "Current official access section requires credentialed user status, CITI training and a signed project DUA. No restricted payload was fetched or added to public experiment_ready.",
+      "previous_limitations": "重复检查按患者分组；儿童AHI标准不能直接套成人四级阈值",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_followup_reviews.json",
+          "meaning": "Current official access section requires credentialed user status, CITI training and a signed project DUA. No restricted payload was fetched or added to public experiment_ready."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-dbe4c9f0a549",
+      "title": "NCH Sleep DataBank: A Large Collection of Real-world Pediatric Sleep Studies with Longitudinal Clinical Data",
+      "source_url": "https://physionet.org/content/nch-sleep/0.1.0/",
+      "doi": "10.13026/sq6b-9n68",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "原站页面/元数据已读，当前未取得可确认数据文件清单；不据此断定无数据",
+      "access": "open_access_policy_stated",
+      "license": "license. License PhysioNet Contributor Review Health Data License 1.5.0 Data Use Agreement PhysioNet Contributor Review Health Data Use Agreement 1.5.0 Discovery DOI (v0.1.0) 10.13026/sq6b-9n68 DOI (latest) 10.13026/m463-tb74 T",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

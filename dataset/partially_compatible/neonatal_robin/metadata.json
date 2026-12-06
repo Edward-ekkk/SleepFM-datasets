@@ -1,0 +1,92 @@
+{
+  "source_id": "neonatal_robin",
+  "folder_id": "neonatal_robin",
+  "title": "Cardiorespiratory polysomnography recordings of neonates with Robin sequence",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/neonatal_robin/README.md",
+  "source_urls": [
+    "https://zenodo.org/record/7711137",
+    "https://zenodo.org/records/7711137"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 94,
+      "id": "DC-838d44703962"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 64,
+      "id": "DC-838d44703962"
+    },
+    {
+      "path": "catalog/source_attributions_release.json",
+      "line": 0,
+      "id": "neonatal_robin"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-838d44703962",
+      "dataset_id": "DC-838d44703962",
+      "title": "Cardiorespiratory polysomnography recordings of neonates with Robin sequence",
+      "source_url": "https://zenodo.org/record/7711137",
+      "status": "ALIAS_PREVIOUSLY_ADMITTED_NEONATAL_ROBIN",
+      "previous_license_note": {
+        "id": "cc-by-4.0"
+      },
+      "previous_limitations": "Robin sequence neonatal dataset description says 19 whole-night recordings, with apnea/hypopnea/hypoxia/movement timestamps. ZIP directory confirms 19 EDF and 19 TXT annotation files. Nineteen recordings is not independently confirmed to mean nineteen unique infants; the neonatal population differs from adult OSA.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "experiment_ready/remaining_v1/registry.jsonl",
+          "meaning": "Canonical19original records already represented; discovery alias adds zero new records."
+        }
+      ],
+      "canonical_dataset_id": "neonatal_robin"
+    },
+    {
+      "record_id": "DC-838d44703962",
+      "title": "Cardiorespiratory polysomnography recordings of neonates with Robin sequence",
+      "source_url": "https://zenodo.org/record/7711137",
+      "doi": "10.5281/zenodo.7711137",
+      "verdict": "waveform_members_listed_needs_content_review",
+      "reason": "Robin sequence neonatal dataset description says 19 whole-night recordings, with apnea/hypopnea/hypoxia/movement timestamps. ZIP directory confirms 19 EDF and 19 TXT annotation files. Nineteen recordings is not independently confirmed to mean nineteen unique infants; the neonatal population differs from adult OSA.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    },
+    {
+      "dataset_id": "neonatal_robin",
+      "title": "Cardiorespiratory polysomnography recordings of neonates with Robin sequence",
+      "source_url": "https://zenodo.org/records/7711137",
+      "version_doi": "10.5281/zenodo.7711137",
+      "license_spdx_or_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "creators": [
+        "Julius Vetter",
+        "Kathleen Lim",
+        "Tjeerd M. H. Dijkstra",
+        "Peter A. Dargaville",
+        "Oliver Kohlbacher",
+        "Jakob H. Macke",
+        "Christian F. Poets"
+      ],
+      "derivation_notice": "Redistributed derived arrays retain source digital samples; absolute dates and identity headers removed. Robin timebase explicitly follows author sampling rates, 10x longer than EDF metadata; no adult AHI conversion."
+    }
+  ]
+}

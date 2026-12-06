@@ -1,0 +1,65 @@
+{
+  "source_id": "SOURCE_midibody_Sleep_Monitor",
+  "folder_id": "SOURCE_midibody_Sleep_Monitor",
+  "title": "midibody/Sleep_Monitor",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_midibody_Sleep_Monitor/README.md",
+  "source_urls": [
+    "https://github.com/midibody/Sleep_Monitor",
+    "https://github.com/midibody/Sleep_monitor"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 502,
+      "id": "GITHUB-midibody/Sleep_Monitor"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1542,
+      "id": "github:1152790168"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-midibody/Sleep_Monitor",
+      "dataset_id": "SOURCE_midibody_Sleep_Monitor",
+      "title": "midibody/Sleep_Monitor",
+      "source_url": "https://github.com/midibody/Sleep_Monitor",
+      "status": "EXCLUDED_SINGLE_IMU_AUDIO_DEVICE_SOFTWARE",
+      "current_verified_conclusion": "Linked repository complete19-entrytree andREADME describe a singleIMU device withoptional microphone, suspectedapnea detection andminute-level flash logs. No original Flow/SpO2/Thor/Abdo waveform release or manualrespiratoryevent reference; firmware/executable notrun.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round104_source_reviews.json",
+          "meaning": "Linked repository complete19-entrytree andREADME describe a singleIMU device withoptional microphone, suspectedapnea detection andminute-level flash logs. No original Flow/SpO2/Thor/Abdo waveform release or manualrespiratoryevent reference; firmware/executable notrun."
+        }
+      ]
+    },
+    {
+      "record_id": "github:1152790168",
+      "title": "Sleep monitoring: breath, apneas, movments, and snoring",
+      "url": "https://github.com/midibody/Sleep_monitor",
+      "verdict": "只有代码或无数据证据",
+      "reason": "当前README与可见文件树未找到明确候选数据文件或数据外链；不等同于确认没有数据。",
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source_id": "SOURCE_MarianaAbreu_RESP-AE",
+  "folder_id": "SOURCE_MarianaAbreu_RESP-AE",
+  "title": "MarianaAbreu/RESP-AE",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_MarianaAbreu_RESP-AE/README.md",
+  "source_urls": [
+    "https://github.com/MarianaAbreu/RESP-AE"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 309,
+      "id": "GITHUB-MarianaAbreu/RESP-AE"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1473,
+      "id": "github:731979291"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-MarianaAbreu/RESP-AE",
+      "dataset_id": "SOURCE_MarianaAbreu_RESP-AE",
+      "title": "MarianaAbreu/RESP-AE",
+      "source_url": "https://github.com/MarianaAbreu/RESP-AE",
+      "status": "HOLD_REUSED_APNEA_ECG_AND_AWAKE_BREATHING_EXERCISES_NO_NATIVE_QUARTET",
+      "current_verified_conclusion": "Author describes Apnea-ECG and BrainAnswer breathing-exercise data. Complete repository tree and preprocessing source were read: RGBT loader reads a single BITalino respiration channel and exercise labels; no original sleep quartet plus native apnea interval reference is established. Binary serialized arrays and third-party code were not executed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round44_reviews.json",
+          "meaning": "Author describes Apnea-ECG and BrainAnswer breathing-exercise data. Complete repository tree and preprocessing source were read: RGBT loader reads a single BITalino respiration channel and exercise labels; no original sleep quartet plus native apnea interval reference is established. Binary serialized arrays and third-party code were not executed."
+        }
+      ]
+    },
+    {
+      "record_id": "github:731979291",
+      "title": "RESP-AE",
+      "url": "https://github.com/MarianaAbreu/RESP-AE",
+      "verdict": "表格或衍生",
+      "reason": "目录可见表格、标注或衍生数组候选；未逐个解析，不能确认是原始连续生理信号。",
+      "license": null
+    }
+  ]
+}

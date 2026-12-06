@@ -1,0 +1,49 @@
+{
+  "source_id": "PRIMARY-FIGSHARE_33985870",
+  "folder_id": "PRIMARY-FIGSHARE_33985870",
+  "title": "Time series overnight recordings from Sentec Digital Monitor",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/PRIMARY-FIGSHARE_33985870/README.md",
+  "source_urls": [
+    "https://doi.org/10.6084/m9.figshare.33985870"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 741,
+      "id": "PRIMARY-FIGSHARE_33985870"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_33985870",
+      "dataset_id": "PRIMARY-FIGSHARE_33985870",
+      "title": "Time series overnight recordings from Sentec Digital Monitor",
+      "source_url": "https://doi.org/10.6084/m9.figshare.33985870",
+      "status": "EXCLUDED_ALL110_WORKBOOKS_NO_FLOW_THOR_ABDO_OR_EVENT_REFERENCE",
+      "current_verified_conclusion": "All110 complete official XLSX files now checked against publisherMD5 and all ZIP CRCs, reusing the prior complete pilot download. All110worksheets decoded, including3583358actual data rows and all numericTime values:107nonempty files have strictly increasing1Hz time axes within1ms;3files are header-only. Ninety files have9columns,20omitHP and have8. No Flow/Thor/Abdo or respiratory-event table; no exact duplicate containers. File count is not a verified unique-night count, and none is admitted.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round127_paper_reviews.json",
+          "meaning": "Official manifest lists 110 XLSX containers totaling 125957470 bytes. Author documents 1 Hz Time/PCO2/PCO2_DC/SpO2/PR/HP plus interpolation flags, without Flow, Thor, Abdo or human apnea intervals. One complete representative XLSX (file 69307744, 1358832 bytes) passed official MD5 and all ZIP CRCs: 39030 time-sample rows and exactly the nine documented columns. The remaining 109 were not downloaded or decoded. File count is not a verified unique night count; study reports 80 analyzed overnight recordings."
+        },
+        {
+          "path": "catalog/event2000/evidence/round165_training_v2_source_reviews.json",
+          "scope": "Complete XLSX bytes checked against official MD5 and all member CRCs. All worksheet rows read with cell types preserved; all numericTime values checked in source order. No workbook edits, source code or formulas executed. Schema/time checks are not native quartet signal QC, event supervision or original-person dedup; no container count treated as qualifying nights."
+        }
+      ]
+    }
+  ]
+}

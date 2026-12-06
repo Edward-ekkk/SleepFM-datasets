@@ -1,0 +1,77 @@
+{
+  "source_id": "SOURCE_RuudeResearch_ABED",
+  "folder_id": "SOURCE_RuudeResearch_ABED",
+  "title": "RuudeResearch/ABED",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_RuudeResearch_ABED/README.md",
+  "source_urls": [
+    "https://github.com/RuudeResearch/ABED"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 239,
+      "id": "GITHUB-RuudeResearch/ABED"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1518,
+      "id": "PRIMARY-ABED_69163_NATIVE_TEST"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-RuudeResearch/ABED",
+      "dataset_id": "SOURCE_RuudeResearch_ABED",
+      "title": "RuudeResearch/ABED",
+      "source_url": "https://github.com/RuudeResearch/ABED",
+      "status": "HOLD_PREPROCESSED_EXAMPLE_NATIVE_SOURCE_UNRESOLVED",
+      "current_verified_conclusion": "Current author tree, README, preprocessing code and example CSV still establish a preprocessed 8 Hz example, not a separately identified native recording. Preprocessing transforms SpO2 and respiratory signals and adds arousal/wake probabilities. Prior full binary verification is retained; binaries were not downloaded again.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_source_round13_rechecks.json",
+          "meaning": "Complete five binary examples Git-blob verified. Seven preprocessed channels at 8 Hz; no original acquisition identity/native clocks/source provenance or data license established. Not directly compatible with current native-signal validation and not an admitted original record."
+        },
+        {
+          "path": "catalog/event2000/evidence/round151_training_v2_source_reviews.json",
+          "scope": "Complete current tree and three hash-verified full text files; prior binary review inherited."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-ABED_69163_NATIVE_TEST",
+      "dataset_id": "ABED_TRANSFORMED_TEST_RECORD",
+      "title": "ABED respiratory-event detector: paper source data and public test memory maps",
+      "source_url": "https://github.com/RuudeResearch/ABED",
+      "doi": "10.1038/s41467-026-69163-z",
+      "status": "HOLD_PREPROCESSED_TEST_RECORD_UNRESOLVED_ORIGIN",
+      "current_verified_conclusion": "Complete36-entry code tree and all6test files6889231B checked against Git blobs. One7channel8Hz float32 record spans30750s, allfinite;4metadata rows denote event classes,124positive-duration intervals fit the stated length. It is already filtered/resampled, with derived arousal/wake probabilities. Native clocks, rawEDF, adult identity, manual annotation lineage and baseline uniqueness remain unverified. Complete paper source-data archive has11CSV tables of metrics/predictions/clinical summaries, not new originalPSGs. DREEM paper claims do not override independently inspected release schemas. No new cohort or training credit.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round218_training_v2_source_reviews.json",
+          "scope": "Complete36-entry code tree and all6test files6889231B checked against Git blobs. One7channel8Hz float32 record spans30750s, allfinite;4metadata rows denote event classes,124positive-duration intervals fit the stated length. It is already filtered/resampled, with derived arousal/wake probabilities. Native clocks, rawEDF, adult identity, manual annotation lineage and baseline uniqueness remain unverified. Complete paper source-data archive has11CSV tables of metrics/predictions/clinical summaries, not new originalPSGs. DREEM paper claims do not override independently inspected release schemas. No new cohort or training credit."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999980/",
+          "doi": "10.1038/s41467-026-69163-z"
+        }
+      ]
+    }
+  ]
+}

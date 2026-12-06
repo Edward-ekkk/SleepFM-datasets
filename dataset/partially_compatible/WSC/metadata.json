@@ -1,0 +1,56 @@
+{
+  "source_id": "WSC",
+  "folder_id": "WSC",
+  "title": "Wisconsin Sleep Cohort",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/WSC/README.md",
+  "source_urls": [
+    "https://sleepdata.org/datasets/wsc"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 49,
+      "id": "WSC"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "WSC",
+      "dataset_id": "WSC",
+      "title": "Wisconsin Sleep Cohort",
+      "source_url": "https://sleepdata.org/datasets/wsc",
+      "status": "HOLD_CURRENT_PRIMARY_ACCESS_PAGE_UNAVAILABLE",
+      "previous_license_note": "NSRR DAUA；限学术机构非商业睡眠研究，专门委员会审核",
+      "previous_limitations": "只有部分母研究共享；纸质历史记录/在用项目/无共享同意未释放，1500不等于可下载PSG数",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/nsrr_current_access_page_review.json",
+          "meaning": "Individualprimary access-page requests recorded; HTTPfailure isnot evidence ofno dataset."
+        },
+        {
+          "path": "catalog/event2000/evidence/round236_source_screening_scope.json",
+          "scope": "Publisher-hosted four-page conference paper read using web PDF text extraction. First-page Methods explicitly identifies Wisconsin Sleep Cohort as the 2570-PSG source; study counts and feature epochs are not new acquisitions. No local PDF-body checksum or new WSC access test claimed."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "work_id": "WSC",
+          "source_url": "https://microsites.arinex.com.au/EMBC/pdf/full-paper_565.pdf",
+          "scope": "Publisher-hosted four-page conference paper read using web PDF text extraction. First-page Methods explicitly identifies Wisconsin Sleep Cohort as the 2570-PSG source; study counts and feature epochs are not new acquisitions. No local PDF-body checksum or new WSC access test claimed."
+        }
+      ]
+    }
+  ]
+}

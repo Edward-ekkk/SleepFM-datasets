@@ -1,0 +1,38 @@
+# MIT-BIH Polysomnographic Database
+
+归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+
+| 项目 | 当前记录 |
+|---|---|
+| 来源标识 | `MITBIH_PSG` |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
+| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |
+| 历史质量候选 | 0 条；不等于最终准入数量 |
+| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
+| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+
+## 来源与访问
+
+- [来源入口 1](https://physionet.org/content/slpdb/1.0.0/)
+
+许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+
+## 采集内容与目前用途
+
+MIT-BIH 多导睡眠数据，公开原始波形与标注。
+
+**未完全符合的原因：**已核原生记录没有同时满足当前模型的完整四通道组合。
+
+**可以研究的方向：**已有单通道/部分通道的辅助方法研究。
+
+## 已有逐项结论
+
+- **EXCLUDED_FULL_NATIVE_REVIEW_NO_COMPLETE_QUARTET**：All 18 source records were decoded in frozen inventory: no record has all four required channels; respiratory codes have 30-second epoch resolution. Split containers remain grouped.
+
+原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+
+## 后续处理
+
+先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
+
+[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)

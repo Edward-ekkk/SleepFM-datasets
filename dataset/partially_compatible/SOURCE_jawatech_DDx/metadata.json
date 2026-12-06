@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_jawatech_DDx",
+  "folder_id": "SOURCE_jawatech_DDx",
+  "title": "jawatech/DDx",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_jawatech_DDx/README.md",
+  "source_urls": [
+    "https://github.com/jawatech/DDx"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1010,
+      "id": "GITHUB-jawatech/DDx"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-jawatech/DDx",
+      "dataset_id": "SOURCE_jawatech_DDx",
+      "title": "jawatech/DDx",
+      "source_url": "https://github.com/jawatech/DDx",
+      "status": "EXCLUDED_DIFFERENTIAL_DIAGNOSIS_TEXT_NOT_SIGNALS",
+      "current_verified_conclusion": "Complete two-file tree contains a differential-diagnosis text reference and license. A mention of sleep apnea among conditions is not a time-series dataset release.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round155_training_v2_source_reviews.json",
+          "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded."
+        }
+      ]
+    }
+  ]
+}

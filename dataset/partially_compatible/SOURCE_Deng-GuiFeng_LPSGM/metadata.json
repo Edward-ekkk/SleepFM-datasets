@@ -1,0 +1,80 @@
+{
+  "source_id": "SOURCE_Deng-GuiFeng_LPSGM",
+  "folder_id": "SOURCE_Deng-GuiFeng_LPSGM",
+  "title": "Deng-GuiFeng/LPSGM",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_Deng-GuiFeng_LPSGM/README.md",
+  "source_urls": [
+    "https://github.com/Deng-GuiFeng/LPSGM"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 661,
+      "id": "GITHUB-Deng-GuiFeng/LPSGM"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Deng-GuiFeng/LPSGM",
+      "dataset_id": "SOURCE_Deng-GuiFeng_LPSGM",
+      "title": "Deng-GuiFeng/LPSGM",
+      "source_url": "https://github.com/Deng-GuiFeng/LPSGM",
+      "status": "CATALOG_MODEL_WITH_EXISTING_SOURCES",
+      "current_verified_conclusion": "Zenodo concept23521450 resolves to version23521451 of existing LPSGM software. Complete4309337B ZIP passes providerMD5 and all126fileCRC/SHA checks. Archive has source, documentation, figures and four subject/fold/split CSVs:2300/5490/3865/3865 data rows but460/1098/773/773distinct IDs, repeated over5folds. No native quartet or event intervals. Current archive README explicitly says HANG7/SYSU clinical cohorts private and not distributed. One author preprocessing file has a static syntax error; no code executed. Software ZIP, split rows and existing cohort aliases add zero originals. Additional CodeOcean alias: Current complete7559B DataCite provider record explicitly links CodeOcean2708645 to Deng-GuiFeng/LPSGM and describes an inference capsule requiring user-provided PSG, not its16public/2private training datasets. This establishes software-source alias, not byte-identical data. Exact capsule URLHTTP403 and web reader inaccessible; capsule tree/binaries remain unverified. Do not infer all capsule contents or add patients. Prior223 completeZenodo126-file software archive proof remains valid.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round116_117_source_reviews.json",
+          "meaning": "Full144-entry tree andREADMEdata table reviewed. ExistingNSRRcohorts,PhysioNet2018,UCDDB,HMC,CAP,ISRUC,DREEMalreadyworklisted. DownloadableDrivefolder is pretrainedweights;HANG/SYSUremain data-use-agreement sources in primary paper."
+        },
+        {
+          "path": "catalog/event2000/evidence/round223_training_v2_source_reviews.json",
+          "scope": "Zenodo concept23521450 resolves to version23521451 of existing LPSGM software. Complete4309337B ZIP passes providerMD5 and all126fileCRC/SHA checks. Archive has source, documentation, figures and four subject/fold/split CSVs:2300/5490/3865/3865 data rows but460/1098/773/773distinct IDs, repeated over5folds. No native quartet or event intervals. Current archive README explicitly says HANG7/SYSU clinical cohorts private and not distributed. One author preprocessing file has a static syntax error; no code executed. Software ZIP, split rows and existing cohort aliases add zero originals."
+        },
+        {
+          "path": "catalog/event2000/evidence/round223_training_v2_source_reviews.json",
+          "scope": "Exact version archive of the same LPSGM concept; not another dataset."
+        },
+        {
+          "path": "catalog/event2000/evidence/round224_training_v2_source_reviews.json",
+          "scope": "Current complete7559B DataCite provider record explicitly links CodeOcean2708645 to Deng-GuiFeng/LPSGM and describes an inference capsule requiring user-provided PSG, not its16public/2private training datasets. This establishes software-source alias, not byte-identical data. Exact capsule URLHTTP403 and web reader inaccessible; capsule tree/binaries remain unverified. Do not infer all capsule contents or add patients. Prior223 completeZenodo126-file software archive proof remains valid."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "work_id": "GITHUB-Deng-GuiFeng/LPSGM",
+          "source_url": "https://doi.org/10.5281/zenodo.23521450",
+          "doi": "10.5281/zenodo.23521450",
+          "finding": "Zenodo concept23521450 resolves to version23521451 of existing LPSGM software. Complete4309337B ZIP passes providerMD5 and all126fileCRC/SHA checks. Archive has source, documentation, figures and four subject/fold/split CSVs:2300/5490/3865/3865 data rows but460/1098/773/773distinct IDs, repeated over5folds. No native quartet or event intervals. Current archive README explicitly says HANG7/SYSU clinical cohorts private and not distributed. One author preprocessing file has a static syntax error; no code executed. Software ZIP, split rows and existing cohort aliases add zero originals.",
+          "scope": "Full version archive and split schemas/counts reviewed; no title-only person merging."
+        },
+        {
+          "work_id": "GITHUB-Deng-GuiFeng/LPSGM",
+          "source_url": "https://doi.org/10.5281/zenodo.23521451",
+          "doi": "10.5281/zenodo.23521451",
+          "finding": "Exact version archive of the same LPSGM concept; not another dataset.",
+          "scope": "Provider file checksum and all archive members inspected."
+        },
+        {
+          "work_id": "GITHUB-Deng-GuiFeng/LPSGM",
+          "source_url": "https://doi.org/10.24433/CO.6603808.v1",
+          "doi": "10.24433/co.6603808.v1",
+          "finding": "Current complete7559B DataCite provider record explicitly links CodeOcean2708645 to Deng-GuiFeng/LPSGM and describes an inference capsule requiring user-provided PSG, not its16public/2private training datasets. This establishes software-source alias, not byte-identical data. Exact capsule URLHTTP403 and web reader inaccessible; capsule tree/binaries remain unverified. Do not infer all capsule contents or add patients. Prior223 completeZenodo126-file software archive proof remains valid.",
+          "scope": "Provider-deposited software identity and access check only; no capsule-body verification."
+        }
+      ]
+    }
+  ]
+}

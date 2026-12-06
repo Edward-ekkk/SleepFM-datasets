@@ -1,0 +1,51 @@
+{
+  "source_id": "STAGES",
+  "folder_id": "STAGES",
+  "title": "Stanford Technology Analytics and Genomics in Sleep",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/STAGES/README.md",
+  "source_urls": [
+    "https://sleepdata.org/datasets/stages"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 53,
+      "id": "STAGES"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "STAGES",
+      "dataset_id": "STAGES",
+      "title": "Stanford Technology Analytics and Genomics in Sleep",
+      "source_url": "https://sleepdata.org/datasets/stages",
+      "status": "EXCLUDED_ORIGINAL_DOWNLOAD_REQUIRES_NSRR_APPROVAL",
+      "previous_license_note": "NSRR批准请求；可商业及非商业",
+      "current_verified_conclusion": "The current NSRR study description explicitly requires submission and approval of a data request. NSRR support also says the original-file download is restricted to approved, signed-in users. This is the already tracked STAGES study. Current counts and individual recording availability were not assessed.",
+      "previous_limitations": "Mayo因EDF/标注转换问题被移除；不能把历史目录数作当前独立完整病例，需波形重复检测",
+      "next_step": "Reopen only if NSRR or the original collector releases an authorized no-application native PSG and manual event inventory.",
+      "current_review_date": "2026-12-04",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/nsrr_current_access_page_review.json",
+          "meaning": "Individualprimary access-page requests recorded; HTTPfailure isnot evidence ofno dataset."
+        },
+        {
+          "path": "catalog/event2000/evidence/round270_shhs_check_and_public_fragmented_waveform_results.json",
+          "scope": "Current official study description and provider support."
+        }
+      ]
+    }
+  ]
+}

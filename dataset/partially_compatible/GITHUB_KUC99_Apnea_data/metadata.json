@@ -1,0 +1,57 @@
+{
+  "source_id": "GITHUB_KUC99_Apnea_data",
+  "folder_id": "GITHUB_KUC99_Apnea_data",
+  "title": "KUC99/Apnea_data",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB_KUC99_Apnea_data/README.md",
+  "source_urls": [
+    "https://github.com/KUC99/Apnea_data"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 146,
+      "id": "github:1157897532"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 2213,
+      "id": "github:1157897532"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "github:1157897532",
+      "dataset_id": "GITHUB_KUC99_Apnea_data",
+      "title": "KUC99/Apnea_data",
+      "source_url": "https://github.com/KUC99/Apnea_data",
+      "status": "HOLD_MODELS_AND_DERIVATIVES_NO_ORIGINAL_EXPORT",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "checked_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round2_documentation.json",
+          "meaning": "Author documentation and selected source/tree only. No third-party code executed, no complete native waveform validation claimed."
+        }
+      ]
+    },
+    {
+      "record_id": "github:1157897532",
+      "title": "KUC99/Apnea_data",
+      "url": "https://github.com/KUC99/Apnea_data",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 README缺失或读取失败，见尝试记录。",
+      "license": null
+    }
+  ]
+}

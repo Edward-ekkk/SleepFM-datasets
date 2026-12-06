@@ -1,0 +1,80 @@
+{
+  "source_id": "NEWCASTLE_ACCEL_PSG_LABELS",
+  "folder_id": "NEWCASTLE_ACCEL_PSG_LABELS",
+  "title": "Newcastle polysomnography and accelerometer data",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/NEWCASTLE_ACCEL_PSG_LABELS/README.md",
+  "source_urls": [
+    "https://zenodo.org/records/1160410",
+    "https://zenodo.org/doi/10.5281/zenodo.1160410"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 69,
+      "id": "DC-6e093de60a63"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 30,
+      "id": "DC-6e093de60a63"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-6e093de60a63",
+      "dataset_id": "NEWCASTLE_ACCEL_PSG_LABELS",
+      "title": "Newcastle polysomnography and accelerometer data",
+      "source_url": "https://zenodo.org/records/1160410",
+      "status": "EXCLUDED_PSG_WAVEFORMS_NOT_RETAINED",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "Current author description explicitly says PSG waveforms were not retained; one ZIP holds accelerometry and stage scores. No new archive download.",
+      "previous_limitations": "作者明确其他PSG原始数据未保留；设备头里的participantID错误，应用文件名ID",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "checked_date": "2026-11-30",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/neurophysiology_primary_source_rechecks.json",
+          "meaning": "Updated primary release explicitly states only30-second sleep scores fromPSG retained; no otherPSG data retained.55accelerometer files represent two wrists of28patients with one missing wrist, not55independentPSG records."
+        },
+        {
+          "path": "catalog/event2000/evidence/round124_alias_and_clock_rechecks.json",
+          "meaning": "Current author description explicitly says PSG waveforms were not retained; one ZIP holds accelerometry and stage scores. No new archive download."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.5281/zenodo.1160409",
+          "source_url": "https://zenodo.org/doi/10.5281/zenodo.1160409",
+          "basis": "Explicit HasVersion1160410 and same Newcastle author description; only accelerometry and stage scores retained.",
+          "evidence": "catalog/event2000/evidence/round182_alias_bindings.json",
+          "added_round": 182
+        }
+      ]
+    },
+    {
+      "record_id": "DC-6e093de60a63",
+      "title": "Newcastle polysomnography and accelerometer data",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.1160410",
+      "doi": "10.5281/zenodo.1160410",
+      "verdict": "auxiliary_accelerometry_with_sleep_labels",
+      "reason": "Newcastle metadata explicitly states that no other PSG data was retained. ZIP directory confirms 55 accelerometer BIN files, 29 TXT (28 nights of PSG-derived scores plus documentation) and one participant CSV, with no EDF. The 28-patient dataset is useful for actigraphy/staging comparison, not raw PSG/respiratory training.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

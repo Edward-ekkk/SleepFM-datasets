@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_arunim123_sleep_apnea",
+  "folder_id": "SOURCE_arunim123_sleep_apnea",
+  "title": "arunim123/sleep_apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_arunim123_sleep_apnea/README.md",
+  "source_urls": [
+    "https://github.com/arunim123/sleep_apnea"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1009,
+      "id": "GITHUB-arunim123/sleep_apnea"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-arunim123/sleep_apnea",
+      "dataset_id": "SOURCE_arunim123_sleep_apnea",
+      "title": "arunim123/sleep_apnea",
+      "source_url": "https://github.com/arunim123/sleep_apnea",
+      "status": "EXCLUDED_HARDWARE_DASHBOARD_SYNTHETIC_FALLBACK",
+      "current_verified_conclusion": "Complete four-file repository is a browser dashboard for a local Raspberry Pi sensor. README explicitly describes simulated waveform/apnea fallback. It contains no acquired quartet or manually scored original cohort.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round155_training_v2_source_reviews.json",
+          "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded."
+        }
+      ]
+    }
+  ]
+}

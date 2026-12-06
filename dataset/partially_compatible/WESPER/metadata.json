@@ -1,0 +1,69 @@
+{
+  "source_id": "WESPER",
+  "folder_id": "WESPER",
+  "title": "Wesper Lab home sleep studies used for training and testing the Wesper autoscoring algorithm for the detection of central apnea events",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/WESPER/README.md",
+  "source_urls": [
+    "https://figshare.com/articles/dataset/Wesper_Lab_home_sleep_studies_used_for_training_and_testing_the_Wesper_autoscoring_algorithm_for_the_detection_of_central_apnea_events/27941196/1"
+  ],
+  "reason_labels": [
+    "时间对齐未通过"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 361,
+      "id": "DC-2dcc0fda44b2"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 210,
+      "id": "DC-2dcc0fda44b2"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-2dcc0fda44b2",
+      "dataset_id": "WESPER",
+      "title": "Wesper Lab home sleep studies used for training and testing the Wesper autoscoring algorithm for the detection of central apnea events",
+      "source_url": "https://figshare.com/articles/dataset/Wesper_Lab_home_sleep_studies_used_for_training_and_testing_the_Wesper_autoscoring_algorithm_for_the_detection_of_central_apnea_events/27941196/1",
+      "status": "HOLD_SUM_DERIVED_FLOW_AND_UNRESOLVED_CLINICAL_EVENT_CLOCK",
+      "current_verified_conclusion": "All 174 signal CSV schemas expose SUM_Flow; no additional independent airflow field was found. Author sensor description identifies SUM-derived thoracoabdominal flow. Clinical pilot clock discrepancy remains unresolved. All174 prefixes parsed after5 ordinary retries;2 full pairs inspected; no full174 waveform/label/dedup or model validation.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round54_62_source_reviews.json",
+          "meaning": "Author-linked public Drive inventory has174session folders(45clinical,93HSAT train,36HSAT test),348CSV files and3notebook checkpoint directories, not yet174deduplicated original nights. Two complete anonymous signal/score pairs were read. Both publish SUM_Flow derived from chest/abdomen instead of independent airflow. Clinical4 has104score intervals ending beyond its32300.8s signal extent; no justified offset is established. HSAT21 has no interval overrun but sensor-domain/clock-reference and waveform dedup gates remain unpassed. No model admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/wesper_all174_csv_schema_review.json",
+          "meaning": "4096-byte CSV headers/initial rows of every listed signal file; only two separate original signal/score pairs were fully read. Session folders are not verified unique original nights."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-2dcc0fda44b2",
+      "title": "Wesper Lab home sleep studies used for training and testing the Wesper autoscoring algorithm for the detection of central apnea events",
+      "source_url": "https://figshare.com/articles/dataset/Wesper_Lab_home_sleep_studies_used_for_training_and_testing_the_Wesper_autoscoring_algorithm_for_the_detection_of_central_apnea_events/27941196/1",
+      "doi": "10.6084/m9.figshare.27941196.v1",
+      "verdict": "other_files_listed",
+      "reason": "有文件目录证据，尚无可确认的原始生理波形格式",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 2,
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

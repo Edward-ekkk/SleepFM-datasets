@@ -1,0 +1,56 @@
+# Cardiorespiratory polysomnography recordings of neonates with Robin sequence
+
+归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+
+| 项目 | 当前记录 |
+|---|---|
+| 来源标识 | `neonatal_robin` |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
+| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
+| 历史质量候选 | 0 条；不等于最终准入数量 |
+| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
+| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+
+## 来源与访问
+
+- [来源入口 1](https://zenodo.org/record/7711137)
+- [来源入口 2](https://zenodo.org/records/7711137)
+
+许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+
+## 采集内容与目前用途
+
+Robin 序列新生儿心肺多导；原始 EDF 与作者标注。
+
+**未完全符合的原因：**新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。
+
+**可以研究的方向：**单独的新生儿域方法研究；不能并入成人 2,000 夜。
+
+## 已有通道证据
+
+| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |
+|---|---|---:|
+| Flow | Nasal Pressure | 200（作者协议） |
+| SpO2 | SpO2 Radical | 2（作者协议） |
+| Thor | Thorax | 50（作者协议） |
+| Abdo | Abdomen | 50（作者协议） |
+
+这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。
+
+## 读取、时间轴、标签及去重
+
+[逐来源详细说明与读取代码](../../experiment_ready/datasets/neonatal_robin/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。
+
+训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。
+
+## 已有逐项结论
+
+- **ALIAS_PREVIOUSLY_ADMITTED_NEONATAL_ROBIN**：Robin sequence neonatal dataset description says 19 whole-night recordings, with apnea/hypopnea/hypoxia/movement timestamps. ZIP directory confirms 19 EDF and 19 TXT annotation files. Nineteen recordings is not independently confirmed to mean nineteen unique infants; the neonatal population differs from adult OSA.
+
+原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+
+## 后续处理
+
+先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
+
+[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)

@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_injaamam_EEG_DataSet",
+  "folder_id": "SOURCE_injaamam_EEG_DataSet",
+  "title": "injaamam/EEG_DataSet",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_injaamam_EEG_DataSet/README.md",
+  "source_urls": [
+    "https://github.com/injaamam/EEG_DataSet"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1207,
+      "id": "GITHUB-injaamam/EEG_DataSet"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-injaamam/EEG_DataSet",
+      "dataset_id": "SOURCE_injaamam_EEG_DataSet",
+      "title": "injaamam/EEG_DataSet",
+      "source_url": "https://github.com/injaamam/EEG_DataSet",
+      "status": "EXCLUDED_EEG_DATA_LINK_LIST",
+      "current_verified_conclusion": "Each complete one-file tree is an identical README of external EEG dataset links, not raw PSG. Full bytes checked; relevant sleep/source passages reviewed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round169_training_v2_source_reviews.json",
+          "scope": "All complete pinned Git trees, full root-text bytes, CSV full parsing and prior complete HDF5 fixture bindings. Large list README manual review is bounded to relevant sleep/source passages. No third-party code, notebook, model or pickle executed. Fixture copies and result rows do not count as originals."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source_id": "SOURCE_cosm1cc740_SleepX",
+  "folder_id": "SOURCE_cosm1cc740_SleepX",
+  "title": "cosm1cc740/SleepX",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_cosm1cc740_SleepX/README.md",
+  "source_urls": [
+    "https://github.com/cosm1cc740/SleepX"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 611,
+      "id": "GITHUB-cosm1cc740/SleepX"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1964,
+      "id": "github:1218060236"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-cosm1cc740/SleepX",
+      "dataset_id": "SOURCE_cosm1cc740_SleepX",
+      "title": "cosm1cc740/SleepX",
+      "source_url": "https://github.com/cosm1cc740/SleepX",
+      "status": "EXCLUDED_EMPTY_REPOSITORY",
+      "current_verified_conclusion": "Current GitHub tree request returns HTTP409 explicitly stating Git Repository is empty. No source payload or record count inferred from name.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round111_source_reviews.json",
+          "meaning": "Current GitHub tree request returns HTTP409 explicitly stating Git Repository is empty. No source payload or record count inferred from name."
+        }
+      ]
+    },
+    {
+      "record_id": "github:1218060236",
+      "title": "cosm1cc740/SleepX",
+      "url": "https://github.com/cosm1cc740/SleepX",
+      "verdict": "只有代码或无数据证据",
+      "reason": "GitHub明确返回空仓库。 README缺失或读取失败，见尝试记录。",
+      "license": null
+    }
+  ]
+}

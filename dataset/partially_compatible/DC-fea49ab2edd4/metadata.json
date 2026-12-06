@@ -1,0 +1,92 @@
+{
+  "source_id": "DC-fea49ab2edd4",
+  "folder_id": "DC-fea49ab2edd4",
+  "title": "Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DC-fea49ab2edd4/README.md",
+  "source_urls": [
+    "https://zenodo.org/doi/10.5281/zenodo.14020530"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 95,
+      "id": "DC-fea49ab2edd4"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 165,
+      "id": "DC-fea49ab2edd4"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-fea49ab2edd4",
+      "dataset_id": "DC-fea49ab2edd4",
+      "title": "Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.14020530",
+      "status": "EXCLUDED_ALL60_NATIVE_HEADERS_MISSING_RESPIRATORY_QUARTET",
+      "previous_license_note": {
+        "id": "cc-by-4.0"
+      },
+      "current_verified_conclusion": "All 60 EDF official checksums/lengths/names match the already inspected release. Only staging CSV differs. This is an official-manifest identity check, not a new complete 60-EDF payload download. Prior native headers lack all four required respiratory channels.",
+      "previous_limitations": "Mobile Sleep Lab study describes 15 healthy adults measured on four nights. Manifest lists 60 EDF and one CSV. This supports 60 recording files, not 60 people; the available CSV/EDF annotations still need inspection before claiming epoch-level sleep labels.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/zenodo_file_access_hold.json",
+          "source_url": "https://zenodo.org/doi/10.5281/zenodo.14020530",
+          "meaning": "Standard official Zenodo file requests returned HTTP 403 with an explicit unusual-network-traffic restriction. Repeated file requests stopped; no alternate IP/proxy used."
+        },
+        {
+          "path": "catalog/event2000/evidence/mobile_sleep_lab_all60_header_review.json",
+          "meaning": "All 60 native headers checked; replaces the prior network-only hold."
+        },
+        {
+          "path": "catalog/event2000/evidence/round124_alias_and_clock_rechecks.json",
+          "meaning": "All 60 EDF official checksums/lengths/names match the already inspected release. Only staging CSV differs. This is an official-manifest identity check, not a new complete 60-EDF payload download. Prior native headers lack all four required respiratory channels."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.5281/zenodo.12742344",
+          "source_url": "https://zenodo.org/doi/10.5281/zenodo.12742344",
+          "basis": "Official API redirect to14020530 and concept12742344; source lineage, not a fresh download of60EDFs.",
+          "evidence": "catalog/event2000/evidence/round182_alias_bindings.json",
+          "added_round": 182
+        },
+        {
+          "doi": "10.5281/zenodo.12742345",
+          "source_url": "https://zenodo.org/doi/10.5281/zenodo.12742345",
+          "basis": "Explicit IsVersionOf12742344; old version of the same MobileSleepLab release, no new originals inferred.",
+          "evidence": "catalog/event2000/evidence/round182_alias_bindings.json",
+          "added_round": 182
+        }
+      ]
+    },
+    {
+      "record_id": "DC-fea49ab2edd4",
+      "title": "Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.14020530",
+      "doi": "10.5281/zenodo.14020530",
+      "verdict": "waveform_files_listed_needs_label_review",
+      "reason": "Mobile Sleep Lab study describes 15 healthy adults measured on four nights. Manifest lists 60 EDF and one CSV. This supports 60 recording files, not 60 people; the available CSV/EDF annotations still need inspection before claiming epoch-level sleep labels.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

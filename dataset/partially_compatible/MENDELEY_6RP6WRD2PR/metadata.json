@@ -1,0 +1,54 @@
+{
+  "source_id": "MENDELEY_6RP6WRD2PR",
+  "folder_id": "MENDELEY_6RP6WRD2PR",
+  "title": "Medical radar signal dataset",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/MENDELEY_6RP6WRD2PR/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/6rp6wrd2pr/2"
+  ],
+  "reason_labels": [
+    "没有合适的精确人工呼吸事件标签",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1672,
+      "id": "PRIMARY-MENDELEY_6RP6WRD2PR"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-MENDELEY_6RP6WRD2PR",
+      "dataset_id": "MENDELEY_6RP6WRD2PR",
+      "title": "Medical radar signal dataset",
+      "source_url": "https://data.mendeley.com/datasets/6rp6wrd2pr/2",
+      "doi": "10.17632/6rp6wrd2pr.2",
+      "status": "EXCLUDED_OFFICIAL_10_MINUTE_PROTOCOL_AND_EXPLICIT_SIGNAL_SCHEMA",
+      "current_verified_conclusion": "Official provider and primary paper document nine healthy participants, each measured for 10 minutes at 1000 Hz in a supine resting protocol. The complete six-column schema is time, three radar channels, an abdominal respiratory-band signal, and ECG. This fails the 4-hour requirement and does not contain the required native Flow/SpO2/Thor/Abdo quartet. Complete actual file manifest, native headers, waveforms and manual event payloads were not inspected. Manifest transport failures are recorded separately and are not the scientific exclusion basis.",
+      "next_step": "Do not retry the unchanged 10-minute release. Reopen only with specific new primary adult full-night native quartet and manual respiratory-event evidence; bind source evidence before any predeclared sample gate.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/medical_radar_public_evidence.json",
+          "scope": "Official ten-minute acquisition protocol and full described signal schema; actual manifest transport failure is separate."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688557/",
+          "doi": "10.1016/j.dib.2021.107724",
+          "scope": "Primary descriptor for the same Mendeley release; not an additional cohort or record count."
+        }
+      ]
+    }
+  ]
+}

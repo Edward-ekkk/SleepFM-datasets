@@ -1,0 +1,58 @@
+{
+  "source_id": "WEST_ROMANIA_LRIA",
+  "folder_id": "WEST_ROMANIA_LRIA",
+  "title": "West Romania LRIA polysomnography",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/WEST_ROMANIA_LRIA/README.md",
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686975/"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 119,
+      "id": "SOURCE-7604e69db5b9"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "SOURCE-7604e69db5b9",
+      "dataset_id": "WEST_ROMANIA_LRIA",
+      "title": "West Romania LRIA polysomnography",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686975/",
+      "status": "HOLD_RESTRICTED_CLINICAL_ACCESS",
+      "current_verified_conclusion": "Publisher-indexed full Data availability for LRIA paper10.1038/s41467-026-76274-0 reconfirms West Romania access requires institutional/ethics review and a data-use agreement, with no onward redistribution. Other cohorts are existing SHHS/MESA/MrOS/BDSP. The512-person study cohort is not a new public release. This is an existing source recheck, not a new discovery.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686975/",
+          "finding": "Primary2026paper data-availability statement requires institution/ethics review and a separate research request. No raw individual-level public release; repository code is not another PSG dataset.",
+          "scope": "primary_source_documentation_only"
+        },
+        {
+          "path": "catalog/event2000/evidence/primary_followup_reviews.json",
+          "meaning": "The primary paper states that individual-level West Romanian PSG data are restricted under the consent/ethics agreements and require an academic access request. The other paper cohorts reuse SHHS, MESA, MrOS and MGH. No new public payload admitted."
+        },
+        {
+          "path": "catalog/event2000/evidence/primary_round140_source_reviews.json",
+          "meaning": "Primary paper reconfirms West Romania recordings require an institution-reviewed research request and DUA. Other cohorts are existing NSRR/BDSP sources. No application or new public original admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round157_training_v2_source_reviews.json",
+          "scope": "Official publisher PDF-indexed Data collection and availability reviewed. Direct Nature HTML was unavailable; no access request or restricted download attempted."
+        }
+      ]
+    }
+  ]
+}

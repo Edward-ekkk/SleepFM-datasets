@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_708san_DATA_JSON_OUTPUT",
+  "folder_id": "SOURCE_708san_DATA_JSON_OUTPUT",
+  "title": "708san/DATA_JSON_OUTPUT",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_708san_DATA_JSON_OUTPUT/README.md",
+  "source_urls": [
+    "https://github.com/708san/DATA_JSON_OUTPUT"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1013,
+      "id": "GITHUB-708san/DATA_JSON_OUTPUT"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-708san/DATA_JSON_OUTPUT",
+      "dataset_id": "SOURCE_708san_DATA_JSON_OUTPUT",
+      "title": "708san/DATA_JSON_OUTPUT",
+      "source_url": "https://github.com/708san/DATA_JSON_OUTPUT",
+      "status": "EXCLUDED_DIAGNOSTIC_TEXT_JSON_NOT_RESPIRATORY_RECORDINGS",
+      "current_verified_conclusion": "Complete five-file tree and README contain disease/phenotype/differential-diagnosis text and JSON outputs. References to sleep apnea are medical narrative, not recorded respiratory time series or manual event intervals. No clinical narrative or individual details are republished.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round155_training_v2_source_reviews.json",
+          "scope": "Complete current recursive tree and listed full text object hashes verified; relevant data/source sections inspected. Additional EDF-prefix/HDF5 checks explicitly scoped in linked evidence. No external code, notebook or model executed; other binaries not decoded."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source_id": "GITHUB_sadam-99_Obstructive-Sleep-Apnea-Detector",
+  "folder_id": "GITHUB_sadam-99_Obstructive-Sleep-Apnea-Detector",
+  "title": "Obstructive-Sleep-Apnea-Detector",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB_sadam-99_Obstructive-Sleep-Apnea-Detector/README.md",
+  "source_urls": [
+    "https://github.com/sadam-99/Obstructive-Sleep-Apnea-Detector"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 157,
+      "id": "github:210464789"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1510,
+      "id": "github:210464789"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "github:210464789",
+      "dataset_id": "GITHUB_sadam-99_Obstructive-Sleep-Apnea-Detector",
+      "title": "Obstructive-Sleep-Apnea-Detector",
+      "source_url": "https://github.com/sadam-99/Obstructive-Sleep-Apnea-Detector",
+      "status": "HOLD_ECG_HRV_DETECTOR_NO_NATIVE_QUARTET_RELEASE_ESTABLISHED",
+      "current_verified_conclusion": "Author README describes ECG-derived HRV with SVM and clustering. No original quartet/native respiratory interval release established by the inspected documentation.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round4_documentation.json",
+          "source_url": "https://github.com/sadam-99/Obstructive-Sleep-Apnea-Detector",
+          "meaning": "Author README describes ECG-derived HRV with SVM and clustering. No original quartet/native respiratory interval release established by the inspected documentation."
+        }
+      ]
+    },
+    {
+      "record_id": "github:210464789",
+      "title": "Obstructive-Sleep-Apnea-Detector",
+      "url": "https://github.com/sadam-99/Obstructive-Sleep-Apnea-Detector",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。",
+      "license": null
+    }
+  ]
+}

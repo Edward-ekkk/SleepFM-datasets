@@ -1,0 +1,64 @@
+{
+  "source_id": "BAYESIAN_PERIODIC",
+  "folder_id": "BAYESIAN_PERIODIC",
+  "title": "Bayesian Model Search for Nonstationary Periodic Time Series",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/BAYESIAN_PERIODIC/README.md",
+  "source_urls": [
+    "https://tandf.figshare.com/articles/dataset/Bayesian_Model_Search_for_Nonstationary_Periodic_Time_Series/8191826/3"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 302,
+      "id": "DC-42ec09a2c8f9"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 4,
+      "id": "DC-42ec09a2c8f9"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-42ec09a2c8f9",
+      "dataset_id": "BAYESIAN_PERIODIC",
+      "title": "Bayesian Model Search for Nonstationary Periodic Time Series",
+      "source_url": "https://tandf.figshare.com/articles/dataset/Bayesian_Model_Search_for_Nonstationary_Periodic_Time_Series/8191826/3",
+      "status": "EXCLUDED_RAT_RESPIRATION_AND_TEMPERATURE_ONLY",
+      "current_verified_conclusion": "Full supplementary ZIP passed publisher MD5 and all CRCs. Its README explicitly identifies one skin-temperature dataset and three rat-breathing traces. Numerical data, method code and explanatory PDF do not provide a human respiratory quartet.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round33_reviews.json",
+          "meaning": "Full supplementary ZIP passed publisher MD5 and all CRCs. Its README explicitly identifies one skin-temperature dataset and three rat-breathing traces. Numerical data, method code and explanatory PDF do not provide a human respiratory quartet."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-42ec09a2c8f9",
+      "title": "Bayesian Model Search for Nonstationary Periodic Time Series",
+      "source_url": "https://tandf.figshare.com/articles/dataset/Bayesian_Model_Search_for_Nonstationary_Periodic_Time_Series/8191826/3",
+      "doi": "10.6084/m9.figshare.8191826.v3",
+      "verdict": "archive_files_listed",
+      "reason": "原站有压缩包，但没有据此认定包内为原始波形或独立队列；已读取所选ZIP中央目录，但未确认原始波形成员",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

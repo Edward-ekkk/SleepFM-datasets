@@ -1,0 +1,46 @@
+{
+  "source_id": "SOURCE_aryan-pd07_sleep-staging-app",
+  "folder_id": "SOURCE_aryan-pd07_sleep-staging-app",
+  "title": "aryan-pd07/sleep-staging-app",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_aryan-pd07_sleep-staging-app/README.md",
+  "source_urls": [
+    "https://github.com/aryan-pd07/sleep-staging-app"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1045,
+      "id": "GITHUB-aryan-pd07/sleep-staging-app"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-aryan-pd07/sleep-staging-app",
+      "dataset_id": "SOURCE_aryan-pd07_sleep-staging-app",
+      "title": "aryan-pd07/sleep-staging-app",
+      "source_url": "https://github.com/aryan-pd07/sleep-staging-app",
+      "status": "ALIAS_SLEEPEDF_DEMO_NATIVE_HEADER_MISSING_THREE_CHANNELS",
+      "current_verified_conclusion": "The tracked SC4032E0-PSG.edf has an actual8192-byte prefix inspected. Its seven channels include EEG, EOG,1Hz oro-nasal respiration, EMG, temperature and event marker; SpO2,Thor,Abdo are absent. Header geometry matches the49833728-byte manifest entry. This is a known Sleep-EDF naming/source demo, not an independently established acquisition; full waveform equality/person dedup was not claimed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round157_training_v2_source_reviews.json",
+          "scope": "Complete pinned tree and full README verified; specified additional source files and native schemas checked. Unlisted binary models/notebooks were not executed. Repository identity is not person-level or waveform-level dedup."
+        }
+      ]
+    }
+  ]
+}

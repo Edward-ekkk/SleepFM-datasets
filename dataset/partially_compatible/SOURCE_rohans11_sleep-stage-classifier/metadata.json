@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_rohans11_sleep-stage-classifier",
+  "folder_id": "SOURCE_rohans11_sleep-stage-classifier",
+  "title": "rohans11/sleep-stage-classifier",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_rohans11_sleep-stage-classifier/README.md",
+  "source_urls": [
+    "https://github.com/rohans11/sleep-stage-classifier"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1193,
+      "id": "GITHUB-rohans11/sleep-stage-classifier"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-rohans11/sleep-stage-classifier",
+      "dataset_id": "SOURCE_rohans11_sleep-stage-classifier",
+      "title": "rohans11/sleep-stage-classifier",
+      "source_url": "https://github.com/rohans11/sleep-stage-classifier",
+      "status": "ALIAS_SLEEP_EDF_EEG_CLASSIFIER_CODE",
+      "current_verified_conclusion": "Complete27-file tree and source documentation: single-channel EEG Sleep-EDF staging pipeline, without a new raw quartet release.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round169_training_v2_source_reviews.json",
+          "scope": "All complete pinned Git trees, full root-text bytes, CSV full parsing and prior complete HDF5 fixture bindings. Large list README manual review is bounded to relevant sleep/source passages. No third-party code, notebook, model or pickle executed. Fixture copies and result rows do not count as originals."
+        }
+      ]
+    }
+  ]
+}

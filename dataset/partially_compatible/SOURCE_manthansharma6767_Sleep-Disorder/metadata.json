@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_manthansharma6767_Sleep-Disorder",
+  "folder_id": "SOURCE_manthansharma6767_Sleep-Disorder",
+  "title": "manthansharma6767/Sleep-Disorder",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_manthansharma6767_Sleep-Disorder/README.md",
+  "source_urls": [
+    "https://github.com/manthansharma6767/Sleep-Disorder"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 956,
+      "id": "GITHUB-manthansharma6767/Sleep-Disorder"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-manthansharma6767/Sleep-Disorder",
+      "dataset_id": "SOURCE_manthansharma6767_Sleep-Disorder",
+      "title": "manthansharma6767/Sleep-Disorder",
+      "source_url": "https://github.com/manthansharma6767/Sleep-Disorder",
+      "status": "EXCLUDED_RULE_GENERATED_SLEEPEDF_FEATURES",
+      "current_verified_conclusion": "README points to Sleep-EDF and reviewed script estimates AHI/severity from respiratory-flow thresholds. These generated labels are not independent manual event truth; no original EDF release is supplied in the tree.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round151_training_v2_source_reviews.json",
+          "scope": "Complete recursive Git tree and listed full-text files; cached text hashes reverified and current default-branch commit rechecked. Other binary contents not comprehensively decoded."
+        }
+      ]
+    }
+  ]
+}

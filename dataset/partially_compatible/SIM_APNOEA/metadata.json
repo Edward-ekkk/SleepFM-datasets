@@ -1,0 +1,93 @@
+{
+  "source_id": "SIM_APNOEA",
+  "folder_id": "SIM_APNOEA",
+  "title": "Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SIM_APNOEA/README.md",
+  "source_urls": [
+    "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/"
+  ],
+  "reason_labels": [
+    "时长、信号质量或采集条件有差异",
+    "包含别名/重复发布，不能计新增记录",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 25,
+      "id": "DC-9c9641a3379e"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 123,
+      "id": "SOURCE-39fed39ea325"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 42,
+      "id": "DC-9c9641a3379e"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-9c9641a3379e",
+      "dataset_id": "SIM_APNOEA",
+      "title": "Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea",
+      "source_url": "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/",
+      "status": "EXCLUDED_60S_VOLUNTARY_BREATH_HOLD_PROTOCOL",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "Official Methods describe eight 60-second trials per healthy adult, airway pressure and neck PPG with voluntary breath holds. No chest/abdominal effort pair is documented and individual trials are shorter than the current 80-second input. They are not overnight spontaneous respiratory-event gold standards.",
+      "previous_limitations": "清醒模拟屏气，不是自然睡眠OSA，不适合作为整夜AHI或临床暂停金标准",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/physionet_release_documentation_checks.json",
+          "meaning": "Official Methods describe eight 60-second trials per healthy adult, airway pressure and neck PPG with voluntary breath holds. No chest/abdominal effort pair is documented and individual trials are shorter than the current 80-second input. They are not overnight spontaneous respiratory-event gold standards."
+        }
+      ]
+    },
+    {
+      "work_id": "SOURCE-39fed39ea325",
+      "dataset_id": "SIMULATED_APNOEA_OXIMETRY",
+      "title": "Healthy adults simulated apnoea waveforms",
+      "source_url": "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/",
+      "status": "ALIAS_SIM_APNOEA_NOT_ADDITIONAL_ORIGINAL_COHORT",
+      "current_verified_conclusion": "Same official PhysioNet respiratory-oximetry-apnoea/1.0.0 release already reviewed as SIM_APNOEA. Twenty healthy adults performed 60-second voluntary breath-hold trials; no overnight respiratory quartet or clinical respiratory event supervision. This worklist alias contributes zero additional original records.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "source_url": "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/",
+          "finding": "Official2026source describes20healthyadults simulatedapnoea trials with airwaypressures and neck/fingeroximetry. No documentedfour-channelFlow/SpO2/Thor/Abdo whole-nightPSG. Metadata-only exclusion; fullnativefiles notclaimedverified.",
+          "scope": "primary_source_documentation_only"
+        },
+        {
+          "path": "catalog/event2000/evidence/exact_source_url_alias_review.json",
+          "meaning": "Exact source-URL alias with DC-9c9641a3379e; this relationship is not a new waveform fingerprint comparison."
+        }
+      ],
+      "canonical_work_id": "DC-9c9641a3379e",
+      "canonical_dataset_id": "SIM_APNOEA"
+    },
+    {
+      "record_id": "DC-9c9641a3379e",
+      "title": "Respiratory and Pulse Oximetry Waveforms from Healthy Adults During Simulated Apnoea Events",
+      "source_url": "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/",
+      "doi": "10.13026/s45r-k263",
+      "verdict": "tabular_files_listed",
+      "reason": "原站列出表格；不等同整夜波形，需要区分时序、标签与汇总指标",
+      "access": "public_file_links_listed",
+      "license": "license. License Creative Commons Attribution 4.0 International Public License Discovery DOI (v1.0.0) 10.13026/s45r-k263 DOI (latest) 10.13026/60xk-ky06 Topics pulse oximetry respiratory obstructive sleep apnea Project Views Cu",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

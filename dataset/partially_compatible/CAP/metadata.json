@@ -1,0 +1,63 @@
+{
+  "source_id": "CAP",
+  "folder_id": "CAP",
+  "title": "CAP Sleep Database",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/CAP/README.md",
+  "source_urls": [
+    "https://physionet.org/content/capslpdb/1.0.0/",
+    "https://physionet.org/content/capslpdb/"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 14,
+      "id": "DC-2deaf9a8c6eb"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 63,
+      "id": "DC-2deaf9a8c6eb"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-2deaf9a8c6eb",
+      "dataset_id": "CAP",
+      "title": "CAP Sleep Database",
+      "source_url": "https://physionet.org/content/capslpdb/1.0.0/",
+      "status": "HOLD_ALL108_ANNOTATIONS_SLEEP_STAGE_CAP_ONLY",
+      "previous_license_note": "ODC Attribution1.0",
+      "previous_limitations": "呼吸通道存在，完整暂停/低通气事件标注本轮未确认；临床亚型和旧分期规则需统一",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/cap_all108_annotation_inventory.json",
+          "url": "https://physionet.org/content/capslpdb/1.0.0/"
+        }
+      ]
+    },
+    {
+      "record_id": "DC-2deaf9a8c6eb",
+      "title": "CAP Sleep Database",
+      "source_url": "https://physionet.org/content/capslpdb/",
+      "doi": "10.13026/c2vc79",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

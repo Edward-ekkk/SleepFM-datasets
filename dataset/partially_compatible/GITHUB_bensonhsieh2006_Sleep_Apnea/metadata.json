@@ -1,0 +1,58 @@
+{
+  "source_id": "GITHUB_bensonhsieh2006_Sleep_Apnea",
+  "folder_id": "GITHUB_bensonhsieh2006_Sleep_Apnea",
+  "title": "Sleep_Apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB_bensonhsieh2006_Sleep_Apnea/README.md",
+  "source_urls": [
+    "https://github.com/bensonhsieh2006/Sleep_Apnea"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 156,
+      "id": "github:570083824"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1583,
+      "id": "github:570083824"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "github:570083824",
+      "dataset_id": "GITHUB_bensonhsieh2006_Sleep_Apnea",
+      "title": "Sleep_Apnea",
+      "source_url": "https://github.com/bensonhsieh2006/Sleep_Apnea",
+      "status": "HOLD_AUDIO_MODEL_NO_NATIVE_QUARTET_RELEASE_ESTABLISHED",
+      "current_verified_conclusion": "Author README describes audio spectrogram-based CNN-LSTM event inference. No original Flow/SpO2/Thor/Abdo release established by the inspected documentation; model samples are audio windows.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round4_documentation.json",
+          "source_url": "https://github.com/bensonhsieh2006/Sleep_Apnea",
+          "meaning": "Author README describes audio spectrogram-based CNN-LSTM event inference. No original Flow/SpO2/Thor/Abdo release established by the inspected documentation; model samples are audio windows."
+        }
+      ]
+    },
+    {
+      "record_id": "github:570083824",
+      "title": "Sleep_Apnea",
+      "url": "https://github.com/bensonhsieh2006/Sleep_Apnea",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 定向复核：连接器拒绝二进制内容；这不代表文件不可访问，也不能推断其为有效波形。",
+      "license": null
+    }
+  ]
+}

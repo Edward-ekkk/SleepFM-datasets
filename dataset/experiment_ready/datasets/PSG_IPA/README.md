@@ -1,3 +1,9 @@
+<!-- two-tier-current -->
+# 当前归档状态：部分符合
+
+[新的来源 README](../../../partially_compatible/PSG_IPA/README.md)。本来源尚未获得全量完整训练终审，下面的质量准入与技术准入数字均为历史范围；专项外部评估按各自证据保留。
+<!-- /two-tier-current -->
+
 # PSG_IPA：当前准入状态
 
 荷兰五夜的 12 位技师先手工评分，再复核软件预标。同一组冻结预测的可评分窗召回率分别为 87.50% 和 69.23%。[逐人、逐夜结果与整夜覆盖](../../../catalog/event2000/acquisition_robustness/overnight_20261205/ipa_workflow/README.md)

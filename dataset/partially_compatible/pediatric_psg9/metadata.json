@@ -1,0 +1,127 @@
+{
+  "source_id": "pediatric_psg9",
+  "folder_id": "pediatric_psg9",
+  "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/pediatric_psg9/README.md",
+  "source_urls": [
+    "https://zenodo.org/doi/10.5281/zenodo.23222498",
+    "https://zenodo.org/records/23222498"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 93,
+      "id": "DC-189a0df91e77"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1275,
+      "id": "PRIMARY-PEDIATRIC_PSG_23222498"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 18,
+      "id": "DC-189a0df91e77"
+    },
+    {
+      "path": "catalog/source_attributions_release.json",
+      "line": 0,
+      "id": "pediatric_psg9"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-189a0df91e77",
+      "dataset_id": "DC-189a0df91e77",
+      "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.23222498",
+      "status": "ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS",
+      "previous_license_note": {
+        "id": "cc-by-4.0"
+      },
+      "current_verified_conclusion": "Original OpenXDF structure rechecked without exporting identity/date/free-text fields. No newly verified EDF exporter clock-correction rule established. Observed SyncDelta maximum is not a proven total error bound; native events remain unwarped and no extra event admission is made.",
+      "previous_limitations": "Official description identifies nine neonatal/young pediatric patients with clinical PSG including respiratory and sleep annotations. The ZIP central directory contains 9 EDF and 9 XDF files in 9 patient folders; these are paired formats, not 18 patients. Waveform payloads and annotation channels have not been read.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/worklist.jsonl",
+          "source_url": "https://zenodo.org/doi/10.5281/zenodo.23222498",
+          "meaning": "Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition."
+        },
+        {
+          "path": "catalog/event2000/evidence/round124_alias_and_clock_rechecks.json",
+          "meaning": "Original OpenXDF structure rechecked without exporting identity/date/free-text fields. No newly verified EDF exporter clock-correction rule established. Observed SyncDelta maximum is not a proven total error bound; native events remain unwarped and no extra event admission is made."
+        }
+      ],
+      "canonical_dataset_id": "pediatric_psg9"
+    },
+    {
+      "work_id": "PRIMARY-PEDIATRIC_PSG_23222498",
+      "dataset_id": "PEDIATRIC_PSG_23222498",
+      "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+      "source_url": "https://zenodo.org/records/23222498",
+      "status": "EXCLUDED_DECLARED_NEONATAL_PEDIATRIC_POPULATION_NO_ADULT_TRAINING",
+      "current_verified_conclusion": "Author release describes nine neonatal/young pediatric patients at Children's Mercy Hospital, Kansas City, exported with Polysmith. Concept23222497 resolves to version23222498. Public CC-BY4.0 manifest lists one 1,436,384,667-byte ZIP, but the population fails the frozen adult policy. Author-described channels/events are not a native waveform or label verification. No ZIP body downloaded, no record quality, timing, dedup or reader admission asserted.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round182_training_v2_source_reviews.json",
+          "scope": "Author release describes nine neonatal/young pediatric patients at Children's Mercy Hospital, Kansas City, exported with Polysmith. Concept23222497 resolves to version23222498. Public CC-BY4.0 manifest lists one 1,436,384,667-byte ZIP, but the population fails the frozen adult policy. Author-described channels/events are not a native waveform or label verification. No ZIP body downloaded, no record quality, timing, dedup or reader admission asserted."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-189a0df91e77",
+      "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.23222498",
+      "doi": "10.5281/zenodo.23222498",
+      "verdict": "waveform_members_listed_needs_content_review",
+      "reason": "Official description identifies nine neonatal/young pediatric patients with clinical PSG including respiratory and sleep annotations. The ZIP central directory contains 9 EDF and 9 XDF files in 9 patient folders; these are paired formats, not 18 patients. Waveform payloads and annotation channels have not been read.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    },
+    {
+      "dataset_id": "pediatric_psg9",
+      "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+      "source_url": "https://zenodo.org/records/23222498",
+      "version_doi": "10.5281/zenodo.23222498",
+      "license_spdx_or_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "creators": [
+        "Akbari Lor, Mohammadreza",
+        "Patel, Jainil Anilkumar",
+        "Chen, Shiyuan",
+        "Andrew Li",
+        "Manoylova-Vedder, Alessandra",
+        "Welker, Blake",
+        "Dominic, Alexis",
+        "Khan, Shaian",
+        "Ehsan, Zarmina",
+        "Al-Shawwa, Baha",
+        "Noel-MacDonnell, Janelle",
+        "Sands, Scott",
+        "Dahl, John",
+        "Shyu, Mei-Ling",
+        "Chen, Shu-Ching"
+      ],
+      "derivation_notice": "All original digital waveform samples retained in numeric arrays; identities, clinical free text and calendar dates omitted. SAO2 physical fractions multiply100 using XDF explicit montage scale. Default-scorer standard/infant stage codes retained separately; unavailable second-session labels masked. All9 exact joint training HOLD for unresolved EDF clock correction, source observed SyncDelta <=0.502seconds (not a proven total error bound). No adult AHI conversion."
+    }
+  ]
+}

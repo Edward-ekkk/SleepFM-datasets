@@ -1,0 +1,46 @@
+{
+  "source_id": "ANPHY",
+  "folder_id": "ANPHY",
+  "title": "ANPHY-Sleep",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/ANPHY/README.md",
+  "source_urls": [
+    "https://doi.org/10.17605/OSF.IO/R26FH"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 26,
+      "id": "ANPHY"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "ANPHY",
+      "dataset_id": "ANPHY",
+      "title": "ANPHY-Sleep",
+      "source_url": "https://doi.org/10.17605/OSF.IO/R26FH",
+      "status": "EXCLUDED_DOCUMENTED_EEG_EOG_EMG_ECG_RELEASE",
+      "previous_license_note": "OSF CC0",
+      "previous_limitations": "AHI>15排除，呼吸事件标注未确认；EDF+D间断时间轴须处理；只下载README未下波形",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "checked_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/neurophysiology_primary_source_rechecks.json",
+          "meaning": "Primary dataset table describes83EEG plusEOG/EMG/ECG and sleep-stage/artifact annotations. Respiratory quartet and event intervals are not part of the documented release."
+        }
+      ]
+    }
+  ]
+}

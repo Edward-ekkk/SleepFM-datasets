@@ -1,0 +1,44 @@
+{
+  "source_id": "KAGGLE_TARIQ_AUDIO2",
+  "folder_id": "KAGGLE_TARIQ_AUDIO2",
+  "title": "kaggle_tariq_audio2",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/KAGGLE_TARIQ_AUDIO2/README.md",
+  "source_urls": [
+    "https://www.kaggle.com/api/v1/datasets/list/tariqkhan1940/sleep-apnea-with-recorded-audios-2"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 697,
+      "id": "PRIMARY-KAGGLE_TARIQ_AUDIO2"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-KAGGLE_TARIQ_AUDIO2",
+      "dataset_id": "KAGGLE_TARIQ_AUDIO2",
+      "title": "kaggle_tariq_audio2",
+      "source_url": "https://www.kaggle.com/api/v1/datasets/list/tariqkhan1940/sleep-apnea-with-recorded-audios-2",
+      "status": "HOLD_MISSING_NATIVE_QUARTET_UNPROVEN_PROVENANCE",
+      "current_verified_conclusion": "Read the unauthenticated primary dataset metadata and all3 file-list pages, yielding44 unique files in7 directories. Names expose audio, HR, SpO2, stages and annotations; no Flow/Thor/Abdo payload is listed. Audio payloads were not downloaded. Similarity to Shenzhen50 is only a hypothesis, not a confirmed waveform/source alias. No new record count.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round120_source_reviews.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "source_id": "DCSM",
+  "folder_id": "DCSM",
+  "title": "Danish Center for Sleep Medicine public dataset",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DCSM/README.md",
+  "source_urls": [
+    "https://doi.org/10.17894/ucph.282d3c1e-9b98-4c1e-886e-704afdfa9179",
+    "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/published-archive.html"
+  ],
+  "reason_labels": [
+    "没有合适的精确人工呼吸事件标签"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 34,
+      "id": "DC-e24bd08f753f"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 13,
+      "id": "DC-e24bd08f753f"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-e24bd08f753f",
+      "dataset_id": "DCSM",
+      "title": "Danish Center for Sleep Medicine public dataset",
+      "source_url": "https://doi.org/10.17894/ucph.282d3c1e-9b98-4c1e-886e-704afdfa9179",
+      "status": "COMPLETE_ALL255_NATIVE_ANNOTATIONS_STAGE_ONLY_NO_EVENT_ADMISSION",
+      "previous_license_note": "本轮公开元数据未明确数据再使用许可证",
+      "current_verified_conclusion": "All255 original EDFs153153763380B and34362native stage intervals reconciled. All254resume receipts plus separatepilot match the indexed scope; all255stored whole hashes distinct. Final4EDFs2324532436B/507stage intervals independently checked. Sole worker3936809 completed normally and absent;zero pending. No manual respiratory labels; no fullwaveform QC,person/baseline dedup or TimeBase admission.",
+      "previous_limitations": "未确认呼吸事件标签；255为记录单位；下载前须核对源站许可证",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+          "meaning": "Official DCSM archive describes EEG/EOG/EMG and hypnogram.ids with five sleep-stage values. It does not establish released respiratory quartet and event-level apnea references; EDF/H5 payloads were not inspected."
+        },
+        {
+          "path": "catalog/event2000/evidence/dcsm_complete_pilot_review.json",
+          "source_url": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/dcsm_dataset.zip",
+          "meaning": "The original EDF pilot does retain NASAL, SPO2, THORAX and ABDOMEN. All 55 original annotations are five sleep-stage categories; no respiratory event reference is present in this full pilot. The paired hypnogram was also completely downloaded. This replaces the prior documentation-only uncertainty about the quartet, but does not establish event supervision."
+        },
+        {
+          "path": "catalog/event2000/evidence/round163_training_v2_source_reviews.json",
+          "scope": "All255 complete hypnograms and all255 EDF headers independently downloaded using normal bounded public ZIP ranges under one ETag. Hypnogram ZIP CRC and SHA256 verified. EDF bodies/embedded annotations, all HDF5 bodies, whole392GB archive hash, signal QC, native timing, dedup and model gates NOT verified in this round. No record admitted."
+        },
+        {
+          "path": "catalog/event2000/evidence/round165_training_v2_source_reviews.json",
+          "scope": "Fresh primary landing page and archiveHEAD, known completeEDF parser control, actual OS/process and per-member download progress. No completed new body yet at this snapshot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round166_acquisition_scope.json",
+          "scope": "Four new complete EDF ZIP members CRC/length/SHA/header checked and all603embedded annotations decoded, contiguous and equal pairedhypnograms. Priorpilot1 remains separate. Only5of255full EDF annotation bodies known; no all255absence conclusion. Stage labels cannot become respiratory-negative labels. AllHDF/QC/model/nativewaveformdedup gates unfinished. Both Dreem archives still downloading; original dodo HOLD is historical and separate resume owns that partial. No new admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round167_acquisition_scope.json",
+          "scope": "Eight completeEDF receipts nowretrieved including4unchangedround166records; fournewcompletebodies add464stage-only annotations. Allcomplete memberCRC,length,SHA/header,strictreader andpairedhypnogram checks passed. Embeddedonset/duration coverage independentlycheckedlocally. Priorpilot1 =>9of255fullannotationbodies; noall255absenceclaim. Stage-only cannotprovide respiratory-negative truth. AllHDFbodies/nativewaveformQC/model/dedup pending. Dreemarchive downloads stillactive; olddodoHOLD preserved separately fromlive dodo resume."
+        },
+        {
+          "path": "catalog/event2000/evidence/round168_acquisition_scope.json",
+          "scope": "Twelve complete EDF receipts retrieved and checked, including eight unchanged round167 receipts. Four additional complete bodies add 778 stage annotations. CRC32, size, SHA256, header binding, strict reader and paired hypnogram checks passed; embedded annotation timeline independently checked locally. With one previous pilot, complete annotation-body scope is 13/255, not all 255. Stage-only annotations cannot establish respiratory-negative truth. Native waveform QC, model validation, person/cohort dedup and HDF bodies remain pending. Dreem original dodh and distinct dodo resume workers remain live; old failed dodo attempt is not restarted."
+        },
+        {
+          "path": "catalog/event2000/evidence/round169_acquisition_scope.json",
+          "scope": "Fifteen complete EDF receipts checked, including twelve unchanged round168 receipts. Three new bodies add458 stage annotations. Full member CRC/size/SHA/header, strict reader and paired hypnogram checks pass; annotation timelines independently checked locally. Including one previous pilot gives16/255 full annotation bodies,239 pending. No all255 absence claim, respiratory-negative truth, HDF-body/native-waveform QC, model or person-dedup admission. Dreem original dodh and separate dodo-resume processes remain live."
+        },
+        {
+          "path": "catalog/event2000/evidence/round170_acquisition_scope.json",
+          "scope": "Eighteen complete EDF receipts, including fifteen unchanged round169 receipts. Three newly complete bodies add245 stage annotations; all member CRC/size/SHA/header/strict-reader/paired-hypnogram checks pass. Full annotation arrays independently checked for finite, contiguous, complete coverage. Prior complete pilot gives19/255 bodies;236 remain at the receipt snapshot. No whole-archive checksum, all255 absence, respiratory-negative truth, HDF-body or waveform QC, adult/person dedup or model admission claimed. Same three acquisition processes retained; no duplicate workers."
+        },
+        {
+          "path": "catalog/event2000/evidence/round171_acquisition_scope.json",
+          "scope": "Twenty-seven complete EDF receipts; eighteen unchanged round170 and nine newly checked full annotation arrays.825 additional annotations, only sleep stages; native-time continuity and complete coverage verified. Prior complete pilot gives28/255 body-annotation scope,227 pending. No all-source absence, whole-ZIP checksum, respiratory-negative truth, HDF-body/waveformQC/adult-persondedup or TimeBase admission claimed."
+        },
+        {
+          "path": "catalog/event2000/evidence/round172_acquisition_scope.json",
+          "scope": "DCSM full member integrity and all annotation arrays reviewed only for the completed receipts listed here. Sleep stages do not establish negative respiratory truth. Remaining EDF bodies, Dreem complete archive MD5/schema checks and full waveform/adult/dedup/TimeBase gates remain pending. Original Dreem worker is stopped; exactly one range worker per archive remains active. No automatic admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round173_acquisition_scope.json",
+          "scope": "FHC all68 full containers and native annotation blocks complete; original files retained privately. DCSM completed receipts independently checked for all annotation times and paired hypnograms; remaining bodies are pending. One range writer per Dreem archive continues. Downloads do not imply training admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round174_acquisition_scope.json",
+          "scope": "Only listed completed DCSM members have full CRC/size/SHA/header/strict-reader/paired-hypnogram checks and independent all-annotation time-axis review. Stage labels do not establish respiratory-event negatives. Both Dreem sole archive workers remain live; final archive MD5 and all81 HDF schema checks remain pending. Completed FHC task is not restarted."
+        },
+        {
+          "path": "catalog/event2000/evidence/round175_acquisition_scope.json",
+          "scope": "Completed DCSM members independently checked for all finite contiguous stage intervals and exact native duration/hypnogram agreement, in addition to full member CRC32/size/SHA/header/strict reader receipts. Prior pilot is tracked separately. No absence of respiratory events is inferred for remaining194 bodies and no negative event labels are created from staging. Both sole Dreem archive workers remain live; final official MD5 and all81 HDF schemas are pending. FHC completed scope is retained without restart."
+        },
+        {
+          "path": "catalog/event2000/evidence/round176_acquisition_scope.json",
+          "scope": "65complete new members plus priorpilot=66/255. All listed8821stage intervals independently finite/contiguous/cover native EDF duration and agree with paired hypnograms.189bodies remain; no all-source respiratory-label absence or negative truth inferred. Both sole Dreem rangeworkers live; finalMD5/all81HDFschemas pending. No active training admission changes."
+        },
+        {
+          "path": "catalog/event2000/evidence/round177_acquisition_scope.json",
+          "scope": "71 complete new DCSM members plus prior pilot =72/255;183 remain. Listed9711 stage intervals are finite, contiguous, cover native duration and match paired hypnograms. Six new bodies versus round176 contain890 stage intervals only. No negative respiratory truth or all-source absence inferred. Dreem final MD5/all81 HDF schemas remain pending. No training admission changes."
+        },
+        {
+          "path": "catalog/event2000/evidence/round178_acquisition_scope.json",
+          "scope": "74 complete new DCSM EDF members plus prior pilot=75/255;180 remain. All10,177 intervals in these74members are stage labels, finite/contiguous/native-duration-covering and exactly match paired hypnograms. Three new members versus round177 add466 intervals. This is annotation scope, not waveformQC/adult/dedup/CPU-reader admission. Both sole Dreem workers remain live; final archiveMD5/all81HDFschemas pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round179_acquisition_scope.json",
+          "scope": "79 complete new DCSM members plus priorpilot1=80/255;175remain. All10,810 annotations in79members finite/contiguous/native-duration-covering and pairedhypnogram-matched, vocabularyW/N1/N2/N3/REM. Five new bodies versus178 add633stage intervals. Remaining files and waveformQC/adult/dedup/CPUadmission remain unverified. Both soleDreem range workers live; finalMD5/all81HDFschemas pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round180_acquisition_scope.json",
+          "scope": "DCSM82/255 complete including priorpilot; two new bodies add177stage intervals. The81new complete members contain10987 finite contiguous stage intervals matched to native duration and paired hypnograms. At15:47UTC original PID3714015 terminated after connection-refused errors;173 remain unverified. Same original endpoint still refused after cooldown. Two Dreem workers remain live; finalMD5/all81HDF schemas pending. No new training admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round189_acquisition_scope.json",
+          "scope": "Current project eligibility and actual process/independent verification scope; earlier status retained only as historical evidence."
+        },
+        {
+          "path": "catalog/event2000/evidence/round190_dcsm_native_body_scope.json",
+          "scope": "Six new independent full-body checks; current cumulative90,165unverified."
+        },
+        {
+          "path": "catalog/event2000/evidence/round191_dcsm_native_body_scope.json",
+          "scope": "Five newly independently verified bodies; cumulative95,160unverified."
+        },
+        {
+          "path": "catalog/event2000/evidence/round192_dcsm_native_body_scope.json",
+          "scope": "Three newly independently checked bodies; cumulative98,157unverified."
+        },
+        {
+          "path": "catalog/event2000/evidence/round193_dcsm_native_body_scope.json",
+          "scope": "Six new independently checked bodies; cumulative104,151unverified."
+        },
+        {
+          "path": "catalog/event2000/evidence/round194_dcsm_native_body_scope.json",
+          "scope": "Fournewcompletebodies;cumulative108."
+        },
+        {
+          "path": "catalog/event2000/evidence/round195_dcsm_native_body_scope.json",
+          "scope": "Seven new complete bodies; cumulative115."
+        },
+        {
+          "path": "catalog/event2000/evidence/round196_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative119."
+        },
+        {
+          "path": "catalog/event2000/evidence/round197_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative123."
+        },
+        {
+          "path": "catalog/event2000/evidence/round198_dcsm_native_body_scope.json",
+          "scope": "Five new complete bodies; cumulative128."
+        },
+        {
+          "path": "catalog/event2000/evidence/round199_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative132."
+        },
+        {
+          "path": "catalog/event2000/evidence/round200_dcsm_native_body_scope.json",
+          "scope": "Five new complete bodies; cumulative 137."
+        },
+        {
+          "path": "catalog/event2000/evidence/round201_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative141."
+        },
+        {
+          "path": "catalog/event2000/evidence/round202_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative145."
+        },
+        {
+          "path": "catalog/event2000/evidence/round203_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative149."
+        },
+        {
+          "path": "catalog/event2000/evidence/round204_dcsm_native_body_scope.json",
+          "scope": "Five new complete bodies; cumulative154."
+        },
+        {
+          "path": "catalog/event2000/evidence/round205_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative158."
+        },
+        {
+          "path": "catalog/event2000/evidence/round206_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative162."
+        },
+        {
+          "path": "catalog/event2000/evidence/round207_dcsm_native_body_scope.json",
+          "scope": "Six new complete bodies; cumulative168; pilot included in expanded file-hash comparison."
+        },
+        {
+          "path": "catalog/event2000/evidence/round208_dcsm_native_body_scope.json",
+          "scope": "Four new complete bodies; cumulative172; pilot included in whole-file digest comparison."
+        },
+        {
+          "path": "catalog/event2000/evidence/round209_dcsm_native_body_scope.json",
+          "scope": "Five new complete bodies; cumulative177; pilot included in whole-file digest comparison."
+        },
+        {
+          "path": "catalog/event2000/evidence/round210_dcsm_native_body_scope.json",
+          "scope": "Three new complete bodies; cumulative180; pilot included in whole-file digest comparison."
+        },
+        {
+          "path": "catalog/event2000/evidence/round211_dcsm_native_body_scope.json",
+          "scope": "Four new complete EDFs; cumulative184 including pilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round212_dcsm_native_body_scope.json",
+          "scope": "Five new EDFs; cumulative189 includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round213_dcsm_native_body_scope.json",
+          "scope": "Four new EDFs; cumulative193 includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round214_dcsm_native_body_scope.json",
+          "scope": "Four new EDFs;cumulative197 includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round215_dcsm_native_body_scope.json",
+          "scope": "Two new EDFs;cumulative199 includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round216_dcsm_native_body_scope.json",
+          "scope": "Four new EDFs;cumulative203 includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round217_dcsm_native_body_scope.json",
+          "scope": "Four new EDFs;cumulative207 includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round218_dcsm_native_body_scope.json",
+          "scope": "SixnewcompleteEDFs;cumulative213includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round219_dcsm_native_body_scope.json",
+          "scope": "FournewcompleteEDFs;cumulative217includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round220_dcsm_native_body_scope.json",
+          "scope": "Six new complete EDFs; cumulative223 including pilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round221_dcsm_native_body_scope.json",
+          "scope": "Four new complete EDFs; cumulative227 including pilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round222_dcsm_native_body_scope.json",
+          "scope": "Six new complete EDFs; cumulative233 including pilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round223_dcsm_native_body_scope.json",
+          "scope": "Four new complete EDFs; cumulative237 including pilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round224_dcsm_native_body_scope.json",
+          "scope": "Six new complete EDFs;cumulative243includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round225_dcsm_native_body_scope.json",
+          "scope": "Three new complete EDFs,cumulative246includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round226_dcsm_native_body_scope.json",
+          "scope": "Five new complete EDFs,cumulative251includingpilot."
+        },
+        {
+          "path": "catalog/event2000/evidence/round227_dcsm_completion_scope.json",
+          "scope": "All255 full original EDF/native annotation scope closed;zero event admission."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-e24bd08f753f",
+      "title": "DCSM Sleep Staging Dataset",
+      "source_url": "https://erda.ku.dk/public/archives/db553715ecbe1f3ac66c1dc569826eef/published-archive.html",
+      "doi": "10.17894/ucph.282d3c1e-9b98-4c1e-886e-704afdfa9179",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "原站页面/元数据已读，当前未取得可确认数据文件清单；不据此断定无数据",
+      "access": "unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

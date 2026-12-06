@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_jyoti-131_SleepApnea",
+  "folder_id": "SOURCE_jyoti-131_SleepApnea",
+  "title": "jyoti-131/SleepApnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_jyoti-131_SleepApnea/README.md",
+  "source_urls": [
+    "https://github.com/jyoti-131/SleepApnea"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 957,
+      "id": "GITHUB-jyoti-131/SleepApnea"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-jyoti-131/SleepApnea",
+      "dataset_id": "SOURCE_jyoti-131_SleepApnea",
+      "title": "jyoti-131/SleepApnea",
+      "source_url": "https://github.com/jyoti-131/SleepApnea",
+      "status": "HOLD_THREE_CHANNEL_EXPORT_MISSING_ABDOMINAL",
+      "current_verified_conclusion": "Five AP folders contain nasal airflow, thoracic movement and SpO2 exports plus profiles/events. Abdominal movement is absent. Reviewed creation script uses only three signals; original acquisition identity and manual scorer provenance remain unresolved.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round151_training_v2_source_reviews.json",
+          "scope": "Complete recursive Git tree and listed full-text files; cached text hashes reverified and current default-branch commit rechecked. Other binary contents not comprehensively decoded."
+        }
+      ]
+    }
+  ]
+}

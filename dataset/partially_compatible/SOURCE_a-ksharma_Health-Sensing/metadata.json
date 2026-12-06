@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_a-ksharma_Health-Sensing",
+  "folder_id": "SOURCE_a-ksharma_Health-Sensing",
+  "title": "a-ksharma/Health-Sensing",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_a-ksharma_Health-Sensing/README.md",
+  "source_urls": [
+    "https://github.com/a-ksharma/Health-Sensing"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1115,
+      "id": "GITHUB-a-ksharma/Health-Sensing"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-a-ksharma/Health-Sensing",
+      "dataset_id": "SOURCE_a-ksharma_Health-Sensing",
+      "title": "a-ksharma/Health-Sensing",
+      "source_url": "https://github.com/a-ksharma/Health-Sensing",
+      "status": "ALIAS_AP_24_EXACT_EXPORTS_ONE_UNMATCHED_FLOW",
+      "current_verified_conclusion": "Of25 raw export objects,24 exactly match the prior canonical AP version. AP01 Flow differs by22bytes in total length and has a different hash; its body was not compared and is not asserted identical. Full8800-row derived CSV has364columns containing three120-value channel groups; every label is Normal. Missing abdominal effort alone prevents admission.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round164_training_v2_source_reviews.json",
+          "scope": "Complete pinned Git tree, verified full README objects and additional statically read code or decoded files only where stated. No third-party code/notebook execution, models or pickle loading. No native clinical waveform/person dedup beyond explicitly listed Git objects."
+        }
+      ]
+    }
+  ]
+}

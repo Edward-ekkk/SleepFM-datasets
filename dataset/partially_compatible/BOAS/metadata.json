@@ -1,0 +1,87 @@
+{
+  "source_id": "BOAS",
+  "folder_id": "BOAS",
+  "title": "Bitbrain Open Access Sleep dataset",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/BOAS/README.md",
+  "source_urls": [
+    "https://openneuro.org/datasets/ds005555",
+    "https://nemar.org/dataset/on005555?v=v1.0.0"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 32,
+      "id": "DC-ed5520cee82f"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 52,
+      "id": "DC-ed5520cee82f"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1651,
+      "id": "github:867215714"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-ed5520cee82f",
+      "dataset_id": "BOAS",
+      "title": "Bitbrain Open Access Sleep dataset",
+      "source_url": "https://openneuro.org/datasets/ds005555",
+      "status": "HOLD_ALL128_STAGE_TABLES_AND_NATIVE_EDFS_NO_RESPIRATORY_EVENT_STREAM",
+      "previous_license_note": "CC0",
+      "current_verified_conclusion": "Current public event tables contain staging only; native EDF headers reveal no additional embedded annotation stream. Keep unknown respiratory truth unknown; do not label these nights as event-negative.",
+      "previous_limitations": "呼吸导联依夜不同；未确认呼吸事件真值，不能直接列为联合AHI集；机器标签不充当人工真值",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "checked_date": "2026-11-30",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "checked_date": "2026-11-30",
+          "source_url": "https://github.com/OpenNeuroDatasets/ds005555/blob/main/README",
+          "finding": "Author release documents128 sessions/100 people, stage_hum and stage_ai. Four respiratory channels vary by recording. No respiratory event truth established; do not label healthy/stage-only nights as event-negative."
+        },
+        {
+          "path": "catalog/event2000/evidence/boas_all_channel_event_metadata_review.json",
+          "meaning": "769metadata paths,269unique blobs hash-verified;128PSG labeltables andallchannelmaps parsed. No fullwaveform admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/boas_all128_native_EDF_annotation_header_review.json",
+          "meaning": "All128 originalPSG EDF headers read with exact publicHTTP206 ranges and stable per-objectETag. No EDF annotation channel exists in these128headers. All769previously inspected channel/event metadata blobs remain identical. Complete waveform files were not downloaded, and no full-waveform integrity,quality,CURRENT or dedup admission is claimed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-ed5520cee82f",
+      "title": "The Bitbrain Open Access Sleep (BOAS) dataset",
+      "source_url": "https://nemar.org/dataset/on005555?v=v1.0.0",
+      "doi": "10.82901/nemar.on005555.v1.0.0",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    },
+    {
+      "record_id": "github:867215714",
+      "title": "README",
+      "url": "https://openneuro.org/datasets/ds005555",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 已有队列提及仅是归属线索，未确认所有文件来源。 定向复核：Git树mode120000直接证明符号链接；只核实目录链接存在，目标载荷需从原数据站另外验证。 部分小文件/链接目标读取失败，保留错误，未当验证通过。 256个候选路径为符号链接，目标未下载。",
+      "license": null
+    }
+  ]
+}

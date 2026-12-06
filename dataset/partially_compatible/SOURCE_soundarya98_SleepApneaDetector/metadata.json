@@ -1,0 +1,58 @@
+{
+  "source_id": "SOURCE_soundarya98_SleepApneaDetector",
+  "folder_id": "SOURCE_soundarya98_SleepApneaDetector",
+  "title": "soundarya98/SleepApneaDetector",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_soundarya98_SleepApneaDetector/README.md",
+  "source_urls": [
+    "https://github.com/soundarya98/SleepApneaDetector"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 249,
+      "id": "GITHUB-soundarya98/SleepApneaDetector"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1519,
+      "id": "github:218495925"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-soundarya98/SleepApneaDetector",
+      "dataset_id": "SOURCE_soundarya98_SleepApneaDetector",
+      "title": "soundarya98/SleepApneaDetector",
+      "source_url": "https://github.com/soundarya98/SleepApneaDetector",
+      "status": "ALIAS_APNEA_ECG_FEATURE_PIPELINE",
+      "current_verified_conclusion": "README explicitly uses 70 PhysioNet ECG records and minute annotations, then segments into three-minute units and derives RR features. No new original nights.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round16_18_documentation.json",
+          "meaning": "README explicitly uses 70 PhysioNet ECG records and minute annotations, then segments into three-minute units and derives RR features. No new original nights."
+        }
+      ]
+    },
+    {
+      "record_id": "github:218495925",
+      "title": "SleepApneaDetector",
+      "url": "https://github.com/soundarya98/SleepApneaDetector",
+      "verdict": "表格或衍生",
+      "reason": "目录可见表格、标注或衍生数组候选；未逐个解析，不能确认是原始连续生理信号。 已有队列提及仅是归属线索，未确认所有文件来源。",
+      "license": null
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "source_id": "DREAMT_2_2",
+  "folder_id": "DREAMT_2_2",
+  "title": "DREAMT_2_2",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DREAMT_2_2/README.md",
+  "source_urls": [
+    "https://physionet.org/content/dreamt/2.2.0/",
+    "https://physionet.org/content/dreamt/1.0.1/"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 8,
+      "id": "DREAMT_2_2"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 21,
+      "id": "DC-ec634b54c8a5"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 550,
+      "id": "DC-ec634b54c8a5"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DREAMT_2_2",
+      "dataset_id": "DREAMT_2_2",
+      "title": "DREAMT_2_2",
+      "source_url": "https://physionet.org/content/dreamt/2.2.0/",
+      "status": "HOLD_REGISTERED_DUA_NO_PUBLIC_REDISTRIBUTION",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "checked_date": "2026-11-30",
+          "finding": "Latest2.2 requires registered account and project DUA; public mirrors do not remove original restricted license. Raw files not fetched.",
+          "source_url": "https://physionet.org/content/dreamt/2.2.0/"
+        }
+      ]
+    },
+    {
+      "work_id": "DC-ec634b54c8a5",
+      "dataset_id": "DREAMT",
+      "title": "DREAMT",
+      "source_url": "https://physionet.org/content/dreamt/2.2.0/",
+      "status": "ALIAS_OF_DREAMT_2_2_ACCESS_HOLD",
+      "previous_license_note": "PhysioNet Restricted Health Data License1.5.0；注册账号和DUA",
+      "current_verified_conclusion": "This worklist entry points to the same current release as DREAMT_2_2. Do not count the alias or previous-version code repositories as an independent cohort.",
+      "previous_limitations": "当前页明确两套目录；未确认可用呼吸事件标签；100Hz版准备阶段P转W会影响统计",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_followup_reviews.json",
+          "meaning": "This worklist entry points to the same current release as DREAMT_2_2. Do not count the alias or previous-version code repositories as an independent cohort."
+        },
+        {
+          "path": "catalog/event2000/evidence/exact_source_url_alias_review.json",
+          "meaning": "Exact source-URL alias with DREAMT_2_2; this relationship is not a new waveform fingerprint comparison."
+        }
+      ],
+      "canonical_work_id": "DREAMT_2_2"
+    },
+    {
+      "record_id": "DC-ec634b54c8a5",
+      "title": "DREAMT: Dataset for Real-time sleep stage EstimAtion using Multisensor wearable Technology",
+      "source_url": "https://physionet.org/content/dreamt/1.0.1/",
+      "doi": "10.13026/nktq-0858",
+      "verdict": "access_conditions_require_external_step",
+      "reason": "已读原站访问条件，当前不代申请、不接受协议；原始文件内容未核",
+      "access": "registration_or_agreement_required",
+      "license": "License PhysioNet Restricted Health Data License 1.5.0 Data Use Agreement PhysioNet Restricted Health Data Use Agreement 1.5.0 Discovery DOI (v1.0.1) 10.13026/nktq-0858 DOI (latest) 10.13026/dztc-dv77 Topics time series classifi",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_socool_djmed",
+  "folder_id": "SOURCE_socool_djmed",
+  "title": "socool/djmed",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_socool_djmed/README.md",
+  "source_urls": [
+    "https://github.com/socool/djmed"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1182,
+      "id": "GITHUB-socool/djmed"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-socool/djmed",
+      "dataset_id": "SOURCE_socool_djmed",
+      "title": "socool/djmed",
+      "source_url": "https://github.com/socool/djmed",
+      "status": "HOLD_CPAP_DEVICE_LOGS_NO_ESTABLISHED_NATIVE_QUARTET_MANUAL_LABELS",
+      "current_verified_conclusion": "Complete 428-file tree includes 394 BYS device-log paths. Full README and four parser source files describe Yuwell CPAP pressure/leak/flow/optional SpO2 and machine event counters. No documented Thor/Abdo or paired manual PSG respiratory scoring. BYS bodies not parsed, unknown fields not inferred, and 394 files are not treated as unique nights.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round168_training_v2_source_reviews.json",
+          "scope": "All 300 payload paths pass complete size/Git blob/SHA checks. All 197 hypnogram files match official Sleep-EDF bytes; 190 decoded fully, seven have strict EDF recording-field failures and are limited to raw header inspection. All 197 have only the EDF Annotations channel. Three x05 files match official Apnea-ECG; x05.apn lacks a checksum in that manifest and is not declared an exact official duplicate. Four object arrays in two NPZ files were not unpickled. Parquet tables were fully decoded; they contain minute features, not native waveforms. No third-party code/models executed or new clinical acquisition counted."
+        }
+      ]
+    }
+  ]
+}

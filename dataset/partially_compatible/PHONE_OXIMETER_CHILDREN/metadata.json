@@ -1,0 +1,65 @@
+{
+  "source_id": "PHONE_OXIMETER_CHILDREN",
+  "folder_id": "PHONE_OXIMETER_CHILDREN",
+  "title": "Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/PHONE_OXIMETER_CHILDREN/README.md",
+  "source_urls": [
+    "https://figshare.com/articles/dataset/Development_of_a_Screening_Tool_for_Sleep_Disordered_Breathing_in_Children_Using_the_Phone_Oximeter/1209662/6"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据",
+    "时间对齐未通过"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 287,
+      "id": "DC-da22b4e2358a"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 139,
+      "id": "DC-da22b4e2358a"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-da22b4e2358a",
+      "dataset_id": "PHONE_OXIMETER_CHILDREN",
+      "title": "Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter",
+      "source_url": "https://figshare.com/articles/dataset/Development_of_a_Screening_Tool_for_Sleep_Disordered_Breathing_in_Children_Using_the_Phone_Oximeter/1209662/6",
+      "status": "EXCLUDED_PPG_SPO2_AND_AHI_NO_QUARTET_OR_EVENT_CLOCK",
+      "current_verified_conclusion": "Official documentation and API describe146 subject CSVs containing62.5Hz pleth and1Hz SpO2, plus AHI.csv. No Flow, Thor, Abdo or event-onset/duration reference is supplied. File metadata inspected; no claim of full waveform download or146 usable records.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round30_reviews.json",
+          "meaning": "Official documentation and API describe146 subject CSVs containing62.5Hz pleth and1Hz SpO2, plus AHI.csv. No Flow, Thor, Abdo or event-onset/duration reference is supplied. File metadata inspected; no claim of full waveform download or146 usable records."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-da22b4e2358a",
+      "title": "Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter",
+      "source_url": "https://figshare.com/articles/dataset/Development_of_a_Screening_Tool_for_Sleep_Disordered_Breathing_in_Children_Using_the_Phone_Oximeter/1209662/6",
+      "doi": "10.6084/m9.figshare.1209662.v6",
+      "verdict": "tabular_files_listed",
+      "reason": "原站列出表格；不等同整夜波形，需要区分时序、标签与汇总指标",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

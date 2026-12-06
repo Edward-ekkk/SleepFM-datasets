@@ -1,0 +1,69 @@
+{
+  "source_id": "MENDELEY_DMS8VYW4J9",
+  "folder_id": "MENDELEY_DMS8VYW4J9",
+  "title": "MENDELEY_DMS8VYW4J9",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/MENDELEY_DMS8VYW4J9/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/dms8vyw4j9/1"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 130,
+      "id": "PRIMARY-MENDELEY_DMS8VYW4J9"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 95,
+      "id": "DC-29a0533d8ca2"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-MENDELEY_DMS8VYW4J9",
+      "dataset_id": "MENDELEY_DMS8VYW4J9",
+      "title": "MENDELEY_DMS8VYW4J9",
+      "source_url": "https://data.mendeley.com/datasets/dms8vyw4j9/1",
+      "status": "EXCLUDED_PATIENT_FEATURE_TABLES",
+      "current_verified_conclusion": "Current author landing page describes10044patient rows with47engineered features, derived from listed Kaggle/other structured health tables. Signal-like column names are scalar features, not released continuous quartet waveforms/manual intervals. No original acquisitions added.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_followup_reviews.json",
+          "meaning": "Official description identifies 10044 rows of 47 engineered patient-level features in CSV. It does not provide original four-channel time series or event start-stop references; patient table rows do not satisfy this goal."
+        },
+        {
+          "path": "catalog/event2000/evidence/round165_training_v2_source_reviews.json",
+          "scope": "Primary description, reproduction steps and related-source links read; CSV body not downloaded in this round."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-29a0533d8ca2",
+      "title": "A Curated Multimodal Dataset for Sleep Apnea and Cardiometabolic Comorbidities (Healthcare)",
+      "source_url": "https://data.mendeley.com/datasets/dms8vyw4j9/1",
+      "doi": "10.17632/dms8vyw4j9.1",
+      "verdict": "tabular_files_listed_needs_content_review",
+      "reason": "Manifest lists tables; these may contain summaries, labels, features or time series. Raw waveform presence is not established.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

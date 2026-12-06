@@ -1,0 +1,45 @@
+{
+  "source_id": "GH148-OSA_PHENOTYPING",
+  "folder_id": "GH148-OSA_PHENOTYPING",
+  "title": "Mathbiomed/OSA-phenotyping",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GH148-OSA_PHENOTYPING/README.md",
+  "source_urls": [
+    "https://github.com/Mathbiomed/OSA-phenotyping"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 940,
+      "id": "GH148-OSA_PHENOTYPING"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GH148-OSA_PHENOTYPING",
+      "dataset_id": "GH148-OSA_PHENOTYPING",
+      "title": "Mathbiomed/OSA-phenotyping",
+      "source_url": "https://github.com/Mathbiomed/OSA-phenotyping",
+      "status": "PATIENT_FEATURE_DEMO_NO_WAVEFORMS",
+      "current_verified_conclusion": "Complete10-entry tree has models, inference scripts and summary-feature tables; no README. Both sample CSVs were fully retrieved and parsed:44columns including index, each one data row; one is a blank input template and the other an example feature vector. Age/BMI/AHI/sleep-stage fractions and mean/minSpO2 are not time-resolved native signals or event intervals. Prediction source reads these tables; pickle/R models were not executed. Primary paper states full study data cannot be publicized for legal reasons.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round148_source_reviews.json",
+          "meaning": "Complete10-entry tree has models, inference scripts and summary-feature tables; no README. Both sample CSVs were fully retrieved and parsed:44columns including index, each one data row; one is a blank input template and the other an example feature vector. Age/BMI/AHI/sleep-stage fractions and mean/minSpO2 are not time-resolved native signals or event intervals. Prediction source reads these tables; pickle/R models were not executed. Primary paper states full study data cannot be publicized for legal reasons."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "source_id": "DC-99f0ff27f77f",
+  "folder_id": "DC-99f0ff27f77f",
+  "title": "A new dataset for millimeter-wave radar vital sensing with reference signals",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DC-99f0ff27f77f/README.md",
+  "source_urls": [
+    "https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/DATA2962"
+  ],
+  "reason_labels": [
+    "没有合适的精确人工呼吸事件标签"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 110,
+      "id": "DC-99f0ff27f77f"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1,
+      "id": "DC-99f0ff27f77f"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-99f0ff27f77f",
+      "dataset_id": "DC-99f0ff27f77f",
+      "title": "A new dataset for millimeter-wave radar vital sensing with reference signals",
+      "source_url": "https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/DATA2962",
+      "status": "EXCLUDED_FOUR_MINUTES_PER_SUBJECT",
+      "previous_license_note": {
+        "name": "CC0 1.0",
+        "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+        "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+        "rightsIdentifier": "CC0-1.0",
+        "rightsIdentifierScheme": "SPDX",
+        "schemeUri": "https://spdx.org/licenses/",
+        "languageCode": "en"
+      },
+      "current_verified_conclusion": "Four minutes is the total recorded time for one subject across both scenarios together. This documented acquisition duration is below the four-hour per-recording criterion. No MAT signal bodies were needed.",
+      "previous_limitations": "原站列出数组文件，可能是波形、特征或模型产物，须查文件说明",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-04",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+          "meaning": "Official manifest describes 24 healthy volunteers, radar and monitor reference ECG/respiration/pulse/blood pressure; files distinguish Apnea and Resting sessions. A full-night respiratory quartet and manually anchored sleep-apnea events have not been established. Do not count sessions or MAT components as original PSG records."
+        },
+        {
+          "path": "catalog/event2000/evidence/round273_manifest_first_discovery.json",
+          "scope": "Four minutes is the total recorded time for one subject across both scenarios together. This documented acquisition duration is below the four-hour per-recording criterion. No MAT signal bodies were needed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-99f0ff27f77f",
+      "title": "A new dataset for millimeter-wave radar vital sensing with reference signals",
+      "source_url": "https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/DATA2962",
+      "doi": "10.34810/data2962",
+      "verdict": "array_files_listed",
+      "reason": "原站列出数组文件，可能是波形、特征或模型产物，须查文件说明",
+      "access": "public_file_links_listed",
+      "license": {
+        "name": "CC0 1.0",
+        "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+        "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+        "rightsIdentifier": "CC0-1.0",
+        "rightsIdentifierScheme": "SPDX",
+        "schemeUri": "https://spdx.org/licenses/",
+        "languageCode": "en"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

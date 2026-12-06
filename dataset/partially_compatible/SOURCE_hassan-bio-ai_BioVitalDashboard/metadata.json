@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_hassan-bio-ai_BioVitalDashboard",
+  "folder_id": "SOURCE_hassan-bio-ai_BioVitalDashboard",
+  "title": "hassan-bio-ai/BioVitalDashboard",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_hassan-bio-ai_BioVitalDashboard/README.md",
+  "source_urls": [
+    "https://github.com/hassan-bio-ai/BioVitalDashboard"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1110,
+      "id": "GITHUB-hassan-bio-ai/BioVitalDashboard"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-hassan-bio-ai/BioVitalDashboard",
+      "dataset_id": "SOURCE_hassan-bio-ai_BioVitalDashboard",
+      "title": "hassan-bio-ai/BioVitalDashboard",
+      "source_url": "https://github.com/hassan-bio-ai/BioVitalDashboard",
+      "status": "EXCLUDED_RANDOMLY_GENERATED_VITAL_SIGNS",
+      "current_verified_conclusion": "Complete generator source is explicitly synthetic and uses random.normal for four minute-level vital metrics. All six CSVs decoded: full_data has1440 minute rows; derived hypopnea table has1406 rows selected by a numerical rule. These are simulated values, not patient PSG or manual event truth. Generator was read, not executed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round164_training_v2_source_reviews.json",
+          "scope": "Complete pinned Git tree, verified full README objects and additional statically read code or decoded files only where stated. No third-party code/notebook execution, models or pickle loading. No native clinical waveform/person dedup beyond explicitly listed Git objects."
+        }
+      ]
+    }
+  ]
+}

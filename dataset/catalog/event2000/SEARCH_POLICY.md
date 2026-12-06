@@ -1,3 +1,9 @@
+<!-- two-tier-current -->
+# 当前归档与搜索规则
+
+以[两类收集标准](../two_tier/POLICY.md)和[新 worklist](../two_tier/WORKLIST.md)为准。以下 source-first 门禁继续用于完整模型批量采集，不再阻止部分模态数据归档及有明确用途的抽样。旧排除项全部保留，下载仍遵守访问条件。
+<!-- /two-tier-current -->
+
 # 数据获取与停止规则
 
 ## 按采集条件发现并验证公开来源

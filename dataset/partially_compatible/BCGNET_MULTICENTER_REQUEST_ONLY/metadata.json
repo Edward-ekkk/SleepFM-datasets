@@ -1,0 +1,45 @@
+{
+  "source_id": "BCGNET_MULTICENTER_REQUEST_ONLY",
+  "folder_id": "BCGNET_MULTICENTER_REQUEST_ONLY",
+  "title": "BCGNet under-pillow sleep monitoring cohorts",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/BCGNET_MULTICENTER_REQUEST_ONLY/README.md",
+  "source_urls": [
+    "https://www.nature.com/articles/s41746-026-02885-y"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1101,
+      "id": "PRIMARY-BCGNET_02885"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-BCGNET_02885",
+      "dataset_id": "BCGNET_MULTICENTER_REQUEST_ONLY",
+      "title": "BCGNet under-pillow sleep monitoring cohorts",
+      "source_url": "https://www.nature.com/articles/s41746-026-02885-y",
+      "status": "HOLD_CHINESE_COHORTS_REQUIRE_AUTHOR_REQUEST",
+      "current_verified_conclusion": "Publisher Data availability directs Chinese clinical cohorts to author requests; NSRR/HSP remain existing separately controlled sources. Complete59-file author Git tree and full README plus example CSV checked. The CSV has two external HSP NPZ paths, with no NPZ bodies in the repository. Training hours and patient totals do not create a new public original release.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round163_training_v2_source_reviews.json",
+          "scope": "Publisher-indexed primary paper data-availability/methods, complete pinned Git tree and two full byte/hash-verified text objects. No third-party code run or clinical waveform obtained."
+        }
+      ]
+    }
+  ]
+}

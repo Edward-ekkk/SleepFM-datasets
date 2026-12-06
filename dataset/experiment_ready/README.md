@@ -1,3 +1,9 @@
+<!-- two-tier-current -->
+# 历史实验包与当前分类
+
+当前按[完全符合](../fully_compatible/README.md)和[部分符合](../partially_compatible/README.md)阅读。此目录保留已有读取器、逐夜清单和实验材料，未因归档而改变准入。历史质量候选的最终审查仍为 HOLD；具体已经验证的专项评估继续有效。
+<!-- /two-tier-current -->
+
 # 当前TimeBase训练质量清单
 
 > **第252轮更新：最终准入仍为 HOLD。** 1,108条是历史质量清单，当前最终数量及实际剩余数待完整补审。非 GitHub 原论文和机构附件已继续核查，本轮没有新增准入或修复成功。详见 [第252轮来源与路由核查](../catalog/event2000/evidence/round252_source_discovery.json) 和 [运行证据](../catalog/event2000/evidence/round252_reference_and_runtime.json)；4h/1,440/80%/80%标准及训练读取门禁不变。

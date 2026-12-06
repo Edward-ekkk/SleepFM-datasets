@@ -1,0 +1,125 @@
+{
+  "source_id": "UCDDB",
+  "folder_id": "UCDDB",
+  "title": "St Vincent's / University College Dublin Sleep Apnea Database",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/UCDDB/README.md",
+  "source_urls": [
+    "https://physionet.org/content/ucddb/1.0.0/",
+    "https://osf.io/m8sz2/",
+    "https://physionet.org/content/ucddb/"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 25,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 16,
+      "id": "DC-e4e46329657d"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1292,
+      "id": "PRIMARY-OSF_CNN_EEG_M8SZ2"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 192,
+      "id": "DC-e4e46329657d"
+    },
+    {
+      "path": "catalog/source_attributions_release.json",
+      "line": 0,
+      "id": "UCDDB"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-e4e46329657d",
+      "dataset_id": "UCDDB",
+      "title": "St Vincent's / University College Dublin Sleep Apnea Database",
+      "source_url": "https://physionet.org/content/ucddb/1.0.0/",
+      "status": "TRAINING_V2_RESCREENED",
+      "previous_license_note": "ODC Attribution1.0",
+      "current_verified_conclusion": "Historical one-window admission superseded. Current v2 source count=25; immutable record registry is authoritative; do not sum duplicate source worklist rows.",
+      "previous_limitations": "N3/N4映射、artifact/indeterminate排除；同步多设备与具体记录完整性仍需下载审计",
+      "next_step": "Keep admitted registry authoritative. New repairs need a specific unsolved defect and changed evidence; no unchanged full-QC rerun or duplicate new-acquisition credit.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "experiment_ready/EXPERIMENT_INDEX.json",
+          "sha256": "bd6b1346698a759f9fb7b5fece7b262bd619eb113a3ce74f4b992d933f660747",
+          "meaning": "25 canonical event-supervised source records already included in published index; no new contribution from this worklist reconciliation."
+        },
+        {
+          "path": "catalog/event2000/evidence/round200_primary_content_scope.json",
+          "scope": "Paper explicitly identifies its source as the existing 25 overnight PhysioNet St Vincent Dublin studies; its 23-person analysis subset is not a new collection. Source association established from article methods, not a new waveform identity or person-level dedup test."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "source_url": "https://www.redalyc.org/pdf/806/80650840006.pdf",
+          "doi": "10.1016/j.rcp.2016.04.005",
+          "scope": "Paper explicitly identifies its source as the existing 25 overnight PhysioNet St Vincent Dublin studies; its 23-person analysis subset is not a new collection. Source association established from article methods, not a new waveform identity or person-level dedup test.",
+          "canonical_dataset_id": "UCDDB",
+          "paper_reported_analysis_subset": 23,
+          "new_original_records": 0
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-OSF_CNN_EEG_M8SZ2",
+      "dataset_id": "OSF_CNN_EEG_M8SZ2",
+      "title": "Exploring CNN efficacy in sleep apnea detection from single-channel EEG",
+      "source_url": "https://osf.io/m8sz2/",
+      "status": "ALIAS_UCDDB_ALGORITHM_PAPER_NO_NEW_ORIGINAL_RELEASE",
+      "current_verified_conclusion": "Complete public node/provider tree contains only one458482B paper PDF; full publisher SHA256 and text extraction checked. Methods explicitly identify St Vincent/UCD Sleep Apnea Database, the existing UCDDB source. This is not a new acquisition cohort or new sample release.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round187_training_v2_source_reviews.json",
+          "scope": "Complete public node/provider tree contains only one458482B paper PDF; full publisher SHA256 and text extraction checked. Methods explicitly identify St Vincent/UCD Sleep Apnea Database, the existing UCDDB source. This is not a new acquisition cohort or new sample release."
+        }
+      ],
+      "canonical_work_id": "DC-e4e46329657d"
+    },
+    {
+      "record_id": "DC-e4e46329657d",
+      "title": "St. Vincent's University Hospital / University College Dublin Sleep Apnea Database",
+      "source_url": "https://physionet.org/content/ucddb/",
+      "doi": "10.13026/c26c7d",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": "license. License Open Data Commons Attribution License v1.0 Discovery DOI (v1.0.0) 10.13026/C26C7D Topics polysomnogram multiparameter sleep holter ecg Cited by 25 publications Project Views Current Version 537 All Versions 537",
+      "checked_date": "2026-11-29"
+    },
+    {
+      "dataset_id": "UCDDB",
+      "title": "St. Vincent's University Hospital / University College Dublin Sleep Apnea Database",
+      "source_url": "https://physionet.org/content/ucddb/1.0.0/",
+      "version_doi": "10.13026/C26C7D",
+      "license_spdx_or_id": "ODC-By-1.0",
+      "license_url": "https://physionet.org/content/ucddb/view-license/1.0.0/",
+      "dataset_attribution": "McNicholas W, Doherty L, Ryan S, Garvey J, Boyle P, Chua E. St. Vincent's University Hospital / University College Dublin Sleep Apnea Database, version 1.0.0. PhysioNet. https://doi.org/10.13026/C26C7D",
+      "creators": [
+        "Walter McNicholas",
+        "Liam Doherty",
+        "Silke Ryan",
+        "John Garvey",
+        "Patricia Boyle",
+        "Eric Chua"
+      ]
+    }
+  ]
+}

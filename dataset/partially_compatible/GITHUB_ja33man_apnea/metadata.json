@@ -1,0 +1,44 @@
+{
+  "source_id": "GITHUB_ja33man_apnea",
+  "folder_id": "GITHUB_ja33man_apnea",
+  "title": "ja33man/apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB_ja33man_apnea/README.md",
+  "source_urls": [
+    "https://github.com/ja33man/apnea/blob/master/README.md"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 210,
+      "id": "GITHUB-ja33man/apnea"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-ja33man/apnea",
+      "dataset_id": "GITHUB_ja33man_apnea",
+      "title": "ja33man/apnea",
+      "source_url": "https://github.com/ja33man/apnea/blob/master/README.md",
+      "status": "ALIAS_PHYSIONET2018_AND_MACHINE_LABEL_TRANSFER",
+      "current_verified_conclusion": "README uses PhysioNet2018 to infer labels for another textile-sensor dataset. Predicted labels are not independent manual respiratory truth.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round7_12_documentation.json",
+          "meaning": "README uses PhysioNet2018 to infer labels for another textile-sensor dataset. Predicted labels are not independent manual respiratory truth."
+        }
+      ]
+    }
+  ]
+}

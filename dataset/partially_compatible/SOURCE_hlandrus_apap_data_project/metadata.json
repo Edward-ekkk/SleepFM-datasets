@@ -1,0 +1,58 @@
+{
+  "source_id": "SOURCE_hlandrus_apap_data_project",
+  "folder_id": "SOURCE_hlandrus_apap_data_project",
+  "title": "hlandrus/apap_data_project",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_hlandrus_apap_data_project/README.md",
+  "source_urls": [
+    "https://github.com/hlandrus/apap_data_project"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 612,
+      "id": "GITHUB-hlandrus/apap_data_project"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1966,
+      "id": "github:951492766"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-hlandrus/apap_data_project",
+      "dataset_id": "SOURCE_hlandrus_apap_data_project",
+      "title": "hlandrus/apap_data_project",
+      "source_url": "https://github.com/hlandrus/apap_data_project",
+      "status": "EXCLUDED_PERSONAL_APAP_NOTEBOOK_NO_ORIGINAL_FILES",
+      "current_verified_conclusion": "Complete three-blob tree contains gitignore, README and a notebook. Full notebook loads local raw_data EDFs and interprets flow/pressure/CRC and CPAP summary channels. No raw EDFs tracked, no native Thor/Abdo/SpO2 quartet or manual respiratory-event original release established.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round111_source_reviews.json",
+          "meaning": "Complete three-blob tree contains gitignore, README and a notebook. Full notebook loads local raw_data EDFs and interprets flow/pressure/CRC and CPAP summary channels. No raw EDFs tracked, no native Thor/Abdo/SpO2 quartet or manual respiratory-event original release established."
+        }
+      ]
+    },
+    {
+      "record_id": "github:951492766",
+      "title": "hlandrus/apap_data_project",
+      "url": "https://github.com/hlandrus/apap_data_project",
+      "verdict": "只有代码或无数据证据",
+      "reason": "当前README与可见文件树未找到明确候选数据文件或数据外链；不等同于确认没有数据。",
+      "license": null
+    }
+  ]
+}

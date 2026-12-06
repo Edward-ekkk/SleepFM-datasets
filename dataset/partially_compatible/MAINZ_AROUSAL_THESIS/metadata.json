@@ -1,0 +1,51 @@
+{
+  "source_id": "MAINZ_AROUSAL_THESIS",
+  "folder_id": "MAINZ_AROUSAL_THESIS",
+  "title": "Multimodal polysomnographic respiratory-arousal signal analysis thesis",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/MAINZ_AROUSAL_THESIS/README.md",
+  "source_urls": [
+    "https://openscience.ub.uni-mainz.de/handle/20.500.12030/5399"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1599,
+      "id": "PRIMARY-MAINZ_AROUSAL_5395"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-MAINZ_AROUSAL_5395",
+      "dataset_id": "MAINZ_AROUSAL_THESIS",
+      "title": "Multimodal polysomnographic respiratory-arousal signal analysis thesis",
+      "source_url": "https://openscience.ub.uni-mainz.de/handle/20.500.12030/5399",
+      "doi": "10.25358/openscience-5395",
+      "status": "EXCLUDED_ORIGINAL_PSG_ACCESS_REQUIRES_REQUEST",
+      "current_verified_conclusion": "The bound Mainz dissertation and the IJMS paper share an author and describe the same aggregate study size (102, including 32 women). The paper documents nasal airflow, SpO2, thoracic and abdominal effort and explicitly says its data are available by author request due to institutional rules. The companion Brain Sciences paper cites the same Mainz ethics reference 2018-13942 and independently states request-only access. The known thesis deposit has no native PSG or manual event file. These publications are routed to the existing research family without assuming exact individual-record overlap.",
+      "next_step": "Revisit with an authorized no-application public release of paired original PSG and manual respiratory-event files.",
+      "current_review_date": "2026-12-04",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round229_training_v2_source_reviews.json",
+          "scope": "Ordinary landing was a JavaScript app shell,not an access challenge. Its public config identifies repositoryAPI; identifier resolver and all4bundles enumerate4files:thesisPDF,license,text,thumbnail. Complete2515147B/215pagePDF passes providerMD5;allpages yieldtext,no embeddedattachments. Current institutional release has no original signal container or respiratory-event timeline. MetadataopenAccess is not proof of releasedPSG."
+        },
+        {
+          "path": "catalog/event2000/evidence/round266_public_reference_results_and_mainz_access.json",
+          "scope": "Bound thesis provenance, linked formal articles and exact author data statements."
+        }
+      ],
+      "known_source_aliases": []
+    }
+  ]
+}

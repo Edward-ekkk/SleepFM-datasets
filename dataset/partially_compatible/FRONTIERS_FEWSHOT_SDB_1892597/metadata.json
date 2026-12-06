@@ -1,0 +1,47 @@
+{
+  "source_id": "FRONTIERS_FEWSHOT_SDB_1892597",
+  "folder_id": "FRONTIERS_FEWSHOT_SDB_1892597",
+  "title": "Few-shot SDB diagnosis paper and linked Kaggle tables",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/FRONTIERS_FEWSHOT_SDB_1892597/README.md",
+  "source_urls": [
+    "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1892597/full"
+  ],
+  "reason_labels": [
+    "时间对齐未通过",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1322,
+      "id": "PRIMARY-FRONTIERS_FEWSHOT_SDB_1892597"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-FRONTIERS_FEWSHOT_SDB_1892597",
+      "dataset_id": "FRONTIERS_FEWSHOT_SDB_1892597",
+      "title": "Few-shot SDB diagnosis paper and linked Kaggle tables",
+      "source_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1892597/full",
+      "doi": "10.3389/fpubh.2026.1892597",
+      "status": "EXCLUDED_FULL_KAGGLE_TABLES_NO_NATIVE_SIGNALS_OR_EVENT_CLOCKS",
+      "current_verified_conclusion": "Full primary publisherHTML fetched and read; itsMedical_en500/Medical_zh445 are clinical-text/structured-row classification datasets. Exact paper-linked Kaggle public archive downloaded anonymously:79278B, fullSHA/allZIPCRC/all3CSV parses pass, row counts10/500/500. Nasal_Airflow/Chest_Movement/SpO2/EEG columns are scalar or categorical clinical attributes, not native sampled signals; no Abdo waveform or event-onset/duration arrays. The two500row tables share all500IDs and every common-column value; the latter adds only EEG_Sleep_Stage. This is exact table overlap, not verified clinical participant provenance. Publisher checksum not available; no authenticity claim from paper citation. No original hospitalPSG payload inspected and no record admitted.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round191_training_v2_source_reviews.json",
+          "scope": "Full primary publisherHTML fetched and read; itsMedical_en500/Medical_zh445 are clinical-text/structured-row classification datasets. Exact paper-linked Kaggle public archive downloaded anonymously:79278B, fullSHA/allZIPCRC/all3CSV parses pass, row counts10/500/500. Nasal_Airflow/Chest_Movement/SpO2/EEG columns are scalar or categorical clinical attributes, not native sampled signals; no Abdo waveform or event-onset/duration arrays. The two500row tables share all500IDs and every common-column value; the latter adds only EEG_Sleep_Stage. This is exact table overlap, not verified clinical participant provenance. Publisher checksum not available; no authenticity claim from paper citation. No original hospitalPSG payload inspected and no record admitted."
+        }
+      ]
+    }
+  ]
+}

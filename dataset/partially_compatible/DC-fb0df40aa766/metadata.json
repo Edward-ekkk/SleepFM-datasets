@@ -1,0 +1,71 @@
+{
+  "source_id": "DC-fb0df40aa766",
+  "folder_id": "DC-fb0df40aa766",
+  "title": "PSGWatch",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DC-fb0df40aa766/README.md",
+  "source_urls": [
+    "https://danebadawcze.uw.edu.pl/citation?persistentId=doi:10.58132/DCQYO1"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 101,
+      "id": "DC-fb0df40aa766"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 77,
+      "id": "DC-fb0df40aa766"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-fb0df40aa766",
+      "dataset_id": "DC-fb0df40aa766",
+      "title": "PSGWatch",
+      "source_url": "https://danebadawcze.uw.edu.pl/citation?persistentId=doi:10.58132/DCQYO1",
+      "status": "EXCLUDED_ALL43_NATIVE_CHANNEL_MAPS_LACK_RESPIRATORY_QUARTET",
+      "previous_license_note": null,
+      "current_verified_conclusion": "All43 published channel maps and37 stage files fully downloaded and official-MD5 verified. Channel maps contain EEG/EOG/EMG/ECG only; actual tag vocabulary is sleep stage/artifact. The native respiratory quartet is absent. Embedded source-name inconsistencies are recorded separately; raw waveforms and label alignment were not admitted.",
+      "previous_limitations": "原站有压缩包，但没有据此认定包内为原始波形或独立队列 补充语义复核（独立保留来源和局限）：论文明确链接同一DOI 10.58132/DCQYO1：43名健康成人整夜PSG（21 EEG、EOG、下颏EMG、ECG）与腕部actigraphy；PSG人工20秒AASM分期。缓存的同DOI作者元数据称43对raw/xml、仅37份tag。论文分析排除9份有技术问题记录；不能把论文1635条三队列总量归给PSGWatch。原仓页面本轮403，未核清单/下载。",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+          "meaning": "Official metadata request failed certificate verification. TLS verification was retained; no file access or data-quality conclusion is claimed."
+        },
+        {
+          "path": "catalog/event2000/evidence/primary_followup_reviews.json",
+          "meaning": "Official PSGWatch manifest retrieved using the system TLS trust store. It lists 43 RAW/XML pairs and 37 stage TAG files. Small XML/TAG files are being downloaded with official MD5 verification; raw signals have not been downloaded or admitted."
+        },
+        {
+          "path": "catalog/event2000/evidence/psgwatch_channel_label_metadata_audit.json",
+          "meaning": "All43 published channel maps and37 stage files fully downloaded and official-MD5 verified. Channel maps contain EEG/EOG/EMG/ECG only; actual tag vocabulary is sleep stage/artifact. The native respiratory quartet is absent. Embedded source-name inconsistencies are recorded separately; raw waveforms and label alignment were not admitted."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-fb0df40aa766",
+      "title": "PSGWatch",
+      "source_url": "https://danebadawcze.uw.edu.pl/citation?persistentId=doi:10.58132/DCQYO1",
+      "doi": "10.58132/dcqyo1",
+      "verdict": "archive_files_listed",
+      "reason": "原站有压缩包，但没有据此认定包内为原始波形或独立队列 补充语义复核（独立保留来源和局限）：论文明确链接同一DOI 10.58132/DCQYO1：43名健康成人整夜PSG（21 EEG、EOG、下颏EMG、ECG）与腕部actigraphy；PSG人工20秒AASM分期。缓存的同DOI作者元数据称43对raw/xml、仅37份tag。论文分析排除9份有技术问题记录；不能把论文1635条三队列总量归给PSGWatch。原仓页面本轮403，未核清单/下载。",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

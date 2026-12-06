@@ -1,0 +1,45 @@
+{
+  "source_id": "GH244_ilyakruchinin_SomnoTrace",
+  "folder_id": "GH244_ilyakruchinin_SomnoTrace",
+  "title": "CPAP and oximeter export firmware",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GH244_ilyakruchinin_SomnoTrace/README.md",
+  "source_urls": [
+    "https://github.com/ilyakruchinin/SomnoTrace"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1648,
+      "id": "ARTIFACT-GH244_ilyakruchinin/SomnoTrace"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "ARTIFACT-GH244_ilyakruchinin/SomnoTrace",
+      "dataset_id": "GH244_ilyakruchinin_SomnoTrace",
+      "title": "CPAP and oximeter export firmware",
+      "source_url": "https://github.com/ilyakruchinin/SomnoTrace",
+      "status": "STOPPED_CPAP_FIRMWARE_NO_MANUAL_QUARTET_RELEASE",
+      "current_verified_conclusion": "README describes user-owned CPAP therapy and oximeter capture/export firmware, with device respiratory events and model sleep staging. It does not establish a public native thoracic/abdominal PSG release with human interval ground truth.",
+      "next_step": "Stop unchanged artifact. Reopen only for a specifically named new public native quartet/manual-event release and compatible source/access evidence.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round244_source_screening_scope.json",
+          "scope": "Full UTF8 README with independently verified Git blob hash; BWH additionally full pinned harmonization document; PhysioEx additionally complete482-entry pinned tree and full pinned dataset documentation. Other repository trees, archives, notebooks and native signals not inspected."
+        }
+      ]
+    }
+  ]
+}

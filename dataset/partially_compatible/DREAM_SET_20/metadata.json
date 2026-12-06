@@ -1,0 +1,66 @@
+{
+  "source_id": "DREAM_SET_20",
+  "folder_id": "DREAM_SET_20",
+  "title": "MEG Kyushu",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DREAM_SET_20/README.md",
+  "source_urls": [
+    "https://doi.org/10.6084/m9.figshare.27116590.v1",
+    "https://figshare.com/articles/dataset/MEG_Kyushu/27116590/1"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 421,
+      "id": "PRIMARY-DREAM_FIGSHARE_27116590"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 622,
+      "id": "DC-91d603f41dfc"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-DREAM_FIGSHARE_27116590",
+      "dataset_id": "DREAM_SET_20",
+      "title": "MEG Kyushu",
+      "source_url": "https://doi.org/10.6084/m9.figshare.27116590.v1",
+      "status": "EXCLUDED_MEG_EEG_EOG_DREAM_PROBES",
+      "current_verified_conclusion": "Author gives306MEG sensors,3EEG channels and left/rightEOG at1000Hz. There are31awakening probes from1person, not31original nights. No native respiratory quartet or apnea-event reference is documented; the1.06GBZIP was not decoded.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/dream_linked_primary_source_reviews.json",
+          "meaning": "Author gives306MEG sensors,3EEG channels and left/rightEOG at1000Hz. There are31awakening probes from1person, not31original nights. No native respiratory quartet or apnea-event reference is documented; the1.06GBZIP was not decoded."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-91d603f41dfc",
+      "title": "MEG Kyushu",
+      "source_url": "https://figshare.com/articles/dataset/MEG_Kyushu/27116590/1",
+      "doi": "10.6084/m9.figshare.27116590.v1",
+      "verdict": "waveform_members_in_archive",
+      "reason": "已读取ZIP中央目录，包内有波形格式文件名；未解压、未解码波形或标签，也未验证独立性",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

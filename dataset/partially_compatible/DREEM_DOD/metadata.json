@@ -1,0 +1,264 @@
+{
+  "source_id": "DREEM_DOD",
+  "folder_id": "DREEM_DOD",
+  "title": "Dreem Open Datasets DOD-H and DOD-O",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DREEM_DOD/README.md",
+  "source_urls": [
+    "https://zenodo.org/records/15900394"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 6,
+      "id": "DREEM_DOD"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DREEM_DOD",
+      "dataset_id": "DREEM_DOD",
+      "title": "Dreem Open Datasets DOD-H and DOD-O",
+      "source_url": "https://zenodo.org/records/15900394",
+      "status": "STOPPED_CURRENT_RELEASE_NO_QUARTET_OR_EVENTS_74_OF81_VERIFIED",
+      "previous_license_note": "Zenodo元数据MIT；使用时核对随包条款",
+      "current_verified_conclusion": "DODH25+DODO49 nativeHDFschemas checked,74/81;7remain. New738267356B HDF independentlySHA/CRC/reopened:12EEG/EOG/EMGdatasets,noquartet,empty eventgroup/description. All74storedwholehashes distinct;not person/baseline dedup or waveformQC/admission. WholeDODOMD5pending. Counts matchfrozenplan andindependentunion.",
+      "previous_limitations": "作者要求复现排除5d8e93a5-d26a-436d-bc2c-e9527dc92cbf；不能把56文件当56名已标注OSA患者",
+      "next_step": "Do not resume stopped worker3706532 or download remaining7 current-release HDFs. Retain prior74 proofs and files. Reopen only upon new authoritative release evidence supplying missing native quartet and manual respiratory events.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "checked_date": "2026-11-30",
+          "source_url": "https://zenodo.org/records/15900394",
+          "finding": "Official MIT-license metadata and ZIP central directory checked.56 real HDF members in OSA ZIP; AppleDouble resource forks excluded. One complete member is being decoded for source-schema inspection; CRC is not whole-archive MD5 admission proof."
+        },
+        {
+          "path": "catalog/event2000/evidence/dreem_original_HDF_schema_probe.json",
+          "finding": "Complete smallest real OSA HDF member decoded, ZIP CRC passed.12 EEG/EOG/EMG-ECG signals, no Flow/SpO2/Thor/Abdo, empty events group and events_description. This proves the inspected record is ineligible; it is not a claim that all81 release HDFs were decoded."
+        },
+        {
+          "path": "catalog/event2000/evidence/round123_dreem_author_recheck.json",
+          "meaning": "Current author README still points to Zenodo15900394. It explains why56OSA HDF files exceed the55-patient consensus-scored cohort: one extra record lacks consensus annotation. Repository format describes signals and hypnograms; no new native respiratory quartet/event release is established by this documentation. The previously fully decoded smallest member remains12neuro/cardiac signals with empty events. This is not a claim that all81HDFs were decoded; no new bulk waveform download or original-record dedup was performed."
+        },
+        {
+          "path": "catalog/event2000/evidence/round151_training_v2_source_reviews.json",
+          "scope": "Publisher-indexed Methods and Data availability plus current author code; direct article opening redirected to an inaccessible identity endpoint. Paper source-data ZIP was not acquired or inspected. Only the prior one-HDF native pilot is claimed decoded."
+        },
+        {
+          "path": "catalog/event2000/evidence/round162_training_v2_source_reviews.json",
+          "scope": "Fresh official API manifest, reproduced prior pilot schema and actual OS/process/progress evidence. Downloads pending complete official MD5; all81 validation not yet complete."
+        },
+        {
+          "path": "catalog/event2000/evidence/round164_dreem_transport_resume_status.json",
+          "scope": "Live per-archive transfer state only, no new original admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round172_acquisition_scope.json",
+          "scope": "DCSM full member integrity and all annotation arrays reviewed only for the completed receipts listed here. Sleep stages do not establish negative respiratory truth. Remaining EDF bodies, Dreem complete archive MD5/schema checks and full waveform/adult/dedup/TimeBase gates remain pending. Original Dreem worker is stopped; exactly one range worker per archive remains active. No automatic admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round173_acquisition_scope.json",
+          "scope": "Two existing sole archive range workers confirmed active; complete archive MD5 and all81 HDF schemas remain pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round174_acquisition_scope.json",
+          "scope": "Both sole archive range workers confirmed live with fresh byte progress; full official MD5/schema checks pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round175_acquisition_scope.json",
+          "scope": "Sole dodo/dodh workers live with exact-range byte progress; complete official archive checksums/all HDF schema results pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round176_acquisition_scope.json",
+          "scope": "Both sole download workers live; final checksum/schema pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round177_acquisition_scope.json",
+          "scope": "Both sole range workers live; final archive checksums and all HDF schemas pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round178_acquisition_scope.json",
+          "scope": "Sole dodo/dodh exact-range workers continue; final MD5/allHDFschemas pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round179_acquisition_scope.json",
+          "scope": "Both sole exact-range workers live; final archives/checksums/allHDFschemas pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round180_acquisition_scope.json",
+          "scope": "Two soleDreem exact-range workers verified live, not yet complete or admitted."
+        },
+        {
+          "path": "catalog/event2000/evidence/round181_dreem_complete_prefix_scope.json",
+          "scope": "31new complete local-prefix HDF bodies checked:15DODO with12signal datasets and16DODH with16, exclusivelyEEG/EOG/EMG/ECG. All31event groups/descriptions empty. ZIPmemberCRC/descriptorCRC/sizes and completeSHAverified, independently rehashed/reopened. Priorpilotdifferent gives32/81inspected,49notyetinspected. Whole-archive MD5 remains pending; do not infer remaining49schemas or respiratory negatives. No experiment_ready additions."
+        },
+        {
+          "path": "catalog/event2000/evidence/round183_dreem_increment_scope.json",
+          "scope": "Four additional completeHDFs checked independently with wholefileSHA256/CRC/tree/stages;2DODO+2DODH,3,127,645,287bytes. Allfour lackquartet and haveemptyevents. Cumulative36of81schemas,45uninspected; officialwholearchiveMD5pending. WholeHDFhashesacross36unique, notperson/baseline signal dedup. Twoarchiveworkerscontinue; incrementalworker3888718complete/dead. Noexperimentadmission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round186_dreem_increment_scope.json",
+          "scope": "FouradditionalcompleteHDFs independentlySHA/CRC/schema/stagechecked,2DODO+2DODH,3192545923bytes; allfour lackquartet/events. Cumulative40of81,41uninspected. OfficialfullarchiveMD5pending. Cross40wholeHDFhashesdistinct,notperson/baselinesignal dedup. Newincrement3910130complete/dead; twoarchivedownloadslive."
+        },
+        {
+          "path": "catalog/event2000/evidence/round189_acquisition_scope.json",
+          "scope": "Current project eligibility and actual process/independent verification scope; earlier status retained only as historical evidence."
+        },
+        {
+          "path": "catalog/event2000/evidence/round192_dodh_completion_scope.json",
+          "scope": "Whole DODH archive complete and independently hashed; cumulative48schemas,33DODO pending."
+        },
+        {
+          "path": "catalog/event2000/evidence/round194_dreem_increment_scope.json",
+          "scope": "Three newDODOmembers;global51,30DODOremaining."
+        },
+        {
+          "path": "catalog/event2000/evidence/round196_dreem_native_body_scope.json",
+          "scope": "One new complete body; cumulative52."
+        },
+        {
+          "path": "catalog/event2000/evidence/round197_dreem_native_body_scope.json",
+          "scope": "Two new complete bodies; cumulative54."
+        },
+        {
+          "path": "catalog/event2000/evidence/round199_dreem_native_body_scope.json",
+          "scope": "One new complete body; cumulative55."
+        },
+        {
+          "path": "catalog/event2000/evidence/round200_acquisition_scope.json",
+          "scope": "Frozen prefix contained no new complete members; no zero-work validation launched."
+        },
+        {
+          "path": "catalog/event2000/evidence/round201_dreem_native_body_scope.json",
+          "scope": "One new complete HDF; cumulative56."
+        },
+        {
+          "path": "catalog/event2000/evidence/round202_acquisition_scope.json",
+          "scope": "Frozen prefix contained no new complete members; no zero-work validator launched."
+        },
+        {
+          "path": "catalog/event2000/evidence/round203_acquisition_scope.json",
+          "scope": "Frozen prefix contained no new complete members; no zero-work validator launched."
+        },
+        {
+          "path": "catalog/event2000/evidence/round204_dreem_native_body_scope.json",
+          "scope": "One new complete HDF, cumulative57."
+        },
+        {
+          "path": "catalog/event2000/evidence/round205_dreem_native_body_scope.json",
+          "scope": "One new complete HDF, cumulative58."
+        },
+        {
+          "path": "catalog/event2000/evidence/round207_dreem_native_body_scope.json",
+          "scope": "One new complete HDF; cumulative59."
+        },
+        {
+          "path": "catalog/event2000/evidence/round208_dreem_native_body_scope.json",
+          "scope": "One new complete HDF; cumulative60."
+        },
+        {
+          "path": "catalog/event2000/evidence/round209_dreem_prefix_scope.json",
+          "scope": "Read-only existing-prefix snapshot; no new complete member."
+        },
+        {
+          "path": "catalog/event2000/evidence/round210_dreem_native_body_scope.json",
+          "scope": "One newcompleteHDF;cumulative61."
+        },
+        {
+          "path": "catalog/event2000/evidence/round211_acquisition_scope.json",
+          "scope": "Zero new complete HDF members in fixed prefix; cumulative schema61 unchanged."
+        },
+        {
+          "path": "catalog/event2000/evidence/round212_dreem_native_body_scope.json",
+          "scope": "One new completeHDF;cumulative62."
+        },
+        {
+          "path": "catalog/event2000/evidence/round213_dreem_native_body_scope.json",
+          "scope": "One new completeHDF;cumulative63."
+        },
+        {
+          "path": "catalog/event2000/evidence/round214_dreem_prefix_scope.json",
+          "scope": "No new complete member at frozen snapshot;63prior complete schemas retained."
+        },
+        {
+          "path": "catalog/event2000/evidence/round215_dreem_prefix_scope.json",
+          "scope": "No new complete member at frozen snapshot;63prior complete schemas retained."
+        },
+        {
+          "path": "catalog/event2000/evidence/round216_dreem_native_body_scope.json",
+          "scope": "One new complete member;64 total body schemas."
+        },
+        {
+          "path": "catalog/event2000/evidence/round217_dreem_native_body_scope.json",
+          "scope": "One new complete member;65 total body schemas."
+        },
+        {
+          "path": "catalog/event2000/evidence/round218_dreem_prefix_scope.json",
+          "scope": "Nonewcompleteprefixmembers;65priorbodyproofsretained."
+        },
+        {
+          "path": "catalog/event2000/evidence/round219_dreem_native_body_scope.json",
+          "scope": "OnenewcompleteHDF;cumulative66."
+        },
+        {
+          "path": "catalog/event2000/evidence/round220_acquisition_scope.json",
+          "scope": "Read-only frozen prefix plan and live download state; no new HDF-body verification."
+        },
+        {
+          "path": "catalog/event2000/evidence/round221_dreem_native_body_scope.json",
+          "scope": "One new complete HDF; cumulative67."
+        },
+        {
+          "path": "catalog/event2000/evidence/round222_dreem_native_body_scope.json",
+          "scope": "One new complete HDF; cumulative68 from complete-index identity union."
+        },
+        {
+          "path": "catalog/event2000/evidence/round223_dreem_prefix_scope.json",
+          "scope": "Zero-target fixed-prefix plan; not a new HDF-body verification."
+        },
+        {
+          "path": "catalog/event2000/evidence/round224_dreem_native_body_scope.json",
+          "scope": "One new fullHDF,cumulative69/81."
+        },
+        {
+          "path": "catalog/event2000/evidence/round225_dreem_prefix_scope.json",
+          "scope": "Zero-target fixed prefix,not new HDF-body proof."
+        },
+        {
+          "path": "catalog/event2000/evidence/round226_dreem_native_body_scope.json",
+          "scope": "One complete original HDF independently checked,cumulative70."
+        },
+        {
+          "path": "catalog/event2000/evidence/round227_dreem_prefix_scope.json",
+          "scope": "Zero new complete targets;scope70unchanged. Corrected stale69 status/conclusion to70 matching existing round226 proof."
+        },
+        {
+          "path": "catalog/event2000/evidence/round228_dreem_native_body_scope.json",
+          "scope": "One complete original HDF independently checked;71/81,no event admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round229_dreem_native_body_scope.json",
+          "scope": "One complete original HDF independently checked;72/81,no event admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round230_dreem_native_body_scope.json",
+          "scope": "One complete HDF independently checked;73/81,no admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round232_dreem_native_body_scope.json",
+          "scope": "One completeHDF independently checked;74/81,no admission."
+        }
+      ]
+    }
+  ]
+}

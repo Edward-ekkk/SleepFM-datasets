@@ -1,0 +1,64 @@
+{
+  "source_id": "SOURCE_Inneumo_ST-OSA-PS-OMT-Teraphy-Data",
+  "folder_id": "SOURCE_Inneumo_ST-OSA-PS-OMT-Teraphy-Data",
+  "title": "Inneumo/ST-OSA-PS-OMT-Teraphy-Data",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_Inneumo_ST-OSA-PS-OMT-Teraphy-Data/README.md",
+  "source_urls": [
+    "https://github.com/Inneumo/ST-OSA-PS-OMT-Teraphy-Data"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 596,
+      "id": "GITHUB-Inneumo/ST-OSA-PS-OMT-Teraphy-Data"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1490,
+      "id": "github:840037446"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Inneumo/ST-OSA-PS-OMT-Teraphy-Data",
+      "dataset_id": "SOURCE_Inneumo_ST-OSA-PS-OMT-Teraphy-Data",
+      "title": "Inneumo/ST-OSA-PS-OMT-Teraphy-Data",
+      "source_url": "https://github.com/Inneumo/ST-OSA-PS-OMT-Teraphy-Data",
+      "status": "EXCLUDED_CLINICAL_OMT_SUMMARY_TABLE_COUNT_DISCREPANCY",
+      "current_verified_conclusion": "Full original CSV verified: 126 nonblank rows, 38 clinical/therapy/demographic/summary columns, whereas README describes 87 patients. Preserve this unresolved count discrepancy; neither row count represents PSG acquisitions. Source has aggregate AHI/SpO2 measures, not continuous Flow/SpO2/Thor/Abdo or native respiratory-event intervals. Full data dictionary inspected.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round110_source_reviews.json",
+          "meaning": "Full original CSV verified: 126 nonblank rows, 38 clinical/therapy/demographic/summary columns, whereas README describes 87 patients. Preserve this unresolved count discrepancy; neither row count represents PSG acquisitions. Source has aggregate AHI/SpO2 measures, not continuous Flow/SpO2/Thor/Abdo or native respiratory-event intervals. Full data dictionary inspected."
+        }
+      ]
+    },
+    {
+      "record_id": "github:840037446",
+      "title": "Orofacial Myofunctional Therapy Survivor Dataset",
+      "url": "https://github.com/Inneumo/ST-OSA-PS-OMT-Teraphy-Data",
+      "verdict": "表格或衍生",
+      "reason": "目录可见表格、标注或衍生数组候选；未逐个解析，不能确认是原始连续生理信号。",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      }
+    }
+  ]
+}

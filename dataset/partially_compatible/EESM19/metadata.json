@@ -1,0 +1,64 @@
+{
+  "source_id": "EESM19",
+  "folder_id": "EESM19",
+  "title": "Ear-EEG Sleep Monitoring 2019",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/EESM19/README.md",
+  "source_urls": [
+    "https://openneuro.org/datasets/ds005185",
+    "https://nemar.org/dataset/on005185"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 30,
+      "id": "DC-4aa76f6bbaf3"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 69,
+      "id": "DC-4aa76f6bbaf3"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-4aa76f6bbaf3",
+      "dataset_id": "EESM19",
+      "title": "Ear-EEG Sleep Monitoring 2019",
+      "source_url": "https://openneuro.org/datasets/ds005185",
+      "status": "EXCLUDED_PUBLISHED_CHANNEL_MAPS_LACK_RESPIRATORY_QUARTET",
+      "previous_license_note": "CC0",
+      "current_verified_conclusion": "All 2 published channel map paths represented by completely read, hash-verified unique blobs. PSG/ear-EEG channel maps lack Flow/SpO2/Thor/Abdo. Full signal downloads and respiratory event alignment were not performed.",
+      "previous_limitations": "作者明确直接poly5有屏蔽故障串扰，应使用修正set；actigraphy对齐未完成；不能把200夜当200人",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/ear_sleep_channel_metadata_review.json",
+          "meaning": "All 2 published channel map paths represented by completely read, hash-verified unique blobs. PSG/ear-EEG channel maps lack Flow/SpO2/Thor/Abdo. Full signal downloads and respiratory event alignment were not performed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-4aa76f6bbaf3",
+      "title": "Ear-EEG Sleep Monitoring 2019 (EESM19)",
+      "source_url": "https://nemar.org/dataset/on005185",
+      "doi": "10.82901/nemar.on005185",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

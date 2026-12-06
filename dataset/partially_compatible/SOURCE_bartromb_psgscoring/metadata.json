@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_bartromb_psgscoring",
+  "folder_id": "SOURCE_bartromb_psgscoring",
+  "title": "bartromb/psgscoring",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_bartromb_psgscoring/README.md",
+  "source_urls": [
+    "https://github.com/bartromb/psgscoring"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 676,
+      "id": "GITHUB-bartromb/psgscoring"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-bartromb/psgscoring",
+      "dataset_id": "SOURCE_bartromb_psgscoring",
+      "title": "bartromb/psgscoring",
+      "source_url": "https://github.com/bartromb/psgscoring",
+      "status": "ALIAS_PSG_IPA_MESA_VALIDATION_OUTPUTS",
+      "current_verified_conclusion": "Complete 866-entry tree and README inspected. Clinical scoring software and validation prediction/reference CSVs use PSG-IPA and MESA; no EDF/REC/H5/MAT waveform originals in the current tree. Derived predictions are not manual event truth or new acquisitions.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round118_source_reviews.json",
+          "meaning": "Complete 866-entry tree and README inspected. Clinical scoring software and validation prediction/reference CSVs use PSG-IPA and MESA; no EDF/REC/H5/MAT waveform originals in the current tree. Derived predictions are not manual event truth or new acquisitions."
+        }
+      ]
+    }
+  ]
+}

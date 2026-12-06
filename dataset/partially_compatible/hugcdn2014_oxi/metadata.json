@@ -1,0 +1,98 @@
+{
+  "source_id": "hugcdn2014_oxi",
+  "folder_id": "hugcdn2014_oxi",
+  "title": "APNEA HRV+SPO2 DATASET",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/hugcdn2014_oxi/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/cdxs63gdzc/1"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过",
+    "通道不齐或没有四通道发布证据",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 98,
+      "id": "DC-dee6fe8a14c2"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 102,
+      "id": "DC-dee6fe8a14c2"
+    },
+    {
+      "path": "catalog/source_attributions_release.json",
+      "line": 0,
+      "id": "hugcdn2014_oxi"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-dee6fe8a14c2",
+      "dataset_id": "DC-dee6fe8a14c2",
+      "title": "APNEA HRV+SPO2 DATASET ",
+      "source_url": "https://data.mendeley.com/datasets/cdxs63gdzc/1",
+      "status": "ALIAS_EXISTING_HUGCDN_SOURCE_MISSING_RESPIRATORY_QUARTET",
+      "previous_license_note": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "current_verified_conclusion": "Official Mendeley cdxs63gdzc.1 describes83 ECG/SpO2 recordings with minute labels, not the required respiratory quartet. Newly checked GitHub mirror contains83 RR/SAT/LABELS triplets; three C1 MAT bodies show cell-based RR and saturation exports with separate labels. Only the representative C1 triplet was decoded; no additional original cohort or all83 quality validation is claimed.",
+      "previous_limitations": "APNEA HRV+SPO2 / HuGCDN2014-OXI archive has exactly 83 MAT in each of LABELS, RR and SAT (249 total). RR is derived heart timing, not a demonstrated raw ECG file; SAT is named oxygen saturation. Description identifies 83 subjects and minute-level apnea labels. Relationship/possible overlap with the 77-subject HuGCDN2014 HRV deposit needs checking before combining cohorts.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/worklist.jsonl",
+          "source_url": "https://data.mendeley.com/datasets/cdxs63gdzc/1",
+          "meaning": "Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition."
+        },
+        {
+          "path": "catalog/event2000/evidence/round157_training_v2_source_reviews.json",
+          "scope": "Official Mendeley description and separately pinned GitHub manifest/native C1 schema reviewed; original Mendeley archive was not downloaded in this round."
+        }
+      ],
+      "canonical_dataset_id": "hugcdn2014_oxi"
+    },
+    {
+      "record_id": "DC-dee6fe8a14c2",
+      "title": "APNEA HRV+SPO2 DATASET ",
+      "source_url": "https://data.mendeley.com/datasets/cdxs63gdzc/1",
+      "doi": "10.17632/cdxs63gdzc.1",
+      "verdict": "rr_spo2_labels_members_listed",
+      "reason": "APNEA HRV+SPO2 / HuGCDN2014-OXI archive has exactly 83 MAT in each of LABELS, RR and SAT (249 total). RR is derived heart timing, not a demonstrated raw ECG file; SAT is named oxygen saturation. Description identifies 83 subjects and minute-level apnea labels. Relationship/possible overlap with the 77-subject HuGCDN2014 HRV deposit needs checking before combining cohorts.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    },
+    {
+      "dataset_id": "hugcdn2014_oxi",
+      "title": "APNEA HRV+SPO2 DATASET",
+      "source_url": "https://data.mendeley.com/datasets/cdxs63gdzc/1",
+      "version_doi": "10.17632/cdxs63gdzc.1",
+      "license_spdx_or_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_attribution": "Juliá-Serdá G, Navarro-Esteva J, Ravelo-García AG. (2023). APNEA HRV+SPO2 DATASET, version 1. Mendeley Data. https://doi.org/10.17632/cdxs63gdzc.1",
+      "creators": [
+        "Gabriel Juliá-Serdá",
+        "Javier Navarro-Esteva",
+        "Antonio G. Ravelo-García"
+      ]
+    }
+  ]
+}

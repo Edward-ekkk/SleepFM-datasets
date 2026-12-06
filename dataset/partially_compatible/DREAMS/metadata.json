@@ -1,0 +1,86 @@
+{
+  "source_id": "DREAMS",
+  "folder_id": "DREAMS",
+  "title": "DREAMS Databases",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DREAMS/README.md",
+  "source_urls": [
+    "https://doi.org/10.5281/zenodo.2650141",
+    "https://zenodo.org/record/2650142"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 12,
+      "id": "DC-7bbc0fe553b7"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 54,
+      "id": "DC-7bbc0fe553b7"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-7bbc0fe553b7",
+      "dataset_id": "DREAMS",
+      "title": "DREAMS Databases",
+      "source_url": "https://doi.org/10.5281/zenodo.2650141",
+      "status": "HOLD_ND3_LICENSE_AND_CURRENT_WINDOW_DEDUP_GATES",
+      "previous_license_note": "Official CC-BY-NC-ND3.0; unofficial mirror license label is not authoritative.",
+      "current_verified_conclusion": "Official current release still supplies CC-BY-NC-ND3.0 and the same full license text. No new provider permission resolving the existing transformed-workflow gate was found. Existing twelve-original native inspection remains valid evidence, but does not establish CURRENT quality/dedup or v2 admission. This is an unresolved use-scope gate, not a blanket claim that all numerical processing is prohibited.",
+      "previous_limitations": "Earlier review concerned other DREAMS subsets; the12whole-night Apnea originals were independently acquired in this review.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/dreams_apnea_archive_inventory.json",
+          "meaning": "OfficialMD5 fullarchive verified;12EDF layouts and37member hashes. Headers contain NAF1/SAO2/VTH/VAB. No final waveform, label-clock or duplicate admission."
+        },
+        {
+          "source_url": "https://creativecommons.org/faq/#when-is-my-use-considered-an-adaptation",
+          "meaning": "Official FAQ read 2026-11-30; no assumption that ND3.0 permits private adapted exports."
+        },
+        {
+          "path": "catalog/event2000/evidence/dreams_all12_unmodified_native_QC.json",
+          "meaning": "All native quartet samples and original event tables read; scalar QC only, no transformed signal, no model/dedup admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/dreams_native_time_definition_review.json",
+          "meaning": "Author DOCX hash and exact paragraph locations establish relative seconds and5second staging;9extra terminal values are not stretched into EDF time."
+        },
+        {
+          "path": "catalog/event2000/evidence/round127_existing_source_gate_rechecks.json",
+          "meaning": "CC official legalcode permits necessary technical changes to reproduce in other media/formats; FAQ distinguishes pre-4.0 ND from 4.0 private-adaptation permission. These pages do not resolve whether the specific CURRENT signal transformations fall within that narrow format permission or otherwise require adaptation rights. Source-only publication by itself does not establish that permission. Prior HOLD remains; no transformed DREAMS payload or new admission generated. This is an unresolved release gate, not a categorical legal conclusion that all numeric preprocessing is prohibited."
+        },
+        {
+          "path": "catalog/event2000/evidence/round152_training_v2_source_reviews.json",
+          "scope": "Current official release page and full16125-byte license file, publisher MD5 and SHA256 checked. No repeat waveform download, transformed export or legal-clearance claim."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-7bbc0fe553b7",
+      "title": "The DREAMS Databases and Assessment Algorithm",
+      "source_url": "https://zenodo.org/record/2650142",
+      "doi": "10.5281/zenodo.2650142",
+      "verdict": "archive_contents_unverified",
+      "reason": "Repository lists compressed containers; filenames/descriptions do not establish original waveforms, labels or independence.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-nc-nd-3.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

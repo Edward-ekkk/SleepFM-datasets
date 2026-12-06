@@ -1,0 +1,170 @@
+{
+  "source_id": "PHYSIONET_2018",
+  "folder_id": "PHYSIONET_2018",
+  "title": "PhysioNet Challenge 2018",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/PHYSIONET_2018/README.md",
+  "source_urls": [
+    "https://physionet.org/content/challenge-2018/1.0.0/",
+    "https://github.com/nemarDatasets/nm000225",
+    "https://nemar.org/dataset/nm000225"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 978,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1,
+      "id": "DC-c0e8466a762d"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 242,
+      "id": "GITHUB-nemarDatasets/nm000225"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 35,
+      "id": "DC-c0e8466a762d"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-c0e8466a762d",
+      "dataset_id": "PHYSIONET_2018",
+      "title": "PhysioNet Challenge 2018",
+      "source_url": "https://physionet.org/content/challenge-2018/1.0.0/",
+      "status": "TRAINING_V2_RESCREENED",
+      "previous_license_note": "ODC Attribution1.0",
+      "current_verified_conclusion": "Historical one-window admission superseded. Current v2 source count=978; immutable record registry is authoritative; do not sum duplicate source worklist rows.",
+      "previous_limitations": "只把有真值的训练记录作为已标注候选；不能把1985当已核人数；标签任务与挑战arousal目标区分",
+      "next_step": "Keep admitted registry authoritative. New repairs need a specific unsolved defect and changed evidence; no unchanged full-QC rerun or duplicate new-acquisition credit.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "kind": "official_record_directory",
+          "url": "https://physionet-open.s3.amazonaws.com/challenge-2018/1.0.0/RECORDS",
+          "sha256": "d878adb9c4b7576d93a029ddb091fb134564cf8e2062026764711f8549a10c44"
+        },
+        {
+          "kind": "official_checksum_manifest",
+          "url": "https://physionet-open.s3.amazonaws.com/challenge-2018/1.0.0/SHA256SUMS.txt",
+          "sha256": "3af34948bcee480d4e34d6ed556f2e832e5234ddb17a4b0f964f0b28ddc47e8b"
+        },
+        {
+          "kind": "organizer_primary_paper_respiratory_channels",
+          "url": "https://archive.physionet.org/challenge/2018/papers/CinC2018-049.pdf",
+          "note": "Organizer paper distinguishes chin EMG from two respiratory channels ABD/CHEST; website wording differs."
+        },
+        {
+          "path": "catalog/event2000/evidence/physionet2018_pilot_proof.json",
+          "meaning": "Native integrity and actual CURRENT math/CPU pilot only; no dedup or admission claimed."
+        },
+        {
+          "path": "catalog/event2000/evidence/baseline_cache_integrity_summary.json",
+          "meaning": "Full four-channel fingerprints equal prior5542-record audit; this is comparison-cache integrity only, not a completed new duplicate screen."
+        },
+        {
+          "path": "experiment_ready/EXPERIMENT_INDEX.json",
+          "meaning": "Two100-record batches published and all400LFSobjects independently downloaded and SHA256verified."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b002/publication_verification.json",
+          "meaning": "91 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b003/publication_verification.json",
+          "meaning": "100 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b004/publication_verification.json",
+          "meaning": "100 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b005/publication_verification.json",
+          "meaning": "100 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b006/publication_verification.json",
+          "meaning": "100 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b007/publication_verification.json",
+          "meaning": "100 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b008/publication_verification.json",
+          "meaning": "100 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b009/publication_verification.json",
+          "meaning": "86 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_physionet_b010/publication_verification.json",
+          "meaning": "16 original records published with all-object independent network readback."
+        },
+        {
+          "path": "catalog/event2000/evidence/completed_physionet_psgaudio_source_inventory.json",
+          "meaning": "All original source records reconciled with published canonical admissions and unresolved holds."
+        }
+      ]
+    },
+    {
+      "work_id": "GITHUB-nemarDatasets/nm000225",
+      "dataset_id": "SOURCE_nemarDatasets_nm000225",
+      "title": "nemarDatasets/nm000225",
+      "source_url": "https://github.com/nemarDatasets/nm000225",
+      "status": "ALIAS_PHYSIONET_2018_TRAIN_AND_UNLABELED_TEST",
+      "current_verified_conclusion": "Current primary NEMAR v1.1.0 landing still separates994 annotated PhysioNet2018 training subjects from989 signals-only test subjects. Advertised1983 total and the BIDS/Zarr conversion do not add event-supervised originals.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_source_round13_rechecks.json",
+          "meaning": "Author README blob 635583d873d1ab54541effe01cee864740ecb393 explicitly separates 994 annotated training records and 989 test records without annotations. Mirror adds zero distinct labeled acquisitions."
+        },
+        {
+          "path": "catalog/event2000/evidence/round170_training_v2_source_reviews.json",
+          "scope": "Current primary catalog and source identity; no full converted manifest, waveform or label bodies downloaded this round."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.82901/nemar.nm000225",
+          "source_url": "https://nemar.org/dataset/nm000225",
+          "basis": "DataCite identifies the existing PhysioNet2018 training source in NEMAR, not additional originals.",
+          "evidence": "catalog/event2000/evidence/round183_channel_discovery_and_aliases.json",
+          "added_round": 183
+        },
+        {
+          "doi": "10.82901/nemar.nm000225.v1.1.0",
+          "source_url": "https://nemar.org/dataset/nm000225?v=v1.1.0",
+          "basis": "Same existing NEMAR conversion version, training/test source distinction retained.",
+          "evidence": "catalog/event2000/evidence/round183_channel_discovery_and_aliases.json",
+          "added_round": 183
+        }
+      ]
+    },
+    {
+      "record_id": "DC-c0e8466a762d",
+      "title": "PhysioNet 2018 Challenge: Sleep Arousal Detection PSG (Training)",
+      "source_url": "https://nemar.org/dataset/nm000225",
+      "doi": "10.82901/nemar.nm000225",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "原站页面/元数据已读，当前未取得可确认数据文件清单；不据此断定无数据",
+      "access": "unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "source_id": "DC-7a8559b9f210",
+  "folder_id": "DC-7a8559b9f210",
+  "title": "Sleep Apnea Detection from Respiratory Sounds: Dataset Documentation",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DC-7a8559b9f210/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/wrf77nvb8z/1"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 405,
+      "id": "DC-7a8559b9f210"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 235,
+      "id": "DC-7a8559b9f210"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-7a8559b9f210",
+      "dataset_id": "DC-7a8559b9f210",
+      "title": "Sleep Apnea Detection from Respiratory Sounds: Dataset Documentation",
+      "source_url": "https://data.mendeley.com/datasets/wrf77nvb8z/1",
+      "status": "EXCLUDED_AUDIO_FEATURES_RESULTS_REPOSITORY",
+      "current_verified_conclusion": "Current author Mendeley landing page still describes processed acoustic features, weights and numerical results, excludes raw audio and points to the existing PSG-Audio derivative GitHub project. No new native respiratory quartet release established.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round68_source_reviews.json",
+          "meaning": "Author states raw audio is held in a separate GitHub project; this release contains processed feature/result workbooks, documentation and other computational artifacts. Neither original respiratory quartet nor a shared manual event clock is established. File bodies were not decoded."
+        },
+        {
+          "path": "catalog/event2000/evidence/round163_training_v2_source_reviews.json",
+          "scope": "Current official landing page description read; file bodies not re-downloaded."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-7a8559b9f210",
+      "title": "Sleep Apnea Detection from Respiratory Sounds: Dataset Documentation",
+      "source_url": "https://data.mendeley.com/datasets/wrf77nvb8z/1",
+      "doi": "10.17632/wrf77nvb8z.1",
+      "verdict": "tabular_files_listed_needs_content_review",
+      "reason": "Manifest lists tables; these may contain summaries, labels, features or time series. Raw waveform presence is not established.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

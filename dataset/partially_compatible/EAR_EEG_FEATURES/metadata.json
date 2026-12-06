@@ -1,0 +1,67 @@
+{
+  "source_id": "EAR_EEG_FEATURES",
+  "folder_id": "EAR_EEG_FEATURES",
+  "title": "Ear-EEG Sleep Monitoring Feature data",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/EAR_EEG_FEATURES/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/dj6ph9k53p/1"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 65,
+      "id": "DC-897b1b5d2a08"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 70,
+      "id": "DC-897b1b5d2a08"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-897b1b5d2a08",
+      "dataset_id": "EAR_EEG_FEATURES",
+      "title": "Ear-EEG Sleep Monitoring Feature data",
+      "source_url": "https://data.mendeley.com/datasets/dj6ph9k53p/1",
+      "status": "EXCLUDED_EAR_EEG_FEATURES_NO_RESPIRATORY_WAVEFORMS",
+      "previous_license_note": "CC BY4.0",
+      "current_verified_conclusion": "The deposit contains computed ear-EEG features, sleep-stage labels and ear-device availability for 80 nights, not native respiratory four-channel recordings.",
+      "previous_limitations": "无原始波形；特征算法/窗口应按论文复现，不作为独立外部测试集",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+          "meaning": "The deposit contains computed ear-EEG features, sleep-stage labels and ear-device availability for 80 nights, not native respiratory four-channel recordings."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-897b1b5d2a08",
+      "title": "Ear-EEG Sleep Monitoring Feature data ",
+      "source_url": "https://data.mendeley.com/datasets/dj6ph9k53p/1",
+      "doi": "10.17632/dj6ph9k53p.1",
+      "verdict": "derived_or_analysis_only",
+      "reason": "Ear-EEG Sleep Monitoring Feature data is explicitly an export of calculated features for 80 nights with labels, not a new raw ear-EEG waveform dataset. The MAT file was listed/prefix-checked but its matrix contents were not opened.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

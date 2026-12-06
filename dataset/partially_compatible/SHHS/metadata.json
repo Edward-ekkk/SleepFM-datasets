@@ -1,0 +1,81 @@
+{
+  "source_id": "SHHS",
+  "folder_id": "SHHS",
+  "title": "Sleep Heart Health Study",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SHHS/README.md",
+  "source_urls": [
+    "https://sleepdata.org/datasets/shhs",
+    "https://physionet.org/content/shhpsgdb/"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 58,
+      "id": "SHHS"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 111,
+      "id": "DC-51be8f9f4d14"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 79,
+      "id": "DC-51be8f9f4d14"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "SHHS",
+      "dataset_id": "SHHS",
+      "title": "Sleep Heart Health Study",
+      "source_url": "https://sleepdata.org/datasets/shhs",
+      "status": "EXCLUDED_EXISTING_BASELINE",
+      "previous_license_note": "NSRR DAUA",
+      "previous_limitations": "缺失/转换错误使XML事件不一定匹配汇总；去饱和时点可失真；不得把重镜像当新增测试队列",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": []
+    },
+    {
+      "work_id": "DC-51be8f9f4d14",
+      "dataset_id": "DC-51be8f9f4d14",
+      "title": "Sleep Heart Health Study Polysomnography Database",
+      "source_url": "https://physionet.org/content/shhpsgdb/",
+      "status": "ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS",
+      "previous_license_note": "license. License Open Data Commons Attribution License v1.0 Discovery DOI (v1.0.0) 10.13026/C2MK5F Topics polysomnogram multiparameter sleep Cited by 1 publication Project Views Current Version 923 All Versions 923 View Details",
+      "current_verified_conclusion": "Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition.",
+      "previous_limitations": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/worklist.jsonl",
+          "source_url": "https://physionet.org/content/shhpsgdb/",
+          "meaning": "Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition."
+        }
+      ],
+      "canonical_dataset_id": "SHHS"
+    },
+    {
+      "record_id": "DC-51be8f9f4d14",
+      "title": "Sleep Heart Health Study Polysomnography Database",
+      "source_url": "https://physionet.org/content/shhpsgdb/",
+      "doi": "10.13026/c2mk5f",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": "license. License Open Data Commons Attribution License v1.0 Discovery DOI (v1.0.0) 10.13026/C2MK5F Topics polysomnogram multiparameter sleep Cited by 1 publication Project Views Current Version 923 All Versions 923 View Details",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

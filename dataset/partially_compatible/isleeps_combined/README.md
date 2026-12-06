@@ -1,0 +1,57 @@
+# Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
+
+归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+
+| 项目 | 当前记录 |
+|---|---|
+| 来源标识 | `isleeps_combined` |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
+| 尚缺条件 | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
+| 历史质量候选 | 31 条；不等于最终准入数量 |
+| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
+| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+
+## 来源与访问
+
+- [来源入口 1](https://figshare.com/articles/dataset/iSLEEPS_Polysomnography_Dataset_for_Sleep_Analysis_in_Indian_Ischemic_Stroke_Patients/29253068/2)
+- [来源入口 2](https://zenodo.org/doi/10.5281/zenodo.14873844)
+
+许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+
+## 采集内容与目前用途
+
+印度缺血性卒中患者 PSG；EDF 配专家 Excel 事件及分期。
+
+**未完全符合的原因：**跨平台镜像不重复计；SN28 是 SN15 的别名。来源内各记录的时长和信号质量不同，历史 31 条质量候选仍待终审。
+
+**可以研究的方向：**卒中人群外部评估、同夜气流传感器比较；按已核参考子集报告 AHI。
+
+## 已有通道证据
+
+| 模型输入 | 已核实的原始名称/类型 | 原生 Hz |
+|---|---|---:|
+| Flow | Flow Th（热敏） | 32 |
+| SpO2 | SPO2 | 4 |
+| Thor | Thorax / RIP Thorax | 32 |
+| Abdo | Abdomen / RIP Abdomen | 32 |
+
+这里只描述历史已核子集，不能推广到整个发布。模型始终是气流、SpO2、胸带、腹带四路；来源原生存储频率与统一重采样率不是一回事。
+
+## 读取、时间轴、标签及去重
+
+[逐来源详细说明与读取代码](../../experiment_ready/datasets/isleeps_combined/README.md)。旧文档中的历史准入数字须结合当前暂停状态解读。
+
+训练完整门槛：32 Hz、80 秒四通道上下文、10 秒目标；至少 4 小时不重复有效监督、1,440 窗、输入覆盖 ≥80%、已知标签比例 ≥80%，并完成原件、时钟、模型读取和完整去重审查。专项外部评估可使用另外明确核验的子集，不能替代全库训练准入。
+
+## 已有逐项结论
+
+- **ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS**：Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition.
+- **ALIAS_EXISTING_SOURCE_NOT_ADDITIONAL_RECORDS**：Primary DOI/source identifies an already reviewed cohort or existing baseline; alternate landing page or subset is not a new acquisition.
+
+原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+
+## 后续处理
+
+先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
+
+[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)

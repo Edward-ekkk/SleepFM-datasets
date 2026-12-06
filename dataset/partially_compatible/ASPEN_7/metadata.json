@@ -1,0 +1,100 @@
+{
+  "source_id": "ASPEN_7",
+  "folder_id": "ASPEN_7",
+  "title": "ASPEN wearable sleep recordings",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/ASPEN_7/README.md",
+  "source_urls": [
+    "https://doi.org/10.6084/m9.figshare.33399838"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 161,
+      "id": "PRIMARY-ASPEN_FIGSHARE33399838"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 963,
+      "id": "PRIMARY-ASPEN_FIGSHARE_33399838"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-ASPEN_FIGSHARE33399838",
+      "dataset_id": "ASPEN_7",
+      "title": "ASPEN wearable sleep recordings",
+      "source_url": "https://doi.org/10.6084/m9.figshare.33399838",
+      "status": "EXCLUDED_NO_PSG_OR_ANNOTATIONS_AND_DUPLICATE_EXPORT",
+      "current_verified_conclusion": "Author DOI metadata explicitly describes seven wearable WFDB recordings with no annotations and no reference PSG in the deposit. This is the known ASPEN source under another repository DOI, not seven additional recordings.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/aspen_public_source_and_duplicate_review.json",
+          "source_url": "https://doi.org/10.6084/m9.figshare.33399838",
+          "meaning": "All seven native headers and the source release description were checked. Author explicitly excludes annotations and clinical PSG. Two complete DAT files (G-ID005 and G-ID007) have identical SHA256, while their headers differ; G-ID005 extent is inconsistent with its data file. No missing-channel synthesis or label imputation."
+        },
+        {
+          "path": "catalog/event2000/evidence/round124_alias_and_clock_rechecks.json",
+          "meaning": "Author DOI metadata explicitly describes seven wearable WFDB recordings with no annotations and no reference PSG in the deposit. This is the known ASPEN source under another repository DOI, not seven additional recordings."
+        },
+        {
+          "path": "catalog/event2000/evidence/round137_primary_source_reviews.json",
+          "meaning": "University metadata repeats the same ASPEN7-person wearable release already reviewed under Figshare33399838. It explicitly excludes reference PSG and annotations. Repository entry/DOI is not another7 original records."
+        },
+        {
+          "path": "catalog/event2000/evidence/round222_training_v2_source_reviews.json",
+          "scope": "Full publisher HTML and current23file Figshare33399838 manifest confirm the already-reviewed seven-person ASPEN wearable source. Native PSG and annotations explicitly omitted. Paper future PhysioNet wording does not establish a second release; actual Figshare link binds this paper to existing source. Prior seven-header proof and G-ID005/G-ID007 complete-DAT duplicate/extent issue retained, not re-downloaded or newly discovered."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.26183/j6by-k507",
+          "source_url": "https://research-data.westernsydney.edu.au/published/6d1e2380a68c11f181b09bbd9c072375",
+          "basis": "University author metadata describes the already-reviewed ASPEN seven-person wearable release, explicitly omits Compumedics PSG and annotations; prior round137 evidence.",
+          "evidence": "catalog/event2000/evidence/round182_alias_bindings.json",
+          "added_round": 182
+        },
+        {
+          "work_id": "PRIMARY-ASPEN_FIGSHARE33399838",
+          "source_url": "https://www.mdpi.com/2413-4155/8/9/233",
+          "doi": "10.3390/sci8090233",
+          "finding": "Full publisher HTML and current23file Figshare33399838 manifest confirm the already-reviewed seven-person ASPEN wearable source. Native PSG and annotations explicitly omitted. Paper future PhysioNet wording does not establish a second release; actual Figshare link binds this paper to existing source. Prior seven-header proof and G-ID005/G-ID007 complete-DAT duplicate/extent issue retained, not re-downloaded or newly discovered.",
+          "scope": "Current full primary metadata and paper binding only; no repeat native waveform check."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-ASPEN_FIGSHARE_33399838",
+      "dataset_id": "ASPEN_33399838",
+      "title": "ASPEN wearable sleep physiology dataset",
+      "source_url": "https://doi.org/10.6084/m9.figshare.33399838",
+      "status": "EXCLUDED_NO_REFERENCE_PSG_OR_EVENT_ANNOTATIONS",
+      "current_verified_conclusion": "Primary ASPEN paper describes seven volunteers and links the already reviewed Figshare33399838 release. This is not a new source; prior all-seven-header proof and omission of reference PSG/event labels remain unresolved.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round152_training_v2_source_reviews.json",
+          "scope": "Publisher paper and full Figshare metadata/23-file manifest inspected; all seven headers and info.txt fully downloaded and publisher MD5 checked. No DAT waveform downloaded. University landing page returned403; independently linked author Figshare release was normally public."
+        },
+        {
+          "path": "catalog/event2000/evidence/round162_training_v2_source_reviews.json",
+          "scope": "Full primary paper availability/usage sections reviewed; prior Figshare manifest/header checks retained, no repeat waveform download."
+        }
+      ],
+      "canonical_work_id": "PRIMARY-ASPEN_FIGSHARE33399838"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_Centurix_djmed",
+  "folder_id": "SOURCE_Centurix_djmed",
+  "title": "Centurix/djmed",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_Centurix_djmed/README.md",
+  "source_urls": [
+    "https://github.com/Centurix/djmed"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1098,
+      "id": "GITHUB-Centurix/djmed"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Centurix/djmed",
+      "dataset_id": "SOURCE_Centurix_djmed",
+      "title": "Centurix/djmed",
+      "source_url": "https://github.com/Centurix/djmed",
+      "status": "HOLD_CPAP_DEVICE_LOGS_NO_QUARTET_OR_MANUAL_REFERENCE",
+      "current_verified_conclusion": "Complete 428-file tree includes 394 BYS CPAP/APAP device files. README describes device pressure/leak/event flags and optional oximetry; it does not establish Thor/Abdo or manual PSG event truth. BYS bodies were not downloaded or decoded, and file count is not treated as a count of independent PSG nights.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round162_training_v2_source_reviews.json",
+          "scope": "Complete pinned Git tree and hash-verified full documentation; additional decoded arrays, CSVs or archive directories only where explicitly stated. No third-party code, models or notebooks executed. BYS device files not decoded. No new native-waveform or person dedup claimed."
+        }
+      ]
+    }
+  ]
+}

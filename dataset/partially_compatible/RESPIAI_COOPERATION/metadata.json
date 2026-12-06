@@ -1,0 +1,49 @@
+{
+  "source_id": "RESPIAI_COOPERATION",
+  "folder_id": "RESPIAI_COOPERATION",
+  "title": "Respi.AI abdominal patch with clinical PSG reference",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/RESPIAI_COOPERATION/README.md",
+  "source_urls": [
+    "https://www.respiai.com/data"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 631,
+      "id": "PRIMARY-RESPIAI_COOPERATION"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-RESPIAI_COOPERATION",
+      "dataset_id": "RESPIAI_COOPERATION",
+      "title": "Respi.AI abdominal patch with clinical PSG reference",
+      "source_url": "https://www.respiai.com/data",
+      "status": "EXCLUDED_PROVIDER_REQUIRES_RESEARCH_COOPERATION_OR_DUA",
+      "current_verified_conclusion": "Current provider page still requires authorized institutional cooperation or a signed data-use agreement for subsets. Marketing counts and accuracy claims are not independently verified or counted.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round114_source_reviews.json",
+          "meaning": "Provider describes abdominal patch signals and PSG reference comparisons, but states authorized researcher access, institutional cooperation and agreements for dataset subsets. No application-free original download is offered on the reviewed data page. Marketing sample/performance claims were not independently verified and are not record counts."
+        },
+        {
+          "path": "catalog/event2000/evidence/round163_training_v2_source_reviews.json",
+          "scope": "Current provider data/access page reviewed; no access request, contact or raw download."
+        }
+      ]
+    }
+  ]
+}

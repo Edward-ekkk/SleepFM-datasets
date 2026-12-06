@@ -1,0 +1,272 @@
+{
+  "source_id": "PSG_AUDIO",
+  "folder_id": "PSG_AUDIO",
+  "title": "PSG-Audio",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/PSG_AUDIO/README.md",
+  "source_urls": [
+    "https://doi.org/10.11922/sciencedb.00345",
+    "https://api.figshare.com/v2/articles/14611581",
+    "https://www.scidb.cn/en/detail?dataSetId=778740145531650048"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 19,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 2,
+      "id": "DC-8a4d5d520925"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 840,
+      "id": "PRIMARY-PSGAUDIO_LEGACY18"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1302,
+      "id": "PRIMARY-FIGSHARE_PSG_AUDIO_METADATA14611581"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 41,
+      "id": "DC-8a4d5d520925"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-8a4d5d520925",
+      "dataset_id": "PSG_AUDIO",
+      "title": "PSG-Audio",
+      "source_url": "https://doi.org/10.11922/sciencedb.00345",
+      "status": "TRAINING_V2_RESCREENED",
+      "previous_license_note": "论文CC BY4.0；实际数据下载条款本轮未确认",
+      "current_verified_conclusion": "19unique original records pass strict quality:4pressure15thermal. Same original file sets, full manual masks and grouping preserved; no additional acquisitions. Complete waveform dedup/source/wrapper readers and anonymous payload publication verified.",
+      "previous_limitations": "论文确认内容；ScienceDB DOI本轮接口未解析成功，未见完整可下载清单，不宣称已取回",
+      "next_step": "Keep admitted registry authoritative. New repairs need a specific unsolved defect and changed evidence; no unchanged full-QC rerun or duplicate new-acquisition credit.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/psgaudio_pilot_proof.json",
+          "meaning": "One canonical night: thermal view0valid windows HOLD; pressure view9CURRENT windows and CPU pass; not admitted and not two records."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_b000/publication_verification.json",
+          "meaning": "50 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_b001/publication_verification.json",
+          "meaning": "50 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_b002/publication_verification.json",
+          "meaning": "50 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_b003/publication_verification.json",
+          "meaning": "50 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_b004/publication_verification.json",
+          "meaning": "50 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_b005/publication_verification.json",
+          "meaning": "15 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_b006/publication_verification.json",
+          "meaning": "9 original records published with all-object independent network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_b007/publication_verification.json",
+          "meaning": "1 original records published with all-object independent network readback."
+        },
+        {
+          "path": "catalog/event2000/evidence/completed_physionet_psgaudio_source_inventory.json",
+          "meaning": "All original source records reconciled with published canonical admissions and unresolved holds."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_legacy_b000/publication_verification.json",
+          "meaning": "1 additional original V1 night passed native/CURRENT/full bounded dedup/final reader and all-object network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_legacy_b001/publication_verification.json",
+          "meaning": "1 additional original V1 night passed native/CURRENT/full bounded dedup/final reader and all-object network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_legacy_b002/publication_verification.json",
+          "meaning": "1 additional original V1 night passed native/CURRENT/full bounded dedup/final reader and all-object network readback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_legacy_b003/publication_verification.json",
+          "meaning": "1 additional original V1 night passed native/CURRENT/full bounded dedup/final reader and all-object network readback."
+        },
+        {
+          "path": "catalog/event2000/evidence/round142_psgaudio_supervision_correction.json",
+          "meaning": "Five V3 event references withdrawn after originalRMLre-audit; signal admission retained."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_legacy_b004/publication_verification.json",
+          "meaning": "Oneadditionaloriginal V1night passed allgates and fullnetworkreadback."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_legacy_b005/publication_verification.json",
+          "meaning": "One additional original V1 night passed all gates and full network readback; quality-limited use is explicit."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_legacy_b006/publication_verification.json",
+          "meaning": "One additional original V1 night passed all gates and full network readback; native quality masks remain applied."
+        },
+        {
+          "path": "experiment_ready/event2000_psgaudio_legacy_b007/publication_verification.json",
+          "meaning": "One additional original V1 night passed all gates and independent network readback; original quality/coverage masks remain applied."
+        },
+        {
+          "path": "catalog/event2000/evidence/round159_full_native_CURRENT_review.json",
+          "scope": "Fresh full original EDF/RML MD5 and SHA256 validation, all four native channels rebuilt, all segment clocks and independent decoder probes checked. Actual CURRENT math checked every normalized sample/input start/target; first,middle,last/class CPU probes, not all-window forward or model training. Dedup, final source reader, explicit selection revision and verified publication remain required."
+        },
+        {
+          "path": "catalog/event2000/evidence/round160_cache_isolation_fix.md",
+          "scope": "Derived-cache isolation repair and real two-adaptation regression; no rawsource/publicpayload changes, no completed duplicatePASS or goalcount increment."
+        },
+        {
+          "path": "catalog/event2000/evidence/round161_thermal_admission.md",
+          "scope": "15same-original thermal adaptations pass fixed quality, native clock, exact manual mask lineage, dedup, source/wrapper readers and anonymous payload publication."
+        },
+        {
+          "path": "catalog/event2000/evidence/round190_psg_audio_hold_bounds_reconciliation.json",
+          "scope": "Read-only current-held/revision reconciliation; not fresh raw acquisition or new admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round197_primary_alias_scope.json",
+          "scope": "ApneaWhisper DataAvailability link resolved via official ScienceDB Croissant to PSG-Audio DOI10.11922/sciencedb.00345. The described212patient release is existing source, not new data. No unchanged original payload redownload or new count; original uncleaned manual RML remains authoritative."
+        },
+        {
+          "path": "catalog/event2000/evidence/round202_primary_content_scope.json",
+          "scope": "Article explicitly reuses PSG-Audio and links the existing official ScienceDB dataset identifier778740145531650048, stating no additional unpublished data. Its reported287 subjects and derived respiratory-cycle predictions are not a new original-file manifest or manual event truth. No extra record count or new waveform dedup claimed."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.6084/m9.figshare.14611581.v1",
+          "source_url": "https://api.figshare.com/v2/articles/14611581",
+          "basis": "Full official data.json explicitly names ScienceDB00345 repository DOI; metadata-only release.",
+          "evidence": "catalog/event2000/evidence/round188_attachment_format_scope.json",
+          "added_round": 188
+        },
+        {
+          "source_url": "https://www.scidb.cn/en/detail?dataSetId=778740145531650048",
+          "doi": "10.11922/sciencedb.00345",
+          "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12506788/",
+          "scope": "ApneaWhisper DataAvailability link resolved via official ScienceDB Croissant to PSG-Audio DOI10.11922/sciencedb.00345. The described212patient release is existing source, not new data. No unchanged original payload redownload or new count; original uncleaned manual RML remains authoritative."
+        },
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567477/",
+          "doi": "10.3390/s25206282",
+          "scope": "Article explicitly reuses PSG-Audio and links the existing official ScienceDB dataset identifier778740145531650048, stating no additional unpublished data. Its reported287 subjects and derived respiratory-cycle predictions are not a new original-file manifest or manual event truth. No extra record count or new waveform dedup claimed.",
+          "canonical_dataset_id": "PSG_AUDIO",
+          "new_original_records": 0
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-PSGAUDIO_LEGACY18",
+      "dataset_id": "PRIMARY-PSGAUDIO_LEGACY18",
+      "title": "PRIMARY-PSGAUDIO_LEGACY18",
+      "source_url": "https://doi.org/10.11922/sciencedb.00345",
+      "status": "TRAINING_V2_RESCREENED",
+      "current_verified_conclusion": "Historical one-window admission superseded. Current v2 source count=0; immutable record registry is authoritative; do not sum duplicate source worklist rows.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round136_psgaudio_legacy18_candidate_review.json",
+          "meaning": "Official V1/V2 inventories expose18 older record folders outside previous V3 scope:96EDF parts plus18originalRML,61,452,041,546bytes. V1/V2 hashes match each other; none of114 selected files matches existing V3 MD5.40mirror annotations downloaded/parsed,12originalRML identities verified;6original references remain required. Official download probes return504/read timeouts, including V3 control. No header/full-record/CURRENT/waveform-dedup admission yet."
+        },
+        {
+          "path": "catalog/event2000/evidence/round137_next_original_queue.json",
+          "meaning": "All18 original RMLs are MD5/size verified and parsed:14metadata passes,4holds. OneV1EDF complete header retrieved206,20channels including respiratory quartet labels.8candidate nights/48objects/24.87GB are downloading; complete native/CURRENT/dedup admissions remain0. Official equal-MD5 V2 alias recovered1167original RML;1079chunk002 recovery is running.6additional metadata-pass nights are queued."
+        },
+        {
+          "path": "catalog/event2000/evidence/round138_progress_and_queue.json",
+          "meaning": "All18original RMLs verified;16metadata pass/2missing-manual-stage holds.2nights fully downloaded/native/CURRENT-pass;1079published and counted once in canonicalPSG_AUDIO.1141full screen phases complete, final review and publication pending.8original nights actively downloading; disjoint next8sequenced. No metadata-only counts."
+        },
+        {
+          "path": "catalog/event2000/evidence/round139_progress_and_queue.json",
+          "meaning": "18original RMLs verified;16metadata pass/2manual-stage holds.1079and1141published after fullnative/CURRENT/boundedwaveformdedup/finalreader/LFSverification; counted under canonicalPSG_AUDIO.1141retains13known-negativewindows only.1004fulloriginaldownload complete, native/CURRENTvalidation pending at snapshot. First8acquisition and separate next8queue live."
+        },
+        {
+          "path": "catalog/event2000/evidence/round140_progress_and_queue.json",
+          "meaning": "18 original RML files verified,16 metadata pass/2 holds. Three unique legacy nights1079,1141,1004 published after native/CURRENT/dedup/final-reader/LFS checks.1004 retains10 input and9 supervised windows (6 negative,3 positive).15 original candidates remain unadmitted. Four existing acquisition/validation/coordinator jobs confirmed live."
+        },
+        {
+          "path": "catalog/event2000/evidence/round141_progress_and_queue.json",
+          "meaning": "Four original legacy nights1079,1141,1004,1053published after all native/CURRENT/dedup/finalreader/LFS gates.1053retains38inputs and32known-negative supervisedwindows; positive detection cannot be independently evaluated from these retained windows.14original candidates remain unadmitted;16annotation metadata pass/2holds overall. Existing first8download and next8coordinator plusnative/screen watchers live."
+        },
+        {
+          "path": "catalog/event2000/evidence/round142_psgaudio_supervision_correction.json",
+          "meaning": "Four legacy originals remain event admitted. Fifth complete candidate1184 passes waveform/CURRENT/bounded dedup but original214respiratory events allMachine=true; human respiratory review of remaining intervals is not established. HOLD event supervision. Running candidate math PASS alone is not admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round143_legacy18_respiratory_provenance.json",
+          "meaning": "All18original RML hashes and full CURRENT seven-type manual-event provenance checked. Four already admitted;14unadmitted include fourmanual-provenance holds1030,1032,1051,1184 and10eligible acquisition candidates. Next8waiting queue replaced by verified next7without1030; first8writers retained.1012failed EDF retries in isolated cache. Candidate mathPASS never establishes final admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/round144_progress_and_queue.json",
+          "meaning": "Fivelegacy originals1079,1141,1004,1053,1012published.1012failedEDF repaired independently, allnative/CURRENT/dedup/finalCPU/LFSchecks pass.13unadmitted include4manual-provenance holds and9eligible acquisitioncandidates.1049failedEDF retries inisolatedcache; next7coordinator retained."
+        },
+        {
+          "path": "catalog/event2000/evidence/round145_progress_and_queue.json",
+          "meaning": "Six legacy originals 1079,1141,1004,1053,1012,1049 published after all gates. 12 remain: four manual-provenance holds and eight eligible acquisition candidates. Final 1049 release retains only quality-valid windows; 154 supervised including 3 positive. Original 1496 continues in the first queue; next seven await the existing download coordinator."
+        },
+        {
+          "path": "catalog/event2000/evidence/round146_progress_and_queue.json",
+          "meaning": "Seven legacy originals 1079,1141,1004,1053,1012,1049,1496 published after all gates. Eleven remain: seven eligible acquisition candidates running in next7 queue and four manual-provenance holds. First eight native candidates complete; 1184 remains excluded because manual respiratory review is not established."
+        },
+        {
+          "path": "catalog/event2000/evidence/round148_progress_and_queue.json",
+          "meaning": "Eight legacy originals1079,1141,1004,1053,1012,1049,1496,1077 published after all gates. Ten remain:six eligible acquisition candidates in next7 queue and four manual-provenance holds.1077 has973supervised windows and47unknown excluded."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-FIGSHARE_PSG_AUDIO_METADATA14611581",
+      "dataset_id": "FIGSHARE_PSG_AUDIO_METADATA14611581",
+      "title": "PSG-Audio publisher metadata record",
+      "source_url": "https://api.figshare.com/v2/articles/14611581",
+      "doi": "10.6084/m9.figshare.14611581.v1",
+      "status": "ALIAS_PSG_AUDIO_METADATA_ONLY_NO_NEW_ORIGINALS",
+      "current_verified_conclusion": "Both public files fully downloaded,3111B, publisher MD5/independent SHA and JSON/CSV parse pass. data.json explicitly names repository DOI10.11922/sciencedb.00345 and paper10.1038/s41597-021-00977-w, the existing PSG_AUDIO source. metadata summary.csv contains three metadata rows. Exact source alias, not a waveform duplicate calculation or new cohort.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round188_training_v2_source_reviews.json",
+          "scope": "Both public files fully downloaded,3111B, publisher MD5/independent SHA and JSON/CSV parse pass. data.json explicitly names repository DOI10.11922/sciencedb.00345 and paper10.1038/s41597-021-00977-w, the existing PSG_AUDIO source. metadata summary.csv contains three metadata rows. Exact source alias, not a waveform duplicate calculation or new cohort."
+        }
+      ],
+      "canonical_work_id": "DC-8a4d5d520925"
+    },
+    {
+      "record_id": "DC-8a4d5d520925",
+      "title": "PSG-Audio PSG-Audio",
+      "source_url": "https://www.scidb.cn/en/detail?dataSetId=778740145531650048",
+      "doi": "10.57760/sciencedb.00345",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "原站页面/元数据已读，当前未取得可确认数据文件清单；不据此断定无数据",
+      "access": "unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "source_id": "KISS",
+  "folder_id": "KISS",
+  "title": "Korea Institute Sleep Study respiratory annotations",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/KISS/README.md",
+  "source_urls": [
+    "https://www.medrxiv.org/content/10.64898/2026.11.22.26368628v1.full"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 122,
+      "id": "SOURCE-15a79843eaf8"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "SOURCE-15a79843eaf8",
+      "dataset_id": "KISS",
+      "title": "Korea Institute Sleep Study respiratory annotations",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368628v1.full",
+      "status": "HOLD_RESTRICTED_CLINICAL_PSG",
+      "current_verified_conclusion": "Primary KISS respiratory annotation study identifies 7,745 ordinary PSGs and cites this provider release. The provider includes 10,253 EDFs across PSG, titration and MSLT, with respiratory events in JSON metadata, but access is through an application to the offline Secure Zone. This is the already registered KISS route; no separate cohort credit.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368628v1.full",
+          "finding": "Primarypreprint explicitly states full KISS clinicalPSG cannot be publicly released. ExistingMESA/MrOS/SHHS comparisons are not new cohorts.",
+          "scope": "primary_source_documentation_only"
+        },
+        {
+          "path": "catalog/event2000/evidence/round167_training_v2_source_reviews.json",
+          "scope": "PrimaryindexedDataAvailabilityparagraphreview, no nativefilesdownloaded."
+        },
+        {
+          "path": "catalog/event2000/evidence/round197_primary_alias_scope.json",
+          "scope": "Pinned complete30-entry/24blob GitHub tree and README+loader Gitblob hashes checked. No raw PSG/label payloads; README requires KISS/NSRR approval. Model code alias of known restricted KISS/baseline sources, zero new originals."
+        },
+        {
+          "path": "catalog/event2000/evidence/round255_asia_source_access.json",
+          "scope": "Exact primary KISS release and official offline Secure Zone access terms."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "source_url": "https://github.com/hyunnie94/BrainAHI",
+          "scope": "Pinned complete30-entry/24blob GitHub tree and README+loader Gitblob hashes checked. No raw PSG/label payloads; README requires KISS/NSRR approval. Model code alias of known restricted KISS/baseline sources, zero new originals."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "source_id": "DUALSLEEP",
+  "folder_id": "DUALSLEEP",
+  "title": "DualSleep dataset for accelerometer-based sleep/wakefulness recognition DualSleep",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DUALSLEEP/README.md",
+  "source_urls": [
+    "https://dataverse.no/dataset.xhtml?persistentId=doi:10.18710/UGNIFE",
+    "https://dataverse.no/citation?persistentId=doi:10.18710/UGNIFE"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 68,
+      "id": "DC-f01218437dd9"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 20,
+      "id": "DC-f01218437dd9"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-f01218437dd9",
+      "dataset_id": "DUALSLEEP",
+      "title": "DualSleep dataset for accelerometer-based sleep/wakefulness recognition DualSleep",
+      "source_url": "https://dataverse.no/dataset.xhtml?persistentId=doi:10.18710/UGNIFE",
+      "status": "EXCLUDED_ACCELERATION_TEMPERATURE_STAGE_LABELS",
+      "previous_license_note": "CC0",
+      "current_verified_conclusion": "Official metadata, also retrieved with the system TLS trust store, lists 29 acceleration/temperature CSV recordings and a README. PSG provided stage references; native respiratory PSG channels are not part of the documented release.",
+      "previous_limitations": "本轮网页只显示前10/30清单，完整文件未下载；未声明有原始PSG波形",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+          "meaning": "Official metadata request failed certificate verification. TLS verification was retained; no file access or data-quality conclusion is claimed."
+        },
+        {
+          "path": "catalog/event2000/evidence/primary_followup_reviews.json",
+          "meaning": "Official metadata, also retrieved with the system TLS trust store, lists 29 acceleration/temperature CSV recordings and a README. PSG provided stage references; native respiratory PSG channels are not part of the documented release."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-f01218437dd9",
+      "title": "DualSleep dataset for accelerometer-based sleep/wakefulness recognition DualSleep",
+      "source_url": "https://dataverse.no/citation?persistentId=doi:10.18710/UGNIFE",
+      "doi": "10.18710/ugnife",
+      "verdict": "tabular_files_listed",
+      "reason": "官方目录标30个Public文件（29数据文件和1个README），加速度/温度整夜记录配PSG分期；当前页展示10/30，未实际下载CSV或验证全部内容。",
+      "access": "public_file_listing_on_primary_page",
+      "license": "CC0 1.0",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

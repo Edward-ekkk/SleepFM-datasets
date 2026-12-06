@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_TalakshRabari_AiforHealth",
+  "folder_id": "SOURCE_TalakshRabari_AiforHealth",
+  "title": "TalakshRabari/AiforHealth",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_TalakshRabari_AiforHealth/README.md",
+  "source_urls": [
+    "https://github.com/TalakshRabari/AiforHealth"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 981,
+      "id": "GITHUB-TalakshRabari/AiforHealth"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-TalakshRabari/AiforHealth",
+      "dataset_id": "SOURCE_TalakshRabari_AiforHealth",
+      "title": "TalakshRabari/AiforHealth",
+      "source_url": "https://github.com/TalakshRabari/AiforHealth",
+      "status": "ALIAS_AP_FIVE_EXACT_GIT_EXPORTS_MISSING_ABDOMINAL",
+      "current_verified_conclusion": "All25 Data/AP files match the pinned AP01-AP05 export blobs. README declares Flow/Thor/SpO2 and the same SRIP2026 task; abdominal data and additional original acquisitions are not supplied.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round153_training_v2_source_reviews.json",
+          "scope": "Complete current recursive tree and listed full text files hash verified. Data-related README sections inspected; unrelated prose and executable contents are not treated as validation. No external repository code or serialized models executed. Original waveform/CSV payloads not re-downloaded in this round."
+        }
+      ]
+    }
+  ]
+}

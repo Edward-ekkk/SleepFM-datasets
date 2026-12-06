@@ -1,0 +1,50 @@
+{
+  "source_id": "KVSS",
+  "folder_id": "KVSS",
+  "title": "Korea Video Sleep Study",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/KVSS/README.md",
+  "source_urls": [
+    "https://www.nature.com/articles/s41467-026-73915-2"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 121,
+      "id": "SOURCE-dbfae8e06590"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "SOURCE-dbfae8e06590",
+      "dataset_id": "KVSS",
+      "title": "Korea Video Sleep Study",
+      "source_url": "https://www.nature.com/articles/s41467-026-73915-2",
+      "status": "EXCLUDED_ORIGINALS_REQUIRE_NIA_CONTROLLED_ACCESS",
+      "current_verified_conclusion": "The primary paper describes 936 overnight cases with synchronized PSG and expert scoring. Its data availability statement requires controlled access approval through NIA AI Hub and data-use/security agreements for the clinical dataset. The paper and its code repository are open routes without an original PSG release. The related AI Hub 638 catalogue describes restricted MP4 and JSON; exact night-level overlap was not established.",
+      "next_step": "Reopen only if an authorized provider releases the required originals without an individual access request.",
+      "current_review_date": "2026-12-04",
+      "evidence": [
+        {
+          "source_url": "https://www.nature.com/articles/s41467-026-73915-2",
+          "finding": "Primary2026paper states individual sleep-video and PSG data cannot be publicly released under participant/privacy restrictions. No payload downloaded or records counted.",
+          "scope": "primary_source_documentation_only"
+        },
+        {
+          "path": "catalog/event2000/evidence/round271_packed_public_recovery_and_original_source_checks.json",
+          "scope": "Current primary paper availability statement and separate related AI Hub file description."
+        }
+      ]
+    }
+  ]
+}

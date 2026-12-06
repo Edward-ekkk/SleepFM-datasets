@@ -1,0 +1,63 @@
+{
+  "source_id": "DC-ab0e91c30a9f",
+  "folder_id": "DC-ab0e91c30a9f",
+  "title": "Validation of Sleep Staging with Forehead EEG Patch",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DC-ab0e91c30a9f/README.md",
+  "source_urls": [
+    "https://nemar.org/dataset/on006695?v=v1.0.0"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 104,
+      "id": "DC-ab0e91c30a9f"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 92,
+      "id": "DC-ab0e91c30a9f"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-ab0e91c30a9f",
+      "dataset_id": "DC-ab0e91c30a9f",
+      "title": "Validation of Sleep Staging with Forehead EEG Patch",
+      "source_url": "https://nemar.org/dataset/on006695?v=v1.0.0",
+      "status": "EXCLUDED_ALL19_CHANNEL_METADATA",
+      "previous_license_note": null,
+      "current_verified_conclusion": "All19 channel TSVs contain FP1-AFz/FP2-AFz/FF only. Official README explicitly says33-channel reference PSG is not included in this release.",
+      "previous_limitations": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/openneuro_psg_metadata_audit.json",
+          "source_url": "https://github.com/OpenNeuroDatasets/ds006695",
+          "meaning": "All19 channel TSVs contain FP1-AFz/FP2-AFz/FF only. Official README explicitly says33-channel reference PSG is not included in this release."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-ab0e91c30a9f",
+      "title": "Validation of Sleep Staging with Forehead EEG Patch",
+      "source_url": "https://nemar.org/dataset/on006695?v=v1.0.0",
+      "doi": "10.82901/nemar.on006695.v1.0.0",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

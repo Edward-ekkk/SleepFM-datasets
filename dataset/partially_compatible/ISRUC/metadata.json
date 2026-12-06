@@ -1,0 +1,69 @@
+{
+  "source_id": "ISRUC",
+  "folder_id": "ISRUC",
+  "title": "ISRUC-Sleep",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/ISRUC/README.md",
+  "source_urls": [
+    "https://sleeptight.isr.uc.pt/",
+    "https://nemar.org/dataset/nm000111"
+  ],
+  "reason_labels": [
+    "没有合适的精确人工呼吸事件标签"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 5,
+      "id": "DC-52931fdacc67"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 25,
+      "id": "DC-52931fdacc67"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-52931fdacc67",
+      "dataset_id": "ISRUC",
+      "title": "ISRUC-Sleep",
+      "source_url": "https://sleeptight.isr.uc.pt/",
+      "status": "HOLD_ALL126_EPOCH_ONLY_RESPIRATORY_REFERENCE",
+      "previous_license_note": "作者站公开下载；数据再使用许可证本轮未确认",
+      "current_verified_conclusion": "All126 official record folders audited:508 annotation files fully downloaded/parsed and127 complete REC headers checked.254 epoch tables span their respective header durations, but provide no precise respiratory-event intervals; all127 headers lack an EDF annotation channel. Extra container in one folder has identical complete native sample bytes despite different headers.15 stage TXT files have1163 blank lines retained as unknown. No new training admission; source identity fields withheld from publication.",
+      "previous_limitations": "原始人数与夜数分开；呼吸事件标签未确认；临床组/健康组与评分者差异须保留",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/isruc_original_pilot_schema.json",
+          "url": "https://sleeptight.isr.uc.pt/index.html@page_id=48.html",
+          "meaning": "Official linked public Google Drive original XLSX and REC header inspected; only this record, not all126."
+        },
+        {
+          "path": "catalog/event2000/evidence/round171_isruc_complete_annotation_scope.json",
+          "scope": "All officially linked source annotation files and REC headers, plus complete-byte comparison of two containers in one folder. This is not126 globally deduplicated training admissions or a full-waveform audit of the whole cohort."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-52931fdacc67",
+      "title": "ISRUC-Sleep: A comprehensive public dataset for sleep researchers.",
+      "source_url": "https://nemar.org/dataset/nm000111",
+      "doi": "10.82901/nemar.nm000111",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "原站页面/元数据已读，当前未取得可确认数据文件清单；不据此断定无数据",
+      "access": "unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

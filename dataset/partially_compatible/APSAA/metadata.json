@@ -1,0 +1,119 @@
+{
+  "source_id": "APSAA",
+  "folder_id": "APSAA",
+  "title": "Audio-Polygraphy Dataset for Sleep Apnea Analysis",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/APSAA/README.md",
+  "source_urls": [
+    "https://zenodo.org/records/14096541",
+    "https://zenodo.org/records/22102106",
+    "https://zenodo.org/doi/10.5281/zenodo.14096541"
+  ],
+  "reason_labels": [
+    "已有数据/适配材料，最终完整准入未通过",
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 31,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 4,
+      "id": "DC-fa376e4c8165"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1321,
+      "id": "PRIMARY-ZENODO_APSAA_COMPACTION_22102106"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 216,
+      "id": "DC-fa376e4c8165"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-fa376e4c8165",
+      "dataset_id": "APSAA",
+      "title": "Audio-Polygraphy Dataset for Sleep Apnea Analysis",
+      "source_url": "https://zenodo.org/records/14096541",
+      "status": "TRAINING_V2_RESCREENED",
+      "previous_license_note": "API CC BY4.0，但描述另称仅学术非商业且禁再分发，冲突未解决",
+      "current_verified_conclusion": "Historical one-window admission superseded. Current v2 source count=31; immutable record registry is authoritative; do not sum duplicate source worklist rows.",
+      "previous_limitations": "无EEG及睡眠分期确认；许可冲突不能判为无限制可用；未解压波形核对配对",
+      "next_step": "Keep admitted registry authoritative. New repairs need a specific unsolved defect and changed evidence; no unchanged full-QC rerun or duplicate new-acquisition credit.",
+      "checked_date": "2026-11-30",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/additional_primary_source_documentation.json",
+          "meaning": "Landing page describes nasal flow,SpO2,thoracic/abdominal effort,manual event CSVs. It also limits use to academic noncommercial research and prohibits redistribution without author consent; structured license saysCC-BY4.0. Research inspection and redistribution eligibility must be distinguished."
+        },
+        {
+          "path": "catalog/event2000/evidence/apsaa_cooldown_access_review.json",
+          "meaning": "Public file access restored; not a native-data admission."
+        },
+        {
+          "path": "catalog/event2000/evidence/apsaa_native_preflight_progress.json",
+          "meaning": "All32 manual CSV event files verified by full ZIP-member CRC and SHA256. One complete quartet has50/3/50/50Hz signals; one final respiratory interval extends10.71s beyond common signal end, outside CURRENT retained clock. Held pending complete-cohort clock review. Full archive download remains active; no admitted records."
+        },
+        {
+          "path": "catalog/event2000/evidence/apsaa_v1_independent_candidate_review.json",
+          "meaning": "Full3,927,427,834-byte official ZIP passed MD5 and all290member CRCs.32native quartets and annotations checked;25actualCURRENT/CPU candidates independently reconstructed from sourceCSV;7tail-boundary holds. No channel vectors repeated. No event records admitted yet."
+        },
+        {
+          "path": "experiment_ready/event2000_apsaa_b001/publication_verification.json",
+          "meaning": "25original records passed final private-cache reader, full-source independent rebuild and published metadata hash verification."
+        },
+        {
+          "path": "experiment_ready/event2000_apsaa_b002/publication_verification.json",
+          "meaning": "7original records passed final private-cache reader, full-source independent rebuild and published metadata hash verification."
+        },
+        {
+          "path": "catalog/event2000/evidence/completed_apsaa_source_inventory.json",
+          "meaning": "All32original recordings admitted after full-source, CURRENT, duplicate, reader and independent-rebuild gates; no variants counted twice."
+        },
+        {
+          "path": "catalog/event2000/evidence/round173_training_v2_source_reviews.json",
+          "scope": "Current official archive confirmed anonymously accessible with unchanged official size/MD5. Existing private-rebuild-only31 accepted records unchanged."
+        }
+      ]
+    },
+    {
+      "work_id": "PRIMARY-ZENODO_APSAA_COMPACTION_22102106",
+      "dataset_id": "ZENODO_APSAA_COMPACTION_22102106",
+      "title": "APSAA temporal-compaction analysis release",
+      "source_url": "https://zenodo.org/records/22102106",
+      "doi": "10.5281/zenodo.22102106",
+      "status": "ALIAS_APSAA_ANALYSIS_CODE_AND_AGGREGATES_NO_NEW_ORIGINALS",
+      "current_verified_conclusion": "Official concept22102105/version22102106 has one34885B ZIP; full publisherMD5/independentSHA and all28member CRC checks pass. README explicitly excludes original audio, polygraphy, manual annotations,SpO2 and RMS caches and links existing APSAA source10.5281/zenodo.14096541. All5 resultCSV schemas checked: aggregate endpoints/detector/threshold summaries, not new waveform files. Author-detected acoustic intervals are algorithmic segments and are explicitly not PSG-scored apneas/hypopneas. Code was read, never executed. Existing APSAA31 admitted originals retained, no new count.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round191_training_v2_source_reviews.json",
+          "scope": "Official concept22102105/version22102106 has one34885B ZIP; full publisherMD5/independentSHA and all28member CRC checks pass. README explicitly excludes original audio, polygraphy, manual annotations,SpO2 and RMS caches and links existing APSAA source10.5281/zenodo.14096541. All5 resultCSV schemas checked: aggregate endpoints/detector/threshold summaries, not new waveform files. Author-detected acoustic intervals are algorithmic segments and are explicitly not PSG-scored apneas/hypopneas. Code was read, never executed. Existing APSAA31 admitted originals retained, no new count."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-fa376e4c8165",
+      "title": "Audio-Polygraphy Dataset for Sleep Apnea Analysis  (APSAA)",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.14096541",
+      "doi": "10.5281/zenodo.14096541",
+      "verdict": "respiratory_signal_members_listed_license_review",
+      "reason": "APSAA ZIP directory lists 32 WAV and 257 CSV files plus one TXT, with Flow, SpO2, Thorax, Abdomen and Annotations named per session. CSV samples were not extracted. Structured API license CC BY 4.0 conflicts with description restrictions to noncommercial academic use/no redistribution; resolve the terms before reuse.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "source_id": "AAUWSS",
+  "folder_id": "AAUWSS",
+  "title": "Aalborg University Wearable Sleep Study (AAUWSS)",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/AAUWSS/README.md",
+  "source_urls": [
+    "https://zenodo.org/records/16919071",
+    "https://zenodo.org/doi/10.5281/zenodo.16919071"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 67,
+      "id": "DC-2d96c252dee6"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 60,
+      "id": "DC-2d96c252dee6"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-2d96c252dee6",
+      "dataset_id": "AAUWSS",
+      "title": "Aalborg University Wearable Sleep Study (AAUWSS)",
+      "source_url": "https://zenodo.org/records/16919071",
+      "status": "EXCLUDED_CURRENT_EVENT_GOAL_PRIMARY_METADATA",
+      "previous_license_note": "CC BY4.0（Zenodo官方API）",
+      "current_verified_conclusion": "Official PSG methods list EEG/ECG/EMG/EOG plus E4 wearable signals and sleep staging; required four-channel respiratory events are not documented.",
+      "previous_limitations": "重启缺失段不能静默拼接；无已确认呼吸事件；13人不是EDF文件数",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/additional_primary_source_manifests.json",
+          "source_url": "https://zenodo.org/records/16919071",
+          "meaning": "Official PSG methods list EEG/ECG/EMG/EOG plus E4 wearable signals and sleep staging; required four-channel respiratory events are not documented."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-2d96c252dee6",
+      "title": "Aalborg University Wearable Sleep Study (AAUWSS)",
+      "source_url": "https://zenodo.org/doi/10.5281/zenodo.16919071",
+      "doi": "10.5281/zenodo.16919071",
+      "verdict": "waveform_members_listed_needs_content_review",
+      "reason": "AAUWSS describes 13 people with simultaneous PSG and Empatica E4 plus manual AASM staging. ZIP directory lists 16 EDF, 13 XLSX, 92 CSV, 26 PKL and 13 TXT files. Subjects 12 and 13 experienced PSG reboot, so 16 EDF files must not be counted as 16 people.",
+      "access": "open",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

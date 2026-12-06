@@ -1,0 +1,70 @@
+{
+  "source_id": "GH_HEALTH_SENSING5",
+  "folder_id": "GH_HEALTH_SENSING5",
+  "title": "Health Sensing Pipeline AP01-AP05",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GH_HEALTH_SENSING5/README.md",
+  "source_urls": [
+    "https://github.com/CHETAN-KAURAV/Health_Sensing_Pipeline"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 136,
+      "id": "PRIMARY-GH_HEALTH_SENSING5"
+    },
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 280,
+      "id": "GITHUB-CHETAN-KAURAV/Health_Sensing_Pipeline"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-GH_HEALTH_SENSING5",
+      "dataset_id": "GH_HEALTH_SENSING5",
+      "title": "Health Sensing Pipeline AP01-AP05",
+      "source_url": "https://github.com/CHETAN-KAURAV/Health_Sensing_Pipeline",
+      "status": "ALIAS_OF_GITHUB-CHETAN-KAURAV/Health_Sensing_Pipeline",
+      "current_verified_conclusion": "Same exact public source URL as GITHUB-CHETAN-KAURAV/Health_Sensing_Pipeline. The current source assessment is: Complete repository tree and author README document five participant folders, each with nasal airflow, thoracic movement and SpO2. Abdominal effort is absent. 8800 overlapping windows are not original recordings. Native source identity, clock and licensing remain unverified.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "checked_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/ap_five_repository_metadata_review.json",
+          "meaning": "Fulltree andREADME only; no original signal files. SimilarAP01-AP05 naming is not proof of independent subjects or duplicate identity."
+        },
+        {
+          "path": "catalog/event2000/evidence/exact_source_url_alias_review.json",
+          "meaning": "Exact source-URL alias with GITHUB-CHETAN-KAURAV/Health_Sensing_Pipeline; this relationship is not a new waveform fingerprint comparison."
+        }
+      ],
+      "canonical_work_id": "GITHUB-CHETAN-KAURAV/Health_Sensing_Pipeline"
+    },
+    {
+      "work_id": "GITHUB-CHETAN-KAURAV/Health_Sensing_Pipeline",
+      "dataset_id": "GITHUB-CHETAN-KAURAV/Health_Sensing_Pipeline",
+      "title": "CHETAN-KAURAV/Health_Sensing_Pipeline",
+      "source_url": "https://github.com/CHETAN-KAURAV/Health_Sensing_Pipeline",
+      "status": "EXCLUDED_FIVE_RECORD_EXPORT_MISSING_ABDO",
+      "current_verified_conclusion": "Complete repository tree and author README document five participant folders, each with nasal airflow, thoracic movement and SpO2. Abdominal effort is absent. 8800 overlapping windows are not original recordings. Native source identity, clock and licensing remain unverified.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/health_sensing_repository_review.json",
+          "meaning": "Complete repository tree and author README document five participant folders, each with nasal airflow, thoracic movement and SpO2. Abdominal effort is absent. 8800 overlapping windows are not original recordings. Native source identity, clock and licensing remain unverified."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "source_id": "SLEEP_EDF",
+  "folder_id": "SLEEP_EDF",
+  "title": "Sleep-EDF Database Expanded",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SLEEP_EDF/README.md",
+  "source_urls": [
+    "https://physionet.org/content/sleep-edfx/1.0.0/",
+    "https://physionet.org/content/sleep-edfx/"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 15,
+      "id": "DC-4202da76de9f"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 91,
+      "id": "DC-4202da76de9f"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-4202da76de9f",
+      "dataset_id": "SLEEP_EDF",
+      "title": "Sleep-EDF Database Expanded",
+      "source_url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "status": "EXCLUDED_DOCUMENTED_MISSING_RESPIRATORY_QUARTET",
+      "previous_license_note": "ODC Attribution1.0",
+      "current_verified_conclusion": "Official channel documentation lists EEG/EOG/chin EMG and sometimes 1 Hz oro-nasal respiration/temperature, with sleep-stage hypnograms. It does not supply SpO2 plus both effort channels and native apnea/hypopnea intervals.",
+      "previous_limitations": "需把旧N3/N4映射，未知/运动期单独处理；不能把197夜当197人；呼吸事件标签未确认",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/physionet_release_documentation_checks.json",
+          "meaning": "Official channel documentation lists EEG/EOG/chin EMG and sometimes 1 Hz oro-nasal respiration/temperature, with sleep-stage hypnograms. It does not supply SpO2 plus both effort channels and native apnea/hypopnea intervals."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-4202da76de9f",
+      "title": "The Sleep-EDF Database [Expanded]",
+      "source_url": "https://physionet.org/content/sleep-edfx/",
+      "doi": "10.13026/c2x676",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": "license. License Open Data Commons Attribution License v1.0 Discovery DOI (v1.0.0) 10.13026/C2X676 Topics polysomnogram multiparameter sleep Cited by 23 publications Project Views Current Version 1661 All Versions 1661 View Det",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

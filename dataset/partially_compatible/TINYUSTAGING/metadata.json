@@ -1,0 +1,61 @@
+{
+  "source_id": "TINYUSTAGING",
+  "folder_id": "TINYUSTAGING",
+  "title": "Heterogeneous Datasets for TinyUStaging",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/TINYUSTAGING/README.md",
+  "source_urls": [
+    "https://ieee-dataport.org/documents/heterogeneous-datasets-tinyustaging"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 411,
+      "id": "DC-b2dba239fd51"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 223,
+      "id": "DC-b2dba239fd51"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-b2dba239fd51",
+      "dataset_id": "TINYUSTAGING",
+      "title": "Heterogeneous Datasets for TinyUStaging",
+      "source_url": "https://ieee-dataport.org/documents/heterogeneous-datasets-tinyustaging",
+      "status": "EXCLUDED_STAGING_MODEL_CONFIG_RELEASE",
+      "current_verified_conclusion": "Official IEEE DataPort page lists hparams.yaml(5.44KB) and ustaging4_ljy_cbam2se_tiny.zip(5.65KB), requiring a subscription. Author README selects EEG/EOG and identifies DCSM/Sleep-EDF examples. The9970 training records are not a newly released original quartet/event cohort.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round68_source_reviews.json",
+          "meaning": "Official IEEE DataPort page lists hparams.yaml(5.44KB) and ustaging4_ljy_cbam2se_tiny.zip(5.65KB), requiring a subscription. Author README selects EEG/EOG and identifies DCSM/Sleep-EDF examples. The9970 training records are not a newly released original quartet/event cohort."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-b2dba239fd51",
+      "title": "Heterogeneous Datasets for TinyUStaging",
+      "source_url": "https://ieee-dataport.org/documents/heterogeneous-datasets-tinyustaging",
+      "doi": "10.21227/vg0p-hn48",
+      "verdict": "metadata_only_or_files_not_confirmed",
+      "reason": "页面出现通用访问条件文字，但未确认适用于当前文件；不据此断定须申请",
+      "access": "access_conditions_mentioned_unconfirmed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

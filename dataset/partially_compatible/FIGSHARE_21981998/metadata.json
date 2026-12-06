@@ -1,0 +1,85 @@
+{
+  "source_id": "FIGSHARE_21981998",
+  "folder_id": "FIGSHARE_21981998",
+  "title": "Data sets",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/FIGSHARE_21981998/README.md",
+  "source_urls": [
+    "https://api.figshare.com/v2/articles/21981998",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.1rn8pk0z4"
+  ],
+  "reason_labels": [
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 694,
+      "id": "PRIMARY-FIGSHARE_21981998"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 29,
+      "id": "DC-10de4b0cb243"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-FIGSHARE_21981998",
+      "dataset_id": "FIGSHARE_21981998",
+      "title": "Data sets",
+      "source_url": "https://api.figshare.com/v2/articles/21981998",
+      "status": "EXCLUDED_CONFIRMED_FEATURE_TABLE_MANIFEST_COMPANION_CODE_ONLY",
+      "current_verified_conclusion": "Official Dryad dataset/version/files API now supplies the complete four-entry manifest: README and three named feature XLSX files, totaling11,389,158bytes. Linked Zenodo7385322 supplies seven MATLAB source files totaling33,360bytes. These are the same10-person Charite study already tracked underFigshare21981998. Full PSG in acquisition methods does not establish a waveform release. Historical README403 retained; no file-body retry, XLSX parse or code execution this round. No claim of identical binaries across services.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-03",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_round120_source_reviews.json"
+        },
+        {
+          "path": "catalog/event2000/evidence/primary_round124_source_reviews.json",
+          "meaning": "The primary Dryad page describes the same Motin et al. 10-person Charite study and lists three feature XLSX files plus README. A PSG montage in the methods does not mean raw PSG is released. The README download returned 403. No new file payload was obtained, and this is a study-source alias finding, not a claim of identical binaries across Figshare/Dryad."
+        },
+        {
+          "path": "catalog/event2000/evidence/round183_training_v2_source_reviews.json",
+          "scope": "Official Dryad dataset/version/files API now supplies the complete four-entry manifest: README and three named feature XLSX files, totaling11,389,158bytes. Linked Zenodo7385322 supplies seven MATLAB source files totaling33,360bytes. These are the same10-person Charite study already tracked underFigshare21981998. Full PSG in acquisition methods does not establish a waveform release. Historical README403 retained; no file-body retry, XLSX parse or code execution this round. No claim of identical binaries across services."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.5061/dryad.1rn8pk0z4",
+          "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.1rn8pk0z4",
+          "basis": "Same previously reviewed Motin Charite study; exact official Dryad four-file feature manifest newly obtained, no binary identity acrossFigshare asserted.",
+          "evidence": "catalog/event2000/evidence/round183_channel_discovery_and_aliases.json",
+          "added_round": 183
+        },
+        {
+          "doi": "10.5281/zenodo.7385322",
+          "source_url": "http://doi.org/10.5281/zenodo.7385322",
+          "basis": "Official reciprocal software relation with Dryad1rn8pk0z4; seven MATLABsource files, companion code rather than a raw dataset mirror.",
+          "evidence": "catalog/event2000/evidence/round183_channel_discovery_and_aliases.json",
+          "added_round": 183
+        }
+      ]
+    },
+    {
+      "record_id": "DC-10de4b0cb243",
+      "title": "Multi-stage sleep classification using photoplethysmographic sensor",
+      "source_url": "https://datadryad.org/dataset/doi:10.5061/dryad.1rn8pk0z4",
+      "doi": "10.5061/dryad.1rn8pk0z4",
+      "verdict": "tabular_files_listed_needs_content_review",
+      "reason": "Manifest lists tables; these may contain summaries, labels, features or time series. Raw waveform presence is not established.",
+      "access": "public",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

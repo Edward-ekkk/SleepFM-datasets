@@ -1,3 +1,11 @@
+<!-- two-tier-current -->
+# 当前入口：完整符合与部分符合
+
+[完全符合](fully_compatible/README.md) · [部分符合及历史排除来源](partially_compatible/README.md) · [长期目标](catalog/two_tier/WORKLIST.md)
+
+每个来源已有独立 README。完整类尚无终审通过条目；历史 1,108 条仍是质量候选。以下旧记录保留作审计，不代表本次重新准入。
+<!-- /two-tier-current -->
+
 # 数据目录：当前训练质量清单
 
 **2026-12-05 AHI ACC 核查更新：** 已完成基准身份、参考定义、时间轴、覆盖与事件合并对照。相同预测更换参考可显著改变 ACC，不能直接把跨中心差值解释为模型泛化下降。[完整核查与 Excel 表](https://github.com/Edward-ekkk/SleepFM-datasets/tree/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205)。

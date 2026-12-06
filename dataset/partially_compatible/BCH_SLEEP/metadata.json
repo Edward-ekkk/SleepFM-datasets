@@ -1,0 +1,77 @@
+{
+  "source_id": "BCH_SLEEP",
+  "folder_id": "BCH_SLEEP",
+  "title": "Boston Children's Hospital Sleep Corpus",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/BCH_SLEEP/README.md",
+  "source_urls": [
+    "https://bdsp.io/content/l8c86mgywuneuy74ae71/1.0.1/",
+    "https://bdsp.io/content/l8c86mgywuneuy74ae71/"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 63,
+      "id": "DC-fc7832de4d3f"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 197,
+      "id": "DC-fc7832de4d3f"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-fc7832de4d3f",
+      "dataset_id": "BCH_SLEEP",
+      "title": "Boston Children's Hospital Sleep Corpus",
+      "source_url": "https://bdsp.io/content/l8c86mgywuneuy74ae71/1.0.1/",
+      "status": "HOLD_CREDENTIALED_ACCESS",
+      "previous_license_note": "BDSP Credentialed Health Data License1.5.0及DUA",
+      "current_verified_conclusion": "PANDA primary paper points to BCH through BDSP with access requests. This remains an existing credentialed pediatric source, outside the application-free adult target.",
+      "previous_limitations": "EDF/HDF是同一记录；历年AASM无统一重评分；儿童阈值和重复临床检查需处理",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/primary_followup_reviews.json",
+          "meaning": "Current official dataset page identifies credentialed access. Published study/session counts are not verified/downloaded records for this goal."
+        },
+        {
+          "path": "catalog/event2000/evidence/round162_training_v2_source_reviews.json",
+          "scope": "Publisher-indexed Data availability reviewed; no restricted source requested or downloaded."
+        }
+      ],
+      "known_source_aliases": [
+        {
+          "doi": "10.60508/fgaz-qv16",
+          "source_url": "https://bdsp.io/content/l8c86mgywuneuy74ae71/1.0.0/",
+          "basis": "DataCite identifies BostonChildren sleep corpus onBDSP, the known credentialed pediatric source; no fresh authorization or raw access check.",
+          "evidence": "catalog/event2000/evidence/round183_channel_discovery_and_aliases.json",
+          "added_round": 183
+        }
+      ]
+    },
+    {
+      "record_id": "DC-fc7832de4d3f",
+      "title": "The Boston Childrens Hospital Sleep Corpus",
+      "source_url": "https://bdsp.io/content/l8c86mgywuneuy74ae71/",
+      "doi": "10.60508/s392-ab42",
+      "verdict": "access_conditions_require_external_step",
+      "reason": "已读原站访问条件，当前不代申请、不接受协议；原始文件内容未核",
+      "access": "credentialing_and_agreement_required",
+      "license": "licensed by the Beth Israel deaconess Medical center to MyCardio, LLC; 2) Patent for Enhanced Expiratory Rebreathing Space to treat high loop gain sleep apnea; 3) Patent for estimating respiratory self-similarity for detection ",
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

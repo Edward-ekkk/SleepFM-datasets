@@ -1,0 +1,66 @@
+{
+  "source_id": "DREAM_SET_3",
+  "folder_id": "DREAM_SET_3",
+  "title": "LODE",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/DREAM_SET_3/README.md",
+  "source_urls": [
+    "https://doi.org/10.6084/m9.figshare.22147085.v1",
+    "https://figshare.com/articles/dataset/LODE/22147085/1"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 414,
+      "id": "PRIMARY-DREAM_FIGSHARE_22147085"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 311,
+      "id": "DC-af2fe2dc0cbf"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PRIMARY-DREAM_FIGSHARE_22147085",
+      "dataset_id": "DREAM_SET_3",
+      "title": "LODE",
+      "source_url": "https://doi.org/10.6084/m9.figshare.22147085.v1",
+      "status": "EXCLUDED_DREEM_HEADBAND_140S_EXCERPTS",
+      "current_verified_conclusion": "Author gives all12EDF channels:7EEG,3accelerometer,red and infrared pulse-oximeter intensity. These are140s preawakening excerpts, with non-EEG signals resampled to250Hz. Red/IR intensity is not calibratedSpO2, and no independent Flow/Thor/Abdo channels exist in the documented list. Whole-night raw data require author request;190samples cannot be counted as190new nights.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/dream_linked_primary_source_reviews.json",
+          "meaning": "Author gives all12EDF channels:7EEG,3accelerometer,red and infrared pulse-oximeter intensity. These are140s preawakening excerpts, with non-EEG signals resampled to250Hz. Red/IR intensity is not calibratedSpO2, and no independent Flow/Thor/Abdo channels exist in the documented list. Whole-night raw data require author request;190samples cannot be counted as190new nights."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-af2fe2dc0cbf",
+      "title": "LODE",
+      "source_url": "https://figshare.com/articles/dataset/LODE/22147085/1",
+      "doi": "10.6084/m9.figshare.22147085.v1",
+      "verdict": "waveform_members_in_archive",
+      "reason": "已读取ZIP中央目录，包内有波形格式文件名；未解压、未解码波形或标签，也未验证独立性",
+      "access": "public_file_links_listed",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

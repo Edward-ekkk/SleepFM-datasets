@@ -1,0 +1,44 @@
+{
+  "source_id": "GITHUB_edge121212_Apnea",
+  "folder_id": "GITHUB_edge121212_Apnea",
+  "title": "edge121212/Apnea",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB_edge121212_Apnea/README.md",
+  "source_urls": [
+    "https://github.com/edge121212/Apnea/blob/main/README.md"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 199,
+      "id": "GITHUB-edge121212/Apnea"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-edge121212/Apnea",
+      "dataset_id": "GITHUB_edge121212_Apnea",
+      "title": "edge121212/Apnea",
+      "source_url": "https://github.com/edge121212/Apnea/blob/main/README.md",
+      "status": "ALIAS_APNEA_ECG_DERIVED_MODEL_CHANNELS",
+      "current_verified_conclusion": "abc/data_process.py reads a single ECG and minute annotations from Apnea-ECG. INPUT_CHANNELS=4 in model config does not establish four measured respiratory channels.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_candidate_round7_12_documentation.json",
+          "meaning": "abc/data_process.py reads a single ECG and minute annotations from Apnea-ECG. INPUT_CHANNELS=4 in model config does not establish four measured respiratory channels."
+        }
+      ]
+    }
+  ]
+}

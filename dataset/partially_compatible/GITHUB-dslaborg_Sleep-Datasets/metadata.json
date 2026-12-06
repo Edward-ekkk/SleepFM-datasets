@@ -1,0 +1,64 @@
+{
+  "source_id": "GITHUB-dslaborg/Sleep-Datasets",
+  "folder_id": "GITHUB-dslaborg_Sleep-Datasets",
+  "title": "dslaborg/Sleep-Datasets",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/GITHUB-dslaborg_Sleep-Datasets/README.md",
+  "source_urls": [
+    "https://github.com/dslaborg/Sleep-Datasets"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 800,
+      "id": "GITHUB-dslaborg/Sleep-Datasets"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1703,
+      "id": "github:1139805697"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-dslaborg/Sleep-Datasets",
+      "dataset_id": "GITHUB-dslaborg/Sleep-Datasets",
+      "title": "dslaborg/Sleep-Datasets",
+      "source_url": "https://github.com/dslaborg/Sleep-Datasets",
+      "status": "ALIAS_EXISTING_SLEEP_DATASET_PREPROCESSING_CODE",
+      "current_verified_conclusion": "Complete 470-entry tree has preprocessing/configuration/log files, no original signal payload. README explicitly lists source providers and which datasets require permission. These are previously reviewed NSRR, DCSM, DREEM, ISRUC, MASS, PH2018, Sleep-EDF and UCDDB sources; converted files and alternate cohort names do not create new acquisitions.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-01",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round134_source_reviews.json",
+          "meaning": "Complete 470-entry tree has preprocessing/configuration/log files, no original signal payload. README explicitly lists source providers and which datasets require permission. These are previously reviewed NSRR, DCSM, DREEM, ISRUC, MASS, PH2018, Sleep-EDF and UCDDB sources; converted files and alternate cohort names do not create new acquisitions."
+        }
+      ]
+    },
+    {
+      "record_id": "github:1139805697",
+      "title": "Sleep-Datasets",
+      "url": "https://github.com/dslaborg/Sleep-Datasets",
+      "verdict": "外链数据待核",
+      "reason": "资料目录或索引候选；清单文件不能当作原始生理数据，外链需分别核实去重。 已有队列提及仅是归属线索，未确认所有文件来源。",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    }
+  ]
+}

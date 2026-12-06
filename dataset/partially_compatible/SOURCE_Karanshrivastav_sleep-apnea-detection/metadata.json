@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_Karanshrivastav_sleep-apnea-detection",
+  "folder_id": "SOURCE_Karanshrivastav_sleep-apnea-detection",
+  "title": "Karanshrivastav/sleep-apnea-detection",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_Karanshrivastav_sleep-apnea-detection/README.md",
+  "source_urls": [
+    "https://github.com/Karanshrivastav/sleep-apnea-detection"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 975,
+      "id": "GITHUB-Karanshrivastav/sleep-apnea-detection"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-Karanshrivastav/sleep-apnea-detection",
+      "dataset_id": "SOURCE_Karanshrivastav_sleep-apnea-detection",
+      "title": "Karanshrivastav/sleep-apnea-detection",
+      "source_url": "https://github.com/Karanshrivastav/sleep-apnea-detection",
+      "status": "ALIAS_AP_FIVE_EXACT_GIT_EXPORTS_MISSING_ABDOMINAL",
+      "current_verified_conclusion": "All25 source exports match the pinned AP01-AP05 Git blobs. Although README mentions possible abdominal filenames, the actual tree has only nasal flow, Thorac, SpO2, events and stages. Reviewed construction code loads nasal airflow for its window features; no fourth channel is created.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round153_training_v2_source_reviews.json",
+          "scope": "Complete current recursive tree and listed full text files hash verified. Data-related README sections inspected; unrelated prose and executable contents are not treated as validation. No external repository code or serialized models executed. Original waveform/CSV payloads not re-downloaded in this round."
+        }
+      ]
+    }
+  ]
+}

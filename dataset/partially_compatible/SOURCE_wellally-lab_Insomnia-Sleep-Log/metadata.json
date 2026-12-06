@@ -1,0 +1,59 @@
+{
+  "source_id": "SOURCE_wellally-lab_Insomnia-Sleep-Log",
+  "folder_id": "SOURCE_wellally-lab_Insomnia-Sleep-Log",
+  "title": "wellally-lab/Insomnia-Sleep-Log",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/SOURCE_wellally-lab_Insomnia-Sleep-Log/README.md",
+  "source_urls": [
+    "https://github.com/wellally-lab/Insomnia-Sleep-Log"
+  ],
+  "reason_labels": [
+    "访问或资质条件未满足",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 610,
+      "id": "GITHUB-wellally-lab/Insomnia-Sleep-Log"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1963,
+      "id": "github:1308547708"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-wellally-lab/Insomnia-Sleep-Log",
+      "dataset_id": "SOURCE_wellally-lab_Insomnia-Sleep-Log",
+      "title": "wellally-lab/Insomnia-Sleep-Log",
+      "source_url": "https://github.com/wellally-lab/Insomnia-Sleep-Log",
+      "status": "EXCLUDED_LOCAL_SLEEP_DIARY_APPLICATION",
+      "current_verified_conclusion": "Complete 53-blob tree is an Android local sleep diary. Full SleepLog model contains sleep-log/latency/efficiency fields rather than raw PSG channels or manually timed respiratory events; no patient database is released or accessed.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/github_round111_source_reviews.json",
+          "meaning": "Complete 53-blob tree is an Android local sleep diary. Full SleepLog model contains sleep-log/latency/efficiency fields rather than raw PSG channels or manually timed respiratory events; no patient database is released or accessed."
+        }
+      ]
+    },
+    {
+      "record_id": "github:1308547708",
+      "title": "QuietSleep Diary",
+      "url": "https://github.com/wellally-lab/Insomnia-Sleep-Log",
+      "verdict": "只有代码或无数据证据",
+      "reason": "当前README与可见文件树未找到明确候选数据文件或数据外链；不等同于确认没有数据。",
+      "license": null
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "source_id": "EESM17",
+  "folder_id": "EESM17",
+  "title": "Ear-EEG Sleep Monitoring 2017",
+  "tier": "partially_compatible",
+  "entry_kind": "non_dataset_or_derivative_search_hit",
+  "readme": "partially_compatible/EESM17/README.md",
+  "source_urls": [
+    "https://openneuro.org/datasets/ds004348",
+    "https://nemar.org/dataset/on004348?v=v1.0.0"
+  ],
+  "reason_labels": [
+    "通道不齐或没有四通道发布证据",
+    "可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 29,
+      "id": "DC-96e18052730a"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 22,
+      "id": "DC-96e18052730a"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 1646,
+      "id": "github:572882379"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-96e18052730a",
+      "dataset_id": "EESM17",
+      "title": "Ear-EEG Sleep Monitoring 2017",
+      "source_url": "https://openneuro.org/datasets/ds004348",
+      "status": "EXCLUDED_PRIMARY_PROTOCOL_PARTIAL_PSG_NO_NATIVE_RESPIRATORY_QUARTET",
+      "previous_license_note": "CC0",
+      "current_verified_conclusion": "The original 2017 author paper explicitly defines the reference PSG as scalp EEG, two EOG electrodes and two chin EMG electrodes, sampled at200Hz. Its manual reference is30-second W/REM/N1/N2/N3 staging. This primary acquisition protocol does not establish native Flow/SpO2/Thor/Abdo or manual respiratory-event supervision. Previously inspected OSAT/DIF/DC and Obs strings are retained as unmapped export fields, not assigned respiratory physiology or apnea meaning. No assertion that all auxiliary samples are empty; no raw-signal/QC admission claimed.",
+      "previous_limitations": "灯灭前数据与标签起点须对齐；ERB1/ELB1空通道；清醒session不能当睡眠夜",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-11-30",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/ear_sleep_channel_metadata_review.json",
+          "meaning": "All18 channel maps and18 event TSVs read and Git-blob verified. README describes partial PSG; OSAT/DIF/DC auxiliary channels have unresolved semantics. Obs event markers exist, but neither validated respiratory quartet nor manual apnea/hypopnea reference provenance is established."
+        },
+        {
+          "path": "catalog/event2000/evidence/ear_sleep_primary_protocol_followup.json",
+          "meaning": "The original 2017 author paper explicitly defines the reference PSG as scalp EEG, two EOG electrodes and two chin EMG electrodes, sampled at200Hz. Its manual reference is30-second W/REM/N1/N2/N3 staging. This primary acquisition protocol does not establish native Flow/SpO2/Thor/Abdo or manual respiratory-event supervision. Previously inspected OSAT/DIF/DC and Obs strings are retained as unmapped export fields, not assigned respiratory physiology or apnea meaning. No assertion that all auxiliary samples are empty; no raw-signal/QC admission claimed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-96e18052730a",
+      "title": "Ear-EEG Sleep Monitoring 2017 (EESM17)",
+      "source_url": "https://nemar.org/dataset/on004348?v=v1.0.0",
+      "doi": "10.82901/nemar.on004348.v1.0.0",
+      "verdict": "waveform_files_listed",
+      "reason": "原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证",
+      "access": "public_file_links_listed",
+      "license": null,
+      "checked_date": "2026-11-29"
+    },
+    {
+      "record_id": "github:572882379",
+      "title": "OpenNeuroDatasets/ds004348",
+      "url": "https://openneuro.org/datasets/ds004348",
+      "verdict": "数据文件可见",
+      "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 已有队列提及仅是归属线索，未确认所有文件来源。 定向复核：Git树mode120000直接证明符号链接；只核实目录链接存在，目标载荷需从原数据站另外验证。 部分小文件/链接目标读取失败，保留错误，未当验证通过。 64个候选路径为符号链接，目标未下载。",
+      "license": null
+    }
+  ]
+}

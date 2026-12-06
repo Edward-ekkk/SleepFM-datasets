@@ -1,0 +1,43 @@
+{
+  "source_id": "PHYSIONET_2018_TEST",
+  "folder_id": "PHYSIONET_2018_TEST",
+  "title": "PhysioNet2018 held-out test waveforms",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/PHYSIONET_2018_TEST/README.md",
+  "source_urls": [
+    "https://physionet.org/content/challenge-2018/1.0.0/test/"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 134,
+      "id": "PHYSIONET_2018_TEST"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "PHYSIONET_2018_TEST",
+      "dataset_id": "PHYSIONET_2018_TEST",
+      "title": "PhysioNet2018 held-out test waveforms",
+      "source_url": "https://physionet.org/content/challenge-2018/1.0.0/test/",
+      "status": "NO_PUBLISHED_NATIVE_EVENT_TRUTH_IN_OFFICIAL_TEST_MANIFEST",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/physionet2018_test_manifest_audit.json",
+          "meaning": "All989 official test paths checked in publisher checksum/RECORDS manifests; no native arousal annotation files. Full test waveforms not downloaded."
+        }
+      ]
+    }
+  ]
+}

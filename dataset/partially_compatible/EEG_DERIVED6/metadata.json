@@ -1,0 +1,76 @@
+{
+  "source_id": "EEG_DERIVED6",
+  "folder_id": "EEG_DERIVED6",
+  "title": "Harmonised derived overnight EEG features across six PSG cohorts",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/EEG_DERIVED6/README.md",
+  "source_urls": [
+    "https://data.mendeley.com/datasets/tcsh9j9wgf/1",
+    "https://data.mendeley.com/datasets/tcsh9j9wgf/2"
+  ],
+  "reason_labels": [
+    "来源或模型适配证据未完成核查"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 64,
+      "id": "DC-0eb93659ebae"
+    },
+    {
+      "path": "catalog/discovery_source_index.jsonl",
+      "line": 59,
+      "id": "DC-0eb93659ebae"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "DC-0eb93659ebae",
+      "dataset_id": "EEG_DERIVED6",
+      "title": "Harmonised derived overnight EEG features across six PSG cohorts",
+      "source_url": "https://data.mendeley.com/datasets/tcsh9j9wgf/1",
+      "status": "EXCLUDED_DERIVED_FEATURES_EXISTING_COHORTS",
+      "previous_license_note": "CC BY4.0派生数据，代码MIT；原库各自许可证",
+      "current_verified_conclusion": "Currentauthorlandingpage explicitlyexcludesrawsignals: sixcohortEEGfeatures andderivedmodelconcepts only.1293reportedsubjects and14.7millionwindows are notnew originalPSGacquisitions; knownPhysioNetcohorts reused.",
+      "previous_limitations": "只有UCDDB25例有AHI参考；不能用概念分数当实测脑电频带；跨库人数口径待源ID复核",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+          "meaning": "Official manifest explicitly releases derived EEG features without raw waveforms, including UCDDB/CAP/Sleep-EDF/CH2018 already represented by their original sources. Counts of derived windows and reused subjects are not new acquisition records."
+        },
+        {
+          "path": "catalog/event2000/evidence/round167_training_v2_source_reviews.json",
+          "scope": "Currentprimarydescription/dataaccessstatement read; no repeatfilebodydownload or model execution."
+        },
+        {
+          "path": "catalog/event2000/evidence/round274_manifest_first_discovery.json",
+          "scope": "Version 2 has four named top-level files. The entire README and schema were read and verified against publisher SHA-256. README describes window-level derived EEG features and explicitly withholds raw waveforms including the Binzhou cohorts. A 65536-byte public 206 tail range of the ZIP did not contain its entire central directory. No ZIP-member inspection or full ZIP hash validation claimed."
+        }
+      ]
+    },
+    {
+      "record_id": "DC-0eb93659ebae",
+      "title": "A harmonised resource of derived overnight EEG features across six polysomnography cohorts",
+      "source_url": "https://data.mendeley.com/datasets/tcsh9j9wgf/2",
+      "doi": "10.17632/tcsh9j9wgf.2",
+      "verdict": "derived_or_analysis_only",
+      "reason": "Official description identifies derived features/summary results or explicitly excludes raw recordings. Not a new raw sleep cohort.",
+      "access": "public_file_urls_listed",
+      "license": {
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International",
+        "url": "http://creativecommons.org/licenses/by/4.0"
+      },
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

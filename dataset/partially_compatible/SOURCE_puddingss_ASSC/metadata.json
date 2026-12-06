@@ -1,0 +1,45 @@
+{
+  "source_id": "SOURCE_puddingss_ASSC",
+  "folder_id": "SOURCE_puddingss_ASSC",
+  "title": "puddingss/ASSC",
+  "tier": "partially_compatible",
+  "entry_kind": "reviewed_source",
+  "readme": "partially_compatible/SOURCE_puddingss_ASSC/README.md",
+  "source_urls": [
+    "https://github.com/puddingss/ASSC"
+  ],
+  "reason_labels": [
+    "包含别名/重复发布，不能计新增记录"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/event2000/worklist.jsonl",
+      "line": 1088,
+      "id": "GITHUB-puddingss/ASSC"
+    }
+  ],
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "work_id": "GITHUB-puddingss/ASSC",
+      "dataset_id": "SOURCE_puddingss_ASSC",
+      "title": "puddingss/ASSC",
+      "source_url": "https://github.com/puddingss/ASSC",
+      "status": "ALIAS_SLEEPEDF_EEG_EPOCH_EXAMPLE",
+      "current_verified_conclusion": "Eighteen-file ASSC version. Complete 2,268,212-byte dummy CSV parsed: 61 rows with 3000 EEG samples and stage/epoch/record identifiers, including SC4001E0-PSG. No native quartet or respiratory event reference. Twelve objects match Xig007/ASSC; whole trees differ.",
+      "next_step": "Do not retry unchanged release. Reopen only with specific new primary quartet/manual-event release, provenance or public-access-restoration evidence; bind evidence before source gate, then sample gate, then bounded bulk.",
+      "current_review_date": "2026-12-02",
+      "evidence": [
+        {
+          "path": "catalog/event2000/evidence/round162_training_v2_source_reviews.json",
+          "scope": "Complete pinned Git tree and hash-verified full documentation; additional decoded arrays, CSVs or archive directories only where explicitly stated. No third-party code, models or notebooks executed. BYS device files not decoded. No new native-waveform or person dedup claimed."
+        }
+      ]
+    }
+  ]
+}
