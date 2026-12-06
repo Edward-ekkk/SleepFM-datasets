@@ -8,8 +8,12 @@ import csv, re
 import numpy as np
 
 
-def read_wfdb16(stem):
-    """Read the explicitly verified single-file, format-16 BIDMC representation."""
+def read_wfdb16(stem,require_initial_sample=True):
+    """Read single-file format 16; diagnostic mode records source init mismatches.
+
+    Full byte extent and channel checksums are always required. Disabling the
+    initial-sample check never rewrites the header or changes the sample clock.
+    """
     stem=Path(stem)
     lines=[x for x in stem.with_suffix('.hea').read_text('ascii').splitlines() if x and not x.startswith('#')]
     head=lines[0].split();channels=int(head[1]);fs=float(head[2]);count=int(head[3])
@@ -19,20 +23,22 @@ def read_wfdb16(stem):
     path=stem.parent/details[0][0]
     if path.stat().st_size!=count*channels*2:raise ValueError('WFDB byte extent mismatch')
     digital=np.fromfile(path,dtype='<i2').reshape(count,channels)
-    columns=[];units=[];calibration=[];signals=np.empty(digital.shape,dtype='float64')
+    columns=[];units=[];calibration=[];initial_mismatches=[];signals=np.empty(digital.shape,dtype='float64')
     for i,line in enumerate(details):
         match=re.fullmatch(r'([0-9.eE+-]+|NaN)(?:\((-?\d+)\))?/(.+)',line[2],re.IGNORECASE)
         if not match:raise ValueError('Unverified WFDB calibration syntax')
         gain=float(match[1]);baseline=int(match[2]) if match[2] is not None else int(line[4]);unit=match[3]
         calibrated=bool(np.isfinite(gain) and gain>0)
-        if int(digital[0,i])!=int(line[5]):raise ValueError('WFDB initial sample mismatch')
+        if int(digital[0,i])!=int(line[5]):
+            initial_mismatches.append({'channel_index':i,'declared':int(line[5]),'actual':int(digital[0,i])})
+            if require_initial_sample:raise ValueError('WFDB initial sample mismatch')
         checksum=int(np.sum(digital[:,i].astype('int64')))%65536
         if checksum!=int(line[6])%65536:raise ValueError('WFDB per-channel checksum mismatch')
         if calibrated:signals[:,i]=(digital[:,i].astype('float64')-baseline)/gain
         else:signals[:,i]=np.nan
         signals[digital[:,i]==-32768,i]=np.nan
         columns.append(' '.join(line[8:]).rstrip(','));units.append(unit);calibration.append({'gain':gain if np.isfinite(gain) else None,'baseline':baseline,'physical_calibration_valid':calibrated})
-    return {'signals':signals,'digital':digital,'columns':columns,'units':units,'sampling_hz':fs,'time_seconds':np.arange(count)/fs,'calibration':calibration,'waveform_checksum_pass':True}
+    return {'signals':signals,'digital':digital,'columns':columns,'units':units,'sampling_hz':fs,'time_seconds':np.arange(count)/fs,'calibration':calibration,'waveform_checksum_pass':True,'initial_sample_mismatches':initial_mismatches}
 
 
 class NativeEdf:
@@ -87,7 +93,10 @@ def load_boa_native(cache,record,airflow='PSG_THER'):
         raise ValueError('Airflow must be measured PSG_THER or PSG_CAN')
     if not re.fullmatch(r'sub-\d+',record):
         raise ValueError('Expected a BOAS sub-N recording identifier')
-    base=Path(cache)/'BOAS'/record/'eeg'/(record+'_task-Sleep_acq-psg')
+    root=Path(cache)
+    # Accept the old acquisition cache or the new per-source data directory.
+    if (root/'BOAS').is_dir():root=root/'BOAS'
+    base=root/record/'eeg'/(record+'_task-Sleep_acq-psg')
     names=[airflow,'PSG_SPO2','PSG_THOR','PSG_ABD']
     with NativeEdf(str(base)+'_eeg.edf') as reader:
         arrays={name:reader.read(name) for name in names}

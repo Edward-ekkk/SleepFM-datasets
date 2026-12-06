@@ -12,15 +12,14 @@
 
 每完成一个批次保存证据、发布到 GitHub，随即领取下一项，不因“本轮完成”结束任务。单来源缺项时转查其他来源。原件按许可放入两类目录各数据集的 data 子目录，README 和逐文件校验值随数据更新。
 
-## 下一批执行顺序
+## 当前执行顺序
 
-1. **BOAS**：Check physical calibration of remaining 17 dual-flow headers; select at most 3 new nights for a bounded download. Use human disconnect code 8 as a separate condition. No event truth inferred.
+1. BOAS 17 夜扩展、WoW 全包和 Cardiorespiratory 原呼吸包已完成核查，发布原件及逐来源 README。
+2. PhysioNet CEBSDB、Sleep-EDF 固定各 3 条原始记录正在下载、核查和归档。
+3. 持续检索论文与机构原件，优先不同传感器、真实缺损；按用途分流，单源缺项时转查其他来源。
+4. DCSM 复用服务器已取得 255 条 EDF；已有连接恢复前不重下 153 GB。
 
-2. **DCSM**：Reuse already downloaded 255 EDF records; inspect at most 3 for partial-signal utility and update README. Do not download the 153 GB again.
-
-3. **paper_and_institutional_supplements**：Find at most 10 sources across PhysioNet/OpenNeuro/Zenodo/Figshare/Mendeley/OSF/Dataverse; check existing IDs and manifests first. Prioritize paired sensors or measured dropout, with at most 3 original pilots/source.
-
-SIM_APNOEA 和 CPAP_CIRCUM 等待新的原始时钟依据，不反复下载；代码/衍生物也仅在载荷改变时复查。每个新来源先看用途、许可和原始文件，再最多抽样 3 条，确认有价值后才扩量。
+SIM_APNOEA、CPAP_CIRCUM 等待新的时钟依据。先导检查合格且用途明确后扩量；每轮结束立即进入下一项。
 
 ## 运行与发布状态
 

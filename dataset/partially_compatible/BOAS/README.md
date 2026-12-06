@@ -1,48 +1,53 @@
 # Bitbrain Open Access Sleep (BOAS)
 
-**部分符合：本轮取得 3 个完整夜的原件，其中 2 夜可读取四通道；没有人工呼吸事件真值，不能用于当前事件监督或 AHI ACC。** 更新：2026-12-06。
+**部分符合：已下载 20 个完整 PSG 夜，19 夜可读取鼻压/热敏两种四通道输入；没有人工呼吸事件真值，事件监督和 AHI ACC 尚不可评。**
 
-来源：[OpenNeuro ds005555](https://openneuro.org/datasets/ds005555)；[作者说明](https://github.com/OpenNeuroDatasets/ds005555/blob/main/README)。许可 CC0，无需申请。当前作者元数据 DOI 为 10.18112/openneuro.ds005555.v1.1.3；具体下载体以本轮 SHA256/MD5 固定，不能仅靠版本名推定相同。
+[OpenNeuro ds005555](https://openneuro.org/datasets/ds005555) · [作者说明](https://github.com/OpenNeuroDatasets/ds005555/blob/main/README) · CC0，无需申请。作者元数据 DOI：10.18112/openneuro.ds005555.v1.1.3，下载体以 SHA256/MD5 固定。
 
-作者使用 Micromed Brain Quick Plus Evolution PSG 与 Bitbrain EEG 头带同步采集。全库 128 个夜来自 100 人；本轮只下载下列 3 夜 PSG，不把同步头带算第二个夜。三个作者 pid 不同，但完整训练集去重未完成。
+作者使用 Micromed Brain Quick Plus Evolution PSG 与 Bitbrain EEG 头带同步采集；全库 128 个采集夜来自 100 人。本目录实际持有 20 夜、13 个作者 pid，其中双气流的 19 夜来自 12 人。多夜来自同一个人的情况必须按 pid 分组；鼻压、热敏和同步头带不增加独立夜数。
 
-| 记录 | 原始时长（小时） | 原生通道读取 | 尾部没有人工分期的时长 |
-|---|---:|---|---:|
-| sub-23 | 9.333 | 血氧无有效物理标定，拒绝四路读取 | 28 秒 |
-| sub-103 | 7.151 | 鼻压、热敏均可读取四路 | 3 秒 |
-| sub-125 | 8.148 | 鼻压、热敏均可读取四路 | 21 秒 |
+| 记录 | 作者 pid | 原始小时 | 人工标记断开秒数 | 尾部未分期秒数 |
+|---|---|---:|---:|---:|
+| sub-23 | 15 | 9.333 | 0 | 28 |
+| sub-103 | 71 | 7.151 | 0 | 3 |
+| sub-104 | 72 | 6.992 | 0 | 0 |
+| sub-105 | 73 | 8.110 | 240 | 6 |
+| sub-106 | 74 | 7.322 | 0 | 19 |
+| sub-107 | 75 | 7.938 | 0 | 17 |
+| sub-108 | 76 | 8.342 | 180 | 3 |
+| sub-110 | 96 | 7.947 | 0 | 19 |
+| sub-111 | 96 | 8.013 | 0 | 18 |
+| sub-112 | 97 | 7.662 | 0 | 14 |
+| sub-113 | 97 | 7.810 | 0 | 7 |
+| sub-114 | 97 | 7.781 | 0 | 23 |
+| sub-115 | 98 | 7.152 | 180 | 8 |
+| sub-116 | 98 | 7.279 | 270 | 14 |
+| sub-117 | 98 | 6.611 | 0 | 9 |
+| sub-118 | 99 | 7.451 | 270 | 5 |
+| sub-119 | 99 | 7.489 | 0 | 21 |
+| sub-120 | 99 | 6.575 | 0 | 1 |
+| sub-121 | 100 | 7.445 | 0 | 11 |
+| sub-125 | 104 | 8.148 | 60 | 21 |
 
-选择在整文件信号检查前固定：一夜仅热敏、双气流候选中的首尾两夜；不能用这三个结果估计全库通过率。
+## 核查结论
 
-## 信号、标签和时钟
+- 模型输入始终是气流、SpO2、胸带、腹带四路。`PSG_CAN` 与 `PSG_THER` 是同一夜的两种气流测量，分别读取；存储频率 256 Hz 不能当成硬件有效带宽。
+- 首批 3 夜后，其余 17 个双气流候选逐夜通过头部、完整字节数、全文件 MD5/固定 HTTP ETag、SHA256 校验。有效导联定标与 MNE 首/中/末片段对照通过。表中只报告原始跨度，尚不是训练质控有效时长。
+- sub-23 的 SpO2 物理上下限均为 0，原数字恒定；保留原件但拒绝作为有效四路输入。其余 19 夜具有有效标定，仍须后续按模型窗口做质量检查。
+- `stage_hum` 为人工共识分期；`stage_ai` 是模型输出。人工代码 8 表示 PSG 断开，保持该条件，不能改成清醒或呼吸阴性。未分期尾部保持 unknown。
+- 人工分期不是 apnea/hypopnea 起止真值，因此事件监督时长、窗口、严格训练新增均为 0。没有在本批运行 TimeBase 或产生新的模型性能。
+- 20 夜内没有完整 EDF 字节重复；逐通道哈希和同人多夜分组见去重审计。未完成完整训练集、时移、裁剪重叠去重，不能写成“与训练集无重复”。数字端点占比也不直接证明硬件削顶。
 
-- 当前模型始终是气流、SpO2、胸带、腹带四路。`PSG_CAN` 为鼻导管气流，`PSG_THER` 为热敏；同一夜替换气流，不增加夜数。存储频率均为 256 Hz，不能当作硬件有效带宽。
-- 3 个 EDF 的完整字节长度、全文件 MD5/固定 HTTP ETag 和 SHA256 已核。有效导联原生定标与 MNE 首/中/末读数独立对照通过。sub-23 源头血氧物理量上下限均为 0，数字值恒定；不能改头部或填零假装有效血氧。
-- `stage_hum` 是专家共识分期；`stage_ai` 是模型输出。sub-125 含人工 `8`（PSG 断开），不能改为清醒或呼吸事件阴性。尾部不足一个分期 epoch 的部分保持 unknown。
-- 人工分期不等于人工呼吸事件。本轮可认定的事件监督时长、窗口和严格训练夜均为 0。表中为原始长度，不是通过模型质控的有效覆盖。
-- EDF 数字端点占比只是诊断量，尚不能证明硬件削顶；需要结合连续波形和设备说明再判定。
+## 文件与读取
 
-## 下载、读取和用途
-
-```bash
-python dataset/scripts/download_partial_manifest.py --source BOAS
-```
+所有取得的原始 EDF 和配套文件就在 `data/`，Git LFS 保存实际内容；[逐文件清单与哈希](PAYLOADS.json)。
 
 ```python
-from pathlib import Path
 from dataset.scripts.partial_signal_readers import load_boa_native
-record = load_boa_native(Path('private_cache/two_tier_round001'), 'sub-103', airflow='PSG_CAN')
-# 改为 PSG_THER 可读取同夜热敏版本；sub-23 因血氧无效而报错。
+r = load_boa_native('dataset/partially_compatible/BOAS/data', 'sub-103', airflow='PSG_CAN')
+# 改用 PSG_THER 读取同夜热敏；sub-23 因无有效血氧而拒绝四路读取。
 ```
 
-读取器返回原生数组与独立分期表，不负责当前 TimeBase 的 32 Hz 重采样、窗口质控或模型推理。适合先分析同夜鼻压/热敏差异、人工标记的断开区段；模型适配和实验是后续工作。
+读取器保留原生波形和分期，尚不执行 TimeBase 的重采样、监督窗口或 AHI 计算。当前用途是配对气流波形、分期和人工断开条件研究。
 
-去重范围：三夜原件及逐通道数字哈希已保存，作者 pid 已核，无三夜之间的完整文件重复；未完成训练全集波形、时移或局部重叠去重。后续先筛其余 17 个双气流候选的物理标定，再按缺损研究价值小批下载，不盲目下载 128 夜。
-
-[逐夜完整信号审查](../../catalog/two_tier/round001/BOAS_pilot.json) · [来源、许可与作者 pid](../../catalog/two_tier/round001/BOAS_provenance.json) · [读取器](../../scripts/partial_signal_readers.py)。
-
-[本轮汇总](../../catalog/two_tier/round001/README.md) · [历史审查及来源身份](metadata.json) · [返回目录](../README.md)
-
-## 仓库中的实际文件
-
-本页对应的原始文件已归入 `data/`，逐文件路径、来源和 SHA256 见 [PAYLOADS.json](PAYLOADS.json)。下载仓库时需启用 Git LFS；只有收到 LFS 文件内容才是原件，指针文本不是波形。发布及远端下载校验另有回执。
+[新增 17 夜逐夜结果](../../catalog/two_tier/round002/BOAS_expansion.json) · [20 夜去重与人员分组](../../catalog/two_tier/round002/BOAS_selected20_dedup.json) · [首批原件核验](../../catalog/two_tier/round001/BOAS_pilot.json) · [返回目录](../README.md)

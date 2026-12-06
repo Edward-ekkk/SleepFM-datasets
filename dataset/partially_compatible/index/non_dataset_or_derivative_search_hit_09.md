@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [tcrespog/nf-sleep-dataset](../github_561218300/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [tcy21414/Smart-Garment-for-Sleep-Monitoring](../GITHUB-tcy21414_Smart-Garment-for-Sleep-Monitoring/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Teen_Mental_Health_Dataset](../github_1260141280/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [tejasbk85-lang/major_project](../github_1306411026/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

@@ -13,7 +13,8 @@
 | [APNIWAVE radar sleep-apnea screening dataset](APNIWAVE/README.md) | 0 | 没有发布可直接用于当前四通道模型的完整原始 PSG；不能把雷达片段数量当整夜数量。 |
 | [Audio-Polygraphy Dataset for Sleep Apnea Analysis](APSAA/README.md) | 31 | 已适配事件窗口；没有 EEG 人工睡眠时长，不能据此直接计算标准整夜 AHI。质量候选仍待训练准入终审。 |
 | [BIDMC PPG and Respiration Dataset](DC-6ec1703b13bd/README.md) | 0 | 53 段 ICU 短记录已下载；缺气流/双呼吸带及人工呼吸暂停起止；部分标记序列异常 |
-| [Bitbrain Open Access Sleep dataset](BOAS/README.md) | 0 | 3 夜原件已核；2 夜原生四路可读；只有人工睡眠分期，没有呼吸事件真值 |
+| [Bitbrain Open Access Sleep dataset](BOAS/README.md) | 0 | 20 夜原件核验，19 夜双气流、12 人；缺人工呼吸事件，完整训练去重待办 |
+| [Cardiorespiratory DB v3](CARDIORESPIRATORY_DB_V3/README.md) | 0 | 原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件 |
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](neonatal_robin/README.md) | 0 | 新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。 |
 | [Controlled CPAP pressure flow and circumference](CPAP_CIRCUMFERENCE30/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |

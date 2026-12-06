@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [dado93/PCG_PPG_Analysis](../github_367297738/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [dapoisaac771-cyber/screen-time-sleep-oral-health-dataset](../github_1105031359/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Data Analysis Summary](../github_815826811/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Data and code for 'Dual-Mode Signal Conditioning for Reducing BMI-Associated Cross-Subject Amplitude Variation in Wearable Photoplethysmography](../DC-058fe6bbdf15/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [EPIStress: A multimodal dataset of Physiological signals to measure cognitive stress in epilepsy patients](../DC-56344e4c90b5/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [ESCOLAR A Multimodal Wearable Dataset of Physiological Measures for Ecological Stress and Cognitive Load in Academic Scenarios](../DC-8e1489456fe9/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [escolero/MONITOR_APNEA](../github_221603253/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Essence-13/root](../SOURCE_Essence-13_root/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

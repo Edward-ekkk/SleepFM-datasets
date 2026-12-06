@@ -9,7 +9,8 @@
 | [APNIWAVE radar sleep-apnea screening dataset](../APNIWAVE/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |
 | [Audio-Polygraphy Dataset for Sleep Apnea Analysis](../APSAA/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [BIDMC PPG and Respiration Dataset](../DC-6ec1703b13bd/README.md) | 53 段 ICU 短记录已下载；缺气流/双呼吸带及人工呼吸暂停起止；部分标记序列异常 |
-| [Bitbrain Open Access Sleep dataset](../BOAS/README.md) | 3 夜原件已核；2 夜原生四路可读；只有人工睡眠分期，没有呼吸事件真值 |
+| [Bitbrain Open Access Sleep dataset](../BOAS/README.md) | 20 夜原件核验，19 夜双气流、12 人；缺人工呼吸事件，完整训练去重待办 |
+| [Cardiorespiratory DB v3](../CARDIORESPIRATORY_DB_V3/README.md) | 原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件 |
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](../neonatal_robin/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Controlled CPAP pressure flow and circumference](../CPAP_CIRCUMFERENCE30/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](../pediatric_psg9/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
