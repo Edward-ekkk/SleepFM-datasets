@@ -8,10 +8,12 @@
 
 1. 保留全部旧 worklist 与发现索引，包括已排除、受限、别名和非数据命中。（COMPLETE）
 2. 每个归档来源独立 README、元数据和原检查依据；15 个已持有数据/适配来源优先展示。（COMPLETE）
-3. 核对每条来源映射、README 链接、完整/部分计数、准入未被改变，再发布 GitHub。（PENDING）
+3. 核对每条来源映射、README 链接、完整/部分计数、准入未被改变，再发布 GitHub。（COMPLETE）
 4. 按已持有原件和明确实验用途优先，补核缺通道/标签、时钟不充分和信号质量不足的数据；每轮最多 10 个来源、每来源先 3 个样本。缺项保留，不为目录分类反复做全量 QC。（QUEUED）
 5. 检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。（QUEUED）
 6. 完成历史质量候选的修复后完整去重与剩余质量审查；只有最终准入和逐夜证据齐全才晋升 fully_compatible。（QUEUED）
 7. 复用已冻结 TimeBase，按设备/传感器/真实缺损/人群分别报告；窗口和整夜 AHI 使用各自已核参考，不把目录归档当作实验完成。（QUEUED）
 
 本次修改仓库内持久化目标和队列；应用长期目标仍是暂停状态，现有工具不能修改该目标卡片正文。没有启动无人值守下载。
+
+发布与回读证据：[PUBLICATION.json](PUBLICATION.json)。
