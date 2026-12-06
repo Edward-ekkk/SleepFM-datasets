@@ -4,9 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [SleePyPhases: A Workflow Framework for Sleep Data Harmonization, Analysis and Machine Learning](../SLEEPYPHASES_FRAMEWORK/README.md) | 来源或模型适配证据未完成核查 |
-| [SlumberNet: Deep learning classification of sleep stages using residual neural networks](../ZENODO_7899654/README.md) | 来源或模型适配证据未完成核查 |
-| [SMART_MATTRESS_COVER](../SMART_MATTRESS_COVER/README.md) | 通道不齐或没有四通道发布证据 |
 | [Smartphone OSA screening longitudinal study](../SNOREFOX_SCREENING_3364/README.md) | 来源或模型适配证据未完成核查 |
 | [smAsifHossain/somnisignal](../SOURCE_smAsifHossain_somnisignal/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [smiteshdas/sleep-breathing-irregularity-detection-with-cnn](../SOURCE_smiteshdas_sleep-breathing-irregularity-detection-with-cnn/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -154,3 +151,6 @@
 | [Validation of Sleep Staging with Forehead EEG Patch](../DC-ab0e91c30a9f/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of the Nox-T3 Portable Monitor for Diagnosis of Obstructive Sleep Apnea in Patients With Chronic Obstructive Pulmonary Disease](../PRIMARY276_NOXT3_COPD/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of the Sonomat: a contactless monitoring system used for the diagnosis of sleep disordered breathing](../PRIMARY280_SONOMAT_ADULT_MATCHED_PSG/README.md) | 来源或模型适配证据未完成核查 |
+| [vanshpandey804/Sleep-apnea](../GITHUB-vanshpandey804_Sleep-apnea/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [Vestipitant primary-insomnia polysomnography trial](../VIVLI_PSG_TRIAL00002113/README.md) | 来源或模型适配证据未完成核查 |
+| [Vicctor52/Sleep-Stage-Classification](../SOURCE_Vicctor52_Sleep-Stage-Classification/README.md) | 来源或模型适配证据未完成核查 |

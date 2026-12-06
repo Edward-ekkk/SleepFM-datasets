@@ -1,0 +1,460 @@
+{
+  "source": "BIDMC",
+  "scope": "3 preselected original trials/records, native arrays only; no TimeBase training admission",
+  "selected_before_signal_review": true,
+  "receipts": [
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Signals.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_01_Signals.csv",
+      "bytes": 2678552,
+      "sha256": "21495169cc36e82352d8e12cc6430927946d02d240b030715088d02396ea2d5c",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbb-28df18\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Numerics.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_01_Numerics.csv",
+      "bytes": 7644,
+      "sha256": "27d43794cf2e7150db10e8bfe61d2bfdb26873a8f1629ffc5fbee5c9a4eb6ef5",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbd-1ddc\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Breaths.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_01_Breaths.csv",
+      "bytes": 2039,
+      "sha256": "698846517e27e7789d855875bae9774db3c189900efae8e486c300ed5ce58037",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbc-7f7\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_27_Signals.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_27_Signals.csv",
+      "bytes": 2830063,
+      "sha256": "161c7e5e03b146a25439db10364cdee262dc74f08509a8eedca397815c2bff64",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbc-2b2eef\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_27_Numerics.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_27_Numerics.csv",
+      "bytes": 7530,
+      "sha256": "5edb8cbfbc401f4a9ee67cd4e2933c4fdc0d3f83325cb8b51f1839f644e36a82",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbe-1d6a\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_27_Breaths.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_27_Breaths.csv",
+      "bytes": 1087,
+      "sha256": "ab74abb38757ffa006f998530615dd95bffda3d5590d4b6d94c3f6c7a5a97e1f",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbc-43f\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_53_Signals.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_53_Signals.csv",
+      "bytes": 2710021,
+      "sha256": "136fd7a958cbc591e636605f438d05fcfd68f10489fdd98062e8c06267587f19",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbd-295a05\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_53_Numerics.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_53_Numerics.csv",
+      "bytes": 8192,
+      "sha256": "a5b24a09b0deaf5f88d214b5e3d5dfe8624d6641e8d9deeba3fab45fbb9c8eb7",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbe-2000\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_53_Breaths.csv",
+      "path": "BIDMC/bidmc_csv/bidmc_53_Breaths.csv",
+      "bytes": 1871,
+      "sha256": "880d82ff72875696bb84eb0385a38dfbce22ab7231e1340c84cf95feb73c4ea3",
+      "publisher_sha256_match": true,
+      "etag": "\"5b2a8bbe-74f\"",
+      "reused": false
+    }
+  ],
+  "checks": [
+    {
+      "rows": 60001,
+      "columns": [
+        "Time [s]",
+        " RESP",
+        " PLETH",
+        " V",
+        " AVR",
+        " II"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": 480.0,
+      "median_step_seconds": 0.009999999999990905,
+      "strictly_increasing_time": false,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          0.0,
+          480.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.22385,
+          0.69795
+        ],
+        [
+          -0.50196,
+          1.5039
+        ],
+        [
+          -0.49804,
+          1.0471
+        ],
+        [
+          -0.50196,
+          1.5039
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_01_Signals.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 481,
+      "columns": [
+        "Time [s]",
+        " HR",
+        " PULSE",
+        " RESP",
+        " SpO2"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": 480.0,
+      "median_step_seconds": 1.0,
+      "strictly_increasing_time": true,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        0.972972972972973,
+        1.0,
+        0.972972972972973
+      ],
+      "column_finite_range": [
+        [
+          0.0,
+          480.0
+        ],
+        [
+          88.0,
+          95.0
+        ],
+        [
+          89.0,
+          94.0
+        ],
+        [
+          20.0,
+          26.0
+        ],
+        [
+          96.0,
+          98.0
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_01_Numerics.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 170,
+      "columns": [
+        "breaths ann1 [signal sample no]",
+        " breaths ann2 [signal sample no]"
+      ],
+      "start_seconds": 189.0,
+      "last_seconds": 59809.0,
+      "median_step_seconds": 356.0,
+      "strictly_increasing_time": true,
+      "column_finite_fraction": [
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          189.0,
+          59809.0
+        ],
+        [
+          187.0,
+          59809.0
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_01_Breaths.csv",
+      "is_annotation_table": true
+    },
+    {
+      "rows": 60001,
+      "columns": [
+        "Time [s]",
+        " RESP",
+        " II",
+        " V",
+        " AVR",
+        " PLETH"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": 480.0,
+      "median_step_seconds": 0.009999999999990905,
+      "strictly_increasing_time": false,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          0.0,
+          480.0
+        ],
+        [
+          -0.4932,
+          1.4932
+        ],
+        [
+          -0.50196,
+          1.5039
+        ],
+        [
+          -0.50196,
+          1.5039
+        ],
+        [
+          -0.49805,
+          1.5
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_27_Signals.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 481,
+      "columns": [
+        "Time [s]",
+        " HR",
+        " PULSE",
+        " RESP",
+        " SpO2"
+      ],
+      "start_seconds": -0.0,
+      "last_seconds": 480.0,
+      "median_step_seconds": 1.0,
+      "strictly_increasing_time": true,
+      "column_finite_fraction": [
+        1.0,
+        0.9916839916839917,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          -0.0,
+          480.0
+        ],
+        [
+          85.0,
+          101.0
+        ],
+        [
+          85.0,
+          90.0
+        ],
+        [
+          6.0,
+          20.0
+        ],
+        [
+          96.0,
+          97.0
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_27_Numerics.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 89,
+      "columns": [
+        "breaths ann1 [signal sample no]",
+        " breaths ann2 [signal sample no]"
+      ],
+      "start_seconds": 385.0,
+      "last_seconds": 58717.0,
+      "median_step_seconds": 698.0,
+      "strictly_increasing_time": false,
+      "column_finite_fraction": [
+        0.9213483146067416,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          385.0,
+          58717.0
+        ],
+        [
+          388.0,
+          59461.0
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_27_Breaths.csv",
+      "is_annotation_table": true
+    },
+    {
+      "rows": 60001,
+      "columns": [
+        "Time [s]",
+        " RESP",
+        " II",
+        " V",
+        " AVR",
+        " PLETH"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": 480.0,
+      "median_step_seconds": 0.009999999999990905,
+      "strictly_increasing_time": false,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          0.0,
+          480.0
+        ],
+        [
+          -0.00048864,
+          1.0
+        ],
+        [
+          -0.27077,
+          1.501
+        ],
+        [
+          -0.50049,
+          0.94037
+        ],
+        [
+          -0.20039,
+          1.2356
+        ],
+        [
+          0.69208,
+          4.002
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_53_Signals.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 481,
+      "columns": [
+        "Time [s]",
+        " HR",
+        " PULSE",
+        " RESP",
+        " SpO2"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": 480.0,
+      "median_step_seconds": 1.0,
+      "strictly_increasing_time": true,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          0.0,
+          480.0
+        ],
+        [
+          81.0,
+          106.0
+        ],
+        [
+          77.0,
+          108.0
+        ],
+        [
+          17.0,
+          30.0
+        ],
+        [
+          100.0,
+          100.0
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_53_Numerics.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 156,
+      "columns": [
+        "breaths ann1 [signal sample no]",
+        " breaths ann2 [signal sample no]"
+      ],
+      "start_seconds": 220.0,
+      "last_seconds": 59583.0,
+      "median_step_seconds": 392.0,
+      "strictly_increasing_time": true,
+      "column_finite_fraction": [
+        1.0,
+        0.9935897435897436
+      ],
+      "column_finite_range": [
+        [
+          220.0,
+          59583.0
+        ],
+        [
+          219.0,
+          59577.0
+        ]
+      ],
+      "path": "bidmc_csv/bidmc_53_Breaths.csv",
+      "is_annotation_table": true
+    }
+  ],
+  "full_model_admission": false
+}

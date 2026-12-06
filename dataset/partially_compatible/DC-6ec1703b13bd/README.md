@@ -1,36 +1,37 @@
 # BIDMC PPG and Respiration Dataset
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合，53 段原生记录全部下载并校验；不能直接作为当前 TimeBase 四通道事件训练样本。** 更新：2026-12-06。
 
-| 项目 | 当前记录 |
+| 项目 | 实际核验结果 |
 |---|---|
-| 来源标识 | `DC-6ec1703b13bd` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 来源及采集 | [PhysioNet BIDMC 1.0.0](https://physionet.org/content/bidmc/1.0.0/)；从 MIMIC-II ICU 床旁监护波形摘取，非整夜睡眠 PSG |
+| 许可/获取 | ODC-By-1.0；无需申请，官方 HTTPS 文件；保留许可与作者 README |
+| 单位和数量 | 53 个约 8 分钟片段，318 个原生波形、头部、标记及人工呼吸表文件；不能算 53 个睡眠夜 |
+| 实测通道 | 125 Hz 阻抗呼吸 RESP、PPG PLETH、ECG；1 Hz HR/PULSE/RESP/SpO2 数值。不同记录 ECG 列顺序不同，按名称读取 |
+| 人工标签 | 两名标记者的单次呼吸位置；不是 apnea/hypopnea 起止标签，不构造阴性事件窗口 |
+| 时间轴 | 使用 WFDB 原生样本数和频率；三个 CSV 抽样有舍入导致重复时刻，不能用 CSV 时间差重建采样频率 |
+| 已知缺项 | 缺真实气流与分别采集的胸/腹带；bidmc19 血氧标定为 NaN，读取为缺失，不代填 |
+| 标记质量 | bidmc06, bidmc09, bidmc19, bidmc20 共 4 条有标记重复或顺序异常，保留原表和评分者身份，不静默排序去重 |
+| 可用范围 | PPG/呼吸辅助任务、短段信号质量；参考呼吸点的索引基准及异常需任务级审查 |
+| 监督统计 | 本任务新增呼吸暂停监督时长 0、窗口 0、严格原始夜 0；片段时长不是有效事件监督时长 |
 
-## 来源与访问
+每个原件通过作者 SHA256；53 条格式 16 波形通过原生逐通道校验码。三个抽样的 WFDB/CSV 生理值交叉检查通过。53 条全通道定标波形哈希没有完全相同组；这是完整片段精确匹配，不排除裁剪、时移或受试者重复。BIDMC 是 MIMIC-II 的衍生片段，不能另计独立母队列；与完整训练集的波形去重未完成。
 
-- [来源入口 1](https://physionet.org/content/bidmc/)
+## 下载与读取
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+在仓库根目录运行；原件保存在被 Git 忽略的缓存，GitHub 提供文件清单、校验值和代码。
 
-## 通道、标签、时间轴和可用性
+```bash
+python dataset/scripts/download_partial_manifest.py --source BIDMC
+```
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+```python
+from pathlib import Path
+from dataset.scripts.partial_signal_readers import load_bidmc_native
+record = load_bidmc_native(Path('private_cache/two_tier_round001'), 'bidmc01')
+# waveforms 与 numerics 使用各自原生时钟；respiratory_apnea_events 为 None。
+```
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+[逐记录时长、标记和缺失统计](../../catalog/two_tier/round001/BIDMC_acquisition.json) · [交叉读取](../../catalog/two_tier/round001/BIDMC_native_pilot_validation.json) · [读取器](../../scripts/partial_signal_readers.py)。
 
-## 已有逐项结论
-
-- **waveform_files_listed**：原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[本轮汇总](../../catalog/two_tier/round001/README.md) · [历史审查及来源身份](metadata.json) · [返回目录](../README.md)

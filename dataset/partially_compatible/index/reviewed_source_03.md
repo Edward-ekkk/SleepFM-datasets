@@ -4,8 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Determinants of physical activity in newly diagnosed Obstructive Sleep Apnea patients: Testing the Health Action Process Approach](../OSF_GYXS3/README.md) | 来源或模型适配证据未完成核查 |
-| [devangk003/Nidra](../GITHUB-devangk003_Nidra/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Development of a long-term AI-enabled monitoring device using reliable non-contact sensors for sleep apnea](../RADAR_111334/README.md) | 来源或模型适配证据未完成核查 |
 | [Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter](../PHONE_OXIMETER_CHILDREN/README.md) | 通道不齐或没有四通道发布证据；时间对齐未通过 |
 | [devhliu/snet-plugin](../SOURCE_devhliu_snet-plugin/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -154,3 +152,5 @@
 | [Helsinki Kids 1K](../HK1K/README.md) | 来源或模型适配证据未完成核查 |
 | [hemanitekwani/polysomnography-sleep-staging-Public](../SOURCE_hemanitekwani_polysomnography-sleep-staging-Public/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [hengley/CAISR-App](../GITHUB-hengley_CAISR-App/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [henryjacobson/Capstone-EveRest](../SOURCE_henryjacobson_Capstone-EveRest/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [Heterogeneous Datasets for TinyUStaging](../TINYUSTAGING/README.md) | 来源或模型适配证据未完成核查 |

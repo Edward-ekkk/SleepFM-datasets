@@ -4,8 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks](../PPG_SSTD_260800943/README.md) | 来源或模型适配证据未完成核查 |
-| [Retrospective Analysis of Sleep in Pediatric cohorts](../RASP/README.md) | 来源或模型适配证据未完成核查 |
 | [RezaSadeghiWSU/nsrr](../SOURCE_RezaSadeghiWSU_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [RF polysomnography respiration study, 20 source days](../RF_PSG20/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [RGGPiva/respiratoryEvents](../GITHUB-RGGPiva_respiratoryEvents/README.md) | 来源或模型适配证据未完成核查 |
@@ -137,7 +135,6 @@
 | [Sleep Position Classification using Transfer Learning for Bed-based Pressure Sensors](../ARXIV-2505.08111/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Spindle Density and Geomagnetic Activity Dataset — Sleep-EDF Cassette (1989–1991)](../DC-f9dfc65978e5/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Sleep Time Series Data](../SLEEP_TIME_SERIES/README.md) | 通道不齐或没有四通道发布证据 |
-| [Sleep transition raw and result data](../SLEEP_TRANSITION_ANNOTATION_EXPORT/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Sleep-and-Brain-Plasticity-Centre/TFPeak](../SOURCE_Sleep-and-Brain-Plasticity-Centre_TFPeak/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Apnea Detection with the Lempel-Ziv Complexity Analysis of the Electrocardiogram and Respiratory Signals](../ZENODO_7474702/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Apnea-Detection](../GITHUB_Himansu97_Sleep-Apnea-Detection/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +151,6 @@
 | [sleepgpt_checkpoint](../DC-2e104b7c68ec/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepPy: A python package for sleep analysis from accelerometer data](../ZENODO_SOURCE_3572581/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepSEEG: Matlab code for sleep scoring based on intracranial EEG (v.2.2)](../ZENODO_SOURCE_15065944/README.md) | 来源或模型适配证据未完成核查 |
+| [SleePyPhases: A Workflow Framework for Sleep Data Harmonization, Analysis and Machine Learning](../SLEEPYPHASES_FRAMEWORK/README.md) | 来源或模型适配证据未完成核查 |
+| [SlumberNet: Deep learning classification of sleep stages using residual neural networks](../ZENODO_7899654/README.md) | 来源或模型适配证据未完成核查 |
+| [SMART_MATTRESS_COVER](../SMART_MATTRESS_COVER/README.md) | 通道不齐或没有四通道发布证据 |

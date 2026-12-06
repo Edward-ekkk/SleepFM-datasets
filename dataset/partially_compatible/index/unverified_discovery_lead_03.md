@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Cuff-less Blood Pressure Measurement based on Four-wavelength PPG Signals](../DC-5bb74e473814/README.md) | 来源或模型适配证据未完成核查 |
 | [Customer Purchase Prediction](../github_984841379/README.md) | 来源或模型适配证据未完成核查 |
 | [Daily adolescent sleep, Mexico 2019 [dataset]](../DC-3e6a0049f681/README.md) | 来源或模型适配证据未完成核查 |
 | [DailySense: a Daily Self-reports and Physiological Signals Sensing Dataset for Subjective Health Research in the Wild](../DC-7c7aa6a02759/README.md) | 来源或模型适配证据未完成核查 |
@@ -92,7 +91,7 @@
 | [Dataset of EEG recordings of pediatric patients with epilepsy based on the 10-20 system](../DC-356b8c237f6f/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset of Intensity-specific and Posture-specific behaviour and health outcomes.](../DC-5725d9887615/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset of Multisensory Stimulation Responses for Neuroadaptive Interfaces and Connectographic Modeling](../DC-9b68eb830b85/README.md) | 来源或模型适配证据未完成核查 |
-| [Dataset on electrocardiograph, sleep and metabolic function of male type 2 diabetes mellitus ](../DC-b658030af8db/README.md) | 来源或模型适配证据未完成核查 |
+| [Dataset on electrocardiograph, sleep and metabolic function of male type 2 diabetes mellitus](../DC-b658030af8db/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset PPG, ECG y CPVs tipo 1 y 2](../DC-206d6c610733/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset related to Lower limb movement in 10 Meter Walk Test](../DC-39efe00603d5/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset related to the article: Exercise Intolerance and Oxygen Desaturation in Patients with Parkinson's Disease: Triggers for Respiratory Rehabilitation?](../DC-7aa604a3089b/README.md) | 访问或资质条件未满足 |
@@ -154,3 +153,4 @@
 | [EC-CEI01 25A: Neurological and Physiological Data from Simulated and Authentic Presentation Scenarios in Innovation and Entrepreneurship Education](../DC-36222d1a2b95/README.md) | 来源或模型适配证据未完成核查 |
 | [EC-CEI02 25A: Neurophysiological and Physiological Dataset from MBA Business Pitch Presentations](../DC-ead33a1f24e8/README.md) | 来源或模型适配证据未完成核查 |
 | [EC-PAG01-03 25A: EEG and Biometric Dataset from Anticipatory Thinking Sessions in Architecture Students](../DC-47cef64b3c1b/README.md) | 来源或模型适配证据未完成核查 |
+| [ECG Arrythmia Detection](../github_389492793/README.md) | 来源或模型适配证据未完成核查 |

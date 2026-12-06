@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [cynthiiiayaya/apneastatic](../github_968585619/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [dado93/PCG_PPG_Analysis](../github_367297738/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [dapoisaac771-cyber/screen-time-sleep-oral-health-dataset](../github_1105031359/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Data Analysis Summary](../github_815826811/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -60,6 +59,7 @@
 | [DeepSleep 2.0: Automated Sleep Arousal Segmentation via Deep Learning](../DEEPSLEEP_SOFTWARE_21288923/README.md) | 包含别名/重复发布，不能计新增记录；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [DeepSleepNet](../github_516198316/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [delca85/apneaTimer](../github_93726522/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Deng-GuiFeng/LPSGM](../SOURCE_Deng-GuiFeng_LPSGM/README.md) | 仅来源清单/衍生物审查，未新增当前模型可监督原始夜 |
 | [Deng-GuiFeng/MASS-EX](../GITHUB-Deng-GuiFeng_MASS-EX/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [denisee27/DATASET_SLEEP_DISORDER](../github_710370302/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [DENTISTS AND ORTHODONTISTS-RELATED INDICATIONS FOR TREATING OBSTRUCTIVE SLEEP APNEA WITH ORAL APPLIANCES: A SCOPING REVIEW OF CLINICAL TRIALS](../OSF_G78CR/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

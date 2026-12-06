@@ -55,7 +55,7 @@
 | [GalaxyPPG: A PPG Signal Dataset Collected in Semi-Naturalistic Settings Using Galaxy Watch](../DC-7361c1c36363/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Garmin Running Data Normalizer](../github_1304107883/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [GDharan10/Dataset7_SleepEfficiency_KMeans](../github_776980861/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [Generating Heterogeneous Big Data Set for Healthcare and Telemedicine Research Based on ECG, Spo2, Blood Pressure Sensors, and Text Inputs: Data set classified, Analyzed, Organized, And Presented in Excel File Format. ](../DC-9fe483ad7a1a/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Generating Heterogeneous Big Data Set for Healthcare and Telemedicine Research Based on ECG, Spo2, Blood Pressure Sensors, and Text Inputs: Data set classified, Analyzed, Organized, And Presented in Excel File Format.](../DC-9fe483ad7a1a/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [geopanag/Data-app-for-sleep-EEG-analysis](../github_60624403/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Get_Sleep_data](../github_306258002/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Getting Started with Create React App](../github_625675508/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Vital Signs Dataset Acquired with a 5.8 GHz Continuous Wave Radar with Different Human Body Structure](../DC-0b23e95c202b/README.md) | 来源或模型适配证据未完成核查 |
 | [Viva Bem Light-to-vigorous physical activities dataset](../DC-dfe5ade6c287/README.md) | 来源或模型适配证据未完成核查 |
 | [vkatsageorgiou/mouseSleepAnalysis](../github_135936504/README.md) | 来源或模型适配证据未完成核查 |
 | [VTaC: A Benchmark Dataset of Ventricular Tachycardia Alarms from ICU Monitors](../DC-b30a077ef440/README.md) | 来源或模型适配证据未完成核查 |

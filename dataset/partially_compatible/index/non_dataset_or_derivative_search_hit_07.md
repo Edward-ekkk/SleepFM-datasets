@@ -25,7 +25,6 @@
 | [Remote photoplethysmography (rPPG) in the wild: Remote heart rate imaging via online webcams](../DC-c866f241c31d/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [ren-maomao/awesome-quincy-larson-emails](../SOURCE_ren-maomao_awesome-quincy-larson-emails/README.md) | 包含别名/重复发布，不能计新增记录；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Reproducibility Resources and Synthetic Multimodal Data for Same-Visit Cardiovascular Screening](../DC-f26d07360e81/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](../SIM_APNOEA/README.md) | 时长、信号质量或采集条件有差异；包含别名/重复发布，不能计新增记录；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Respiratory events after laparoscopic gastric bypass](../PRIMARY-GASTRIC_97066/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Respiratory Rate Prediction using LSTM](../github_1037382014/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Respiratory-effort signal-loss archival study registration](../OSF_EFFORT_HCFZ2/README.md) | 访问或资质条件未满足；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [Sleep Staging - Transfer Learning](../github_414680280/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Sleep Staging from EEG: Model Comparison and Evaluation Pipeline](../github_1159125702/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Sleep Staging with Sparse Attention and Sequence Context](../github_1192268050/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Sleep transition raw and result data](../SLEEP_TRANSITION_ANNOTATION_EXPORT/README.md) | 仅来源清单/衍生物审查，未新增当前模型可监督原始夜 |

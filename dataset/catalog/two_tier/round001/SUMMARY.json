@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-06",
+  "status": "BATCH_VERIFIED_PARTIAL_ONLY",
+  "new_independent_dataset_discoveries": 0,
+  "existing_sources_with_new_raw_acquisition": 4,
+  "formerly_excluded_sources_reopened": 3,
+  "previously_discovery_only_source_downloaded": "BIDMC",
+  "additional_non_github_manifest_routes_reviewed": 3,
+  "primary_source_files_verified": 342,
+  "primary_source_bytes": 733304666,
+  "reconstruction_manifest_files": 356,
+  "counts_by_unit": {
+    "BOAS": {
+      "downloaded_overnight_recordings": 3,
+      "selected_distinct_author_participant_ids": 3,
+      "native_four_channel_readable_nights": 2,
+      "manual_apnea_event_truth_nights": 0
+    },
+    "BIDMC": {
+      "published_eight_minute_ICU_excerpts": 53,
+      "sleep_nights": 0,
+      "annotation_sequence_issue_records": [
+        "bidmc06",
+        "bidmc09",
+        "bidmc19",
+        "bidmc20"
+      ],
+      "no_valid_SpO2_records": [
+        "bidmc19"
+      ]
+    },
+    "SIM_APNOEA": {
+      "short_simulated_trials": 3,
+      "paired_original_files": 6,
+      "sleep_nights": 0,
+      "bulk_expansion": "HOLD_SOURCE_CLOCK"
+    },
+    "CPAP_CIRCUM": {
+      "short_controlled_breathing_trials": 3,
+      "original_files": 3,
+      "sleep_nights": 0,
+      "bulk_expansion": "HOLD_SOURCE_CLOCK"
+    }
+  },
+  "new_strict_training_nights": 0,
+  "new_event_supervision_windows": 0,
+  "existing_1475_pool_repairs": 0,
+  "full_training_set_dedup_completed": false,
+  "dedup": {
+    "BIDMC_exact_all_channel_duplicates": [],
+    "BIDMC_parent": "MIMIC-II derivative, not a second independent parent cohort",
+    "BOAS": "Three different file hashes and author pid values; nasal/thermal are two measurements of the same night. No all-training waveform audit.",
+    "other_trials": "Source file hashes retained; no independent-person or cross-study dedup certificate."
+  },
+  "model_inference_or_training_performed": false,
+  "reader_verification": "READER_VERIFICATION.json",
+  "source_card_count_is_not_nights": true,
+  "publication_status": "VERIFY_REMOTE_AFTER_COMMIT"
+}

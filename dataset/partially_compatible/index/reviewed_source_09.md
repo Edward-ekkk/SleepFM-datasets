@@ -4,9 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [vanshpandey804/Sleep-apnea](../GITHUB-vanshpandey804_Sleep-apnea/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Vestipitant primary-insomnia polysomnography trial](../VIVLI_PSG_TRIAL00002113/README.md) | 来源或模型适配证据未完成核查 |
-| [Vicctor52/Sleep-Stage-Classification](../SOURCE_Vicctor52_Sleep-Stage-Classification/README.md) | 来源或模型适配证据未完成核查 |
 | [vickvey/apnea-event-annotator](../GH142-APNEA_ANNOTATOR/README.md) | 来源或模型适配证据未完成核查 |
 | [vidhimishra2007/AI-for-Health](../SOURCE_vidhimishra2007_AI-for-Health/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [vinay200523/AI-Health-SRIP-2026](../SOURCE_vinay200523_AI-Health-SRIP-2026/README.md) | 包含别名/重复发布，不能计新增记录 |

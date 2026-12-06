@@ -4,7 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [ A comparison of new cardiovascular endurance test using the 2-minute marching test vs. 6-minute walk test in healthy volunteers: A crossover randomized controlled trial](../DC-c9440151a46d/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [A comparison of new cardiovascular endurance test using the 2-minute marching test vs. 6-minute walk test in healthy volunteers: A crossover randomized controlled trial](../DC-c9440151a46d/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | ["ICDUWB-26" Dataset for In-Car Infant Detection Using Ultra-Wideband Radar](../DC-8356b5bf4cab/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | ["MÖBIUS REM-gating analysis code (COMMSBIO-25-8788A)"](../ZENODO_MOBIUS18620608/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | ["Single-Subject Adult Polysomnography Summary Metrics: Sleep Architecture, Respiratory, Oximetry and Cardiac Indices"](../DC-20cb76b64d23/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

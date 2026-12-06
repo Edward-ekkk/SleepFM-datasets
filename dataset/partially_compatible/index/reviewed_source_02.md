@@ -86,7 +86,6 @@
 | [Contactless Sleep Apnea Detection](../GITHUB_frigus03_sleep-apnea-detection-/README.md) | 通道不齐或没有四通道发布证据 |
 | [Contactless3D-video sleep apnea and periodic leg movement study](../CONTACTLESS_KINECT_CHARITE/README.md) | 来源或模型适配证据未完成核查 |
 | [Continuous Multi-night EEG Sleep Database](../UESTC_MULTINIGHT/README.md) | 来源或模型适配证据未完成核查 |
-| [Controlled CPAP pressure flow and circumference](../CPAP_CIRCUMFERENCE30/README.md) | 时长、信号质量或采集条件有差异 |
 | [Coordinate Attention for 1D Audio-Based Sleep Apnea Detection: A Multi-Seed Empirical Study on Smartphone-Deployable Architectures](../COORD_AUDIO_PAPER_ONLY/README.md) | 来源或模型适配证据未完成核查 |
 | [Coordination between respiration and swallowing (Xu et al., 2024)](../DC-2e72cab440c1/README.md) | 来源或模型适配证据未完成核查 |
 | [Correcting a lagged-dependence mutual-information implementation, and what survives: a technical errata and negative-results audit on thirteen Sleep-EDF telemetry recordings-codę and data](../ZENODO_SOURCE_20727450/README.md) | 时长、信号质量或采集条件有差异 |
@@ -146,7 +145,6 @@
 | [DeGennaro_YoungAdults](../DREAM_DEGENNARO_YOUNG/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [DejunZhang-Online/Sleep-apnea-detection](../GH145-ECG_VISUAL_COMPUTER/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Dementia detection from brain activity during sleep - data and code](../DC-bc53feb2dde7/README.md) | 访问或资质条件未满足 |
-| [Deng-GuiFeng/LPSGM](../SOURCE_Deng-GuiFeng_LPSGM/README.md) | 来源或模型适配证据未完成核查 |
 | [Deng-GuiFeng/SleepVLM](../GH144-SLEEPVLM/README.md) | 来源或模型适配证据未完成核查 |
 | [Design and construct Continuous Positive Airway Pressure (CPAP) as a therapy for sleep apnea with TFT LCD display](../OSF_B9XND/README.md) | 来源或模型适配证据未完成核查 |
 | [Design and Development of a  Flow, Pressure, Temperature, and Humidity Monitoring System Equipped with a Sleep Apnea Therapy Timer Using a Nextion Display](../OSF_FZPRK/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +152,5 @@
 | [Design of an Intelligent Decision Support System Applied to the Diagnosis of Obstructive Sleep Apnea](../OSA_DECISION_1854/README.md) | 来源或模型适配证据未完成核查 |
 | [Detection of Respiratory Events During NPSG: Nasal Cannula/Pressure Sensor Versus Thermistor](../PRIMARY278_NORMAN_NYU_1997/README.md) | 来源或模型适配证据未完成核查 |
 | [Detection of Respiratory Events during Polysomnography: Nasal-Oral Pressure Sensor Versus Thermocouple Airflow Sensor](../PRIMARY278_ITASAKA_AKITA/README.md) | 来源或模型适配证据未完成核查 |
+| [Determinants of physical activity in newly diagnosed Obstructive Sleep Apnea patients: Testing the Health Action Process Approach](../OSF_GYXS3/README.md) | 来源或模型适配证据未完成核查 |
+| [devangk003/Nidra](../GITHUB-devangk003_Nidra/README.md) | 包含别名/重复发布，不能计新增记录 |

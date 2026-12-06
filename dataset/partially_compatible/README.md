@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-本次整理 3853 张来源卡片；原 1,762 条 worklist 和 2,552 条早期发现记录均保留，按明确身份合并导航。没有新增下载或新准入。
+归档保留 3853 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round001/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -12,7 +12,10 @@
 | [Apnea-ECG Database](APNEA_ECG/README.md) | 0 | 只有分钟级呼吸暂停标签，不能伪造中心 10 秒精确事件真值。8 条呼吸记录是 70 条的子集，不能相加。 |
 | [APNIWAVE radar sleep-apnea screening dataset](APNIWAVE/README.md) | 0 | 没有发布可直接用于当前四通道模型的完整原始 PSG；不能把雷达片段数量当整夜数量。 |
 | [Audio-Polygraphy Dataset for Sleep Apnea Analysis](APSAA/README.md) | 31 | 已适配事件窗口；没有 EEG 人工睡眠时长，不能据此直接计算标准整夜 AHI。质量候选仍待训练准入终审。 |
+| [BIDMC PPG and Respiration Dataset](DC-6ec1703b13bd/README.md) | 0 | 53 段 ICU 短记录已下载；缺气流/双呼吸带及人工呼吸暂停起止；部分标记序列异常 |
+| [Bitbrain Open Access Sleep dataset](BOAS/README.md) | 0 | 3 夜原件已核；2 夜原生四路可读；只有人工睡眠分期，没有呼吸事件真值 |
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](neonatal_robin/README.md) | 0 | 新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。 |
+| [Controlled CPAP pressure flow and circumference](CPAP_CIRCUMFERENCE30/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |
 | [MIT-BIH Polysomnographic Database](MITBIH_PSG/README.md) | 0 | 已核原生记录没有同时满足当前模型的完整四通道组合。 |
 | [Obstructive Sleep Apnea Stroke Unit Dataset](OSASUD/README.md) | 24 | 实测血氧缺失与质量问题须逐夜记录；历史 24 条质量候选未获得当前最终准入。 |
@@ -21,6 +24,7 @@
 | [Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients](isleeps_combined/README.md) | 31 | 跨平台镜像不重复计；SN28 是 SN15 的别名。来源内各记录的时长和信号质量不同，历史 31 条质量候选仍待终审。 |
 | [PSG-Audio](PSG_AUDIO/README.md) | 19 | 原始信号存在与通过质控是两回事；部分气流覆盖不足，短暂触顶放宽仅为敏感性实验。质量候选仍待终审。 |
 | [Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological](respiration_insomnia/README.md) | 0 | 历史严格监督因时钟依据不足暂停；后续 66 夜条件性对齐分析是单独实验，不能自动替代严格准入。 |
+| [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](SIM_APNOEA/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [RichSleep](RICHSLEEP/README.md) | 0 | 没有已准入的原生呼吸事件真值；分期起点和长度亦未完成证明。 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |
 

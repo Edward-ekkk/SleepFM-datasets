@@ -12,7 +12,7 @@
     {
       "id": "per_source_readmes",
       "status": "COMPLETE",
-      "action": "每个归档来源独立 README、元数据和原检查依据；15 个已持有数据/适配来源优先展示。",
+      "action": "每张来源卡片有独立 README；19 个已持有原件或适配来源优先展示，仍须区分诊断抽样与训练准入。",
       "evidence": "SUMMARY.json"
     },
     {
@@ -23,13 +23,15 @@
     },
     {
       "id": "recover_useful_partial_datasets",
-      "status": "QUEUED",
-      "action": "按已持有原件和明确实验用途优先，补核缺通道/标签、时钟不充分和信号质量不足的数据；每轮最多 10 个来源、每来源先 3 个样本。缺项保留，不为目录分类反复做全量 QC。"
+      "status": "ROUND001_COMPLETE_NEXT_BATCH_QUEUED",
+      "action": "按已持有原件和明确实验用途优先，补核缺通道/标签、时钟不充分和信号质量不足的数据；每轮最多 10 个来源、每来源先 3 个样本。缺项保留，不为目录分类反复做全量 QC。",
+      "evidence": "round001/README.md"
     },
     {
       "id": "broader_source_search",
-      "status": "QUEUED",
-      "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。"
+      "status": "ROUND001_COMPLETE_NEXT_BATCH_QUEUED",
+      "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
+      "evidence": "round001/README.md"
     },
     {
       "id": "close_full_admission_audit",
@@ -48,8 +50,45 @@
   "policy": "POLICY.md",
   "application_goal_state_at_edit": "paused",
   "application_goal_objective_edited": false,
-  "engine_note": "Available goal tool cannot edit objective text or resume. This repository worklist is updated; no app runtime edit or autonomous restart was performed.",
+  "engine_note": "User resume request is active. Foreground round001 downloads and verification completed. Available tools cannot resume or edit the application goal; no unattended engine resumption is claimed.",
   "secondary_target_original_nights": 2000,
   "current_final_count": null,
-  "partial_records_count_towards_strict_target": false
+  "partial_records_count_towards_strict_target": false,
+  "user_resume_requested": true,
+  "user_resume_date": "2026-12-06",
+  "execution_status": "ROUND001_VERIFIED_NEXT_BATCH_QUEUED",
+  "current_round": "round001/PLAN.json",
+  "application_goal_status_observed": "paused",
+  "application_goal_resume_api_available": false,
+  "latest_completed_round": "round001/SUMMARY.json",
+  "next_batch": [
+    {
+      "priority": 1,
+      "source": "BOAS",
+      "action": "Check physical calibration of remaining 17 dual-flow headers; select at most 3 new nights for a bounded download. Use human disconnect code 8 as a separate condition. No event truth inferred.",
+      "stop_if": "Invalid required calibration or no additional acquisition-condition value."
+    },
+    {
+      "priority": 2,
+      "source": "DCSM",
+      "action": "Reuse already downloaded 255 EDF records; inspect at most 3 for partial-signal utility and update README. Do not download the 153 GB again.",
+      "stop_if": "No new use beyond already recorded staging-only limitation."
+    },
+    {
+      "priority": 3,
+      "source": "paper_and_institutional_supplements",
+      "action": "Find at most 10 sources across PhysioNet/OpenNeuro/Zenodo/Figshare/Mendeley/OSF/Dataverse; check existing IDs and manifests first. Prioritize paired sensors or measured dropout, with at most 3 original pilots/source.",
+      "stop_if": "Unchanged derivative/code-only release, unmet access condition, or no specific research use."
+    }
+  ],
+  "deferred_for_new_evidence": [
+    "SIM_APNOEA source clock and padding definition",
+    "CPAP_CIRCUM source clock and padding definition"
+  ],
+  "round001_counts": {
+    "existing_sources_with_new_raw_acquisition": 4,
+    "new_independent_dataset_discoveries": 0,
+    "new_strict_training_nights": 0,
+    "existing_1475_pool_repairs": 0
+  }
 }

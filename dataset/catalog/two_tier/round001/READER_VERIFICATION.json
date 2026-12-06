@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "unique_source_files_rehashed": 342,
+  "BIDMC_records_with_native_checksums": 53,
+  "BOAS_original_files": 3,
+  "BOAS_raw_four_channel_reader_cases": [
+    {
+      "record": "sub-103",
+      "airflow": "PSG_THER",
+      "native_samples_per_channel": 6590208,
+      "native_hz": 256
+    },
+    {
+      "record": "sub-103",
+      "airflow": "PSG_CAN",
+      "native_samples_per_channel": 6590208,
+      "native_hz": 256
+    },
+    {
+      "record": "sub-125",
+      "airflow": "PSG_THER",
+      "native_samples_per_channel": 7508736,
+      "native_hz": 256
+    },
+    {
+      "record": "sub-125",
+      "airflow": "PSG_CAN",
+      "native_samples_per_channel": 7508736,
+      "native_hz": 256
+    }
+  ],
+  "known_missing_or_invalid_SpO2_not_imputed": true,
+  "corrupt_WFDB_waveform_rejected": true,
+  "bad_clock_csv_rejections": [
+    {
+      "source": "SIM_APNOEA",
+      "path": "Inline_PQ_Data/Subject1/Subject1_0cmH2O_normal.csv",
+      "nonincreasing_boundaries": 10000
+    },
+    {
+      "source": "SIM_APNOEA",
+      "path": "Inline_PQ_Data/Subject10/Subject10_4cmH2O_apnea1.csv",
+      "nonincreasing_boundaries": 9997
+    },
+    {
+      "source": "SIM_APNOEA",
+      "path": "Inline_PQ_Data/Subject20/Subject20_8cmH2O_apnea2.csv",
+      "nonincreasing_boundaries": 9997
+    },
+    {
+      "source": "CPAP_CIRCUM",
+      "path": "raw-data/01/CPAP2022_Subjecct1_0cmH2O_norm.csv",
+      "nonincreasing_boundaries": 147
+    },
+    {
+      "source": "CPAP_CIRCUM",
+      "path": "raw-data/15/CPAP2022_Subjecct15_4cmH2O_pant.csv",
+      "nonincreasing_boundaries": 147
+    },
+    {
+      "source": "CPAP_CIRCUM",
+      "path": "raw-data/30/CPAP2022_Subjecct30_8cmH2O_deep.csv",
+      "nonincreasing_boundaries": 147
+    }
+  ],
+  "respiratory_event_supervision_windows_added": 0,
+  "strict_training_nights_added": 0,
+  "cross_training_waveform_dedup": "not performed for this partial-only batch"
+}

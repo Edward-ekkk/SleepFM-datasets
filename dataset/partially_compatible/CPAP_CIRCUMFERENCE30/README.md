@@ -1,36 +1,38 @@
-# Controlled CPAP pressure flow and circumference
+# Controlled CPAP pressure, flow and circumference
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合，保留原件作采集条件和时钟诊断；本轮抽样未通过连续时间轴，不直接训练，暂停批量扩量。** 更新：2026-12-06。
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `CPAP_CIRCUMFERENCE30` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 时长、信号质量或采集条件有差异 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[官方来源](https://physionet.org/content/pressure-flow-circum-cpap/1.0.0/)；CC-BY-4.0，无需申请。
 
-## 来源与访问
+作者对 30 名健康成人在 CPAP 0/4/8 cmH2O 下采集不同控制呼吸方式，每人多个短试验；条件不能重复算人或夜。
 
-- [来源入口 1](https://physionet.org/content/pressure-flow-circum-cpap/1.0.0/)
+GaugeP、吸/呼气差压、胸腹围度；围度传感器和 Venturi 差压与临床鼻压/呼吸带的采集方式不同，缺 SpO2。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+3 个预选原件分别 6,500、3,500、6,500 行，各有 147 个非递增时间边界，包含负时刻/恒值尾段；约 35–65 秒数组不能拼装成真实 80 秒上下文。源文件名保留作者的 Subjecct 拼写。
 
-## 通道、标签、时间轴和可用性
+## 标签、有效时长与用途
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+正常/深呼吸/屏气等文件名表示实验条件，不是人工夜间 apnea/hypopnea 的起止真值。原始压力 CSV 的非单调和尾段需要依据采集协议解释；不能静默排序、删行后强造时钟，也不能把主动屏气当成临床呼吸暂停标签。有效连续监督时长尚未成立，本任务监督窗口 0、严格训练夜 0。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+原件全部匹配作者 SHA256，故这些异常不是本次下载损坏。当前可作原生波形、传感器差异及读取健壮性诊断；不能用于当前四通道模型 ACC/AHI ACC。
 
-## 已有逐项结论
+## 下载与读取
 
-- **EXCLUDED_SHORT_CONTROLLED_BREATHING_NO_SPO2_EVENT_TRUTH**：尚无逐文件验证结论。
+```bash
+python dataset/scripts/download_partial_manifest.py --source CPAP_CIRCUM
+```
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+```python
+from dataset.scripts.partial_signal_readers import load_native_csv
+# path 指向下载后的单个 CSV。
+# 默认 require_monotonic=True 会拒绝上述时钟异常；下面仅用于检查原始数据。
+record = load_native_csv(path, require_monotonic=False)
+```
 
-## 后续处理
+下载清单固定到本轮已核文件，不会直接下载整个来源。读取器保留全部原始行和异常边界，不做 TimeBase 标签或预处理。
 
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
+去重：逐文件散列及作者试验编号已保留；多试验、配对传感器不算独立睡眠夜。未完成跨训练集波形或跨研究受试者去重。后续只有取得原始采集时钟和尾段解释时才恢复扩量，避免反复检查同一问题。
 
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[逐文件审查](../../catalog/two_tier/round001/CPAP_CIRCUM_pilot.json) · [读取器](../../scripts/partial_signal_readers.py) · [拒绝错误时钟的验证](../../catalog/two_tier/round001/READER_VERIFICATION.json)。
+
+[本轮汇总](../../catalog/two_tier/round001/README.md) · [历史审查及来源身份](metadata.json) · [返回目录](../README.md)

@@ -1,3 +1,7 @@
+<!-- partial-round001-current -->
+**2026-12-06 广泛收集恢复：** 已完成 BIDMC、BOAS、SIM_APNOEA、CPAP_CIRCUM 的部分数据下载与核查；每源 README 已更新，完整训练新增仍为 0。详见[本轮实际结果](dataset/catalog/two_tier/round001/README.md)。
+<!-- /partial-round001-current -->
+
 # SleepFM 数据来源与模型适配目录
 
 当前按两类阅读，每个来源都有独立 README：

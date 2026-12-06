@@ -4,8 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Man-on-the-Run/ApneaApp](../GITHUB_Man-on-the-Run_ApneaApp/README.md) | 来源或模型适配证据未完成核查 |
-| [mandavi-singh/AI-Health](../SOURCE_mandavi-singh_AI-Health/README.md) | 来源或模型适配证据未完成核查 |
 | [Mandeep-codes/SRIP_AI_Health](../GITHUB-Mandeep-codes_SRIP_AI_Health/README.md) | 来源或模型适配证据未完成核查 |
 | [Mandibular Movements are a Reliable Noninvasive Alternative to Esophageal Pressure for Measuring Respiratory Effort in Patients with Sleep Apnea Syndrome](../PRIMARY285_NAMUR_2022_PES_MOVEMENT/README.md) | 来源或模型适配证据未完成核查 |
 | [MANIKANDAN-17K/SleepApneaModel](../SOURCE_MANIKANDAN-17K_SleepApneaModel/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -47,7 +45,7 @@
 | [MinaMoazami/SleepApnea-Classification-ECG](../GITHUB_MinaMoazami_SleepApnea-Classification-ECG/README.md) | 来源或模型适配证据未完成核查 |
 | [MIRROR-HF_DUST_PSG_AUDIO](../MIRROR-HF_DUST_PSG_AUDIO/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [mMaRuf1998/Dream-Sleep-Apnea](../SOURCE_mMaRuf1998_Dream-Sleep-Apnea/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory](../DC-fea49ab2edd4/README.md) | 通道不齐或没有四通道发布证据 |
+| [Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory](../DC-fea49ab2edd4/README.md) | 仅来源清单/衍生物审查，未新增当前模型可监督原始夜 |
 | [mobilemodem/dosed](../SOURCE_mobilemodem_dosed/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [MODA sleep spindle dataset](../MODA_MASS_SPINDLE_ANNOTATIONS/README.md) | 时长、信号质量或采集条件有差异 |
 | [Model deteksi sleep apnea dari sinyal pernapasan berbasis deep learning](../PNJ_29400/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +152,5 @@
 | [OPDC SleepWearables in-clinic and portable PSG](../PRIMARY-SLEEPWEARABLES_OPDC/README.md) | 访问或资质条件未满足 |
 | [OpenLists sleep-recording source crosswalk](../OPENLISTS_SLEEP_SOURCE_INDEX/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenNeuroDatasets-JSONLD/ds005555](../GH146-BOAS_JSONLD/README.md) | 没有合适的精确人工呼吸事件标签；包含别名/重复发布，不能计新增记录 |
+| [OpenNeuroDatasets-JSONLD/ds008108](../SOURCE_OpenNeuroDatasets-JSONLD_ds008108/README.md) | 来源或模型适配证据未完成核查 |
+| [OpenNeuroDatasets/ds004733](../SOURCE_OpenNeuroDatasets_ds004733/README.md) | 来源或模型适配证据未完成核查 |

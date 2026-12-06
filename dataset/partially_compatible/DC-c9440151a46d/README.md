@@ -1,4 +1,4 @@
-#  A comparison of new cardiovascular endurance test using the 2-minute marching test vs. 6-minute walk test in healthy volunteers: A crossover randomized controlled trial
+# A comparison of new cardiovascular endurance test using the 2-minute marching test vs. 6-minute walk test in healthy volunteers: A crossover randomized controlled trial
 
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 

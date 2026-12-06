@@ -4,8 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [henryjacobson/Capstone-EveRest](../SOURCE_henryjacobson_Capstone-EveRest/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Heterogeneous Datasets for TinyUStaging](../TINYUSTAGING/README.md) | 来源或模型适配证据未完成核查 |
 | [HFUT ROSA radar study: graph contrastive clustering](../ROSA_HFUT_GAGCC/README.md) | 来源或模型适配证据未完成核查 |
 | [High Loop Gain data and code, BDSP version 2.0](../PRIMARY274_BDSP_HLG_V2/README.md) | 访问或资质条件未满足 |
 | [High night-to-night variability in obstructive sleep apnea severity is associated with prevalent cardiovascular disease](../WITHINGS_VARIABILITY_ZSAG084/README.md) | 访问或资质条件未满足 |
@@ -154,3 +152,5 @@
 | [Mahyarrk/osa-psg](../SOURCE_Mahyarrk_osa-psg/README.md) | 来源或模型适配证据未完成核查 |
 | [maia-grupo25/sleep-edfx-data](../SOURCE_HF_maia-grupo25_sleep-edfx-data/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Maintenance of Wakefulness Test recordings](../MWT/README.md) | 通道不齐或没有四通道发布证据 |
+| [Man-on-the-Run/ApneaApp](../GITHUB_Man-on-the-Run_ApneaApp/README.md) | 来源或模型适配证据未完成核查 |
+| [mandavi-singh/AI-Health](../SOURCE_mandavi-singh_AI-Health/README.md) | 来源或模型适配证据未完成核查 |

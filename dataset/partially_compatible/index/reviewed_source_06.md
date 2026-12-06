@@ -4,8 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [OpenNeuroDatasets-JSONLD/ds008108](../SOURCE_OpenNeuroDatasets-JSONLD_ds008108/README.md) | 来源或模型适配证据未完成核查 |
-| [OpenNeuroDatasets/ds004733](../SOURCE_OpenNeuroDatasets_ds004733/README.md) | 来源或模型适配证据未完成核查 |
 | [Oral Sensorimotor Function and Polysomnographic Parameters in Obstructive Sleep Apnea: A Scoping Review](../OSF_QWV2Z/README.md) | 来源或模型适配证据未完成核查 |
 | [Ordinal Sleep Depth - Data and Code](../DC-5be2971ed1dd/README.md) | 访问或资质条件未满足 |
 | [OSA (Huifu Li)](../FIGSHARE_OSA_26503255/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +152,5 @@
 | [ResSleepNet four public MAT examples](../RESSLEEPNET_DEMO4/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [Resting-State EEG Dataset for Depression and Healthy Controls](../DC-e3ed57865575/README.md) | 通道不齐或没有四通道发布证据 |
 | [Resting-State EEG Dataset for Depression and Healthy Controls with BDI & MOCA Score](../DC-c60ba7564dd1/README.md) | 通道不齐或没有四通道发布证据 |
+| [Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks](../PPG_SSTD_260800943/README.md) | 来源或模型适配证据未完成核查 |
+| [Retrospective Analysis of Sleep in Pediatric cohorts](../RASP/README.md) | 来源或模型适配证据未完成核查 |

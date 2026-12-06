@@ -1,0 +1,370 @@
+{
+  "source": "SIM_APNOEA",
+  "scope": "3 preselected original trials/records, native arrays only; no TimeBase training admission",
+  "selected_before_signal_review": true,
+  "receipts": [
+    {
+      "url": "https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Inline_PQ_Data/Subject1/Subject1_0cmH2O_normal.csv",
+      "path": "SIM_APNOEA/Inline_PQ_Data/Subject1/Subject1_0cmH2O_normal.csv",
+      "bytes": 561245,
+      "sha256": "44b286d1f72932ecc2a5a05b4e671b2ac201f2e03c8303c3915409938fdf7c63",
+      "publisher_sha256_match": true,
+      "etag": "\"1d46478adbbc64b30a4f59a8b2906f20\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Neck_Pulse_Oximeter_Data/Subject1/Subject1_0cmH2O_normal_pulse.csv",
+      "path": "SIM_APNOEA/Neck_Pulse_Oximeter_Data/Subject1/Subject1_0cmH2O_normal_pulse.csv",
+      "bytes": 1039072,
+      "sha256": "dac854e5fc9a4c6f0af7db534b149fc25564b0b0b0c53b9f25a9aa26319a815a",
+      "publisher_sha256_match": true,
+      "etag": "\"86397ec4fc415caf8cf2da1afd9f4826\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Inline_PQ_Data/Subject10/Subject10_4cmH2O_apnea1.csv",
+      "path": "SIM_APNOEA/Inline_PQ_Data/Subject10/Subject10_4cmH2O_apnea1.csv",
+      "bytes": 560790,
+      "sha256": "19a7419920cda5c6906a6e1fa19b7bce7940cdadb18b0c69c7fbc7260a7a8607",
+      "publisher_sha256_match": true,
+      "etag": "\"3d911cbff92951630e6bc3accbaf7ecb\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Neck_Pulse_Oximeter_Data/Subject10/Subject10_4cmH2O_apnea1_pulse.csv",
+      "path": "SIM_APNOEA/Neck_Pulse_Oximeter_Data/Subject10/Subject10_4cmH2O_apnea1_pulse.csv",
+      "bytes": 1094586,
+      "sha256": "29dc2df1000b4e7731def3fc21ef5dad115e03570c6034332d370c0180f406d4",
+      "publisher_sha256_match": true,
+      "etag": "\"fc51a89befdb3f49b546a81feb28b685\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Inline_PQ_Data/Subject20/Subject20_8cmH2O_apnea2.csv",
+      "path": "SIM_APNOEA/Inline_PQ_Data/Subject20/Subject20_8cmH2O_apnea2.csv",
+      "bytes": 562513,
+      "sha256": "0cb88102a09c3c4c7a4f16aab8d4dd6614f9ee30300418cf24b8567395c366e4",
+      "publisher_sha256_match": true,
+      "etag": "\"2e34033267e66e61838c864b50744118\"",
+      "reused": false
+    },
+    {
+      "url": "https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Neck_Pulse_Oximeter_Data/Subject20/Subject20_8cmH2O_apnea2_pulse.csv",
+      "path": "SIM_APNOEA/Neck_Pulse_Oximeter_Data/Subject20/Subject20_8cmH2O_apnea2_pulse.csv",
+      "bytes": 1103213,
+      "sha256": "a4373f0ead928c654744e439fbbab25c816fba67312edc1ee33e4f3b49e2deef",
+      "publisher_sha256_match": true,
+      "etag": "\"3023d4fae52c2ec868ab2997e9f781ac\"",
+      "reused": false
+    }
+  ],
+  "checks": [
+    {
+      "rows": 30000,
+      "columns": [
+        "Time [s]",
+        "Gauge Pressure [cmH2O]",
+        "Inspiratory differential pressure [cmH2O]"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": -0.00569,
+      "median_step_seconds": 0.0019719999999949778,
+      "strictly_increasing_time": false,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          -0.00569,
+          59.999032
+        ],
+        [
+          -0.85,
+          0.76
+        ],
+        [
+          0.0,
+          0.12
+        ]
+      ],
+      "path": "Inline_PQ_Data/Subject1/Subject1_0cmH2O_normal.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 14716,
+      "columns": [
+        "Time [s]",
+        "PD1",
+        "PD2",
+        "PD3",
+        "PD4",
+        "PD1_9",
+        "PD2_9",
+        "PD3_9",
+        "PD4_9"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": 59.732,
+      "median_step_seconds": 0.0039999999999995595,
+      "strictly_increasing_time": true,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          0.0,
+          59.732
+        ],
+        [
+          1.55654,
+          2.44922
+        ],
+        [
+          1.84336,
+          2.7167
+        ],
+        [
+          2.15273,
+          2.73926
+        ],
+        [
+          0.34482,
+          0.63809
+        ],
+        [
+          0.62842,
+          1.04736
+        ],
+        [
+          0.74443,
+          1.16016
+        ],
+        [
+          0.81533,
+          1.17627
+        ],
+        [
+          0.52207,
+          0.71221
+        ]
+      ],
+      "path": "Neck_Pulse_Oximeter_Data/Subject1/Subject1_0cmH2O_normal_pulse.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 30000,
+      "columns": [
+        "Time [s]",
+        "Gauge Pressure [cmH2O]",
+        "Inspiratory differential pressure [cmH2O]"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": -0.006929,
+      "median_step_seconds": 0.0025070000000013692,
+      "strictly_increasing_time": false,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          -0.006929,
+          59.993907
+        ],
+        [
+          0.0,
+          6.42
+        ],
+        [
+          -0.07,
+          1.03
+        ]
+      ],
+      "path": "Inline_PQ_Data/Subject10/Subject10_4cmH2O_apnea1.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 15428,
+      "columns": [
+        "Time [s]",
+        "PD1",
+        "PD2",
+        "PD3",
+        "PD4",
+        "PD1_9",
+        "PD2_9",
+        "PD3_9",
+        "PD4_9"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": 62.464,
+      "median_step_seconds": 0.0039999999999995595,
+      "strictly_increasing_time": true,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          0.0,
+          62.464
+        ],
+        [
+          1.34707,
+          2.04961
+        ],
+        [
+          0.94424,
+          1.7918
+        ],
+        [
+          0.67031,
+          1.66934
+        ],
+        [
+          0.09668,
+          0.2127
+        ],
+        [
+          0.52207,
+          0.82178
+        ],
+        [
+          0.44795,
+          0.72188
+        ],
+        [
+          0.32549,
+          0.66064
+        ],
+        [
+          0.04189,
+          0.2707
+        ]
+      ],
+      "path": "Neck_Pulse_Oximeter_Data/Subject10/Subject10_4cmH2O_apnea1_pulse.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 30000,
+      "columns": [
+        "Time [s]",
+        "Gauge Pressure [cmH2O]",
+        "Inspiratory differential pressure [cmH2O]"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": -0.006793,
+      "median_step_seconds": 0.0025060000000003413,
+      "strictly_increasing_time": false,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          -0.006793,
+          59.994991
+        ],
+        [
+          0.0,
+          9.2
+        ],
+        [
+          0.0,
+          1.02
+        ]
+      ],
+      "path": "Inline_PQ_Data/Subject20/Subject20_8cmH2O_apnea2.csv",
+      "is_annotation_table": false
+    },
+    {
+      "rows": 15611,
+      "columns": [
+        "Time [s]",
+        "PD1",
+        "PD2",
+        "PD3",
+        "PD4",
+        "PD1_9",
+        "PD2_9",
+        "PD3_9",
+        "PD4_9"
+      ],
+      "start_seconds": 0.0,
+      "last_seconds": 63.24,
+      "median_step_seconds": 0.0039999999999995595,
+      "strictly_increasing_time": true,
+      "column_finite_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "column_finite_range": [
+        [
+          0.0,
+          63.24
+        ],
+        [
+          0.2127,
+          0.71543
+        ],
+        [
+          1.31807,
+          2.32998
+        ],
+        [
+          1.12148,
+          2.26553
+        ],
+        [
+          0.18047,
+          0.41895
+        ],
+        [
+          0.71865,
+          1.04092
+        ],
+        [
+          0.73799,
+          1.19238
+        ],
+        [
+          0.63486,
+          1.06992
+        ],
+        [
+          0.05479,
+          0.17402
+        ]
+      ],
+      "path": "Neck_Pulse_Oximeter_Data/Subject20/Subject20_8cmH2O_apnea2_pulse.csv",
+      "is_annotation_table": false
+    }
+  ],
+  "full_model_admission": false
+}

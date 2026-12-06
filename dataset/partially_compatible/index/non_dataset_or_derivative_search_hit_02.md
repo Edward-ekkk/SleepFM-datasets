@@ -63,9 +63,8 @@
 | [bikashpadhi/sleep-apnea-screening-tool](../SOURCE_bikashpadhi_sleep-apnea-screening-tool/README.md) | 包含别名/重复发布，不能计新增记录；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [bindkeeper/APNearMe](../github_60676568/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Biosignal-based Sleep Apnea Detection on FPGA using a 1D CNN Architecture](../ZENODO_18383374/README.md) | 时长、信号质量或采集条件有差异；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [Bitbrain Open Access Sleep dataset](../BOAS/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Blood pressure monitoring during anesthesia induction using PPG morphology features and machine learning](../DC-3baa34785822/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [Blue and green PPG  ](../DC-3026d6b11cc1/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Blue and green PPG](../DC-3026d6b11cc1/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [BMC CPAP machine therapy reports](../PRIMARY-BMC_CPAP_25ET7Q91/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [BMI-independent genetic liability to obstructive sleep apnoea](../github_1396916744/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [boas-uncertainty](../github_1439797455/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -143,7 +142,7 @@
 | [Correlation between cephalometric data and severity of sleep apnea,](../DC-9cf8276d811c/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Correlation of<b> </b>therapeutic pressure between home automatic positive airway pressure and in laboratory polysomnography manual titration in patients with obstructive sleep apnea](../FIGSHARE_CPAP_TITRATION24503671/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [cosm1cc740/SleepX](../SOURCE_cosm1cc740_SleepX/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [COVID Case series \| OMI ](../DC-bd6b9264d90c/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [COVID Case series \| OMI](../DC-bd6b9264d90c/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Cow Health Vital Signs Datasets](../github_969196925/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [CPApp](../github_313272829/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Craniofacial morphology in patients with obstructive sleep apnea: cephalometric evaluation](../DC-c04884bdd024/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [CSA_Instability_Simulation](../github_1197387960/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [CSchmickl/SNOOzzzE_Endocluster_LPA_Pipeline](../SOURCE_CSchmickl_SNOOzzzE_Endocluster_LPA_Pipeline/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [CSRonie/REMinder](../SOURCE_CSRonie_REMinder/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [cynthiiiayaya/apneastatic](../github_968585619/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

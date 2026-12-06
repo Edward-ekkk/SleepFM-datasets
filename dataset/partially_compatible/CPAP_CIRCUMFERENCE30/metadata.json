@@ -3,13 +3,13 @@
   "folder_id": "CPAP_CIRCUMFERENCE30",
   "title": "Controlled CPAP pressure flow and circumference",
   "tier": "partially_compatible",
-  "entry_kind": "reviewed_source",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/CPAP_CIRCUMFERENCE30/README.md",
   "source_urls": [
     "https://physionet.org/content/pressure-flow-circum-cpap/1.0.0/"
   ],
   "reason_labels": [
-    "时长、信号质量或采集条件有差异"
+    "3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量"
   ],
   "historical_quality_candidates": 0,
   "current_final_verified_records": null,
@@ -21,6 +21,16 @@
       "id": "PRIMARY-CPAP_CIRCUMFERENCE30"
     }
   ],
+  "latest_review": {
+    "date": "2026-12-06",
+    "round": "catalog/two_tier/round001",
+    "evidence": [
+      "CPAP_CIRCUM_pilot.json",
+      "READER_VERIFICATION.json"
+    ],
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false
+  },
   "schema": "dataset_source_card_v1",
   "catalog_updated_date": "2026-12-06",
   "review_date_is_not_reverification": true,

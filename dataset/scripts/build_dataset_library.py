@@ -130,6 +130,10 @@ def md(value):
 
 
 def build():
+    # Reviews are durable inputs: rebuilding navigation must not erase later
+    # waveform evidence or regenerate an obsolete exclusion-only README.
+    reviews_path = CAT / "source_reviews.json"
+    reviews = read(reviews_path) if reviews_path.exists() else {}
     inputs = [("catalog/event2000/worklist.jsonl", "review"), ("catalog/discovery_source_index.jsonl", "discovery")]
     items = []
     for rel, kind in inputs:
@@ -186,6 +190,10 @@ def build():
         if not core and any("不能当作" in x for x in issues):
             kind = "non_dataset_or_derivative_search_hit"
         entry = {"source_id": source_id, "folder_id": safe, "title": representative.get("title", source_id), "tier": "partially_compatible", "entry_kind": kind, "readme": rel + "/README.md", "source_urls": urls, "reason_labels": issues, "historical_quality_candidates": quality.get(core, {}).get("records", 0), "current_final_verified_records": None, "is_independent_cohort_count": False, "member_refs": [{"path": x[0], "line": x[1], "id": x[2].get("work_id", x[2].get("record_id", x[2].get("dataset_id")))} for x in group]}
+        review = reviews.get(source_id)
+        if review:
+            entry.update({key: review[key] for key in ("entry_kind", "reason_labels", "latest_review")})
+            kind, issues = entry["entry_kind"], entry["reason_labels"]
         catalog.append(entry)
         for x in reviewed:
             mapping[x[2]["work_id"]] = entry
@@ -217,16 +225,24 @@ def build():
             finding = row.get("current_verified_conclusion") or row.get("reason") or row.get("previous_limitations") or "尚无逐文件验证结论。"
             text += [f"- **{md(status)}**：{md(finding)}"]
         text += ["", "原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。", "", "## 后续处理", "", "先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。", "", "[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)", ""]
-        write(ROOT / rel / "README.md", "\n".join(text))
+        write(ROOT / rel / "README.md", review["readme_markdown"] if review else "\n".join(text))
     catalog.sort(key=lambda x: (x["entry_kind"] != "adapted_or_downloaded_dataset", x["title"].lower(), x["source_id"]))
     write(CAT / "catalog.jsonl", "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in catalog))
     dump(CAT / "worklist_mapping.json", {key: value["readme"] for key, value in sorted(mapping.items())})
     stats = {"schema": "two_tier_catalog_snapshot_v1", "date": DATE, "original_worklist_entries": len(rows(ROOT / inputs[0][0])), "original_discovery_entries": len(rows(ROOT / inputs[1][0])), "source_cards_after_metadata_identity_grouping": len(catalog), "fully_compatible_source_cards": 0, "partially_compatible_source_cards_including_leads": len(catalog), "entry_kind_counts": dict(collections.Counter(x["entry_kind"] for x in catalog)), "historical_quality_candidates": sum(x["historical_quality_candidates"] for x in catalog), "current_final_verified_record_count": None, "full_folder_admitted_records": 0, "new_downloaded_original_records_this_reorganization": 0, "new_strict_admissions_this_reorganization": 0, "new_existing_record_repairs_this_reorganization": 0, "all_review_entries_retained": len(mapping) == len(rows(ROOT / inputs[0][0])), "no_independent_cohort_or_record_count_from_source_cards": True, "source_hashes": {rel: sha(ROOT / rel) for rel, _ in inputs}, "training_admission_sha256_unchanged": sha(ROOT / "experiment_ready/training_ready_v2/admission.json")}
+    completed_rounds = sorted(p for p in CAT.glob("round*/SUMMARY.json") if p.is_file())
+    if completed_rounds:
+        stats["latest_acquisition_round"] = completed_rounds[-1].relative_to(CAT).as_posix()
+        stats["acquisition_round_count"] = len(completed_rounds)
     dump(CAT / "SUMMARY.json", stats)
     index = ["# 部分符合：数据集、候选与历史排除来源", "", "本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。", "", f"本次整理 {len(catalog)} 张来源卡片；原 1,762 条 worklist 和 2,552 条早期发现记录均保留，按明确身份合并导航。没有新增下载或新准入。", "", "## 已有数据或适配材料", "", "| 来源 | 历史质量候选（待终审） | 主要限制 |", "|---|---:|---|"]
+    if completed_rounds:
+        round_path = completed_rounds[-1].parent.relative_to(ROOT / "catalog").as_posix()
+        index[4] = f"归档保留 {len(catalog)} 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/{round_path}/README.md)。卡片数不是原始记录数。"
     for entry in catalog:
         if entry["entry_kind"] == "adapted_or_downloaded_dataset":
-            index.append(f"| [{md(entry['title'])}]({entry['folder_id']}/README.md) | {entry['historical_quality_candidates']} | {md(CORE_NOTES[entry['source_id']][1])} |")
+            gap = CORE_NOTES[entry['source_id']][1] if entry['source_id'] in CORE_NOTES else '；'.join(entry['reason_labels'])
+            index.append(f"| [{md(entry['title'])}]({entry['folder_id']}/README.md) | {entry['historical_quality_candidates']} | {md(gap)} |")
     index += ["", "## 全量来源索引", "", "每个条目都有单独 README 和 metadata.json；先看已审来源，未经核实的发现线索没有被当成已下载数据。", ""]
     for kind in sorted(set(x["entry_kind"] for x in catalog)):
         selection = [x for x in catalog if x["entry_kind"] == kind]
