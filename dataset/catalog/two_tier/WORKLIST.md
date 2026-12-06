@@ -8,6 +8,10 @@
 
 [批次 001 下载与逐源结论](round001/README.md)：4 个既有来源取得原件，19 个来源现有数据或适配材料；严格新增 0、旧池修复 0。来源条目和短段不计入 2,000 夜。
 
+## 连续执行规则
+
+每完成一个批次保存证据、发布到 GitHub，随即领取下一项，不因“本轮完成”结束任务。单来源缺项时转查其他来源。原件按许可放入两类目录各数据集的 data 子目录，README 和逐文件校验值随数据更新。
+
 ## 下一批执行顺序
 
 1. **BOAS**：Check physical calibration of remaining 17 dual-flow headers; select at most 3 new nights for a bounded download. Use human disconnect code 8 as a separate condition. No event truth inferred.

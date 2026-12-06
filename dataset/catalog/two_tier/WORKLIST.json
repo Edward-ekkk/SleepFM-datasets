@@ -23,13 +23,13 @@
     },
     {
       "id": "recover_useful_partial_datasets",
-      "status": "ROUND001_COMPLETE_NEXT_BATCH_QUEUED",
+      "status": "RUNNING_CONTINUOUS",
       "action": "按已持有原件和明确实验用途优先，补核缺通道/标签、时钟不充分和信号质量不足的数据；每轮最多 10 个来源、每来源先 3 个样本。缺项保留，不为目录分类反复做全量 QC。",
       "evidence": "round001/README.md"
     },
     {
       "id": "broader_source_search",
-      "status": "ROUND001_COMPLETE_NEXT_BATCH_QUEUED",
+      "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
       "evidence": "round001/README.md"
     },
@@ -50,14 +50,14 @@
   "policy": "POLICY.md",
   "application_goal_state_at_edit": "paused",
   "application_goal_objective_edited": false,
-  "engine_note": "User resume request is active. Foreground round001 downloads and verification completed. Available tools cannot resume or edit the application goal; no unattended engine resumption is claimed.",
+  "engine_note": "Repository execution policy is continuous. Current turn is executing work. App resume is controlled by the user-visible goal progress bar or /goal resume; do not claim app status without get_goal evidence.",
   "secondary_target_original_nights": 2000,
   "current_final_count": null,
   "partial_records_count_towards_strict_target": false,
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
-  "execution_status": "ROUND001_VERIFIED_NEXT_BATCH_QUEUED",
-  "current_round": "round001/PLAN.json",
+  "execution_status": "RUNNING_CONTINUOUS_COLLECTION",
+  "current_round": "round002/WORKLIST.json",
   "application_goal_status_observed": "paused",
   "application_goal_resume_api_available": false,
   "latest_completed_round": "round001/SUMMARY.json",
@@ -65,7 +65,7 @@
     {
       "priority": 1,
       "source": "BOAS",
-      "action": "Check physical calibration of remaining 17 dual-flow headers; select at most 3 new nights for a bounded download. Use human disconnect code 8 as a separate condition. No event truth inferred.",
+      "action": "Screen all 17 remaining dual-flow headers. Previous pilots established raw paired-sensor utility: download each valid-calibration record, verify native waveform and human stages, and publish under the BOAS partial folder. Missing apnea truth remains explicit.",
       "stop_if": "Invalid required calibration or no additional acquisition-condition value."
     },
     {
@@ -90,5 +90,17 @@
     "new_independent_dataset_discoveries": 0,
     "new_strict_training_nights": 0,
     "existing_1475_pool_repairs": 0
+  },
+  "continuation_policy": {
+    "batch_completion_is_not_stop": true,
+    "after_each_checkpoint": "Publish verified progress, then immediately claim the next eligible source or queued transfer in the same active run.",
+    "stop_conditions": [
+      "user explicitly pauses",
+      "actual service/budget termination",
+      "no independent useful work remains while all routes are externally blocked"
+    ],
+    "source_failure": "Record cause and switch to another source. Do not stop the whole task.",
+    "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
+    "new_user_confirmation_required": false
   }
 }

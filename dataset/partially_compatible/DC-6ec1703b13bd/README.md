@@ -19,7 +19,7 @@
 
 ## 下载与读取
 
-在仓库根目录运行；原件保存在被 Git 忽略的缓存，GitHub 提供文件清单、校验值和代码。
+在仓库根目录运行；原件现在直接放入本数据集的 data 子目录，由 Git LFS 保存；原始来源下载代码仍可使用。
 
 ```bash
 python dataset/scripts/download_partial_manifest.py --source BIDMC
@@ -35,3 +35,7 @@ record = load_bidmc_native(Path('private_cache/two_tier_round001'), 'bidmc01')
 [逐记录时长、标记和缺失统计](../../catalog/two_tier/round001/BIDMC_acquisition.json) · [交叉读取](../../catalog/two_tier/round001/BIDMC_native_pilot_validation.json) · [读取器](../../scripts/partial_signal_readers.py)。
 
 [本轮汇总](../../catalog/two_tier/round001/README.md) · [历史审查及来源身份](metadata.json) · [返回目录](../README.md)
+
+## 仓库中的实际文件
+
+本页对应的原始文件已归入 `data/`，逐文件路径、来源和 SHA256 见 [PAYLOADS.json](PAYLOADS.json)。下载仓库时需启用 Git LFS；只有收到 LFS 文件内容才是原件，指针文本不是波形。发布及远端下载校验另有回执。

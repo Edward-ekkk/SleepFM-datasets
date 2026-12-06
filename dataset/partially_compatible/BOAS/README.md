@@ -42,3 +42,7 @@ record = load_boa_native(Path('private_cache/two_tier_round001'), 'sub-103', air
 [逐夜完整信号审查](../../catalog/two_tier/round001/BOAS_pilot.json) · [来源、许可与作者 pid](../../catalog/two_tier/round001/BOAS_provenance.json) · [读取器](../../scripts/partial_signal_readers.py)。
 
 [本轮汇总](../../catalog/two_tier/round001/README.md) · [历史审查及来源身份](metadata.json) · [返回目录](../README.md)
+
+## 仓库中的实际文件
+
+本页对应的原始文件已归入 `data/`，逐文件路径、来源和 SHA256 见 [PAYLOADS.json](PAYLOADS.json)。下载仓库时需启用 Git LFS；只有收到 LFS 文件内容才是原件，指针文本不是波形。发布及远端下载校验另有回执。
