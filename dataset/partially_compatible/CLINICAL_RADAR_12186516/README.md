@@ -1,11 +1,30 @@
 # GUARDIAN phase 1 — clinical-setting radar and reference sensors
 
-**部分符合／原件试读待执行。当前只核官方发布元数据和首个ZIP目录，下载人数、原始波形数均为0；论文的30人不能计作已取得记录。**
+**部分符合：已取得固定首／中／末3人的3条完整MAT，24路波形与独立数值解码逐点一致。记录为清醒实验，不是3个睡眠夜，不能直接输入TimeBase。**
 
-[官方Figshare](https://doi.org/10.6084/m9.figshare.12186516.v2) · [论文](https://doi.org/10.1038/s41597-020-00629-5)。Schellenberger等在Erlangen医院环境对30名健康参与者进行静息、Valsalva、倾斜台及主动屏气实验；“临床环境”不等于患者队列。参考设备为Task Force Monitor，作者说明含ECG、ICG、胸部阻抗、血压及干预按钮。不同参考信号采样率不同，逐搏参数另有不等间隔时间向量。
+[官方Figshare](https://doi.org/10.6084/m9.figshare.12186516.v2) · [论文](https://doi.org/10.1038/s41597-020-00629-5)。Sven Schellenberger等在Erlangen医院环境对30名健康成人进行静息、Valsalva、主动屏气及倾斜台实验，使用24GHz雷达和Task Force Monitor；医院环境不等于患者队列。
 
-三个公开ZIP约6GB，本轮仅读取第一个压缩目录（47成员），尚未展开任何受试者波形。后续按固定首/中/末选择完整成员，验证实际采样率、信号、按钮信号和时间轴。主动屏气按钮不作为人工睡眠呼吸事件；没有完整四路或SpO2的文件证据。
+| 项目 | 实际核查结果 |
+|---|---|
+| 下载范围 | 三个ZIP目录合计135个MAT；全目录排序后选GDN0001静息、GDN0015静息、GDN0030倾斜下降。3个MAT合计132,453,502字节，均核成员CRC和SHA256；未下载其余132条，未核父ZIP全包MD5 |
+| 通道 | radar_i、radar_q、ECG两路、血压、ICG、胸阻抗tfm_z0、模拟干预按钮；胸阻抗不是气流，也不是独立胸腹双带；没有SpO2 |
+| 文件采样率 | 雷达／ECG／按钮2000Hz，ICG1000Hz，血压200Hz，胸阻抗100Hz；必须读取各文件fs字段 |
+| 时长 | 三条雷达名义时长607.6、648.45、655.825秒，共0.53108小时；后两条不同通道名义时长最大相差0.020秒，保留各自长度 |
+| 数值质量 | 24路完整解码一致；GDN0030的ICG含48个非有限值，其他23路全部有限。非有限值不填零，有限也不等于波形无伪影 |
+| 参数 | GDN0001的参数为空，作者工作簿Measurement info!A3:B3明确说明；另外两条各33种参数，分别700和641个逐搏点，部分参数有NaN |
+| 参数时间轴 | 最末参数分别650.825和657.422秒，超出相应雷达末端；3和2个越界点原样保留。不能按参数行号与波形相配或自动平移、截断 |
+| 标注 | 干预通道是模拟按钮电压，未建立阈值/极性标注规则；主动屏气不是人工睡眠apnea/hypopnea，无临床监督窗口 |
+| 去重 | 本次3条同名通道全值哈希没有精确重复；论文明确有2人与phase0重叠，但两期ID对应关系未解决。不能把30+11当作41名独立人；完整训练集去重未完成 |
 
-此为与phase0相关的后续研究，按论文区分来源，但人员跨期重叠未排除。Figshare许可字段为空，后续原件只进入研究缓存，不能按论文开放许可推断数据可再分发。
+作者在发布前已用同步序列估计重采样比例并校正延迟，因此发布的TFM采样率约为设备导出采样率的两倍。读取器不再重采样、不补齐末端，也不把规则生成的相对轴当作独立硬件时间戳；同步序列未随合并数据发布，无法在这里重新验证全部同步过程。作者给出雷达/ECG的mV、血压mmHg、阻抗ohm、ICG ohm/s和按钮V，物理标定未独立复核。
 
-[官方元数据](../../catalog/two_tier/round022/CLINICAL_RADAR_12186516_primary.json) · [首包目录](../../catalog/two_tier/round022/CLINICAL_RADAR_first_archive_inventory.json) · [继续队列](../../catalog/two_tier/round023/WORKLIST.json) · [来源身份](metadata.json)
+可用于阻抗／雷达跨设备读取、同步边界和原始缺值处理研究。缺少四个目标传感器与人工睡眠事件，严格准入0、新模型推理0。数据许可字段为空，原件留本地研究缓存；公开库提供README、定位清单、证据和读取器。
+
+```python
+from dataset.scripts.clinical_radar_native_reader import read_clinical_radar
+r = read_clinical_radar('GDN0030_5_TiltDown.mat')
+z0 = r['channels']['tfm_z0']  # values、sampling_hz、relative_seconds
+# parameters和parameter_relative_seconds使用独立逐搏轴，不能直接拼到波形矩阵。
+```
+
+[原件位置](ORIGINALS_LOCAL_ONLY.json) · [逐记录审计](../../catalog/two_tier/round023/CLINICAL_RADAR_native_audit.json) · [三包目录](../../catalog/two_tier/round023/CLINICAL_RADAR_archive_inventory.json) · [跨期重叠与同步依据](../../catalog/two_tier/round023/CLINICAL_RADAR_paper_checks.json) · [辅助表核对](../../catalog/two_tier/round023/CLINICAL_RADAR_auxiliary_audit.json) · [读取器](../../scripts/clinical_radar_native_reader.py) · [来源身份](metadata.json)

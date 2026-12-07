@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round022](round022/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round023](round023/README.md)。每个批次是检查点，不是停工点。
 
-1. **CLINICAL_RADAR_12186516**：Inspect all three ZIP inventories, select fixed first/middle/last raw records, then verify measured impedance, button events and separate native clocks; retain licensing hold.
-2. **THREE_BELT_RESPIRATION**：Keep canonical and alias README linked; identical paper-cited archive already held, clinical recruitment not confirmed disease.
-3. **PRIMARY_ACQUISITION_SEARCH**：Continue new measured sensor/quality sources beyond GitHub; exclude existing DOI/version identities before any transfer.
+1. **AERATION_2024**：Check published hash inventory; fixed numeric first/middle/last trial pilot, raw pressure/flow plus processed separate clocks; count modality versions once.
+2. **PHYSIONET_PEEP_RESPIRATORY**：Restore previously excluded awake PEEP source; reuse existing verified record, fixed pilot before expansion; no apnea truth inferred from protocol.
+3. **GH_1112971838**：New paper search returns already held bistable thermistor data; same DOI and GitHub release, no additional participant count.
 
 ## 运行与发布状态
 

@@ -1,0 +1,24 @@
+{
+  "status": "RUNNING",
+  "batch_completion_is_not_stop": true,
+  "tasks": [
+    {
+      "priority": 1,
+      "source": "AERATION_2024",
+      "status": "PRIMARY_INVENTORY_AND_LICENSE_FETCHED",
+      "action": "Check published hash inventory; fixed numeric first/middle/last trial pilot, raw pressure/flow plus processed separate clocks; count modality versions once."
+    },
+    {
+      "priority": 2,
+      "source": "PHYSIONET_PEEP_RESPIRATORY",
+      "status": "QUEUED_EXISTING_EXCLUSION_REVIEW",
+      "action": "Restore previously excluded awake PEEP source; reuse existing verified record, fixed pilot before expansion; no apnea truth inferred from protocol."
+    },
+    {
+      "priority": 3,
+      "source": "GH_1112971838",
+      "status": "EXISTING_ZENODO_GITHUB_COHORT_NO_REDOWNLOAD",
+      "action": "New paper search returns already held bistable thermistor data; same DOI and GitHub release, no additional participant count."
+    }
+  ]
+}

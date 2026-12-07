@@ -3,13 +3,13 @@
   "folder_id": "CLINICAL_RADAR_12186516",
   "title": "GUARDIAN phase1 clinically recorded radar vital signs with reference sensors",
   "tier": "partially_compatible",
-  "entry_kind": "reviewed_source",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/CLINICAL_RADAR_12186516/README.md",
   "source_urls": [
     "https://doi.org/10.6084/m9.figshare.12186516.v2"
   ],
   "reason_labels": [
-    "官方原件入口与首包目录已核；健康成人实验含阻抗和干预按钮，固定试读待执行"
+    "3条临床环境雷达/胸阻抗原件已核；缺TimeBase四路和睡眠事件；存在参数越界与ICG非有限值"
   ],
   "historical_quality_candidates": 0,
   "current_final_verified_records": null,
@@ -23,12 +23,13 @@
   ],
   "latest_review": {
     "date": "2026-12-07",
-    "round": "catalog/two_tier/round022",
+    "round": "catalog/two_tier/round023",
     "evidence": [
-      "CLINICAL_RADAR_12186516_primary.json",
-      "CLINICAL_RADAR_first_archive_inventory.json"
+      "CLINICAL_RADAR_native_audit.json",
+      "CLINICAL_RADAR_paper_checks.json"
     ],
-    "new_raw_records": 0
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false
   },
   "schema": "dataset_source_card_v1",
   "catalog_updated_date": "2026-12-06",

@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3879 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round022/README.md)。卡片数不是原始记录数。
+归档保留 3879 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round023/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -31,6 +31,7 @@
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |
 | [EmoWear native chest and wrist sensor pilot](EMOWEAR/README.md) | 0 | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
 | [Fantasia Database](github_1358907762/README.md) | 0 | 原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件 |
+| [GUARDIAN phase1 clinically recorded radar vital signs with reference sensors](CLINICAL_RADAR_12186516/README.md) | 0 | 3条临床环境雷达/胸阻抗原件已核；缺TimeBase四路和睡眠事件；存在参数越界与ICG非有限值 |
 | [Harespod: high-altitude respiration and SpO2 dataset](HARESPOD_6623344/README.md) | 0 | 原排除来源恢复：15主组+8不完整组全部数值已核；发布信号已插值/滤波/归一化，6组高度标记有8小时偏差 |
 | [High-Altitude Pilot Physiological Monitoring Dataset](HAPP/README.md) | 0 | 20人1Hz参数发布版共44.05小时；呼吸率不是气流波形，作者已填缺失，许可未明不再分发 |
 | [Human Respiration Dataset - ventilator control tables](RESPIRATOR_TRAINING/README.md) | 0 | 公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample |

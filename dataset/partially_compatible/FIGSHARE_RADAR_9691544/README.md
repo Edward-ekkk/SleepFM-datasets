@@ -29,3 +29,5 @@ with zipfile.ZipFile('datasets_scidata_vsmdb.zip') as z:
 ```
 
 [原件位置与身份](ORIGINALS_LOCAL_ONLY.json) · [265段审计](../../catalog/two_tier/round022/GUARDIAN_full_release_audit.json) · [评级原单元格映射](../../catalog/two_tier/round022/GUARDIAN_quality_table_audit.json) · [ECG零位置复核](../../catalog/two_tier/round022/GUARDIAN_ECG_zero_position_review.json) · [读取器](../../scripts/guardian_native_reader.py) · [来源身份](metadata.json)
+
+跨期去重补充：后续[phase1研究](../CLINICAL_RADAR_12186516/README.md)论文明确有2人与本期重叠，ID映射尚未解决；两期来源和记录可分别保留，但不能按11+30统计独立受试者。见[论文核对证据](../../catalog/two_tier/round023/CLINICAL_RADAR_paper_checks.json)。
