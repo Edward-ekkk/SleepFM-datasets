@@ -21,6 +21,8 @@
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](../pediatric_psg9/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](../DC-2014db51eba6/README.md) | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [MIT-BIH Polysomnographic Database](../MITBIH_PSG/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |
+| [Nasal Holter97: Humans have nasal respiratory fingerprints](../NASAL_HOLTER97/README.md) | 3 人连续双鼻孔压力及睡眠子片段已读；无四通道/事件，名义时钟与平台段机制待核，原件再托管待核 |
+| [Nonlinear method to assess autonomic modulation during controlled breathing: summary table only](../CONTROLLED_BREATHING_STATS/README.md) | 原始发布汇总表已取得；无波形/时间轴，不能作为原始训练样本 |
 | [Obstructive Sleep Apnea Stroke Unit Dataset](../OSASUD/README.md) | 已有数据/适配材料，最终完整准入未通过 |
 | [PhysioNet Challenge 2018](../PHYSIONET_2018/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [PolySomnoGraphic Inter-scorer Performance Assessment](../PSG_IPA/README.md) | 已有数据/适配材料，最终完整准入未通过 |

@@ -1,24 +1,22 @@
 {
-  "status": "RUNNING",
+  "status": "CHECKPOINT_CONTINUE_ROUND008",
   "batch_completion_is_not_stop": true,
   "tasks": [
     {
-      "priority": 1,
       "source": "NASAL_HOLTER97",
-      "action": "Verify fixed three raw nasal-airflow records from independent paper source; clocks, sensor identity and real plateau evidence; no raw rehosting without license.",
-      "status": "RUNNING"
+      "status": "3_RAW_RECORDS_AND_SLEEP_CONTAINMENT_VERIFIED_PARTIAL_ONLY"
     },
     {
-      "priority": 2,
-      "source": "BCG32_pairing",
-      "action": "Acquire same-night BCG for the three existing respiration pilots; preserve filename and source timestamps, no additional night count.",
-      "status": "QUEUED"
+      "source": "BCG32_PAIRING",
+      "status": "3_EXISTING_NIGHTS_MODALITY_REPAIRED_NO_NEW_NIGHTS"
     },
     {
-      "priority": 3,
-      "source": "new_paper_sources",
-      "action": "Continue original waveforms and actual sensor/clock evidence; retain feature-only exclusions with README.",
-      "status": "QUEUED"
+      "source": "CONTROLLED_BREATHING_STATS",
+      "status": "SUMMARY_ONLY_NOT_RAW_RECORDS"
+    },
+    {
+      "source": "DREEM_DOD",
+      "status": "SAME_RELEASE_ALREADY_74_SCHEMA_REVIEWS_NO_REDOWNLOAD"
     }
   ]
 }

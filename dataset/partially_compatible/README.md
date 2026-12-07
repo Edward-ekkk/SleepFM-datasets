@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3855 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round006/README.md)。卡片数不是原始记录数。
+归档保留 3857 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round007/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -25,6 +25,8 @@
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](DC-2014db51eba6/README.md) | 0 | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [MIT-BIH Polysomnographic Database](MITBIH_PSG/README.md) | 0 | 已核原生记录没有同时满足当前模型的完整四通道组合。 |
+| [Nasal Holter97: Humans have nasal respiratory fingerprints](NASAL_HOLTER97/README.md) | 0 | 3 人连续双鼻孔压力及睡眠子片段已读；无四通道/事件，名义时钟与平台段机制待核，原件再托管待核 |
+| [Nonlinear method to assess autonomic modulation during controlled breathing: summary table only](CONTROLLED_BREATHING_STATS/README.md) | 0 | 原始发布汇总表已取得；无波形/时间轴，不能作为原始训练样本 |
 | [Obstructive Sleep Apnea Stroke Unit Dataset](OSASUD/README.md) | 24 | 实测血氧缺失与质量问题须逐夜记录；历史 24 条质量候选未获得当前最终准入。 |
 | [PhysioNet Challenge 2018](PHYSIONET_2018/README.md) | 978 | AIRFLOW 的实际传感器及治疗段需继续区分；全体记录的训练集独立性尚未终审。8 夜的专项去重不能代表整个来源。 |
 | [PolySomnoGraphic Inter-scorer Performance Assessment](PSG_IPA/README.md) | 0 | 评分者不增加原始夜数。呼吸评分 5 夜的有效覆盖不满足历史训练门槛；它们的专项训练集去重不能推广到另一组 5 夜。 |

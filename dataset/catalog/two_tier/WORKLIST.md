@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round006](round006/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round007](round007/README.md)。每个批次是检查点，不是停工点。
 
-1. **NASAL_HOLTER97**：Verify fixed three raw nasal-airflow records from independent paper source; clocks, sensor identity and real plateau evidence; no raw rehosting without license.
-2. **BCG32_pairing**：Acquire same-night BCG for the three existing respiration pilots; preserve filename and source timestamps, no additional night count.
-3. **new_paper_sources**：Continue original waveforms and actual sensor/clock evidence; retain feature-only exclusions with README.
+1. **DRYAD_THERMISTOR**：Read source README and fixed small MAT pilots; distinguish processed trial/phase arrays from continuous original thermistor; no 374 MB statistics download.
+2. **GDANSK_RESPIRATORY_RHYTHM**：Inspect institutional original release, rights and per-point noise/phase label provenance; paired sensors not independent recordings.
+3. **MENDELEY_THERMISTOR7**：Check original thermal source and file formats; no medical efficacy inference or full quartet assumption from device list.
 
 ## 运行与发布状态
 
