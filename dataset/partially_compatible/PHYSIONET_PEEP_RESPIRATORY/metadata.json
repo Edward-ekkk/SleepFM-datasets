@@ -3,13 +3,13 @@
   "folder_id": "PHYSIONET_PEEP_RESPIRATORY",
   "title": "Respiratory dataset from PEEP study with expiratory occlusion",
   "tier": "partially_compatible",
-  "entry_kind": "reviewed_source",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/PHYSIONET_PEEP_RESPIRATORY/README.md",
   "source_urls": [
     "https://physionet.org/content/respiratory-dataset/1.0.0/"
   ],
   "reason_labels": [
-    "来源或模型适配证据未完成核查"
+    "历史排除来源恢复：3条压力/流量/胸腹围记录已核，1旧2新；缺SpO2与睡眠事件，处理时间轴为作者重建"
   ],
   "historical_quality_candidates": 0,
   "current_final_verified_records": null,
@@ -21,6 +21,16 @@
       "id": "PRIMARY-PHYSIONET_PEEP_RESPIRATORY"
     }
   ],
+  "latest_review": {
+    "date": "2026-12-07",
+    "round": "catalog/two_tier/round025",
+    "evidence": [
+      "PEEP_native_audit.json",
+      "PEEP_EXISTING_RECORD_RESTORATION.json"
+    ],
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false
+  },
   "schema": "dataset_source_card_v1",
   "catalog_updated_date": "2026-12-06",
   "review_date_is_not_reverification": true,

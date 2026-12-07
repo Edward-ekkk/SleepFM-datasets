@@ -1,36 +1,31 @@
-# Respiratory dataset from PEEP study with expiratory occlusion
+# PEEP expiratory occlusion — pressure, flow and chest/abdomen circumference
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：恢复此前因缺SpO2和人工睡眠事件而排除的来源。已核固定1、40、80号三人的3条记录；1号复用旧原件，真正新增原始参与者记录为2条。不能把9个波形CSV、呼吸索引或不同发布形式累计成9条记录。**
 
-| 项目 | 当前记录 |
+[PhysioNet](https://physionet.org/content/respiratory-dataset/1.0.0/) · [数据DOI](https://doi.org/10.13026/d767-e709) · [论文](https://doi.org/10.1016/j.dib.2023.109874)。Ella F. S. Guy等在Canterbury对80名成人进行清醒坐位CPAP/PEEP和快速呼气阻断试验，记录Venturi压力/流量、机械卷尺式胸腹围和EIT充气信号。实验阻断不是睡眠呼吸暂停诊断。
+
+| 项目 | 固定三条核查 |
 |---|---|
-| 来源标识 | `PHYSIONET_PEEP_RESPIRATORY` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 原件范围 | 3套ADC/编码器原表、校准单位表、处理后表，共9个CSV；另3份作者代码、README和许可，共14文件89,321,338字节，均与官方SHA256一致；其他77人的文件未下载 |
+| 旧件复用 | 1号旧处理表13,175,069字节与当前官方哈希相同，从已有D盘档案复用，没有重新下载；新增的是40号和80号记录以及试读所需的其他发布形式 |
+| 真实通道 | 压力、吸/呼气压差、胸腹围编码器；由压差计算流量、编码器计算围长。胸腹运动是机械卷尺测量，不是RIP；没有SpO2 |
+| 原始采集跨度 | 1/40/80号分别1198.517、1198.520、1198.521秒，约20分钟/人；没有睡眠时长或整夜AHI依据 |
+| 数值/单位转换 | 9个CSV全数组与独立CSV解析一致；ADC→压力、编码器→围长、作者偏置校正后的Venturi气流计算均验证通过；未执行作者脚本 |
+| 原始时间 | 有31、0、23次重复时间点；最大步长34、20、66ms，均保留。尾部120、124、119行是未写入的预分配区，不是采集掉线；采集区未发现0/16383压力ADC端点 |
+| 处理后时间 | 作者用100Hz重建轴，再做EIT对齐及裁剪；三条处理表分别裁去前43、64、73个原样本，压力和胸腹围与剩余原表逐值相同 |
+| 时间差 | 去除起点偏移后，原时钟与重建时钟的最大偏差约0.268、0.231、0.271秒；处理表规则采样不能证明原始采集无抖动 |
+| EIT | 这里只取得处理后的总体充气信号，51,000、50,200、50,150点；50Hz单独时间轴，表尾补零不计真实信号。原始EIT二进制未下载，不宣称重新核过硬件同步 |
+| 标签/单位边界 | Inspiratory Indicies为算法生成的呼吸索引，不是人工睡眠事件。胸部深度/宽度列头写mm而作者代码注释写cm，保留原值并标记单位冲突，不自动改倍率 |
+| 去重 | 同人ADC/校准/处理版本合并计数，3条五路原始数值整体哈希无精确重复；与其他Canterbury队列的人员交集及完整训练集去重未解决 |
 
-## 来源与访问
+可以用于气流与胸腹机械传感器差异、原始时钟和作者导出流程研究。缺少完整目标四路和人工睡眠事件，当前不能直接用于TimeBase既定监督训练。严格准入、旧1475条修复、新模型推理均为0。
 
-- [来源入口 1](https://physionet.org/content/respiratory-dataset/1.0.0/)
+```python
+from dataset.scripts.peep_native_reader import read_native, read_processed
+r = read_native('data/PQ_rawData/Subject40_raw.csv')
+t = r['acquired_time_seconds']  # 保留原始时钟；source_matrix保留预分配尾部
+p = read_processed('data/Processed_Dataset/ProcessedData_Subject40.csv')
+# p的100Hz轴为作者生成，EIT另有时间列；不能把算法吸气索引当作临床事件。
+```
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
-
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **EXCLUDED_AWAKE_PEEP_NO_SPO2_OR_SLEEP_EVENTS**：Primary documentation describes80 adults in seated awake CPAP/PEEP pulmonary-mechanics experiments. Complete official SHA256SUMS contains329 entries, including80 processed CSVs. One complete processed file was downloaded and matched to the official SHA256:119837 rows,10 columns,1198.36s with uniform0.01s timebase; no SpO2 or apnea onset/duration columns. Not an overnight adult sleep respiratory-event dataset. Other79 processed bodies were not inspected; no per-record training or unique-person claim.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+原件采用CC BY 4.0，保留作者README、许可及未修改文件。[原件清单](PAYLOADS.json) · [许可](data/LICENSE.txt) · [逐记录审计](../../catalog/two_tier/round025/PEEP_native_audit.json) · [旧文件复用](../../catalog/two_tier/round025/PEEP_EXISTING_RECORD_RESTORATION.json) · [读取器](../../scripts/peep_native_reader.py) · [历史排除证据](metadata.json)

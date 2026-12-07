@@ -31,3 +31,5 @@ flow = r['modalities']['pressure_flow']  # 单独time_seconds，不按总表行�
 ```
 
 [文件与官方哈希](PAYLOADS.json) · [原始许可](data/LICENSE.txt) · [逐记录审计](../../catalog/two_tier/round024/AERATION_native_audit.json) · [原设备时间/RR回查](../../catalog/two_tier/round024/AERATION_raw_clock_and_RR_audit.json) · [读取器](../../scripts/aeration_native_reader.py) · [来源身份](metadata.json)
+
+[公开文件体回读](../../catalog/two_tier/round024/PUBLIC_BODY_READBACK.json)：在固定发布提交b8fa472e匿名下载3个完整文件，与官方哈希一致；范围是3个所选文件，不是全17文件的新一轮回读。
