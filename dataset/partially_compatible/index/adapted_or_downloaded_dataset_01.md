@@ -22,6 +22,7 @@
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](../neonatal_robin/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [CASE original physiological recordings and continuous affect ratings](../CASE/README.md) | 固定3人原始八路生理与摇杆评分全点核对；评分时钟不均匀，无SpO2/四路和临床事件 |
 | [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](../github_1359042545/README.md) | 原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件 |
+| [Contactless Respiratory Rate from RGB Optical Flow and ToF Depth](../DC-a8b925363e18/README.md) | 完整24会话/12人胸带与相机导出已核；派生屏息标注，无目标四路/人工睡眠事件，跨设备对齐未认证 |
 | [Controlled CPAP pressure flow and circumference](../CPAP_CIRCUMFERENCE30/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Coordination between respiration and swallowing (Xu et al., 2024)](../DC-2e72cab440c1/README.md) | 2份公开PDF参数表已核；65人表格不等于65条原始波形或睡眠夜 |
 | [Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"](../DC-f6e10cc88fb3/README.md) | 15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件 |

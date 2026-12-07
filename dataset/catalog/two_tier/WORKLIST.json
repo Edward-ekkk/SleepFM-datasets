@@ -57,28 +57,28 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "FOREGROUND_CONTINUOUS_COLLECTION",
-  "current_round": "round029/WORKLIST.json",
+  "current_round": "round030/WORKLIST.json",
   "application_goal_status_observed": "none",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round028/SUMMARY.json",
+  "latest_completed_round": "round029/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "DC-a8b925363e18",
-      "status": "AGH_OFFICIAL_METADATA_AND_DOCUMENT_PREFLIGHT",
-      "action": "Inspect chest-belt versus camera CSVs and original recording inventory; fixed first/lower-middle/last sessions, distinct RGB and ToF sessions not assumed simultaneous. Voluntary breath hold is not clinical apnea."
+      "source": "DC-99f0ff27f77f",
+      "status": "EXISTING_PILOT_REUSE_AND_SMALL_RELEASE_EXPANSION",
+      "action": "Official CORA v1.3 and CC0 rechecked; reuse prior6pairedconditions/3people and verify unchanged MD5 before downloading remaining21people/42conditions. Preserve native clocks and PPG versus SpO2 distinction."
     },
     {
       "priority": 2,
       "source": "DC-2cab17f231dd",
-      "status": "RESPDB_OFFICIAL_METADATA_VERIFIED_STORAGE_PREFLIGHT",
-      "action": "Read source schema/README;613.5MB SQLite container exceeds current free-space budget. No bulk download until safe, no fictional full-record audit."
+      "status": "HOLD_STORAGE_UNTIL_AVAILABLE",
+      "action": "Keep613.5MB database pending; do not repeat transfers while free-space guard fails."
     },
     {
       "priority": 3,
       "source": "PRIMARY_ACQUISITION_SEARCH",
       "status": "RUNNING",
-      "action": "Continue primary supplements and repositories; source identity and actual waveform gate before transfer."
+      "action": "Search primary human respiratory waveform releases and differing sensors; same-source versions and unreleased clinical cohorts do not increase record count."
     }
   ],
   "deferred_for_new_evidence": [
@@ -103,7 +103,7 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round028/SUMMARY.json",
+  "latest_checkpoint": "round029/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

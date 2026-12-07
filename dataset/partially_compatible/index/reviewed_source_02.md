@@ -80,7 +80,6 @@
 | [Concentration apnea in healthy humans: breathing pattern and apnea data](../CONCENTRATION_APNEA_HEALTHY/README.md) | 访问或资质条件未满足 |
 | [Construction characteristicsand model validity of animal models of obstructive sleep apnea: a systematic review](../OSF_SZ2PC/README.md) | 来源或模型适配证据未完成核查 |
 | [Contactless recording of vital parameters to evaluate sleep quality in the nursing environment](../HINT245_PUBLICA2017/README.md) | 来源或模型适配证据未完成核查 |
-| [Contactless Respiratory Rate from RGB Optical Flow and ToF Depth](../DC-a8b925363e18/README.md) | 来源或模型适配证据未完成核查 |
 | [Contactless Sleep Apnea Detection](../GITHUB_frigus03_sleep-apnea-detection-/README.md) | 通道不齐或没有四通道发布证据 |
 | [Contactless3D-video sleep apnea and periodic leg movement study](../CONTACTLESS_KINECT_CHARITE/README.md) | 来源或模型适配证据未完成核查 |
 | [Continuous Multi-night EEG Sleep Database](../UESTC_MULTINIGHT/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Determinants of physical activity in newly diagnosed Obstructive Sleep Apnea patients: Testing the Health Action Process Approach](../OSF_GYXS3/README.md) | 来源或模型适配证据未完成核查 |
 | [devangk003/Nidra](../GITHUB-devangk003_Nidra/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Development of a long-term AI-enabled monitoring device using reliable non-contact sensors for sleep apnea](../RADAR_111334/README.md) | 来源或模型适配证据未完成核查 |
+| [Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter](../PHONE_OXIMETER_CHILDREN/README.md) | 通道不齐或没有四通道发布证据；时间对齐未通过 |

@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Slow Intrinsic Oscillations in the Ventrolateral Preoptic Nucleus](../DC-1fde94da4dcc/README.md) | 来源或模型适配证据未完成核查 |
 | [Slow oscillations coordinate network activity](../DC-5130621a7d4f/README.md) | 来源或模型适配证据未完成核查 |
 | [Small sample dataset for Global Context Integration for Pharmacology-Robust Preclinical Sleep Stage Classification](../DC-7941c357bbe7/README.md) | 来源或模型适配证据未完成核查 |
 | [Small sample dataset for Learning Generalizable Multimodal Representations for Sleep Stage Classification Under Treatment and Subject Variability](../DC-11cac3683c53/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Wearable PPG Sleep Dataset and Analysis Resources](../github_1192794757/README.md) | 来源或模型适配证据未完成核查 |
 | [Weekly actigraphic recordings](../DC-7aaa5f9e3721/README.md) | 来源或模型适配证据未完成核查 |
 | [WF-PPG: A Wrist-finger Dual-Channel Dataset for Studying the Impact of Contact Pressure on PPG Morphology](../DC-92d430b3bc57/README.md) | 来源或模型适配证据未完成核查 |
+| [Wi-Fi CSI Sensing for Sleep Disturbances in the Care of Older People](../DC-9ca8e899d83a/README.md) | 来源或模型适配证据未完成核查 |

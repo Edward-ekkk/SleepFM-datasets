@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round028](round028/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round029](round029/README.md)。每个批次是检查点，不是停工点。
 
-1. **DC-a8b925363e18**：Inspect chest-belt versus camera CSVs and original recording inventory; fixed first/lower-middle/last sessions, distinct RGB and ToF sessions not assumed simultaneous. Voluntary breath hold is not clinical apnea.
-2. **DC-2cab17f231dd**：Read source schema/README;613.5MB SQLite container exceeds current free-space budget. No bulk download until safe, no fictional full-record audit.
-3. **PRIMARY_ACQUISITION_SEARCH**：Continue primary supplements and repositories; source identity and actual waveform gate before transfer.
+1. **DC-99f0ff27f77f**：Official CORA v1.3 and CC0 rechecked; reuse prior6pairedconditions/3people and verify unchanged MD5 before downloading remaining21people/42conditions. Preserve native clocks and PPG versus SpO2 distinction.
+2. **DC-2cab17f231dd**：Keep613.5MB database pending; do not repeat transfers while free-space guard fails.
+3. **PRIMARY_ACQUISITION_SEARCH**：Search primary human respiratory waveform releases and differing sensors; same-source versions and unreleased clinical cohorts do not increase record count.
 
 ## 运行与发布状态
 

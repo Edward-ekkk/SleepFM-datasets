@@ -32,3 +32,5 @@ r = read_mmw_reference_pair(
 ```
 
 [逐条审计](../../catalog/two_tier/round013/MMW_REFERENCE_native_audit.json) · [读取器](../../scripts/mmw_reference_native_reader.py) · [作者时间构造依据](../../catalog/two_tier/round013/MMW_author_plot_evidence.json) · [来源身份](metadata.json)
+
+[2026年作者来源关联核查](../../catalog/two_tier/round029/VITALSENSE_SOURCE_IDENTITY.json)：论文DOI、IEEE入口与CORA为同一健康队列；新临床队列仍未发布。

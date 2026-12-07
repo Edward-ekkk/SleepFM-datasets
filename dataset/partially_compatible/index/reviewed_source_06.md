@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Ordinal Sleep Depth - Data and Code](../DC-5be2971ed1dd/README.md) | 访问或资质条件未满足 |
 | [OSA (Huifu Li)](../FIGSHARE_OSA_26503255/README.md) | 来源或模型适配证据未完成核查 |
 | [OSA and memory performance in older adults: test materials](../OSF_9P7ZN/README.md) | 来源或模型适配证据未完成核查 |
 | [OSA cognitive impairment by sex: CIMA-Q study materials](../OSF_TVNFW/README.md) | 来源或模型适配证据未完成核查 |
@@ -142,6 +141,7 @@
 | [Reproducible patient-level HR and SpO2 respiratory-event window benchmark](../SCIENCEDB19070_HRSPO_SECONDARY_BENCHMARK/README.md) | 来源或模型适配证据未完成核查 |
 | [Research Data - Occurrence of Sleep-Disordered Breathing in Children and Adolescents with 22q11.2 Deletion Syndrome Spectrum and Its Relationship with Nasal Obstruction and Cardiorespiratory Capacity](../PEDIATRIC_22Q11_SLEEP_QUESTIONNAIRE/README.md) | 来源或模型适配证据未完成核查 |
 | [ResMed CPAP bridge firmware](../GH244_m-kozlowski_aircannect/README.md) | 通道不齐或没有四通道发布证据 |
+| [RespDB - A Respiratory Signal Database](../DC-2cab17f231dd/README.md) | 官方说明已核，613.5MB数据库超当前保留空间预算；无实际波形入库，元数据CC BY与README MIT范围需区分 |
 | [Respi.AI abdominal patch with clinical PSG reference](../RESPIAI_COOPERATION/README.md) | 来源或模型适配证据未完成核查 |
 | [Respiratory Abnormality Classification System](../GITHUB_moazhassan751_respiratory-abnormality-detection-physiological-signals/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [Respiratory effort before and after scored sleep-disordered breathing events in home polygraphy and laboratory polysomnography](../OSF_RESPIRATORY_EFFORT_PREREGISTRATION/README.md) | 来源或模型适配证据未完成核查 |

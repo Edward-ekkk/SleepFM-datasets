@@ -33,3 +33,5 @@ spo2 = read_track('data/case0001_Solar8000_PLETH_SPO2.csv.gz', 'numeric')
 ```
 
 8份原件按[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)原字节保留，文件名整理，内容未改；保留上述作者、来源和论文引用，不尝试重新识别人。[原件清单](PAYLOADS.json) · [逐病例审计](../../catalog/two_tier/round028/VITALDB_native_audit.json) · [许可核查](../../catalog/two_tier/round028/VITALDB_PRIMARY_TERMS.json) · [选样与人员统计](../../catalog/two_tier/round028/VITALDB_SOURCE_GATE.json) · [读取器](../../scripts/vitaldb_native_reader.py) · [来源身份](metadata.json)
+
+[公开文件体核验](../../catalog/two_tier/round028/PUBLIC_BODY_READBACK.json)：固定提交08ac5491的3个完整代表文件SHA256通过；范围不扩大为全部8个。

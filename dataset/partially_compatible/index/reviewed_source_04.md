@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [High night-to-night variability in obstructive sleep apnea severity is associated with prevalent cardiovascular disease](../WITHINGS_VARIABILITY_ZSAG084/README.md) | 访问或资质条件未满足 |
 | [highEXLowVar/sleep-apnea-detection](../SOURCE_highEXLowVar_sleep-apnea-detection/README.md) | 访问或资质条件未满足；包含别名/重复发布，不能计新增记录 |
 | [Hispanic Community Health Study / Study of Latinos](../HCHS/README.md) | 来源或模型适配证据未完成核查 |
 | [Hiteshwari7/Sleep-Apnea](../SOURCE_Hiteshwari7_Sleep-Apnea/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [mandavi-singh/AI-Health](../SOURCE_mandavi-singh_AI-Health/README.md) | 来源或模型适配证据未完成核查 |
 | [Mandeep-codes/SRIP_AI_Health](../GITHUB-Mandeep-codes_SRIP_AI_Health/README.md) | 来源或模型适配证据未完成核查 |
 | [Mandibular Movements are a Reliable Noninvasive Alternative to Esophageal Pressure for Measuring Respiratory Effort in Patients with Sleep Apnea Syndrome](../PRIMARY285_NAMUR_2022_PES_MOVEMENT/README.md) | 来源或模型适配证据未完成核查 |
+| [MANIKANDAN-17K/SleepApneaModel](../SOURCE_MANIKANDAN-17K_SleepApneaModel/README.md) | 包含别名/重复发布，不能计新增记录 |

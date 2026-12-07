@@ -1,36 +1,32 @@
-# Contactless Respiratory Rate from RGB Optical Flow and ToF Depth
+# AGH RGB / ToF respiratory recordings — 全部24会话
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：12名成人、每人RGB和ToF各一次，共24次会话；72个信号CSV和5份说明/清单已全部取得并核查。主动屏息与算法标注不能当成人工睡眠事件，尚不能直接用于当前TimeBase监督训练。**
 
-| 项目 | 当前记录 |
+[AGH官方数据](https://doi.org/10.58032/AGH/EGVPXQ)，Molina Arias、Jasiówka、Ciężarek、Zyznawska，2026年发布。Neurobit Optima+ 4 BLE压阻胸带作为参考，MaixSense A075V记录RGB或ToF胸部运动。两种相机模式在不同会话采集；RGB的三种光流算法属于同一会话，不能增加记录或人员数。
+
+先固定数字人员编号、模态顺序中的首/下中位/末三次会话S01-rgb、S06-tof、S12-tof，原值读取通过后扩展到完整发布。所有77份文件匹配官方MD5并保存SHA256；72个信号CSV的全部数值与独立CSV解析一致。
+
+| 核查项 | 全量结果 |
 |---|---|
-| 来源标识 | `DC-a8b925363e18` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 胸带 | 原始电阻Resistance_kOhm、发布者滤波列、参考呼吸率；15.625Hz，Time_s从首样本起计。0.064秒轴完全规则，不据此宣称已检验硬件采样抖动 |
+| 记录长度 | 胸带首末跨度278.464–376.768秒；24会话N×0.064秒合计7,660.544秒，约2.128小时，是原样本支持时长，不是质量合格或监督时长 |
+| 相机 | RGB为三种算法计算的光流，不是视频原帧；ToF包含Distance_mm及滤波距离。原视频和图像未公开 |
+| 相机时钟 | 保留TimeUnix_s和Elapsed_s；单次跨度约241.685–248.958秒，最大相邻间隔0.164秒，不能强制固定采样率 |
+| 数值与去重 | 全部数值有限；完整数值表和同名原始信号列的整体哈希无精确重复。没有做裁剪/错位匹配、完整训练集或跨库人员去重 |
+| 算法版本 | 同一次RGB会话三文件行数一致，但Unix时间可能差约1ms；保留各自时间，不据此增加会话，也不把同行自动认定为已认证同一帧 |
+| 跨设备对齐 | 胸带相对轴和相机Unix轴不同；session_start无时区标记，长度也不同。未验证偏移，不能把两路起点直接对齐或跨设备套用屏息标签 |
+| 标签 | 作者把主动屏息期间参考RR设为0，再用最长零段等规则重建协议阶段；IsApnea是设备自动输出，二者均非人工临床呼吸事件 |
+| 标签端点 | 全24个屏息阶段的起止等于最长零RR段首、末样本时间。末点与半开区间右边界相差一个0.064秒采样；原值保留，不擅自改标签 |
+| 缺项 | 无目标气流、独立腹带和SpO2，无人工睡眠分期与临床事件；不能计算整夜AHI ACC |
 
-## 来源与访问
+可用于胸带/深度传感器读取、呼吸运动及主动屏息研究。临床监督窗口不适用，严格准入、旧1475条修复和新TimeBase推理均为0。24会话、12人、72信号文件分别统计；不是72个独立sample。
 
-- [来源入口 1](https://agh.rodbuk.pl/citation?persistentId=doi:10.58032/AGH/EGVPXQ)
+```python
+from dataset.scripts.agh_native_reader import read_signal, read_protocol
+b = read_signal('data/RR_Belt_S06_Tof_20260505.csv')
+c = read_signal('data/RR_Tof_S06_20260505.csv')
+p = read_protocol('data/03_protocol-phases.csv', 'S06', 'tof')
+# b和c保留各自时钟；p仅为胸带轴上的派生协议阶段。
+```
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
-
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **EXCLUDED_CONTACTLESS_RESPIRATORY_RATE_EXPERIMENT**：Official Dataverse inventory lists 77 unrestricted files and author describes 12 volunteers with RGB/ToF chest-motion and one reference chest belt. Neither independent airflow, calibrated SpO2 and abdominal effort nor manual sleep-apnea event tracks are documented. File payloads were not decoded.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+原件按[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)保留，内容未改；上述作者、数据DOI及作者[原说明](data/00_readme.txt)共同提供归属信息。[原件清单](PAYLOADS.json) · [完整审计](../../catalog/two_tier/round029/AGH_full_native_audit.json) · [先行三会话审计](../../catalog/two_tier/round029/AGH_pilot_native_audit.json) · [读取器](../../scripts/agh_native_reader.py) · [来源身份](metadata.json)

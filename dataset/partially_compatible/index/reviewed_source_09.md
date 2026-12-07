@@ -12,6 +12,7 @@
 | [vinuni-vishc/MPCNN-Sleep-Apnea](../GITHUB_vinuni-vishc_MPCNN-Sleep-Apnea/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [Visible-thermal imaging instructed apnea study](../VISIBLE_THERMAL_APNEA_STUDY/README.md) | 论文为实验室自主屏气；尚未找到公开原始波形发布 |
 | [Visper22/Sleep-Disorders-Datasets](../GITHUB-Visper22_Sleep-Disorders-Datasets/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [VitalSense cardiovascular inpatient cohort — author announcement, files not released](../VITALSENSE_CLINICAL_ANNOUNCED/README.md) | 作者仅预告15人临床队列；Figshare入口尚未公布，无原始文件可验证 |
 | [Viva Bem Sleep stages determination dataset](../DC-ee5846df5137/README.md) | 来源或模型适配证据未完成核查 |
 | [vthorey/dosed](../SOURCE_vthorey_dosed/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [vvogt/ApneaTables](../GITHUB_vvogt_ApneaTables/README.md) | 来源或模型适配证据未完成核查 |
