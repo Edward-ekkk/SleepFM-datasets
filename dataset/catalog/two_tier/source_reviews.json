@@ -1010,5 +1010,22 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# PREPAIR — physiological references during MRI\n\n**部分符合、访问待核：本轮取得原始呼吸记录为0。** [作者数据集合](https://dataverse.harvard.edu/dataverse/prepair) · [论文](https://doi.org/10.1002/hbm.26152)。David Bancelin等，医学影像采集中的呼吸带和光电容积描记参考。论文描述PMU以400Hz记录生理与触发信号；PPG波形不能当作SpO2浓度。\n\n公开父集合API可见8个子数据项；这不是已下载人数或8个独立队列。固定检查首、中、尾3项元数据均403，再对一项用官方数字ID入口检查仍403，停止同路线重试。未获得原件列表、单文件许可和数值，因此不宣称原始数据已验证、已完成设备时间对齐或训练集去重。\n\n论文讨论松带、饱和等采集问题，但未取得原件时不能把这些背景描述算成已经观察到的本库异常。后续如公开入口可用，优先取呼吸/PPG/触发小文件，避免为了参考信号先下载完整MRI影像。严格准入及新模型实验为0。\n\n[父集合记录](../../catalog/two_tier/round018/PREPAIR_primary.json) · [访问证据](../../catalog/two_tier/round018/PREPAIR_access_check.json) · [来源身份](metadata.json)\n"
+  },
+  "WESAD": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "固定3人胸带原始呼吸及E4已核，约4.95小时胸带；跨设备同步未核，无四路/临床事件，原件再分发暂挂"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round019",
+      "evidence": [
+        "WESAD_native_audit.json",
+        "WESAD_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# WESAD — original RespiBAN respiration and E4 pilot\n\n**部分符合：实际取得固定S2、S9、S17三人的原始胸带文本和对应E4 ZIP，胸带呼吸约4.95小时。没有把作者全库15人或多路文件数计入下载人数。**\n\n[作者机构页面](https://ubi29.informatik.uni-siegen.de/usi/data_wesad.html) · [UCI来源索引](https://doi.org/10.24432/C57K5T)。Philip Schmidt、Attila Reiss等的实验室压力/情绪研究。原始说明说招募17人，其中S1/S12因传感器故障未发布；本次不能恢复或计入这两人的原件。\n\n旧下载入口没有按范围返回数据，官方公开DAV入口可用。原包2.25GB，本次只按固定数字ID首、中、尾选3人完整原始成员，取得3个RespiBAN文本、3个E4 ZIP和7个配套说明/问卷文件。全部成员CRC通过，下载中ETag保持一致，保存SHA256；父ZIP未完整下载，因此未核整包哈希。\n\n| 核查项目 | 结果 |\n|---|---|\n| 胸带 | 依据每个原始头部映射RESPIRATION，不固定把未知列当气流；700Hz、16bit ADC，保留数字原值及作者相对呼吸百分比换算 |\n| 时长 | S2 6345.81秒、S9 5356.80秒、S17 6124.45秒；都是样本数/名义采样率，不是独立实测每点时间戳 |\n| 完整读取 | 三段全部原始行与另一种文本解析逐点一致；序号从0开始且逐点+1；ADC未越界，也无0/65535端点值。这不证明没有运动伪迹或硬件采样抖动 |\n| 腕带 | 原始BVP64Hz、ACC32Hz、EDA4Hz、TEMP4Hz，所有取得值有限，嵌套ZIP各成员CRC通过；BVP不是SpO2 |\n| 时钟 | 胸带只有未注明时区的起始日期/时间和序号，E4有Unix起点；作者要求用双击动作人工同步，本轮尚未验证胸带/腕带对齐 |\n| 标签 | 仅基线、压力、愉悦、冥想和问卷，不是睡眠分期或apnea/hypopnea；协议时刻按分钟.秒读取，例如50.3按两位秒位还原为50分30秒，不能按50.3分钟换算 |\n| 质量备注 | S2/S17原始说明指出温度探头未全程贴好，仅标记温度问题，不据此声称呼吸也掉线 |\n| 去重 | 三段完整呼吸值哈希无精确重复；所有配对模态归属于同一个人的同一次实验。跨库裁剪/人员与完整训练集去重未完成 |\n\n协议起止均落在胸带记录内，依作者定义对应胸带起点，但没有用作者同步pickle中的逐点标签做独立复核。未下载或执行pickle。其他7路胸带波形随文本完整保留，本轮尚未完成其数值核查；读取部分呼吸不能宣称全部传感器适配完成。\n\n可用于不同设备、活动条件和原始/名义时钟研究，缺完整气流、SpO2及独立胸腹四路与人工临床事件。严格训练夜、临床监督窗口、新模型推理均为0。\n\n作者允许科学非商业使用并要求引用，未明确原始数据再分发许可；原件留在研究缓存，此目录公开清单、读取器与审计。\n\n```python\nfrom dataset.scripts.wesad_native_reader import read_wesad_respiration, read_wesad_e4, read_wesad_protocol\nr = read_wesad_respiration('S2_respiban.txt')\nw = read_wesad_e4('S2_E4_Data.zip')\np = read_wesad_protocol('S2_quest.csv')\n# 胸带与腕带各自原生时钟保留，不自动同步；任务标签不转成临床事件。\n```\n\n[本地原件清单](ORIGINALS_LOCAL_ONLY.json) · [逐人审计](../../catalog/two_tier/round019/WESAD_native_audit.json) · [读取器](../../scripts/wesad_native_reader.py) · [来源身份](metadata.json)\n"
   }
 }

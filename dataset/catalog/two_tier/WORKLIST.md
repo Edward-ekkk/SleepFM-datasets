@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round018](round018/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round019](round019/README.md)。每个批次是检查点，不是停工点。
 
-1. **WESAD**：Institutional source explicitly allows scientific noncommercial use. Inspect original archive and fixed3 raw text respiratory records; do not execute pickle; original rehosting permission unestablished.
-2. **HEADPHONES_SPEAKERS_OSLO**：Review 42-person respiration/balance/motion experiment and deduplicate versions; avoid retrying Zenodo during the observed API timeouts.
-3. **PRIMARY_PAPER_SEARCH**：Continue institutional and paper supplements with measured respiratory signals, real rail values or gaps; keep failed-source reasons and count units distinct.
+1. **HARESPOD**：Inspect continuous versus split versus incomplete data; preserve original overlap mapping and prioritize real recorded acquisition failures.
+2. **CASE**：CC0 full and two-person snippet are the same30-person cohort; inspect original native respiratory members with fixed first/middle/last selection and storage guard.
+3. **PRIMARY_PAPER_SEARCH**：Continue useful measured respiratory sources outside GitHub; distinguish original files, conditions, participants and sleep nights.
 
 ## 运行与发布状态
 
