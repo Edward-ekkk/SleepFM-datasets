@@ -57,25 +57,30 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "RUNNING_CONTINUOUS_COLLECTION",
-  "current_round": "round011/WORKLIST.json",
+  "current_round": "round012/WORKLIST.json",
   "application_goal_status_observed": "paused",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round010/SUMMARY.json",
+  "latest_completed_round": "round011/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "FANTASIA",
-      "action": "Verify fixed first/middle/last native long respiration records, age groups, WFDB 16/212 decoding and heartbeat labels; no clinical apnea assumption."
+      "source": "EMOWEAR",
+      "action": "Audit fixed native BH3/E4 pilot clocks, respiratory chest belt and event-marker meaning; avoid duplicate synchronized formats."
     },
     {
       "priority": 2,
-      "source": "VISIBLE_THERMAL_APNEA_STUDY",
-      "action": "Trace original paper appendix or repository; distinguish instructed breath holding from clinically scored sleep events; stop if no public raw release."
+      "source": "RESPIRATOR_TRAINING",
+      "action": "Inspect small author tables and provenance; keep synthetic/control rows separate from physiological originals."
     },
     {
       "priority": 3,
-      "source": "PUBLIC_RESPIRATION_SOURCE_SEARCH",
-      "action": "Continue institutional/author repositories, prioritize sensor provenance and real missingness; keep processed summaries and native raw acquisitions separate."
+      "source": "WWBS_METRICS",
+      "action": "Obtain raw smart-vest archive when local headroom allows, retain capacity and hash guards."
+    },
+    {
+      "priority": 4,
+      "source": "PUBLIC_RESPIRATION_SEARCH",
+      "action": "Continue paper supplements and institutional repositories; prioritize measured respiration and clear source clocks; retain restricted or partial leads with explicit status."
     }
   ],
   "deferred_for_new_evidence": [
@@ -100,5 +105,5 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round010/SUMMARY.json"
+  "latest_checkpoint": "round011/SUMMARY.json"
 }

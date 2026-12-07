@@ -1,0 +1,179 @@
+{
+  "created": "2021-08-17T11:39:11.339644+00:00",
+  "modified": "2021-08-17T13:48:26.657724+00:00",
+  "id": 5211463,
+  "conceptrecid": "3973770",
+  "doi": "10.5281/zenodo.5211463",
+  "conceptdoi": "10.5281/zenodo.3973770",
+  "doi_url": "https://doi.org/10.5281/zenodo.5211463",
+  "metadata": {
+    "title": "Supplementary Material for: 'An impedance pneumography signal quality index: design, assessment and application to respiratory rate monitoring'",
+    "doi": "10.5281/zenodo.5211463",
+    "publication_date": "2020-08-06",
+    "description": "<p>This supplementary material accompanies:</p>\n\n<p>Charlton P.H. <em>et al.</em>,&nbsp;&quot;<a href=\"https://doi.org/10.1016/j.bspc.2020.102339\">An impedance pneumography signal&nbsp;quality index for respiratory rate monitoring: design,&nbsp;assessment and application</a>&quot;, <em>Biomedical Signal Processing and Control</em>,&nbsp;65, 102339, 2021.</p>\n\n<p>The Impedance Pneumography Signal Quality Index (SQI) dataset and accompanying scripts (in Matlab format)&nbsp;are provided to facilitate reproduction of&nbsp;the analyses using data from the MIMIC III dataset in this&nbsp;publication.</p>\n\n<p><strong>Summary of Publication</strong></p>\n\n<p>In this article we developed and assessed the performance of a signal quality index (SQI) for the impedance pneumography signal.<br>\nThe SQI was developed using data from the <a href=\"http://peterhcharlton.github.io/RRest/listen_dataset.html\">Listen dataset</a>, and assessed using data from the <a href=\"http://peterhcharlton.github.io/RRest/listen_dataset.html\">Listen dataset</a>&nbsp;and MIMIC III&nbsp;datasets.<br>\nThe SQI was found to accurately classify segments of impedance pneumography signal as either high or low quality. Furthermore, when it was coupled with a high performance RR algorithm, highly accurate and precise RRs were estimated from those segments deemed to be high quality.&nbsp;In this study performance was assessed in the critical care environment - further work is required to deteremine whether the SQI is suitable for use with wearable sensors.&nbsp;Both the dataset and code used to perform this study are publicly available.</p>\n\n<p><strong>Reproducing this Publication</strong></p>\n\n<p>The work relating to the MIMIC dataset in this publication can be reproduced as follows:</p>\n\n<p><strong>&nbsp;- Reproducing the analysis</strong><br>\nThese steps can be used to quickly reproduce the analysis using the curated and annotated dataset.</p>\n\n<p>* &nbsp; Download the curated and annotated dataset from <a href=\"https://doi.org/10.5281/zenodo.3973770\">Zenodo</a>&nbsp;using this <a href=\"https://zenodo.org/record/3973771/files/mimic_imp_sqi_data.mat?download=1\">direct download link</a>.<br>\n* &nbsp; Run the analysis using the <a href=\"https://zenodo.org/record/3973771/files/run_imp_sqi_mimic.m?download=1\"><em>run_imp_sqi_mimic.m</em></a>&nbsp;script.</p>\n\n<p><strong>&nbsp;- Full reproduction</strong><br>\nThese steps include downloading the raw data files, extracting data from these files, collating the dataset, manually annotating the data, and performing the analysis.</p>\n\n<p>* &nbsp; Use the <a href=\"https://zenodo.org/record/3973771/files/ImP_SQI_mimic_data_importer.m?download=1\"><em>ImP_SQI_mimic_data_importer.m</em></a>&nbsp;script to download raw MIMIC data files from PhysioNet, and collate them into a single Matlab file.<br>\n* &nbsp; Prepare the dataset for manual annotation by running the <a href=\"https://zenodo.org/record/3973771/files/run_imp_sqi_mimic.m?download=1\"><em>run_imp_sqi_mimic.m</em></a>&nbsp;script.<br>\n* &nbsp; Manually annotate the signals by running the <a href=\"https://zenodo.org/record/3973771/files/run_imp_sqi_mimic.m?download=1\"><em>run_mimic_imp_annotation.m</em></a>&nbsp;script - the annotations are stored in separate files (the original annotation files are available <a href=\"https://zenodo.org/record/3974113/files/2019_annotations.zip?download=1\">here</a>).<br>\n* &nbsp; Import the manual annotations into the collated data file by re-running the <a href=\"https://zenodo.org/record/3973771/files/ImP_SQI_mimic_data_importer.m?download=1\"><em>ImP_SQI_mimic_data_importer.m</em></a>&nbsp;script.<br>\n* &nbsp; Run <a href=\"https://zenodo.org/record/3973771/files/run_imp_sqi_mimic.m?download=1\"><em>run_imp_sqi_mimic.m</em></a>&nbsp;to perform the analysis described in the publication.</p>\n\n<p><strong>&nbsp;- Submitted manuscript</strong></p>\n\n<p>The submitted manuscript is available <a href=\"https://zenodo.org/record/5211463/files/Impedance%20SQI%20manuscript%20-%20Oct%202020%20revision.docx?download=1\">here</a>.</p>\n\n<p>The scripts are also stored (alongside details of how to use them) are available in the <a href=\"http://peterhcharlton.github.io/RRest/\">RRest GitHub repository</a> at:&nbsp;<a href=\"https://github.com/peterhcharlton/RRest/tree/master/RRest_v3.0/Publication_Specific_Scripts/ImP_SQI\">https://github.com/peterhcharlton/RRest/tree/master/RRest_v3.0/Publication_Specific_Scripts/ImP_SQI</a></p>\n\n<p>License: The dataset (<a href=\"https://zenodo.org/record/3974113/files/mimic_imp_sqi_data.mat?download=1\"><em>mimic_imp_sqi_data.mat</em></a>) is distributed under the terms specified in the accompanying LICENSE file. The scripts are distributed under the GNU General Public Licence (as specified towards&nbsp;the start of each file).</p>\n\n<p>Version 1.0: This version includes the submitted manuscript.</p>\n\n<p>&nbsp;</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Charlton, Peter H",
+        "affiliation": "King's College London",
+        "orcid": "0000-0003-3836-8655"
+      }
+    ],
+    "keywords": [
+      "impedance pneumography",
+      "signal processing",
+      "respiratory rate",
+      "patient monitoring"
+    ],
+    "version": "1.0 - including submitted manuscript",
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "other-at"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "3973770"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Supplementary Material for: 'An impedance pneumography signal quality index: design, assessment and application to respiratory rate monitoring'",
+  "links": {
+    "self": "https://zenodo.org/api/records/5211463",
+    "self_html": "https://zenodo.org/records/5211463",
+    "preview_html": "https://zenodo.org/records/5211463?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.5211463",
+    "self_doi": "https://doi.org/10.5281/zenodo.5211463",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.5211463",
+    "reserve_doi": "https://zenodo.org/api/records/5211463/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/3973770",
+    "parent_html": "https://zenodo.org/records/3973770",
+    "parent_doi": "https://doi.org/10.5281/zenodo.3973770",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3973770",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:5211463/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:5211463/sequence/default",
+    "files": "https://zenodo.org/api/records/5211463/files",
+    "media_files": "https://zenodo.org/api/records/5211463/media-files",
+    "latest": "https://zenodo.org/api/records/5211463/versions/latest",
+    "latest_html": "https://zenodo.org/records/5211463/latest",
+    "versions": "https://zenodo.org/api/records/5211463/versions",
+    "draft": "https://zenodo.org/api/records/5211463/draft",
+    "access_links": "https://zenodo.org/api/records/5211463/access/links",
+    "access_grants": "https://zenodo.org/api/records/5211463/access/grants",
+    "access_users": "https://zenodo.org/api/records/5211463/access/users",
+    "access_request": "https://zenodo.org/api/records/5211463/access/request",
+    "access": "https://zenodo.org/api/records/5211463/access",
+    "communities": "https://zenodo.org/api/records/5211463/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/5211463/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/5211463/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/5211463/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/5211463/quota-increase",
+    "requests": "https://zenodo.org/api/records/5211463/requests"
+  },
+  "updated": "2021-08-17T13:48:26.657724+00:00",
+  "recid": "5211463",
+  "revision": 4,
+  "files": [
+    {
+      "id": "71d26f40-6258-460b-908d-ec1ac2a1efde",
+      "key": "run_mimic_imp_annotation.m",
+      "size": 22795,
+      "checksum": "md5:77b0f62c95f389fef1b695f2077e0294",
+      "links": {
+        "self": "https://zenodo.org/api/records/5211463/files/run_mimic_imp_annotation.m/content"
+      }
+    },
+    {
+      "id": "aac2fa13-842b-4597-bfdb-c3afe63afc39",
+      "key": "2019_annotations.zip",
+      "size": 204119,
+      "checksum": "md5:65f5a2032218b4e003caefb6c13b2331",
+      "links": {
+        "self": "https://zenodo.org/api/records/5211463/files/2019_annotations.zip/content"
+      }
+    },
+    {
+      "id": "fa176bbc-ecbf-4941-9dd0-a869044132a7",
+      "key": "Impedance SQI manuscript - Oct 2020 revision.docx",
+      "size": 1143560,
+      "checksum": "md5:08615da46a31e2ac6b4ece2b2420a0be",
+      "links": {
+        "self": "https://zenodo.org/api/records/5211463/files/Impedance%20SQI%20manuscript%20-%20Oct%202020%20revision.docx/content"
+      }
+    },
+    {
+      "id": "5b210132-e5f2-4067-9f07-75a451010e84",
+      "key": "run_imp_sqi_mimic.m",
+      "size": 58378,
+      "checksum": "md5:e327fdfcab4a735715fa40188deb3dc8",
+      "links": {
+        "self": "https://zenodo.org/api/records/5211463/files/run_imp_sqi_mimic.m/content"
+      }
+    },
+    {
+      "id": "11da83e2-a919-4210-a714-c17d297ac722",
+      "key": "ImP_SQI_mimic_data_importer.m",
+      "size": 51221,
+      "checksum": "md5:ebf5a6cdd7c69f1999bcff49d711df3a",
+      "links": {
+        "self": "https://zenodo.org/api/records/5211463/files/ImP_SQI_mimic_data_importer.m/content"
+      }
+    },
+    {
+      "id": "57cc5da5-fc6f-44de-8606-a809a63d4c3c",
+      "key": "LICENSE",
+      "size": 853,
+      "checksum": "md5:fba235df3a78858063d3ae6a675b8c12",
+      "links": {
+        "self": "https://zenodo.org/api/records/5211463/files/LICENSE/content"
+      }
+    },
+    {
+      "id": "b672187e-d450-4c0c-bd1e-e2edd6962b07",
+      "key": "mimic_imp_sqi_data.mat",
+      "size": 402706272,
+      "checksum": "md5:23f0de660db22c07be08de8d1e145ec9",
+      "links": {
+        "self": "https://zenodo.org/api/records/5211463/files/mimic_imp_sqi_data.mat/content"
+      }
+    },
+    {
+      "id": "f6af3a00-a731-4cb6-8c01-3a6e1b3df1f5",
+      "key": "README",
+      "size": 3355,
+      "checksum": "md5:7f3e33b6667e08b9241b8e0faf91a060",
+      "links": {
+        "self": "https://zenodo.org/api/records/5211463/files/README/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "20328"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 2670,
+    "unique_downloads": 2445,
+    "views": 1159,
+    "unique_views": 1097,
+    "version_downloads": 1532,
+    "version_unique_downloads": 1425,
+    "version_unique_views": 574,
+    "version_views": 615
+  },
+  "state": "done",
+  "submitted": true
+}

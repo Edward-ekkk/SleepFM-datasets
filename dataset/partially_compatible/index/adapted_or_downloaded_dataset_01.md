@@ -21,6 +21,7 @@
 | [Controlled CPAP pressure flow and circumference](../CPAP_CIRCUMFERENCE30/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"](../DC-f6e10cc88fb3/README.md) | 15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](../pediatric_psg9/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
+| [Fantasia Database](../github_1358907762/README.md) | 原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件 |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](../DC-2014db51eba6/README.md) | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [lisa-st19/dataset-bistable-resp](../GH_1112971838/README.md) | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |
 | [MIT-BIH Polysomnographic Database](../MITBIH_PSG/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |
@@ -36,7 +37,9 @@
 | [Respiratory Dataset from Three Different Wearable Belt Sensors Across Five Breathing Activities](../THREE_BELT_RESPIRATION/README.md) | 104 原始三带工作簿全核；无实测时间戳/睡眠事件，2 份身份或组别标签待核 |
 | [Respiratory Rythm Phases Classifiction Dataset](../DC-6058989292ce/README.md) | 46 原始/标签对已核；时间支持未定，缺四路和临床事件 |
 | [RichSleep](../RICHSLEEP/README.md) | 已有数据/适配材料，最终完整准入未通过 |
+| [RRest-MIMIC impedance pneumography SQI excerpts](../RREST_MIMIC_SQI/README.md) | 100 条 ICU 一小时片段已核；95 条有逐次呼吸标注，无临床 apnea 标签且缺四路 |
 | [Sleep-EDF Database Expanded](../SLEEP_EDF/README.md) | 3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件 |
 | [SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music](../DC-6de02f22ce1c/README.md) | 3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](../UCDDB/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
+| [VitaStress wearable stress experiment](../VITASTRESS/README.md) | 3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件 |
 | [WoW - Wearable Respiration Monitoring Dataset](../WOW_RESPIRATION/README.md) | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |

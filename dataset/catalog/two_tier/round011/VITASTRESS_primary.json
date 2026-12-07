@@ -1,0 +1,164 @@
+{
+  "created": "2026-08-31T10:36:37.437560+00:00",
+  "modified": "2026-08-31T10:48:47.225305+00:00",
+  "id": 22206150,
+  "conceptrecid": "22202395",
+  "doi": "10.5281/zenodo.22206150",
+  "conceptdoi": "10.5281/zenodo.22202395",
+  "doi_url": "https://doi.org/10.5281/zenodo.22206150",
+  "metadata": {
+    "title": "VitaStress: A multimodal Dataset for Stress Detection",
+    "doi": "10.5281/zenodo.22206150",
+    "publication_date": "2026-08-31",
+    "description": "<h1>VitaStress: Multimodal Vital Signs for Stress Detection</h1>\n<p>VitaStress is a multimodal wearable dataset for automated stress recognition. It contains physiological signals, motion data, annotations, labels, and self-reports collected during a controlled laboratory experiment with neutral, physical, cognitive-stress, and socio-evaluative-stress conditions.</p>\n<p>The dataset is intended for research in affective computing, human-computer interaction, wearable sensing, physiological time-series analysis, and machine learning-based stress detection.</p>\n<h2>Dataset overview</h2>\n<p>VitaStress was created to support the development and evaluation of stress-recognition systems based on wearable sensor data. The dataset contains recordings from 21 participants and includes both processed physiological parameters and raw sensor data captured with a wrist-worn wearable device.</p>\n<p>The experimental protocol includes four main conditions:</p>\n<ol>\n<li>\n<p><strong>Neutral baseline</strong> A non-stressful reference condition used as baseline.</p>\n</li>\n<li>\n<p><strong>Physical activity</strong> A movement-related condition included to distinguish physiological changes caused by physical exertion from stress-related responses.</p>\n</li>\n<li>\n<p><strong>Cognitive stress</strong> A mentally demanding task designed to induce cognitive load and stress.</p>\n</li>\n<li>\n<p><strong>Socio-evaluative stress</strong> A socially evaluative task designed to elicit stress through performance pressure and evaluation.</p>\n</li>\n</ol>\n<p>Each phase is annotated to support reconstruction of the experiment and precise labeling of the physiological recordings.</p>\n<h2>Included data</h2>\n<p>The dataset contains multimodal wearable data, including:</p>\n<ul>\n<li>Heart rate-related parameters</li>\n<li>RR-interval-related parameters</li>\n<li>Respiration-related information</li>\n<li>Skin temperature</li>\n<li>Electrodermal activity / skin conductance</li>\n<li>Photoplethysmography</li>\n<li>Three-axis accelerometer data</li>\n<li>Activity-related information</li>\n<li>Experimental annotations</li>\n<li>Self-reported affective states</li>\n</ul>\n<p>The data can be used for binary stress detection, multiclass classification, multimodal sensor fusion, feature extraction, missing-data analysis, and subject-independent evaluation.</p>\n<h2>Repository structure</h2>\n<p>The dataset is organized by participant. Each participant folder contains the corresponding physiological recordings, raw sensor files, annotations, and self-report files:</p>\n<p>The specific structure is as follows:</p>\n<pre><code class=\"language-text\">VitaStress/\n├── &lt;subject_id&gt;/\n│   ├── &lt;subject_id&gt;.zip\n│   ├── annotation_&lt;subject_id&gt;.csv\n│   ├── selfreport_&lt;subject_id&gt;.csv\n│   └── corsano_&lt;subject_id&gt;\n│   │   ├── acc.csv\n│   │   ├── activity.csv\n│   │   ├── bioz.csv\n│   │   ├── emography.csv\n│   │   ├── heat_flux_sensor_temperature.csv\n│   │   ├── ppg2_green_6.csv\n│   │   ├── ppg2_infra_red_22.csv\n│   │   ├── ppg2_red_182.csv\n│   │   ├── ppg3.csv\n│   │   ├── rr_interval.csv\n│   │   └── temperature.csv\n└── ...\n├── README.md\n</code></pre>\n<h2>File descriptions</h2>\n<h3>Processed data</h3>\n<pre><code class=\"language-text\">activity.csv, emography.csv, rr_interval.csv\n</code></pre>\n<p>These files contain processed physiological and activity-related parameters exported from the wearable system. Depending on signal availability, these may include heart rate-related parameters, RR-interval measures, respiration-related values, temperature, skin conductance, and activity information.</p>\n<h3>Raw sensor data</h3>\n<pre><code class=\"language-text\">acc.csv, bioz.csv, heat_flux_sensor_temperature.csv, ppg2_green_6.csv, ppg2_infra_red_22.csv, ppg2_red_182.csv, ppg3.csv, temperature.csv\n</code></pre>\n<p>The raw sensor files contain data obtained directly from the wearable sensors. These files may include raw photoplethysmography, electrodermal activity/skin conductance, and three-axis accelerometer signals.</p>\n<h3>Annotation data</h3>\n<pre><code class=\"language-text\">annotation_&lt;subject_id&gt;.csv\n</code></pre>\n<p>The annotation file contains metadata describing the experimental timeline. It can be used to assign labels to the physiological and motion data.</p>\n<p>Typical annotation information includes:</p>\n<ul>\n<li>Start and end of experimental phases</li>\n<li>Neutral baseline</li>\n<li>Physical activity</li>\n<li>Cognitive stress</li>\n<li>Socio-evaluative stress</li>\n<li>Rest phases</li>\n<li>Body position</li>\n<li>Location</li>\n<li>Comments and contextual notes</li>\n</ul>\n<p>The annotation file is intended to support detailed reconstruction of each experiment.</p>\n<h3>Self-report data</h3>\n<pre><code class=\"language-text\">selfreport_&lt;subject_id&gt;.csv\n</code></pre>\n<p>The self-report file contains participants' subjective affective assessments after the experimental conditions. The self-reports describe affective dimensions such as:</p>\n<ul>\n<li>Arousal</li>\n<li>Valence</li>\n<li>Dominance</li>\n</ul>\n<p>These values can be used to compare physiological responses with subjective affective states.</p>\n<h2>Labels and experimental conditions</h2>\n<p>The main labels are:</p>\n<p>| Label | Description | | ------------------------- | ----------------------------------------- | | <code>neutral</code> | Baseline condition without induced stress | | <code>physical</code> | Physical activity / exertion condition | | <code>cognitive_stress</code> | Cognitive stress condition | | <code>socio_evaluative_stress</code> | Socio-evaluative stress condition |</p>\n<p>Depending on the research question, these labels can be mapped to different classification tasks.</p>\n<p>Example binary mapping:</p>\n<p>| Binary class | Included conditions | | ------------ | -------------------------------------------- | | <code>no_stress</code> | Neutral baseline | | <code>stress</code> | Cognitive stress and socio-evaluative stress |</p>\n<p>Example multiclass mapping:</p>\n<p>| Multiclass label | Included condition | | ------------------------- | ----------------------- | | <code>baseline</code> | Neutral baseline | | <code>physical</code> | Physical activity | | <code>cognitive_stress</code> | Cognitive stress | | <code>socio_evaluative_stress</code> | Socio-evaluative stress |</p>\n<p>For some analyses, physical activity can be treated separately to avoid confusing stress-related physiological activation with exertion-related physiological activation.</p>\n<h2>Suggested use cases</h2>\n<p>VitaStress can be used for:</p>\n<ul>\n<li>Automated stress detection</li>\n<li>Binary stress classification</li>\n<li>Multiclass affective-state recognition</li>\n<li>Wearable physiological signal analysis</li>\n<li>Multimodal sensor fusion</li>\n<li>Feature extraction from physiological time series</li>\n<li>Subject-independent stress-recognition experiments</li>\n<li>Leave-one-subject-out evaluation</li>\n<li>Missing-data analysis in wearable sensor recordings</li>\n<li>Comparison of stress responses across cognitive, socio-evaluative, and physical conditions</li>\n<li>Benchmarking machine learning models for human-centered stress detection</li>\n</ul>\n<h2>Recommended preprocessing</h2>\n<p>Before model development, users should inspect signal quality and missing values. Wearable physiological data may contain artifacts caused by movement, sensor placement, signal loss, or physiological variability.</p>\n<p>Recommended preprocessing steps include:</p>\n<ol>\n<li>Load the participant-level CSV files.</li>\n<li>Align physiological data with the annotation timeline.</li>\n<li>Use the annotation file to assign condition labels.</li>\n<li>Inspect missing values and signal quality.</li>\n<li>Handle missing data using a documented strategy.</li>\n<li>Normalize or standardize features where appropriate.</li>\n<li>Segment time-series data into windows if using window-based machine learning.</li>\n<li>Keep participant identities separated when performing subject-independent evaluation.</li>\n<li>Report the label mapping and preprocessing steps clearly.</li>\n</ol>\n<h2>Evaluation recommendations</h2>\n<p>For reproducible stress-recognition research, we recommend reporting:</p>\n<ul>\n<li>Classification task definition</li>\n<li>Included labels and excluded conditions</li>\n<li>Window size and overlap</li>\n<li>Feature extraction method</li>\n<li>Missing-data handling</li>\n<li>Train/test split strategy</li>\n<li>Whether participants overlap between training and test sets</li>\n<li>Model type and hyperparameters</li>\n<li>Evaluation metrics such as accuracy, F1-score, precision, recall, and confusion matrix</li>\n</ul>\n<p>For subject-independent evaluation, leave-one-subject-out or grouped cross-validation is recommended.</p>\n<h2>Ethical and responsible use</h2>\n<p>The dataset is intended for scientific and non-commercial research. Users should avoid attempts to re-identify participants. Results should be reported responsibly, especially when discussing stress detection, affective computing, health-related inference, or possible real-world deployment.</p>\n<p>Stress-recognition models trained on controlled laboratory data may not generalize directly to uncontrolled real-world settings. Researchers should evaluate generalization carefully and avoid overstating clinical or diagnostic claims.</p>\n<h2>License</h2>\n<p>The VitaStress dataset is licensed under the <strong>Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)</strong>.</p>\n<p>You may use the dataset for scientific and non-commercial purposes, provided that appropriate credit is given to the dataset creators.</p>\n<h2>Citation</h2>\n<p>Please cite the associated publications when using this dataset:</p>\n<p>&nbsp;</p>\n<pre><code class=\"language-bibtex\">@incollection{schreiber2025vitastress,\n  title     = {VitaStress--Multimodal Vital Signs for Stress Detection},\n  author    = {Schreiber, Paul and Cinar, Beyza and Mackert, Lennart and Maleshkova, Maria},\n  booktitle = {HCI International 2025 Posters},\n  pages     = {205--215},\n  publisher = {Springer},\n  year      = {2025},\n  doi       = {10.1007/978-3-031-94162-7_20}\n}\n</code></pre>\n<pre><code class=\"language-bibtex\">@inproceedings{schreiber2025vitastressdataset,\n  title     = {VitaStress: A Multimodal Dataset for Stress Detection},\n  author    = {Schreiber, Paul and Burbach, Simon and Cinar, Beyza and Mackert, Lennart and Maleshkova, Maria},\n  booktitle = {Proceedings of the 27th International Conference on Multimodal Interaction},\n  pages     = {673--681},\n  year      = {2025},\n  doi       = {10.1145/3716553.3754337}\n}\n</code></pre>\n<h2>Keywords</h2>\n<p>stress recognition; wearable computing; affective computing; physiological signals; multimodal dataset; human-computer interaction; machine learning; photoplethysmography; electrodermal activity; skin conductance; accelerometer; heart rate; RR intervals; respiration; temperature; cognitive stress; socio-evaluative stress; physical activity; wearable health technology; physiological time series</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Schreiber, Paul Vincenz",
+        "affiliation": "Helmut Schmidt University",
+        "orcid": "0009-0009-5585-2183"
+      },
+      {
+        "name": "Maleshkova, Maria",
+        "affiliation": "Helmut Schmidt University",
+        "orcid": "0000-0003-3458-4748"
+      },
+      {
+        "name": "Cinar, Beyza",
+        "affiliation": "Helmut Schmidt University",
+        "orcid": "0009-0006-3617-0134"
+      },
+      {
+        "name": "Mackert, Lennart",
+        "affiliation": "Helmut Schmidt University",
+        "orcid": "0009-0006-7138-7902"
+      },
+      {
+        "name": "Burbach, Simon",
+        "affiliation": "Helmut Schmidt University",
+        "orcid": "0009-0009-8373-6622"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/paulvincenz/VitaStress/tree/v1.1",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.1145/3716553.3754337",
+        "relation": "isDescribedBy",
+        "resource_type": "publication-conferencepaper",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1007/978-3-031-94162-7_20",
+        "relation": "isDescribedBy",
+        "resource_type": "publication-conferencepaper",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1109/CogInfoCom63007.2024.10894745",
+        "relation": "isDescribedBy",
+        "resource_type": "publication-conferencepaper",
+        "scheme": "doi"
+      }
+    ],
+    "version": "v1.1",
+    "custom": {
+      "code:codeRepository": "https://github.com/paulvincenz/VitaStress"
+    },
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "meeting": {
+      "title": "ICMI-MLMI: Multimodal Interfaces and Machine Learning for Multimodal Interaction",
+      "acronym": "ICMI '25",
+      "dates": "October 13 - 17, 2025",
+      "place": "Canberra, Australia"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "22202395"
+          }
+        }
+      ]
+    }
+  },
+  "title": "VitaStress: A multimodal Dataset for Stress Detection",
+  "links": {
+    "self": "https://zenodo.org/api/records/22206150",
+    "self_html": "https://zenodo.org/records/22206150",
+    "preview_html": "https://zenodo.org/records/22206150?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.22206150",
+    "self_doi": "https://doi.org/10.5281/zenodo.22206150",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22206150",
+    "reserve_doi": "https://zenodo.org/api/records/22206150/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/22202395",
+    "parent_html": "https://zenodo.org/records/22202395",
+    "parent_doi": "https://doi.org/10.5281/zenodo.22202395",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22202395",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:22206150/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:22206150/sequence/default",
+    "files": "https://zenodo.org/api/records/22206150/files",
+    "media_files": "https://zenodo.org/api/records/22206150/media-files",
+    "latest": "https://zenodo.org/api/records/22206150/versions/latest",
+    "latest_html": "https://zenodo.org/records/22206150/latest",
+    "versions": "https://zenodo.org/api/records/22206150/versions",
+    "draft": "https://zenodo.org/api/records/22206150/draft",
+    "access_links": "https://zenodo.org/api/records/22206150/access/links",
+    "access_grants": "https://zenodo.org/api/records/22206150/access/grants",
+    "access_users": "https://zenodo.org/api/records/22206150/access/users",
+    "access_request": "https://zenodo.org/api/records/22206150/access/request",
+    "access": "https://zenodo.org/api/records/22206150/access",
+    "communities": "https://zenodo.org/api/records/22206150/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/22206150/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/22206150/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/22206150/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/22206150/quota-increase",
+    "requests": "https://zenodo.org/api/records/22206150/requests"
+  },
+  "updated": "2026-08-31T10:48:47.225305+00:00",
+  "recid": "22206150",
+  "revision": 6,
+  "files": [
+    {
+      "id": "3d6e3b3a-48d6-4b18-891b-722de459b6e4",
+      "key": "paulvincenz/VitaStress-v1.1.zip",
+      "size": 187547186,
+      "checksum": "md5:eaf23cb5db94b5748e23d43182d3d47f",
+      "links": {
+        "self": "https://zenodo.org/api/records/22206150/files/paulvincenz/VitaStress-v1.1.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1385773"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 113,
+    "unique_downloads": 76,
+    "views": 347,
+    "unique_views": 293,
+    "version_downloads": 66,
+    "version_unique_downloads": 57,
+    "version_unique_views": 215,
+    "version_views": 259
+  },
+  "state": "done",
+  "submitted": true
+}

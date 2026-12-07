@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Muse Sleep-Onset EEG — EEG/EMG Foundation Challenge 2026, Track 03](../DC-7f9fa6fc2c9e/README.md) | 来源或模型适配证据未完成核查 |
 | [Music Streams Labelled with Listening Situation - [User/Track/Device/Situation] Dataset](../DC-bbe0fc47b744/README.md) | 来源或模型适配证据未完成核查 |
 | [Narcolepsy, Diagnosed](../DC-952e9fc24401/README.md) | 来源或模型适配证据未完成核查 |
 | [Narcolepsy: the impact of aging, hypocretin deficiency, and years of formal education in olfactory function and abdominal obesity](../DC-0d8c3a95519b/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Recursive Thoughtforms and Subspace Dream Lattices](../DC-43056a39d2bf/README.md) | 来源或模型适配证据未完成核查 |
 | [Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring](../DC-cf623a4476fa/README.md) | 来源或模型适配证据未完成核查 |
 | [Relationship between abdominal and neck fat with sleep disorders in obese patients](../DC-616ee77c3257/README.md) | 来源或模型适配证据未完成核查 |
+| [Relationship between composition and organizational levels of nanostructured systems formed by Oleth 10 and PPG-5-Ceteth-20 for potential drug delivery](../DC-15b88dd2b7f5/README.md) | 来源或模型适配证据未完成核查 |

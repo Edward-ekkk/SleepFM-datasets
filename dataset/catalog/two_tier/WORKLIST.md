@@ -14,11 +14,12 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round010](round010/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round011](round011/README.md)。每个批次是检查点，不是停工点。
 
-1. **FANTASIA**：Verify fixed first/middle/last native long respiration records, age groups, WFDB 16/212 decoding and heartbeat labels; no clinical apnea assumption.
-2. **VISIBLE_THERMAL_APNEA_STUDY**：Trace original paper appendix or repository; distinguish instructed breath holding from clinically scored sleep events; stop if no public raw release.
-3. **PUBLIC_RESPIRATION_SOURCE_SEARCH**：Continue institutional/author repositories, prioritize sensor provenance and real missingness; keep processed summaries and native raw acquisitions separate.
+1. **EMOWEAR**：Audit fixed native BH3/E4 pilot clocks, respiratory chest belt and event-marker meaning; avoid duplicate synchronized formats.
+2. **RESPIRATOR_TRAINING**：Inspect small author tables and provenance; keep synthetic/control rows separate from physiological originals.
+3. **WWBS_METRICS**：Obtain raw smart-vest archive when local headroom allows, retain capacity and hash guards.
+4. **PUBLIC_RESPIRATION_SEARCH**：Continue paper supplements and institutional repositories; prioritize measured respiration and clear source clocks; retain restricted or partial leads with explicit status.
 
 ## 运行与发布状态
 

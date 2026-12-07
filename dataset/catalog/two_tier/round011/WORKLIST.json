@@ -1,24 +1,26 @@
 {
-  "status": "RUNNING",
+  "status": "CHECKPOINT_COMPLETE_CONTINUE_ROUND012",
   "batch_completion_is_not_stop": true,
   "tasks": [
     {
-      "priority": 1,
-      "source": "FANTASIA",
-      "action": "Verify fixed first/middle/last native long respiration records, age groups, WFDB 16/212 decoding and heartbeat labels; no clinical apnea assumption.",
-      "status": "PRIMARY_HEADERS_VERIFIED"
+      "source": "github:1358907762",
+      "status": "NATIVE_AUDIT_COMPLETE_PARTIAL_ONLY"
     },
     {
-      "priority": 2,
+      "source": "RREST_MIMIC_SQI",
+      "status": "NATIVE_AUDIT_COMPLETE_PARTIAL_ONLY"
+    },
+    {
+      "source": "VITASTRESS",
+      "status": "NATIVE_AUDIT_COMPLETE_PARTIAL_ONLY"
+    },
+    {
+      "source": "DC-acb04cc12c51",
+      "status": "METADATA_ONLY_RAW_NOT_ACQUIRED"
+    },
+    {
       "source": "VISIBLE_THERMAL_APNEA_STUDY",
-      "action": "Trace original paper appendix or repository; distinguish instructed breath holding from clinically scored sleep events; stop if no public raw release.",
-      "status": "PRIMARY_PAPER_REVIEWED"
-    },
-    {
-      "priority": 3,
-      "source": "PUBLIC_RESPIRATION_SOURCE_SEARCH",
-      "action": "Continue institutional/author repositories, prioritize sensor provenance and real missingness; keep processed summaries and native raw acquisitions separate.",
-      "status": "QUEUED"
+      "status": "METADATA_ONLY_RAW_NOT_ACQUIRED"
     }
   ]
 }

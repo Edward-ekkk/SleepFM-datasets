@@ -7,6 +7,7 @@
 | [vinay200523/AI-Health-SRIP-2026](../SOURCE_vinay200523_AI-Health-SRIP-2026/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [vinibfranc/mysleep_app](../SOURCE_vinibfranc_mysleep_app/README.md) | 来源或模型适配证据未完成核查 |
 | [vinuni-vishc/MPCNN-Sleep-Apnea](../GITHUB_vinuni-vishc_MPCNN-Sleep-Apnea/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
+| [Visible-thermal imaging instructed apnea study](../VISIBLE_THERMAL_APNEA_STUDY/README.md) | 论文为实验室自主屏气；尚未找到公开原始波形发布 |
 | [Visper22/Sleep-Disorders-Datasets](../GITHUB-Visper22_Sleep-Disorders-Datasets/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Viva Bem Sleep stages determination dataset](../DC-ee5846df5137/README.md) | 来源或模型适配证据未完成核查 |
 | [vthorey/dosed](../SOURCE_vthorey_dosed/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
@@ -37,6 +38,7 @@
 | [wsgan001/fuckingpapers](../SOURCE_wsgan001_fuckingpapers/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [wshuv-o/isleeps-sleep-staging](../SOURCE_wshuv-o_isleeps-sleep-staging/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [wshuv-o/MM-Net](../SOURCE_wshuv-o_MM-Net/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [WWBS Metrics](../DC-acb04cc12c51/README.md) | 已确认公开老年人智能背心原始数据来源；大包原件尚未下载 |
 | [xdl1216/Holter-to-Sleep](../SOURCE_xdl1216_Holter-to-Sleep/README.md) | 来源或模型适配证据未完成核查 |
 | [xiaochen233/insomnia-psg-cap-subset](../SOURCE_HF_xiaochen233_insomnia-psg-cap-subset/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Xig007/ASSC](../SOURCE_Xig007_ASSC/README.md) | 包含别名/重复发布，不能计新增记录 |

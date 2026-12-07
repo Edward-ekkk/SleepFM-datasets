@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Wearable heart rate, RR-interval and skin-conductance recordings with Borg CR10 ratings during a treadmill ramp to exhaustion and progressive load walking](../DC-59072270f560/README.md) | 访问或资质条件未满足 |
 | [Wearable Physiological and Blood Pressure Measurements During Activities of Daily Living](../DC-4ef2d3b069c1/README.md) | 来源或模型适配证据未完成核查 |
 | [Wearable PPG Sleep Dataset and Analysis Resources](../github_1192794757/README.md) | 来源或模型适配证据未完成核查 |
 | [Weekly actigraphic recordings](../DC-7aaa5f9e3721/README.md) | 来源或模型适配证据未完成核查 |

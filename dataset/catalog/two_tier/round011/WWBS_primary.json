@@ -1,0 +1,157 @@
+{
+  "created": "2019-05-07T14:37:54.117180+00:00",
+  "modified": "2020-01-24T19:25:17.587581+00:00",
+  "id": 2671608,
+  "conceptrecid": "2671607",
+  "doi": "10.5281/zenodo.2671608",
+  "conceptdoi": "10.5281/zenodo.2671607",
+  "doi_url": "https://doi.org/10.5281/zenodo.2671608",
+  "metadata": {
+    "title": "WWBS Metrics",
+    "doi": "10.5281/zenodo.2671608",
+    "publication_date": "2019-05-07",
+    "description": "<p>The dataset consists of recordings acquired from a sensorized WWBS smart-vest garment (developed by the project&#39;s partner SMARTEX), which the older adults wear during their daily routine.</p>\n\n<p>The garment is equipped with electrodes for ECG monitoring, a piezoresistive sensor for respiration monitoring, and Inertial Measurement Units (IMUs) for movement and posture monitoring.</p>\n\n<p>Each recording consists of a series of channels, and each recording channel is a pair of [Timestamp, Value] columns.</p>\n\n<p>The full list of recording channels is described below:</p>\n\n<p><strong>- Part_id</strong>: User ID, a 4-digit number, serving as the file name for each user&#39;s data</p>\n\n<p>- <strong>ECG</strong>: Electric signal measuring the ECG (value: 0.8 mV - sampling rate: 250Hz)</p>\n\n<p>- <strong>ECGquality</strong>: ECG signal quality (value: 0-255 where 0=poor and 255=excellent - sampling rate: 1/5 sec)</p>\n\n<p>- <strong>ECGHR</strong>: Heart rate (value: Beats/minute - sampling rate: 1/5 sec)</p>\n\n<p>- <strong>ECGRR</strong>: R-R intervals (value: number of samples between R-R peaks - sampling rate:1/5 sec)</p>\n\n<p>- <strong>ECGHRV</strong>: Heart rate variability (value: ms - sampling rate: 1/60 sec)</p>\n\n<p>- <strong>AccX-Y-Z</strong>: Accelerometer in X-Y-Z axes (value: 0.97 10-3 g - sampling rate: 25 Hz)</p>\n\n<p>- <strong>GyroX-Y-Z</strong>: Gyroscope in X-Y-Z axes (value: 0.122 &deg;/s - sampling rate: 25 Hz)</p>\n\n<p>- <strong>MagX-Y-Z</strong>: Magnetometer in X-Y-Z axes (value: 0.6 &micro;T - sampling rate: 25 Hz)</p>\n\n<p>- <strong>RespPiezo</strong>: Electric signal measuring the chest pressure on the piezoelectric point (value: 0.8 mV - sampling rate: 25 Hz)</p>\n\n<p>- <strong>RespQuality</strong>: Respiration signal quality (value: 0-255 where 0=poor and 255=excellent - sampling rate: 1/5 sec)</p>\n\n<p>- <strong>BR</strong>: Breathing rate (value: Breaths/minute - sampling rate: 1/5 sec)</p>\n\n<p>- <strong>BA</strong>: Breathing Amplitude (value: logic levels - sampling rate: 1/15 sec)</p>\n\n<p>- <strong>Activityenergy</strong>: estimation of energy activity (value: estimation where 0=no activity and 255=max of activity - sampling rate: 1/5 sec)</p>\n\n<p>- <strong>Activityclass</strong>: Activity performed (value: 0-4 where 0=other, 1=lying, 2=standing/sitting, 3=walking and 4=running - sampling rate: 1/5 sec)</p>\n\n<p>- <strong>Activity1Pace</strong>: Step period (value: ms- sampling rate: 1 Hz)</p>\n\n<p>- <strong>ActivityPace</strong>: Pace (value: steps/min - sampling rate: 1/5 sec)</p>\n\n<p>- <strong>Q0-Q1-Q2-Q3</strong>: Quaternions from main electronic device, i.e. Q0, Q1, Q2, Q3 components (value: Q14 format - sampling rate: 25 Hz)</p>\n\n<p>- <strong>QEL0-QEL1-QEL2-QEL3</strong>: Quaternions from external left arm device, i.e. Q0, Q1, Q2, Q3 components (value: Q14 format - sampling rate: 25 Hz)</p>\n\n<p>- <strong>QER0-QER1-QER2-QER3</strong>: Quaternions from external right arm device, i.e. Q0, Q1, Q2, Q3 components (value: Q14 format - sampling rate: 25 Hz)</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Roberto Orselli",
+        "affiliation": "SMARTEX"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "John Ellul",
+        "affiliation": "University of Patras",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Marina Polycarpou",
+        "affiliation": "Materia Groupd Cyprus",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Marina Kotsani",
+        "affiliation": "INSERM France",
+        "type": "DataCollector"
+      },
+      {
+        "name": "Evangelia I. Zacharaki",
+        "affiliation": "University of Patras",
+        "type": "DataCurator"
+      }
+    ],
+    "keywords": [
+      "sensorized garment",
+      "WWBS metrics",
+      "smart vest recordings",
+      "ECG electrode monitoring",
+      "respiration monitoring via piezoresistive sensor",
+      "movement and posture monitoring"
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "690140",
+        "internal_id": "10.13039/501100000780::690140",
+        "funder": {
+          "name": "European Commission",
+          "doi": "10.13039/501100000780",
+          "acronym": "EC"
+        },
+        "title": "Sensing and predictive treatment of frailty and associated co-morbidities using advanced personalized patient models and advanced interventions",
+        "acronym": "FrailSafe",
+        "program": "H2020-EU.3.1.",
+        "url": "https://cordis.europa.eu/projects/690140"
+      }
+    ],
+    "communities": [
+      {
+        "id": "eu"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "2671607"
+          }
+        }
+      ]
+    }
+  },
+  "title": "WWBS Metrics",
+  "links": {
+    "self": "https://zenodo.org/api/records/2671608",
+    "self_html": "https://zenodo.org/records/2671608",
+    "preview_html": "https://zenodo.org/records/2671608?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.2671608",
+    "self_doi": "https://doi.org/10.5281/zenodo.2671608",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.2671608",
+    "reserve_doi": "https://zenodo.org/api/records/2671608/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/2671607",
+    "parent_html": "https://zenodo.org/records/2671607",
+    "parent_doi": "https://doi.org/10.5281/zenodo.2671607",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.2671607",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:2671608/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:2671608/sequence/default",
+    "files": "https://zenodo.org/api/records/2671608/files",
+    "media_files": "https://zenodo.org/api/records/2671608/media-files",
+    "latest": "https://zenodo.org/api/records/2671608/versions/latest",
+    "latest_html": "https://zenodo.org/records/2671608/latest",
+    "versions": "https://zenodo.org/api/records/2671608/versions",
+    "draft": "https://zenodo.org/api/records/2671608/draft",
+    "access_links": "https://zenodo.org/api/records/2671608/access/links",
+    "access_grants": "https://zenodo.org/api/records/2671608/access/grants",
+    "access_users": "https://zenodo.org/api/records/2671608/access/users",
+    "access_request": "https://zenodo.org/api/records/2671608/access/request",
+    "access": "https://zenodo.org/api/records/2671608/access",
+    "communities": "https://zenodo.org/api/records/2671608/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/2671608/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/2671608/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/2671608/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/2671608/quota-increase",
+    "requests": "https://zenodo.org/api/records/2671608/requests"
+  },
+  "updated": "2020-01-24T19:25:17.587581+00:00",
+  "recid": "2671608",
+  "revision": 8,
+  "files": [
+    {
+      "id": "85e42684-d8a3-475f-828d-325df69754cf",
+      "key": "WWBS Metrics Datasets.rar",
+      "size": 1086722597,
+      "checksum": "md5:10ff41bb8abe0084fbe993a9ed2b4840",
+      "links": {
+        "self": "https://zenodo.org/api/records/2671608/files/WWBS%20Metrics%20Datasets.rar/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "66605"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 226,
+    "unique_downloads": 160,
+    "views": 1401,
+    "unique_views": 1270,
+    "version_downloads": 223,
+    "version_unique_downloads": 158,
+    "version_unique_views": 1267,
+    "version_views": 1398
+  },
+  "state": "done",
+  "submitted": true
+}

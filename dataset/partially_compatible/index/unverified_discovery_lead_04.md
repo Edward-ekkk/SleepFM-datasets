@@ -96,7 +96,6 @@
 | [Eye Movement](../DC-1ed555eb0d73/README.md) | 来源或模型适配证据未完成核查 |
 | [Factors associated with overweight and abdominal obesity in Brazilian school-aged children: a comprehensive approach](../DC-ad9a2fa6dd84/README.md) | 来源或模型适配证据未完成核查 |
 | [Falach-2024-annotated-10.1038/s41597-024-04187-y](../DC-522b2917fa81/README.md) | 来源或模型适配证据未完成核查 |
-| [Fantasia Database](../github_1358907762/README.md) | 来源或模型适配证据未完成核查 |
 | [Feasibility and preliminary efficacy for morning bright light therapy to improve sleep and plasma biomarkers in US Veterans with TBI. A prospective, open-label, single-arm trial](../DC-f71c75ed9df0/README.md) | 来源或模型适配证据未完成核查 |
 | [FechL/ApneaECG-filtering](../github_1193613775/README.md) | 来源或模型适配证据未完成核查 |
 | [FETAL DISTRESS AND NEONATAL ASPHYXIA: DIAGNOSTIC METHODS, TREATMENT PRINCIPLES, COMPLICATIONS, AND NEONATAL RESUSCITATION PRINCIPLES](../DC-e3cac8d71ec3/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [High frequency oscillations detected in the intracranial EEG of epilepsy patients during interictal sleep, patients’ electrode location and outcome of epilepsy surgery CRCNS.org ieeg-1](../DC-1bf3740350ca/README.md) | 来源或模型适配证据未完成核查 |
 | [High-Fidelity Synthetic Dataset for EEG-Based Eye State Detection](../DC-942d122d30f4/README.md) | 来源或模型适配证据未完成核查 |
 | [Hispanic Health and Nutrition Examination Survey, 1982-1984 Version 8](../DC-6fdb97733999/README.md) | 来源或模型适配证据未完成核查 |
+| [Home-EEG assessment of possible compensatory mechanisms for sleep disruption in highly irregular shift workers](../DC-9df135e5028b/README.md) | 来源或模型适配证据未完成核查 |
