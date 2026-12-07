@@ -59,7 +59,6 @@
 | [Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves](../DC-0af8d7635918/README.md) | 来源或模型适配证据未完成核查 |
 | [Data sets](../DC-04e420737780/README.md) | 来源或模型适配证据未完成核查 |
 | [Data supporting the publication: Exploring the correlation between continuous wearable sensor data, emotional arousal and lifestyle: an observational study](../DC-43afce8fb8f5/README.md) | 来源或模型适配证据未完成核查 |
-| [Data used in paper 'An Assessment of Algorithms to Estimate Respiratory Rate from the Electrocardiogram and Photoplethysmogram'](../DC-2abf3bdb9587/README.md) | 来源或模型适配证据未完成核查 |
 | [Data used in paper 'Extraction of respiratory signals from the electrocardiogram and photoplethysmogram - technical and physiological determinants'](../DC-aa0c21c7e415/README.md) | 来源或模型适配证据未完成核查 |
 | [Data Visualization of Sleep Disorder Dataset](../github_848078257/README.md) | 来源或模型适配证据未完成核查 |
 | [Data-Collecion-and-Preprocessing-Sleep-Patterns-Dataset](../github_1350204916/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [ECG Classification Gateway](../github_275731613/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG Classification with Deep Implicit Layers](../github_684174637/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG dataset UET Lahore](../DC-64e12614a5ca/README.md) | 来源或模型适配证据未完成核查 |
+| [ECG Delineation Preprocessing](../github_1017077461/README.md) | 来源或模型适配证据未完成核查 |

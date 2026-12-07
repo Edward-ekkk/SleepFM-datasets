@@ -32,7 +32,7 @@
 | [DREAMER valence emotion-classification conversion](../monster-monash_DREAMERV/README.md) | 来源或模型适配证据未完成核查 |
 | [DREAMS Databases](../DREAMS/README.md) | 来源或模型适配证据未完成核查 |
 | [DREAMT_2_2](../DREAMT_2_2/README.md) | 访问或资质条件未满足；包含别名/重复发布，不能计新增记录 |
-| [Dreem Open Datasets DOD-H and DOD-O](../DREEM_DOD/README.md) | 通道不齐或没有四通道发布证据 |
+| [Dreem Open Datasets DOD-H and DOD-O](../DREEM_DOD/README.md) | 已有74/81条原件结构审计可复用；本轮原服务器连接被拒绝，转移0条 |
 | [Dreem-Organization/dosed](../SOURCE_Dreem-Organization_dosed/README.md) | 来源或模型适配证据未完成核查 |
 | [drh-bme/Sleep-Wake_State_Controller](../GH145-SLEEP_WAKE_CONTROLLER/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [drmcoder/book](../SOURCE_drmcoder_book/README.md) | 来源或模型适配证据未完成核查 |

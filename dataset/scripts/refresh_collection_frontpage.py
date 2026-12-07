@@ -18,6 +18,8 @@ def main():
 
 当前 {count} 个来源已有原件或适配材料，优先展示在部分符合首页。其余来源卡片包括候选、镜像、受限来源和非数据命中，卡片数不是数据集数或原始夜数。
 
+其中 {summary.get('public_lfs_payload_manifest_sources', '待统计')} 个来源目录有公开 LFS 原件或原始附件清单，共 {summary.get('public_lfs_payload_manifest_file_entries', '待统计')} 个文件条目、{summary.get('public_lfs_payload_manifest_distinct_sha256', '待统计')} 个不同文件哈希。这里包含信号、标签和表格附件，不能换算成独立睡眠夜；[文件身份核对](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)也不代替波形或受试者去重。
+
 原件按来源放在 `dataset/partially_compatible/<来源>/data/`，各源 `PAYLOADS.json` 列出文件角色、来源与 SHA256。Git LFS 保存大文件实际内容；下载时需取得 LFS 文件体，指针不是波形。已将历史公开的 5,338 个数据及配套文件归入 14 个来源目录，这是归档恢复，不是新增 5,338 夜。
 
 **当前没有最终晋升到完全符合目录的记录；历史 1,108 条仍为质量候选，完整训练集去重等终审未结束。** 已完成的限定条件模型实验保留，部分信号读取不等于 TimeBase 或 AHI 评估通过。

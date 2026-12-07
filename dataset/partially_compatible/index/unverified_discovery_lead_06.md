@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Narcolepsy, Diagnosed](../DC-952e9fc24401/README.md) | 来源或模型适配证据未完成核查 |
 | [Narcolepsy: the impact of aging, hypocretin deficiency, and years of formal education in olfactory function and abdominal obesity](../DC-0d8c3a95519b/README.md) | 来源或模型适配证据未完成核查 |
 | [National Health and Nutrition Examination Survey (NHANES), 1999-2000 Version 4](../DC-9e4307de4896/README.md) | 来源或模型适配证据未完成核查 |
 | [National Health and Nutrition Examination Survey (NHANES), 2001-2002 Version 5](../DC-5e5680ad01d9/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Relationship between composition and organizational levels of nanostructured systems formed by Oleth 10 and PPG-5-Ceteth-20 for potential drug delivery](../DC-15b88dd2b7f5/README.md) | 来源或模型适配证据未完成核查 |
 | [Relationship between workload and obesity among dentists in regional health no.8, Northeastern, Thailand](../DC-9050326ad40d/README.md) | 来源或模型适配证据未完成核查 |
 | [Reliable Multimodal Signals for In-Vehicle Heartbeat Detection](../DC-7d9b8e86af55/README.md) | 来源或模型适配证据未完成核查 |
+| [Reliable Multimodal Signals for In-Vehicle Heartbeat Detection: Video files](../DC-36e38516b202/README.md) | 来源或模型适配证据未完成核查 |

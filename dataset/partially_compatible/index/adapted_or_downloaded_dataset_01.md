@@ -20,6 +20,7 @@
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](../neonatal_robin/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](../github_1359042545/README.md) | 原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件 |
 | [Controlled CPAP pressure flow and circumference](../CPAP_CIRCUMFERENCE30/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
+| [Coordination between respiration and swallowing (Xu et al., 2024)](../DC-2e72cab440c1/README.md) | 2份公开PDF参数表已核；65人表格不等于65条原始波形或睡眠夜 |
 | [Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"](../DC-f6e10cc88fb3/README.md) | 15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](../pediatric_psg9/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [EmoWear native chest and wrist sensor pilot](../EMOWEAR/README.md) | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
@@ -46,5 +47,6 @@
 | [SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music](../DC-6de02f22ce1c/README.md) | 3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](../UCDDB/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [VitaStress wearable stress experiment](../VITASTRESS/README.md) | 3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件 |
+| [WestRo COPD author native EDF example](../WESTRO_COPD_AUTHOR_SAMPLE/README.md) | 1 条13.5小时原始四路已完整下载及独立解码；无人工事件/分期，再分发许可待明确 |
 | [WoW - Wearable Respiration Monitoring Dataset](../WOW_RESPIRATION/README.md) | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |
 | [WWBS Metrics](../DC-acb04cc12c51/README.md) | 30 个背心原始文件已取得，3 条完整数值抽样已核；无气流/血氧/独立腹带及临床事件 |

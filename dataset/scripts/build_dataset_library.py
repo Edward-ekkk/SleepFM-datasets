@@ -241,6 +241,28 @@ def build():
     if completed_rounds:
         stats["latest_acquisition_round"] = completed_rounds[-1].relative_to(CAT).as_posix()
         stats["acquisition_round_count"] = len(completed_rounds)
+    stats['snapshot_updated_date'] = read(CAT / 'WORKLIST.json').get('updated_date', DATE)
+    stats['date_scope'] = 'date is the initial directory organization date; snapshot_updated_date is the current queue snapshot date'
+    payload_groups = collections.defaultdict(list)
+    payload_sources = 0
+    for manifest in (ROOT / 'partially_compatible').glob('*/PAYLOADS.json'):
+        payloads = [f for f in read(manifest).get('files', []) if f.get('storage') == 'git_lfs']
+        payload_sources += bool(payloads)
+        for f in payloads:
+            payload_groups[f['sha256']].append({'path': f['path'], 'bytes': f['bytes']})
+    payload_count = sum(len(v) for v in payload_groups.values())
+    identity = {
+        'scope': 'Existing source PAYLOADS manifest identities; not a new full-body readback, waveform crop/shift or person/training-set dedup.',
+        'source_manifests_with_public_lfs_payloads': payload_sources,
+        'file_entries': payload_count, 'distinct_file_sha256': len(payload_groups),
+        'repeated_hash_file_entries': payload_count - len(payload_groups),
+        'file_entries_are_not_original_recording_count': True,
+        'duplicate_file_hash_groups': [{'sha256': k, 'files': v} for k, v in payload_groups.items() if len(v) > 1]}
+    dump(CAT / 'PAYLOAD_IDENTITY_AUDIT.json', identity)
+    stats['public_lfs_payload_manifest_sources'] = payload_sources
+    stats['public_lfs_payload_manifest_file_entries'] = payload_count
+    stats['public_lfs_payload_manifest_distinct_sha256'] = len(payload_groups)
+    stats['payload_manifest_identity_scope'] = identity['scope']
     dump(CAT / "SUMMARY.json", stats)
     index = ["# 部分符合：数据集、候选与历史排除来源", "", "本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。", "", f"本次整理 {len(catalog)} 张来源卡片；原 1,762 条 worklist 和 2,552 条早期发现记录均保留，按明确身份合并导航。没有新增下载或新准入。", "", "## 已有数据或适配材料", "", "| 来源 | 历史质量候选（待终审） | 主要限制 |", "|---|---:|---|"]
     if completed_rounds:

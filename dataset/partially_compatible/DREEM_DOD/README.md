@@ -1,36 +1,13 @@
-# Dreem Open Datasets DOD-H and DOD-O
+# Dreem Open Datasets — existing originals and restoration status
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：已有历史原件结构审计，本轮没有新增下载或恢复转移。**
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DREEM_DOD` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 通道不齐或没有四通道发布证据 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[Zenodo 官方数据](https://zenodo.org/records/15900394) · [作者项目](https://github.com/Dreem-Organization/dreem-learning-open)，DOD-H / DOD-O，公开发布标注 MIT。
 
-## 来源与访问
+历史审计实际覆盖 DOD-H 25 条、DOD-O 49 条，共74/81个原始 HDF 成员：已核完整成员哈希、CRC和HDF结构，未发现模型四路及非空临床呼吸事件。该结果不是全波形质量筛选或完整训练集去重，不能将74条当成事件监督夜。
 
-- [来源入口 1](https://zenodo.org/records/15900394)
+本次按“复用已持有原件”的原则尝试定位原服务器文件，已有 lab-server 连接被拒绝，原件转移数为0。保留原审计与恢复状态，不为提高下载计数重新取得同一批大文件。应用队列继续其他公开来源。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+睡眠分期可以支持分期研究，但不能用空事件字段产生整夜呼吸阴性真值。作者还说明发布中的一个额外 DOD-O 文件缺少共识分期；发布文件数、论文人数和可评记录数应分开使用。
 
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **STOPPED_CURRENT_RELEASE_NO_QUARTET_OR_EVENTS_74_OF81_VERIFIED**：DODH25+DODO49 nativeHDFschemas checked,74/81;7remain. New738267356B HDF independentlySHA/CRC/reopened:12EEG/EOG/EMGdatasets,noquartet,empty eventgroup/description. All74storedwholehashes distinct;not person/baseline dedup or waveformQC/admission. WholeDODOMD5pending. Counts matchfrozenplan andindependentunion.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[本次恢复核查](../../catalog/two_tier/round014/DREEM_existing_original_recovery.json) · [已有74条结构审计](../../catalog/event2000/evidence/round232_dreem_native_body_scope.json) · [历史来源证据](metadata.json)

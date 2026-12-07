@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [How do patients sleep after orthopedic surgery? Changes in objective sleep parameters and pain in hospitalized patients undergoing hip and knee arthroplasty](../DC-ce7bc3feb4ac/README.md) | 来源或模型适配证据未完成核查 |
 | [HREADAI](../github_730173594/README.md) | 来源或模型适配证据未完成核查 |
 | [HRT-SA Dataset](../DC-3eab1d4ee121/README.md) | 来源或模型适配证据未完成核查 |
 | [HRV parameters extracted from the MESA dataset for "Coupling analysis of heart rate variability and cortical arousal using a deep learning algorithm"](../DC-c61ee101d97b/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Muse EEG Subconscious Decisions Dataset](../DC-d9e0d6c5ded6/README.md) | 来源或模型适配证据未完成核查 |
 | [Muse Sleep-Onset EEG — EEG/EMG Foundation Challenge 2026, Track 03](../DC-7f9fa6fc2c9e/README.md) | 来源或模型适配证据未完成核查 |
 | [Music Streams Labelled with Listening Situation - [User/Track/Device/Situation] Dataset](../DC-bbe0fc47b744/README.md) | 来源或模型适配证据未完成核查 |
+| [Narcolepsy, Diagnosed](../DC-952e9fc24401/README.md) | 来源或模型适配证据未完成核查 |

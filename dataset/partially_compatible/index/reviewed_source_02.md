@@ -84,7 +84,6 @@
 | [Contactless3D-video sleep apnea and periodic leg movement study](../CONTACTLESS_KINECT_CHARITE/README.md) | 来源或模型适配证据未完成核查 |
 | [Continuous Multi-night EEG Sleep Database](../UESTC_MULTINIGHT/README.md) | 来源或模型适配证据未完成核查 |
 | [Coordinate Attention for 1D Audio-Based Sleep Apnea Detection: A Multi-Seed Empirical Study on Smartphone-Deployable Architectures](../COORD_AUDIO_PAPER_ONLY/README.md) | 来源或模型适配证据未完成核查 |
-| [Coordination between respiration and swallowing (Xu et al., 2024)](../DC-2e72cab440c1/README.md) | 来源或模型适配证据未完成核查 |
 | [Correcting a lagged-dependence mutual-information implementation, and what survives: a technical errata and negative-results audit on thirteen Sleep-EDF telemetry recordings-codę and data](../ZENODO_SOURCE_20727450/README.md) | 时长、信号质量或采集条件有差异 |
 | [Correlation of<b> </b>therapeutic pressure between home automatic positive airway pressure and in laboratory polysomnography manual titration in patients with obstructive sleep apnea](../FIGSHARE_SOURCE_26010529/README.md) | 来源或模型适配证据未完成核查 |
 | [Corticotropin-releasing hormone modulates NREM sleep consolidation through the thalamic reticular nucleus](../DC-4a4606e1379f/README.md) | 来源或模型适配证据未完成核查 |
@@ -110,6 +109,7 @@
 | [Data from: Sleep disorders in anti-NMDAR encephalitis](../DC-95311ed3257e/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Sleep-disordered breathing among patients admitted for inpatient video-EEG monitoring](../INPATIENT_VIDEO_EEG_SDB/README.md) | 来源或模型适配证据未完成核查 |
 | [Data set of manuscript entiteld Targeted memory reactivation during post-learning sleep does not enhance motor memory consolidation in older adults](../ZENODO_SOURCE_7778543/README.md) | 时长、信号质量或采集条件有差异 |
+| [Data used in paper 'An Assessment of Algorithms to Estimate Respiratory Rate from the Electrocardiogram and Photoplethysmogram'](../DC-2abf3bdb9587/README.md) | VORTAL官方发布标明文件受限、需联系机构；保留相关来源，未新增下载 |
 | [Data_WP5_3 Sleep Quality Surveys](../DC-7874bf764a96/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset for "The two fundamental shapes of sleep heart rate dynamics and their connection to mental health in college students"](../LEMURS_SLEEP_HEART_RATE_SHAPES/README.md) | 通道不齐或没有四通道发布证据 |
 | [Dataset on electrocardiograph, sleep and metabolic function of male type 2 diabetes mellitus](../MENDELEY_9C47VWVTSS/README.md) | 通道不齐或没有四通道发布证据 |

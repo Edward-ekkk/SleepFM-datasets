@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3864 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round013/README.md)。卡片数不是原始记录数。
+归档保留 3865 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round014/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -24,6 +24,7 @@
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](neonatal_robin/README.md) | 0 | 新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。 |
 | [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](github_1359042545/README.md) | 0 | 原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件 |
 | [Controlled CPAP pressure flow and circumference](CPAP_CIRCUMFERENCE30/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
+| [Coordination between respiration and swallowing (Xu et al., 2024)](DC-2e72cab440c1/README.md) | 0 | 2份公开PDF参数表已核；65人表格不等于65条原始波形或睡眠夜 |
 | [Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"](DC-f6e10cc88fb3/README.md) | 0 | 15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |
 | [EmoWear native chest and wrist sensor pilot](EMOWEAR/README.md) | 0 | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
@@ -50,6 +51,7 @@
 | [SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music](DC-6de02f22ce1c/README.md) | 0 | 3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |
 | [VitaStress wearable stress experiment](VITASTRESS/README.md) | 0 | 3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件 |
+| [WestRo COPD author native EDF example](WESTRO_COPD_AUTHOR_SAMPLE/README.md) | 0 | 1 条13.5小时原始四路已完整下载及独立解码；无人工事件/分期，再分发许可待明确 |
 | [WoW - Wearable Respiration Monitoring Dataset](WOW_RESPIRATION/README.md) | 0 | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |
 | [WWBS Metrics](DC-acb04cc12c51/README.md) | 0 | 30 个背心原始文件已取得，3 条完整数值抽样已核；无气流/血氧/独立腹带及临床事件 |
 

@@ -765,5 +765,70 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# Millimeter-wave vital sensing with clinical reference — VS dataset\n\n**部分符合：固定抽取 3 人的静息与主动屏气条件，共 6 组配对记录、12 个 MAT，以及作者说明和参数工作簿；原件完整性、数值和读取器已核。**\n\n[CORA 官方发布](https://doi.org/10.34810/DATA2962)，版本 1.3，CC0；Ruochen Wu、Laura Miró、Albert Aguasca 等，UPC / Hospital Germans Trias i Pujol。作者 [VS_DATASET](https://github.com/Rc-W024/VS_DATASET) 和早期 DOI 10.21227/wq68-sv85 指向相同来源，不重复计为新队列。\n\n| 项目 | 实际取得和核查 |\n|---|---|\n| 全库和抽样 | 作者称 24 名健康人，由临床人员按静息和屏气协议采集；按 ID 排序首/中/末 VS01、VS13、VS24 |\n| 雷达 | 自研 120 GHz FMCW；发布的 VitalSig 是胸部位移处理结果 mm，每条 40000 点，333.333 Hz；不是原始 ADC 回波 |\n| 参考波形 | Mindray ECG 三导联 500 Hz、respiration 256 Hz、pleth 60 Hz；保留原始幅值，未按猜测缩放 |\n| 时间轴 | 雷达有实际 t_frame（0.003–120 秒）；参考按作者 PlotVS.m 用 1/fs 到 N/fs 的名义时间，没有逐点时戳，跨设备偏移未独立认证 |\n| 长度差异 | VS24_Resting 的 respiration 为 30600 点，即 119.53125 秒；其余五条呼吸均 30720 点、120 秒，不补齐尾部 |\n| 数字指标 | HR 和 RR 是监护仪估值；BPS/BPM/BPD 是收缩压/平均压/舒张压，BPM 不是心率 |\n| 单位缺项 | 作者工作簿称 ECG 为 mV、pleth 为 %；实测 ECG 幅值达数百且 pleth 有负数，物理标定未独立核验；pleth 不能当作 SpO2 |\n| 标签 | Apnea 仅实验条件名，没有人工事件起止或睡眠分期；不能拿整段当临床阳性窗口 |\n\n全部下载文件通过官方 MD5，原参数工作簿按 format=original 取得，和服务端转换的 tab 文件大小不同。六组完整数组无精确重复；参考波形与直接 MAT 读取逐点一致。原件可以支持雷达与参考波形研究，不能直接输入当前四通道 TimeBase；未核独立胸/腹带、实测气流和连续 SpO2。\n\n本库获得 3 人、6 个短条件片段；不计整夜 PSG、人工事件监督窗口或新增严格训练夜。没有完成跨来源/完整训练集去重，也没有运行模型。\n\n## 文件与读取\n\n[原件清单及 SHA256](PAYLOADS.json)，data/ 保留作者参与者目录、README.txt 和 Subject Information.xlsx。\n\n```python\nfrom dataset.scripts.mmw_reference_native_reader import read_mmw_reference_pair\nr = read_mmw_reference_pair(\n    'dataset/partially_compatible/DC-99f0ff27f77f/data/VS01/VS01_Apnea.mat',\n    'dataset/partially_compatible/DC-99f0ff27f77f/data/VS01/VS01_Apnea_Mindray.mat')\n# 各路保留自身时轴、长度和幅值，不强制对齐。\n```\n\n[逐条审计](../../catalog/two_tier/round013/MMW_REFERENCE_native_audit.json) · [读取器](../../scripts/mmw_reference_native_reader.py) · [作者时间构造依据](../../catalog/two_tier/round013/MMW_author_plot_evidence.json) · [来源身份](metadata.json)\n"
+  },
+  "WESTRO_COPD_AUTHOR_SAMPLE": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "1 条13.5小时原始四路已完整下载及独立解码；无人工事件/分期，再分发许可待明确"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round014",
+      "evidence": [
+        "WESTRO_native_audit.json",
+        "WESTRO_EDF_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# WestRo COPD — author-released native EDF example\n\n**部分符合：1 条 13.50 小时 EDF 已匿名公开下载，四个实际通道已逐点核对。没有人工呼吸事件或分期，当前不能用于事件监督或整夜 AHI ACC。**\n\n[论文](https://doi.org/10.1002/advs.202203485) · [作者代码与数据入口](https://github.com/chenzhoy/Fractional-dynamics-foster-deep-learning-of-COPDstage-prediction) · [作者 EDF 文件夹](https://drive.google.com/drive/folders/15VuS5EbrmnktFh9dsAX1NRQX-t-eGzV_)。\n\nChenzhong Yin、Mihai Udrescu 等公开的 COPD 研究示例，作者说明为轻度 COPD 患者记录。论文介绍 WestRo 队列采用 NOX T3 等设备；本次仅核查作者实际提供的 1_test_00.edf，不能把整个论文队列的规模计成已下载。\n\n| 核查项目 | 结果 |\n|---|---|\n| 原件完整性 | 864,291,944 字节，与作者云盘文件 MD5 一致；本地 SHA256 留存；完整 EDF 字节数与头部参数严格一致 |\n| 实测四路 | Nasal Pressure 200 Hz、SpO2 3 Hz、Thorax 20 Hz、Abdomen 20 Hz；均为实际存储通道 |\n| 时间 | 4861 个 10 秒数据块，48610 秒；连续 EDF 的名义采样时轴，记录时长不是人工睡眠时长 |\n| 独立读取检查 | 自编读取器和 pyEDFlib 的四路全部数字样本相同，物理值标定差异小于数值容差；未重采样或补齐 |\n| 实际质量问题 | SpO2 范围 0–127，约 1.498% 超出 0–100，不能把 127 当正常血氧；保留原值与异常统计 |\n| 边界与平直 | 鼻压有少量数字上下界样本，最长完全相同值跨度 8.7 秒；胸腹各有约11.15秒相同值。未认证其硬件成因或将其标为呼吸暂停 |\n| 标签 | EDF 无 annotation 通道，作者示例目录没有配套事件或分期文件；COPD 疾病等级不是睡眠呼吸事件标签 |\n\n已与本库现有公开 PAYLOADS 的完整文件 SHA256 比较，没有精确文件匹配；未完成完整训练集、跨来源裁剪/平移或受试者去重。可研究真实鼻压/胸腹/血氧采集和读取，但严格训练夜、可用临床监督窗口及新模型实验均为 0。\n\n## 存储、许可与读取\n\n**原件已取得，仅保存在研究缓存；本目录公开 README、哈希、审计和读取器。** 作者公开下载可访问，但尚未确认外部云盘数据的再分发许可；不把论文开放许可或代码仓库存在当作原始数据再分发授权。原件位置及完整性见 [本地原件清单](ORIGINALS_LOCAL_ONLY.json)，可从上方作者入口下载同一文件。\n\n```python\nfrom dataset.scripts.westro_native_reader import read_westro_native\nr = read_westro_native('你从作者处取得的1_test_00.edf')\n# r['signals'] 分别保留原始采样率、数字值、物理值和相对时间。\n# 读取器拒绝把不连续 EDF+D 强行解释成均匀时轴。\n```\n\n[完整核查](../../catalog/two_tier/round014/WESTRO_native_audit.json) · [读取器](../../scripts/westro_native_reader.py) · [来源追溯](../../catalog/two_tier/round014/WESTRO_author_source_review.json) · [来源身份](metadata.json)\n"
+  },
+  "DC-2e72cab440c1": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "2份公开PDF参数表已核；65人表格不等于65条原始波形或睡眠夜"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round014",
+      "evidence": [
+        "SWALLOWING_supplement_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Respiration and swallowing — Xu et al. 2024 supplements\n\n**部分符合、参数表附件：两份作者原始 PDF 已取得并核验，没有可读取的连续呼吸信号或临床睡眠事件时间轴。**\n\n[ASHA 官方 Figshare](https://asha.figshare.com/articles/dataset/26524717) · [论文](https://doi.org/10.1044/2024_AJSLP-24-00135)，Xuluan Xu 等，CC-BY-4.0。\n\n论文研究颈段脊髓损伤后的吞咽与呼吸协调，描述了鼻部热电偶等采集方式；论文有这种传感器不代表附件发布了它的原始波形。\n\n| 附件 | 实际内容 | 计数边界 |\n|---|---|---|\n| S1，1页 | 32 名吞咽困难患者的床旁评估勾选表 | SpO2 列是勾选项，不是连续血氧数据 |\n| S2，2页 | 65 名患者的临床特征及吞咽/呼吸参数；前32人为吞咽困难，后33人为非吞咽困难 | 前32人与S1重合，不能相加为97人；论文另述30名健康对照，不在这份表中 |\n\n三页均经文本提取与渲染核对。吞咽暂停时长只有表格数值，没有事件起止、波形对应关系或可独立验证的单位转换；不能据此生成睡眠 apnea 标签。缺模型四路、原始时轴、睡眠分期及临床事件，原始波形条数和严格训练新增均为 0。\n\n两个原件官方 MD5 通过且文件 SHA256 不同。文件不同并不证明人员不重合；人员分组以作者脚注为准，完整训练集去重未完成。\n\n## 文件与阅读\n\ndata/ 保留两份原始 PDF，可直接阅读；pypdf 可提取文字，但表格空单元格应按原页核对。本库不提供伪装成 TimeBase 信号的表格转换代码。\n\n[原件清单](PAYLOADS.json) · [逐文件核查](../../catalog/two_tier/round014/SWALLOWING_supplement_audit.json) · [来源身份](metadata.json)\n"
+  },
+  "DC-2abf3bdb9587": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "VORTAL官方发布标明文件受限、需联系机构；保留相关来源，未新增下载"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round014",
+      "evidence": [
+        "VORTAL_primary.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# VORTAL — ECG/PPG/impedance and oro-nasal pressure\n\n**部分符合、访问条件待满足；本轮没有取得原始数据。**\n\n[King’s College London 官方发布](https://kcl.figshare.com/articles/dataset/16473705)描述健康年轻人在静息和运动恢复时采集 ECG、PPG、阻抗呼吸与口鼻压力，约10分钟片段。\n\n2026-12-07 官方 API 的 files 为空，is_embargoed=true，文件访问需联系机构；许可是 King’s Data Access Agreement。本轮保留来源及其潜在气流参考用途，不绕过访问条件，也不把元数据描述计为已核通道或已下载记录。\n\n人工临床事件、完整四路、原始时钟、数值质量及完整训练集去重均未在本轮实际验证；新增原始记录和严格训练夜为0。仅当访问条件或明确的新公开原件出现时再处理。\n\n[官方快照](../../catalog/two_tier/round014/VORTAL_primary.json) · [历史证据](metadata.json)\n"
+  },
+  "DREEM_DOD": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "已有74/81条原件结构审计可复用；本轮原服务器连接被拒绝，转移0条"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round014",
+      "evidence": [
+        "DREEM_existing_original_recovery.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Dreem Open Datasets — existing originals and restoration status\n\n**部分符合：已有历史原件结构审计，本轮没有新增下载或恢复转移。**\n\n[Zenodo 官方数据](https://zenodo.org/records/15900394) · [作者项目](https://github.com/Dreem-Organization/dreem-learning-open)，DOD-H / DOD-O，公开发布标注 MIT。\n\n历史审计实际覆盖 DOD-H 25 条、DOD-O 49 条，共74/81个原始 HDF 成员：已核完整成员哈希、CRC和HDF结构，未发现模型四路及非空临床呼吸事件。该结果不是全波形质量筛选或完整训练集去重，不能将74条当成事件监督夜。\n\n本次按“复用已持有原件”的原则尝试定位原服务器文件，已有 lab-server 连接被拒绝，原件转移数为0。保留原审计与恢复状态，不为提高下载计数重新取得同一批大文件。应用队列继续其他公开来源。\n\n睡眠分期可以支持分期研究，但不能用空事件字段产生整夜呼吸阴性真值。作者还说明发布中的一个额外 DOD-O 文件缺少共识分期；发布文件数、论文人数和可评记录数应分开使用。\n\n[本次恢复核查](../../catalog/two_tier/round014/DREEM_existing_original_recovery.json) · [已有74条结构审计](../../catalog/event2000/evidence/round232_dreem_native_body_scope.json) · [历史来源证据](metadata.json)\n"
   }
 }

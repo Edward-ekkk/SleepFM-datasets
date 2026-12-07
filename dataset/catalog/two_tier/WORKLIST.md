@@ -14,13 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round013](round013/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round014](round014/README.md)。每个批次是检查点，不是停工点。
 
-1. **WESTRO_COPD_AUTHOR_RELEASE**：Check actual author-linked EDF/NPY originals, anonymous access, channel and label semantics, and redistribution terms; paper alone says request but author README names downloads.
-2. **DREEM_DOD**：Reuse prior 74-file schema audits and locate held originals for partial library restoration. No quartet/clinical-event claim from staging signals.
-3. **VORTAL**：Retain partial relevance and official agreement evidence; no public files in institutional release, no bypass or repeated identical probe.
-4. **SWALLOWING_THERMAL**：Inspect two small author supplements to distinguish protocols/summary tables from raw thermal respiration; do not count 95 described participants as downloaded waves.
-5. **PRIMARY_REPOSITORY_SEARCH**：Continue paper attachments and institutional repositories; measured airway, effort and real acquisition limitations first.
+1. **LLAMAC**：Read actual native respiration timestamps and sensor values, separate emotional questionnaires from apnea labels, preserve official null license fields and do not rehost without source evidence.
+2. **PRIMARY_PAPER_SEARCH**：Continue primary repositories for measured airway/effort and actual acquisition artifacts; compare known-source registry before retrieval.
+3. **HISTORICAL_PARTIAL_RECOVERY**：Prioritize small public originals with useful measured modalities; reuse old hashes and schema findings, do not count mirrors or repeated restores.
 
 ## 运行与发布状态
 

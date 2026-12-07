@@ -1,36 +1,22 @@
-# Coordination between respiration and swallowing (Xu et al., 2024)
+# Respiration and swallowing — Xu et al. 2024 supplements
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合、参数表附件：两份作者原始 PDF 已取得并核验，没有可读取的连续呼吸信号或临床睡眠事件时间轴。**
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-2e72cab440c1` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[ASHA 官方 Figshare](https://asha.figshare.com/articles/dataset/26524717) · [论文](https://doi.org/10.1044/2024_AJSLP-24-00135)，Xuluan Xu 等，CC-BY-4.0。
 
-## 来源与访问
+论文研究颈段脊髓损伤后的吞咽与呼吸协调，描述了鼻部热电偶等采集方式；论文有这种传感器不代表附件发布了它的原始波形。
 
-- [来源入口 1](https://asha.figshare.com/articles/dataset/Coordination_between_respiration_and_swallowing_Xu_et_al_2024_/26524717/1)
+| 附件 | 实际内容 | 计数边界 |
+|---|---|---|
+| S1，1页 | 32 名吞咽困难患者的床旁评估勾选表 | SpO2 列是勾选项，不是连续血氧数据 |
+| S2，2页 | 65 名患者的临床特征及吞咽/呼吸参数；前32人为吞咽困难，后33人为非吞咽困难 | 前32人与S1重合，不能相加为97人；论文另述30名健康对照，不在这份表中 |
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+三页均经文本提取与渲染核对。吞咽暂停时长只有表格数值，没有事件起止、波形对应关系或可独立验证的单位转换；不能据此生成睡眠 apnea 标签。缺模型四路、原始时轴、睡眠分期及临床事件，原始波形条数和严格训练新增均为 0。
 
-## 通道、标签、时间轴和可用性
+两个原件官方 MD5 通过且文件 SHA256 不同。文件不同并不证明人员不重合；人员分组以作者脚注为准，完整训练集去重未完成。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 文件与阅读
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+data/ 保留两份原始 PDF，可直接阅读；pypdf 可提取文字，但表格空单元格应按原页核对。本库不提供伪装成 TimeBase 信号的表格转换代码。
 
-## 已有逐项结论
-
-- **EXCLUDED_PAPER_OR_PDF_SUPPLEMENT_RELEASE**：Official file inventory contains paper/supplement PDF files, without an original four-channel waveform and native respiratory-event release. PDF bodies were not decoded for this inventory check.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[原件清单](PAYLOADS.json) · [逐文件核查](../../catalog/two_tier/round014/SWALLOWING_supplement_audit.json) · [来源身份](metadata.json)
