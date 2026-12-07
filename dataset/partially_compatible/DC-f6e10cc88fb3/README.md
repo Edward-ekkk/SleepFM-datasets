@@ -1,36 +1,30 @@
-# Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"
+# Respiratory Sinus Arrhythmia toolbox — human and animal examples
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：15 个健康成人的原生鼻部呼吸/ECG 片段已全部下载核查；动物示例单列。没有四通道或人工睡眠呼吸事件。**
 
-| 项目 | 当前记录 |
+[Zenodo 官方发布](https://zenodo.org/records/8019849) · [论文](https://www.eneuro.org/content/10/10/ENEURO.0197-23.2023) · DOI 10.5281/zenodo.8019849。Valentin Ghibaudo 等，CRNL/CNRS；CC-BY-4.0。
+
+| 项目 | 实测与来源说明 |
 |---|---|
-| 来源标识 | `DC-f6e10cc88fb3` |
-| 条目类型 | `non_dataset_or_derivative_search_hit`；不是独立队列数量证明 |
-| 尚缺条件 | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 人体采集 | 15 名健康成人静坐放松；Sensortechnics 鼻部传感器和 ECG 接同一 actiCHamp Plus，来源标称 1000 Hz |
+| 人体原件 | human.zip 中 S00–S14，15 个无表头 TSV，每个 300000 行、两列；第 1 列 ECG，第 2 列呼吸，名义时长均 300 秒 |
+| 数据处理 | 作者从更长的 Brain Products 记录摘取这两个原生通道，说明未预处理；原有 EEG 和完整会话未包含 |
+| 时间轴 | TXT 没有逐点时间戳；读取器按作者 1000 Hz 给名义相对轴，不宣称测到了设备时钟抖动或绝对开始时间 |
+| 动物示例 | rat.zip 的 R00 为 1 只大鼠、30 秒、15000 点；ECG 发布率 500 Hz，呼吸硬件原为 200 Hz，作者线性插值至 500 Hz，单独标明 |
+| 标签与缺项 | 没有临床 apnea/hypopnea、睡眠分期、SpO2 或分别实测的胸带/腹带；不能从未给标签推断整段呼吸阴性 |
 
-## 来源与访问
+两个 ZIP 和 README 均通过发布者 MD5；所有成员 CRC、数值与精确重复检查完成。全部值有限，完整两列数组没有精确重复组。动物、人、同一片段的两个通道不混计独立睡眠记录；与完整训练集的裁剪、时移和人员去重未完成。
 
-- [来源入口 1](https://zenodo.org/record/8019849)
+新增人体原生短片段 15、动物示例 1；新增睡眠夜、严格准入及临床事件监督窗口均为 0。可用于原生鼻部呼吸/心肺方法核查，没有运行 TimeBase。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+## 文件与读取
 
-## 通道、标签、时间轴和可用性
+官方 human.zip、rat.zip 和 README 在 data/，直接从原压缩成员读取，避免再存展开副本。[PAYLOADS.json](PAYLOADS.json)。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+```python
+from dataset.scripts.rsa_toolbox_native_reader import read_rsa_toolbox
+r = read_rsa_toolbox('dataset/partially_compatible/DC-f6e10cc88fb3/data/human.zip', 'S00')
+# ECG、RESP、relative_nominal_seconds；没有实际采集时间戳和临床事件真值。
+```
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **outside_sleep_scope**：No sleep/apnea/drowsiness terms found in official title/description; review only for general signal pretraining.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[逐记录审计](../../catalog/two_tier/round010/RSA_TOOLBOX_native_audit.json) · [读取验证](../../catalog/two_tier/round010/RSA_TOOLBOX_reader_checks.json) · [来源身份](metadata.json)

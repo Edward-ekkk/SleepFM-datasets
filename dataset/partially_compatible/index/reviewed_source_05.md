@@ -94,6 +94,7 @@
 | [nemarDatasets/nm000111](../SOURCE_nemarDatasets_nm000111/README.md) | 没有合适的精确人工呼吸事件标签；包含别名/重复发布，不能计新增记录 |
 | [nemarDatasets/on005555](../GH142-BOAS_NEMAR/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Neonatal EEG vigilance-state recordings](../OSF_ANXFS_NEONATAL_EEG/README.md) | 通道不齐或没有四通道发布证据 |
+| [NeuralBreathing: processed coherence results and restricted original recordings](../NEURAL_BREATHING/README.md) | 公开发布为处理后相干结果和脑图；原始颅内数据要求联系作者及数据协议 |
 | [neuroconductor-devel/nsrr](../SOURCE_neuroconductor-devel_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [neuroconductor/nsrr](../SOURCE_neuroconductor_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Neuropsychological approach to OSAS: conference poster](../OSF_26W7A/README.md) | 来源或模型适配证据未完成核查 |
@@ -153,4 +154,3 @@
 | [OpenNeuroDatasets-JSONLD/ds005555](../GH146-BOAS_JSONLD/README.md) | 没有合适的精确人工呼吸事件标签；包含别名/重复发布，不能计新增记录 |
 | [OpenNeuroDatasets-JSONLD/ds008108](../SOURCE_OpenNeuroDatasets-JSONLD_ds008108/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenNeuroDatasets/ds004733](../SOURCE_OpenNeuroDatasets_ds004733/README.md) | 来源或模型适配证据未完成核查 |
-| [Oral Sensorimotor Function and Polysomnographic Parameters in Obstructive Sleep Apnea: A Scoping Review](../OSF_QWV2Z/README.md) | 来源或模型适配证据未完成核查 |

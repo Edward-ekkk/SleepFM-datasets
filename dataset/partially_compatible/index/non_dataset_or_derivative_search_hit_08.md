@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [sleep-apnoea](../github_652375540/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Sleep-apnoea](../github_804065513/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Sleep-Apnoea](../github_807026994/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Sleep-apnoea-detecting-code-combined-version](../github_1254434011/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -93,7 +92,6 @@
 | [soluble/Apnea](../github_21476409/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [SOMAS muscle-activity software and institutional article attachments](../ARTIFACT247_SOMAS_108791/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [SomnoScope](../github_1315792780/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music](../DC-6de02f22ce1c/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [soundarya98/SleepApneaDetector](../SOURCE_soundarya98_SleepApneaDetector/README.md) | 包含别名/重复发布，不能计新增记录；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Specify the dataset path](../github_802766926/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [SpectroPhon DBM Subject Data](../DC-13c561602a4c/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +152,5 @@
 | [tcy21414/Smart-Garment-for-Sleep-Monitoring](../GITHUB-tcy21414_Smart-Garment-for-Sleep-Monitoring/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Teen_Mental_Health_Dataset](../github_1260141280/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [tejasbk85-lang/major_project](../github_1306411026/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Testosterone × sleep apnoea / polycythaemia — FAERS disproportionality analysis](../github_1402187131/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Thaer83/metaheuristic-elm-sdb-screening](../GH145-ELM_SCREENING/README.md) | 访问或资质条件未满足；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

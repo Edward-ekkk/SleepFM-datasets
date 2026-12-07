@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round009](round009/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round010](round010/README.md)。每个批次是检查点，不是停工点。
 
-1. **RSA_TOOLBOX_HUMAN**：Download CC-BY human nasal respiration/ECG original excerpts; verify actual 15 records, 1 kHz clock and native numeric columns; keep rat data separate.
-2. **SONATA**：Inspect 2.37 GB official ZIP via bounded range or author per-file release; select three respiration examples before bulk and within available disk.
-3. **NEURAL_BREATHING**：Check whether deposited results contain original respiratory waveforms; do not substitute statistics/maps for raw recordings.
+1. **FANTASIA**：Verify fixed first/middle/last native long respiration records, age groups, WFDB 16/212 decoding and heartbeat labels; no clinical apnea assumption.
+2. **VISIBLE_THERMAL_APNEA_STUDY**：Trace original paper appendix or repository; distinguish instructed breath holding from clinically scored sleep events; stop if no public raw release.
+3. **PUBLIC_RESPIRATION_SOURCE_SEARCH**：Continue institutional/author repositories, prioritize sensor provenance and real missingness; keep processed summaries and native raw acquisitions separate.
 
 ## 运行与发布状态
 

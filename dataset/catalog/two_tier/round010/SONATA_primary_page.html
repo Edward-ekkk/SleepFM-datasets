@@ -1,0 +1,1611 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+  
+    
+  
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="google-site-verification" content="5fPGCLllnWrvFxH9QWI0l1TadV7byeEvfPcyK2VkS_s"/>
+    <meta name="google-site-verification" content="Rp5zp04IKW-s1IbpTOGB7Z6XY60oloZD5C3kTM-AiY4"/>
+
+    
+    
+    <meta name="generator" content="InvenioRDM 15.0"/>
+
+    
+    
+    
+  <meta property="og:image" content="https://zenodo.org/static/images/zenodo-og.png" />
+  <meta name="twitter:image" content="https://zenodo.org/static/images/zenodo-og.png" />
+  
+    <meta name="description" content="SONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and…" />
+    <meta name="citation_title" content="SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music" />
+    <meta name="citation_author" content="Suárez-Pérez, Alexia" />
+    <meta name="citation_author" content="Álvarez, Pedro" />
+    <meta name="citation_author" content="Bailón, Raquel" />
+    <meta name="citation_doi" content="10.5281/zenodo.22641079" />
+    <meta name="citation_abstract_html_url" content="https://zenodo.org/records/22641079" />
+    <meta property="og:title" content="SONATA: Dataset of multimodal physiological signals induced through…" />
+    <meta property="og:description" content="SONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and…" />
+    <meta property="og:url" content="https://zenodo.org/records/22641079" />
+    <meta property="og:site_name" content="Zenodo" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@zenodo_org" />
+    <meta name="twitter:title" content="SONATA: Dataset of multimodal physiological signals induced through…" />
+    <meta name="twitter:description" content="SONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and…" />
+    
+    <link rel="alternate" type="application/zip" href="https://zenodo.org/records/22641079/files/SONATA.zip">
+    <link rel="item" type="application/zip" href="https://zenodo.org/records/22641079/files/SONATA.zip">
+
+
+<link rel="canonical" href="https://zenodo.org/records/22641079">
+      
+      
+      <title>SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music | Zenodo</title>
+      <link rel="shortcut icon" type="image/x-icon" href="/static/favicon.ico"/>
+          <link rel="apple-touch-icon" sizes="120x120" href="/static/apple-touch-icon-120.png"/>
+          <link rel="apple-touch-icon" sizes="152x152" href="/static/apple-touch-icon-152.png"/>
+          <link rel="apple-touch-icon" sizes="167x167" href="/static/apple-touch-icon-167.png"/>
+          <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon-180.png"/>
+    
+      <link rel="stylesheet" href="/static/dist/css/6874.1c28cc9c772807d0.css" />
+      <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+      <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+      <![endif]-->
+    
+  </head>
+
+  <body data-invenio-config='{"isMathJaxEnabled": "//cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js?config=TeX-AMS-MML_HTMLorMML"}'  itemscope itemtype="http://schema.org/WebPage" data-spy="scroll" data-target=".scrollspy-target">
+      <a id="skip-to-main" class="ui button primary ml-5 mt-5 skip-link" href="#main">Skip to main</a>
+      <!--[if lt IE 8]>
+        <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+      <![endif]-->
+    
+
+<div>
+  <header class="theme header">
+
+    <div class="outer-navbar">
+      <div class="ui container invenio-header-container">
+        <nav id="invenio-nav" class="ui inverted menu borderless p-0">
+          <div class="item logo p-0">
+                      <a class="logo-link" href="https://zenodo.org/">
+                      <img class="ui image rdm-logo"
+                            src="/static/images/invenio-rdm.svg"
+                            alt="Zenodo home"/>
+                    </a>
+          </div>
+
+          <div id="rdm-burger-toggle">
+            <button
+              id="rdm-burger-menu-icon"
+              class="ui button transparent"
+              aria-label="Menu"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              aria-controls="invenio-menu"
+            >
+              <span class="navicon" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <nav
+            id="invenio-menu"
+            aria-labelledby="rdm-burger-menu-icon"
+            class="ui fluid menu borderless mobile-hidden"
+          >
+            <button
+              id="rdm-close-burger-menu-icon"
+              class="ui button transparent"
+              aria-label="Close menu"
+            >
+              <span class="navicon" aria-hidden="true"></span>
+            </button>
+
+    
+    
+    
+      <div class="item p-0 search-bar">
+        <div id="header-search-bar" data-options='[{"key": "records", "text": "All Zenodo", "value": "/search"}]'>
+          <div class="ui fluid search">
+            <div class="ui icon input">
+              <input
+                autocomplete="off"
+                aria-label="Search records"
+                placeholder="Search records..."
+                type="text"
+                tabindex="0"
+                class="prompt"
+                value=""
+              >
+              <button class="ui icon button right-floated search" aria-label="Search">
+                <i aria-hidden="true" class="search icon"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+                  <div class="item">
+                    <a href="/communities">Communities</a>
+                  </div>
+
+              
+                <div class="item">
+                  <a href="/me/uploads">My dashboard</a>
+                </div>
+              
+              <div class="right menu item">
+    <form>
+      <a
+        href="/login/?next=/records/22641079"
+        class="ui button auth-button" aria-busy="false" aria-live="polite" aria-label="Log in"
+      >
+        <i class="sign-in icon auth-icon" aria-hidden="true"></i>
+        Log in
+      </a>
+      
+        <a href="/signup/" class="ui button signup">
+          <i class="edit outline icon"></i>
+          Sign up
+        </a>
+      
+    </form>
+              </div>
+          </nav>
+        </nav>
+      </div>
+    </div>
+      
+      
+    
+      
+    
+    
+  </header>
+</div>
+
+  <main id="main">
+    <div class="invenio-page-body">
+<span id="detail-share-btn-require-link-expiration"
+        data-share-btn-require-link-expiration='false'>
+
+  <section id="banners" class="banners" aria-label="Information banner">
+    <!-- COMMUNITY HEADER: hide it when displaying the submission request -->
+    
+      
+    
+    <!-- /COMMUNITY HEADER -->
+
+    <!-- PREVIEW HEADER -->
+    
+    <!-- /PREVIEW HEADER -->
+
+    
+  </section>
+
+
+  <div class="ui container">
+    <div class="ui relaxed grid mt-5">
+      <div class="two column row top-padded">
+
+        
+        <article
+          class="sixteen wide tablet eleven wide computer column main-record-content">
+          
+
+              
+
+              
+
+              <section id="record-info"
+                       aria-label="Publication date and version number">
+                <div class="ui grid middle aligned">
+                  <div class="two column row">
+                    <div class="left floated left aligned column">
+                      <span class="ui" title="Publication date">
+                        Published September 16, 2026
+                      </span>
+                      <span
+                        class="label text-muted"> | Version 1.0</span>
+                    </div>
+                    <div class="right floated right aligned column">
+
+                      
+                      
+                        
+                          
+                        
+                        
+                          
+                        
+                        <a href="/search?q=&amp;f=resource_type%3Adataset"
+                           role="note"
+                           class="ui label horizontal small neutral mb-5"
+                           aria-label="Resource type"
+                        >
+                          Dataset
+                        </a>
+                      
+
+                      <span role="note"
+                            class="ui label horizontal small access-status open mb-5"
+                            data-tooltip="The record and files are publicly accessible."
+                            data-inverted=""
+                            aria-label="Access status"
+                      >
+                        
+                          <i class="icon unlock"
+                             aria-hidden="true"></i>
+                        
+                        <span
+                          aria-label="The record and files are publicly accessible.">
+                          Open
+                        </span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <div class="ui divider hidden"></div><section id="record-title-section"
+                       aria-label="Record title, authors and contributors">
+                <h1 id="record-title"
+                    class="wrap-overflowing-text">SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music</h1>
+
+                
+                  <section id="creatibutors"
+                           aria-label="Authors and contributors"><div class="ui grid">
+
+  
+    <div id="creators-section" class="row ui accordion affiliations">
+      <div class="sixteen wide mobile twelve wide tablet thirteen wide computer column">
+        <h3 class="sr-only">Authors/Creators</h3>
+        <ul class="creatibutors">
+          
+  
+  <li class="creatibutor-wrap separated"
+      data-affiliation-refs="1,2"
+      data-affiliations="Universidad de Zaragoza; Instituto de Investigación en Ingeniería de Aragón">
+    <a class="ui creatibutor-link"
+      
+        data-tooltip="Universidad de Zaragoza; Instituto de Investigación en Ingeniería de Aragón"
+        data-position="bottom center"
+      
+      href="/search?q=metadata.creators.person_or_org.name:%22Su%C3%A1rez-P%C3%A9rez,+Alexia%22"
+    >
+      <span class="creatibutor-name">Suárez-Pérez, Alexia
+          (Data collector)</span><sup class="font-tiny">1, 2</sup></a>
+  
+
+  
+    
+      
+        
+        <a href="https://orcid.org/0009-0004-6021-696X"
+           aria-label="Suárez-Pérez, Alexia's ORCID profile"
+           title="Suárez-Pérez, Alexia's ORCID profile">
+          <img class="ml-5 inline-id-icon"
+               src="/static/images/orcid.svg"
+               alt="ORCID icon"/>
+        </a>
+      
+    
+      
+    
+      
+    
+      
+    
+  
+
+  
+  
+</li>
+  
+  <li class="creatibutor-wrap separated"
+      data-affiliation-refs="1,2"
+      data-affiliations="Universidad de Zaragoza; Instituto de Investigación en Ingeniería de Aragón">
+    <a class="ui creatibutor-link"
+      
+        data-tooltip="Universidad de Zaragoza; Instituto de Investigación en Ingeniería de Aragón"
+        data-position="bottom center"
+      
+      href="/search?q=metadata.creators.person_or_org.name:%22%C3%81lvarez,+Pedro%22"
+    >
+      <span class="creatibutor-name">Álvarez, Pedro
+          (Project leader)</span><sup class="font-tiny">1, 2</sup></a>
+  
+
+  
+    
+      
+        
+        <a href="https://orcid.org/0000-0002-6584-7259"
+           aria-label="Álvarez, Pedro's ORCID profile"
+           title="Álvarez, Pedro's ORCID profile">
+          <img class="ml-5 inline-id-icon"
+               src="/static/images/orcid.svg"
+               alt="ORCID icon"/>
+        </a>
+      
+    
+      
+    
+      
+    
+      
+    
+  
+
+  
+  
+</li>
+  
+  <li class="creatibutor-wrap separated"
+      data-affiliation-refs="1,2,3"
+      data-affiliations="Universidad de Zaragoza; Instituto de Investigación en Ingeniería de Aragón; Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine">
+    <a class="ui creatibutor-link"
+      
+        data-tooltip="Universidad de Zaragoza; Instituto de Investigación en Ingeniería de Aragón; Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine"
+        data-position="bottom center"
+      
+      href="/search?q=metadata.creators.person_or_org.name:%22Bail%C3%B3n,+Raquel%22"
+    >
+      <span class="creatibutor-name">Bailón, Raquel
+          (Project leader)</span><sup class="font-tiny">1, 2, 3</sup></a>
+  
+
+  
+    
+      
+        
+        <a href="https://orcid.org/0000-0003-1272-0550"
+           aria-label="Bailón, Raquel's ORCID profile"
+           title="Bailón, Raquel's ORCID profile">
+          <img class="ml-5 inline-id-icon"
+               src="/static/images/orcid.svg"
+               alt="ORCID icon"/>
+        </a>
+      
+    
+      
+    
+      
+    
+      
+    
+  
+
+  
+  
+</li>
+  
+        </ul>
+      </div>
+
+      
+        
+<div id="creators-affiliations-title"
+     class="ui sixteen wide tablet three wide computer column title right aligned bottom aligned">
+  <button class="ui affiliations-button trigger button mini mr-0"
+          aria-controls="creators-affiliations"
+          data-open-text="Show affiliations"
+          data-close-text="Hide affiliations"
+          aria-expanded="false"
+  >
+    Show affiliations
+  </button>
+</div>
+
+<section class="ui sixteen wide column content" id="creators-affiliations" aria-label="Affiliations for creators">
+  
+  <ul>
+    
+    <li data-affiliation-ref="1">
+      1.
+
+      
+        
+        
+
+        
+          <a class="no-text-decoration"
+             href="https://ror.org/012a91z28"
+             aria-label="Universidad de Zaragoza's ROR profile"
+             title="Universidad de Zaragoza's ROR profile"
+          >
+            <img class="ml-5 inline-id-icon"
+                 src="/static/images/ror-icon.svg"
+                 alt="ROR icon"
+            />
+          </a>
+        
+      
+
+      Universidad de Zaragoza
+    </li>
+    
+    <li data-affiliation-ref="2">
+      2.
+
+      
+        
+        
+
+        
+          <a class="no-text-decoration"
+             href="https://ror.org/04eqgej32"
+             aria-label="Instituto de Investigación en Ingeniería de Aragón's ROR profile"
+             title="Instituto de Investigación en Ingeniería de Aragón's ROR profile"
+          >
+            <img class="ml-5 inline-id-icon"
+                 src="/static/images/ror-icon.svg"
+                 alt="ROR icon"
+            />
+          </a>
+        
+      
+
+      Instituto de Investigación en Ingeniería de Aragón
+    </li>
+    
+    <li data-affiliation-ref="3">
+      3.
+
+      
+        
+        
+
+        
+          <a class="no-text-decoration"
+             href="https://ror.org/01gm5f004"
+             aria-label="Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine's ROR profile"
+             title="Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine's ROR profile"
+          >
+            <img class="ml-5 inline-id-icon"
+                 src="/static/images/ror-icon.svg"
+                 alt="ROR icon"
+            />
+          </a>
+        
+      
+
+      Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine
+    </li>
+    
+  </ul>
+
+</section>
+
+      
+    </div>
+  
+
+  
+
+</div>
+                  </section>
+                
+              </section>
+
+
+
+  <section id="description" class="rel-mt-2 rich-input-content" aria-label="Record description">
+    <h2 id="description-heading" class="sr-only">Description</h2>
+    
+    <div style="word-wrap: break-word;">
+      <p>SONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and biomedical devices while participants listened to certain emotionally-labelled musical excerpts. The dataset includes electrocardiogram (ECG), electrodermal activity (EDA), respiration, photoplethysmogram (PPG), and temperature signals. These data provide a valuable resource for research in affective computing, particularly in the context of emotion recognition.</p>
+    </div>
+  </section>
+
+
+
+  
+    
+    
+    <section
+      id="additional-description-1"
+      class="rel-mt-2 rich-input-content"
+      aria-label="Methods"
+    >
+      <h2>
+        Methods
+        <span class="text-muted language">
+          (English)
+        </span>
+      </h2>
+      
+      
+        <h2>Design of the experiment</h2>
+<p>The dataset was collected from 50 healthy participants (25 females and 25 males) aged between 18 and 40 years. Participants with a high level of formal musical training or with cardiovascular, neurological, or psychological disorders were excluded. The experimental protocol was approved by the Clinical Research Ethics Committee of Arag&oacute;n (CEICA, protocol C.I. PI25/363), and all participants provided informed consent.</p>
+<p>The experiment was designed to investigate autonomic physiological responses to music-induced emotions in the Autonomic Nervous System (ANS). Eight musical excerpts, each lasting 2 minutes, were selected to represent the four quadrants of Russell's Circumplex Model of Affect, combining positive and negative valence with high and low arousal. Two musical excerpts were included for each emotional quadrant.</p>
+<p>The eight musical excerpts were selected according to their position within the valence&ndash;arousal space. Songs 1&ndash;4 corresponded to high-arousal conditions, whereas Songs 5&ndash;8 corresponded to low-arousal conditions. Within each arousal level, two songs were associated with positive valence and two with negative valence, resulting in two musical excerpts for each quadrant of Russell's Circumplex Model of Affect. Specifically, Songs 1 and 2 represented high arousal and positive valence, Songs 3 and 4 represented high arousal and negative valence, Songs 5 and 6 represented low arousal and positive valence, and Songs 7 and 8 represented low arousal and negative valence.</p>
+<p>The selected musical excerpts were:</p>
+<table>
+<tbody>
+<tr>
+<th><strong>Song number</strong></th>
+<th><strong>Song</strong></th>
+<th><strong>Arousal</strong></th>
+<th><strong>Valence</strong></th>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td>1</td>
+<td>Eagles &ndash; <em>Life in the Fast Lane</em></td>
+<td>High</td>
+<td>Positive</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Green Day &ndash; <em>Still Breathing</em></td>
+<td>High</td>
+<td>Positive</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Amon Amarth &ndash; <em>Deceiver of the Gods</em></td>
+<td>High</td>
+<td>Negative</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ti&euml;sto &ndash; <em>Maximal Crazy (Radio Edit)</em></td>
+<td>High</td>
+<td>Negative</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Fats Domino &ndash; <em>Ain't That a Shame</em></td>
+<td>Low</td>
+<td>Positive</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Canned Heat &ndash; <em>Going Up the Country</em></td>
+<td>Low</td>
+<td>Positive</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Gary Jules &ndash; <em>Mad World</em></td>
+<td>Low</td>
+<td>Negative</td>
+</tr>
+<tr>
+<td>8</td>
+<td>John Murphy &ndash; <em>In the House &ndash; In a Heartbeat</em></td>
+<td>Low</td>
+<td>Negative</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p>After the physiological sensors were placed and signal quality was verified, the experimental session started with a 2-minute baseline period consisting of whale sounds. Participants then listened to the musical stimuli in a randomized order. Ten different playlists were generated and randomly assigned to participants to minimize order effects. After each musical excerpt, participants had 15 seconds of silence to report the emotion they perceived by selecting one of the eight pictograms of the Pick-A-Mood model. This was followed by 30 seconds of whale sounds before the next musical stimulus. After the final song, an additional 2-minute whale-sound period was included to conclude the session.</p>
+<p>Physiological signals were simultaneously acquired using both medical-grade and wearable devices. The recorded modalities included electrocardiogram (ECG), photoplethysmogram (PPG), electrodermal activity (EDA), respiration and temperature.</p>
+<h2>Data acquisition devices and recorded signals</h2>
+<table>
+<tbody>
+<tr>
+<th><strong>Device</strong></th>
+<th><strong>Signal</strong></th>
+<th><strong>Sensor location</strong></th>
+<th><strong>Sampling frequency (Hz)</strong></th>
+</tr>
+<tr>
+<td><strong>MAXREFDES103 Health Sensor Band</strong></td>
+<td>Reflective PPG</td>
+<td>Right wrist</td>
+<td>256</td>
+</tr>
+<tr>
+<td><strong>Polar Verity Sense</strong></td>
+<td>Reflective PPG</td>
+<td>Left biceps</td>
+<td>55</td>
+</tr>
+<tr>
+<td><strong>Empatica (EmbracePlus)</strong></td>
+<td>Reflective PPG</td>
+<td>Left wrist</td>
+<td>64</td>
+</tr>
+<tr>
+<td><strong>Empatica (EmbracePlus)</strong></td>
+<td>EDA</td>
+<td>Left wrist</td>
+<td>64</td>
+</tr>
+<tr>
+<td><strong>Empatica (EmbracePlus)</strong></td>
+<td>Temperature</td>
+<td>Left wrist</td>
+<td>64</td>
+</tr>
+<tr>
+<td><strong>Medicom MTD ENCEPHALAN-EEGR-19/26</strong></td>
+<td>ECG (3 orthogonal leads)</td>
+<td>Body surface</td>
+<td>250</td>
+</tr>
+<tr>
+<td><strong>Medicom MTD ENCEPHALAN-EEGR-19/26</strong></td>
+<td>EDA</td>
+<td>Index and middle fingers, left hand</td>
+<td>250</td>
+</tr>
+<tr>
+<td><strong>Medicom MTD ENCEPHALAN-EEGR-19/26</strong></td>
+<td>PPG</td>
+<td>Right earlobe</td>
+<td>250</td>
+</tr>
+<tr>
+<td><strong>Medicom MTD ENCEPHALAN-EEGR-19/26</strong></td>
+<td>PPG</td>
+<td>Index finger, right hand</td>
+<td>250</td>
+</tr>
+<tr>
+<td><strong>Medicom MTD ENCEPHALAN-EEGR-19/26</strong></td>
+<td>Temperature</td>
+<td>Ring finger, right hand</td>
+<td>250</td>
+</tr>
+<tr>
+<td><strong>Medicom MTD ENCEPHALAN-EEGR-19/26</strong></td>
+<td>Respiration</td>
+<td>Thoracic band</td>
+<td>250</td>
+</tr>
+</tbody>
+</table>
+<h2>Signal preprocessing</h2>
+<p>All signals were initially resampled to a common sampling frequency of 500 Hz using Piecewise Cubic Hermite Interpolating Polynomial (PCHIP) interpolation. The Medicom recordings were used as the temporal reference for defining the beginning and end of the experiment.</p>
+<h4><strong>Photoplethysmogram (PPG)</strong></h4>
+<p>For the MAXREFDES103 and Empatica PPG recordings, signal polarity was first corrected because the acquired signals were inverted. Baseline drift was removed using a 6th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz. Subsequently, high-frequency noise was attenuated using a 6th-order Butterworth low-pass filter, with cutoff frequencies of 5 Hz for the MAXREFDES103 and 8 Hz for the Polar Verity Sense and Empatica.</p>
+<p>Motion artifacts were detected using the Hjorth parameters (activity, mobility, and complexity), calculated from two different normalized representations of the PPG signal. Artifact detection was performed using overlapping windows of 4 seconds with a 3-second step, and corrupted windows were excluded from subsequent processing.</p>
+<p><strong>Electrocardiogram (ECG)</strong></p>
+<p>Three orthogonal ECG leads were recorded, and the one included in this dataset, corresponded to the Y axis.</p>
+<p>Baseline wander was attenuated using a 4th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz, while power-line interference was removed using a 4th-order notch filter at 50 Hz.</p>
+<p><strong>Respiratory signal</strong></p>
+<p>The respiratory signal was resample at 500 Hz. as it's already explained before.&nbsp;&nbsp;</p>
+<p><strong>Electrodermal activity (EDA)</strong></p>
+<p>High-frequency components of the EDA signal were attenuated using a 6th-order Butterworth low-pass filter with a cutoff frequency of 2 Hz. The filtering procedure was applied in both forward and reverse directions using zero-phase filtering, preventing phase distortion of the electrodermal responses.</p>
+<h2>Dataset Organization</h2>
+<p>The dataset is organized hierarchically by participant and musical stimulus. The main dataset directory contains one folder for each anonymized participant, identified by their corresponding participant number. Within each participant folder, the recordings are divided into eight subfolders, <em>Song1</em> to <em>Song8</em>, corresponding to the eight musical excerpts presented during the experimental protocol.</p>
+<p>Each song folder contains the recordings acquired from the different physiological devices: <em>Medicom</em>, <em>Polar</em>, <em>Empatica</em>, and <em>Maxim</em>. These folders correspond, respectively, to the Medicom MTD ENCEPHALAN-EEGR-19/26 system, the Polar Verity Sense sensor, the Empatica (EmbracePlus) device, and the MAXREFDES103 Health Sensor Band.</p>
+<p>Within each device folder, the corresponding physiological signals are stored in separate files according to the signals recorded by that device. Each signal file is provided in comma-separated format, with the first column representing the time axis and the second column containing the corresponding signal values.</p>
+<p>The dataset structure is summarized in <em>Files</em> section.&nbsp;</p>
+<h2>Participant information</h2>
+<p>In addition to the physiological recordings, the dataset includes a file named <em>SONATA_participants.xlsx</em>, which contains the age and gender for each anonymized participant.</p>
+      
+    </section>
+  
+<section
+      id="record-files" class="rel-mt-2 rel-mb-3"
+      aria-label="Files"
+    ><h2 id="files-heading">Files</h2>
+            
+  <div class="ui accordion panel mb-10 open" href="#files-preview-accordion-panel">
+    <h3 class="active title panel-heading open m-0">
+      <div
+        role="button"
+        id="files-preview-accordion-trigger"
+        aria-controls="files-preview-accordion-panel"
+        aria-expanded="true"
+        tabindex="0"
+        class="trigger"
+        aria-label="File preview"
+      >
+        <span id="preview-file-title">SONATA.zip</span>
+        <i class="angle right icon" aria-hidden="true"></i>
+      </div>
+    </h3>
+    <div
+      role="region"
+      id="files-preview-accordion-panel"
+      aria-labelledby="files-preview-accordion-trigger"
+      class="active content preview-container pt-0 open"
+    >
+      <div>
+        
+  
+  <iframe
+    title="Preview"
+    class="preview-iframe"
+    id="preview-iframe"
+    name="preview-iframe"
+    src="/records/22641079/preview/SONATA.zip?include_deleted=0"
+    tabindex="-1"
+  >
+  </iframe>
+      </div>
+    </div>
+  </div>
+  <div class="ui accordion panel mb-10 open" href="#files-list-accordion-panel">
+    <h3 class="active title panel-heading open m-0">
+      <div role="button" id="files-list-accordion-trigger" aria-controls="files-list-accordion-panel" aria-expanded="true" tabindex="0" class="trigger">
+        Files
+        <small class="text-muted"> (2.4 GB)</small>
+        <i class="angle right icon" aria-hidden="true"></i>
+      </div>
+    </h3>
+
+    <div role="region" id="files-list-accordion-panel" aria-labelledby="files-list-accordion-trigger" class="active content pt-0">
+      
+      <div>
+        
+  <table id="file-list-table" class="ui striped table files fluid open">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Size</th>
+        <th class>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+    
+      
+        
+        
+        <tr>
+          <td class="ten wide">
+            <div>
+              <a href="/records/22641079/files/SONATA.zip?download=1">SONATA.zip</a>
+            </div>
+            <small class="ui text-muted font-tiny">md5:f2d1c60d58b662c8e114872d4fbec4df
+            <div class="ui icon inline-block" data-tooltip="This is the file fingerprint (checksum), which can be used to verify the file integrity.">
+              <i class="question circle checksum icon"></i>
+            </div>
+            </small>
+          </td>
+	  <td>2.4 GB</td>
+          <td class="right aligned">
+            <span>
+              
+                <a role="button" class="ui compact mini button preview-link" href="/records/22641079/preview/SONATA.zip?include_deleted=0" target="preview-iframe" data-file-key="SONATA.zip">
+                  <i class="eye icon" aria-hidden="true"></i>Preview
+                </a>
+              <a role="button" class="ui compact mini button" href="/records/22641079/files/SONATA.zip?download=1">
+                <i class="download icon" aria-hidden="true"></i>Download
+              </a>
+            </span>
+          </td>
+        </tr>
+      
+    
+    </tbody>
+  </table>
+      </div>
+    </div>
+  </div>
+
+    </section>
+              
+
+  <section id="additional-details" class="rel-mt-2" aria-label="Additional record details">
+
+
+
+
+
+
+
+
+
+
+
+  <h2 id="record-details-heading">Additional details</h2>
+
+  <div class="ui divider"></div>
+
+  
+
+  
+
+  
+
+  
+   
+      <div class="ui grid">
+        <div class="sixteen wide mobile four wide tablet three wide computer column">
+          <h3 class="ui header">Funding</h3>
+        </div>
+        <div class="sixteen wide mobile twelve wide tablet thirteen wide computer column">
+          <dl class="details-list">
+            
+  
+    
+  <dt class="ui tiny header">State Research Agency, Ministry of Science and Innovation</dt><dt class="ui tiny header">
+    <span class="mr-0 text-muted">
+      Multimodal Strategies for Robust Health Monitoring with Biomarkers from Wearable Devices – A Step Towards Preventive Medicine (Bio-SHeRPaW)</span><span class="ui mini basic label " id="number-label-0">
+        PID2024-160041OB-I00
+      </span></dt>
+  
+    
+  <dt class="ui tiny header">Aragonese Goverment</dt><dt class="ui tiny header">
+    <span class="mr-0 text-muted">
+      Strategic Research Group Projects Programme</span><span class="ui mini basic label " id="number-label-1">
+        BSICoS-T39_23R
+      </span></dt>
+  
+    
+  <dt class="ui tiny header">Aragonese Government</dt><dt class="ui tiny header">
+    <span class="mr-0 text-muted">
+      Strategic Research Group Projects Programme</span><span class="ui mini basic label " id="number-label-2">
+        DisCo-T21_23R
+      </span></dt>
+  
+
+          </dl>
+        </div>
+      </div>
+    
+    <div class="ui divider"></div>
+  
+
+  
+
+  
+
+  
+
+
+
+  
+
+  </section>
+    
+    <section
+      id="citations-search"
+      data-record-pids='{"doi": {"client": "datacite", "identifier": "10.5281/zenodo.22641079", "provider": "datacite"}, "oai": {"identifier": "oai:zenodo.org:22641079", "provider": "oai"}}'
+      data-record-parent-pids='{"doi": {"client": "datacite", "identifier": "10.5281/zenodo.22641078", "provider": "datacite"}}'
+      data-citations-endpoint="https://zenodo-broker.web.cern.ch/api/relationships"
+      aria-label="Record citations"
+      class="rel-mb-1"
+    >
+    </section>
+  
+        </article>
+
+        
+        <aside class="sixteen wide tablet five wide computer column sidebar"
+               aria-label="Record details">
+          
+
+
+
+
+<section id="metrics" aria-label="Metrics" class="ui segment rdm-sidebar sidebar-container">
+
+
+<div class="ui tiny two statistics rel-mt-1">
+  
+  
+
+  <div class="ui statistic">
+    <div class="value">372</div>
+    <div class="label">
+      <i aria-hidden="true" class="eye icon"></i>
+      Views
+    </div>
+  </div>
+
+  <div class="ui statistic">
+    <div class="value">108</div>
+    <div class="label">
+      <i aria-hidden="true" class="download icon"></i>
+      Downloads
+    </div>
+  </div>
+</div>
+
+<div class="ui accordion rel-mt-1 centered">
+  <div class="title trigger" tabindex="0">
+    <i class="caret right icon" aria-hidden="true"></i>
+    <span
+      data-open-text="Show more details"
+      data-close-text="Show less details"
+    >
+      Show more details
+    </span>
+  </div>
+
+  <div class="content">
+    <table id="record-statistics" class="ui definition table fluid">
+      <thead>
+        <tr>
+          <th></th>
+          <th class="right aligned">All versions</th>
+          <th class="right aligned">This version</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            Views
+            <i
+              tabindex="0"
+              role="button"
+              style="position:relative"
+              class="popup-trigger question circle small icon"
+              aria-expanded="false"
+              aria-label="More info"
+              data-variation="mini inverted"
+            >
+            </i>
+            <p role="tooltip" class="popup-content ui flowing popup transition hidden">
+              Total views
+            </p>
+          </td>
+          <td data-label="All versions" class="right aligned">
+  
+    372
+  
+</td>
+          <td data-label="This version" class="right aligned">
+  
+    372
+  
+</td>
+        </tr>
+        <tr>
+          <td>
+            Downloads
+            <i
+              tabindex="0"
+              role="button"
+              style="position:relative"
+              class="popup-trigger question circle small icon"
+              aria-expanded="false"
+              aria-label="More info"
+              data-variation="mini inverted"
+            >
+            </i>
+            <p role="tooltip" class="popup-content ui flowing popup transition hidden">
+              Total downloads
+            </p>
+          </td>
+          <td data-label="All versions" class="right aligned">
+  
+    108
+  
+</td>
+          <td data-label="This version" class="right aligned">
+  
+    108
+  
+</td>
+        </tr>
+        <tr>
+          <td>
+            Data volume
+            <i
+              tabindex="0"
+              role="button"
+              style="position:relative"
+              class="popup-trigger question circle small icon"
+              aria-expanded="false"
+              aria-label="More info"
+              data-variation="mini inverted"
+            >
+            </i>
+            <p role="tooltip" class="popup-content ui flowing popup transition hidden">
+              Total data volume
+            </p>
+          </td>
+
+          <td data-label="All versions" class="right aligned">1.5 TB</td>
+          <td data-label="This version" class="right aligned">1.5 TB</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="text-align-center rel-mt-1">
+      <small>
+        <a href="https://zenodo.org/help/statistics">More info on how stats are collected....</a>
+      </small>
+    </p>
+  </div>
+
+</div>
+
+</section>
+
+<div class="sidebar-container">
+  <h2 class="ui medium top attached header mt-0">Versions</h2>
+  <div id="record-versions" class="ui segment rdm-sidebar bottom attached pl-0 pr-0 pt-0">
+    <div class="versions">
+      <div id="recordVersions" data-record='{"access": {"embargo": {"active": false, "reason": null}, "files": "public", "record": "public", "status": "open"}, "created": "2026-09-16T10:44:59.346176+00:00", "custom_fields": {}, "deletion_status": {"is_deleted": false, "status": "P"}, "expanded": {"parent": {"access": {"owned_by": {"active": null, "blocked_at": null, "confirmed_at": null, "email": "", "id": "1869343", "is_current_user": false, "links": {"avatar": "https://zenodo.org/api/users/1869343/avatar.svg", "records_html": "https://zenodo.org/search?q=parent.access.owned_by.user:1869343", "self": "https://zenodo.org/api/users/1869343"}, "profile": {"affiliations": "UNIZAR, I3A", "full_name": "Alexia Su\u00e1rez-P\u00e9rez"}, "username": "AlexiaSuarez-Perez", "verified_at": null}}}}, "files": {"count": 1, "default_preview": "SONATA.zip", "enabled": true, "entries": {"SONATA.zip": {"access": {"hidden": false}, "checksum": "md5:f2d1c60d58b662c8e114872d4fbec4df", "ext": "zip", "id": "35fd1185-6471-4ad1-a614-4d1d75164fb2", "key": "SONATA.zip", "links": {"container": "https://zenodo.org/api/records/22641079/files/SONATA.zip/container", "content": "https://zenodo.org/api/records/22641079/files/SONATA.zip/content", "self": "https://zenodo.org/api/records/22641079/files/SONATA.zip"}, "metadata": {}, "mimetype": "application/zip", "size": 2369336482, "storage_class": "L"}}, "order": [], "total_bytes": 2369336482}, "id": "22641079", "is_draft": false, "is_published": true, "links": {"access": "https://zenodo.org/api/records/22641079/access", "access_grants": "https://zenodo.org/api/records/22641079/access/grants", "access_links": "https://zenodo.org/api/records/22641079/access/links", "access_request": "https://zenodo.org/api/records/22641079/access/request", "access_users": "https://zenodo.org/api/records/22641079/access/users", "communities": "https://zenodo.org/api/records/22641079/communities", "communities-suggestions": "https://zenodo.org/api/records/22641079/communities-suggestions", "doi": "https://doi.org/10.5281/zenodo.22641079", "draft": "https://zenodo.org/api/records/22641079/draft", "file_modification": "https://zenodo.org/api/records/22641079/file-modification", "files": "https://zenodo.org/api/records/22641079/files", "latest": "https://zenodo.org/api/records/22641079/versions/latest", "latest_html": "https://zenodo.org/records/22641079/latest", "media_files": "https://zenodo.org/api/records/22641079/media-files", "parent": "https://zenodo.org/api/records/22641078", "parent_doi": "https://doi.org/10.5281/zenodo.22641078", "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22641078", "parent_html": "https://zenodo.org/records/22641078", "preview_html": "https://zenodo.org/records/22641079?preview=1", "quota_increase": "https://zenodo.org/api/records/22641079/quota-increase", "request_deletion": "https://zenodo.org/api/records/22641079/request-deletion", "requests": "https://zenodo.org/api/records/22641079/requests", "reserve_doi": "https://zenodo.org/api/records/22641079/draft/pids/doi", "self": "https://zenodo.org/api/records/22641079", "self_doi": "https://doi.org/10.5281/zenodo.22641079", "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22641079", "self_html": "https://zenodo.org/records/22641079", "self_iiif_manifest": "https://zenodo.org/api/iiif/record:22641079/manifest", "self_iiif_sequence": "https://zenodo.org/api/iiif/record:22641079/sequence/default", "versions": "https://zenodo.org/api/records/22641079/versions"}, "media_files": {"count": 0, "enabled": false, "entries": {}, "order": [], "total_bytes": 0}, "metadata": {"additional_descriptions": [{"description": "\u003ch2\u003eDesign of the experiment\u003c/h2\u003e\n\u003cp\u003eThe dataset was collected from 50 healthy participants (25 females and 25 males) aged between 18 and 40 years. Participants with a high level of formal musical training or with cardiovascular, neurological, or psychological disorders were excluded. The experimental protocol was approved by the Clinical Research Ethics Committee of Arag\u0026oacute;n (CEICA, protocol C.I. PI25/363), and all participants provided informed consent.\u003c/p\u003e\n\u003cp\u003eThe experiment was designed to investigate autonomic physiological responses to music-induced emotions in the Autonomic Nervous System (ANS). Eight musical excerpts, each lasting 2 minutes, were selected to represent the four quadrants of Russell\u0027s Circumplex Model of Affect, combining positive and negative valence with high and low arousal. Two musical excerpts were included for each emotional quadrant.\u003c/p\u003e\n\u003cp\u003eThe eight musical excerpts were selected according to their position within the valence\u0026ndash;arousal space. Songs 1\u0026ndash;4 corresponded to high-arousal conditions, whereas Songs 5\u0026ndash;8 corresponded to low-arousal conditions. Within each arousal level, two songs were associated with positive valence and two with negative valence, resulting in two musical excerpts for each quadrant of Russell\u0027s Circumplex Model of Affect. Specifically, Songs 1 and 2 represented high arousal and positive valence, Songs 3 and 4 represented high arousal and negative valence, Songs 5 and 6 represented low arousal and positive valence, and Songs 7 and 8 represented low arousal and negative valence.\u003c/p\u003e\n\u003cp\u003eThe selected musical excerpts were:\u003c/p\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eSong number\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSong\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eArousal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eValence\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003ctd\u003eEagles \u0026ndash; \u003cem\u003eLife in the Fast Lane\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003ctd\u003eGreen Day \u0026ndash; \u003cem\u003eStill Breathing\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003ctd\u003eAmon Amarth \u0026ndash; \u003cem\u003eDeceiver of the Gods\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003ctd\u003eTi\u0026euml;sto \u0026ndash; \u003cem\u003eMaximal Crazy (Radio Edit)\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003ctd\u003eFats Domino \u0026ndash; \u003cem\u003eAin\u0027t That a Shame\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003ctd\u003eCanned Heat \u0026ndash; \u003cem\u003eGoing Up the Country\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003ctd\u003eGary Jules \u0026ndash; \u003cem\u003eMad World\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003ctd\u003eJohn Murphy \u0026ndash; \u003cem\u003eIn the House \u0026ndash; In a Heartbeat\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eAfter the physiological sensors were placed and signal quality was verified, the experimental session started with a 2-minute baseline period consisting of whale sounds. Participants then listened to the musical stimuli in a randomized order. Ten different playlists were generated and randomly assigned to participants to minimize order effects. After each musical excerpt, participants had 15 seconds of silence to report the emotion they perceived by selecting one of the eight pictograms of the Pick-A-Mood model. This was followed by 30 seconds of whale sounds before the next musical stimulus. After the final song, an additional 2-minute whale-sound period was included to conclude the session.\u003c/p\u003e\n\u003cp\u003ePhysiological signals were simultaneously acquired using both medical-grade and wearable devices. The recorded modalities included electrocardiogram (ECG), photoplethysmogram (PPG), electrodermal activity (EDA), respiration and temperature.\u003c/p\u003e\n\u003ch2\u003eData acquisition devices and recorded signals\u003c/h2\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eDevice\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSignal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSensor location\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSampling frequency (Hz)\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMAXREFDES103 Health Sensor Band\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eRight wrist\u003c/td\u003e\n\u003ctd\u003e256\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003ePolar Verity Sense\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft biceps\u003c/td\u003e\n\u003ctd\u003e55\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eECG (3 orthogonal leads)\u003c/td\u003e\n\u003ctd\u003eBody surface\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eIndex and middle fingers, left hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eRight earlobe\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eIndex finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eRing finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eRespiration\u003c/td\u003e\n\u003ctd\u003eThoracic band\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003ch2\u003eSignal preprocessing\u003c/h2\u003e\n\u003cp\u003eAll signals were initially resampled to a common sampling frequency of 500 Hz using Piecewise Cubic Hermite Interpolating Polynomial (PCHIP) interpolation. The Medicom recordings were used as the temporal reference for defining the beginning and end of the experiment.\u003c/p\u003e\n\u003ch4\u003e\u003cstrong\u003ePhotoplethysmogram (PPG)\u003c/strong\u003e\u003c/h4\u003e\n\u003cp\u003eFor the MAXREFDES103 and Empatica PPG recordings, signal polarity was first corrected because the acquired signals were inverted. Baseline drift was removed using a 6th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz. Subsequently, high-frequency noise was attenuated using a 6th-order Butterworth low-pass filter, with cutoff frequencies of 5 Hz for the MAXREFDES103 and 8 Hz for the Polar Verity Sense and Empatica.\u003c/p\u003e\n\u003cp\u003eMotion artifacts were detected using the Hjorth parameters (activity, mobility, and complexity), calculated from two different normalized representations of the PPG signal. Artifact detection was performed using overlapping windows of 4 seconds with a 3-second step, and corrupted windows were excluded from subsequent processing.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrocardiogram (ECG)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThree orthogonal ECG leads were recorded, and the one included in this dataset, corresponded to the Y axis.\u003c/p\u003e\n\u003cp\u003eBaseline wander was attenuated using a 4th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz, while power-line interference was removed using a 4th-order notch filter at 50 Hz.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eRespiratory signal\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThe respiratory signal was resample at 500 Hz. as it\u0027s already explained before.\u0026nbsp;\u0026nbsp;\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrodermal activity (EDA)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eHigh-frequency components of the EDA signal were attenuated using a 6th-order Butterworth low-pass filter with a cutoff frequency of 2 Hz. The filtering procedure was applied in both forward and reverse directions using zero-phase filtering, preventing phase distortion of the electrodermal responses.\u003c/p\u003e\n\u003ch2\u003eDataset Organization\u003c/h2\u003e\n\u003cp\u003eThe dataset is organized hierarchically by participant and musical stimulus. The main dataset directory contains one folder for each anonymized participant, identified by their corresponding participant number. Within each participant folder, the recordings are divided into eight subfolders, \u003cem\u003eSong1\u003c/em\u003e to \u003cem\u003eSong8\u003c/em\u003e, corresponding to the eight musical excerpts presented during the experimental protocol.\u003c/p\u003e\n\u003cp\u003eEach song folder contains the recordings acquired from the different physiological devices: \u003cem\u003eMedicom\u003c/em\u003e, \u003cem\u003ePolar\u003c/em\u003e, \u003cem\u003eEmpatica\u003c/em\u003e, and \u003cem\u003eMaxim\u003c/em\u003e. These folders correspond, respectively, to the Medicom MTD ENCEPHALAN-EEGR-19/26 system, the Polar Verity Sense sensor, the Empatica (EmbracePlus) device, and the MAXREFDES103 Health Sensor Band.\u003c/p\u003e\n\u003cp\u003eWithin each device folder, the corresponding physiological signals are stored in separate files according to the signals recorded by that device. Each signal file is provided in comma-separated format, with the first column representing the time axis and the second column containing the corresponding signal values.\u003c/p\u003e\n\u003cp\u003eThe dataset structure is summarized in \u003cem\u003eFiles\u003c/em\u003e section.\u0026nbsp;\u003c/p\u003e\n\u003ch2\u003eParticipant information\u003c/h2\u003e\n\u003cp\u003eIn addition to the physiological recordings, the dataset includes a file named \u003cem\u003eSONATA_participants.xlsx\u003c/em\u003e, which contains the age and gender for each anonymized participant.\u003c/p\u003e", "lang": {"id": "eng", "title": {"en": "English"}}, "type": {"id": "methods", "title": {"de": "Methoden", "en": "Methods"}}}], "creators": [{"affiliations": [{"id": "012a91z28", "identifiers": [{"identifier": "012a91z28", "scheme": "ror"}, {"identifier": "grid.11205.37", "scheme": "grid"}, {"identifier": "0000 0001 2152 8769", "scheme": "isni"}], "name": "Universidad de Zaragoza"}, {"id": "04eqgej32", "identifiers": [{"identifier": "04eqgej32", "scheme": "ror"}], "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}], "person_or_org": {"family_name": "Su\u00e1rez-P\u00e9rez", "given_name": "Alexia", "identifiers": [{"identifier": "0009-0004-6021-696X", "scheme": "orcid"}], "name": "Su\u00e1rez-P\u00e9rez, Alexia", "type": "personal"}, "role": {"id": "datacollector", "title": {"de": "DatensammlerIn", "en": "Data collector"}}}, {"affiliations": [{"id": "012a91z28", "identifiers": [{"identifier": "012a91z28", "scheme": "ror"}, {"identifier": "grid.11205.37", "scheme": "grid"}, {"identifier": "0000 0001 2152 8769", "scheme": "isni"}], "name": "Universidad de Zaragoza"}, {"id": "04eqgej32", "identifiers": [{"identifier": "04eqgej32", "scheme": "ror"}], "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}], "person_or_org": {"family_name": "\u00c1lvarez", "given_name": "Pedro", "identifiers": [{"identifier": "0000-0002-6584-7259", "scheme": "orcid"}], "name": "\u00c1lvarez, Pedro", "type": "personal"}, "role": {"id": "projectleader", "title": {"de": "ProjektleiterIn", "en": "Project leader"}}}, {"affiliations": [{"id": "012a91z28", "identifiers": [{"identifier": "012a91z28", "scheme": "ror"}, {"identifier": "grid.11205.37", "scheme": "grid"}, {"identifier": "0000 0001 2152 8769", "scheme": "isni"}], "name": "Universidad de Zaragoza"}, {"id": "04eqgej32", "identifiers": [{"identifier": "04eqgej32", "scheme": "ror"}], "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}, {"id": "01gm5f004", "identifiers": [{"identifier": "01gm5f004", "scheme": "ror"}, {"identifier": "grid.429738.3", "scheme": "grid"}, {"identifier": "0000 0004 1763 291X", "scheme": "isni"}], "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine"}], "person_or_org": {"family_name": "Bail\u00f3n", "given_name": "Raquel", "identifiers": [{"identifier": "0000-0003-1272-0550", "scheme": "orcid"}], "name": "Bail\u00f3n, Raquel", "type": "personal"}, "role": {"id": "projectleader", "title": {"de": "ProjektleiterIn", "en": "Project leader"}}}], "description": "\u003cp\u003eSONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and biomedical devices while participants listened to certain emotionally-labelled musical excerpts. The dataset includes electrocardiogram (ECG), electrodermal activity (EDA), respiration, photoplethysmogram (PPG), and temperature signals. These data provide a valuable resource for research in affective computing, particularly in the context of emotion recognition.\u003c/p\u003e", "funding": [{"award": {"number": "PID2024-160041OB-I00", "title": {"en": "Multimodal Strategies for Robust Health Monitoring with Biomarkers from Wearable Devices \u2013 A Step Towards Preventive Medicine (Bio-SHeRPaW)"}}, "funder": {"name": "State Research Agency, Ministry of Science and Innovation"}}, {"award": {"number": "BSICoS-T39_23R", "title": {"en": "Strategic Research Group Projects Programme"}}, "funder": {"name": "Aragonese Goverment"}}, {"award": {"number": "DisCo-T21_23R", "title": {"en": "Strategic Research Group Projects Programme"}}, "funder": {"name": "Aragonese Government"}}], "languages": [{"id": "eng", "title": {"en": "English"}}], "publication_date": "2026-09-16", "publisher": "Zenodo", "resource_type": {"id": "dataset", "title": {"de": "Datensatz", "en": "Dataset"}}, "rights": [{"description": {"en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."}, "icon": "cc-by-icon", "id": "cc-by-4.0", "props": {"scheme": "spdx", "url": "https://creativecommons.org/licenses/by/4.0/legalcode"}, "title": {"en": "Creative Commons Attribution 4.0 International"}}], "title": "SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music", "version": "1.0"}, "parent": {"access": {"owned_by": {"user": "1869343"}, "settings": {"accept_conditions_text": null, "allow_guest_requests": false, "allow_user_requests": false, "secret_link_expiration": 0}}, "communities": {}, "id": "22641078", "pids": {"doi": {"client": "datacite", "identifier": "10.5281/zenodo.22641078", "provider": "datacite"}}}, "pids": {"doi": {"client": "datacite", "identifier": "10.5281/zenodo.22641079", "provider": "datacite"}, "oai": {"identifier": "oai:zenodo.org:22641079", "provider": "oai"}}, "revision_id": 12, "stats": {"all_versions": {"data_volume": 1530593095098.0, "downloads": 646, "unique_downloads": 108, "unique_views": 372, "views": 429}, "this_version": {"data_volume": 1530593095098.0, "downloads": 646, "unique_downloads": 108, "unique_views": 372, "views": 429}}, "status": "published", "swh": {}, "ui": {"access_status": {"description_l10n": "The record and files are publicly accessible.", "embargo_date_l10n": null, "icon": "unlock", "id": "open", "message_class": "", "title_l10n": "Open"}, "additional_descriptions": [{"description": "\u003ch2\u003eDesign of the experiment\u003c/h2\u003e\n\u003cp\u003eThe dataset was collected from 50 healthy participants (25 females and 25 males) aged between 18 and 40 years. Participants with a high level of formal musical training or with cardiovascular, neurological, or psychological disorders were excluded. The experimental protocol was approved by the Clinical Research Ethics Committee of Arag\u0026oacute;n (CEICA, protocol C.I. PI25/363), and all participants provided informed consent.\u003c/p\u003e\n\u003cp\u003eThe experiment was designed to investigate autonomic physiological responses to music-induced emotions in the Autonomic Nervous System (ANS). Eight musical excerpts, each lasting 2 minutes, were selected to represent the four quadrants of Russell\u0027s Circumplex Model of Affect, combining positive and negative valence with high and low arousal. Two musical excerpts were included for each emotional quadrant.\u003c/p\u003e\n\u003cp\u003eThe eight musical excerpts were selected according to their position within the valence\u0026ndash;arousal space. Songs 1\u0026ndash;4 corresponded to high-arousal conditions, whereas Songs 5\u0026ndash;8 corresponded to low-arousal conditions. Within each arousal level, two songs were associated with positive valence and two with negative valence, resulting in two musical excerpts for each quadrant of Russell\u0027s Circumplex Model of Affect. Specifically, Songs 1 and 2 represented high arousal and positive valence, Songs 3 and 4 represented high arousal and negative valence, Songs 5 and 6 represented low arousal and positive valence, and Songs 7 and 8 represented low arousal and negative valence.\u003c/p\u003e\n\u003cp\u003eThe selected musical excerpts were:\u003c/p\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eSong number\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSong\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eArousal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eValence\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003ctd\u003eEagles \u0026ndash; \u003cem\u003eLife in the Fast Lane\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003ctd\u003eGreen Day \u0026ndash; \u003cem\u003eStill Breathing\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003ctd\u003eAmon Amarth \u0026ndash; \u003cem\u003eDeceiver of the Gods\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003ctd\u003eTi\u0026euml;sto \u0026ndash; \u003cem\u003eMaximal Crazy (Radio Edit)\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003ctd\u003eFats Domino \u0026ndash; \u003cem\u003eAin\u0027t That a Shame\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003ctd\u003eCanned Heat \u0026ndash; \u003cem\u003eGoing Up the Country\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003ctd\u003eGary Jules \u0026ndash; \u003cem\u003eMad World\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003ctd\u003eJohn Murphy \u0026ndash; \u003cem\u003eIn the House \u0026ndash; In a Heartbeat\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eAfter the physiological sensors were placed and signal quality was verified, the experimental session started with a 2-minute baseline period consisting of whale sounds. Participants then listened to the musical stimuli in a randomized order. Ten different playlists were generated and randomly assigned to participants to minimize order effects. After each musical excerpt, participants had 15 seconds of silence to report the emotion they perceived by selecting one of the eight pictograms of the Pick-A-Mood model. This was followed by 30 seconds of whale sounds before the next musical stimulus. After the final song, an additional 2-minute whale-sound period was included to conclude the session.\u003c/p\u003e\n\u003cp\u003ePhysiological signals were simultaneously acquired using both medical-grade and wearable devices. The recorded modalities included electrocardiogram (ECG), photoplethysmogram (PPG), electrodermal activity (EDA), respiration and temperature.\u003c/p\u003e\n\u003ch2\u003eData acquisition devices and recorded signals\u003c/h2\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eDevice\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSignal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSensor location\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSampling frequency (Hz)\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMAXREFDES103 Health Sensor Band\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eRight wrist\u003c/td\u003e\n\u003ctd\u003e256\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003ePolar Verity Sense\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft biceps\u003c/td\u003e\n\u003ctd\u003e55\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eECG (3 orthogonal leads)\u003c/td\u003e\n\u003ctd\u003eBody surface\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eIndex and middle fingers, left hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eRight earlobe\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eIndex finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eRing finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eRespiration\u003c/td\u003e\n\u003ctd\u003eThoracic band\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003ch2\u003eSignal preprocessing\u003c/h2\u003e\n\u003cp\u003eAll signals were initially resampled to a common sampling frequency of 500 Hz using Piecewise Cubic Hermite Interpolating Polynomial (PCHIP) interpolation. The Medicom recordings were used as the temporal reference for defining the beginning and end of the experiment.\u003c/p\u003e\n\u003ch4\u003e\u003cstrong\u003ePhotoplethysmogram (PPG)\u003c/strong\u003e\u003c/h4\u003e\n\u003cp\u003eFor the MAXREFDES103 and Empatica PPG recordings, signal polarity was first corrected because the acquired signals were inverted. Baseline drift was removed using a 6th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz. Subsequently, high-frequency noise was attenuated using a 6th-order Butterworth low-pass filter, with cutoff frequencies of 5 Hz for the MAXREFDES103 and 8 Hz for the Polar Verity Sense and Empatica.\u003c/p\u003e\n\u003cp\u003eMotion artifacts were detected using the Hjorth parameters (activity, mobility, and complexity), calculated from two different normalized representations of the PPG signal. Artifact detection was performed using overlapping windows of 4 seconds with a 3-second step, and corrupted windows were excluded from subsequent processing.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrocardiogram (ECG)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThree orthogonal ECG leads were recorded, and the one included in this dataset, corresponded to the Y axis.\u003c/p\u003e\n\u003cp\u003eBaseline wander was attenuated using a 4th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz, while power-line interference was removed using a 4th-order notch filter at 50 Hz.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eRespiratory signal\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThe respiratory signal was resample at 500 Hz. as it\u0027s already explained before.\u0026nbsp;\u0026nbsp;\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrodermal activity (EDA)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eHigh-frequency components of the EDA signal were attenuated using a 6th-order Butterworth low-pass filter with a cutoff frequency of 2 Hz. The filtering procedure was applied in both forward and reverse directions using zero-phase filtering, preventing phase distortion of the electrodermal responses.\u003c/p\u003e\n\u003ch2\u003eDataset Organization\u003c/h2\u003e\n\u003cp\u003eThe dataset is organized hierarchically by participant and musical stimulus. The main dataset directory contains one folder for each anonymized participant, identified by their corresponding participant number. Within each participant folder, the recordings are divided into eight subfolders, \u003cem\u003eSong1\u003c/em\u003e to \u003cem\u003eSong8\u003c/em\u003e, corresponding to the eight musical excerpts presented during the experimental protocol.\u003c/p\u003e\n\u003cp\u003eEach song folder contains the recordings acquired from the different physiological devices: \u003cem\u003eMedicom\u003c/em\u003e, \u003cem\u003ePolar\u003c/em\u003e, \u003cem\u003eEmpatica\u003c/em\u003e, and \u003cem\u003eMaxim\u003c/em\u003e. These folders correspond, respectively, to the Medicom MTD ENCEPHALAN-EEGR-19/26 system, the Polar Verity Sense sensor, the Empatica (EmbracePlus) device, and the MAXREFDES103 Health Sensor Band.\u003c/p\u003e\n\u003cp\u003eWithin each device folder, the corresponding physiological signals are stored in separate files according to the signals recorded by that device. Each signal file is provided in comma-separated format, with the first column representing the time axis and the second column containing the corresponding signal values.\u003c/p\u003e\n\u003cp\u003eThe dataset structure is summarized in \u003cem\u003eFiles\u003c/em\u003e section.\u0026nbsp;\u003c/p\u003e\n\u003ch2\u003eParticipant information\u003c/h2\u003e\n\u003cp\u003eIn addition to the physiological recordings, the dataset includes a file named \u003cem\u003eSONATA_participants.xlsx\u003c/em\u003e, which contains the age and gender for each anonymized participant.\u003c/p\u003e", "lang": {"id": "eng", "title_l10n": "English"}, "type": {"id": "methods", "title_l10n": "Methods"}}], "created_date_l10n_long": "September 16, 2026", "creators": {"affiliations": [[1, "Universidad de Zaragoza", "012a91z28"], [2, "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n", "04eqgej32"], [3, "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine", "01gm5f004"]], "creators": [{"affiliations": [[1, "Universidad de Zaragoza"], [2, "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"]], "person_or_org": {"family_name": "Su\u00e1rez-P\u00e9rez", "given_name": "Alexia", "identifiers": [{"identifier": "0009-0004-6021-696X", "scheme": "orcid"}], "name": "Su\u00e1rez-P\u00e9rez, Alexia", "type": "personal"}, "role": {"id": "datacollector", "title": "Data collector"}}, {"affiliations": [[1, "Universidad de Zaragoza"], [2, "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"]], "person_or_org": {"family_name": "\u00c1lvarez", "given_name": "Pedro", "identifiers": [{"identifier": "0000-0002-6584-7259", "scheme": "orcid"}], "name": "\u00c1lvarez, Pedro", "type": "personal"}, "role": {"id": "projectleader", "title": "Project leader"}}, {"affiliations": [[1, "Universidad de Zaragoza"], [2, "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"], [3, "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine"]], "person_or_org": {"family_name": "Bail\u00f3n", "given_name": "Raquel", "identifiers": [{"identifier": "0000-0003-1272-0550", "scheme": "orcid"}], "name": "Bail\u00f3n, Raquel", "type": "personal"}, "role": {"id": "projectleader", "title": "Project leader"}}]}, "custom_fields": {}, "description_stripped": "SONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and biomedical devices while participants listened to certain emotionally-labelled musical excerpts. The dataset includes electrocardiogram (ECG), electrodermal activity (EDA), respiration, photoplethysmogram (PPG), and temperature signals. These data provide a valuable resource for research in affective computing, particularly in the context of emotion recognition.", "funding": [{"award": {"number": "PID2024-160041OB-I00", "title_l10n": "Multimodal Strategies for Robust Health Monitoring with Biomarkers from Wearable Devices \u2013 A Step Towards Preventive Medicine (Bio-SHeRPaW)"}, "funder": {"name": "State Research Agency, Ministry of Science and Innovation"}}, {"award": {"number": "BSICoS-T39_23R", "title_l10n": "Strategic Research Group Projects Programme"}, "funder": {"name": "Aragonese Goverment"}}, {"award": {"number": "DisCo-T21_23R", "title_l10n": "Strategic Research Group Projects Programme"}, "funder": {"name": "Aragonese Government"}}], "is_draft": false, "languages": [{"id": "eng", "title_l10n": "English"}], "publication_date_l10n_long": "September 16, 2026", "publication_date_l10n_medium": "Sep 16, 2026", "resource_type": {"id": "dataset", "title_l10n": "Dataset"}, "rights": [{"description_l10n": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited.", "icon": "cc-by-icon", "id": "cc-by-4.0", "props": {"scheme": "spdx", "url": "https://creativecommons.org/licenses/by/4.0/legalcode"}, "title_l10n": "Creative Commons Attribution 4.0 International"}], "updated_date_l10n_long": "November 30, 2026", "version": "1.0"}, "updated": "2026-11-30T11:41:53.124898+00:00", "versions": {"index": 1, "is_latest": true}}' data-preview='false'>
+        <div class="rel-p-1"></div>
+        <div class="ui fluid placeholder rel-mr-1 rel-ml-1"></div>
+        <div class="header">
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><div class="sidebar-container">
+  <h2 class="ui small top attached header">External resources</h2>
+  <dl id="external-resource" aria-label="External resources" class="ui bottom attached segment rdm-sidebar external resource details-list">
+
+    <dt class="ui tiny header">Indexed in</dt>
+      <ul class="ui list no-bullet m-0">
+              <li class="item flex align-items-center">
+
+                
+                  <img class="ui image" src="/static/images/openaire.svg" alt="" width="32">
+                
+
+                <div class="content">
+                  <a
+                    class="header"
+                    href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.22641079"
+                    target="_blank"
+                    rel="noreferrer"
+                  >OpenAIRE
+                  </a>
+
+                  </div>
+              </li></ul></dl>
+</div>
+<div
+  id="sidebar-communities-manage"
+  data-user-communities-memberships='{}'
+  data-record-community-endpoint='https://zenodo.org/api/records/22641079/communities'
+  data-record-community-search-endpoint='https://zenodo.org/api/records/22641079/communities-suggestions'
+  data-record-community-search-config='{"aggs": [{"aggName": "type", "field": "type", "title": "Type"}, {"aggName": "funder", "field": "metadata.funding.funder", "title": "Funders"}, {"aggName": "organization", "field": "metadata.organizations", "title": "Organizations"}], "appId": "InvenioAppRdm.RecordCommunitiesSuggestions", "defaultSortingOnEmptyQueryString": {"sortBy": "newest"}, "initialQueryState": {"filters": [], "hiddenParams": null, "layout": "list", "page": 1, "size": 10, "sortBy": "bestmatch"}, "layoutOptions": {"gridView": false, "listView": true}, "paginationOptions": {"defaultValue": 10, "maxTotalResults": 10000, "resultsPerPage": [{"text": "10", "value": 10}, {"text": "20", "value": 20}]}, "searchApi": {"axios": {"headers": {"Accept": "application/vnd.inveniordm.v1+json"}, "url": "https://zenodo.org/api/records/22641079/communities-suggestions", "withCredentials": true}, "invenio": {"requestSerializer": "InvenioRecordsResourcesRequestSerializer"}}, "sortOptions": [{"sortBy": "bestmatch", "text": "Best match"}, {"sortBy": "newest", "text": "Newest"}, {"sortBy": "oldest", "text": "Oldest"}], "sortOrderDisabled": true}'
+  data-record-user-community-search-endpoint=''
+  data-record-user-community-search-config='{"aggs": [{"aggName": "type", "field": "type", "title": "Type"}, {"aggName": "funder", "field": "metadata.funding.funder", "title": "Funders"}, {"aggName": "organization", "field": "metadata.organizations", "title": "Organizations"}], "appId": "InvenioAppRdm.RecordUserCommunitiesSuggestions", "defaultSortingOnEmptyQueryString": {"sortBy": "newest"}, "initialQueryState": {"filters": [], "hiddenParams": [["membership", "true"]], "layout": "list", "page": 1, "size": 10, "sortBy": "bestmatch"}, "layoutOptions": {"gridView": false, "listView": true}, "paginationOptions": {"defaultValue": 10, "maxTotalResults": 10000, "resultsPerPage": [{"text": "10", "value": 10}, {"text": "20", "value": 20}]}, "searchApi": {"axios": {"headers": {"Accept": "application/vnd.inveniordm.v1+json"}, "url": "https://zenodo.org/api/records/22641079/communities-suggestions", "withCredentials": true}, "invenio": {"requestSerializer": "InvenioRecordsResourcesRequestSerializer"}}, "sortOptions": [{"sortBy": "bestmatch", "text": "Best match"}, {"sortBy": "newest", "text": "Newest"}, {"sortBy": "oldest", "text": "Oldest"}], "sortOrderDisabled": true}'
+  data-pending-communities-search-config='{"aggs": [{"aggName": "type", "field": "type", "title": "Type"}, {"aggName": "status", "field": "status", "title": "Status"}], "appId": "InvenioAppRdm.RecordRequests", "defaultSortingOnEmptyQueryString": {"sortBy": "newest"}, "initialQueryState": {"filters": [], "hiddenParams": [["expand", "1"], ["is_open", "true"], ["type", "community-inclusion"], ["type", "community-submission"]], "layout": "list", "page": 1, "size": 10, "sortBy": "bestmatch"}, "layoutOptions": {"gridView": false, "listView": true}, "paginationOptions": {"defaultValue": 10, "maxTotalResults": 10000, "resultsPerPage": [{"text": "10", "value": 10}, {"text": "20", "value": 20}, {"text": "50", "value": 50}]}, "searchApi": {"axios": {"headers": {"Accept": "application/json"}, "url": "https://zenodo.org/api/records/22641079/requests", "withCredentials": true}, "invenio": {"requestSerializer": "InvenioRecordsResourcesRequestSerializer"}}, "sortOptions": [{"sortBy": "bestmatch", "text": "Best match"}, {"sortBy": "newest", "text": "Newest"}, {"sortBy": "oldest", "text": "Oldest"}, {"sortBy": "newestactivity", "text": "Newest activity"}, {"sortBy": "oldestactivity", "text": "Oldest activity"}], "sortOrderDisabled": true}'
+  data-permissions='{"can_edit": false, "can_immediately_delete": false, "can_manage": false, "can_media_read_files": true, "can_moderate": false, "can_new_version": false, "can_read_files": true, "can_remove_community_from_record": false, "can_request_deletion": false, "can_review": false, "can_update_draft": false, "can_view": false, "removable_community_ids": []}'
+  data-record='{"access": {"embargo": {"active": false, "reason": null}, "files": "public", "record": "public", "status": "open"}, "created": "2026-09-16T10:44:59.346176+00:00", "custom_fields": {}, "deletion_status": {"is_deleted": false, "status": "P"}, "expanded": {"parent": {"access": {"owned_by": {"active": null, "blocked_at": null, "confirmed_at": null, "email": "", "id": "1869343", "is_current_user": false, "links": {"avatar": "https://zenodo.org/api/users/1869343/avatar.svg", "records_html": "https://zenodo.org/search?q=parent.access.owned_by.user:1869343", "self": "https://zenodo.org/api/users/1869343"}, "profile": {"affiliations": "UNIZAR, I3A", "full_name": "Alexia Su\u00e1rez-P\u00e9rez"}, "username": "AlexiaSuarez-Perez", "verified_at": null}}}}, "files": {"count": 1, "default_preview": "SONATA.zip", "enabled": true, "entries": {"SONATA.zip": {"access": {"hidden": false}, "checksum": "md5:f2d1c60d58b662c8e114872d4fbec4df", "ext": "zip", "id": "35fd1185-6471-4ad1-a614-4d1d75164fb2", "key": "SONATA.zip", "links": {"container": "https://zenodo.org/api/records/22641079/files/SONATA.zip/container", "content": "https://zenodo.org/api/records/22641079/files/SONATA.zip/content", "self": "https://zenodo.org/api/records/22641079/files/SONATA.zip"}, "metadata": {}, "mimetype": "application/zip", "size": 2369336482, "storage_class": "L"}}, "order": [], "total_bytes": 2369336482}, "id": "22641079", "is_draft": false, "is_published": true, "links": {"access": "https://zenodo.org/api/records/22641079/access", "access_grants": "https://zenodo.org/api/records/22641079/access/grants", "access_links": "https://zenodo.org/api/records/22641079/access/links", "access_request": "https://zenodo.org/api/records/22641079/access/request", "access_users": "https://zenodo.org/api/records/22641079/access/users", "communities": "https://zenodo.org/api/records/22641079/communities", "communities-suggestions": "https://zenodo.org/api/records/22641079/communities-suggestions", "doi": "https://doi.org/10.5281/zenodo.22641079", "draft": "https://zenodo.org/api/records/22641079/draft", "file_modification": "https://zenodo.org/api/records/22641079/file-modification", "files": "https://zenodo.org/api/records/22641079/files", "latest": "https://zenodo.org/api/records/22641079/versions/latest", "latest_html": "https://zenodo.org/records/22641079/latest", "media_files": "https://zenodo.org/api/records/22641079/media-files", "parent": "https://zenodo.org/api/records/22641078", "parent_doi": "https://doi.org/10.5281/zenodo.22641078", "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22641078", "parent_html": "https://zenodo.org/records/22641078", "preview_html": "https://zenodo.org/records/22641079?preview=1", "quota_increase": "https://zenodo.org/api/records/22641079/quota-increase", "request_deletion": "https://zenodo.org/api/records/22641079/request-deletion", "requests": "https://zenodo.org/api/records/22641079/requests", "reserve_doi": "https://zenodo.org/api/records/22641079/draft/pids/doi", "self": "https://zenodo.org/api/records/22641079", "self_doi": "https://doi.org/10.5281/zenodo.22641079", "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22641079", "self_html": "https://zenodo.org/records/22641079", "self_iiif_manifest": "https://zenodo.org/api/iiif/record:22641079/manifest", "self_iiif_sequence": "https://zenodo.org/api/iiif/record:22641079/sequence/default", "versions": "https://zenodo.org/api/records/22641079/versions"}, "media_files": {"count": 0, "enabled": false, "entries": {}, "order": [], "total_bytes": 0}, "metadata": {"additional_descriptions": [{"description": "\u003ch2\u003eDesign of the experiment\u003c/h2\u003e\n\u003cp\u003eThe dataset was collected from 50 healthy participants (25 females and 25 males) aged between 18 and 40 years. Participants with a high level of formal musical training or with cardiovascular, neurological, or psychological disorders were excluded. The experimental protocol was approved by the Clinical Research Ethics Committee of Arag\u0026oacute;n (CEICA, protocol C.I. PI25/363), and all participants provided informed consent.\u003c/p\u003e\n\u003cp\u003eThe experiment was designed to investigate autonomic physiological responses to music-induced emotions in the Autonomic Nervous System (ANS). Eight musical excerpts, each lasting 2 minutes, were selected to represent the four quadrants of Russell\u0027s Circumplex Model of Affect, combining positive and negative valence with high and low arousal. Two musical excerpts were included for each emotional quadrant.\u003c/p\u003e\n\u003cp\u003eThe eight musical excerpts were selected according to their position within the valence\u0026ndash;arousal space. Songs 1\u0026ndash;4 corresponded to high-arousal conditions, whereas Songs 5\u0026ndash;8 corresponded to low-arousal conditions. Within each arousal level, two songs were associated with positive valence and two with negative valence, resulting in two musical excerpts for each quadrant of Russell\u0027s Circumplex Model of Affect. Specifically, Songs 1 and 2 represented high arousal and positive valence, Songs 3 and 4 represented high arousal and negative valence, Songs 5 and 6 represented low arousal and positive valence, and Songs 7 and 8 represented low arousal and negative valence.\u003c/p\u003e\n\u003cp\u003eThe selected musical excerpts were:\u003c/p\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eSong number\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSong\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eArousal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eValence\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003ctd\u003eEagles \u0026ndash; \u003cem\u003eLife in the Fast Lane\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003ctd\u003eGreen Day \u0026ndash; \u003cem\u003eStill Breathing\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003ctd\u003eAmon Amarth \u0026ndash; \u003cem\u003eDeceiver of the Gods\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003ctd\u003eTi\u0026euml;sto \u0026ndash; \u003cem\u003eMaximal Crazy (Radio Edit)\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003ctd\u003eFats Domino \u0026ndash; \u003cem\u003eAin\u0027t That a Shame\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003ctd\u003eCanned Heat \u0026ndash; \u003cem\u003eGoing Up the Country\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003ctd\u003eGary Jules \u0026ndash; \u003cem\u003eMad World\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003ctd\u003eJohn Murphy \u0026ndash; \u003cem\u003eIn the House \u0026ndash; In a Heartbeat\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eAfter the physiological sensors were placed and signal quality was verified, the experimental session started with a 2-minute baseline period consisting of whale sounds. Participants then listened to the musical stimuli in a randomized order. Ten different playlists were generated and randomly assigned to participants to minimize order effects. After each musical excerpt, participants had 15 seconds of silence to report the emotion they perceived by selecting one of the eight pictograms of the Pick-A-Mood model. This was followed by 30 seconds of whale sounds before the next musical stimulus. After the final song, an additional 2-minute whale-sound period was included to conclude the session.\u003c/p\u003e\n\u003cp\u003ePhysiological signals were simultaneously acquired using both medical-grade and wearable devices. The recorded modalities included electrocardiogram (ECG), photoplethysmogram (PPG), electrodermal activity (EDA), respiration and temperature.\u003c/p\u003e\n\u003ch2\u003eData acquisition devices and recorded signals\u003c/h2\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eDevice\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSignal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSensor location\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSampling frequency (Hz)\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMAXREFDES103 Health Sensor Band\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eRight wrist\u003c/td\u003e\n\u003ctd\u003e256\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003ePolar Verity Sense\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft biceps\u003c/td\u003e\n\u003ctd\u003e55\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eECG (3 orthogonal leads)\u003c/td\u003e\n\u003ctd\u003eBody surface\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eIndex and middle fingers, left hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eRight earlobe\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eIndex finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eRing finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eRespiration\u003c/td\u003e\n\u003ctd\u003eThoracic band\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003ch2\u003eSignal preprocessing\u003c/h2\u003e\n\u003cp\u003eAll signals were initially resampled to a common sampling frequency of 500 Hz using Piecewise Cubic Hermite Interpolating Polynomial (PCHIP) interpolation. The Medicom recordings were used as the temporal reference for defining the beginning and end of the experiment.\u003c/p\u003e\n\u003ch4\u003e\u003cstrong\u003ePhotoplethysmogram (PPG)\u003c/strong\u003e\u003c/h4\u003e\n\u003cp\u003eFor the MAXREFDES103 and Empatica PPG recordings, signal polarity was first corrected because the acquired signals were inverted. Baseline drift was removed using a 6th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz. Subsequently, high-frequency noise was attenuated using a 6th-order Butterworth low-pass filter, with cutoff frequencies of 5 Hz for the MAXREFDES103 and 8 Hz for the Polar Verity Sense and Empatica.\u003c/p\u003e\n\u003cp\u003eMotion artifacts were detected using the Hjorth parameters (activity, mobility, and complexity), calculated from two different normalized representations of the PPG signal. Artifact detection was performed using overlapping windows of 4 seconds with a 3-second step, and corrupted windows were excluded from subsequent processing.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrocardiogram (ECG)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThree orthogonal ECG leads were recorded, and the one included in this dataset, corresponded to the Y axis.\u003c/p\u003e\n\u003cp\u003eBaseline wander was attenuated using a 4th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz, while power-line interference was removed using a 4th-order notch filter at 50 Hz.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eRespiratory signal\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThe respiratory signal was resample at 500 Hz. as it\u0027s already explained before.\u0026nbsp;\u0026nbsp;\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrodermal activity (EDA)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eHigh-frequency components of the EDA signal were attenuated using a 6th-order Butterworth low-pass filter with a cutoff frequency of 2 Hz. The filtering procedure was applied in both forward and reverse directions using zero-phase filtering, preventing phase distortion of the electrodermal responses.\u003c/p\u003e\n\u003ch2\u003eDataset Organization\u003c/h2\u003e\n\u003cp\u003eThe dataset is organized hierarchically by participant and musical stimulus. The main dataset directory contains one folder for each anonymized participant, identified by their corresponding participant number. Within each participant folder, the recordings are divided into eight subfolders, \u003cem\u003eSong1\u003c/em\u003e to \u003cem\u003eSong8\u003c/em\u003e, corresponding to the eight musical excerpts presented during the experimental protocol.\u003c/p\u003e\n\u003cp\u003eEach song folder contains the recordings acquired from the different physiological devices: \u003cem\u003eMedicom\u003c/em\u003e, \u003cem\u003ePolar\u003c/em\u003e, \u003cem\u003eEmpatica\u003c/em\u003e, and \u003cem\u003eMaxim\u003c/em\u003e. These folders correspond, respectively, to the Medicom MTD ENCEPHALAN-EEGR-19/26 system, the Polar Verity Sense sensor, the Empatica (EmbracePlus) device, and the MAXREFDES103 Health Sensor Band.\u003c/p\u003e\n\u003cp\u003eWithin each device folder, the corresponding physiological signals are stored in separate files according to the signals recorded by that device. Each signal file is provided in comma-separated format, with the first column representing the time axis and the second column containing the corresponding signal values.\u003c/p\u003e\n\u003cp\u003eThe dataset structure is summarized in \u003cem\u003eFiles\u003c/em\u003e section.\u0026nbsp;\u003c/p\u003e\n\u003ch2\u003eParticipant information\u003c/h2\u003e\n\u003cp\u003eIn addition to the physiological recordings, the dataset includes a file named \u003cem\u003eSONATA_participants.xlsx\u003c/em\u003e, which contains the age and gender for each anonymized participant.\u003c/p\u003e", "lang": {"id": "eng", "title": {"en": "English"}}, "type": {"id": "methods", "title": {"de": "Methoden", "en": "Methods"}}}], "creators": [{"affiliations": [{"id": "012a91z28", "identifiers": [{"identifier": "012a91z28", "scheme": "ror"}, {"identifier": "grid.11205.37", "scheme": "grid"}, {"identifier": "0000 0001 2152 8769", "scheme": "isni"}], "name": "Universidad de Zaragoza"}, {"id": "04eqgej32", "identifiers": [{"identifier": "04eqgej32", "scheme": "ror"}], "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}], "person_or_org": {"family_name": "Su\u00e1rez-P\u00e9rez", "given_name": "Alexia", "identifiers": [{"identifier": "0009-0004-6021-696X", "scheme": "orcid"}], "name": "Su\u00e1rez-P\u00e9rez, Alexia", "type": "personal"}, "role": {"id": "datacollector", "title": {"de": "DatensammlerIn", "en": "Data collector"}}}, {"affiliations": [{"id": "012a91z28", "identifiers": [{"identifier": "012a91z28", "scheme": "ror"}, {"identifier": "grid.11205.37", "scheme": "grid"}, {"identifier": "0000 0001 2152 8769", "scheme": "isni"}], "name": "Universidad de Zaragoza"}, {"id": "04eqgej32", "identifiers": [{"identifier": "04eqgej32", "scheme": "ror"}], "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}], "person_or_org": {"family_name": "\u00c1lvarez", "given_name": "Pedro", "identifiers": [{"identifier": "0000-0002-6584-7259", "scheme": "orcid"}], "name": "\u00c1lvarez, Pedro", "type": "personal"}, "role": {"id": "projectleader", "title": {"de": "ProjektleiterIn", "en": "Project leader"}}}, {"affiliations": [{"id": "012a91z28", "identifiers": [{"identifier": "012a91z28", "scheme": "ror"}, {"identifier": "grid.11205.37", "scheme": "grid"}, {"identifier": "0000 0001 2152 8769", "scheme": "isni"}], "name": "Universidad de Zaragoza"}, {"id": "04eqgej32", "identifiers": [{"identifier": "04eqgej32", "scheme": "ror"}], "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}, {"id": "01gm5f004", "identifiers": [{"identifier": "01gm5f004", "scheme": "ror"}, {"identifier": "grid.429738.3", "scheme": "grid"}, {"identifier": "0000 0004 1763 291X", "scheme": "isni"}], "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine"}], "person_or_org": {"family_name": "Bail\u00f3n", "given_name": "Raquel", "identifiers": [{"identifier": "0000-0003-1272-0550", "scheme": "orcid"}], "name": "Bail\u00f3n, Raquel", "type": "personal"}, "role": {"id": "projectleader", "title": {"de": "ProjektleiterIn", "en": "Project leader"}}}], "description": "\u003cp\u003eSONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and biomedical devices while participants listened to certain emotionally-labelled musical excerpts. The dataset includes electrocardiogram (ECG), electrodermal activity (EDA), respiration, photoplethysmogram (PPG), and temperature signals. These data provide a valuable resource for research in affective computing, particularly in the context of emotion recognition.\u003c/p\u003e", "funding": [{"award": {"number": "PID2024-160041OB-I00", "title": {"en": "Multimodal Strategies for Robust Health Monitoring with Biomarkers from Wearable Devices \u2013 A Step Towards Preventive Medicine (Bio-SHeRPaW)"}}, "funder": {"name": "State Research Agency, Ministry of Science and Innovation"}}, {"award": {"number": "BSICoS-T39_23R", "title": {"en": "Strategic Research Group Projects Programme"}}, "funder": {"name": "Aragonese Goverment"}}, {"award": {"number": "DisCo-T21_23R", "title": {"en": "Strategic Research Group Projects Programme"}}, "funder": {"name": "Aragonese Government"}}], "languages": [{"id": "eng", "title": {"en": "English"}}], "publication_date": "2026-09-16", "publisher": "Zenodo", "resource_type": {"id": "dataset", "title": {"de": "Datensatz", "en": "Dataset"}}, "rights": [{"description": {"en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."}, "icon": "cc-by-icon", "id": "cc-by-4.0", "props": {"scheme": "spdx", "url": "https://creativecommons.org/licenses/by/4.0/legalcode"}, "title": {"en": "Creative Commons Attribution 4.0 International"}}], "title": "SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music", "version": "1.0"}, "parent": {"access": {"owned_by": {"user": "1869343"}, "settings": {"accept_conditions_text": null, "allow_guest_requests": false, "allow_user_requests": false, "secret_link_expiration": 0}}, "communities": {}, "id": "22641078", "pids": {"doi": {"client": "datacite", "identifier": "10.5281/zenodo.22641078", "provider": "datacite"}}}, "pids": {"doi": {"client": "datacite", "identifier": "10.5281/zenodo.22641079", "provider": "datacite"}, "oai": {"identifier": "oai:zenodo.org:22641079", "provider": "oai"}}, "revision_id": 12, "stats": {"all_versions": {"data_volume": 1530593095098.0, "downloads": 646, "unique_downloads": 108, "unique_views": 372, "views": 429}, "this_version": {"data_volume": 1530593095098.0, "downloads": 646, "unique_downloads": 108, "unique_views": 372, "views": 429}}, "status": "published", "swh": {}, "ui": {"access_status": {"description_l10n": "The record and files are publicly accessible.", "embargo_date_l10n": null, "icon": "unlock", "id": "open", "message_class": "", "title_l10n": "Open"}, "additional_descriptions": [{"description": "\u003ch2\u003eDesign of the experiment\u003c/h2\u003e\n\u003cp\u003eThe dataset was collected from 50 healthy participants (25 females and 25 males) aged between 18 and 40 years. Participants with a high level of formal musical training or with cardiovascular, neurological, or psychological disorders were excluded. The experimental protocol was approved by the Clinical Research Ethics Committee of Arag\u0026oacute;n (CEICA, protocol C.I. PI25/363), and all participants provided informed consent.\u003c/p\u003e\n\u003cp\u003eThe experiment was designed to investigate autonomic physiological responses to music-induced emotions in the Autonomic Nervous System (ANS). Eight musical excerpts, each lasting 2 minutes, were selected to represent the four quadrants of Russell\u0027s Circumplex Model of Affect, combining positive and negative valence with high and low arousal. Two musical excerpts were included for each emotional quadrant.\u003c/p\u003e\n\u003cp\u003eThe eight musical excerpts were selected according to their position within the valence\u0026ndash;arousal space. Songs 1\u0026ndash;4 corresponded to high-arousal conditions, whereas Songs 5\u0026ndash;8 corresponded to low-arousal conditions. Within each arousal level, two songs were associated with positive valence and two with negative valence, resulting in two musical excerpts for each quadrant of Russell\u0027s Circumplex Model of Affect. Specifically, Songs 1 and 2 represented high arousal and positive valence, Songs 3 and 4 represented high arousal and negative valence, Songs 5 and 6 represented low arousal and positive valence, and Songs 7 and 8 represented low arousal and negative valence.\u003c/p\u003e\n\u003cp\u003eThe selected musical excerpts were:\u003c/p\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eSong number\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSong\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eArousal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eValence\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003ctd\u003eEagles \u0026ndash; \u003cem\u003eLife in the Fast Lane\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003ctd\u003eGreen Day \u0026ndash; \u003cem\u003eStill Breathing\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003ctd\u003eAmon Amarth \u0026ndash; \u003cem\u003eDeceiver of the Gods\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003ctd\u003eTi\u0026euml;sto \u0026ndash; \u003cem\u003eMaximal Crazy (Radio Edit)\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003ctd\u003eFats Domino \u0026ndash; \u003cem\u003eAin\u0027t That a Shame\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003ctd\u003eCanned Heat \u0026ndash; \u003cem\u003eGoing Up the Country\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003ctd\u003eGary Jules \u0026ndash; \u003cem\u003eMad World\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003ctd\u003eJohn Murphy \u0026ndash; \u003cem\u003eIn the House \u0026ndash; In a Heartbeat\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eAfter the physiological sensors were placed and signal quality was verified, the experimental session started with a 2-minute baseline period consisting of whale sounds. Participants then listened to the musical stimuli in a randomized order. Ten different playlists were generated and randomly assigned to participants to minimize order effects. After each musical excerpt, participants had 15 seconds of silence to report the emotion they perceived by selecting one of the eight pictograms of the Pick-A-Mood model. This was followed by 30 seconds of whale sounds before the next musical stimulus. After the final song, an additional 2-minute whale-sound period was included to conclude the session.\u003c/p\u003e\n\u003cp\u003ePhysiological signals were simultaneously acquired using both medical-grade and wearable devices. The recorded modalities included electrocardiogram (ECG), photoplethysmogram (PPG), electrodermal activity (EDA), respiration and temperature.\u003c/p\u003e\n\u003ch2\u003eData acquisition devices and recorded signals\u003c/h2\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eDevice\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSignal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSensor location\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSampling frequency (Hz)\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMAXREFDES103 Health Sensor Band\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eRight wrist\u003c/td\u003e\n\u003ctd\u003e256\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003ePolar Verity Sense\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft biceps\u003c/td\u003e\n\u003ctd\u003e55\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eECG (3 orthogonal leads)\u003c/td\u003e\n\u003ctd\u003eBody surface\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eIndex and middle fingers, left hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eRight earlobe\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eIndex finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eRing finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eRespiration\u003c/td\u003e\n\u003ctd\u003eThoracic band\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003ch2\u003eSignal preprocessing\u003c/h2\u003e\n\u003cp\u003eAll signals were initially resampled to a common sampling frequency of 500 Hz using Piecewise Cubic Hermite Interpolating Polynomial (PCHIP) interpolation. The Medicom recordings were used as the temporal reference for defining the beginning and end of the experiment.\u003c/p\u003e\n\u003ch4\u003e\u003cstrong\u003ePhotoplethysmogram (PPG)\u003c/strong\u003e\u003c/h4\u003e\n\u003cp\u003eFor the MAXREFDES103 and Empatica PPG recordings, signal polarity was first corrected because the acquired signals were inverted. Baseline drift was removed using a 6th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz. Subsequently, high-frequency noise was attenuated using a 6th-order Butterworth low-pass filter, with cutoff frequencies of 5 Hz for the MAXREFDES103 and 8 Hz for the Polar Verity Sense and Empatica.\u003c/p\u003e\n\u003cp\u003eMotion artifacts were detected using the Hjorth parameters (activity, mobility, and complexity), calculated from two different normalized representations of the PPG signal. Artifact detection was performed using overlapping windows of 4 seconds with a 3-second step, and corrupted windows were excluded from subsequent processing.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrocardiogram (ECG)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThree orthogonal ECG leads were recorded, and the one included in this dataset, corresponded to the Y axis.\u003c/p\u003e\n\u003cp\u003eBaseline wander was attenuated using a 4th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz, while power-line interference was removed using a 4th-order notch filter at 50 Hz.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eRespiratory signal\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThe respiratory signal was resample at 500 Hz. as it\u0027s already explained before.\u0026nbsp;\u0026nbsp;\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrodermal activity (EDA)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eHigh-frequency components of the EDA signal were attenuated using a 6th-order Butterworth low-pass filter with a cutoff frequency of 2 Hz. The filtering procedure was applied in both forward and reverse directions using zero-phase filtering, preventing phase distortion of the electrodermal responses.\u003c/p\u003e\n\u003ch2\u003eDataset Organization\u003c/h2\u003e\n\u003cp\u003eThe dataset is organized hierarchically by participant and musical stimulus. The main dataset directory contains one folder for each anonymized participant, identified by their corresponding participant number. Within each participant folder, the recordings are divided into eight subfolders, \u003cem\u003eSong1\u003c/em\u003e to \u003cem\u003eSong8\u003c/em\u003e, corresponding to the eight musical excerpts presented during the experimental protocol.\u003c/p\u003e\n\u003cp\u003eEach song folder contains the recordings acquired from the different physiological devices: \u003cem\u003eMedicom\u003c/em\u003e, \u003cem\u003ePolar\u003c/em\u003e, \u003cem\u003eEmpatica\u003c/em\u003e, and \u003cem\u003eMaxim\u003c/em\u003e. These folders correspond, respectively, to the Medicom MTD ENCEPHALAN-EEGR-19/26 system, the Polar Verity Sense sensor, the Empatica (EmbracePlus) device, and the MAXREFDES103 Health Sensor Band.\u003c/p\u003e\n\u003cp\u003eWithin each device folder, the corresponding physiological signals are stored in separate files according to the signals recorded by that device. Each signal file is provided in comma-separated format, with the first column representing the time axis and the second column containing the corresponding signal values.\u003c/p\u003e\n\u003cp\u003eThe dataset structure is summarized in \u003cem\u003eFiles\u003c/em\u003e section.\u0026nbsp;\u003c/p\u003e\n\u003ch2\u003eParticipant information\u003c/h2\u003e\n\u003cp\u003eIn addition to the physiological recordings, the dataset includes a file named \u003cem\u003eSONATA_participants.xlsx\u003c/em\u003e, which contains the age and gender for each anonymized participant.\u003c/p\u003e", "lang": {"id": "eng", "title_l10n": "English"}, "type": {"id": "methods", "title_l10n": "Methods"}}], "created_date_l10n_long": "September 16, 2026", "creators": {"affiliations": [[1, "Universidad de Zaragoza", "012a91z28"], [2, "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n", "04eqgej32"], [3, "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine", "01gm5f004"]], "creators": [{"affiliations": [[1, "Universidad de Zaragoza"], [2, "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"]], "person_or_org": {"family_name": "Su\u00e1rez-P\u00e9rez", "given_name": "Alexia", "identifiers": [{"identifier": "0009-0004-6021-696X", "scheme": "orcid"}], "name": "Su\u00e1rez-P\u00e9rez, Alexia", "type": "personal"}, "role": {"id": "datacollector", "title": "Data collector"}}, {"affiliations": [[1, "Universidad de Zaragoza"], [2, "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"]], "person_or_org": {"family_name": "\u00c1lvarez", "given_name": "Pedro", "identifiers": [{"identifier": "0000-0002-6584-7259", "scheme": "orcid"}], "name": "\u00c1lvarez, Pedro", "type": "personal"}, "role": {"id": "projectleader", "title": "Project leader"}}, {"affiliations": [[1, "Universidad de Zaragoza"], [2, "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"], [3, "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine"]], "person_or_org": {"family_name": "Bail\u00f3n", "given_name": "Raquel", "identifiers": [{"identifier": "0000-0003-1272-0550", "scheme": "orcid"}], "name": "Bail\u00f3n, Raquel", "type": "personal"}, "role": {"id": "projectleader", "title": "Project leader"}}]}, "custom_fields": {}, "description_stripped": "SONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and biomedical devices while participants listened to certain emotionally-labelled musical excerpts. The dataset includes electrocardiogram (ECG), electrodermal activity (EDA), respiration, photoplethysmogram (PPG), and temperature signals. These data provide a valuable resource for research in affective computing, particularly in the context of emotion recognition.", "funding": [{"award": {"number": "PID2024-160041OB-I00", "title_l10n": "Multimodal Strategies for Robust Health Monitoring with Biomarkers from Wearable Devices \u2013 A Step Towards Preventive Medicine (Bio-SHeRPaW)"}, "funder": {"name": "State Research Agency, Ministry of Science and Innovation"}}, {"award": {"number": "BSICoS-T39_23R", "title_l10n": "Strategic Research Group Projects Programme"}, "funder": {"name": "Aragonese Goverment"}}, {"award": {"number": "DisCo-T21_23R", "title_l10n": "Strategic Research Group Projects Programme"}, "funder": {"name": "Aragonese Government"}}], "is_draft": false, "languages": [{"id": "eng", "title_l10n": "English"}], "publication_date_l10n_long": "September 16, 2026", "publication_date_l10n_medium": "Sep 16, 2026", "resource_type": {"id": "dataset", "title_l10n": "Dataset"}, "rights": [{"description_l10n": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited.", "icon": "cc-by-icon", "id": "cc-by-4.0", "props": {"scheme": "spdx", "url": "https://creativecommons.org/licenses/by/4.0/legalcode"}, "title_l10n": "Creative Commons Attribution 4.0 International"}], "updated_date_l10n_long": "November 30, 2026", "version": "1.0"}, "updated": "2026-11-30T11:41:53.124898+00:00", "versions": {"index": 1, "is_latest": true}}'
+  data-record-requests='{}'
+  class='sidebar-container'
+>
+
+  <h2 class="ui medium top attached header">Communities</h2>
+
+  <div class="ui segment bottom attached rdm-sidebar">
+    <div class="ui fluid placeholder">
+      <div class="image header">
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <div class="image header">
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <div class="image header">
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="sidebar-container">
+  <h2 class="ui medium top attached header mt-0">Details</h2>
+  <div id="record-details" class="ui segment bottom attached rdm-sidebar">
+
+    <dl class="details-list">
+      
+
+ 
+  <dt class="ui tiny header">DOI
+    
+  </dt>
+  <dd>
+    <span class="get-badge details-doi-section" data-toggle="tooltip" data-placement="bottom">
+      <img id='record-doi-badge' data-target="[data-modal='10.5281/zenodo.22641079']" title="Get the DOI badge!"
+        src="/badge/DOI/10.5281/zenodo.22641079.svg" alt="10.5281/zenodo.22641079" />
+      <div id="copy-button-record-doi-badge" class="copy-doi-button" data-value=https://doi.org/10.5281/zenodo.22641079 data-size="mini"></div>
+    </span>
+
+    <div id="doi-modal" class="ui modal fade badge-modal" data-modal="10.5281/zenodo.22641079">
+      <div class="header">DOI Badge</div>
+      <div class="content">
+        <h4>
+          <small>DOI</small>
+        </h4>
+        <h4>
+          <pre>10.5281/zenodo.22641079</pre>
+        </h4>
+        
+        
+
+    <h3 class="ui small header">
+      Markdown
+    </h3>
+    <div class="ui message code">
+      <pre>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22641079.svg)](https://doi.org/10.5281/zenodo.22641079)</pre>
+    </div>
+
+    <h3 class="ui small header">
+      reStructuredText
+    </h3>
+      <div class="ui message code">
+        <pre>.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.22641079.svg
+  :target: https://doi.org/10.5281/zenodo.22641079</pre>
+      </div>
+
+    <h3 class="ui small header">
+      HTML
+    </h3>
+    <div class="ui message code">
+      <pre>&lt;a href="https://doi.org/10.5281/zenodo.22641079"&gt;&lt;img src="https://zenodo.org/badge/DOI/10.5281/zenodo.22641079.svg" alt="DOI"&gt;&lt;/a&gt;</pre>
+    </div>
+
+    <h3 class="ui small header">
+      Image URL
+    </h3>
+    <div class="ui message code">
+      <pre>https://zenodo.org/badge/DOI/10.5281/zenodo.22641079.svg</pre>
+    </div>
+
+    <h3 class="ui small header">
+    Target URL
+    </h3>
+    <div class="ui message code">
+      <pre>https://doi.org/10.5281/zenodo.22641079</pre>
+    </div>
+      </div>
+    </div>
+  </dd>
+
+      
+      
+  <dt class="ui tiny header">Resource type</dt>
+  <dd>Dataset</dd>
+      
+      
+  <dt class="ui tiny header">Publisher</dt>
+  <dd>Zenodo</dd>
+      
+      
+      
+      
+      
+  <dt class="ui tiny header">Languages</dt>
+  <dd>
+  
+    English
+  
+</dd>
+      
+      
+    </dl>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+  <div class="sidebar-container">
+    <h2 class="ui medium top attached header mt-0">Rights</h2>
+    <div id="licenses" class="ui segment bottom attached rdm-sidebar">
+      <dl class="details-list">
+      
+        <dt class="ui tiny header">License</dt>
+            
+            
+            <dd id="license-cc-by-4.0-1">
+              <div class="license">
+                
+                  <a class="license-content" href="https://creativecommons.org/licenses/by/4.0/legalcode" target="_blank"
+                     rel="noopener noreferrer" title="Opens in new tab">
+                    
+  
+    
+    <span class="icon-wrap">
+      <img class="icon" src="/static/icons/licenses/cc-by-icon.svg"
+           alt="cc-by-4.0 icon"/>
+    </span>
+  
+  <span class="title-text">
+    Creative Commons Attribution 4.0 International
+  </span>
+
+                  </a>
+                
+              </div>
+            </dd>
+          
+      
+      
+      </dl>
+    </div>
+  </div>
+
+<div class="sidebar-container">
+  <h2 class="ui medium top attached header mt-0">Citation</h2>
+  <div id="citation" class="ui segment bottom attached rdm-sidebar"><div id="recordCitation"
+  data-record-links='{"access": "https://zenodo.org/api/records/22641079/access", "access_grants": "https://zenodo.org/api/records/22641079/access/grants", "access_links": "https://zenodo.org/api/records/22641079/access/links", "access_request": "https://zenodo.org/api/records/22641079/access/request", "access_users": "https://zenodo.org/api/records/22641079/access/users", "communities": "https://zenodo.org/api/records/22641079/communities", "communities-suggestions": "https://zenodo.org/api/records/22641079/communities-suggestions", "doi": "https://doi.org/10.5281/zenodo.22641079", "draft": "https://zenodo.org/api/records/22641079/draft", "file_modification": "https://zenodo.org/api/records/22641079/file-modification", "files": "https://zenodo.org/api/records/22641079/files", "latest": "https://zenodo.org/api/records/22641079/versions/latest", "latest_html": "https://zenodo.org/records/22641079/latest", "media_files": "https://zenodo.org/api/records/22641079/media-files", "parent": "https://zenodo.org/api/records/22641078", "parent_doi": "https://doi.org/10.5281/zenodo.22641078", "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22641078", "parent_html": "https://zenodo.org/records/22641078", "preview_html": "https://zenodo.org/records/22641079?preview=1", "quota_increase": "https://zenodo.org/api/records/22641079/quota-increase", "request_deletion": "https://zenodo.org/api/records/22641079/request-deletion", "requests": "https://zenodo.org/api/records/22641079/requests", "reserve_doi": "https://zenodo.org/api/records/22641079/draft/pids/doi", "self": "https://zenodo.org/api/records/22641079", "self_doi": "https://doi.org/10.5281/zenodo.22641079", "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22641079", "self_html": "https://zenodo.org/records/22641079", "self_iiif_manifest": "https://zenodo.org/api/iiif/record:22641079/manifest", "self_iiif_sequence": "https://zenodo.org/api/iiif/record:22641079/sequence/default", "versions": "https://zenodo.org/api/records/22641079/versions"}'
+  data-record-citation='"Su\u00e1rez-P\u00e9rez, A., \u00c1lvarez, P., \u0026 Bail\u00f3n, R. (2026). SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22641079"'
+  data-styles='[["apa", "APA"], ["harvard-cite-them-right", "Harvard"], ["modern-language-association", "MLA"], ["nlm-citation-sequence", "Vancouver"], ["chicago-notes-bibliography", "Chicago"], ["ieee", "IEEE"]]'
+  data-defaultstyle='"apa"'
+  data-include-deleted='false'>
+</div>
+  </div>
+</div>
+  <div class="sidebar-container">
+    <h2 class="ui medium top attached header mt-0">Export</h2>
+    <div id="export-record" class="ui segment bottom attached exports rdm-sidebar">
+
+      
+      
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        <div id="recordExportDownload" data-formats='[{"export_url": "/records/22641079/export/json", "name": "JSON"}, {"export_url": "/records/22641079/export/json-ld", "name": "JSON-LD"}, {"export_url": "/records/22641079/export/csl", "name": "CSL"}, {"export_url": "/records/22641079/export/datacite-json", "name": "DataCite JSON"}, {"export_url": "/records/22641079/export/datacite-xml", "name": "DataCite XML"}, {"export_url": "/records/22641079/export/dublincore", "name": "Dublin Core XML"}, {"export_url": "/records/22641079/export/marcxml", "name": "MARCXML"}, {"export_url": "/records/22641079/export/bibtex", "name": "BibTeX"}, {"export_url": "/records/22641079/export/geojson", "name": "GeoJSON"}, {"export_url": "/records/22641079/export/dcat-ap", "name": "DCAT"}, {"export_url": "/records/22641079/export/codemeta", "name": "Codemeta"}, {"export_url": "/records/22641079/export/cff", "name": "Citation File Format"}, {"export_url": "/records/22641079/export/datapackage", "name": "Data Package JSON"}]'></div>
+    </div>
+  </div>
+
+<section
+  id="upload-info"
+  role="note"
+  aria-label="Upload information"
+  class="sidebar-container ui segment rdm-sidebar text-muted"
+>
+  <h2 class="ui small header text-muted p-0 mb-5"><small>Technical metadata</small></h2>
+  <dl class="m-0">
+    <dt class="inline"><small>Created</small></dt>
+    <dd class="inline">
+      <small>September 16, 2026</small>
+    </dd>
+    <div>
+      <dt class="rel-mt-1 inline"><small>Modified</small></dt>
+      <dd class="inline">
+        <small>November 30, 2026</small>
+      </dd>
+    </div>
+  </dl>
+</section>
+          
+        </aside>
+      </div>
+    </div>
+
+    <div class="ui container">
+      <div class="ui relaxed grid">
+        <div class="two column row">
+          <div class="sixteen wide tablet eleven wide computer column">
+            <div class="ui grid">
+                <div class="centered row rel-mt-1">
+                  <button id="jump-btn" class="jump-to-top ui button labeled icon"
+                          aria-label="Jump to top of page">
+                    <i class="arrow alternate circle up outline icon"></i>
+                    Jump up
+                  </button>
+                </div>
+              </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+    </div>
+  </main>
+    <footer id="rdm-footer-element">
+        
+
+  <div class="footer-top">
+    <div class="ui container app-rdm-footer">
+<div class="ui equal width stackable grid zenodo-footer">
+  <div class="column">
+    <h2 class="ui inverted tiny header">About</h2>
+    <ul class="ui inverted link list">
+      <li class="item">
+        <a href="https://about.zenodo.org">About</a>
+      </li>
+      <li class="item">
+        <a href="https://about.zenodo.org/policies">Policies</a>
+      </li>
+      <li class="item">
+        <a href="https://about.zenodo.org/infrastructure">Infrastructure</a>
+      </li>
+      <li class="item">
+        <a href="https://about.zenodo.org/principles">Principles</a>
+      </li>
+      <li class="item">
+        <a href="https://about.zenodo.org/projects/">Projects</a>
+      </li>
+      <li class="item">
+        <a href="https://about.zenodo.org/roadmap/">Roadmap</a>
+      </li>
+      <li class="item">
+        <a href="https://about.zenodo.org/contact">Contact</a>
+      </li>
+    </ul>
+  </div>
+  <div class="column">
+    <h2 class="ui inverted tiny header">Blog</h2>
+    <ul class="ui inverted link list">
+      <li class="item">
+        <a href="https://blog.zenodo.org">Blog</a>
+      </li>
+    </ul>
+  </div>
+  <div class="column">
+    <h2 class="ui inverted tiny header">Support</h2>
+    <ul class="ui inverted link list">
+      <li class="item">
+        <a href="https://help.zenodo.org/">Help</a>
+      </li>
+      <li class="item">
+        <a href="https://support.zenodo.org/help/">FAQ</a>
+      </li>
+    </ul>
+  </div>
+  <div class="column">
+    <h2 class="ui inverted tiny header">Developers</h2>
+    <ul class="ui inverted link list">
+      <li class="item">
+        <a href="https://developers.zenodo.org">REST API</a>
+      </li>
+      <li class="item">
+        <a href="https://developers.zenodo.org#oai-pmh">OAI-PMH</a>
+      </li>
+    </ul>
+  </div>
+  <div class="column">
+    <h2 class="ui inverted tiny header">Contribute</h2>
+    <ul class="ui inverted link list">
+      <li class="item">
+        <a href="https://github.com/zenodo/zenodo-rdm">
+          <i class="icon external" aria-hidden="true"></i>
+          GitHub
+        </a>
+      </li>
+      <li class="item">
+        <a href="/donate">
+          <i class="icon external" aria-hidden="true"></i>
+          Donate
+        </a>
+      </li>
+    </ul>
+  </div>
+      <div class="six wide column right aligned">
+  <h2 class="ui inverted tiny header">Funded by</h2>
+  <ul class="ui horizontal link list">
+    <li class="item">
+      <a href="https://home.cern" aria-label="CERN">
+        <img src="/static/images/cern.png" width="60" height="60" alt="" />
+      </a>
+    </li>
+    <li class="item">
+      <a href="https://www.openaire.eu" aria-label="OpenAIRE">
+        <img src="/static/images/openaire.png" width="60" height="60" alt="" />
+      </a>
+    </li>
+    <li class="item">
+      <a href="https://commission.europa.eu/index_en" aria-label="European Commission">
+        <img src="/static/images/eu.png" width="88" height="60" alt="" />
+      </a>
+    </li>
+  </ul>
+      </div>
+      </div>
+    </div>
+
+  </div>
+        
+<div class="footer-bottom">
+  <div class="ui inverted container">
+    <div class="ui grid">
+      <div class="eight wide column left middle aligned">
+        <p class="m-0">
+          Powered by
+          <a href="https://home.cern/science/computing/data-centre">CERN Data Centre</a> & <a href="https://inveniordm.docs.cern.ch/">InvenioRDM</a>
+        </p>
+      </div>
+      <div class="eight wide column right aligned">
+        <ul class="ui inverted horizontal link list">
+          <li class="item">
+            <a href="https://stats.uptimerobot.com/vlYOVuWgM/">Status</a>
+          </li>
+          <li class="item">
+            <a href="https://about.zenodo.org/privacy-policy">Privacy policy</a>
+          </li>
+          <li class="item">
+            <a href="https://about.zenodo.org/cookie-policy">Cookie policy</a>
+          </li>
+          <li class="item">
+            <a href="https://about.zenodo.org/terms">Terms of Use</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+    </footer>
+  
+  
+    
+
+        
+          <script type="text/javascript">
+            window.MathJax = {
+              tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                processEscapes: true // Allows escaping $ signs if needed
+              }
+            };
+          </script>
+          <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js?config=TeX-AMS-MML_HTMLorMML"></script>
+        
+
+        
+<script src="/static/dist/js/manifest.a13cf3f34e6827b5.js"></script>
+<script src="/static/dist/js/2210.fea8dceff8145a9a.js"></script>
+<script src="/static/dist/js/6874.c72e69d9ad93526c.js"></script>
+<script src="/static/dist/js/theme.d57cde58071708b2.js"></script>
+<script src="/static/dist/js/6666.2b5af36b3d22080f.js"></script>
+<script src="/static/dist/js/5433.2c2afc40199a24f9.js"></script>
+<script src="/static/dist/js/2766.b05738e7ef8cbe92.js"></script>
+<script src="/static/dist/js/1514.ecb6baaec8d9a6aa.js"></script>
+<script src="/static/dist/js/6687.c70bcb5308ae6273.js"></script>
+<script src="/static/dist/js/6555.9cfe87edd7163954.js"></script>
+<script src="/static/dist/js/2028.4bfcc5e5b47c3368.js"></script>
+<script src="/static/dist/js/8357.0bbfc5a4a14519cc.js"></script>
+<script src="/static/dist/js/240.e1579e3bbea081ac.js"></script>
+<script src="/static/dist/js/1242.30bfc9d42a3dee38.js"></script>
+<script src="/static/dist/js/1930.200ea3d0da13b9dc.js"></script>
+<script src="/static/dist/js/700.1964394c2b7ef072.js"></script>
+<script src="/static/dist/js/8532.452b9943b796dd86.js"></script>
+<script src="/static/dist/js/1246.ee63b9a3671146dd.js"></script>
+<script src="/static/dist/js/2487.ca08fa0f466badab.js"></script>
+<script src="/static/dist/js/2620.6bb322c084fd9960.js"></script>
+<script src="/static/dist/js/7954.34afb880c0ce4f5c.js"></script>
+<script src="/static/dist/js/5631.cec69aae0963ce0d.js"></script>
+<script src="/static/dist/js/base-theme-rdm.0f3e4ca90eac5ea0.js"></script>
+<script src="/static/dist/js/i18n_app.7abb5289d7660b6b.js"></script>
+<script src="/static/dist/js/6035.8559d56924e8a951.js"></script>
+<script src="/static/dist/js/1947.32988134305121f9.js"></script>
+<script src="/static/dist/js/5250.d09e02abe76d98ba.js"></script>
+<script src="/static/dist/js/overridable-registry.1c3340f0647198aa.js"></script>
+  
+    
+      <script type='application/ld+json'>{"@context": "http://schema.org", "@id": "https://doi.org/10.5281/zenodo.22641079", "@type": "https://schema.org/Dataset", "author": [{"@id": "https://orcid.org/0009-0004-6021-696X", "@type": "Person", "affiliation": [{"@id": "https://ror.org/012a91z28", "@type": "Organization", "name": "Universidad de Zaragoza"}, {"@id": "https://ror.org/04eqgej32", "@type": "Organization", "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}], "familyName": "Su\u00e1rez-P\u00e9rez", "givenName": "Alexia", "name": "Su\u00e1rez-P\u00e9rez, Alexia"}, {"@id": "https://orcid.org/0000-0002-6584-7259", "@type": "Person", "affiliation": [{"@id": "https://ror.org/012a91z28", "@type": "Organization", "name": "Universidad de Zaragoza"}, {"@id": "https://ror.org/04eqgej32", "@type": "Organization", "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}], "familyName": "\u00c1lvarez", "givenName": "Pedro", "name": "\u00c1lvarez, Pedro"}, {"@id": "https://orcid.org/0000-0003-1272-0550", "@type": "Person", "affiliation": [{"@id": "https://ror.org/012a91z28", "@type": "Organization", "name": "Universidad de Zaragoza"}, {"@id": "https://ror.org/04eqgej32", "@type": "Organization", "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}, {"@id": "https://ror.org/01gm5f004", "@type": "Organization", "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine"}], "familyName": "Bail\u00f3n", "givenName": "Raquel", "name": "Bail\u00f3n, Raquel"}], "contentSize": "2.21 GB", "creator": [{"@id": "https://orcid.org/0009-0004-6021-696X", "@type": "Person", "affiliation": [{"@id": "https://ror.org/012a91z28", "@type": "Organization", "name": "Universidad de Zaragoza"}, {"@id": "https://ror.org/04eqgej32", "@type": "Organization", "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}], "familyName": "Su\u00e1rez-P\u00e9rez", "givenName": "Alexia", "name": "Su\u00e1rez-P\u00e9rez, Alexia"}, {"@id": "https://orcid.org/0000-0002-6584-7259", "@type": "Person", "affiliation": [{"@id": "https://ror.org/012a91z28", "@type": "Organization", "name": "Universidad de Zaragoza"}, {"@id": "https://ror.org/04eqgej32", "@type": "Organization", "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}], "familyName": "\u00c1lvarez", "givenName": "Pedro", "name": "\u00c1lvarez, Pedro"}, {"@id": "https://orcid.org/0000-0003-1272-0550", "@type": "Person", "affiliation": [{"@id": "https://ror.org/012a91z28", "@type": "Organization", "name": "Universidad de Zaragoza"}, {"@id": "https://ror.org/04eqgej32", "@type": "Organization", "name": "Instituto de Investigaci\u00f3n en Ingenier\u00eda de Arag\u00f3n"}, {"@id": "https://ror.org/01gm5f004", "@type": "Organization", "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine"}], "familyName": "Bail\u00f3n", "givenName": "Raquel", "name": "Bail\u00f3n, Raquel"}], "dateCreated": "2026-09-16T10:44:59.346176+00:00", "dateModified": "2026-11-30T11:41:53.124898+00:00", "datePublished": "2026-09-16", "description": "\u003cp\u003eSONATA is a dataset of physiological signals of interest for the study of emotions induced by music. These signals were acquired using multiple wearable and biomedical devices while participants listened to certain emotionally-labelled musical excerpts. The dataset includes electrocardiogram (ECG), electrodermal activity (EDA), respiration, photoplethysmogram (PPG), and temperature signals. These data provide a valuable resource for research in affective computing, particularly in the context of emotion recognition.\u003c/p\u003e", "distribution": [{"@type": "DataDownload", "contentUrl": "https://zenodo.org/api/records/22641079/files/SONATA.zip/content", "encodingFormat": "application/zip"}], "funding": [{"funder": {"@type": "Organization", "name": "State Research Agency, Ministry of Science and Innovation"}, "name": "Multimodal Strategies for Robust Health Monitoring with Biomarkers from Wearable Devices \u2013 A Step Towards Preventive Medicine (Bio-SHeRPaW) (PID2024-160041OB-I00)"}, {"funder": {"@type": "Organization", "name": "Aragonese Goverment"}, "name": "Strategic Research Group Projects Programme (BSICoS-T39_23R)"}, {"funder": {"@type": "Organization", "name": "Aragonese Government"}, "name": "Strategic Research Group Projects Programme (DisCo-T21_23R)"}], "identifier": "https://doi.org/10.5281/zenodo.22641079", "inLanguage": {"@type": "Language", "alternateName": "eng", "name": "English"}, "license": "https://creativecommons.org/licenses/by/4.0/legalcode", "measurementTechnique": "\u003ch2\u003eDesign of the experiment\u003c/h2\u003e\n\u003cp\u003eThe dataset was collected from 50 healthy participants (25 females and 25 males) aged between 18 and 40 years. Participants with a high level of formal musical training or with cardiovascular, neurological, or psychological disorders were excluded. The experimental protocol was approved by the Clinical Research Ethics Committee of Arag\u0026oacute;n (CEICA, protocol C.I. PI25/363), and all participants provided informed consent.\u003c/p\u003e\n\u003cp\u003eThe experiment was designed to investigate autonomic physiological responses to music-induced emotions in the Autonomic Nervous System (ANS). Eight musical excerpts, each lasting 2 minutes, were selected to represent the four quadrants of Russell\u0027s Circumplex Model of Affect, combining positive and negative valence with high and low arousal. Two musical excerpts were included for each emotional quadrant.\u003c/p\u003e\n\u003cp\u003eThe eight musical excerpts were selected according to their position within the valence\u0026ndash;arousal space. Songs 1\u0026ndash;4 corresponded to high-arousal conditions, whereas Songs 5\u0026ndash;8 corresponded to low-arousal conditions. Within each arousal level, two songs were associated with positive valence and two with negative valence, resulting in two musical excerpts for each quadrant of Russell\u0027s Circumplex Model of Affect. Specifically, Songs 1 and 2 represented high arousal and positive valence, Songs 3 and 4 represented high arousal and negative valence, Songs 5 and 6 represented low arousal and positive valence, and Songs 7 and 8 represented low arousal and negative valence.\u003c/p\u003e\n\u003cp\u003eThe selected musical excerpts were:\u003c/p\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eSong number\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSong\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eArousal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eValence\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003ctd\u003eEagles \u0026ndash; \u003cem\u003eLife in the Fast Lane\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003ctd\u003eGreen Day \u0026ndash; \u003cem\u003eStill Breathing\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003ctd\u003eAmon Amarth \u0026ndash; \u003cem\u003eDeceiver of the Gods\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003ctd\u003eTi\u0026euml;sto \u0026ndash; \u003cem\u003eMaximal Crazy (Radio Edit)\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eHigh\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003ctd\u003eFats Domino \u0026ndash; \u003cem\u003eAin\u0027t That a Shame\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003ctd\u003eCanned Heat \u0026ndash; \u003cem\u003eGoing Up the Country\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003ePositive\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003ctd\u003eGary Jules \u0026ndash; \u003cem\u003eMad World\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003ctd\u003eJohn Murphy \u0026ndash; \u003cem\u003eIn the House \u0026ndash; In a Heartbeat\u003c/em\u003e\u003c/td\u003e\n\u003ctd\u003eLow\u003c/td\u003e\n\u003ctd\u003eNegative\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eAfter the physiological sensors were placed and signal quality was verified, the experimental session started with a 2-minute baseline period consisting of whale sounds. Participants then listened to the musical stimuli in a randomized order. Ten different playlists were generated and randomly assigned to participants to minimize order effects. After each musical excerpt, participants had 15 seconds of silence to report the emotion they perceived by selecting one of the eight pictograms of the Pick-A-Mood model. This was followed by 30 seconds of whale sounds before the next musical stimulus. After the final song, an additional 2-minute whale-sound period was included to conclude the session.\u003c/p\u003e\n\u003cp\u003ePhysiological signals were simultaneously acquired using both medical-grade and wearable devices. The recorded modalities included electrocardiogram (ECG), photoplethysmogram (PPG), electrodermal activity (EDA), respiration and temperature.\u003c/p\u003e\n\u003ch2\u003eData acquisition devices and recorded signals\u003c/h2\u003e\n\u003ctable\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003cstrong\u003eDevice\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSignal\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSensor location\u003c/strong\u003e\u003c/th\u003e\n\u003cth\u003e\u003cstrong\u003eSampling frequency (Hz)\u003c/strong\u003e\u003c/th\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMAXREFDES103 Health Sensor Band\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eRight wrist\u003c/td\u003e\n\u003ctd\u003e256\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003ePolar Verity Sense\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft biceps\u003c/td\u003e\n\u003ctd\u003e55\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eReflective PPG\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eEmpatica (EmbracePlus)\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eLeft wrist\u003c/td\u003e\n\u003ctd\u003e64\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eECG (3 orthogonal leads)\u003c/td\u003e\n\u003ctd\u003eBody surface\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eEDA\u003c/td\u003e\n\u003ctd\u003eIndex and middle fingers, left hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eRight earlobe\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003ePPG\u003c/td\u003e\n\u003ctd\u003eIndex finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eTemperature\u003c/td\u003e\n\u003ctd\u003eRing finger, right hand\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003cstrong\u003eMedicom MTD ENCEPHALAN-EEGR-19/26\u003c/strong\u003e\u003c/td\u003e\n\u003ctd\u003eRespiration\u003c/td\u003e\n\u003ctd\u003eThoracic band\u003c/td\u003e\n\u003ctd\u003e250\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003ch2\u003eSignal preprocessing\u003c/h2\u003e\n\u003cp\u003eAll signals were initially resampled to a common sampling frequency of 500 Hz using Piecewise Cubic Hermite Interpolating Polynomial (PCHIP) interpolation. The Medicom recordings were used as the temporal reference for defining the beginning and end of the experiment.\u003c/p\u003e\n\u003ch4\u003e\u003cstrong\u003ePhotoplethysmogram (PPG)\u003c/strong\u003e\u003c/h4\u003e\n\u003cp\u003eFor the MAXREFDES103 and Empatica PPG recordings, signal polarity was first corrected because the acquired signals were inverted. Baseline drift was removed using a 6th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz. Subsequently, high-frequency noise was attenuated using a 6th-order Butterworth low-pass filter, with cutoff frequencies of 5 Hz for the MAXREFDES103 and 8 Hz for the Polar Verity Sense and Empatica.\u003c/p\u003e\n\u003cp\u003eMotion artifacts were detected using the Hjorth parameters (activity, mobility, and complexity), calculated from two different normalized representations of the PPG signal. Artifact detection was performed using overlapping windows of 4 seconds with a 3-second step, and corrupted windows were excluded from subsequent processing.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrocardiogram (ECG)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThree orthogonal ECG leads were recorded, and the one included in this dataset, corresponded to the Y axis.\u003c/p\u003e\n\u003cp\u003eBaseline wander was attenuated using a 4th-order Butterworth high-pass filter with a cutoff frequency of 0.5 Hz, while power-line interference was removed using a 4th-order notch filter at 50 Hz.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eRespiratory signal\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eThe respiratory signal was resample at 500 Hz. as it\u0027s already explained before.\u0026nbsp;\u0026nbsp;\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eElectrodermal activity (EDA)\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eHigh-frequency components of the EDA signal were attenuated using a 6th-order Butterworth low-pass filter with a cutoff frequency of 2 Hz. The filtering procedure was applied in both forward and reverse directions using zero-phase filtering, preventing phase distortion of the electrodermal responses.\u003c/p\u003e\n\u003ch2\u003eDataset Organization\u003c/h2\u003e\n\u003cp\u003eThe dataset is organized hierarchically by participant and musical stimulus. The main dataset directory contains one folder for each anonymized participant, identified by their corresponding participant number. Within each participant folder, the recordings are divided into eight subfolders, \u003cem\u003eSong1\u003c/em\u003e to \u003cem\u003eSong8\u003c/em\u003e, corresponding to the eight musical excerpts presented during the experimental protocol.\u003c/p\u003e\n\u003cp\u003eEach song folder contains the recordings acquired from the different physiological devices: \u003cem\u003eMedicom\u003c/em\u003e, \u003cem\u003ePolar\u003c/em\u003e, \u003cem\u003eEmpatica\u003c/em\u003e, and \u003cem\u003eMaxim\u003c/em\u003e. These folders correspond, respectively, to the Medicom MTD ENCEPHALAN-EEGR-19/26 system, the Polar Verity Sense sensor, the Empatica (EmbracePlus) device, and the MAXREFDES103 Health Sensor Band.\u003c/p\u003e\n\u003cp\u003eWithin each device folder, the corresponding physiological signals are stored in separate files according to the signals recorded by that device. Each signal file is provided in comma-separated format, with the first column representing the time axis and the second column containing the corresponding signal values.\u003c/p\u003e\n\u003cp\u003eThe dataset structure is summarized in \u003cem\u003eFiles\u003c/em\u003e section.\u0026nbsp;\u003c/p\u003e\n\u003ch2\u003eParticipant information\u003c/h2\u003e\n\u003cp\u003eIn addition to the physiological recordings, the dataset includes a file named \u003cem\u003eSONATA_participants.xlsx\u003c/em\u003e, which contains the age and gender for each anonymized participant.\u003c/p\u003e", "name": "SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music", "publisher": {"@type": "Organization", "name": "Zenodo"}, "size": "2.21 GB", "url": "https://zenodo.org/records/22641079", "version": "1.0"}</script>
+
+  <script src="/static/dist/js/invenio-app-rdm-landing-page-theme.e4f48acfe896a45d.js"></script>
+  <script src="/static/dist/js/4505.1fa430c57974ba8c.js"></script>
+<script src="/static/dist/js/5004.ec409fc123393cf1.js"></script>
+<script src="/static/dist/js/4272.3dffb887aaee45d3.js"></script>
+<script src="/static/dist/js/8397.655789bc2d7dcae6.js"></script>
+<script src="/static/dist/js/3557.a5f4a6a51cea6dd5.js"></script>
+<script src="/static/dist/js/6437.46da5e360f0692bd.js"></script>
+<script src="/static/dist/js/9530.0f8da12f3087534c.js"></script>
+<script src="/static/dist/js/3646.d9cec236bd11122d.js"></script>
+<script src="/static/dist/js/8193.55632994c48c98e5.js"></script>
+<script src="/static/dist/js/5729.ae9189d4fdd7c506.js"></script>
+<script src="/static/dist/js/9075.cb306f8a814ec34f.js"></script>
+<script src="/static/dist/js/6039.5e9e07adf4d1025d.js"></script>
+<script src="/static/dist/js/9002.3d942ffd0d8438d2.js"></script>
+<script src="/static/dist/js/1030.a18c86a4b69d7e4a.js"></script>
+<script src="/static/dist/js/invenio-app-rdm-landing-page.d60bb5bd7bd04f0a.js"></script>
+  <script src="/static/dist/js/previewer_theme.fd6f6c37bc32037b.js"></script>
+  <script src="/static/dist/js/zenodo-rdm-citations.441944f8d3f83b52.js"></script>
+  
+
+        <div class="ui container info message cookie-banner hidden">
+  <i class="close icon"></i>
+  <div>
+    <i aria-hidden="true" class="info icon"></i>
+    <p class="inline">This site uses cookies. Find out more on <a href="https://about.zenodo.org/cookie-policy">how we use cookies</a></p>
+  </div>
+  <div class="buttons">
+    <button class="ui button small primary" id="cookies-all">Accept all cookies</button>
+    <button class="ui button small" id="cookies-essential">Accept only essential cookies</button>
+  </div>
+</div>
+
+<script>
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['requireCookieConsent']);
+
+  (function() {
+    var u="https://webanalytics.web.cern.ch/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '366']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+
+  const cookieConsent = document.cookie
+    .split("; ")
+    .find((row) => row.startsWith("cookie_consent="))
+    ?.split("=")[1];
+
+  if (cookieConsent) {
+    if (cookieConsent === "all") {
+      matomo();
+    }
+  } else {
+    document.querySelector(".cookie-banner").classList.remove("hidden")
+    _paq.push(['forgetConsentGiven']);
+  }
+
+  $('.cookie-banner .close')
+    .on('click', function () {
+      $(this)
+        .closest('.message')
+        .transition('fade');
+      setCookie("cookie_consent","essential");
+    });
+
+  $('#cookies-essential')
+    .on('click', function () {
+      $(this)
+        .closest('.message')
+        .transition('fade');
+      setCookie("cookie_consent","essential");
+    });
+
+  $('#cookies-all')
+    .on('click', function () {
+      $(this)
+        .closest('.message')
+        .transition('fade');
+      setCookie("cookie_consent","all");
+      _paq.push(['rememberCookieConsentGiven']);
+      matomo();
+    });
+
+  function matomo() {
+    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+  }
+
+  function setCookie(cname, cvalue) {
+    var d = new Date();
+    d.setTime(d.getTime() + (365 * 24 * 60 * 60 * 1000)); // one year
+    var expires = "expires=" + d.toUTCString();
+    var cookie = cname + "=" + cvalue + ";" + expires + ";"
+    cookie += "Domain=zenodo.org;Path=/;SameSite=None; Secure";
+    document.cookie = cookie;
+  }
+</script>
+  </body>
+</html>

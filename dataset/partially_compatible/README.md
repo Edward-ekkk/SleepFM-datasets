@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3858 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round009/README.md)。卡片数不是原始记录数。
+归档保留 3859 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round010/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -23,6 +23,7 @@
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](neonatal_robin/README.md) | 0 | 新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。 |
 | [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](github_1359042545/README.md) | 0 | 原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件 |
 | [Controlled CPAP pressure flow and circumference](CPAP_CIRCUMFERENCE30/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
+| [Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"](DC-f6e10cc88fb3/README.md) | 0 | 15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](DC-2014db51eba6/README.md) | 0 | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [lisa-st19/dataset-bistable-resp](GH_1112971838/README.md) | 0 | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |
@@ -40,6 +41,7 @@
 | [Respiratory Rythm Phases Classifiction Dataset](DC-6058989292ce/README.md) | 0 | 46 原始/标签对已核；时间支持未定，缺四路和临床事件 |
 | [RichSleep](RICHSLEEP/README.md) | 0 | 没有已准入的原生呼吸事件真值；分期起点和长度亦未完成证明。 |
 | [Sleep-EDF Database Expanded](SLEEP_EDF/README.md) | 0 | 3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件 |
+| [SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music](DC-6de02f22ce1c/README.md) | 0 | 3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |
 | [WoW - Wearable Respiration Monitoring Dataset](WOW_RESPIRATION/README.md) | 0 | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |
 

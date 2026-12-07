@@ -57,25 +57,25 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "RUNNING_CONTINUOUS_COLLECTION",
-  "current_round": "round010/WORKLIST.json",
+  "current_round": "round011/WORKLIST.json",
   "application_goal_status_observed": "paused",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round009/SUMMARY.json",
+  "latest_completed_round": "round010/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "RSA_TOOLBOX_HUMAN",
-      "action": "Download CC-BY human nasal respiration/ECG original excerpts; verify actual 15 records, 1 kHz clock and native numeric columns; keep rat data separate."
+      "source": "FANTASIA",
+      "action": "Verify fixed first/middle/last native long respiration records, age groups, WFDB 16/212 decoding and heartbeat labels; no clinical apnea assumption."
     },
     {
       "priority": 2,
-      "source": "SONATA",
-      "action": "Inspect 2.37 GB official ZIP via bounded range or author per-file release; select three respiration examples before bulk and within available disk."
+      "source": "VISIBLE_THERMAL_APNEA_STUDY",
+      "action": "Trace original paper appendix or repository; distinguish instructed breath holding from clinically scored sleep events; stop if no public raw release."
     },
     {
       "priority": 3,
-      "source": "NEURAL_BREATHING",
-      "action": "Check whether deposited results contain original respiratory waveforms; do not substitute statistics/maps for raw recordings."
+      "source": "PUBLIC_RESPIRATION_SOURCE_SEARCH",
+      "action": "Continue institutional/author repositories, prioritize sensor provenance and real missingness; keep processed summaries and native raw acquisitions separate."
     }
   ],
   "deferred_for_new_evidence": [
@@ -100,5 +100,5 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round009/SUMMARY.json"
+  "latest_checkpoint": "round010/SUMMARY.json"
 }

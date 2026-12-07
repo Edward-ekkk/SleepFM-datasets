@@ -1,36 +1,36 @@
-# SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music
+# SONATA — paired medical and wearable device exports
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：固定抽取 3 个参与者/曲目、33 个配对信号 CSV 和 1 个参与者表；均为作者处理后的导出，不能直接用于当前 TimeBase 事件监督。**
 
-| 项目 | 当前记录 |
+[Zenodo 原始发布](https://zenodo.org/records/22641079)，DOI 10.5281/zenodo.22641079，v1.0，CC-BY-4.0。Alexia Suárez-Pérez、Pedro Álvarez、Raquel Bailón，Universidad de Zaragoza 等机构。
+
+| 项目 | 采集与核查 |
 |---|---|
-| 来源标识 | `DC-6de02f22ce1c` |
-| 条目类型 | `non_dataset_or_derivative_search_hit`；不是独立队列数量证明 |
-| 尚缺条件 | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 全库背景 | 50 名健康成人、8 段情绪音乐任务；压缩目录实际有 400 个呼吸文件，不能说全库已经下载 |
+| 固定抽样 | 按原 ID 数值和曲目排序，取首/中/末呼吸文件，再取同段全部设备；实际为 1/Song1、27/Song1、51/Song8，ID 不强行重编号 |
+| 本次模态 | 每段 11 文件，含胸带呼吸、ECG、不同部位 PPG、EDA 和温度；Medicom、Empatica、Maxim、Polar 配对 |
+| 呼吸传感器 | Medicom MTD ENCEPHALAN-EEGR-19/26 胸带，硬件 250 Hz；没有气流、SpO2、独立腹带 |
+| 采样差异 | 原硬件 Medicom 250、Empatica 64、Maxim 256、Polar 55 Hz；作者统一 PCHIP 插值为 500 Hz，不能称为原生 500 Hz |
+| 实际数组 | 33 个 CSV 均 60000 行、时间/数值两列，时间 0–119.998 秒；每段 11 路的发布时刻完全相同，时差约 0.002 秒 |
+| 缺失 | 5 个 PPG 导出含非有限值，比例约 7.358%–20.833%；保留 NaN，不填零，不混成阴性事件 |
 
-## 来源与访问
+官方说明 PPG 已滤波并按作者算法剔除伪迹；这些导出适合研究处理后设备差异及缺失输入，不能据此认定原始设备真实掉线/削顶。发布时轴相同也不证明原始硬件零漂移。只有算法处理后的数值，没有人工睡眠呼吸事件或原始硬件波形。
 
-- [来源入口 1](https://zenodo.org/doi/10.5281/zenodo.22641079)
+## 获取、去重与计数
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+没有下载整个 2.37 GB ZIP。HTTP Range 支持完整成员获取，但站点不提供 ETag；本次以固定 Zenodo 版本、前后文件 ID/体积/官方 checksum 不变和全部所选成员 CRC 为依据，并保存逐文件 SHA256。**整包 MD5 未验证。** 初次工具将“缺 ETag”报成 entity changed，后续诊断已澄清，未观察到实际文件变化。
 
-## 通道、标签、时间轴和可用性
+同一人/曲目的 11 个模态只算一组处理后导出。精确数值重复结果见审计；原生独立硬件记录新增、严格训练夜和临床监督窗口均为 0，完整训练集去重未完成。参与者工作簿仅完成容器 CRC，本轮没有把其每个临床字段宣称为已核。未运行 TimeBase。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 文件与读取
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+所选完整文件在 data/，保留作者层级，Git LFS 保存内容。[清单与哈希](PAYLOADS.json)。
 
-## 已有逐项结论
+```python
+from dataset.scripts.sonata_native_reader import read_sonata_csv
+r = read_sonata_csv('dataset/partially_compatible/DC-6de02f22ce1c/data/1/Song1/Medicom/RESP_medicom_1_S1.csv')
+# hardware_sampling_hz = 250；published_resampled_hz = 500。
+# published_time_seconds 和缺失值原样返回。
+```
 
-- **outside_sleep_scope**：No sleep/apnea/drowsiness terms found in official title/description; review only for general signal pretraining.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[固定抽样](../../catalog/two_tier/round010/SONATA_pilot_selection.json) · [逐文件/配对审计](../../catalog/two_tier/round010/SONATA_native_audit.json) · [官方方法快照](../../catalog/two_tier/round010/SONATA_primary_page.html) · [来源身份](metadata.json)
