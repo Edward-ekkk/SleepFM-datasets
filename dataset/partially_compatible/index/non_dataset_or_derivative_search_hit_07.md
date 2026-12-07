@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Raw 60-GHz FMCW radar recordings with a finger-PPG reference for contactless heart-rate and respiration monitoring](../DC-868ff3480f58/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [raw data - Obstructive Sleep Apnea and the Risk of Overall and 21 Specific Types of Cancer: A Multivariable Mendelian Randomization Study](../ZENODO_SOURCE_15403554/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [raw data for manuscript entitled CORRELATION BETWEEN STRESS, SLEEP QUALITY, BMI, PHYSICAL ACTIVITY, DIETARY HABIT WITH CARDIORESPIRATORY FITNESS AMONG MEDICAL STUDENTS](../FIGSHARE_SOURCE_20363112/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Raw database and statistical analysis results: STOP-Bang in adults with Down syndrome](../FIGSHARE_9788903/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [Sleep transition raw and result data](../SLEEP_TRANSITION_ANNOTATION_EXPORT/README.md) | 仅来源清单/衍生物审查，未新增当前模型可监督原始夜 |
 | [Sleep-Analysis](../github_602161249/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Sleep-and-Lifestyle-Dataset](../github_728400504/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Sleep-Apnea-Detection-By-DL-Algorithm-Without Any Optimization](../github_729875420/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

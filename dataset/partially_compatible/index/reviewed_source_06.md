@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Oral Sensorimotor Function and Polysomnographic Parameters in Obstructive Sleep Apnea: A Scoping Review](../OSF_QWV2Z/README.md) | 来源或模型适配证据未完成核查 |
+| [Ordinal Sleep Depth - Data and Code](../DC-5be2971ed1dd/README.md) | 访问或资质条件未满足 |
 | [OSA (Huifu Li)](../FIGSHARE_OSA_26503255/README.md) | 来源或模型适配证据未完成核查 |
 | [OSA and memory performance in older adults: test materials](../OSF_9P7ZN/README.md) | 来源或模型适配证据未完成核查 |
 | [OSA cognitive impairment by sex: CIMA-Q study materials](../OSF_TVNFW/README.md) | 来源或模型适配证据未完成核查 |
@@ -146,11 +148,9 @@
 | [Respiratory Mandibular Movement Signals Reliably Identify Obstructive Hypopnea Events During Sleep](../PRIMARY285_NAMUR_2019_OEP_MM/README.md) | 来源或模型适配证据未完成核查 |
 | [Respiratory measurements, respiratory symptoms, and quality of life in ALS: results from the REVEALS study](../ALS_REVEALS_SUPPLEMENT/README.md) | 通道不齐或没有四通道发布证据 |
 | [Respiratory Rate Monitoring And Sleep Apnea Alert System With Automatic Airflow Activation](../ROUTE252_ZENODO_23311716/README.md) | 来源或模型适配证据未完成核查 |
-| [Respiratory Rythm Phases Classifiction Dataset](../DC-6058989292ce/README.md) | 来源或模型适配证据未完成核查 |
 | [ResSleepNet four public MAT examples](../RESSLEEPNET_DEMO4/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [Resting-State EEG Dataset for Depression and Healthy Controls](../DC-e3ed57865575/README.md) | 通道不齐或没有四通道发布证据 |
 | [Resting-State EEG Dataset for Depression and Healthy Controls with BDI & MOCA Score](../DC-c60ba7564dd1/README.md) | 通道不齐或没有四通道发布证据 |
 | [Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks](../PPG_SSTD_260800943/README.md) | 来源或模型适配证据未完成核查 |
 | [Retrospective Analysis of Sleep in Pediatric cohorts](../RASP/README.md) | 来源或模型适配证据未完成核查 |
 | [RezaSadeghiWSU/nsrr](../SOURCE_RezaSadeghiWSU_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [RF polysomnography respiration study, 20 source days](../RF_PSG20/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |

@@ -454,5 +454,54 @@
       "strict_training_nights_added": 0
     },
     "readme_markdown": "# 控制呼吸与自主神经调制：仅汇总表\n\n**部分符合／统计资料：作者发布表格已下载核查，但没有原始波形，不计原始记录或训练夜。**\n\n[Zenodo 原始来源](https://zenodo.org/records/12806431)，DOI 10.5281/zenodo.12806431，CC0。作者 Agnieszka Uryga、Monika Najdek、Mikołaj Najda、Piotr Urbański、Cyprian Mataczyński、Teodor Buchner，主要来自弗罗茨瓦夫理工大学。\n\n作者研究 34 名健康成人的控制呼吸，说明提到 CNAP/Finapres 血压设备及经鼻导管的 Nonin RespSense CO2 监护。实际公开文件 `baza_nonlinear.csv` 只有 34 行、27 列汇总参数；不能把实验设备说明当成已公开这些设备的连续波形。\n\n| 项目 | 文件核查 |\n|---|---|\n| 原件 | 10,239 字节；官方 MD5、本地 SHA256 通过 |\n| 内容 | 不同呼吸节律下的血压、末呼气 CO2、心率及统计指标；CNAP 19 行、Finapres NOVA 15 行 |\n| 格式 | 分号分列、小数逗号；数值字段全部可读，保留原 CSV |\n| 时间/标签 | 无逐点时间轴、无人工睡眠分期或呼吸事件 |\n| 用途 | 实验背景与汇总统计参考，不能进行波形、窗口或整夜 AHI 实验 |\n| 计数 | 取得原始发布表 1 份；原始波形记录、事件窗口、严格训练夜均为 0 |\n\n文件位于 `data/baza_nonlinear.csv`；[文件清单](PAYLOADS.json)。使用 `read_controlled_breathing_stats(path)` 读取，返回的 `signals` 与 `sample_time` 均为 None。\n\n[表格核查](../../catalog/two_tier/round007/CONTROLLED_BREATHING_table_audit.json) · [读取器](../../scripts/controlled_breathing_stats_reader.py) · [返回目录](../README.md)\n"
+  },
+  "DC-6058989292ce": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "46 原始/标签对已核；时间支持未定，缺四路和临床事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round008",
+      "evidence": [
+        "GDANSK_native_audit.json",
+        "GDANSK_label_semantics_evidence.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Gdańsk Respiratory Rhythm Phases Classification\n\n**部分符合：46 组原始传感器/标签文件均可读；原始波形与相位标签的时间支持仍须核实，不能直接用于 TimeBase 呼吸事件训练。**\n\n[大学原始仓库](https://mostwiedzy.pl/en/open-research-data/respiratory-rythm-phases-classifiction-dataset,40910301641618-0) · DOI 10.34808/ray2-4g53 · [论文](https://doi.org/10.1038/s41597-025-04625-5)。CC0；本轮官方文件可以直接下载，替代此前访问失败状态。\n\n| 项目 | 实际核查 |\n|---|---|\n| 采集 | Gdańsk University of Technology；作者报告 3 人、张力计和两类加速度计；受控呼吸动作、咳嗽及暂停，不是睡眠 PSG |\n| 原件 | 完整 27,027,204 字节 ZIP 通过发布者 multipart ETag 和所有成员 CRC；GitHub 只发布唯一的 data 子树 92 文件 |\n| 数量 | 46 原始 CSV + 46 标签 TXT；包含同步传感器及处理版本，不能计成 46 人或 46 独立睡眠夜 |\n| 波形 | 12 个 iNode 加速度记录标称 25 Hz；11 个 WitMotion 加速度及 23 个张力计记录标称 10 Hz；单条实际跨度 120.449–603.920 秒 |\n| 时钟 | 46 个原始及标签时间轴均严格递增；保留逐点不等间隔时间，标称频率不用于替换时间戳 |\n| 标签 | 处理后数值、相位码、时间三列；原码 -1、0、1、2、999 全保留；999 为来源噪声标记，不等于设备掉线或削顶真值 |\n| 关键缺项 | 没有气流/SpO2/独立胸腹带四路，没有人工睡眠 apnea/hypopnea 起止及分期 |\n| 当前用途 | 原生呼吸运动、采样不均匀、相位/噪声方法研究；训练前须另核相位时钟及标签产生方式 |\n\n## 时间与标签为什么暂不直接配给原始采样点\n\n46 个标签序列都比原始序列短。44 个标签时间表对应原时间表前缀；另外 2 个原 CSV 无表头，标签时间表从原始第 2 点开始。读取器明确识别这两个文件并保留真正的第 1 个样本。\n\n所附代码采用 valid 平滑、滑窗归一化，写标签时使用原时间表前缀；另有自动标注、模型标注、人工修改及按 0.1 秒最近时间转移标签的路径。代码证据提示处理后数值的时间支持可能不同于同一行原始值，但尚不能确认每个文件的全部处理来源，也未做物理时延修正。因此原始波形、处理后波形及来源标签分别返回，标签映射统一保持 HOLD，不自动平移、补尾或构造临床阴性窗口。\n\n## 去重与可用计数\n\n代码目录重复保存了同一套 92 文件；这些镜像不再上传、不再计数。46 个完整原始时间/数值数组没有精确重复，但这不证明独立受试者或无裁剪/时移重叠。作者宣称同步的传感器仍按配对模态处理，完整训练集去重未完成。\n\n本批新增严格训练夜、事件监督时长和窗口均为 0；没有运行 TimeBase 或新增 AHI ACC。\n\n## 文件与读取\n\n原件在本目录 data/，Git LFS 保存内容。[PAYLOADS.json](PAYLOADS.json) 列出每个文件、哈希及来源。压缩包中的应用程序、密钥库及代码数据镜像不属于发布数据子集。\n\n```python\nfrom dataset.scripts.gdansk_rhythm_native_reader import read_gdansk_pair\nr = read_gdansk_pair(\n    'dataset/partially_compatible/DC-6058989292ce',\n    'data/inode_acc/raw/acc_normal.csv')\n# raw_values / source_raw_time_seconds 为原始数据。\n# source_normalized_values / source_phase_labels 使用自己的来源时间表。\n# apnea_event_truth is None；不生成未经核实的四通道或事件窗口。\n```\n\n[46 组逐条审计](../../catalog/two_tier/round008/GDANSK_native_audit.json) · [处理代码证据](../../catalog/two_tier/round008/GDANSK_label_semantics_evidence.json) · [读取验证](../../catalog/two_tier/round008/READER_VERIFICATION.json) · [来源身份](metadata.json)\n"
+  },
+  "DC-1d8b0cc669c3": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "来源描述可参考；实际公开下载失败，未计入波形库存"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round008",
+      "evidence": [
+        "DRYAD_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Respiration shapes response speed and accuracy with a systematic time lag\n\n**部分符合、仅元数据已核；本轮文件下载被站点拒绝，不能写成已取得热敏原始波形。**\n\n[Dryad 数据页](https://datadryad.org/dataset/doi:10.5061/dryad.4mw6m90mz) · [论文](https://doi.org/10.1098/rspb.2024.2566)。官方元数据为 CC0，最新核对版本 346505（v6），20 个文件约 424.8 MB。\n\n论文采用面罩内热敏电阻与 BioSemi 采集，属于清醒行为实验。来源 README 描述的是复现实验的处理后 trial/phase 数据，不能根据论文设备清单推断 MAT 包里含连续原始热敏波形。12 个实验的参与人数不可直接累计为独立睡眠夜。\n\n计划固定读取 README、代码及 Dataset_1/7/12 三个小 MAT。实际官方 API 文件路由返回 401，公开页面文件下载路由返回 403，因此没有取得这些文件；约 374 MB 的 Alignment_data 是对齐及替代统计材料，未盲目下载。保留访问回执后切换来源，不重复耗时尝试同一路由。\n\n缺四通道、人工睡眠呼吸事件及原始文件验证。当前可用于追溯热敏采集文献，尚不能用于波形实验。新增原始记录、有效事件时长、监督窗口和严格准入均为 0；未做训练集波形去重。只有公开下载路径恢复或有新原始发布证据时再打开下载任务。\n\n[官方元数据](../../catalog/two_tier/round008/DRYAD_THERMISTOR_primary.json) · [版本/文件清单](../../catalog/two_tier/round008/DRYAD_THERMISTOR_files.json) · [下载回执](../../catalog/two_tier/round008/DRYAD_download_manifest.json) · [来源身份](metadata.json)\n"
+  },
+  "MENDELEY_THERMISTOR7": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "来源描述可参考；实际公开下载失败，未计入波形库存"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round008",
+      "evidence": [
+        "MENDELEY_THERMISTOR7_access_issue.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Acupuncture impedance and thermistor respiration — seven participants\n\n**部分符合、待原件验证；当前仅确认来源描述，实际文件未下载。**\n\n[作者 Mendeley Data V1](https://data.mendeley.com/datasets/xzjbv2h943/1)，DOI 10.17632/xzjbv2h943.1，Fletcher Kovich。官方来源标注 CC-BY-4.0；研究描述 7 名清醒参与者，鼻部热敏和阻抗分别记录，标称 1 kHz。\n\n这是热敏测量条件的候选来源，不是睡眠 PSG。说明中的指端血氧仪每 10 秒记录的是脉率，不能据此认定发布了连续 SpO2。没有已核四通道、人工睡眠 apnea/hypopnea 或整夜睡眠时间；不对原研究医疗效用作推断。\n\n本轮官方 API 与页面下载访问返回 403；保留访问问题，停止重复同一路由。尚未看到实际波形格式、采样时钟、长度和标注。7 人是作者报告人数，不是本库新增 7 条可用原始记录；严格准入、监督时长、窗口均为 0，训练集去重未完成。\n\n[访问回执](../../catalog/two_tier/round008/MENDELEY_THERMISTOR7_access_issue.json) · [来源身份](metadata.json)\n"
   }
 }

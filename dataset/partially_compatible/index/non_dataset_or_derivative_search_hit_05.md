@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [juanmanueldaza/apnea](../github_575619432/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Judeeme/Real-time-Sleep-Apnoea-Project](../github_1076781766/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [JudyTrangNg/Sleep-related-Respiratory-Events-Classification](../SOURCE_JudyTrangNg_Sleep-related-Respiratory-Events-Classification/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [jussara](../github_1003597118/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [NightCanary](../github_1261909645/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Niloy333/Wearanize_plus](../SOURCE_Niloy333_Wearanize_plus/README.md) | 包含别名/重复发布，不能计新增记录；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [nishanth-p-s/sleep_stage_prediction](../github_1451409644/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [NJP6969/Sleep-apnea-ML](../SOURCE_NJP6969_Sleep-apnea-ML/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

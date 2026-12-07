@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3857 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round007/README.md)。卡片数不是原始记录数。
+归档保留 3858 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round008/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -35,6 +35,7 @@
 | [Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological](respiration_insomnia/README.md) | 0 | 历史严格监督因时钟依据不足暂停；后续 66 夜条件性对齐分析是单独实验，不能自动替代严格准入。 |
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](SIM_APNOEA/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Respiratory Dataset from Three Different Wearable Belt Sensors Across Five Breathing Activities](THREE_BELT_RESPIRATION/README.md) | 0 | 104 原始三带工作簿全核；无实测时间戳/睡眠事件，2 份身份或组别标签待核 |
+| [Respiratory Rythm Phases Classifiction Dataset](DC-6058989292ce/README.md) | 0 | 46 原始/标签对已核；时间支持未定，缺四路和临床事件 |
 | [RichSleep](RICHSLEEP/README.md) | 0 | 没有已准入的原生呼吸事件真值；分期起点和长度亦未完成证明。 |
 | [Sleep-EDF Database Expanded](SLEEP_EDF/README.md) | 0 | 3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |

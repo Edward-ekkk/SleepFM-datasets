@@ -57,25 +57,25 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "RUNNING_CONTINUOUS_COLLECTION",
-  "current_round": "round008/WORKLIST.json",
+  "current_round": "round009/WORKLIST.json",
   "application_goal_status_observed": "paused",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round007/SUMMARY.json",
+  "latest_completed_round": "round008/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "DRYAD_THERMISTOR",
-      "action": "Read source README and fixed small MAT pilots; distinguish processed trial/phase arrays from continuous original thermistor; no 374 MB statistics download."
+      "source": "MARSH",
+      "action": "Download official thermistor/impedance/ECG/PPG release; inspect native clocks and breath-mark provenance, recover useful previously excluded data."
     },
     {
       "priority": 2,
-      "source": "GDANSK_RESPIRATORY_RHYTHM",
-      "action": "Inspect institutional original release, rights and per-point noise/phase label provenance; paired sensors not independent recordings."
+      "source": "RESPIRATION_PERCEPTUAL_REVERSALS",
+      "action": "Inspect Zenodo 17868201 primary metadata and smallest fixed pilots; distinguish native respiratory waveforms from processed behavioral arrays."
     },
     {
       "priority": 3,
-      "source": "MENDELEY_THERMISTOR7",
-      "action": "Check original thermal source and file formats; no medical efficacy inference or full quartet assumption from device list."
+      "source": "PRIMARY_SOURCE_SEARCH",
+      "action": "Continue paper/institutional search for real acquisition faults, paired airflow, or independently scored sleep events; screen before bulk download."
     }
   ],
   "deferred_for_new_evidence": [
@@ -100,5 +100,5 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round007/SUMMARY.json"
+  "latest_checkpoint": "round008/SUMMARY.json"
 }

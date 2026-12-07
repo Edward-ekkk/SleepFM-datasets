@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round007](round007/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round008](round008/README.md)。每个批次是检查点，不是停工点。
 
-1. **DRYAD_THERMISTOR**：Read source README and fixed small MAT pilots; distinguish processed trial/phase arrays from continuous original thermistor; no 374 MB statistics download.
-2. **GDANSK_RESPIRATORY_RHYTHM**：Inspect institutional original release, rights and per-point noise/phase label provenance; paired sensors not independent recordings.
-3. **MENDELEY_THERMISTOR7**：Check original thermal source and file formats; no medical efficacy inference or full quartet assumption from device list.
+1. **MARSH**：Download official thermistor/impedance/ECG/PPG release; inspect native clocks and breath-mark provenance, recover useful previously excluded data.
+2. **RESPIRATION_PERCEPTUAL_REVERSALS**：Inspect Zenodo 17868201 primary metadata and smallest fixed pilots; distinguish native respiratory waveforms from processed behavioral arrays.
+3. **PRIMARY_SOURCE_SEARCH**：Continue paper/institutional search for real acquisition faults, paired airflow, or independently scored sleep events; screen before bulk download.
 
 ## 运行与发布状态
 

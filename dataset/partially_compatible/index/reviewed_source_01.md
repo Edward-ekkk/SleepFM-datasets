@@ -44,6 +44,7 @@
 | [AboSaree/Signal-Viewer](../SOURCE_AboSaree_Signal-Viewer/README.md) | 来源或模型适配证据未完成核查 |
 | [abrinkk/SleepAge](../SOURCE_abrinkk_SleepAge/README.md) | 来源或模型适配证据未完成核查 |
 | [acca90/motion-video-polysomnography](../SOURCE_acca90_motion-video-polysomnography/README.md) | 来源或模型适配证据未完成核查 |
+| [Acupuncture impedance and thermistor respiration — seven participants](../MENDELEY_THERMISTOR7/README.md) | 来源描述可参考；实际公开下载失败，未计入波形库存 |
 | [Additional file 1 of Peripheral arterial tonometry versus polysomnography in suspected obstructive sleep apnoea](../FIGSHARE_SOURCE_26605960/README.md) | 来源或模型适配证据未完成核查 |
 | [ADI-KRISH/DEEPPSG-polysomnography-classification](../SOURCE_ADI-KRISH_DEEPPSG-polysomnography-classification/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Adil186/chin-emg-osa-severity](../SOURCE_Adil186_chin-emg-osa-severity/README.md) | 访问或资质条件未满足；包含别名/重复发布，不能计新增记录 |
@@ -153,4 +154,3 @@
 | [bethalianovike/RBD-Sleep-Detection](../SOURCE_bethalianovike_RBD-Sleep-Detection/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [bharathh1510/Sleep_Stage_Analysis](../bharathh1510_Sleep_Stage_Analysis/README.md) | 通道不齐或没有四通道发布证据 |
 | [BIDSLabUMass/SLAMSS-IFS](../GITHUB-BIDSLabUMass_SLAMSS-IFS/README.md) | 来源或模型适配证据未完成核查 |
-| [Bimbara28/Sleep-Apnea-and-Pulse-Oximetry](../SOURCE_Bimbara28_Sleep-Apnea-and-Pulse-Oximetry/README.md) | 来源或模型适配证据未完成核查 |

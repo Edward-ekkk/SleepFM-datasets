@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Bimbara28/Sleep-Apnea-and-Pulse-Oximetry](../SOURCE_Bimbara28_Sleep-Apnea-and-Pulse-Oximetry/README.md) | 来源或模型适配证据未完成核查 |
 | [BioSignal Challenge 2024, Czech NIMH annotated sleep apnea recordings](../PRIMARY278_KLECANY_BIOSIGNAL/README.md) | 来源或模型适配证据未完成核查 |
 | [biring/psg-ml-classifier](../SOURCE_biring_psg-ml-classifier/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Blunted event-locked sleep-depth dynamics around arousals in obstructive sleep apnea](../SLEEP_DEPTH_AROUSAL_DERIVATIVES/README.md) | 来源或模型适配证据未完成核查 |
@@ -106,6 +107,7 @@
 | [Data from: Age, gender, neck circumference, and Epworth sleepiness scale do not predict obstructive sleep apnea (OSA) in moderate to severe chronic obstructive pulmonary disease (COPD): the challenge to predict OSA in advanced COPD](../COPD_OSA_STATISTICAL_OUTPUTS/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Determinants for adherence to continuous positive airway pressure therapy in obstructive sleep apnea](../DRYAD_0DQ86/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Modifying maternal sleep position in the third trimester of pregnancy with positional therapy: a randomized pilot trial](../DC-68117bf9df53/README.md) | 来源或模型适配证据未完成核查 |
+| [Data from: Respiration shapes response speed and accuracy with a systematic time lag](../DC-1d8b0cc669c3/README.md) | 来源描述可参考；实际公开下载失败，未计入波形库存 |
 | [Data from: Sleep disordered breathing is associated with brain vascular reactivity in spinal cord injury](../SCI_VASCULAR_REACTIVITY_SUPPLEMENTS/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Sleep disorders in anti-NMDAR encephalitis](../DC-95311ed3257e/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Sleep-disordered breathing among patients admitted for inpatient video-EEG monitoring](../INPATIENT_VIDEO_EEG_SDB/README.md) | 来源或模型适配证据未完成核查 |
@@ -152,5 +154,3 @@
 | [Detection of Respiratory Events during Polysomnography: Nasal-Oral Pressure Sensor Versus Thermocouple Airflow Sensor](../PRIMARY278_ITASAKA_AKITA/README.md) | 来源或模型适配证据未完成核查 |
 | [Determinants of physical activity in newly diagnosed Obstructive Sleep Apnea patients: Testing the Health Action Process Approach](../OSF_GYXS3/README.md) | 来源或模型适配证据未完成核查 |
 | [devangk003/Nidra](../GITHUB-devangk003_Nidra/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Development of a long-term AI-enabled monitoring device using reliable non-contact sensors for sleep apnea](../RADAR_111334/README.md) | 来源或模型适配证据未完成核查 |
-| [Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter](../PHONE_OXIMETER_CHILDREN/README.md) | 通道不齐或没有四通道发布证据；时间对齐未通过 |

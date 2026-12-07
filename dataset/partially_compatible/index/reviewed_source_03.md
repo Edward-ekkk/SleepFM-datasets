@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Development of a long-term AI-enabled monitoring device using reliable non-contact sensors for sleep apnea](../RADAR_111334/README.md) | 来源或模型适配证据未完成核查 |
+| [Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter](../PHONE_OXIMETER_CHILDREN/README.md) | 通道不齐或没有四通道发布证据；时间对齐未通过 |
 | [devhliu/snet-plugin](../SOURCE_devhliu_snet-plugin/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [DevisGit18/sleep-apnea-detection](../SOURCE_DevisGit18_sleep-apnea-detection/README.md) | 来源或模型适配证据未完成核查 |
 | [devyanshagrawal/Sleep-Apnea-Detection](../SOURCE_devyanshagrawal_Sleep-Apnea-Detection/README.md) | 来源或模型适配证据未完成核查 |
@@ -152,5 +154,3 @@
 | [hengley/CAISR-App](../GITHUB-hengley_CAISR-App/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [henryjacobson/Capstone-EveRest](../SOURCE_henryjacobson_Capstone-EveRest/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Heterogeneous Datasets for TinyUStaging](../TINYUSTAGING/README.md) | 来源或模型适配证据未完成核查 |
-| [HFUT ROSA radar study: graph contrastive clustering](../ROSA_HFUT_GAGCC/README.md) | 来源或模型适配证据未完成核查 |
-| [High Loop Gain data and code, BDSP version 2.0](../PRIMARY274_BDSP_HLG_V2/README.md) | 访问或资质条件未满足 |

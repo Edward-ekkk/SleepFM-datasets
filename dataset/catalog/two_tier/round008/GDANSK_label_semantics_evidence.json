@@ -1,0 +1,68 @@
+{
+  "status": "SOURCE_PROVENANCE_REVIEWED_RAW_LABEL_ALIGNMENT_HOLD",
+  "sources": [
+    {
+      "archive_member": "code/brp-ml-model-main/scripts/normalization.py",
+      "sha256": "2ecfbc930bad010e4e816ba71c696dc42dde43f28c4c550a03bff11e18179d90",
+      "line_range": [
+        15,
+        30
+      ],
+      "review_finding": "Valid moving average shortens data. Rolling normalization outputs the last sample of the preceding window; its time support differs from raw row i.",
+      "author_code_executed": false
+    },
+    {
+      "archive_member": "code/brp-ml-model-main/scripts/categorise_automatically.py",
+      "sha256": "a7ed5040cd708c5d69d7ea55b078656a18fa3c30d902de1e01db45c5563af681",
+      "line_range": [
+        74,
+        110
+      ],
+      "review_finding": "Writer pairs transformed values with the original times prefix; no smoothing time-centre correction is shown.",
+      "author_code_executed": false
+    },
+    {
+      "archive_member": "code/brp-ml-model-main/scripts/categorise_by_model.py",
+      "sha256": "dac91c2b7a4362e316527ce97d831b3b2a64b16041be867774294415e0952100",
+      "line_range": [
+        20,
+        69
+      ],
+      "review_finding": "Model-based label path also shortens data, with no explicit provenance selecting this route per file.",
+      "author_code_executed": false
+    },
+    {
+      "archive_member": "code/brp-ml-model-main/scripts/load_data.py",
+      "sha256": "e32a4bec1dc30dc4807b963f25e954c3b5a76b63b8b79348f15be967a6b8a21a",
+      "line_range": [
+        7,
+        16
+      ],
+      "review_finding": "Author loader always skips the first CSV line; our reader preserves the real first row of the two headerless files.",
+      "author_code_executed": false
+    },
+    {
+      "archive_member": "code/brp-ml-model-main/scripts/transfer_labels.py",
+      "sha256": "4fbba7e8dc628ff8890861be0fe8a98a763b7281af00089c436d4235bc8e6d53",
+      "line_range": [
+        47,
+        64
+      ],
+      "review_finding": "Transfer uses nearest timestamps within 0.1 seconds; this is not independent sensor clock synchronization evidence.",
+      "author_code_executed": false
+    },
+    {
+      "archive_member": "code/brp-ml-model-main/scripts/labelling.py",
+      "sha256": "4ceababd6a45ef3859f9563f93cd188db5d16f272e5eaa71e5e04b7d43bd9db6",
+      "line_range": [
+        19,
+        88
+      ],
+      "review_finding": "Manual editor accepts labels -1,0,1,2,999; source labels are not clinical sleep-apnea annotations.",
+      "author_code_executed": false
+    }
+  ],
+  "automatic_label_transfer_to_raw": false,
+  "physical_sensor_delay_corrected": false,
+  "new_clinical_apnea_windows": 0
+}

@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [etherral17/sleep-apnea](../SOURCE_etherral17_sleep-apnea/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [EunYel/Project_Datascience1](../github_759772367/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [evalogan111/cpap-mask](../github_1110097197/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Evaluating the validity of walker sensors for posture monitoring](../DC-49f6909766f4/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [jiyamanpedram98-prog/awesome-quincy-larson-emails](../SOURCE_jiyamanpedram98-prog_awesome-quincy-larson-emails/README.md) | 包含别名/重复发布，不能计新增记录；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [joba050/eeg-project-](../github_1261739472/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Johns-Hopkins-CISRE/MISST](../SOURCE_Johns-Hopkins-CISRE_MISST/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [juanmanueldaza/apnea](../github_575619432/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

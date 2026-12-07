@@ -1,36 +1,44 @@
-# Respiratory Rythm Phases Classifiction Dataset
+# Gdańsk Respiratory Rhythm Phases Classification
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：46 组原始传感器/标签文件均可读；原始波形与相位标签的时间支持仍须核实，不能直接用于 TimeBase 呼吸事件训练。**
 
-| 项目 | 当前记录 |
+[大学原始仓库](https://mostwiedzy.pl/en/open-research-data/respiratory-rythm-phases-classifiction-dataset,40910301641618-0) · DOI 10.34808/ray2-4g53 · [论文](https://doi.org/10.1038/s41597-025-04625-5)。CC0；本轮官方文件可以直接下载，替代此前访问失败状态。
+
+| 项目 | 实际核查 |
 |---|---|
-| 来源标识 | `DC-6058989292ce` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 采集 | Gdańsk University of Technology；作者报告 3 人、张力计和两类加速度计；受控呼吸动作、咳嗽及暂停，不是睡眠 PSG |
+| 原件 | 完整 27,027,204 字节 ZIP 通过发布者 multipart ETag 和所有成员 CRC；GitHub 只发布唯一的 data 子树 92 文件 |
+| 数量 | 46 原始 CSV + 46 标签 TXT；包含同步传感器及处理版本，不能计成 46 人或 46 独立睡眠夜 |
+| 波形 | 12 个 iNode 加速度记录标称 25 Hz；11 个 WitMotion 加速度及 23 个张力计记录标称 10 Hz；单条实际跨度 120.449–603.920 秒 |
+| 时钟 | 46 个原始及标签时间轴均严格递增；保留逐点不等间隔时间，标称频率不用于替换时间戳 |
+| 标签 | 处理后数值、相位码、时间三列；原码 -1、0、1、2、999 全保留；999 为来源噪声标记，不等于设备掉线或削顶真值 |
+| 关键缺项 | 没有气流/SpO2/独立胸腹带四路，没有人工睡眠 apnea/hypopnea 起止及分期 |
+| 当前用途 | 原生呼吸运动、采样不均匀、相位/噪声方法研究；训练前须另核相位时钟及标签产生方式 |
 
-## 来源与访问
+## 时间与标签为什么暂不直接配给原始采样点
 
-- [来源入口 1](https://mostwiedzy.pl/en/open-research-data/respiratory-rythm-phases-classifiction-dataset,40910301641618-0)
+46 个标签序列都比原始序列短。44 个标签时间表对应原时间表前缀；另外 2 个原 CSV 无表头，标签时间表从原始第 2 点开始。读取器明确识别这两个文件并保留真正的第 1 个样本。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+所附代码采用 valid 平滑、滑窗归一化，写标签时使用原时间表前缀；另有自动标注、模型标注、人工修改及按 0.1 秒最近时间转移标签的路径。代码证据提示处理后数值的时间支持可能不同于同一行原始值，但尚不能确认每个文件的全部处理来源，也未做物理时延修正。因此原始波形、处理后波形及来源标签分别返回，标签映射统一保持 HOLD，不自动平移、补尾或构造临床阴性窗口。
 
-## 通道、标签、时间轴和可用性
+## 去重与可用计数
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+代码目录重复保存了同一套 92 文件；这些镜像不再上传、不再计数。46 个完整原始时间/数值数组没有精确重复，但这不证明独立受试者或无裁剪/时移重叠。作者宣称同步的传感器仍按配对模态处理，完整训练集去重未完成。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+本批新增严格训练夜、事件监督时长和窗口均为 0；没有运行 TimeBase 或新增 AHI ACC。
 
-## 已有逐项结论
+## 文件与读取
 
-- **HOLD_PRIMARY_REPOSITORY_ACCESS_DENIED**：Official MostWiedzy landing returned an Anubis Access Denied page. No bypass or payload download. Author-deposited catalog describes accelerometer/tensometer breathing-phase classification, but native files and current access are unverified.
+原件在本目录 data/，Git LFS 保存内容。[PAYLOADS.json](PAYLOADS.json) 列出每个文件、哈希及来源。压缩包中的应用程序、密钥库及代码数据镜像不属于发布数据子集。
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+```python
+from dataset.scripts.gdansk_rhythm_native_reader import read_gdansk_pair
+r = read_gdansk_pair(
+    'dataset/partially_compatible/DC-6058989292ce',
+    'data/inode_acc/raw/acc_normal.csv')
+# raw_values / source_raw_time_seconds 为原始数据。
+# source_normalized_values / source_phase_labels 使用自己的来源时间表。
+# apnea_event_truth is None；不生成未经核实的四通道或事件窗口。
+```
 
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[46 组逐条审计](../../catalog/two_tier/round008/GDANSK_native_audit.json) · [处理代码证据](../../catalog/two_tier/round008/GDANSK_label_semantics_evidence.json) · [读取验证](../../catalog/two_tier/round008/READER_VERIFICATION.json) · [来源身份](metadata.json)

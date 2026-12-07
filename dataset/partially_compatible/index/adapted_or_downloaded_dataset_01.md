@@ -31,6 +31,7 @@
 | [Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological](../respiration_insomnia/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](../SIM_APNOEA/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Respiratory Dataset from Three Different Wearable Belt Sensors Across Five Breathing Activities](../THREE_BELT_RESPIRATION/README.md) | 104 原始三带工作簿全核；无实测时间戳/睡眠事件，2 份身份或组别标签待核 |
+| [Respiratory Rythm Phases Classifiction Dataset](../DC-6058989292ce/README.md) | 46 原始/标签对已核；时间支持未定，缺四路和临床事件 |
 | [RichSleep](../RICHSLEEP/README.md) | 已有数据/适配材料，最终完整准入未通过 |
 | [Sleep-EDF Database Expanded](../SLEEP_EDF/README.md) | 3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](../UCDDB/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
