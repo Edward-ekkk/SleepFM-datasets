@@ -1,0 +1,3 @@
+Original device-processed recordings and documentation: Elisabetta Spinazzola and Luciano Prono, para-handcycling N-of-1 dataset, Zenodo version 4, https://doi.org/10.5281/zenodo.23168228 . Data license: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/ . Please cite the source dataset and study https://doi.org/10.1038/s41597-026-08691-1 .
+
+Selected original HDF members were retrieved unchanged from the author's ZIP files. Source CRC and local SHA256 checks were completed; entire parent ZIP MD5 checks were not performed. All limitations and transformations of any future derived data must be identified separately.

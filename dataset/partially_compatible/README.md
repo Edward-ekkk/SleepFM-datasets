@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3867 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round015/README.md)。卡片数不是原始记录数。
+归档保留 3874 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round018/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -12,6 +12,7 @@
 | [43 pediatric PPG and airflow segments](SLEEP_PPG43/README.md) | 0 | 43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值 |
 | [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](FIGSHARE_BCG32_212NIGHTS/README.md) | 0 | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |
 | [A dataset of heart rate variability and respiratory activity during paced and free breathing](DC-77a9655da58b/README.md) | 0 | 全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件 |
+| [A Longitudinal and Multimodal physiological signals dataset of Para handcycling training and race for SCI Rehabilitation](DC-22a47cfe0368/README.md) | 0 | 1人3段完整HDF已核，胸腹呼吸和血氧存在真实时钟间隙；缺气流和临床事件 |
 | [A new dataset for millimeter-wave radar vital sensing with reference signals](DC-99f0ff27f77f/README.md) | 0 | 3 人6个雷达/监护配对片段已核；pleth不是SpO2、屏气条件不是临床事件，缺模型四路 |
 | [APNEA HRV+SPO2 DATASET](hugcdn2014_oxi/README.md) | 0 | 血氧数据本身不足以确认完整四通道和精确人工事件监督。 |
 | [Apnea-ECG Database](APNEA_ECG/README.md) | 0 | 只有分钟级呼吸暂停标签，不能伪造中心 10 秒精确事件真值。8 条呼吸记录是 70 条的子集，不能相加。 |
@@ -47,10 +48,12 @@
 | [Respiratory Rythm Phases Classifiction Dataset](DC-6058989292ce/README.md) | 0 | 46 原始/标签对已核；时间支持未定，缺四路和临床事件 |
 | [RichSleep](RICHSLEEP/README.md) | 0 | 没有已准入的原生呼吸事件真值；分期起点和长度亦未完成证明。 |
 | [RRest-MIMIC impedance pneumography SQI excerpts](RREST_MIMIC_SQI/README.md) | 0 | 100 条 ICU 一小时片段已核；95 条有逐次呼吸标注，无临床 apnea 标签且缺四路 |
+| [SAR20 depth-camera study: measured respiration-belt references](SAR20/README.md) | 0 | 14人42段实测呼吸带已核；1段实测10Hz其余20Hz；深度视频未下载，再分发许可待明确 |
 | [Shafiq multimodal chest motion and nasal thermal dataset](DC-d9b36b9171bd/README.md) | 0 | 72 个原始短实验片段已核；热敏/胸带有实际波形，缺血氧/腹带和临床事件 |
 | [Sleep-EDF Database Expanded](SLEEP_EDF/README.md) | 0 | 3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件 |
 | [SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music](DC-6de02f22ce1c/README.md) | 0 | 3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |
+| [Stillness2025: measured thoracic respiration during standstill and walking](STILLNESS2025/README.md) | 0 | 10人实测呼吸及设备质量表已核，5人见边界值，P06时钟倒退93/62ms；无四路与临床事件 |
 | [Stress Recognition in Automobile Drivers](DRIVEDB/README.md) | 0 | 完整18段驾驶原件已核；drive13/14五路整段重复，保守合并16组；无四路PSG及临床事件 |
 | [TexHype textile-integrated respiration recordings](TEXHYPE/README.md) | 0 | 原件10条已取得；8条时间戳可解析，2条原始行拼接异常；按钮与呼吸率不是睡眠事件 |
 | [VitaStress wearable stress experiment](VITASTRESS/README.md) | 0 | 3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件 |

@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Oral Sensorimotor Function and Polysomnographic Parameters in Obstructive Sleep Apnea: A Scoping Review](../OSF_QWV2Z/README.md) | 来源或模型适配证据未完成核查 |
+| [Ordinal Sleep Depth - Data and Code](../DC-5be2971ed1dd/README.md) | 访问或资质条件未满足 |
 | [OSA (Huifu Li)](../FIGSHARE_OSA_26503255/README.md) | 来源或模型适配证据未完成核查 |
 | [OSA and memory performance in older adults: test materials](../OSF_9P7ZN/README.md) | 来源或模型适配证据未完成核查 |
 | [OSA cognitive impairment by sex: CIMA-Q study materials](../OSF_TVNFW/README.md) | 来源或模型适配证据未完成核查 |
@@ -44,6 +46,7 @@
 | [pidelsitorus/polysomnography](../SOURCE_pidelsitorus_polysomnography/README.md) | 访问或资质条件未满足 |
 | [PILLOW harmonization software and source directory](../PILLOW/README.md) | 来源或模型适配证据未完成核查 |
 | [PiranitaGomez/LRIA](../GITHUB-PiranitaGomez_LRIA/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [Planar capaciflector thesis dataset, Southampton 2024](../CAPACIFLECTOR_THESIS_2024/README.md) | 机构页面有CC BY附件，但实际文件入口两次均401；保留来源，原件新增0 |
 | [Plethysmographic data and profile of North-African patients with severe obstructive sleep apnea treated with continuous positive airway pressure](../FIGSHARE_SOURCE_13004590/README.md) | 来源或模型适配证据未完成核查 |
 | [pocketgull-app/pocketgull-submissions](../GITHUB-pocketgull-app_pocketgull-submissions/README.md) | 来源或模型适配证据未完成核查 |
 | [pojii/time-series-tutorial](../SOURCE_pojii_time-series-tutorial/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -71,6 +74,7 @@
 | [Predictors of oronasal breathing among obstructive sleep apnea patients and controls](../PRIMARY284_BREATHING_ROUTE_SEPARATE_PSG/README.md) | 来源或模型适配证据未完成核查 |
 | [Predictors of response to a nasal expiratory resistor device and its potential mechanisms of action for treatment of obstructive sleep apnea.](../PRIMARY279_NYU_NEPAP_DIAGNOSTIC_NIGHT/README.md) | 来源或模型适配证据未完成核查 |
 | [Preliminary Empirical Validation of the Functional Low Entropy (LFE) Index Across Human Sleep Stages Using Polysomnographic EEG Data](../ZENODO_SOURCE_20684986/README.md) | 来源或模型适配证据未完成核查 |
+| [PREPAIR fMRI physiological reference recordings](../PREPAIR/README.md) | 父集合可见8条子数据项，固定3项元数据及一次替代入口403；原始呼吸下载0 |
 | [Preprocessed SHHS1 dataset](../DC-051c4ea0c823/README.md) | 来源或模型适配证据未完成核查 |
 | [Preprocessed Sleep-EDF-20 dataset](../DC-3824b9525616/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Preprocessed Sleep-EDF-78 dataset](../DC-083c61528427/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -150,7 +154,3 @@
 | [Resting-State EEG Dataset for Depression and Healthy Controls](../DC-e3ed57865575/README.md) | 通道不齐或没有四通道发布证据 |
 | [Resting-State EEG Dataset for Depression and Healthy Controls with BDI & MOCA Score](../DC-c60ba7564dd1/README.md) | 通道不齐或没有四通道发布证据 |
 | [Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks](../PPG_SSTD_260800943/README.md) | 来源或模型适配证据未完成核查 |
-| [Retrospective Analysis of Sleep in Pediatric cohorts](../RASP/README.md) | 来源或模型适配证据未完成核查 |
-| [RezaSadeghiWSU/nsrr](../SOURCE_RezaSadeghiWSU_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [RF polysomnography respiration study, 20 source days](../RF_PSG20/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
-| [RGGPiva/respiratoryEvents](../GITHUB-RGGPiva_respiratoryEvents/README.md) | 来源或模型适配证据未完成核查 |

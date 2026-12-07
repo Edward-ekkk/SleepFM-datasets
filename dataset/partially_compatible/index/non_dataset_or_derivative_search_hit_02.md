@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [ApneaTables](../github_264505092/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [ApneaTrainer](../github_782602904/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [ApneaTrainer 2.0](../github_1093722889/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [ApneaTraining](../github_983968021/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [cynthiiiayaya/apneastatic](../github_968585619/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [dado93/PCG_PPG_Analysis](../github_367297738/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [dapoisaac771-cyber/screen-time-sleep-oral-health-dataset](../github_1105031359/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Data Analysis Summary](../github_815826811/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

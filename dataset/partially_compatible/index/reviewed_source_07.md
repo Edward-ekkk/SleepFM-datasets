@@ -4,6 +4,10 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Retrospective Analysis of Sleep in Pediatric cohorts](../RASP/README.md) | 来源或模型适配证据未完成核查 |
+| [RezaSadeghiWSU/nsrr](../SOURCE_RezaSadeghiWSU_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [RF polysomnography respiration study, 20 source days](../RF_PSG20/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
+| [RGGPiva/respiratoryEvents](../GITHUB-RGGPiva_respiratoryEvents/README.md) | 来源或模型适配证据未完成核查 |
 | [RichieLiu1986/SciFairPPG](../SOURCE_RichieLiu1986_SciFairPPG/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Right Ventricular Strain as a Predictor of Surgical Success in Obstructive Sleep Apnea: Association with Serum Chemerin](../PRIMARY-MENDELEY_D5MJ7WJZZ5/README.md) | 来源或模型适配证据未完成核查 |
 | [rikuhuttunen/psg-gan](../GITHUB-rikuhuttunen_psg-gan/README.md) | 来源或模型适配证据未完成核查 |
@@ -97,6 +101,7 @@
 | [simsonthebest/Refining_Sleep-Disordered-_Breathing_Annotations_Across_Multiple_Public_Sleep_Study_Datasets](../SOURCE_simsonthebest_Refining_Sleep-Disordered-_Breathing_Anno_0a7812014f9c/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Simultaneous EEG and fMRI signals during sleep from humans](../DC-f45eaaea7959/README.md) | 来源或模型适配证据未完成核查 |
 | [Simultaneous Polysomnography and Cardiotocography Reveal Temporal Correlation Between Maternal Obstructive Sleep Apnea and Fetal Hypoxia](../MATERNAL_PSG_CTG_TWO_CENTER/README.md) | 来源或模型适配证据未完成核查 |
+| [Simultaneous respiratory belt and CO2 traces, Baycrest 2023](../CO2_BELT_BAYCREST_2023/README.md) | 原文描述18人136次CO2与腹带记录，但未定位无需申请的原始下载入口 |
 | [Single-Channel Polysomnographic Signals Enable Accurate Age Estimation and Brain-Age Gap Biomarker Quantification](../OSF_QW2D5_SLEEPAGE/README.md) | 来源或模型适配证据未完成核查 |
 | [Single-channel sleep-stage noise and dropout paper](../SLEEP_DROPOUT_24209136/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [SiVis - Simulated multi-patient physiological clinical states](../DC-820911edd13b/README.md) | 时长、信号质量或采集条件有差异 |
@@ -149,8 +154,3 @@
 | [SleepSEEG: Matlab code for sleep scoring based on intracranial EEG (v.2.2)](../ZENODO_SOURCE_15065944/README.md) | 来源或模型适配证据未完成核查 |
 | [SleePyPhases: A Workflow Framework for Sleep Data Harmonization, Analysis and Machine Learning](../SLEEPYPHASES_FRAMEWORK/README.md) | 来源或模型适配证据未完成核查 |
 | [SlumberNet: Deep learning classification of sleep stages using residual neural networks](../ZENODO_7899654/README.md) | 来源或模型适配证据未完成核查 |
-| [SMART_MATTRESS_COVER](../SMART_MATTRESS_COVER/README.md) | 通道不齐或没有四通道发布证据 |
-| [Smartphone OSA screening longitudinal study](../SNOREFOX_SCREENING_3364/README.md) | 来源或模型适配证据未完成核查 |
-| [smAsifHossain/somnisignal](../SOURCE_smAsifHossain_somnisignal/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [smiteshdas/sleep-breathing-irregularity-detection-with-cnn](../SOURCE_smiteshdas_sleep-breathing-irregularity-detection-with-cnn/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Smoking exposure and REM sleep clinical workbook](../SMOKING_REM_CLINICAL/README.md) | 来源或模型适配证据未完成核查 |

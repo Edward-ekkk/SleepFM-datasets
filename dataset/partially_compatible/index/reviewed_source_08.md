@@ -4,6 +4,11 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [SMART_MATTRESS_COVER](../SMART_MATTRESS_COVER/README.md) | 通道不齐或没有四通道发布证据 |
+| [Smartphone OSA screening longitudinal study](../SNOREFOX_SCREENING_3364/README.md) | 来源或模型适配证据未完成核查 |
+| [smAsifHossain/somnisignal](../SOURCE_smAsifHossain_somnisignal/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [smiteshdas/sleep-breathing-irregularity-detection-with-cnn](../SOURCE_smiteshdas_sleep-breathing-irregularity-detection-with-cnn/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [Smoking exposure and REM sleep clinical workbook](../SMOKING_REM_CLINICAL/README.md) | 来源或模型适配证据未完成核查 |
 | [Snore-NaA-EEG (SNE) hospital study](../SNE_SNORE_NAA_EEG/README.md) | 来源或模型适配证据未完成核查 |
 | [SNORES Classification: Multicenter Prospective Validation for Obstructive Sleep Apnea](../DC-736cdfeab577/README.md) | 来源或模型适配证据未完成核查 |
 | [Sockpot21/Apnea1](../GITHUB_Sockpot21_Apnea1/README.md) | 来源或模型适配证据未完成核查 |
@@ -149,8 +154,3 @@
 | [Validation of the Sonomat: a contactless monitoring system used for the diagnosis of sleep disordered breathing](../PRIMARY280_SONOMAT_ADULT_MATCHED_PSG/README.md) | 来源或模型适配证据未完成核查 |
 | [vanshpandey804/Sleep-apnea](../GITHUB-vanshpandey804_Sleep-apnea/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Vestipitant primary-insomnia polysomnography trial](../VIVLI_PSG_TRIAL00002113/README.md) | 来源或模型适配证据未完成核查 |
-| [Vicctor52/Sleep-Stage-Classification](../SOURCE_Vicctor52_Sleep-Stage-Classification/README.md) | 来源或模型适配证据未完成核查 |
-| [vickvey/apnea-event-annotator](../GH142-APNEA_ANNOTATOR/README.md) | 来源或模型适配证据未完成核查 |
-| [vidhimishra2007/AI-for-Health](../SOURCE_vidhimishra2007_AI-for-Health/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [vinay200523/AI-Health-SRIP-2026](../SOURCE_vinay200523_AI-Health-SRIP-2026/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [vinibfranc/mysleep_app](../SOURCE_vinibfranc_mysleep_app/README.md) | 来源或模型适配证据未完成核查 |

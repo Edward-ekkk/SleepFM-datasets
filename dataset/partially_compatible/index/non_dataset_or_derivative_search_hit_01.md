@@ -27,7 +27,6 @@
 | [A dataset of simultaneous collected ECG and PPG signals](../DC-09466ca89ded/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [A flexible piezoelectric sensor for non-contact monitoring of respiratory and heart rates: accuracy and clinical feasibility under simulated dental treatment conditions](../DENTAL_07161/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [A KNOWLEDGE DISTILLATION FRAMEWORK FOR ENHANCING EAR-EEG BASED SLEEP STAGING WITH SCALP-EEG DATA](../github_483630549/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [A Longitudinal and Multimodal physiological signals dataset of Para handcycling training and race for SCI Rehabilitation](../DC-22a47cfe0368/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [A Low-Cost Three-Wavelength Illumination System for Camera-Based Photoplethysmography Imaging](../DC-42d552a17315/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [A Multiwavelength Photoplethysmography Dataset with Blood Pressure and Heart Rate Reference Measurements](../DC-cf7a02bc9d85/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [A Non-Absorbable Transversal Experimental Program for Consciousness States Using Public Data / Testing Consciousness Across Domains: A Pre-Registered, Non-Absorbable Experimental Framework / From Sleep to Perturbation: A Unified, Falsifiable Program for Cross-Domain Consciousness Analysis](../ZENODO_SOURCE_18360840/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [ApneaSense](../github_841554458/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [ApneaSight](../github_1178132638/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [ApneaSim](../github_1045443866/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [ApneaTables](../github_264505092/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

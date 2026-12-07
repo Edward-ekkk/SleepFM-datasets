@@ -23,6 +23,7 @@
 | [CANDYlaboratory/Trimodal_sleep_healthy_dataset](../SOURCE_CANDYlaboratory_Trimodal_sleep_healthy_dataset/README.md) | 来源或模型适配证据未完成核查 |
 | [Canopy10979/osa_ml](../GH141-CANOPY_OSA/README.md) | 来源或模型适配证据未完成核查 |
 | [CAP Sleep Database](../CAP/README.md) | 来源或模型适配证据未完成核查 |
+| [Capaciflector respiratory monitoring at rest and exercise, clinical study](../CAPACIFLECTOR_CLINICAL_2022/README.md) | 论文明确原始信号和代码不公开；图表处理数据不能代替原始呼吸记录 |
 | [CapnoBase 8-minute (long) Dataset](../BOREALIS_CAPNOBASE_8MIN/README.md) | 访问或资质条件未满足；没有合适的精确人工呼吸事件标签 |
 | [Cardiac responses to word-induced relaxation during sleep](../OSF_CARDIAC_RELAXATION_JN7AR/README.md) | 来源或模型适配证据未完成核查 |
 | [Cardiac-function respiratory-event/desaturation clinical study supplement](../PRIMARY-FIGSHARE_COLLECTION_8144932/README.md) | 来源或模型适配证据未完成核查 |
@@ -153,4 +154,3 @@
 | [Determinants of physical activity in newly diagnosed Obstructive Sleep Apnea patients: Testing the Health Action Process Approach](../OSF_GYXS3/README.md) | 来源或模型适配证据未完成核查 |
 | [devangk003/Nidra](../GITHUB-devangk003_Nidra/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Development of a long-term AI-enabled monitoring device using reliable non-contact sensors for sleep apnea](../RADAR_111334/README.md) | 来源或模型适配证据未完成核查 |
-| [Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter](../PHONE_OXIMETER_CHILDREN/README.md) | 通道不齐或没有四通道发布证据；时间对齐未通过 |

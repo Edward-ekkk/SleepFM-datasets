@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Data Analysis Summary](../github_815826811/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Data and code for 'Dual-Mode Signal Conditioning for Reducing BMI-Associated Cross-Subject Amplitude Variation in Wearable Photoplethysmography](../DC-058fe6bbdf15/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Data and code for: Muse 2 forehead photoplethysmography agrees with Polar H10 for heart rate but overestimates ultra-short RMSSD](../DC-7c9e643cff45/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Data and code of the research article titled: "Recurrence quantification analysis of photoplethysmography time series for assessing patients with peripheral artery disease"](../DC-9aff64b97782/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -154,3 +153,4 @@
 | [etherral17/sleep-apnea](../SOURCE_etherral17_sleep-apnea/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [EunYel/Project_Datascience1](../github_759772367/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [evalogan111/cpap-mask](../github_1110097197/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Evaluating the validity of walker sensors for posture monitoring](../DC-49f6909766f4/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

@@ -881,5 +881,134 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# TexHype — textile respiration sensor originals\n\n**部分符合：完整作者原件包已公开归档，5个参与者目录、10条坐姿/站姿记录。8条可以按原始时钟读取，2条存在未解决的时间格式问题；没有模型完整四路或临床呼吸事件。**\n\n[作者机构 GitLab](https://git.silicon-austria.com/ELS/texhype_respiratory_rate_dataset) · [论文](https://doi.org/10.3390/electronics15081646) · [许可与引用](NOTICE.md)。Kenneth Egwu 等用胸部纺织应变传感器记录呼吸，受试者按按钮标记吸气峰。作者明确 CC-BY-4.0，原ZIP约1MB，固定到提交9ae19cc3a2fba6ccd9385b39fb8a1b7a8961eaa3。\n\n| 核查项目 | 实际结果 |\n|---|---|\n| 完整性 | GitLab给出的SHA256、Git blob哈希和全部ZIP成员CRC均通过 |\n| 原始格式 | ADC.TXT为数值与HH:MM:SS.mmm时间，Button.TXT保留按钮时间及原始空字符；包内实际目录不同于README概述 |\n| 8条可解析记录 | 来自Subject1–4，单条约314–317秒；时间步长99–101ms，未发现超过150ms的间隔；首个ADC零值保留，不自动删除 |\n| 2条待处理 | Subject0两种姿势在3303行开始出现多条记录粘连和“.1000”时间表示，分别42/41个异常行；读取器明确报错，不猜测修复或直接丢掉这些行 |\n| 标签 | 按钮是参与者吸气峰标记，存在重复时间及不足0.5秒的相邻按压；不自动去抖，也不转换为apnea/hypopnea |\n| 派生文件 | 已解析8条配套CSV共79行，每行300点+BPM；是约30秒的派生片段，不能重复计原始记录，尚未建立逐片段到原始时钟的对应关系 |\n| 派生异常 | Subject1/Standing派生值约−470.92至330.58，未符合README所述0–1范围；保留该差异，不重新归一化掩盖 |\n| 编号冲突 | Subject3目录的CSV名写Subject4，Subject4目录写Subject5；按原目录记录且显式标记，不额外生成参与者 |\n\n8条成功解析记录的数值序列无精确重复；作者清理后的ADC文件在这8条上与原始值、时钟一致。原件已保留，但人员身份、派生窗口映射、跨来源及完整训练集去重仍未完成。\n\n可用于纺织呼吸带采集、按钮标注噪声和读取异常研究。血氧、气流、独立胸腹四路、睡眠分期及临床事件缺失；新增严格训练夜、事件监督窗口及模型实验均为0。\n\n```python\nfrom dataset.scripts.texhype_native_reader import read_texhype_native\nr = read_texhype_native('TexHype_Dataset_Final.zip', 'TexHype_Dataset_Final/Subject1/Sitting')\n# 保留ADC计数和实际时钟；Subject0异常行会报错，不能静默进入训练。\n```\n\n[原件清单](PAYLOADS.json) · [逐记录检查及待处理项](../../catalog/two_tier/round017/TEXHYPE_native_audit.json) · [读取器](../../scripts/texhype_native_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "SAR20": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "14人42段实测呼吸带已核；1段实测10Hz其余20Hz；深度视频未下载，再分发许可待明确"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round017",
+      "evidence": [
+        "SAR20_native_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# SAR20 — measured respiratory-belt references\n\n**部分符合：14人、42段原始呼吸带CSV已完整取得并逐段核查；没有下载对应深度视频，不能称为42组双模态验证完成。**\n\n[作者大学页面](https://ubi29.informatik.uni-siegen.de/usi/data_sar20.html) · [论文](https://doi.org/10.3390/s20143884)。Jochen Kempfle、Kristof Van Laerhoven 使用 Kinect v2 与 Vernier GDX-RB 胸部力传感呼吸带进行对比。论文整体有24名参与者，其中14人参与呼吸带比较；本次实际取得的是这14人的42段参考信号。\n\n作者整包6.63GB。本次先核固定首、中、尾3段，再按HTTP范围取得全部小型参考CSV，保留完整成员CRC、SHA256及下载前后相同ETag；没有验证整个父ZIP的哈希。原始深度记录149个只是包目录中看到的数量，下载数为0。\n\n| 项目 | 实际核查 |\n|---|---|\n| 原始字段 | 时间秒、胸带力N、稀疏设备呼吸率bpm；设备呼吸率空白保持空白，不补成连续标签 |\n| 时长 | 42段约103.95–198.95秒；文件名3m是相机距离3米，不能当成记录时长3分钟 |\n| 时间步长 | 41段50ms，19_stand_3m_fast_rb为100ms即10Hz，与论文统一20Hz说明有差异，按实存时间读取 |\n| 导出结构 | 两个CSV另含全空的第二组列；另一CSV唯一有效组名为Datensatz 2。读取器依据非空组与单位核对，不固定取第一组 |\n| 质量与去重 | 所有力值有限、时钟严格递增；42段完整时间+力值无精确重复；未完成跨库裁剪/人员/训练集去重 |\n| 标签 | 任务条件和设备呼吸率不是人工睡眠事件，不能生成apnea/hypopnea监督；深度与呼吸带对齐也尚未实测 |\n\n当前缺完整气流/SpO2/独立胸腹四路和临床事件。可用于不同呼吸频率条件下的实测胸带研究；新增严格训练夜、临床事件窗口和模型实验均为0。\n\n作者许可科学、非商业使用并要求引用，但未明确原始数据再分发条件；原CSV留在研究缓存，本目录提供证据和读取器。\n\n```python\nfrom dataset.scripts.sar20_belt_reader import read_sar20_belt\nr = read_sar20_belt('19_stand_3m_fast_rb.csv')\n# 时间戳按源文件保留；设备呼吸率不是人工呼吸事件。\n```\n\n[本地原件清单](ORIGINALS_LOCAL_ONLY.json) · [逐段审计](../../catalog/two_tier/round017/SAR20_native_audit.json) · [读取器](../../scripts/sar20_belt_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "CAPACIFLECTOR_THESIS_2024": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "机构页面有CC BY附件，但实际文件入口两次均401；保留来源，原件新增0"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round017",
+      "evidence": [
+        "CAPACIFLECTOR_access_check.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Planar capaciflector — Southampton thesis dataset (2024)\n\n**部分符合、原件尚未取得。** [机构仓库](https://eprints.soton.ac.uk/496563/) · [DOI](https://doi.org/10.5258/SOTON/D3325)。作者 Boyuan Zhao，配套学位论文为 *Exploration of planar capaciflector for wearable respiration monitoring*。\n\n公开页面列出说明文件、三个章节附件ZIP及硬件代码，并标注CC-BY-4.0。实际说明文件的机构标准入口与短路径均返回HTTP401；本轮到此停止相同访问重试，未绕过身份条件。不能因为页面列出文件就称已经下载。\n\n论文附录可能同时包含仿真、硬件和人体信号；当前尚未验证具体原始记录、通道、时钟、标签和质量，也没有生成读取适配器或完成训练集去重。它与2022年临床capaciflector论文不能仅按设备名称合并为同一数据。\n\n新增原始记录、严格训练夜及模型实验均为0。只有出现新的有效公开下载入口或访问条件变化时再处理。\n\n[实际访问证据](../../catalog/two_tier/round017/CAPACIFLECTOR_access_check.json) · [页面取证](../../catalog/two_tier/round017/CAPACIFLECTOR_primary.json) · [来源身份](metadata.json)\n"
+  },
+  "CAPACIFLECTOR_CLINICAL_2022": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "论文明确原始信号和代码不公开；图表处理数据不能代替原始呼吸记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round017",
+      "evidence": [
+        "PRIMARY_SOURCE_HOLDS.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Capaciflector clinical validation — rest and exercise\n\n**部分符合、原始信号未公开。** [原始论文](https://doi.org/10.1007/s10877-021-00798-7) · [公开全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8763619/)，Nick Hayward 等。\n\n研究使用胸部capaciflector，并与呼吸带或肺功能测试设备比较。论文数据声明明确指出原始信号与代码因机构知识产权不提供，图表对应处理数据不等于原始连续记录。\n\n该研究提及传感器故障、运动伪迹和排除规则，适合追踪采集条件，但本轮没有可验证的公开原件。保留来源及限制，不把论文人数、图表点数或其他同类传感器项目计为下载记录。四路、临床事件、实际时钟、质量与训练集去重均未完成；严格新增和模型实验为0。\n\n[来源核查](../../catalog/two_tier/round017/PRIMARY_SOURCE_HOLDS.json) · [来源身份](metadata.json)\n"
+  },
+  "CO2_BELT_BAYCREST_2023": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "原文描述18人136次CO2与腹带记录，但未定位无需申请的原始下载入口"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round017",
+      "evidence": [
+        "PRIMARY_SOURCE_HOLDS.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Baycrest — simultaneous CO2 and respiratory-belt traces\n\n**部分符合、仅完成原文来源核查，没有取得原件。** [论文](https://doi.org/10.3389/fnimg.2023.1119539) · [公开全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10406216/)，Vismay Agrawal、Xiaole Z Zhong、J. Jean Chen。\n\n原文描述18名健康成人、136次静息记录，以Biopac同时采集腹部呼吸带和面罩气路CO2浓度，存在时间延迟校正需求。这些是论文报告规模，本库新增原始记录为0。\n\n数据声明说原始数据按机构要求提供，但所核原文未给出可直接取得原始信号的公开数据仓入口；补充文档不视为136条波形。当前不推断人工睡眠事件、SpO2或完整四路存在，也未验证数值、原始时钟和训练集去重。保留其传感器比较价值，待明确公开原件后再处理。\n\n[来源核查](../../catalog/two_tier/round017/PRIMARY_SOURCE_HOLDS.json) · [来源身份](metadata.json)\n"
+  },
+  "DC-22a47cfe0368": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "1人3段完整HDF已核，胸腹呼吸和血氧存在真实时钟间隙；缺气流和临床事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round016",
+      "evidence": [
+        "HANDCYCLING_native_audit.json",
+        "HANDCYCLING_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Para-handcycling — N-of-1 physiological recordings\n\n**部分符合：实际取得并核查同一人的3段完整HDF会话，不是3名参与者或睡眠夜。作者全库42段，未下载的会话不计入本库。**\n\n[官方Zenodo v4](https://doi.org/10.5281/zenodo.23168228) · [论文](https://doi.org/10.1038/s41597-026-08691-1) · [许可和引用](NOTICE.md)。Elisabetta Spinazzola、Luciano Prono 的单人脊髓损伤手摇车训练与耐力比赛研究，使用Healer服装采集设备。作者材料出现R2/R3型号说明，不能把所有日期一概认定为同一设备配置。\n\n按时间固定选择首、中、尾会话20230714、20231004、20240113。仅下载每包完整HDF成员和3个原始说明附件；HDF全成员CRC与固定版本目录一致，保存完整SHA256。取得前官方元数据一致；取得后的官方API复查连续两次超时，保留待复核状态，不能宣称前后元数据复核通过。没有下载整个父ZIP，不能宣称父包官方MD5已通过。第二个会话中断一次后重试成功；下载错误留在清单中。\n\n## 信号与时钟\n\nHDF是作者发布的设备处理后原件，不是未经设备处理的ADC数据。包含三路呼吸abd/trx/xif、SpO2及灌注/质量/状态、心电、加速度和温度。**三路呼吸不是气流，仍缺当前模型要求的气流通道；无人工睡眠呼吸事件或睡眠分期。**\n\n本轮完整核查呼吸、血氧相关字段和温度的所有值及原始时钟；心电和加速度原件一并保存，但尚未做数值质量核查。独立HDF切片路径复核所有读取值，仍使用同一h5py解码后端，不宣称两个独立解码器验证。\n\n原始时间为Unix毫秒：作者MATLAB读取代码的datetime第七个参数是毫秒，呼吸中位步长20ms对应50Hz。读取器保留各传感器单独时钟，不应用代码中相互矛盾的本地小时偏移，不插值或用样本数代替原始时间。\n\n| 已取得会话 | 呼吸首末跨度（小时） | 呼吸最大相邻时间间隔 | SpO2最大相邻时间间隔 |\n|---|---:|---:|---:|\n| 20230714 | 2.974 | 0.020秒 | 451秒 |\n| 20231004 | 4.079 | 0.140秒 | 1688秒 |\n| 20240113 | 1.462 | 0.120秒 | 1409秒 |\n\n这些间隔是真实存储时间轴的发现；不能只凭它们断定硬件掉线原因。SpO2文档一处写0.67Hz、另一处写1Hz，实际逐点时间戳为准。呼吸单位在README写mV、数据字典/论文写RUS，保留原vEng数值，未进行未经证实的单位换算。质量、灌注和状态字段也不全部解释成百分数。\n\n## 用途与限制\n\n可用于实测胸腹信号、独立血氧时钟和长时间缺口研究，不能直接进行四路TimeBase临床事件监督。每路全序列值哈希参与本次会话间精确重复检查；三段始终归为同一人的纵向记录。尚未完成跨库裁剪/平移与完整训练集去重。新增严格训练夜、临床监督窗口和模型推理均为0。\n\n```python\nfrom dataset.scripts.handcycling_native_reader import read_handcycling_native\nr = read_handcycling_native('20230714.h5')\n# signals各路包含timestamp_ms、values及共同起点下的相对时间；缺口保持原样。\n```\n\n[原件清单](PAYLOADS.json) · [逐会话审计](../../catalog/two_tier/round016/HANDCYCLING_native_audit.json) · [读取器](../../scripts/handcycling_native_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "STILLNESS2025": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "10人实测呼吸及设备质量表已核，5人见边界值，P06时钟倒退93/62ms；无四路与临床事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round018",
+      "evidence": [
+        "STILLNESS2025_native_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Stillness 2025 — thoracic respiration and device quality\n\n**部分符合：实际取得10人的10段呼吸原件及10张对应设备摘要表。每段约2.5小时，不是睡眠夜；其余6人的原件下载遇到超时，重试一次后暂挂。**\n\n[作者Zenodo v1.0.4](https://doi.org/10.5281/zenodo.21964815) · [数据族概念DOI](https://doi.org/10.5281/zenodo.21840411) · [许可和引用](NOTICE.md)。Alexander Refsum Jensenius等、奥斯陆大学fourMs/RITMO，记录2025-10-09公共图书馆站立/步行表演。27人参加，16人佩戴Equivital EQ02；27不是有信号的人数，16也不是本库已下载人数。不同Zenodo版本不重复计数。\n\n先固定核查P01/P08/P16，再按原包目录扩展。取得原始呼吸CSV、15秒设备摘要、必要字典和来源文件。每个完整成员CRC与作者逐文件SHA256均通过，独立说明附件MD5通过；父ZIP未完整下载，未验证父包MD5。最终扩展后的元数据复查未完成，不能套用最初三人试读的复查结果。没有下载ECG或加速度原件，也没有完成这些模态的数值或配对验证。\n\n| 核查项目 | 实际结果 |\n|---|---|\n| 原始信号 | 单路胸部呼吸，10bit任意设备单位0–1023；不是气流或SpO2 |\n| 时间 | 每段230426点、首末跨度9000.976–9000.977秒；UTC明确，名义25.6Hz，保存每个原始时间戳 |\n| 数值检查 | 全部10段逐点与另一种CSV解析路径相同；无超出10bit范围的值。没有滤波、插值或重排 |\n| 边界值 | 5人出现0或1023，P06最长0值连续78点，名义约3.047秒；这些是触及量程边界的实测值，不能解释成临床呼吸暂停 |\n| 时钟问题 | P06在样本1301后倒退93ms、3809后倒退62ms，实际原始行再次复核；其余9段时间递增 |\n| 设备摘要 | 保留BELT OFF、LEAD OFF、HRC、MOTION和姿态；心率置信度不是呼吸质量金标准，不把15秒表值自动扩展成逐点有效标签 |\n| 条件标签 | 作者站立/行走分段从运动信号计算，是近似派生结果，非人工时间标注；未当成临床事件或经过独立验证的动作真值 |\n| 去重 | 10段全值哈希无精确重复；未完成跨库裁剪/平移、人员或完整训练集去重 |\n\n作者README写最大时钟倒退小于1ms，与本轮P06实存的93/62ms不一致，以原始行和审计为准。原始顺序保留；P06在需要单调时钟的处理中为HOLD，不能静默排序后声称没有问题。\n\n可用于真实活动条件、触顶/触底及时间异常研究。缺完整四路及人工睡眠呼吸事件，严格训练夜、事件监督窗口和新TimeBase推理均为0。\n\n```python\nfrom dataset.scripts.stillness_native_reader import read_stillness_respiration, read_stillness_summary\nr = read_stillness_respiration('respiration.csv')\nq = read_stillness_summary('summary.csv')\n# 保留UTC纳秒时间、原始值和nonmonotonic_clock_requires_review；不自动修复异常。\n```\n\n[原件清单](PAYLOADS.json) · [逐人审计](../../catalog/two_tier/round018/STILLNESS2025_native_audit.json) · [固定三人试读](../../catalog/two_tier/round018/STILLNESS2025_fixed_pilot_audit.json) · [读取器](../../scripts/stillness_native_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "BREATH_PHYSICS": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "官方元数据可读，原始NPY两个标准文件入口403；94人940段仅为作者规模，下载0"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round018",
+      "evidence": [
+        "BREATH_PHYSICS_header_probe.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Hot-wire exhaled-breath physics\n\n**部分符合、原件访问暂挂：实际下载的可用原始记录为0。** [Harvard Dataverse](https://doi.org/10.7910/DVN/MKVJQT) · [论文](https://doi.org/10.1371/journal.pone.0301971)。Mukesh Karunanethy等、印度理工学院马德拉斯校区，以热丝风速仪测量口部呼气，用于身份识别。\n\n官方元数据描述94名21–27岁成人，每人10段、每段1.5秒、10kHz；标注CC0，列出112.8MB的timeseries_94_subjects.npy及特征表和代码。这940段是作者声明规模，未当作940个下载记录或独立人次。\n\n标准原始文件API和format=original入口均403，合理替代检查后停止相同路线。尚未验证NPY形状、数值单位、时钟、质量或去重；不执行附带代码。即使后续取得，也缺模型完整四路及人工事件，1.5秒短段不能拼成80秒上下文。热丝口部流速也不是鼻压或鼻温热敏的等价替代。\n\n[官方元数据取证](../../catalog/two_tier/round018/BREATH_PHYSICS_primary.json) · [文件访问证据](../../catalog/two_tier/round018/BREATH_PHYSICS_header_probe.json) · [来源身份](metadata.json)\n"
+  },
+  "PREPAIR": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "父集合可见8条子数据项，固定3项元数据及一次替代入口403；原始呼吸下载0"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round018",
+      "evidence": [
+        "PREPAIR_access_check.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# PREPAIR — physiological references during MRI\n\n**部分符合、访问待核：本轮取得原始呼吸记录为0。** [作者数据集合](https://dataverse.harvard.edu/dataverse/prepair) · [论文](https://doi.org/10.1002/hbm.26152)。David Bancelin等，医学影像采集中的呼吸带和光电容积描记参考。论文描述PMU以400Hz记录生理与触发信号；PPG波形不能当作SpO2浓度。\n\n公开父集合API可见8个子数据项；这不是已下载人数或8个独立队列。固定检查首、中、尾3项元数据均403，再对一项用官方数字ID入口检查仍403，停止同路线重试。未获得原件列表、单文件许可和数值，因此不宣称原始数据已验证、已完成设备时间对齐或训练集去重。\n\n论文讨论松带、饱和等采集问题，但未取得原件时不能把这些背景描述算成已经观察到的本库异常。后续如公开入口可用，优先取呼吸/PPG/触发小文件，避免为了参考信号先下载完整MRI影像。严格准入及新模型实验为0。\n\n[父集合记录](../../catalog/two_tier/round018/PREPAIR_primary.json) · [访问证据](../../catalog/two_tier/round018/PREPAIR_access_check.json) · [来源身份](metadata.json)\n"
   }
 }

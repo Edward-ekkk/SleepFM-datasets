@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [High Loop Gain data and code, BDSP version 2.0](../PRIMARY274_BDSP_HLG_V2/README.md) | 访问或资质条件未满足 |
 | [High night-to-night variability in obstructive sleep apnea severity is associated with prevalent cardiovascular disease](../WITHINGS_VARIABILITY_ZSAG084/README.md) | 访问或资质条件未满足 |
 | [highEXLowVar/sleep-apnea-detection](../SOURCE_highEXLowVar_sleep-apnea-detection/README.md) | 访问或资质条件未满足；包含别名/重复发布，不能计新增记录 |
 | [Hispanic Community Health Study / Study of Latinos](../HCHS/README.md) | 来源或模型适配证据未完成核查 |
@@ -16,6 +17,7 @@
 | [honeysleep/sed](../GITHUB-honeysleep_sed/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [honeyvig/polysomnography-PSG-sleep-autoanalysis](../SOURCE_honeyvig_polysomnography-PSG-sleep-autoanalysis/README.md) | 来源或模型适配证据未完成核查 |
 | [Honolulu-Asia Aging Study of Sleep Apnea](../HAASSA/README.md) | 来源或模型适配证据未完成核查 |
+| [Hot wire anemometer measurements of human exhaled breath time series](../BREATH_PHYSICS/README.md) | 官方元数据可读，原始NPY两个标准文件入口403；94人940段仅为作者规模，下载0 |
 | [How obesity affects nasal function in obstructive sleep apnea: anatomic and volumetric parameters](../FIGSHARE-20178758/README.md) | 来源或模型适配证据未完成核查 |
 | [HPP WatchPAT21412nights](../HPP_WATCHPAT/README.md) | 来源或模型适配证据未完成核查 |
 | [HR0098/LPSGM](../SOURCE_HR0098_LPSGM/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -152,5 +154,3 @@
 | [Man-on-the-Run/ApneaApp](../GITHUB_Man-on-the-Run_ApneaApp/README.md) | 来源或模型适配证据未完成核查 |
 | [mandavi-singh/AI-Health](../SOURCE_mandavi-singh_AI-Health/README.md) | 来源或模型适配证据未完成核查 |
 | [Mandeep-codes/SRIP_AI_Health](../GITHUB-Mandeep-codes_SRIP_AI_Health/README.md) | 来源或模型适配证据未完成核查 |
-| [Mandibular Movements are a Reliable Noninvasive Alternative to Esophageal Pressure for Measuring Respiratory Effort in Patients with Sleep Apnea Syndrome](../PRIMARY285_NAMUR_2022_PES_MOVEMENT/README.md) | 来源或模型适配证据未完成核查 |
-| [MANIKANDAN-17K/SleepApneaModel](../SOURCE_MANIKANDAN-17K_SleepApneaModel/README.md) | 包含别名/重复发布，不能计新增记录 |

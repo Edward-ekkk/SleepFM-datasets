@@ -6,6 +6,8 @@ import numpy as np
 def read_handcycling_native(path):
     signals={}
     with h5py.File(path,'r') as f:
+        expected={'ACCELEROMETER_3D','ECG_LEAD_OFF_8_CH','ELECTROCARDIOGRAM_8_CH','RESPIRATION_3_CH','SPO2','TEMPERATURE'}
+        if set(f.keys())!=expected:raise ValueError('Source groups changed; review extra or missing modalities before reuse')
         for family,names in [('RESPIRATION_3_CH',['abd','trx','xif']),
                              ('SPO2',['spo2_eng','spo2_perfusion_eng','spo2_quality_eng','spo2_status_eng'])]:
             if family not in f or len(f[family])!=1:raise ValueError('Unexpected device group; do not choose silently')
