@@ -1,5 +1,13 @@
 # WoW — Wearable Respiration Monitoring Dataset
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：原始压缩包已下载，120 个原始 CSV 全部读取核查；不具备当前四通道睡眠事件监督条件。**
 
 [官方来源与作者](https://data.mendeley.com/datasets/9h2y3z8x5r/1) · DOI 10.17632/9h2y3z8x5r.1 · CC-BY-4.0，无需申请。

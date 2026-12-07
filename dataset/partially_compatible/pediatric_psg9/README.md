@@ -1,5 +1,13 @@
 # Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：已有模型推理：参考、时钟或人群限制需单列。**
+
+9条儿童四通道推理；事件/分期到EDF时钟未证明，8条固定数值区间分析不能称儿童临床严重程度准确率。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

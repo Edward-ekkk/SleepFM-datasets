@@ -1,5 +1,13 @@
 # WWBS Metrics — older adults smart-vest recordings
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：30 个背心原始文件已取得，3 条完整数值抽样已核；无气流/血氧/独立腹带及临床事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：完整原始 RAR 已下载，30 个 CSV 在包内保留；固定 3 条已完整读取核查，不能把其余 27 条写成验证通过。**
 
 [Zenodo 官方发布](https://zenodo.org/records/2671608)，Roberto Orselli / SMARTEX 等，CC-BY-4.0。老年人日常活动的智能背心采集，不是鼻气流 PSG。

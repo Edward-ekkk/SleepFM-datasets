@@ -1,5 +1,13 @@
 # BIDMC PPG and Respiration Dataset
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：53 段 ICU 短记录已下载；缺气流/双呼吸带及人工呼吸暂停起止；部分标记序列异常
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合，53 段原生记录全部下载并校验；不能直接作为当前 TimeBase 四通道事件训练样本。** 更新：2026-12-06。
 
 | 项目 | 实际核验结果 |

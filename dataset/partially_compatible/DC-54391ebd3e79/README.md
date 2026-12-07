@@ -1,5 +1,13 @@
 # LLaMAC — emotion-elicitation respiration recordings
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3名参与者、150段约60秒原始呼吸已核；情绪问卷非事件标签，原件再分发许可未明确
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：3名参与者、150段原始呼吸试验已经核查。不是150人或150个睡眠夜，当前不能直接用于 TimeBase 事件监督。**
 
 [官方 Figshare v6](https://figshare.com/articles/dataset/28748696/6) · [论文](https://doi.org/10.1038/s41597-025-06165-4)。作者 Chang-Gyu Lee、Joo Young Kim 等以短视频诱发情绪，发布呼吸、脑电、腕带信号和自评问卷。当前官方文件列表包含108个参与者压缩包；本次固定选择数字编号首、中、尾 1、60、114，未把完整发布人数计入已下载。

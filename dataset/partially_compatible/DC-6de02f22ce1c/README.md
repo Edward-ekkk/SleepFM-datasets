@@ -1,5 +1,13 @@
 # SONATA — paired medical and wearable device exports
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：固定抽取 3 个参与者/曲目、33 个配对信号 CSV 和 1 个参与者表；均为作者处理后的导出，不能直接用于当前 TimeBase 事件监督。**
 
 [Zenodo 原始发布](https://zenodo.org/records/22641079)，DOI 10.5281/zenodo.22641079，v1.0，CC-BY-4.0。Alexia Suárez-Pérez、Pedro Álvarez、Raquel Bailón，Universidad de Zaragoza 等机构。

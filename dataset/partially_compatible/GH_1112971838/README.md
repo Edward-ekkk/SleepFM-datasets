@@ -1,5 +1,13 @@
 # Bistable perception — processed thermistor respiration
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：已下载并核查 20 位参与者的处理后热敏数据；不是原始连续 PSG，不能用 6,925 个行为事件片段累计独立 sample。**
 
 [作者 GitHub](https://github.com/lisa-st19/dataset-bistable-resp) · [同一发布的 Zenodo](https://zenodo.org/records/17868201) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13241498/)。Lisa Stetza、Christoph Kayser，Bielefeld University。GitHub 固定版本 c43468bed11724e97940ed0fbc83f53c9f2a9506，MIT 许可原文随文件保留。两个平台不计两个人群。

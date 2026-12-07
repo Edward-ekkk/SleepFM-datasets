@@ -1,5 +1,13 @@
 # PEEP expiratory occlusion — pressure, flow and chest/abdomen circumference
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：历史排除来源恢复：3条压力/流量/胸腹围记录已核，1旧2新；缺SpO2与睡眠事件，处理时间轴为作者重建
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：恢复此前因缺SpO2和人工睡眠事件而排除的来源。已核固定1、40、80号三人的3条记录；1号复用旧原件，真正新增原始参与者记录为2条。不能把9个波形CSV、呼吸索引或不同发布形式累计成9条记录。**
 
 [PhysioNet](https://physionet.org/content/respiratory-dataset/1.0.0/) · [数据DOI](https://doi.org/10.13026/d767-e709) · [论文](https://doi.org/10.1016/j.dib.2023.109874)。Ella F. S. Guy等在Canterbury对80名成人进行清醒坐位CPAP/PEEP和快速呼气阻断试验，记录Venturi压力/流量、机械卷尺式胸腹围和EIT充气信号。实验阻断不是睡眠呼吸暂停诊断。

@@ -1,5 +1,13 @@
 # BreathMetrics — author respiratory waveform example
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：工具箱示例：采集身份与用途证据不足。**
+
+一个已解码的呼吸向量可作读取示例；人员、传感器、单位及数据许可未明确，不计独立人体实验数据集。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合／工具箱样例：已取得并完整读取1个作者发布MAT，1000Hz、660,001点，时间跨度660秒。没有足够信息把它认定为新增1名独立受试者或1条完整临床记录。**
 
 [作者GitHub](https://github.com/zelanolab/breathmetrics) · [方法论文](https://doi.org/10.1093/chemse/bjy045)。Torben Noto、Guangyu Zhou及Northwestern Human Neuroscience Lab等维护的呼吸分析工具箱。作者README和demo将本样例指定为humanAirflow；这不是文件级传感器型号或人员身份证明。

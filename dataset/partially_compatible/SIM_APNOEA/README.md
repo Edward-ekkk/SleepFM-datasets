@@ -1,5 +1,13 @@
 # Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+只用于原生压力/光电容积及异常时钟诊断；主动屏息不等于临床事件，不支持当前模型ACC。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合，保留原件作采集条件和时钟诊断；本轮抽样未通过连续时间轴，不直接训练，暂停批量扩量。** 更新：2026-12-06。
 
 [官方来源](https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/)；CC-BY-4.0，无需申请。

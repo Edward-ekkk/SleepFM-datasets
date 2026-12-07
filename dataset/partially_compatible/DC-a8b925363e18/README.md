@@ -1,5 +1,13 @@
 # AGH RGB / ToF respiratory recordings — 全部24会话
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：完整24会话/12人胸带与相机导出已核；派生屏息标注，无目标四路/人工睡眠事件，跨设备对齐未认证
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：12名成人、每人RGB和ToF各一次，共24次会话；72个信号CSV和5份说明/清单已全部取得并核查。主动屏息与算法标注不能当成人工睡眠事件，尚不能直接用于当前TimeBase监督训练。**
 
 [AGH官方数据](https://doi.org/10.58032/AGH/EGVPXQ)，Molina Arias、Jasiówka、Ciężarek、Zyznawska，2026年发布。Neurobit Optima+ 4 BLE压阻胸带作为参考，MaixSense A075V记录RGB或ToF胸部运动。两种相机模式在不同会话采集；RGB的三种光流算法属于同一会话，不能增加记录或人员数。

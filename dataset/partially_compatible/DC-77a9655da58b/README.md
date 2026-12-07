@@ -1,5 +1,13 @@
 # 节律与自由呼吸：Sleepsense 呼吸带和心搏间期
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：最新公开版本的 6 个原始发布文件已全部下载；实际读到 184 个呼吸带会话、208 个 RR 会话，不能按“35 人 × 6 次”补齐缺失记录。**
 
 [Zenodo 最新核查版本 23820925](https://zenodo.org/records/23820925)（1.1.2，CC-BY-4.0）· [原版本 19115193](https://zenodo.org/records/19115193)。作者 Tony Estrella、Juan Ramos Castro、Josep-Maria Losilla、Lluis Capdevila，来自巴塞罗那自治大学、加泰罗尼亚理工大学。不同版本归入同一数据集，不重复计人或会话。

@@ -1,0 +1,2941 @@
+{
+  "summary": {
+    "date": "2026-12-07",
+    "status": "EVIDENCE_AND_LOCAL_PAYLOAD_AUDIT_COMPLETE",
+    "baseline_held_or_adapted_catalog_sources": 66,
+    "additional_published_derived_source_not_in_baseline": 1,
+    "material_source_union_audited": 67,
+    "source_entries_not_confirmed_independent_cohorts": true,
+    "public_payload_source_directories": 56,
+    "public_payload_sources_within_original66": 55,
+    "categories": {
+      "adult_event_model_evaluation": 7,
+      "auxiliary_signals": 48,
+      "example_only": 1,
+      "native_four_not_model_adapted": 2,
+      "other_model_inference": 5,
+      "tables_or_derived_only": 4
+    },
+    "category_labels": {
+      "adult_event_model_evaluation": "成人四通道及人工事件对照：已有限定条件模型实验",
+      "other_model_inference": "已有模型推理：参考、时钟或人群限制需单列",
+      "native_four_not_model_adapted": "原生四通道已核：尚未完成当前模型适配",
+      "auxiliary_signals": "其他模态/监护时序：辅助研究或读取诊断",
+      "tables_or_derived_only": "仅参数表、汇总表或派生数据",
+      "example_only": "工具箱示例：采集身份与用途证据不足"
+    },
+    "current_model_adapter_and_actual_inference_sources": 12,
+    "adult_event_evaluation_sources": 7,
+    "historical_four_channel_inference_rows": 1613,
+    "historical_event_rows_including_neonatal": 1475,
+    "historical_quality_candidate_rows": 1108,
+    "strict_final_admitted_sources": 0,
+    "new_downloads": 0,
+    "new_model_inference": 0,
+    "training_admission_sha256_unchanged": "5dcee5f1c05ce376c925ae57c78e0a8cb7260b5d4e80a0f4a4a220fa4bf249e7",
+    "public_local_integrity_counts": {
+      "BODY_SHA256_OK": 2756,
+      "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 3998
+    },
+    "raw_byte_hash_checks_not_full_signal_QC": true,
+    "private_local_integrity_counts": {
+      "BODY_SHA256_OK": 140
+    },
+    "public_integrity_receipt_reused_on_report_refresh": true,
+    "pending_separate_work": [
+      "Sentec four original files already downloaded inround032; only structural scan, not native-reader or model qualification",
+      "Historical or server-only holdings outside catalog66/public-manifest union are not newly re-certified by this audit"
+    ],
+    "corrections": [
+      "The56 public-manifest sources are not a subset of the66 held/adapted labels:55 overlap plus one phase-derived source.",
+      "Zero final training admissions does not mean zero model-adapted or evaluated datasets.",
+      "Source counts, registry rows, files, windows and independent people are not interchangeable."
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "APSAA",
+      "folder_id": "APSAA",
+      "title": "Audio-Polygraphy Dataset for Sleep Apnea Analysis",
+      "category": "adult_event_model_evaluation",
+      "category_label": "成人四通道及人工事件对照：已有限定条件模型实验",
+      "source_urls": [
+        "https://zenodo.org/records/14096541",
+        "https://zenodo.org/records/22102106",
+        "https://zenodo.org/doi/10.5281/zenodo.14096541"
+      ],
+      "use_and_boundary": "同夜鼻压/热敏窗口事件比较；无逐夜人工TST或临床AHI，记录时长指数不能称临床AHI。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/event2000_apsaa_b001/reader.py",
+        "dataset/experiment_ready/event2000_apsaa_b002/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/spain.json",
+        "dataset/catalog/event2000/evidence/additional_primary_source_documentation.json",
+        "dataset/catalog/event2000/evidence/apsaa_cooldown_access_review.json",
+        "dataset/catalog/event2000/evidence/apsaa_native_preflight_progress.json",
+        "dataset/catalog/event2000/evidence/apsaa_v1_independent_candidate_review.json",
+        "dataset/catalog/event2000/evidence/completed_apsaa_source_inventory.json",
+        "dataset/catalog/event2000/evidence/round173_training_v2_source_reviews.json",
+        "dataset/catalog/event2000/evidence/round191_training_v2_source_reviews.json",
+        "dataset/experiment_ready/event2000_apsaa_b001/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_apsaa_b001/publication_verification.json",
+        "dataset/experiment_ready/event2000_apsaa_b001/reader.py",
+        "dataset/experiment_ready/event2000_apsaa_b001/registry.jsonl",
+        "dataset/experiment_ready/event2000_apsaa_b002/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_apsaa_b002/publication_verification.json",
+        "dataset/experiment_ready/event2000_apsaa_b002/reader.py",
+        "dataset/experiment_ready/event2000_apsaa_b002/registry.jsonl"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 32,
+      "historical_event_registry_rows": 32,
+      "historical_quality_candidate_rows": 31,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": false,
+      "private_local_availability_check": {
+        "status": "PRIVATE_OR_SERVER_DATA_NOT_RECHECKED_LOCALLY",
+        "reason": "Model results/registries exist; no local original manifest in this collection directory. No new download or server inspection."
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "OSASUD",
+      "folder_id": "OSASUD",
+      "title": "Obstructive Sleep Apnea Stroke Unit Dataset",
+      "category": "adult_event_model_evaluation",
+      "category_label": "成人四通道及人工事件对照：已有限定条件模型实验",
+      "source_urls": [
+        "https://doi.org/10.6084/m9.figshare.c.5630890",
+        "https://springernature.figshare.com/articles/dataset/Main_dataset_file/19214289"
+      ],
+      "use_and_boundary": "30条已做四通道事件窗口及血氧缺测暴露分析；夜级发布参考按记录时长，不等同睡眠AHI。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/remaining_v1/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+        "dataset/experiment_ready/EXPERIMENT_INDEX.json",
+        "dataset/experiment_ready/remaining_v1/inference_registry.jsonl",
+        "dataset/experiment_ready/remaining_v1/reader.py",
+        "dataset/experiment_ready/remaining_v1/registry.jsonl"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 30,
+      "historical_event_registry_rows": 30,
+      "historical_quality_candidate_rows": 24,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 120,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 90,
+        "BODY_SHA256_OK": 30
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "PHYSIONET_2018",
+      "folder_id": "PHYSIONET_2018",
+      "title": "PhysioNet Challenge 2018",
+      "category": "adult_event_model_evaluation",
+      "category_label": "成人四通道及人工事件对照：已有限定条件模型实验",
+      "source_urls": [
+        "https://physionet.org/content/challenge-2018/1.0.0/",
+        "https://github.com/nemarDatasets/nm000225",
+        "https://nemar.org/dataset/nm000225"
+      ],
+      "use_and_boundary": "MGH窗口及夜级误差分析；AIRFLOW类型、治疗段、睡眠参考和源内结果需分开，完整训练去重未覆盖全体。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/event2000_physionet_b000/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b001/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b002/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b003/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b004/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b005/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b006/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b007/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b008/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b009/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b010/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/mgh.json",
+        "dataset/catalog/event2000/evidence/baseline_cache_integrity_summary.json",
+        "dataset/catalog/event2000/evidence/completed_physionet_psgaudio_source_inventory.json",
+        "dataset/catalog/event2000/evidence/physionet2018_pilot_proof.json",
+        "dataset/catalog/event2000/evidence/primary_source_round13_rechecks.json",
+        "dataset/catalog/event2000/evidence/round170_training_v2_source_reviews.json",
+        "dataset/experiment_ready/EXPERIMENT_INDEX.json",
+        "dataset/experiment_ready/event2000_physionet_b000/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b000/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b000/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b001/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b001/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b001/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b002/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b002/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b002/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b002/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b003/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b003/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b003/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b003/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b004/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b004/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b004/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b004/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b005/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b005/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b005/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b005/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b006/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b006/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b006/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b006/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b007/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b007/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b007/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b007/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b008/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b008/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b008/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b008/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b009/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b009/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b009/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b009/registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b010/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_physionet_b010/publication_verification.json",
+        "dataset/experiment_ready/event2000_physionet_b010/reader.py",
+        "dataset/experiment_ready/event2000_physionet_b010/registry.jsonl"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 993,
+      "historical_event_registry_rows": 993,
+      "historical_quality_candidate_rows": 978,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 2979,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 1986,
+        "BODY_SHA256_OK": 993
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "PSG_AUDIO",
+      "folder_id": "PSG_AUDIO",
+      "title": "PSG-Audio",
+      "category": "adult_event_model_evaluation",
+      "category_label": "成人四通道及人工事件对照：已有限定条件模型实验",
+      "source_urls": [
+        "https://doi.org/10.11922/sciencedb.00345",
+        "https://api.figshare.com/v2/articles/14611581",
+        "https://www.scidb.cn/en/detail?dataSetId=778740145531650048"
+      ],
+      "use_and_boundary": "诊断段鼻压/热敏比较、覆盖与AHI误差分析；低覆盖和质控敏感性版本分开，不能推广全夜。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/event2000_psgaudio_b000/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b001/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b002/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b003/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b004/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b005/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b006/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b007/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b000/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b001/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b002/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b003/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b004/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b005/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b006/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b007/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/athens.json",
+        "dataset/catalog/event2000/evidence/completed_physionet_psgaudio_source_inventory.json",
+        "dataset/catalog/event2000/evidence/psgaudio_pilot_proof.json",
+        "dataset/catalog/event2000/evidence/round136_psgaudio_legacy18_candidate_review.json",
+        "dataset/catalog/event2000/evidence/round137_next_original_queue.json",
+        "dataset/catalog/event2000/evidence/round138_progress_and_queue.json",
+        "dataset/catalog/event2000/evidence/round139_progress_and_queue.json",
+        "dataset/catalog/event2000/evidence/round140_progress_and_queue.json",
+        "dataset/catalog/event2000/evidence/round141_progress_and_queue.json",
+        "dataset/catalog/event2000/evidence/round142_psgaudio_supervision_correction.json",
+        "dataset/catalog/event2000/evidence/round143_legacy18_respiratory_provenance.json",
+        "dataset/catalog/event2000/evidence/round144_progress_and_queue.json",
+        "dataset/catalog/event2000/evidence/round145_progress_and_queue.json",
+        "dataset/catalog/event2000/evidence/round146_progress_and_queue.json",
+        "dataset/catalog/event2000/evidence/round148_progress_and_queue.json",
+        "dataset/catalog/event2000/evidence/round159_full_native_CURRENT_review.json",
+        "dataset/catalog/event2000/evidence/round188_training_v2_source_reviews.json",
+        "dataset/catalog/event2000/evidence/round190_psg_audio_hold_bounds_reconciliation.json",
+        "dataset/catalog/event2000/evidence/round197_primary_alias_scope.json",
+        "dataset/catalog/event2000/evidence/round202_primary_content_scope.json",
+        "dataset/experiment_ready/event2000_psgaudio_b000/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b000/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_b000/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b000/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b001/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b001/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_b001/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b001/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b002/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b002/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_b002/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b002/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b003/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b003/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_b003/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b003/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b004/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b004/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_b004/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b004/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b005/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b005/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_b005/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b005/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b006/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b006/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_b006/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b006/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b007/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_b007/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_b007/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_b007/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b000/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b000/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b000/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b000/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b001/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b001/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b001/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b001/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b002/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b002/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b002/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b002/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b003/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b003/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b003/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b003/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b004/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b004/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b004/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b004/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b005/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b005/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b005/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b005/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b006/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b006/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b006/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b006/registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b007/inference_registry.jsonl",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b007/publication_verification.json",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b007/reader.py",
+        "dataset/experiment_ready/event2000_psgaudio_legacy_b007/registry.jsonl"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 283,
+      "historical_event_registry_rows": 278,
+      "historical_quality_candidate_rows": 19,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 894,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 596,
+        "BODY_SHA256_OK": 298
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "PSG_IPA",
+      "folder_id": "PSG_IPA",
+      "title": "PolySomnoGraphic Inter-scorer Performance Assessment",
+      "category": "adult_event_model_evaluation",
+      "category_label": "成人四通道及人工事件对照：已有限定条件模型实验",
+      "source_urls": [
+        "https://physionet.org/content/psg-ipa/1.0.0/"
+      ],
+      "use_and_boundary": "20条信号推理；10条有呼吸参考，其中5条多评分者呼吸任务完成专项训练去重，另外5条临床参考单列。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/additional_v1/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+        "dataset/experiment_ready/EXPERIMENT_INDEX.json",
+        "dataset/experiment_ready/additional_v1/inference_registry.jsonl",
+        "dataset/experiment_ready/additional_v1/reader.py",
+        "dataset/experiment_ready/additional_v1/registry.jsonl"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 20,
+      "historical_event_registry_rows": 10,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 65,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 65
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "UCDDB",
+      "folder_id": "UCDDB",
+      "title": "St Vincent's / University College Dublin Sleep Apnea Database",
+      "category": "adult_event_model_evaluation",
+      "category_label": "成人四通道及人工事件对照：已有限定条件模型实验",
+      "source_urls": [
+        "https://physionet.org/content/ucddb/1.0.0/",
+        "https://osf.io/m8sz2/",
+        "https://physionet.org/content/ucddb/"
+      ],
+      "use_and_boundary": "25条已做事件窗口评估；可对照发布AHI，人工分期起点未核准，不能宣称手工TST复算已通过。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+        "dataset/catalog/event2000/evidence/round187_training_v2_source_reviews.json",
+        "dataset/catalog/event2000/evidence/round200_primary_content_scope.json",
+        "dataset/experiment_ready/EXPERIMENT_INDEX.json",
+        "dataset/experiment_ready/inference_registry.jsonl",
+        "dataset/experiment_ready/reader.py",
+        "dataset/experiment_ready/registry.jsonl"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 25,
+      "historical_event_registry_rows": 25,
+      "historical_quality_candidate_rows": 25,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 153,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 153
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "isleeps_combined",
+      "folder_id": "isleeps_combined",
+      "title": "Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients",
+      "category": "adult_event_model_evaluation",
+      "category_label": "成人四通道及人工事件对照：已有限定条件模型实验",
+      "source_urls": [
+        "https://figshare.com/articles/dataset/iSLEEPS_Polysomnography_Dataset_for_Sleep_Analysis_in_Indian_Ischemic_Stroke_Patients/29253068/2",
+        "https://zenodo.org/doi/10.5281/zenodo.14873844"
+      ],
+      "use_and_boundary": "卒中成人双气流事件比较；88条有双路输出，83条可按ID匹配官方AHI，镜像与SN28/SN15不新增夜。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/india.json",
+        "dataset/experiment_ready/inference_registry.jsonl",
+        "dataset/experiment_ready/reader.py",
+        "dataset/experiment_ready/registry.jsonl"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 88,
+      "historical_event_registry_rows": 88,
+      "historical_quality_candidate_rows": 31,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 187,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 187
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "AERATION_2024",
+      "folder_id": "AERATION_2024",
+      "title": "Respiratory and heart rate monitoring dataset from aeration study",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/respiratory-heartrate-dataset/1.0.0/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3人3试验压力/气流试读及原始设备回查；分离补零、非均匀时钟与错误RR列，缺目标四路与睡眠事件",
+      "observed_scope_from_readme": "部分符合：完成固定3人3次试验的原始压力／校准压力／处理后多设备表核查，并回查对应设备原件。17个原始发布文件共100,535,976字节，按CC BY 4.0保留在本目录。不是17条独立记录，也不是3个睡眠夜。",
+      "native_reader_paths": [
+        "dataset/scripts/aeration_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round024/AERATION_native_audit.json",
+        "dataset/catalog/two_tier/round024/AERATION_raw_clock_and_RR_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 17,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 17
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "APNIWAVE",
+      "folder_id": "APNIWAVE",
+      "title": "APNIWAVE radar sleep-apnea screening dataset",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/records/7703322",
+        "https://zenodo.org/record/7703322"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/experiment_ready/remaining_v1/evidence/all_remaining_inventory.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 2,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 2
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "CARDIORESPIRATORY_DB_V3",
+      "folder_id": "CARDIORESPIRATORY_DB_V3",
+      "title": "Cardiorespiratory DB v3",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://data.mendeley.com/datasets/y7vs4yby9y/3"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件",
+      "observed_scope_from_readme": "部分符合：原始 1.12 GB 发布包已完整下载，132 个 MAT 全部读取核查；实际 41 人有呼吸波形，任务标注的单位存在冲突。",
+      "native_reader_paths": [
+        "dataset/scripts/cardiorespiratory_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/source_round19_21_reviews.json",
+        "dataset/catalog/two_tier/round002/CARDIO_download.json",
+        "dataset/catalog/two_tier/round002/CARDIO_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 1,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 1
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "CASE",
+      "folder_id": "CASE",
+      "title": "CASE original physiological recordings and continuous affect ratings",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://doi.org/10.6084/m9.figshare.c.4260668.v1"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：固定3人原始八路生理与摇杆评分全点核对；评分时钟不均匀，无SpO2/四路和临床事件",
+      "observed_scope_from_readme": "部分符合：固定sub1、sub15、sub30三人，取得3段完整原始生理记录、3个配套摇杆评分文件和5个说明文件。约2.043小时生理数据，不是睡眠夜或呼吸事件监督样本。",
+      "native_reader_paths": [
+        "dataset/scripts/case_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round020/CASE_download_manifest.json",
+        "dataset/catalog/two_tier/round020/CASE_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 11,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 11
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "CLINICAL_RADAR_12186516",
+      "folder_id": "CLINICAL_RADAR_12186516",
+      "title": "GUARDIAN phase1 clinically recorded radar vital signs with reference sensors",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://doi.org/10.6084/m9.figshare.12186516.v2"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3条临床环境雷达/胸阻抗原件已核；缺TimeBase四路和睡眠事件；存在参数越界与ICG非有限值",
+      "observed_scope_from_readme": "部分符合：已取得固定首／中／末3人的3条完整MAT，24路波形与独立数值解码逐点一致。记录为清醒实验，不是3个睡眠夜，不能直接输入TimeBase。",
+      "native_reader_paths": [
+        "dataset/scripts/clinical_radar_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round023/CLINICAL_RADAR_native_audit.json",
+        "dataset/catalog/two_tier/round023/CLINICAL_RADAR_paper_checks.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": true,
+      "private_local_availability_check": {
+        "manifest": "dataset/partially_compatible/CLINICAL_RADAR_12186516/ORIGINALS_LOCAL_ONLY.json",
+        "counts": {
+          "BODY_SHA256_OK": 4
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "CPAP_CIRCUMFERENCE30",
+      "folder_id": "CPAP_CIRCUMFERENCE30",
+      "title": "Controlled CPAP pressure flow and circumference",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/pressure-flow-circum-cpap/1.0.0/"
+      ],
+      "use_and_boundary": "只用于原生压力、围度及异常时钟诊断；试读未通过单调时钟，不支持连续监督或模型ACC。",
+      "observed_scope_from_readme": "部分符合，保留原件作采集条件和时钟诊断；本轮抽样未通过连续时间轴，不直接训练，暂停批量扩量。** 更新：2026-12-06。",
+      "native_reader_paths": [
+        "dataset/scripts/partial_signal_readers.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/additional_primary_source_documentation.json",
+        "dataset/catalog/two_tier/round001/CPAP_CIRCUM_pilot.json",
+        "dataset/catalog/two_tier/round001/READER_VERIFICATION.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 6,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 6
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-2014db51eba6",
+      "folder_id": "DC-2014db51eba6",
+      "title": "Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/doi/10.5281/zenodo.18451416"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道",
+      "observed_scope_from_readme": "部分符合：作者发布的 89 个呼吸片段已全部下载和读取；只有 88 个字节不同的波形，发现一组重复波形的血氧标签冲突。",
+      "native_reader_paths": [
+        "dataset/scripts/lig_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round004/LIG_full_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 91,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 91
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-22a47cfe0368",
+      "folder_id": "DC-22a47cfe0368",
+      "title": "A Longitudinal and Multimodal physiological signals dataset of Para handcycling training and race for SCI Rehabilitation",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/doi/10.5281/zenodo.23168228"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：1人3段完整HDF已核，胸腹呼吸和血氧存在真实时钟间隙；缺气流和临床事件",
+      "observed_scope_from_readme": "部分符合：实际取得并核查同一人的3段完整HDF会话，不是3名参与者或睡眠夜。作者全库42段，未下载的会话不计入本库。",
+      "native_reader_paths": [
+        "dataset/scripts/handcycling_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round016/HANDCYCLING_download_manifest.json",
+        "dataset/catalog/two_tier/round016/HANDCYCLING_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 6,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 6
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-54391ebd3e79",
+      "folder_id": "DC-54391ebd3e79",
+      "title": "LLaMAC: Low-cost Biosignal Sensor based Large Multimodal Dataset for Affective Computing",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://figshare.com/articles/dataset/LLaMAC_Low-cost_Biosignal_Sensor_based_Large_Multimodal_Dataset_for_Affective_Computing/28748696/6"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3名参与者、150段约60秒原始呼吸已核；情绪问卷非事件标签，原件再分发许可未明确",
+      "observed_scope_from_readme": "部分符合：3名参与者、150段原始呼吸试验已经核查。不是150人或150个睡眠夜，当前不能直接用于 TimeBase 事件监督。",
+      "native_reader_paths": [
+        "dataset/scripts/llamac_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round015/LLAMAC_download_manifest.json",
+        "dataset/catalog/two_tier/round015/LLAMAC_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": true,
+      "private_local_availability_check": {
+        "manifest": "dataset/partially_compatible/DC-54391ebd3e79/ORIGINALS_LOCAL_ONLY.json",
+        "counts": {
+          "BODY_SHA256_OK": 3
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-6058989292ce",
+      "folder_id": "DC-6058989292ce",
+      "title": "Respiratory Rythm Phases Classifiction Dataset",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://mostwiedzy.pl/en/open-research-data/respiratory-rythm-phases-classifiction-dataset,40910301641618-0"
+      ],
+      "use_and_boundary": "46组呼吸运动/相位材料可做波形诊断；标签时间支持未核，不能直接声称相位监督可用。",
+      "observed_scope_from_readme": "部分符合：46 组原始传感器/标签文件均可读；原始波形与相位标签的时间支持仍须核实，不能直接用于 TimeBase 呼吸事件训练。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/primary_round82_source_reviews.json",
+        "dataset/catalog/two_tier/round008/GDANSK_label_semantics_evidence.json",
+        "dataset/catalog/two_tier/round008/GDANSK_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 92,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 92
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-6de02f22ce1c",
+      "folder_id": "DC-6de02f22ce1c",
+      "title": "SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/doi/10.5281/zenodo.22641079"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值",
+      "observed_scope_from_readme": "部分符合：固定抽取 3 个参与者/曲目、33 个配对信号 CSV 和 1 个参与者表；均为作者处理后的导出，不能直接用于当前 TimeBase 事件监督。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round010/SONATA_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 34,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 34
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-6ec1703b13bd",
+      "folder_id": "DC-6ec1703b13bd",
+      "title": "BIDMC PPG and Respiration Dataset",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/bidmc/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：53 段 ICU 短记录已下载；缺气流/双呼吸带及人工呼吸暂停起止；部分标记序列异常",
+      "observed_scope_from_readme": "部分符合，53 段原生记录全部下载并校验；不能直接作为当前 TimeBase 四通道事件训练样本。** 更新：2026-12-06。",
+      "native_reader_paths": [
+        "dataset/scripts/partial_signal_readers.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round001/BIDMC_acquisition.json",
+        "dataset/catalog/two_tier/round001/BIDMC_native_pilot_validation.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 327,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 327
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-77a9655da58b",
+      "folder_id": "DC-77a9655da58b",
+      "title": "A dataset of heart rate variability and respiratory activity during paced and free breathing",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/doi/10.5281/zenodo.23820925"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件",
+      "observed_scope_from_readme": "部分符合：最新公开版本的 6 个原始发布文件已全部下载；实际读到 184 个呼吸带会话、208 个 RR 会话，不能按“35 人 × 6 次”补齐缺失记录。",
+      "native_reader_paths": [
+        "dataset/scripts/paced_free_rsa_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round006/RSA_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 6,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 6
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-7a3f51a8413a",
+      "folder_id": "DC-7a3f51a8413a",
+      "title": "CapnoBase IEEE TBME Respiratory Rate Benchmark",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://borealisdata.ca/citation?persistentId=doi:10.5683/SP2/NLB8IT"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：42 例全量原件已核；参考轴偏移，0133 重复吸气及 5 个无穷大 RR，原件再托管待核",
+      "observed_scope_from_readme": "部分符合：全部 42 个原始病例已下载并读取；参考时间轴存在固定偏移，一例还有重复吸气标注和无穷大 RR 参考。",
+      "native_reader_paths": [
+        "dataset/scripts/capnobase_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round006/CAPNOBASE_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": false,
+      "private_local_availability_check": {
+        "manifest": "dataset/catalog/two_tier/round006/CAPNOBASE_download_manifest.json",
+        "counts": {
+          "BODY_SHA256_OK": 42
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-99f0ff27f77f",
+      "folder_id": "DC-99f0ff27f77f",
+      "title": "A new dataset for millimeter-wave radar vital sensing with reference signals",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/DATA2962"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：24人48条件全量原件已核，新增42条件、复用6；ECG周期空点保留，无目标四通道和人工睡眠事件",
+      "observed_scope_from_readme": "部分符合：完整24名健康人的静息、主动屏息共48个配对条件片段已下载。第13轮已有3人/6条件，本轮复用原件并新增21人/42条件；不是新增48个，也不计整夜PSG。",
+      "native_reader_paths": [
+        "dataset/scripts/mmw_reference_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/remaining_primary_manifest_reviews.json",
+        "dataset/catalog/event2000/evidence/round273_manifest_first_discovery.json",
+        "dataset/catalog/two_tier/round030/MMW_full_native_audit.json",
+        "dataset/catalog/two_tier/round030/MMW_periodic_ECG_missingness.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 98,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 98
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-a8b925363e18",
+      "folder_id": "DC-a8b925363e18",
+      "title": "Contactless Respiratory Rate from RGB Optical Flow and ToF Depth",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://agh.rodbuk.pl/citation?persistentId=doi:10.58032/AGH/EGVPXQ"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：完整24会话/12人胸带与相机导出已核；派生屏息标注，无目标四路/人工睡眠事件，跨设备对齐未认证",
+      "observed_scope_from_readme": "部分符合：12名成人、每人RGB和ToF各一次，共24次会话；72个信号CSV和5份说明/清单已全部取得并核查。主动屏息与算法标注不能当成人工睡眠事件，尚不能直接用于当前TimeBase监督训练。",
+      "native_reader_paths": [
+        "dataset/scripts/agh_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/primary_round68_source_reviews.json",
+        "dataset/catalog/two_tier/round029/AGH_full_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 77,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 77
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-acb04cc12c51",
+      "folder_id": "DC-acb04cc12c51",
+      "title": "WWBS Metrics",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/record/2671608"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：30 个背心原始文件已取得，3 条完整数值抽样已核；无气流/血氧/独立腹带及临床事件",
+      "observed_scope_from_readme": "部分符合：完整原始 RAR 已下载，30 个 CSV 在包内保留；固定 3 条已完整读取核查，不能把其余 27 条写成验证通过。",
+      "native_reader_paths": [
+        "dataset/scripts/wwbs_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round012/WWBS_download_manifest.json",
+        "dataset/catalog/two_tier/round012/WWBS_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 1,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 1
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-d9b36b9171bd",
+      "folder_id": "DC-d9b36b9171bd",
+      "title": "Shafiq multimodal chest motion and nasal thermal dataset",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://springernature.figshare.com/articles/dataset/Breath_Hold_zip/3394585"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：72 个原始短实验片段已核；热敏/胸带有实际波形，缺血氧/腹带和临床事件",
+      "observed_scope_from_readme": "部分符合：当前实际取得 4 个原始 ZIP，共 72 个 MAT 实验片段，均完成数组和成员 CRC 核查。没有临床睡眠事件监督，不能直接作为当前 TimeBase 的完整输入。",
+      "native_reader_paths": [
+        "dataset/scripts/shafiq_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/primary_round68_source_reviews.json",
+        "dataset/catalog/two_tier/round013/SHAFIQ_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 4,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 4
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-f010c851ca7e",
+      "folder_id": "DC-f010c851ca7e",
+      "title": "'MARSH' - respiratory signal repository",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/record/3673924"
+      ],
+      "use_and_boundary": "29条热敏/阻抗等波形可用于单模态读取；峰值标记的时间基准HOLD，不直接计算受监督呼吸率性能。",
+      "observed_scope_from_readme": "部分符合：29 个来源记录、233 个波形及配套原件全部下载核验；有真实热敏气流，缺模型要求的 SpO2/胸腹带及人工呼吸事件，峰值标注的时钟存在待核问题。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round009/MARSH_native_audit.json",
+        "dataset/catalog/two_tier/round009/MARSH_reader_checks.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 233,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 233
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-f6e10cc88fb3",
+      "folder_id": "DC-f6e10cc88fb3",
+      "title": "Dataset to reproduce firgures for the paper \"A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox\"",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/record/8019849"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件",
+      "observed_scope_from_readme": "部分符合：15 个健康成人的原生鼻部呼吸/ECG 片段已全部下载核查；动物示例单列。没有四通道或人工睡眠呼吸事件。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round010/RSA_TOOLBOX_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 3,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 3
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DRIVEDB",
+      "folder_id": "DRIVEDB",
+      "title": "Stress Recognition in Automobile Drivers",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/drivedb/1.0.0/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：完整18段驾驶原件已核；drive13/14五路整段重复，保守合并16组；无四路PSG及临床事件",
+      "observed_scope_from_readme": "部分符合：官方全部18段原始波形已下载、逐点核对。发现重复发布的信号视图；按分段和波形重复合并为16个保守记录组，不能当作16名参与者或睡眠夜。",
+      "native_reader_paths": [
+        "dataset/scripts/drivedb_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round016/DRIVEDB_download_manifest.json",
+        "dataset/catalog/two_tier/round016/DRIVEDB_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 38,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 38
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "EITPROCESSING_TEST_17423608",
+      "folder_id": "EITPROCESSING_TEST_17423608",
+      "title": "EITprocessing healthy-volunteer device tests",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/records/17423608"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：Dräger六导出全帧独立读取；跨午夜两版本同记录去重；气流缺失、压力不配对，无睡眠事件",
+      "observed_scope_from_readme": "部分符合：取得六份Dräger原始导出，逐帧独立解码通过。两份跨午夜文件是同一次记录的不同软件导出版本，计入同一组；六个文件只形成五个内容组，不能当六名受试者或六夜PSG。",
+      "native_reader_paths": [
+        "dataset/scripts/draeger_eit_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round031/DRAEGER_EIT_full_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 6,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 6
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "EMOWEAR",
+      "folder_id": "EMOWEAR",
+      "title": "EmoWear native chest and wrist sensor pilot",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/records/10407279"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件",
+      "observed_scope_from_readme": "部分符合：3 人的原生胸带与腕带 ZIP 已取得并核查；没有当前 TimeBase 所需四通道和人工睡眠呼吸事件。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round012/EMOWEAR_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 6,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 6
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "FIGSHARE_BCG32_212NIGHTS",
+      "folder_id": "FIGSHARE_BCG32_212NIGHTS",
+      "title": "A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://doi.org/10.6084/m9.figshare.26013157.v1"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值",
+      "observed_scope_from_readme": "部分符合：3 个完整原始呼吸带文件及对应的 3 个同夜 BCG 文件已下载并逐点读取，另保留作者说明和处理脚本；没有把发布的 212 夜全部记作已取得或可训练。",
+      "native_reader_paths": [
+        "dataset/scripts/bcg32_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/primary_round114_source_reviews.json",
+        "dataset/catalog/two_tier/round007/BCG_pair_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 11,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 11
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "FIGSHARE_RADAR_9691544",
+      "folder_id": "FIGSHARE_RADAR_9691544",
+      "title": "Radar-recorded heart sounds and vital signs",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://figshare.com/articles/dataset/9691544"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：历史排除来源恢复：265段热敏气流与雷达已全点核查；500/2000Hz并存，16段心音长度不同，77段呼吸评级C",
+      "observed_scope_from_readme": "部分符合：旧目录曾按缺完整PSG排除此来源。现已取得完整作者ZIP，11人的265段记录全部完成六路数值解码核对。包含77段作者评为低质量C的热敏气流，值得用于采集质量研究；不是265名受试者或265个睡眠夜。",
+      "native_reader_paths": [
+        "dataset/scripts/guardian_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/source_round19_21_reviews.json",
+        "dataset/catalog/two_tier/round022/GUARDIAN_full_release_audit.json",
+        "dataset/catalog/two_tier/round022/GUARDIAN_quality_table_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": true,
+      "private_local_availability_check": {
+        "manifest": "dataset/partially_compatible/FIGSHARE_RADAR_9691544/ORIGINALS_LOCAL_ONLY.json",
+        "counts": {
+          "BODY_SHA256_OK": 1
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "GH_1112971838",
+      "folder_id": "GH_1112971838",
+      "title": "lisa-st19/dataset-bistable-resp",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://github.com/lisa-st19/dataset-bistable-resp"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督",
+      "observed_scope_from_readme": "部分符合：已下载并核查 20 位参与者的处理后热敏数据；不是原始连续 PSG，不能用 6,925 个行为事件片段累计独立 sample。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/remaining_github_signal_task_review.json",
+        "dataset/catalog/two_tier/round009/RESP_PERCEPT_native_audit.json",
+        "dataset/catalog/two_tier/round009/RESP_PERCEPT_reader_checks.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 4,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 4
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "HAPP",
+      "folder_id": "HAPP",
+      "title": "High-Altitude Pilot Physiological Monitoring Dataset",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://doi.org/10.6084/m9.figshare.29947679.v1"
+      ],
+      "use_and_boundary": "20人发布版1Hz监护参数的缺测/格式分析；作者已填充，RR不是呼吸波形，无原始采集故障真值。",
+      "observed_scope_from_readme": "部分符合：固定0609b、0626b、0728b三条先核，再取得全部20人的20个公开参数CSV，44.05小时。呼吸率不是呼吸波形，不能填入气流通道。",
+      "native_reader_paths": [
+        "dataset/scripts/happ_release_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round021/HAPP_figshare_primary.json",
+        "dataset/catalog/two_tier/round021/HAPP_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": true,
+      "private_local_availability_check": {
+        "manifest": "dataset/partially_compatible/HAPP/ORIGINALS_LOCAL_ONLY.json",
+        "counts": {
+          "BODY_SHA256_OK": 20
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "HARESPOD_6623344",
+      "folder_id": "HARESPOD_6623344",
+      "title": "Harespod: high-altitude respiration and SpO2 dataset",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://figshare.com/collections/_/6623344"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原排除来源恢复：15主组+8不完整组全部数值已核；发布信号已插值/滤波/归一化，6组高度标记有8小时偏差",
+      "observed_scope_from_readme": "部分符合：此前因通道不足排除的来源已经恢复原件。取得15组主库和8组“不完整”数据，固定3组试读后完成全部23组、115个信号文件的逐点数值检查。它们是作者发布的处理后记录，不是23个睡眠夜。",
+      "native_reader_paths": [
+        "dataset/scripts/harespod_release_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/round194_training_v2_source_reviews.json",
+        "dataset/catalog/two_tier/round020/HARESPOD_complete_member_hashes.json",
+        "dataset/catalog/two_tier/round020/HARESPOD_full_release_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 3,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 3
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "INFIVISION_EIT_18363391",
+      "folder_id": "INFIVISION_EIT_18363391",
+      "title": "Infivision ET1000 healthy breathing EIT examples",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/records/18363391"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：两份EIT原件全浮点解码通过；缺四路PSG与人工睡眠事件，人数及物理标度未核",
+      "observed_scope_from_readme": "部分符合：两份完整原件可读取，用于设备数据格式和呼吸操纵研究；不能直接用于当前四通道TimeBase，也不能计成两名受试者或两夜PSG。",
+      "native_reader_paths": [
+        "dataset/scripts/infivision_mes_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round031/INFIVISION_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 2,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 2
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "MITBIH_PSG",
+      "folder_id": "MITBIH_PSG",
+      "title": "MIT-BIH Polysomnographic Database",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/slpdb/1.0.0/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/experiment_ready/remaining_v1/evidence/all_remaining_inventory.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 115,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 115
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "NASAL_HOLTER97",
+      "folder_id": "NASAL_HOLTER97",
+      "title": "Nasal Holter97: Humans have nasal respiratory fingerprints",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://github.com/TimnaSoroka/identification_paper"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 人连续双鼻孔压力及睡眠子片段已读；无四通道/事件，名义时钟与平台段机制待核，原件再托管待核",
+      "observed_scope_from_readme": "部分符合：新定位的论文原始发布，固定 3 人整段波形及同源睡眠片段已取得并核查；缺当前四通道和人工呼吸事件，不能直接输入冻结 TimeBase。",
+      "native_reader_paths": [
+        "dataset/scripts/nasal_holter_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round007/NASAL_HOLTER_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": false,
+      "private_local_availability_check": {
+        "manifest": "dataset/catalog/two_tier/round007/NASAL_HOLTER_download_manifest.json",
+        "counts": {
+          "BODY_SHA256_OK": 9
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "OSV",
+      "folder_id": "OSV",
+      "title": "Pattern Analysis of Oxygen Saturation Variability",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/osv/1.0.0/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：36条发布版SpO2全点已核；8条原始文本含230个>100%点，无呼吸波形及临床事件",
+      "observed_scope_from_readme": "部分符合：36名参与者的36条公开血氧记录已完整取得并逐点核查，约36.079小时。只有SpO2发布波形；WFDB和ASCII为同一记录的格式副本，不计成72条。",
+      "native_reader_paths": [
+        "dataset/scripts/osv_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round021/OSV_download_manifest.json",
+        "dataset/catalog/two_tier/round021/OSV_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 111,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 111
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "PHYSIONET_PEEP_RESPIRATORY",
+      "folder_id": "PHYSIONET_PEEP_RESPIRATORY",
+      "title": "Respiratory dataset from PEEP study with expiratory occlusion",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/respiratory-dataset/1.0.0/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：历史排除来源恢复：3条压力/流量/胸腹围记录已核，1旧2新；缺SpO2与睡眠事件，处理时间轴为作者重建",
+      "observed_scope_from_readme": "部分符合：恢复此前因缺SpO2和人工睡眠事件而排除的来源。已核固定1、40、80号三人的3条记录；1号复用旧原件，真正新增原始参与者记录为2条。不能把9个波形CSV、呼吸索引或不同发布形式累计成9条记录。",
+      "native_reader_paths": [
+        "dataset/scripts/peep_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/round173_training_v2_source_reviews.json",
+        "dataset/catalog/two_tier/round025/PEEP_EXISTING_RECORD_RESTORATION.json",
+        "dataset/catalog/two_tier/round025/PEEP_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 14,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 14
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "RREST_MIMIC_SQI",
+      "folder_id": "RREST_MIMIC_SQI",
+      "title": "RRest-MIMIC impedance pneumography SQI excerpts",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/records/5211463"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：100 条 ICU 一小时片段已核；95 条有逐次呼吸标注，无临床 apnea 标签且缺四路",
+      "observed_scope_from_readme": "部分符合：100 条一小时 ICU 原生波形摘录已全部下载核查；有逐次呼吸标注，不能直接用于当前 TimeBase 睡眠事件监督。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round011/RREST_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 7,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 7
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "SAR20",
+      "folder_id": "SAR20",
+      "title": "SAR20 depth-camera study: measured respiration-belt references",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://ubi29.informatik.uni-siegen.de/usi/data_sar20.html"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：14人42段实测呼吸带已核；1段实测10Hz其余20Hz；深度视频未下载，再分发许可待明确",
+      "observed_scope_from_readme": "部分符合：14人、42段原始呼吸带CSV已完整取得并逐段核查；没有下载对应深度视频，不能称为42组双模态验证完成。",
+      "native_reader_paths": [
+        "dataset/scripts/sar20_belt_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round017/SAR20_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": true,
+      "private_local_availability_check": {
+        "manifest": "dataset/partially_compatible/SAR20/ORIGINALS_LOCAL_ONLY.json",
+        "counts": {
+          "BODY_SHA256_OK": 44
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "SIM_APNOEA",
+      "folder_id": "SIM_APNOEA",
+      "title": "Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/"
+      ],
+      "use_and_boundary": "只用于原生压力/光电容积及异常时钟诊断；主动屏息不等于临床事件，不支持当前模型ACC。",
+      "observed_scope_from_readme": "部分符合，保留原件作采集条件和时钟诊断；本轮抽样未通过连续时间轴，不直接训练，暂停批量扩量。** 更新：2026-12-06。",
+      "native_reader_paths": [
+        "dataset/scripts/partial_signal_readers.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/exact_source_url_alias_review.json",
+        "dataset/catalog/event2000/evidence/physionet_release_documentation_checks.json",
+        "dataset/catalog/two_tier/round001/READER_VERIFICATION.json",
+        "dataset/catalog/two_tier/round001/SIM_APNOEA_pilot.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 8,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 8
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "SLEEP_EDF",
+      "folder_id": "SLEEP_EDF",
+      "title": "Sleep-EDF Database Expanded",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://physionet.org/content/sleep-edfx/1.0.0/",
+        "https://physionet.org/content/sleep-edfx/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件",
+      "observed_scope_from_readme": "部分符合：3 个固定抽样 PSG 与人工分期配对已完整下载、核查；口鼻呼吸原始存储仅 1 Hz，缺完整四通道和人工呼吸事件。",
+      "native_reader_paths": [
+        "dataset/scripts/sleep_edf_partial_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/physionet_release_documentation_checks.json",
+        "dataset/catalog/two_tier/round003/SLEEP_EDF_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 9,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 9
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "SLEEP_PPG43",
+      "folder_id": "SLEEP_PPG43",
+      "title": "43 pediatric PPG and airflow segments",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://figshare.com/articles/dataset/sleepData_mat/6683807"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值",
+      "observed_scope_from_readme": "部分符合：此前已取得的原始 MAT 已恢复到本库，43 个片段全部读取；这是原件恢复，不是新增 43 个成人睡眠夜。",
+      "native_reader_paths": [
+        "dataset/scripts/sleep_ppg43_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/sleep43_mat_channel_review.json",
+        "dataset/catalog/two_tier/round005/SLEEP43_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 1,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 1
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "STILLNESS2025",
+      "folder_id": "STILLNESS2025",
+      "title": "Stillness2025: measured thoracic respiration during standstill and walking",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://doi.org/10.5281/zenodo.21964815"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：10人实测呼吸及设备质量表已核，5人见边界值，P06时钟倒退93/62ms；无四路与临床事件",
+      "observed_scope_from_readme": "部分符合：实际取得10人的10段呼吸原件及10张对应设备摘要表。每段约2.5小时，不是睡眠夜；其余6人的原件下载遇到超时，重试一次后暂挂。",
+      "native_reader_paths": [
+        "dataset/scripts/stillness_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round018/STILLNESS2025_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 32,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 32
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "TEXHYPE",
+      "folder_id": "TEXHYPE",
+      "title": "TexHype textile-integrated respiration recordings",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://git.silicon-austria.com/ELS/texhype_respiratory_rate_dataset"
+      ],
+      "use_and_boundary": "10条原件中8条时钟可读、2条HOLD；可做纺织呼吸带和按钮标记诊断，79派生窗不计原始记录。",
+      "observed_scope_from_readme": "部分符合：完整作者原件包已公开归档，5个参与者目录、10条坐姿/站姿记录。8条可以按原始时钟读取，2条存在未解决的时间格式问题；没有模型完整四路或临床呼吸事件。",
+      "native_reader_paths": [
+        "dataset/scripts/texhype_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round017/TEXHYPE_download_manifest.json",
+        "dataset/catalog/two_tier/round017/TEXHYPE_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 1,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 1
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "THREE_BELT_RESPIRATION",
+      "folder_id": "THREE_BELT_RESPIRATION",
+      "title": "Respiratory Dataset from Three Different Wearable Belt Sensors Across Five Breathing Activities",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/records/22101287"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：104 原始三带工作簿全核；无实测时间戳/睡眠事件，2 份身份或组别标签待核",
+      "observed_scope_from_readme": "部分符合：原始包完整下载，104 个参与者文件全部读取；发现人员 ID 和人群标签各有一处需要暂停使用，不能直接作为当前 TimeBase 的四通道睡眠数据。",
+      "native_reader_paths": [
+        "dataset/scripts/three_belt_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round004/THREE_BELT_full_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 1,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 1
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "VITALDB",
+      "folder_id": "VITALDB",
+      "title": "VitalDB intraoperative capnography and SpO2 fixed three-case pilot",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://vitaldb.net/dataset/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3个手术病例的CO2和SpO2原件已逐值核；CO2不是气流，缺胸腹带和人工睡眠事件",
+      "observed_scope_from_readme": "部分符合：已下载并核查3个手术病例、6条CO2/SpO2记录。不具备TimeBase目标四通道和人工睡眠事件，不能直接做既定监督训练或整夜AHI评估。",
+      "native_reader_paths": [
+        "dataset/scripts/vitaldb_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round028/VITALDB_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 8,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 8
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "VITASTRESS",
+      "folder_id": "VITASTRESS",
+      "title": "VitaStress wearable stress experiment",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://zenodo.org/records/22206150"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件",
+      "observed_scope_from_readme": "部分符合：已取得 3 名参与者的 15 个原始 CSV 导出，并核对时轴与任务标签；不具备当前模型的四通道和人工呼吸事件。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round011/VITASTRESS_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 16,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 16
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "WESAD",
+      "folder_id": "WESAD",
+      "title": "WESAD original measured respiration and E4 signals",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://ubi29.informatik.uni-siegen.de/usi/data_wesad.html"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：固定3人胸带原始呼吸及E4已核，约4.95小时胸带；跨设备同步未核，无四路/临床事件，原件再分发暂挂",
+      "observed_scope_from_readme": "部分符合：实际取得固定S2、S9、S17三人的原始胸带文本和对应E4 ZIP，胸带呼吸约4.95小时。没有把作者全库15人或多路文件数计入下载人数。",
+      "native_reader_paths": [
+        "dataset/scripts/wesad_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round019/WESAD_download_manifest.json",
+        "dataset/catalog/two_tier/round019/WESAD_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": true,
+      "private_local_availability_check": {
+        "manifest": "dataset/partially_compatible/WESAD/ORIGINALS_LOCAL_ONLY.json",
+        "counts": {
+          "BODY_SHA256_OK": 13
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "WOW_RESPIRATION",
+      "folder_id": "WOW_RESPIRATION",
+      "title": "WoW - Wearable Respiration Monitoring Dataset",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://data.mendeley.com/datasets/9h2y3z8x5r/1"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途",
+      "observed_scope_from_readme": "部分符合：原始压缩包已下载，120 个原始 CSV 全部读取核查；不具备当前四通道睡眠事件监督条件。",
+      "native_reader_paths": [
+        "dataset/scripts/audit_wow_originals.py",
+        "dataset/scripts/wow_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round002/WOW_download.json",
+        "dataset/catalog/two_tier/round002/WOW_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 1,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 1
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "github:1358907762",
+      "folder_id": "github_1358907762",
+      "title": "Fantasia Database",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://github.com/biometric-community/MIT-BIH-Fantasia-Database"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件",
+      "observed_scope_from_readme": "部分符合：已下载并独立核验 3 条约两小时的原生记录；没有模型四通道和人工睡眠呼吸事件。",
+      "native_reader_paths": [
+        "dataset/scripts/fantasia_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round011/FANTASIA_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 9,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 9
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "github:1359042545",
+      "folder_id": "github_1359042545",
+      "title": "Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://github.com/biometric-community/MIT-BIH-Combined-measurement-of-ECG-Breathing-and-Seismocardiograms",
+        "https://physionet.org/content/cebsdb/1.0.0/"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件",
+      "observed_scope_from_readme": "部分符合：固定选取的 3 条原始记录和配套心搏标注已下载并核查；属于清醒实验，缺少 TimeBase 所需四通道及呼吸事件真值。",
+      "native_reader_paths": [
+        "dataset/scripts/audit_physionet_partial_round003.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round003/CEBSDB_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 14,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 14
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "hugcdn2014_oxi",
+      "folder_id": "hugcdn2014_oxi",
+      "title": "APNEA HRV+SPO2 DATASET",
+      "category": "auxiliary_signals",
+      "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+      "source_urls": [
+        "https://data.mendeley.com/datasets/cdxs63gdzc/1"
+      ],
+      "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/round157_training_v2_source_reviews.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 1,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 1
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "BREATHMETRICS_SAMPLE",
+      "folder_id": "BREATHMETRICS_SAMPLE",
+      "title": "BreathMetrics author humanAirflow example vector",
+      "category": "example_only",
+      "category_label": "工具箱示例：采集身份与用途证据不足",
+      "source_urls": [
+        "https://github.com/zelanolab/breathmetrics"
+      ],
+      "use_and_boundary": "一个已解码的呼吸向量可作读取示例；人员、传感器、单位及数据许可未明确，不计独立人体实验数据集。",
+      "observed_scope_from_readme": "部分符合／工具箱样例：已取得并完整读取1个作者发布MAT，1000Hz、660,001点，时间跨度660秒。没有足够信息把它认定为新增1名独立受试者或1条完整临床记录。",
+      "native_reader_paths": [
+        "dataset/scripts/breathmetrics_sample_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round026/BREATHMETRICS_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": true,
+      "private_local_availability_check": {
+        "manifest": "dataset/partially_compatible/BREATHMETRICS_SAMPLE/ORIGINALS_LOCAL_ONLY.json",
+        "counts": {
+          "BODY_SHA256_OK": 3
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "BOAS",
+      "folder_id": "BOAS",
+      "title": "Bitbrain Open Access Sleep dataset",
+      "category": "native_four_not_model_adapted",
+      "category_label": "原生四通道已核：尚未完成当前模型适配",
+      "source_urls": [
+        "https://openneuro.org/datasets/ds005555",
+        "https://nemar.org/dataset/on005555?v=v1.0.0"
+      ],
+      "use_and_boundary": "20夜原生PSG，19夜双气流；配对气流/分期研究，读取器未实现当前TimeBase窗口，缺人工呼吸事件。",
+      "observed_scope_from_readme": "部分符合：已下载 20 个完整 PSG 夜，19 夜可读取鼻压/热敏两种四通道输入；没有人工呼吸事件真值，事件监督和 AHI ACC 尚不可评。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/boas_all128_native_EDF_annotation_header_review.json",
+        "dataset/catalog/event2000/evidence/boas_all_channel_event_metadata_review.json",
+        "dataset/catalog/two_tier/round002/BOAS_expansion.json",
+        "dataset/catalog/two_tier/round002/BOAS_selected20_dedup.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": true,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 100,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 100
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "WESTRO_COPD_AUTHOR_SAMPLE",
+      "folder_id": "WESTRO_COPD_AUTHOR_SAMPLE",
+      "title": "WestRo COPD author native EDF example",
+      "category": "native_four_not_model_adapted",
+      "category_label": "原生四通道已核：尚未完成当前模型适配",
+      "source_urls": [
+        "https://github.com/chenzhoy/Fractional-dynamics-foster-deep-learning-of-COPDstage-prediction"
+      ],
+      "use_and_boundary": "1条13.5小时四路EDF原生解码；可研究气流/胸腹/血氧采集，缺人工事件与分期，未适配当前模型，再分发许可待核。",
+      "observed_scope_from_readme": "部分符合：1 条 13.50 小时 EDF 已匿名公开下载，四个实际通道已逐点核对。没有人工呼吸事件或分期，当前不能用于事件监督或整夜 AHI ACC。",
+      "native_reader_paths": [
+        "dataset/scripts/westro_native_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round014/WESTRO_EDF_download_manifest.json",
+        "dataset/catalog/two_tier/round014/WESTRO_native_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": true,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": false,
+      "public_payload_entries": 0,
+      "local_public_payload_status_counts": {},
+      "private_original_manifest_present": true,
+      "private_local_availability_check": {
+        "manifest": "dataset/partially_compatible/WESTRO_COPD_AUTHOR_SAMPLE/ORIGINALS_LOCAL_ONLY.json",
+        "counts": {
+          "BODY_SHA256_OK": 1
+        }
+      },
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "APNEA_ECG",
+      "folder_id": "APNEA_ECG",
+      "title": "Apnea-ECG Database",
+      "category": "other_model_inference",
+      "category_label": "已有模型推理：参考、时钟或人群限制需单列",
+      "source_urls": [
+        "https://physionet.org/content/apnea-ecg/1.0.0/",
+        "https://physionet.org/content/apnea-ecg/"
+      ],
+      "use_and_boundary": "70条来源中只有8条呼吸伴随记录适配四通道；可推理及发布AHI对照，分钟标签不支持精确10秒窗口监督。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/remaining_v1/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+        "dataset/experiment_ready/remaining_v1/inference_registry.jsonl",
+        "dataset/experiment_ready/remaining_v1/reader.py"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 8,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 437,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 437
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "RICHSLEEP",
+      "folder_id": "RICHSLEEP",
+      "title": "RichSleep",
+      "category": "other_model_inference",
+      "category_label": "已有模型推理：参考、时钟或人群限制需单列",
+      "source_urls": [
+        "https://data.mendeley.com/datasets/35dp3db8yj/1"
+      ],
+      "use_and_boundary": "24条四通道推理与信号诊断；无可靠呼吸事件或AHI真值，健康招募不能替代正常标签。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/remaining_v1/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+        "dataset/experiment_ready/remaining_v1/inference_registry.jsonl",
+        "dataset/experiment_ready/remaining_v1/reader.py"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 24,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 48,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 48
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "neonatal_robin",
+      "folder_id": "neonatal_robin",
+      "title": "Cardiorespiratory polysomnography recordings of neonates with Robin sequence",
+      "category": "other_model_inference",
+      "category_label": "已有模型推理：参考、时钟或人群限制需单列",
+      "source_urls": [
+        "https://zenodo.org/record/7711137",
+        "https://zenodo.org/records/7711137"
+      ],
+      "use_and_boundary": "19条新生儿四通道推理和历史事件适配；使用作者协议时钟，人群与短事件规则不得混入成人实验，无整夜AHI参考。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/remaining_v1/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+        "dataset/experiment_ready/remaining_v1/inference_registry.jsonl",
+        "dataset/experiment_ready/remaining_v1/reader.py",
+        "dataset/experiment_ready/remaining_v1/registry.jsonl"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 19,
+      "historical_event_registry_rows": 19,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 76,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 57,
+        "BODY_SHA256_OK": 19
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "pediatric_psg9",
+      "folder_id": "pediatric_psg9",
+      "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+      "category": "other_model_inference",
+      "category_label": "已有模型推理：参考、时钟或人群限制需单列",
+      "source_urls": [
+        "https://zenodo.org/doi/10.5281/zenodo.23222498",
+        "https://zenodo.org/records/23222498"
+      ],
+      "use_and_boundary": "9条儿童四通道推理；事件/分期到EDF时钟未证明，8条固定数值区间分析不能称儿童临床严重程度准确率。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/remaining_v1/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+        "dataset/catalog/event2000/evidence/round124_alias_and_clock_rechecks.json",
+        "dataset/catalog/event2000/evidence/round182_training_v2_source_reviews.json",
+        "dataset/experiment_ready/remaining_v1/inference_registry.jsonl",
+        "dataset/experiment_ready/remaining_v1/reader.py"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 9,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 27,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 27
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "respiration_insomnia",
+      "folder_id": "respiration_insomnia",
+      "title": "Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological",
+      "category": "other_model_inference",
+      "category_label": "已有模型推理：参考、时钟或人群限制需单列",
+      "source_urls": [
+        "https://data.mendeley.com/datasets/zt4rgyf5yf/2"
+      ],
+      "use_and_boundary": "82条热敏推理、81条鼻压有输出；聚合及条件性对齐分析可复查，精确事件到MAT时钟未最终成立。",
+      "observed_scope_from_readme": "",
+      "native_reader_paths": [
+        "dataset/experiment_ready/additional_v1/reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+        "dataset/experiment_ready/additional_v1/inference_registry.jsonl",
+        "dataset/experiment_ready/additional_v1/reader.py"
+      ],
+      "existing_frozen_model_result": true,
+      "current_model_adapter_evidence": true,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 82,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 234,
+      "local_public_payload_status_counts": {
+        "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 234
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "CONTROLLED_BREATHING_STATS",
+      "folder_id": "CONTROLLED_BREATHING_STATS",
+      "title": "Nonlinear method to assess autonomic modulation during controlled breathing: summary table only",
+      "category": "tables_or_derived_only",
+      "category_label": "仅参数表、汇总表或派生数据",
+      "source_urls": [
+        "https://zenodo.org/records/12806431"
+      ],
+      "use_and_boundary": "控制呼吸研究的34行汇总表；不含原始波形与逐样本时间轴。",
+      "observed_scope_from_readme": "部分符合／统计资料：作者发布表格已下载核查，但没有原始波形，不计原始记录或训练夜。",
+      "native_reader_paths": [
+        "dataset/scripts/controlled_breathing_stats_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round007/CONTROLLED_BREATHING_table_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 1,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 1
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "DC-2e72cab440c1",
+      "folder_id": "DC-2e72cab440c1",
+      "title": "Coordination between respiration and swallowing (Xu et al., 2024)",
+      "category": "tables_or_derived_only",
+      "category_label": "仅参数表、汇总表或派生数据",
+      "source_urls": [
+        "https://asha.figshare.com/articles/dataset/Coordination_between_respiration_and_swallowing_Xu_et_al_2024_/26524717/1"
+      ],
+      "use_and_boundary": "吞咽与呼吸研究的两份PDF参数表；不是65条连续波形或睡眠事件记录。",
+      "observed_scope_from_readme": "部分符合、参数表附件：两份作者原始 PDF 已取得并核验，没有可读取的连续呼吸信号或临床睡眠事件时间轴。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/event2000/evidence/primary_round68_source_reviews.json",
+        "dataset/catalog/two_tier/round014/SWALLOWING_supplement_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 2,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 2
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "PUPIL_RESP_OSF_NK7ZH",
+      "folder_id": "PUPIL_RESP_OSF_NK7ZH",
+      "title": "Pupillary respiratory-phase response — derived phase and pupil data",
+      "category": "tables_or_derived_only",
+      "category_label": "仅参数表、汇总表或派生数据",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11908488/"
+      ],
+      "use_and_boundary": "瞳孔及呼吸相位派生数组，时间/长度不一致；没有原始呼吸波形，不能从相位伪造气流。",
+      "observed_scope_from_readme": "部分符合／派生指标来源：取得第1个实验的预处理MAT和分析代码。没有实测气流波形，不能直接输入TimeBase，不计新增临床原始记录。",
+      "native_reader_paths": [
+        "dataset/scripts/pupil_resp_derived_reader.py"
+      ],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round027/PUPIL_RESP_SCHEMA_GATE.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 2,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 2
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    },
+    {
+      "source_id": "RESPIRATOR_TRAINING",
+      "folder_id": "RESPIRATOR_TRAINING",
+      "title": "Human Respiration Dataset - ventilator control tables",
+      "category": "tables_or_derived_only",
+      "category_label": "仅参数表、汇总表或派生数据",
+      "source_urls": [
+        "https://zenodo.org/records/7324274"
+      ],
+      "use_and_boundary": "两份生理参数/呼吸机控制表；1000行不是1000名受试者或原始采集记录。",
+      "observed_scope_from_readme": "部分符合、仅参数表：2 个公开 CSV 已下载核验，不是原始 PSG 或原生呼吸波形。",
+      "native_reader_paths": [],
+      "evidence_paths": [
+        "dataset/catalog/two_tier/round012/RESPIRATOR_TRAINING_table_audit.json"
+      ],
+      "existing_frozen_model_result": false,
+      "current_model_adapter_evidence": false,
+      "raw_four_channel_evidence_but_no_model_adapter": false,
+      "historical_inference_registry_rows": 0,
+      "historical_event_registry_rows": 0,
+      "historical_quality_candidate_rows": 0,
+      "historical_registry_exact_id_duplicates": {
+        "inference": 0,
+        "event": 0
+      },
+      "strict_training_final_admission": false,
+      "all_source_records_training_independence_certified": false,
+      "public_payload_manifest_present": true,
+      "public_payload_entries": 2,
+      "local_public_payload_status_counts": {
+        "BODY_SHA256_OK": 2
+      },
+      "private_original_manifest_present": false,
+      "private_local_availability_check": null,
+      "whole_source_all_records_task_ready_claimed": false,
+      "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+    }
+  ]
+}

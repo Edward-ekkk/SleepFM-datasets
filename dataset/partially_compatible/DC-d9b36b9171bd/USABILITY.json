@@ -1,0 +1,40 @@
+{
+  "source_id": "DC-d9b36b9171bd",
+  "folder_id": "DC-d9b36b9171bd",
+  "title": "Shafiq multimodal chest motion and nasal thermal dataset",
+  "category": "auxiliary_signals",
+  "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+  "source_urls": [
+    "https://springernature.figshare.com/articles/dataset/Breath_Hold_zip/3394585"
+  ],
+  "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：72 个原始短实验片段已核；热敏/胸带有实际波形，缺血氧/腹带和临床事件",
+  "observed_scope_from_readme": "部分符合：当前实际取得 4 个原始 ZIP，共 72 个 MAT 实验片段，均完成数组和成员 CRC 核查。没有临床睡眠事件监督，不能直接作为当前 TimeBase 的完整输入。",
+  "native_reader_paths": [
+    "dataset/scripts/shafiq_native_reader.py"
+  ],
+  "evidence_paths": [
+    "dataset/catalog/event2000/evidence/primary_round68_source_reviews.json",
+    "dataset/catalog/two_tier/round013/SHAFIQ_native_audit.json"
+  ],
+  "existing_frozen_model_result": false,
+  "current_model_adapter_evidence": false,
+  "raw_four_channel_evidence_but_no_model_adapter": false,
+  "historical_inference_registry_rows": 0,
+  "historical_event_registry_rows": 0,
+  "historical_quality_candidate_rows": 0,
+  "historical_registry_exact_id_duplicates": {
+    "inference": 0,
+    "event": 0
+  },
+  "strict_training_final_admission": false,
+  "all_source_records_training_independence_certified": false,
+  "public_payload_manifest_present": true,
+  "public_payload_entries": 4,
+  "local_public_payload_status_counts": {
+    "BODY_SHA256_OK": 4
+  },
+  "private_original_manifest_present": false,
+  "private_local_availability_check": null,
+  "whole_source_all_records_task_ready_claimed": false,
+  "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+}

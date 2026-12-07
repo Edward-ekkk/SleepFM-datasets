@@ -1,5 +1,13 @@
 # RRest-MIMIC — impedance pneumography SQI excerpts
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：100 条 ICU 一小时片段已核；95 条有逐次呼吸标注，无临床 apnea 标签且缺四路
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：100 条一小时 ICU 原生波形摘录已全部下载核查；有逐次呼吸标注，不能直接用于当前 TimeBase 睡眠事件监督。**
 
 [作者发布 5211463](https://zenodo.org/records/5211463) · [较早版本 3973770](https://zenodo.org/records/3973770) · [论文](https://doi.org/10.1016/j.bspc.2020.102339)。Peter H. Charlton 等，从 Beth Israel Deaconess Medical Center 的 MIMIC-III matched waveform 提取。两版本核心 MAT 和标注包字节相同，仅作为一个来源；最初误命中的 3937770 是无关论文，未录入为呼吸数据。

@@ -1,5 +1,13 @@
 # Cardiorespiratory polysomnography recordings of neonates with Robin sequence
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：已有模型推理：参考、时钟或人群限制需单列。**
+
+19条新生儿四通道推理和历史事件适配；使用作者协议时钟，人群与短事件规则不得混入成人实验，无整夜AHI参考。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

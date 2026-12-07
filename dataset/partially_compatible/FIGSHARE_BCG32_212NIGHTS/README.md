@@ -1,5 +1,13 @@
 # BCG32：自然睡眠中的床垫 BCG 与参考传感器
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：3 个完整原始呼吸带文件及对应的 3 个同夜 BCG 文件已下载并逐点读取，另保留作者说明和处理脚本；没有把发布的 212 夜全部记作已取得或可训练。**
 
 [Figshare 原始来源](https://doi.org/10.6084/m9.figshare.26013157.v1) · [原始论文](https://www.nature.com/articles/s41597-024-03950-5)。作者 Yong-Xian Li 等。已保存的官方原始元数据为 CC-BY-4.0，当前 API 许可字段为空；[原始许可及文件身份](../../catalog/two_tier/round006/BCG_original_license_metadata.json)保留对应的 ZIP 文件 ID 与发布 MD5。

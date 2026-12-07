@@ -1,5 +1,13 @@
 # Stillness 2025 — thoracic respiration and device quality
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：10人实测呼吸及设备质量表已核，5人见边界值，P06时钟倒退93/62ms；无四路与临床事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：实际取得10人的10段呼吸原件及10张对应设备摘要表。每段约2.5小时，不是睡眠夜；其余6人的原件下载遇到超时，重试一次后暂挂。**
 
 [作者Zenodo v1.0.4](https://doi.org/10.5281/zenodo.21964815) · [数据族概念DOI](https://doi.org/10.5281/zenodo.21840411) · [许可和引用](NOTICE.md)。Alexander Refsum Jensenius等、奥斯陆大学fourMs/RITMO，记录2025-10-09公共图书馆站立/步行表演。27人参加，16人佩戴Equivital EQ02；27不是有信号的人数，16也不是本库已下载人数。不同Zenodo版本不重复计数。

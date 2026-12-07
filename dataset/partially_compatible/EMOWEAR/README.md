@@ -1,5 +1,13 @@
 # EmoWear — native chest and wrist sensor pilot
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：3 人的原生胸带与腕带 ZIP 已取得并核查；没有当前 TimeBase 所需四通道和人工睡眠呼吸事件。**
 
 [Zenodo 官方发布](https://zenodo.org/records/10407279) · [原论文](https://doi.org/10.1038/s41597-024-03429-3)，Rahmani、Symons、Sobhani、Berkvens、Weyn，University of Antwerp / imec，CC-BY-4.0。

@@ -1,0 +1,42 @@
+{
+  "source_id": "BREATHMETRICS_SAMPLE",
+  "folder_id": "BREATHMETRICS_SAMPLE",
+  "title": "BreathMetrics author humanAirflow example vector",
+  "category": "example_only",
+  "category_label": "工具箱示例：采集身份与用途证据不足",
+  "source_urls": [
+    "https://github.com/zelanolab/breathmetrics"
+  ],
+  "use_and_boundary": "一个已解码的呼吸向量可作读取示例；人员、传感器、单位及数据许可未明确，不计独立人体实验数据集。",
+  "observed_scope_from_readme": "部分符合／工具箱样例：已取得并完整读取1个作者发布MAT，1000Hz、660,001点，时间跨度660秒。没有足够信息把它认定为新增1名独立受试者或1条完整临床记录。",
+  "native_reader_paths": [
+    "dataset/scripts/breathmetrics_sample_reader.py"
+  ],
+  "evidence_paths": [
+    "dataset/catalog/two_tier/round026/BREATHMETRICS_native_audit.json"
+  ],
+  "existing_frozen_model_result": false,
+  "current_model_adapter_evidence": false,
+  "raw_four_channel_evidence_but_no_model_adapter": false,
+  "historical_inference_registry_rows": 0,
+  "historical_event_registry_rows": 0,
+  "historical_quality_candidate_rows": 0,
+  "historical_registry_exact_id_duplicates": {
+    "inference": 0,
+    "event": 0
+  },
+  "strict_training_final_admission": false,
+  "all_source_records_training_independence_certified": false,
+  "public_payload_manifest_present": false,
+  "public_payload_entries": 0,
+  "local_public_payload_status_counts": {},
+  "private_original_manifest_present": true,
+  "private_local_availability_check": {
+    "manifest": "dataset/partially_compatible/BREATHMETRICS_SAMPLE/ORIGINALS_LOCAL_ONLY.json",
+    "counts": {
+      "BODY_SHA256_OK": 3
+    }
+  },
+  "whole_source_all_records_task_ready_claimed": false,
+  "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+}

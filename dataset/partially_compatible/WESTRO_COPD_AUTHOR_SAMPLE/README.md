@@ -1,5 +1,13 @@
 # WestRo COPD — author-released native EDF example
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：原生四通道已核：尚未完成当前模型适配。**
+
+1条13.5小时四路EDF原生解码；可研究气流/胸腹/血氧采集，缺人工事件与分期，未适配当前模型，再分发许可待核。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：1 条 13.50 小时 EDF 已匿名公开下载，四个实际通道已逐点核对。没有人工呼吸事件或分期，当前不能用于事件监督或整夜 AHI ACC。**
 
 [论文](https://doi.org/10.1002/advs.202203485) · [作者代码与数据入口](https://github.com/chenzhoy/Fractional-dynamics-foster-deep-learning-of-COPDstage-prediction) · [作者 EDF 文件夹](https://drive.google.com/drive/folders/15VuS5EbrmnktFh9dsAX1NRQX-t-eGzV_)。

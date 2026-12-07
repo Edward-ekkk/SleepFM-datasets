@@ -1,5 +1,13 @@
 # 石墨烯 LIG 呼吸传感器与标量血氧参考
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：作者发布的 89 个呼吸片段已全部下载和读取；只有 88 个字节不同的波形，发现一组重复波形的血氧标签冲突。**
 
 [Zenodo 原始来源](https://zenodo.org/records/18451416) · DOI 10.5281/zenodo.18451416 · CC-BY-4.0，无需申请。作者 Bojana Koteska、Ana Madevska Bogdanova、Nevena Ackovska、Magdalena Kostoska，主要来自北马其顿圣西里尔与美多德大学。

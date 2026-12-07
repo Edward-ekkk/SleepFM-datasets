@@ -1,5 +1,13 @@
 # SAR20 — measured respiratory-belt references
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：14人42段实测呼吸带已核；1段实测10Hz其余20Hz；深度视频未下载，再分发许可待明确
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：14人、42段原始呼吸带CSV已完整取得并逐段核查；没有下载对应深度视频，不能称为42组双模态验证完成。**
 
 [作者大学页面](https://ubi29.informatik.uni-siegen.de/usi/data_sar20.html) · [论文](https://doi.org/10.3390/s20143884)。Jochen Kempfle、Kristof Van Laerhoven 使用 Kinect v2 与 Vernier GDX-RB 胸部力传感呼吸带进行对比。论文整体有24名参与者，其中14人参与呼吸带比较；本次实际取得的是这14人的42段参考信号。

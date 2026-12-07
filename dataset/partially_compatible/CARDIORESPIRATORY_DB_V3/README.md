@@ -1,5 +1,13 @@
 # Cardiorespiratory DB v3 — 原呼吸实验子集
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：原始 1.12 GB 发布包已完整下载，132 个 MAT 全部读取核查；实际 41 人有呼吸波形，任务标注的单位存在冲突。**
 
 [Mendeley 官方来源](https://data.mendeley.com/datasets/y7vs4yby9y/3) · DOI 10.17632/y7vs4yby9y.3 · CC-BY-4.0，无需申请。采集方为意大利马尔凯理工大学心血管生物工程实验室；[原始论文](https://doi.org/10.1016/j.dib.2024.110406)。

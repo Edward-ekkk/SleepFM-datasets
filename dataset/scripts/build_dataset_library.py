@@ -232,7 +232,23 @@ def build():
             finding = row.get("current_verified_conclusion") or row.get("reason") or row.get("previous_limitations") or "尚无逐文件验证结论。"
             text += [f"- **{md(status)}**：{md(finding)}"]
         text += ["", "原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。", "", "## 后续处理", "", "先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。", "", "[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)", ""]
-        write(ROOT / rel / "README.md", review["readme_markdown"] if review else "\n".join(text))
+        readme_body = review["readme_markdown"] if review else "\n".join(text)
+        use_path = ROOT / rel / "USABILITY.json"
+        if use_path.exists():
+            use = read(use_path)
+            assert use["source_id"] == source_id
+            notice = (
+                "<!-- task-usability-current -->\n"
+                f"**用途排查（2026-12-07）：{use['category_label']}。**\n\n"
+                f"{use['use_and_boundary']}\n\n"
+                "正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。"
+                "[本来源用途清单](USABILITY.json) · "
+                "[全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)\n"
+                "<!-- /task-usability-current -->\n\n"
+            )
+            first, separator, rest = readme_body.partition("\n")
+            readme_body = first + "\n\n" + notice + rest.lstrip("\n") if separator else readme_body + "\n\n" + notice
+        write(ROOT / rel / "README.md", readme_body)
     catalog.sort(key=lambda x: (x["entry_kind"] != "adapted_or_downloaded_dataset", x["title"].lower(), x["source_id"]))
     write(CAT / "catalog.jsonl", "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in catalog))
     dump(CAT / "worklist_mapping.json", {key: value["readme"] for key, value in sorted(mapping.items())})

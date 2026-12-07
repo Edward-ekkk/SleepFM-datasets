@@ -1,5 +1,13 @@
 # The Pupillary Respiratory-Phase Response — 派生数据
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：仅参数表、汇总表或派生数据。**
+
+瞳孔及呼吸相位派生数组，时间/长度不一致；没有原始呼吸波形，不能从相位伪造气流。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合／派生指标来源：取得第1个实验的预处理MAT和分析代码。没有实测气流波形，不能直接输入TimeBase，不计新增临床原始记录。**
 
 Martin Schaefer等，[论文](https://doi.org/10.1113/JP287205)及[论文全文中的数据声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC11908488/)公开了[OSF只读共享链接](https://osf.io/nk7zh/?view_only=cc85090d703e4c98be421e2bcfe31b6b)。普通OSF入口返回401，使用的是论文公开的共享链接；项目本身的public字段仍为false，不把它写成普通公开节点。论文明确：公开预处理数据及代码，原始数据需向作者申请。

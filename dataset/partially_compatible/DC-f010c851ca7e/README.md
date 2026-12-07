@@ -1,5 +1,13 @@
 # MARSH — respiratory signal repository
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+29条热敏/阻抗等波形可用于单模态读取；峰值标记的时间基准HOLD，不直接计算受监督呼吸率性能。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：29 个来源记录、233 个波形及配套原件全部下载核验；有真实热敏气流，缺模型要求的 SpO2/胸腹带及人工呼吸事件，峰值标注的时钟存在待核问题。**
 
 [Zenodo 原件](https://zenodo.org/records/3673924) · DOI 10.5281/zenodo.3673924 · [Tampere University 论文入口](https://researchportal.tuni.fi/en/publications/fusion-enhancement-for-tracking-of-respiratory-rate-through-intri/)。Mikko Pirhonen、Antti Vehkaoja，CC-BY-4.0，无需申请。

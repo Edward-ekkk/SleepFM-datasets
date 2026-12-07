@@ -1,0 +1,37 @@
+{
+  "source_id": "RREST_MIMIC_SQI",
+  "folder_id": "RREST_MIMIC_SQI",
+  "title": "RRest-MIMIC impedance pneumography SQI excerpts",
+  "category": "auxiliary_signals",
+  "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+  "source_urls": [
+    "https://zenodo.org/records/5211463"
+  ],
+  "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：100 条 ICU 一小时片段已核；95 条有逐次呼吸标注，无临床 apnea 标签且缺四路",
+  "observed_scope_from_readme": "部分符合：100 条一小时 ICU 原生波形摘录已全部下载核查；有逐次呼吸标注，不能直接用于当前 TimeBase 睡眠事件监督。",
+  "native_reader_paths": [],
+  "evidence_paths": [
+    "dataset/catalog/two_tier/round011/RREST_native_audit.json"
+  ],
+  "existing_frozen_model_result": false,
+  "current_model_adapter_evidence": false,
+  "raw_four_channel_evidence_but_no_model_adapter": false,
+  "historical_inference_registry_rows": 0,
+  "historical_event_registry_rows": 0,
+  "historical_quality_candidate_rows": 0,
+  "historical_registry_exact_id_duplicates": {
+    "inference": 0,
+    "event": 0
+  },
+  "strict_training_final_admission": false,
+  "all_source_records_training_independence_certified": false,
+  "public_payload_manifest_present": true,
+  "public_payload_entries": 7,
+  "local_public_payload_status_counts": {
+    "BODY_SHA256_OK": 7
+  },
+  "private_original_manifest_present": false,
+  "private_local_availability_check": null,
+  "whole_source_all_records_task_ready_claimed": false,
+  "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+}

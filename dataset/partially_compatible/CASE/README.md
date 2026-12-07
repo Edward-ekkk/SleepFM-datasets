@@ -1,5 +1,13 @@
 # CASE — original physiological recordings and continuous emotion ratings
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：固定3人原始八路生理与摇杆评分全点核对；评分时钟不均匀，无SpO2/四路和临床事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：固定sub1、sub15、sub30三人，取得3段完整原始生理记录、3个配套摇杆评分文件和5个说明文件。约2.043小时生理数据，不是睡眠夜或呼吸事件监督样本。**
 
 [官方集合](https://doi.org/10.6084/m9.figshare.c.4260668.v1) · [完整原包](https://doi.org/10.6084/m9.figshare.8869157.v1) · [论文](https://doi.org/10.1038/s41597-019-0209-0) · [CC0和引用](NOTICE.md)。Sharma、Castellini等收集30人观看视频时的生理信号和连续情绪评分；本次只计算实际取得的3人。完整包、两人示例包及插值版本属于同一队列。

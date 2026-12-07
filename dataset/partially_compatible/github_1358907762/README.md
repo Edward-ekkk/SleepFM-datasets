@@ -1,5 +1,13 @@
 # Fantasia — native resting respiration and ECG
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：已下载并独立核验 3 条约两小时的原生记录；没有模型四通道和人工睡眠呼吸事件。**
 
 [PhysioNet 官方版本](https://physionet.org/content/fantasia/1.0.0/) · DOI 10.13026/C2RG61 · ODC Attribution 1.0。Iyengar、Peng、Morin、Goldberger、Lipsitz 等。原有 GitHub 镜像与官方发布属于同一来源，不重复计数。

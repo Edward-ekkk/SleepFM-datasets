@@ -1,0 +1,44 @@
+{
+  "source_id": "pediatric_psg9",
+  "folder_id": "pediatric_psg9",
+  "title": "Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children",
+  "category": "other_model_inference",
+  "category_label": "已有模型推理：参考、时钟或人群限制需单列",
+  "source_urls": [
+    "https://zenodo.org/doi/10.5281/zenodo.23222498",
+    "https://zenodo.org/records/23222498"
+  ],
+  "use_and_boundary": "9条儿童四通道推理；事件/分期到EDF时钟未证明，8条固定数值区间分析不能称儿童临床严重程度准确率。",
+  "observed_scope_from_readme": "",
+  "native_reader_paths": [
+    "dataset/experiment_ready/remaining_v1/reader.py"
+  ],
+  "evidence_paths": [
+    "dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/other_sources.json",
+    "dataset/catalog/event2000/evidence/round124_alias_and_clock_rechecks.json",
+    "dataset/catalog/event2000/evidence/round182_training_v2_source_reviews.json",
+    "dataset/experiment_ready/remaining_v1/inference_registry.jsonl",
+    "dataset/experiment_ready/remaining_v1/reader.py"
+  ],
+  "existing_frozen_model_result": true,
+  "current_model_adapter_evidence": true,
+  "raw_four_channel_evidence_but_no_model_adapter": false,
+  "historical_inference_registry_rows": 9,
+  "historical_event_registry_rows": 0,
+  "historical_quality_candidate_rows": 0,
+  "historical_registry_exact_id_duplicates": {
+    "inference": 0,
+    "event": 0
+  },
+  "strict_training_final_admission": false,
+  "all_source_records_training_independence_certified": false,
+  "public_payload_manifest_present": true,
+  "public_payload_entries": 27,
+  "local_public_payload_status_counts": {
+    "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 27
+  },
+  "private_original_manifest_present": false,
+  "private_local_availability_check": null,
+  "whole_source_all_records_task_ready_claimed": false,
+  "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+}

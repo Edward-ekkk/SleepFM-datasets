@@ -1,0 +1,43 @@
+{
+  "source_id": "WESTRO_COPD_AUTHOR_SAMPLE",
+  "folder_id": "WESTRO_COPD_AUTHOR_SAMPLE",
+  "title": "WestRo COPD author native EDF example",
+  "category": "native_four_not_model_adapted",
+  "category_label": "原生四通道已核：尚未完成当前模型适配",
+  "source_urls": [
+    "https://github.com/chenzhoy/Fractional-dynamics-foster-deep-learning-of-COPDstage-prediction"
+  ],
+  "use_and_boundary": "1条13.5小时四路EDF原生解码；可研究气流/胸腹/血氧采集，缺人工事件与分期，未适配当前模型，再分发许可待核。",
+  "observed_scope_from_readme": "部分符合：1 条 13.50 小时 EDF 已匿名公开下载，四个实际通道已逐点核对。没有人工呼吸事件或分期，当前不能用于事件监督或整夜 AHI ACC。",
+  "native_reader_paths": [
+    "dataset/scripts/westro_native_reader.py"
+  ],
+  "evidence_paths": [
+    "dataset/catalog/two_tier/round014/WESTRO_EDF_download_manifest.json",
+    "dataset/catalog/two_tier/round014/WESTRO_native_audit.json"
+  ],
+  "existing_frozen_model_result": false,
+  "current_model_adapter_evidence": false,
+  "raw_four_channel_evidence_but_no_model_adapter": true,
+  "historical_inference_registry_rows": 0,
+  "historical_event_registry_rows": 0,
+  "historical_quality_candidate_rows": 0,
+  "historical_registry_exact_id_duplicates": {
+    "inference": 0,
+    "event": 0
+  },
+  "strict_training_final_admission": false,
+  "all_source_records_training_independence_certified": false,
+  "public_payload_manifest_present": false,
+  "public_payload_entries": 0,
+  "local_public_payload_status_counts": {},
+  "private_original_manifest_present": true,
+  "private_local_availability_check": {
+    "manifest": "dataset/partially_compatible/WESTRO_COPD_AUTHOR_SAMPLE/ORIGINALS_LOCAL_ONLY.json",
+    "counts": {
+      "BODY_SHA256_OK": 1
+    }
+  },
+  "whole_source_all_records_task_ready_claimed": false,
+  "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "INFIVISION_EIT_18363391",
+  "folder_id": "INFIVISION_EIT_18363391",
+  "title": "Infivision ET1000 healthy breathing EIT examples",
+  "category": "auxiliary_signals",
+  "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+  "source_urls": [
+    "https://zenodo.org/records/18363391"
+  ],
+  "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：两份EIT原件全浮点解码通过；缺四路PSG与人工睡眠事件，人数及物理标度未核",
+  "observed_scope_from_readme": "部分符合：两份完整原件可读取，用于设备数据格式和呼吸操纵研究；不能直接用于当前四通道TimeBase，也不能计成两名受试者或两夜PSG。",
+  "native_reader_paths": [
+    "dataset/scripts/infivision_mes_reader.py"
+  ],
+  "evidence_paths": [
+    "dataset/catalog/two_tier/round031/INFIVISION_native_audit.json"
+  ],
+  "existing_frozen_model_result": false,
+  "current_model_adapter_evidence": false,
+  "raw_four_channel_evidence_but_no_model_adapter": false,
+  "historical_inference_registry_rows": 0,
+  "historical_event_registry_rows": 0,
+  "historical_quality_candidate_rows": 0,
+  "historical_registry_exact_id_duplicates": {
+    "inference": 0,
+    "event": 0
+  },
+  "strict_training_final_admission": false,
+  "all_source_records_training_independence_certified": false,
+  "public_payload_manifest_present": true,
+  "public_payload_entries": 2,
+  "local_public_payload_status_counts": {
+    "BODY_SHA256_OK": 2
+  },
+  "private_original_manifest_present": false,
+  "private_local_availability_check": null,
+  "whole_source_all_records_task_ready_claimed": false,
+  "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+}

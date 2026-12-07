@@ -1,5 +1,13 @@
 # Para-handcycling — N-of-1 physiological recordings
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：1人3段完整HDF已核，胸腹呼吸和血氧存在真实时钟间隙；缺气流和临床事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：实际取得并核查同一人的3段完整HDF会话，不是3名参与者或睡眠夜。作者全库42段，未下载的会话不计入本库。**
 
 [官方Zenodo v4](https://doi.org/10.5281/zenodo.23168228) · [论文](https://doi.org/10.1038/s41597-026-08691-1) · [许可和引用](NOTICE.md)。Elisabetta Spinazzola、Luciano Prono 的单人脊髓损伤手摇车训练与耐力比赛研究，使用Healer服装采集设备。作者材料出现R2/R3型号说明，不能把所有日期一概认定为同一设备配置。

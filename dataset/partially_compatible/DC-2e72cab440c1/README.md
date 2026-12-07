@@ -1,5 +1,13 @@
 # Respiration and swallowing — Xu et al. 2024 supplements
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：仅参数表、汇总表或派生数据。**
+
+吞咽与呼吸研究的两份PDF参数表；不是65条连续波形或睡眠事件记录。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合、参数表附件：两份作者原始 PDF 已取得并核验，没有可读取的连续呼吸信号或临床睡眠事件时间轴。**
 
 [ASHA 官方 Figshare](https://asha.figshare.com/articles/dataset/26524717) · [论文](https://doi.org/10.1044/2024_AJSLP-24-00135)，Xuluan Xu 等，CC-BY-4.0。

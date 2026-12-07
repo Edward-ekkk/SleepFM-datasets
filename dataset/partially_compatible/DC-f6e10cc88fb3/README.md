@@ -1,5 +1,13 @@
 # Respiratory Sinus Arrhythmia toolbox — human and animal examples
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：15 个健康成人的原生鼻部呼吸/ECG 片段已全部下载核查；动物示例单列。没有四通道或人工睡眠呼吸事件。**
 
 [Zenodo 官方发布](https://zenodo.org/records/8019849) · [论文](https://www.eneuro.org/content/10/10/ENEURO.0197-23.2023) · DOI 10.5281/zenodo.8019849。Valentin Ghibaudo 等，CRNL/CNRS；CC-BY-4.0。

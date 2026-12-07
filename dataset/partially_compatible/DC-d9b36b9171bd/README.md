@@ -1,5 +1,13 @@
 # Shafiq chest-motion dataset — nasal thermal, strain belt and optical motion
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：72 个原始短实验片段已核；热敏/胸带有实际波形，缺血氧/腹带和临床事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：当前实际取得 4 个原始 ZIP，共 72 个 MAT 实验片段，均完成数组和成员 CRC 核查。没有临床睡眠事件监督，不能直接作为当前 TimeBase 的完整输入。**
 
 [Figshare 官方合集](https://springernature.figshare.com/collections/3258022) · [论文](https://doi.org/10.1038/sdata.2017.52) · [作者代码](https://github.com/gshafiq/SData_CDM)，Ghufran Shafiq、Kalyana C. Veluvolu，Kyungpook National University。原始数据发布许可 CC0；代码另有自身许可。

@@ -1,5 +1,13 @@
 # VitalDB — 三病例CO2与SpO2部分模态试读
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3个手术病例的CO2和SpO2原件已逐值核；CO2不是气流，缺胸腹带和人工睡眠事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：已下载并核查3个手术病例、6条CO2/SpO2记录。不具备TimeBase目标四通道和人工睡眠事件，不能直接做既定监督训练或整夜AHI评估。**
 
 [官方数据与使用条款](https://vitaldb.net/dataset/) · [API格式](https://vitaldb.net/dataset/?query=api) · [论文](https://doi.org/10.1038/s41597-022-01411-5)。Lee HC、Park Y、Yoon SB、Yang SM、Park D、Jung CW及首尔大学医院团队发布的术中监护资料。本次使用公开Open Dataset API，未调用需要账户的个人云API。

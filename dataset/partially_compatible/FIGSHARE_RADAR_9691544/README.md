@@ -1,5 +1,13 @@
 # GUARDIAN phase 0 — measured thermal airflow, radar, ECG and heart sounds
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：历史排除来源恢复：265段热敏气流与雷达已全点核查；500/2000Hz并存，16段心音长度不同，77段呼吸评级C
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：旧目录曾按缺完整PSG排除此来源。现已取得完整作者ZIP，11人的265段记录全部完成六路数值解码核对。包含77段作者评为低质量C的热敏气流，值得用于采集质量研究；不是265名受试者或265个睡眠夜。**
 
 [官方Figshare](https://doi.org/10.6084/m9.figshare.9691544.v1) · [集合](https://doi.org/10.6084/m9.figshare.c.4633958.v1) · [论文](https://doi.org/10.1038/s41597-020-0390-1)。Kilin Shi、Sven Schellenberger等在德国FAU采集24GHz雷达、心电、电子听诊器心音与鼻部被动温敏气流，包含静息、改变位置、说话、运动后和主动屏气等条件。

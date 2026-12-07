@@ -9,6 +9,15 @@ def main():
     work=json.loads((ROOT/'catalog/two_tier/WORKLIST.json').read_text('utf8'))
     latest='catalog/two_tier/'+summary['latest_acquisition_round'].replace('SUMMARY.json','README.md')
     count=summary['entry_kind_counts']['adapted_or_downloaded_dataset']
+    audit_path=ROOT/'catalog/two_tier/usability_audit_20261207/SUMMARY.json'
+    audit=json.loads(audit_path.read_text('utf8')) if audit_path.exists() else None
+    usability_intro=''
+    if audit:
+        usability_intro=f'''**按用途核查：{audit['current_model_adapter_and_actual_inference_sources']}个来源已有当前四通道模型适配和实际推理，其中{audit['adult_event_evaluation_sources']}个有成人原生人工事件对照实验；正式训练终审仍为0。** 不是所有来源或所有记录都能直接用于相同实验。详见[逐源可用性清单](dataset/catalog/two_tier/usability_audit_20261207/README.md)。
+
+本次核查覆盖{audit['material_source_union_audited']}个材料来源：原66个已有材料条目，加一个此前归在reviewed_source的已公开相位派生来源。它们不是67个独立临床队列；本次没有新增采集或模型推理。
+
+'''
     text=f'''# SleepFM 数据来源与模型适配目录
 
 按你要求分为两个目录，每个数据集/来源均有独立 README：
@@ -16,9 +25,9 @@ def main():
 - [完全符合当前模型标准](dataset/fully_compatible/README.md)：仅收录完成全部逐记录终审的子集。
 - [部分符合及待核来源](dataset/partially_compatible/README.md)：保存有部分用途、缺通道/标签/质量条件的原件，以及历史排除来源的说明。
 
-当前 {count} 个来源已有原件或适配材料，优先展示在部分符合首页。其余来源卡片包括候选、镜像、受限来源和非数据命中，卡片数不是数据集数或原始夜数。
+{usability_intro}当前 {count} 个来源标记为已有原件或适配材料，优先展示在部分符合首页。其余来源卡片包括候选、镜像、受限来源、派生附件和非数据命中，卡片数不是数据集数或原始夜数。
 
-其中 {summary.get('public_lfs_payload_manifest_sources', '待统计')} 个来源目录有公开 LFS 原件或原始附件清单，共 {summary.get('public_lfs_payload_manifest_file_entries', '待统计')} 个文件条目、{summary.get('public_lfs_payload_manifest_distinct_sha256', '待统计')} 个不同文件哈希。这里包含信号、标签和表格附件，不能换算成独立睡眠夜；[文件身份核对](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)也不代替波形或受试者去重。
+全库 {summary.get('public_lfs_payload_manifest_sources', '待统计')} 个来源目录有公开 LFS 原件或原始附件清单，共 {summary.get('public_lfs_payload_manifest_file_entries', '待统计')} 个文件条目、{summary.get('public_lfs_payload_manifest_distinct_sha256', '待统计')} 个不同文件哈希。该统计与上述材料标签并非包含关系：此次核查为55个重合来源加1个派生来源。文件中包含信号、标签和表格附件，不能换算成独立睡眠夜；[文件身份核对](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)也不代替波形或受试者去重。
 
 原件按来源放在 `dataset/partially_compatible/<来源>/data/`，各源 `PAYLOADS.json` 列出文件角色、来源与 SHA256。Git LFS 保存大文件实际内容；下载时需取得 LFS 文件体，指针不是波形。已将历史公开的 5,338 个数据及配套文件归入 14 个来源目录，这是归档恢复，不是新增 5,338 夜。
 
@@ -42,6 +51,8 @@ def main():
 [完全符合](fully_compatible/README.md) · [部分符合及历史排除来源](partially_compatible/README.md) · [连续工作清单](catalog/two_tier/WORKLIST.md)
 
 目前 {count} 个来源已有原件或适配材料，每源单独 README；允许公开的原件放在来源目录的 `data/`，大文件使用 Git LFS。[最新完成的核查批次]({latest})；队列继续下一批。
+
+{usability_intro.replace('](dataset/', '](')}
 
 **完全符合类尚无最终准入，历史 1,108 条仍为质量候选。** 下方旧阶段结果保留作审计，不能当成本次训练或 AHI 验证已经通过。文件归档、短实验片段和多传感器版本不累计为新增独立睡眠夜。
 <!-- /continuous-collection-current -->

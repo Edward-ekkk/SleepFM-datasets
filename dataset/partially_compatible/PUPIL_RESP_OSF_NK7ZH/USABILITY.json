@@ -1,0 +1,39 @@
+{
+  "source_id": "PUPIL_RESP_OSF_NK7ZH",
+  "folder_id": "PUPIL_RESP_OSF_NK7ZH",
+  "title": "Pupillary respiratory-phase response — derived phase and pupil data",
+  "category": "tables_or_derived_only",
+  "category_label": "仅参数表、汇总表或派生数据",
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11908488/"
+  ],
+  "use_and_boundary": "瞳孔及呼吸相位派生数组，时间/长度不一致；没有原始呼吸波形，不能从相位伪造气流。",
+  "observed_scope_from_readme": "部分符合／派生指标来源：取得第1个实验的预处理MAT和分析代码。没有实测气流波形，不能直接输入TimeBase，不计新增临床原始记录。",
+  "native_reader_paths": [
+    "dataset/scripts/pupil_resp_derived_reader.py"
+  ],
+  "evidence_paths": [
+    "dataset/catalog/two_tier/round027/PUPIL_RESP_SCHEMA_GATE.json"
+  ],
+  "existing_frozen_model_result": false,
+  "current_model_adapter_evidence": false,
+  "raw_four_channel_evidence_but_no_model_adapter": false,
+  "historical_inference_registry_rows": 0,
+  "historical_event_registry_rows": 0,
+  "historical_quality_candidate_rows": 0,
+  "historical_registry_exact_id_duplicates": {
+    "inference": 0,
+    "event": 0
+  },
+  "strict_training_final_admission": false,
+  "all_source_records_training_independence_certified": false,
+  "public_payload_manifest_present": true,
+  "public_payload_entries": 2,
+  "local_public_payload_status_counts": {
+    "BODY_SHA256_OK": 2
+  },
+  "private_original_manifest_present": false,
+  "private_local_availability_check": null,
+  "whole_source_all_records_task_ready_claimed": false,
+  "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+}

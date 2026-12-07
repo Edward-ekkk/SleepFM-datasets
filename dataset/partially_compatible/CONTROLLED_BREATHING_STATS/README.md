@@ -1,5 +1,13 @@
 # 控制呼吸与自主神经调制：仅汇总表
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：仅参数表、汇总表或派生数据。**
+
+控制呼吸研究的34行汇总表；不含原始波形与逐样本时间轴。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合／统计资料：作者发布表格已下载核查，但没有原始波形，不计原始记录或训练夜。**
 
 [Zenodo 原始来源](https://zenodo.org/records/12806431)，DOI 10.5281/zenodo.12806431，CC0。作者 Agnieszka Uryga、Monika Najdek、Mikołaj Najda、Piotr Urbański、Cyprian Mataczyński、Teodor Buchner，主要来自弗罗茨瓦夫理工大学。

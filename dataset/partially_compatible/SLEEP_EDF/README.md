@@ -1,5 +1,13 @@
 # Sleep-EDF Expanded — 低采样率口鼻呼吸与人工分期
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：3 个固定抽样 PSG 与人工分期配对已完整下载、核查；口鼻呼吸原始存储仅 1 Hz，缺完整四通道和人工呼吸事件。**
 
 [PhysioNet 原始来源](https://physionet.org/content/sleep-edfx/1.0.0/) · Bob Kemp 等 · ODC-By-1.0，无需申请。全库发布 197 条记录，不是 197 人；本目录只持有下表 3 条 Sleep Cassette 记录及配套标注，不代表全库已验证。

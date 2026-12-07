@@ -1,5 +1,13 @@
 # Bitbrain Open Access Sleep (BOAS)
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：原生四通道已核：尚未完成当前模型适配。**
+
+20夜原生PSG，19夜双气流；配对气流/分期研究，读取器未实现当前TimeBase窗口，缺人工呼吸事件。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：已下载 20 个完整 PSG 夜，19 夜可读取鼻压/热敏两种四通道输入；没有人工呼吸事件真值，事件监督和 AHI ACC 尚不可评。**
 
 [OpenNeuro ds005555](https://openneuro.org/datasets/ds005555) · [作者说明](https://github.com/OpenNeuroDatasets/ds005555/blob/main/README) · CC0，无需申请。作者元数据 DOI：10.18112/openneuro.ds005555.v1.1.3，下载体以 SHA256/MD5 固定。

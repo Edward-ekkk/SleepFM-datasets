@@ -1,5 +1,13 @@
 # Obstructive Sleep Apnea Stroke Unit Dataset
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：成人四通道及人工事件对照：已有限定条件模型实验。**
+
+30条已做四通道事件窗口及血氧缺测暴露分析；夜级发布参考按记录时长，不等同睡眠AHI。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

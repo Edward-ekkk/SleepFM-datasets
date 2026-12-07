@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "status": "EVIDENCE_AND_LOCAL_PAYLOAD_AUDIT_COMPLETE",
+  "baseline_held_or_adapted_catalog_sources": 66,
+  "additional_published_derived_source_not_in_baseline": 1,
+  "material_source_union_audited": 67,
+  "source_entries_not_confirmed_independent_cohorts": true,
+  "public_payload_source_directories": 56,
+  "public_payload_sources_within_original66": 55,
+  "categories": {
+    "adult_event_model_evaluation": 7,
+    "auxiliary_signals": 48,
+    "example_only": 1,
+    "native_four_not_model_adapted": 2,
+    "other_model_inference": 5,
+    "tables_or_derived_only": 4
+  },
+  "category_labels": {
+    "adult_event_model_evaluation": "成人四通道及人工事件对照：已有限定条件模型实验",
+    "other_model_inference": "已有模型推理：参考、时钟或人群限制需单列",
+    "native_four_not_model_adapted": "原生四通道已核：尚未完成当前模型适配",
+    "auxiliary_signals": "其他模态/监护时序：辅助研究或读取诊断",
+    "tables_or_derived_only": "仅参数表、汇总表或派生数据",
+    "example_only": "工具箱示例：采集身份与用途证据不足"
+  },
+  "current_model_adapter_and_actual_inference_sources": 12,
+  "adult_event_evaluation_sources": 7,
+  "historical_four_channel_inference_rows": 1613,
+  "historical_event_rows_including_neonatal": 1475,
+  "historical_quality_candidate_rows": 1108,
+  "strict_final_admitted_sources": 0,
+  "new_downloads": 0,
+  "new_model_inference": 0,
+  "training_admission_sha256_unchanged": "5dcee5f1c05ce376c925ae57c78e0a8cb7260b5d4e80a0f4a4a220fa4bf249e7",
+  "public_local_integrity_counts": {
+    "BODY_SHA256_OK": 2756,
+    "LFS_POINTER_IDENTITY_OK_NOT_HYDRATED": 3998
+  },
+  "raw_byte_hash_checks_not_full_signal_QC": true,
+  "private_local_integrity_counts": {
+    "BODY_SHA256_OK": 140
+  },
+  "public_integrity_receipt_reused_on_report_refresh": true,
+  "pending_separate_work": [
+    "Sentec four original files already downloaded inround032; only structural scan, not native-reader or model qualification",
+    "Historical or server-only holdings outside catalog66/public-manifest union are not newly re-certified by this audit"
+  ],
+  "corrections": [
+    "The56 public-manifest sources are not a subset of the66 held/adapted labels:55 overlap plus one phase-derived source.",
+    "Zero final training admissions does not mean zero model-adapted or evaluated datasets.",
+    "Source counts, registry rows, files, windows and independent people are not interchangeable."
+  ]
+}

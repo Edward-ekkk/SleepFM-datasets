@@ -1,5 +1,13 @@
 # Gdańsk Respiratory Rhythm Phases Classification
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+46组呼吸运动/相位材料可做波形诊断；标签时间支持未核，不能直接声称相位监督可用。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：46 组原始传感器/标签文件均可读；原始波形与相位标签的时间支持仍须核实，不能直接用于 TimeBase 呼吸事件训练。**
 
 [大学原始仓库](https://mostwiedzy.pl/en/open-research-data/respiratory-rythm-phases-classifiction-dataset,40910301641618-0) · DOI 10.34808/ray2-4g53 · [论文](https://doi.org/10.1038/s41597-025-04625-5)。CC0；本轮官方文件可以直接下载，替代此前访问失败状态。

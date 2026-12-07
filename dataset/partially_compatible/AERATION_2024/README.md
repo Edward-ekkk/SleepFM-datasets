@@ -1,5 +1,13 @@
 # AERATION 2024 — pressure, airflow and independently clocked devices
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3人3试验压力/气流试读及原始设备回查；分离补零、非均匀时钟与错误RR列，缺目标四路与睡眠事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：完成固定3人3次试验的原始压力／校准压力／处理后多设备表核查，并回查对应设备原件。17个原始发布文件共100,535,976字节，按CC BY 4.0保留在本目录。不是17条独立记录，也不是3个睡眠夜。**
 
 [PhysioNet官方发布](https://physionet.org/content/respiratory-heartrate-dataset/1.0.0/) · [数据DOI](https://doi.org/10.13026/e4dt-f689) · [数据论文](https://doi.org/10.1016/j.dib.2024.110386)。Ella F. S. Guy、Isaac L. Flett、Jaimey A. Clifton等在新西兰Canterbury采集20名成人清醒坐位CPAP/PEEP、主动屏气和用力呼气试验，每人3次。采用面罩、Venturi压差流量装置、Dräger PulmoVista 500 EIT、自制ECG/PPG和Garmin心率带。

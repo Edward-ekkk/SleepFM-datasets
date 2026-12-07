@@ -1,5 +1,13 @@
 # TexHype — textile respiration sensor originals
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+10条原件中8条时钟可读、2条HOLD；可做纺织呼吸带和按钮标记诊断，79派生窗不计原始记录。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：完整作者原件包已公开归档，5个参与者目录、10条坐姿/站姿记录。8条可以按原始时钟读取，2条存在未解决的时间格式问题；没有模型完整四路或临床呼吸事件。**
 
 [作者机构 GitLab](https://git.silicon-austria.com/ELS/texhype_respiratory_rate_dataset) · [论文](https://doi.org/10.3390/electronics15081646) · [许可与引用](NOTICE.md)。Kenneth Egwu 等用胸部纺织应变传感器记录呼吸，受试者按按钮标记吸气峰。作者明确 CC-BY-4.0，原ZIP约1MB，固定到提交9ae19cc3a2fba6ccd9385b39fb8a1b7a8961eaa3。

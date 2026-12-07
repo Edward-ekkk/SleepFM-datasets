@@ -1,5 +1,13 @@
 # Millimeter-wave vital sensing with reference — 全部24人48条件
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：24人48条件全量原件已核，新增42条件、复用6；ECG周期空点保留，无目标四通道和人工睡眠事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：完整24名健康人的静息、主动屏息共48个配对条件片段已下载。第13轮已有3人/6条件，本轮复用原件并新增21人/42条件；不是新增48个，也不计整夜PSG。**
 
 [CORA官方数据](https://doi.org/10.34810/DATA2962)，版本1.3、CC0；Ruochen Wu、Laura Miró、Albert Aguasca等，UPC / Hospital Germans Trias i Pujol。[2026年论文](https://doi.org/10.1038/s41597-026-07016-6)、IEEE DOI 10.21227/wq68-sv85和[作者GitHub](https://github.com/Rc-W024/VS_DATASET)指向同一健康队列。另一个临床队列尚未发布，未混入此数据。

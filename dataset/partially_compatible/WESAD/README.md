@@ -1,5 +1,13 @@
 # WESAD — original RespiBAN respiration and E4 pilot
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：固定3人胸带原始呼吸及E4已核，约4.95小时胸带；跨设备同步未核，无四路/临床事件，原件再分发暂挂
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：实际取得固定S2、S9、S17三人的原始胸带文本和对应E4 ZIP，胸带呼吸约4.95小时。没有把作者全库15人或多路文件数计入下载人数。**
 
 [作者机构页面](https://ubi29.informatik.uni-siegen.de/usi/data_wesad.html) · [UCI来源索引](https://doi.org/10.24432/C57K5T)。Philip Schmidt、Attila Reiss等的实验室压力/情绪研究。原始说明说招募17人，其中S1/S12因传感器故障未发布；本次不能恢复或计入这两人的原件。

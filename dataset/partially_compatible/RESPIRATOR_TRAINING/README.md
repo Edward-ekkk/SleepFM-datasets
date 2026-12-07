@@ -1,5 +1,13 @@
 # Human Respiration Dataset — ventilator control tables
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：仅参数表、汇总表或派生数据。**
+
+两份生理参数/呼吸机控制表；1000行不是1000名受试者或原始采集记录。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合、仅参数表：2 个公开 CSV 已下载核验，不是原始 PSG 或原生呼吸波形。**
 
 [Zenodo 来源](https://zenodo.org/records/7324274) · [论文](https://f1000research.com/articles/11-1570/v1)，Pulido Morales、Buitrago Romero、Ardila Sanchez、Yepes-Calderon；CC-BY-4.0。

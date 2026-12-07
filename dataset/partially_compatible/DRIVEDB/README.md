@@ -1,5 +1,13 @@
 # DriveDB — Stress Recognition in Automobile Drivers
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：完整18段驾驶原件已核；drive13/14五路整段重复，保守合并16组；无四路PSG及临床事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：官方全部18段原始波形已下载、逐点核对。发现重复发布的信号视图；按分段和波形重复合并为16个保守记录组，不能当作16名参与者或睡眠夜。**
 
 [PhysioNet 官方来源](https://physionet.org/content/drivedb/1.0.0/) · [数据 DOI](https://doi.org/10.13026/C2SG6B) · [原始研究](https://doi.org/10.1109/TITS.2005.848368) · [许可和引用](NOTICE.md)。Jennifer Healey、Rosalind Picard 的健康志愿者驾驶研究，包含波士顿城市及高速道路条件，原始数据库许可 ODC-By 1.0。

@@ -1,5 +1,13 @@
 # Sleep PPG43：儿童 PPG 与口鼻压力片段
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：此前已取得的原始 MAT 已恢复到本库，43 个片段全部读取；这是原件恢复，不是新增 43 个成人睡眠夜。**
 
 [Figshare 原始来源](https://doi.org/10.6084/m9.figshare.6683807.v2) · [论文](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.00948/full)。发布者 Parastoo Dehkordi。原始采集时保存的官方元数据为 CC-BY-4.0；当前 API 许可字段为空。本库复用已经持有、哈希相同的许可副本，保存[原始许可证据](../../catalog/two_tier/round005/SLEEP43_original_acquisition_provenance.json)，不将当前空字段描述为新授权。

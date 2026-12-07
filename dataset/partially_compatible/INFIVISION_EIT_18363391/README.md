@@ -1,5 +1,13 @@
 # Infivision ET1000 — 健康呼吸EIT示例
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：两份EIT原件全浮点解码通过；缺四路PSG与人工睡眠事件，人数及物理标度未核
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：两份完整原件可读取，用于设备数据格式和呼吸操纵研究；不能直接用于当前四通道TimeBase，也不能计成两名受试者或两夜PSG。**
 
 [官方发布](https://zenodo.org/records/18363391)，L. Chen、A. Adler等；Infivision Medical Imaging Technology Co. 采集。健康受试者仰卧、佩戴电极带，在ET1000设备上进行平静呼吸、呼气后及吸气后屏息。来源明确记载本人同意公开。平台许可为CC BY 4.0；描述中“Creative Commons Artistic License”措辞不规范，保留该差异，按平台CC BY 4.0署名发布原件。附带EIDORS读取代码为GPL v2或v3，仅作本地格式参照，未执行或按数据许可重新发布。

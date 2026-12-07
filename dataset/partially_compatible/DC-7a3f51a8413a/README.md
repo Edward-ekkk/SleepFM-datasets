@@ -1,5 +1,13 @@
 # CapnoBase IEEE TBME Respiratory Rate Benchmark
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：42 例全量原件已核；参考轴偏移，0133 重复吸气及 5 个无穷大 RR，原件再托管待核
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：全部 42 个原始病例已下载并读取；参考时间轴存在固定偏移，一例还有重复吸气标注和无穷大 RR 参考。**
 
 [Borealis 官方来源](https://doi.org/10.5683/SP2/NLB8IT)。发布者 Walter Karlen、J. Mark Ansermino、Guy A. Dumont。该来源是麻醉监护中的 CO2、ECG、PPG 呼吸频率基准，包含儿童与成人，不是整夜睡眠暂停数据库。

@@ -1,5 +1,13 @@
 # HAPP — High-Altitude Pilot Physiological Monitoring Dataset
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+20人发布版1Hz监护参数的缺测/格式分析；作者已填充，RR不是呼吸波形，无原始采集故障真值。
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：固定0609b、0626b、0728b三条先核，再取得全部20人的20个公开参数CSV，44.05小时。呼吸率不是呼吸波形，不能填入气流通道。**
 
 [官方Figshare](https://doi.org/10.6084/m9.figshare.29947679.v1) · [论文](https://doi.org/10.1038/s41597-025-06508-1)。Chunyang Jia、Meng Yang、Chuangang Zhao等开展低压舱飞行模拟任务。论文报告招募30名健康男性，仅20人的有效记录入库；没有取得另外10人的原件，不能把他们计入。

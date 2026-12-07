@@ -1,0 +1,39 @@
+{
+  "source_id": "EITPROCESSING_TEST_17423608",
+  "folder_id": "EITPROCESSING_TEST_17423608",
+  "title": "EITprocessing healthy-volunteer device tests",
+  "category": "auxiliary_signals",
+  "category_label": "其他模态/监护时序：辅助研究或读取诊断",
+  "source_urls": [
+    "https://zenodo.org/records/17423608"
+  ],
+  "use_and_boundary": "按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：Dräger六导出全帧独立读取；跨午夜两版本同记录去重；气流缺失、压力不配对，无睡眠事件",
+  "observed_scope_from_readme": "部分符合：取得六份Dräger原始导出，逐帧独立解码通过。两份跨午夜文件是同一次记录的不同软件导出版本，计入同一组；六个文件只形成五个内容组，不能当六名受试者或六夜PSG。",
+  "native_reader_paths": [
+    "dataset/scripts/draeger_eit_native_reader.py"
+  ],
+  "evidence_paths": [
+    "dataset/catalog/two_tier/round031/DRAEGER_EIT_full_native_audit.json"
+  ],
+  "existing_frozen_model_result": false,
+  "current_model_adapter_evidence": false,
+  "raw_four_channel_evidence_but_no_model_adapter": false,
+  "historical_inference_registry_rows": 0,
+  "historical_event_registry_rows": 0,
+  "historical_quality_candidate_rows": 0,
+  "historical_registry_exact_id_duplicates": {
+    "inference": 0,
+    "event": 0
+  },
+  "strict_training_final_admission": false,
+  "all_source_records_training_independence_certified": false,
+  "public_payload_manifest_present": true,
+  "public_payload_entries": 6,
+  "local_public_payload_status_counts": {
+    "BODY_SHA256_OK": 6
+  },
+  "private_original_manifest_present": false,
+  "private_local_availability_check": null,
+  "whole_source_all_records_task_ready_claimed": false,
+  "review_scope": "Existing native/readout/model evidence audited, selected task scope explicitly bounded. No new model inference or universal waveform-QC pass."
+}

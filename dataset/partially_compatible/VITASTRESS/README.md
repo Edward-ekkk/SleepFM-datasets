@@ -1,5 +1,13 @@
 # VitaStress — wearable stress experiment pilot
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：已取得 3 名参与者的 15 个原始 CSV 导出，并核对时轴与任务标签；不具备当前模型的四通道和人工呼吸事件。**
 
 [Zenodo v1.1](https://zenodo.org/records/22206150) · [作者 GitHub v1.1](https://github.com/paulvincenz/VitaStress/tree/v1.1)。Schreiber、Cinar、Mackert、Burbach、Maleshkova，Helmut Schmidt University 等；全库说明为 21 人的实验室压力任务。固定提交 d3d308cffe4bfe95a17a406cfdf90ac54e6cab5b 与 v1.1 标签一致，不把 GitHub 与 Zenodo 算两个队列。

@@ -1,5 +1,13 @@
 # OSV — Pattern Analysis of Oxygen Saturation Variability
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：36条发布版SpO2全点已核；8条原始文本含230个>100%点，无呼吸波形及临床事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：36名参与者的36条公开血氧记录已完整取得并逐点核查，约36.079小时。只有SpO2发布波形；WFDB和ASCII为同一记录的格式副本，不计成72条。**
 
 [PhysioNet原始来源](https://physionet.org/content/osv/1.0.0/) · [原始论文](https://doi.org/10.3389/fphys.2017.00555) · [许可与引用](NOTICE.md)。Amar S. Bhogal、Ali R. Mani，UCL。健康成年人静坐采集，原实验包含血氧、脉搏及脐部呼吸带，但此公开库仅发布降采样到1Hz的SpO2，不能从实验设备描述推断其余信号也已取得。论文说明曾替换伪迹，并剔除伪迹超过5%的记录；没有公开逐点替换掩码，不能把发布版当作原始故障真值。

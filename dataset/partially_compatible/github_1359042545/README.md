@@ -1,5 +1,13 @@
 # CEBSDB — ECG、呼吸带与心震图
 
+<!-- task-usability-current -->
+**用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
+
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件
+
+正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
+<!-- /task-usability-current -->
+
 **部分符合：固定选取的 3 条原始记录和配套心搏标注已下载并核查；属于清醒实验，缺少 TimeBase 所需四通道及呼吸事件真值。**
 
 [PhysioNet 原始来源](https://physionet.org/content/cebsdb/1.0.0/) · 官方 DOI 10.13026/C2KW23 · ODC-By-1.0，无需申请。Miguel Ángel García-González、Ariadna Argelagós-Palau 等在西班牙加泰罗尼亚理工大学采集。此目录沿用最初 GitHub 线索编号；本次下载来自 PhysioNet，不把镜像另算队列。
