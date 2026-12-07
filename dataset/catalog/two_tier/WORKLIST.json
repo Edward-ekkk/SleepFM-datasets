@@ -57,28 +57,28 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "FOREGROUND_CONTINUOUS_COLLECTION",
-  "current_round": "round024/WORKLIST.json",
+  "current_round": "round025/WORKLIST.json",
   "application_goal_status_observed": "none",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round023/SUMMARY.json",
+  "latest_completed_round": "round024/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "AERATION_2024",
-      "status": "PRIMARY_INVENTORY_AND_LICENSE_FETCHED",
-      "action": "Check published hash inventory; fixed numeric first/middle/last trial pilot, raw pressure/flow plus processed separate clocks; count modality versions once."
+      "source": "PHYSIONET_PEEP_RESPIRATORY",
+      "status": "EXISTING_COMPLETE_SUBJECT01_LOCATED",
+      "action": "Reuse old official-hash-verified Subject01; fixed first/lower-middle/last among80, inspect raw and processed clocks, restore excluded source as partial with README."
     },
     {
       "priority": 2,
-      "source": "PHYSIONET_PEEP_RESPIRATORY",
-      "status": "QUEUED_EXISTING_EXCLUSION_REVIEW",
-      "action": "Restore previously excluded awake PEEP source; reuse existing verified record, fixed pilot before expansion; no apnea truth inferred from protocol."
+      "source": "PRIMARY_ACQUISITION_SEARCH",
+      "status": "RUNNING",
+      "action": "Continue beyond GitHub for measured airflow/pressure/respiration and acquisition-quality conditions; dedup DOI and known release before download."
     },
     {
       "priority": 3,
-      "source": "GH_1112971838",
-      "status": "EXISTING_ZENODO_GITHUB_COHORT_NO_REDOWNLOAD",
-      "action": "New paper search returns already held bistable thermistor data; same DOI and GitHub release, no additional participant count."
+      "source": "AERATION_2024",
+      "status": "PILOT_VERIFIED_EXPANSION_DEFERRED",
+      "action": "Retain complete pilot and device attribution; expansion requires a specific new acquisition condition and enough storage including LFS peak, not merely additional file counts."
     }
   ],
   "deferred_for_new_evidence": [
@@ -103,7 +103,7 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round023/SUMMARY.json",
+  "latest_checkpoint": "round024/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

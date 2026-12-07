@@ -1,0 +1,24 @@
+{
+  "status": "RUNNING",
+  "batch_completion_is_not_stop": true,
+  "tasks": [
+    {
+      "priority": 1,
+      "source": "PHYSIONET_PEEP_RESPIRATORY",
+      "status": "EXISTING_COMPLETE_SUBJECT01_LOCATED",
+      "action": "Reuse old official-hash-verified Subject01; fixed first/lower-middle/last among80, inspect raw and processed clocks, restore excluded source as partial with README."
+    },
+    {
+      "priority": 2,
+      "source": "PRIMARY_ACQUISITION_SEARCH",
+      "status": "RUNNING",
+      "action": "Continue beyond GitHub for measured airflow/pressure/respiration and acquisition-quality conditions; dedup DOI and known release before download."
+    },
+    {
+      "priority": 3,
+      "source": "AERATION_2024",
+      "status": "PILOT_VERIFIED_EXPANSION_DEFERRED",
+      "action": "Retain complete pilot and device attribution; expansion requires a specific new acquisition condition and enough storage including LFS peak, not merely additional file counts."
+    }
+  ]
+}

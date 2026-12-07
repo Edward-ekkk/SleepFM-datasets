@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3879 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round023/README.md)。卡片数不是原始记录数。
+归档保留 3880 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round024/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -49,6 +49,7 @@
 | [PSG-Audio](PSG_AUDIO/README.md) | 19 | 原始信号存在与通过质控是两回事；部分气流覆盖不足，短暂触顶放宽仅为敏感性实验。质量候选仍待终审。 |
 | [Radar-recorded heart sounds and vital signs](FIGSHARE_RADAR_9691544/README.md) | 0 | 历史排除来源恢复：265段热敏气流与雷达已全点核查；500/2000Hz并存，16段心音长度不同，77段呼吸评级C |
 | [Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological](respiration_insomnia/README.md) | 0 | 历史严格监督因时钟依据不足暂停；后续 66 夜条件性对齐分析是单独实验，不能自动替代严格准入。 |
+| [Respiratory and heart rate monitoring dataset from aeration study](AERATION_2024/README.md) | 0 | 3人3试验压力/气流试读及原始设备回查；分离补零、非均匀时钟与错误RR列，缺目标四路与睡眠事件 |
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](SIM_APNOEA/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Respiratory Dataset from Three Different Wearable Belt Sensors Across Five Breathing Activities](THREE_BELT_RESPIRATION/README.md) | 0 | 104 原始三带工作簿全核；无实测时间戳/睡眠事件，2 份身份或组别标签待核 |
 | [Respiratory Rythm Phases Classifiction Dataset](DC-6058989292ce/README.md) | 0 | 46 原始/标签对已核；时间支持未定，缺四路和临床事件 |

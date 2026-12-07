@@ -1,0 +1,920 @@
+{
+  "status": "COMPLETE_FIXED3_PARTIAL_ONLY",
+  "records": [
+    {
+      "subject": 1,
+      "trial": "FEM",
+      "processed_path": "Processed_Dataset/ProcessedData_Subject01_FEM.csv",
+      "independent_all_numeric_CSV_decode_equal": true,
+      "raw_pressure_clock": {
+        "samples": 5862,
+        "first_seconds": 0.0,
+        "last_seconds": 58.522,
+        "span_seconds": 58.522,
+        "all_finite": true,
+        "duplicate_timestamp_steps": 2,
+        "reverse_timestamp_steps": 0,
+        "minimum_step_seconds": 0.0,
+        "median_positive_step_seconds": 0.00999999999999801,
+        "maximum_step_seconds": 0.03399999999999892,
+        "gaps_above_1_5_median_steps": 39,
+        "largest_gaps": [
+          {
+            "after_source_data_row_1based": 4642,
+            "start_seconds": 46.338,
+            "end_seconds": 46.372,
+            "delta_seconds": 0.03399999999999892
+          },
+          {
+            "after_source_data_row_1based": 3649,
+            "start_seconds": 36.423,
+            "end_seconds": 36.456,
+            "delta_seconds": 0.03300000000000125
+          },
+          {
+            "after_source_data_row_1based": 5625,
+            "start_seconds": 56.157,
+            "end_seconds": 56.188,
+            "delta_seconds": 0.03100000000000591
+          },
+          {
+            "after_source_data_row_1based": 909,
+            "start_seconds": 9.059,
+            "end_seconds": 9.09,
+            "delta_seconds": 0.031000000000000583
+          },
+          {
+            "after_source_data_row_1based": 376,
+            "start_seconds": 3.73699999999999,
+            "end_seconds": 3.767,
+            "delta_seconds": 0.03000000000001002
+          }
+        ]
+      },
+      "raw_pressure_values": {
+        "shape": [
+          5862,
+          3
+        ],
+        "finite_values": 17586,
+        "nonfinite_values": 0,
+        "minimum": 6684.0,
+        "maximum": 9600.0,
+        "values_sha256": "bf9039e1eb453a50a75e3a35c32c0ab2949ccdaef87e09cc50d5440e15783ffb"
+      },
+      "raw_ADC_0_or_16383_count": 0,
+      "raw_ADC_integers": true,
+      "raw_and_calibrated_clock_exact_match": true,
+      "calibration_max_abs_error": 4.973799150320701e-14,
+      "processed_pressure_is_exact_calibrated_prefix": true,
+      "raw_pressure_tail_not_in_processed_samples": 138,
+      "raw_tail_is_zero_preallocation_not_acquired_dropout": true,
+      "raw_tail_original_time_seconds": -1.484,
+      "flow_recalculation_max_abs_error": 4.884981308350689e-15,
+      "modalities": {
+        "pressure_flow": {
+          "clock": {
+            "samples": 5862,
+            "first_seconds": 0.0,
+            "last_seconds": 58.522,
+            "span_seconds": 58.522,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 2,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.0,
+            "median_positive_step_seconds": 0.00999999999999801,
+            "maximum_step_seconds": 0.03399999999999892,
+            "gaps_above_1_5_median_steps": 39,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 4642,
+                "start_seconds": 46.338,
+                "end_seconds": 46.372,
+                "delta_seconds": 0.03399999999999892
+              },
+              {
+                "after_source_data_row_1based": 3649,
+                "start_seconds": 36.423,
+                "end_seconds": 36.456,
+                "delta_seconds": 0.03300000000000125
+              },
+              {
+                "after_source_data_row_1based": 5625,
+                "start_seconds": 56.157,
+                "end_seconds": 56.188,
+                "delta_seconds": 0.03100000000000591
+              },
+              {
+                "after_source_data_row_1based": 909,
+                "start_seconds": 9.059,
+                "end_seconds": 9.09,
+                "delta_seconds": 0.031000000000000583
+              },
+              {
+                "after_source_data_row_1based": 376,
+                "start_seconds": 3.73699999999999,
+                "end_seconds": 3.767,
+                "delta_seconds": 0.03000000000001002
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              5862,
+              5
+            ],
+            "finite_values": 29310,
+            "nonfinite_values": 0,
+            "minimum": -16.1778095103594,
+            "maximum": 15.1050104712109,
+            "values_sha256": "a2ce7e5fb7f39b769b5a754eb204b59407f0028d79df0bfbcac73c0974983ef7"
+          },
+          "trailing_layout_padding_rows": 54138,
+          "source_columns": [
+            "PSD Time [s]",
+            "PSD Gauge Pressure [cmH2O]",
+            "PSD Inspiratory Differential Pressure [cmH2O]",
+            "PSD Expiratory Differential Pressure [cmH2O]",
+            "PSD Flow [L/s]",
+            "PSD Tidal Volume [L]"
+          ]
+        },
+        "global_aeration": {
+          "clock": {
+            "samples": 2994,
+            "first_seconds": 0.156,
+            "last_seconds": 60.016,
+            "span_seconds": 59.86,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.01999999999999602,
+            "median_positive_step_seconds": 0.019999999999999574,
+            "maximum_step_seconds": 0.020000000000003126,
+            "gaps_above_1_5_median_steps": 0,
+            "largest_gaps": []
+          },
+          "values": {
+            "shape": [
+              2994,
+              1
+            ],
+            "finite_values": 2994,
+            "nonfinite_values": 0,
+            "minimum": 0.0,
+            "maximum": 32422.505839893,
+            "values_sha256": "5e470bb05f4c186c5005c795f6776612bcc079b9ba4748e453ad1eb3c21aebf7"
+          },
+          "trailing_layout_padding_rows": 57006,
+          "source_columns": [
+            "EIT Time [s]",
+            "EIT Global Aeration"
+          ]
+        },
+        "ecg": {
+          "clock": {
+            "samples": 51044,
+            "first_seconds": 0.00145599999999746,
+            "last_seconds": 60.00037,
+            "span_seconds": 59.998914,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.00010299999999496823,
+            "median_positive_step_seconds": 0.0009999999999994458,
+            "maximum_step_seconds": 0.005060000000001064,
+            "gaps_above_1_5_median_steps": 2832,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 472,
+                "start_seconds": 0.582281999999999,
+                "end_seconds": 0.587342,
+                "delta_seconds": 0.005060000000001064
+              },
+              {
+                "after_source_data_row_1based": 152,
+                "start_seconds": 0.186357999999998,
+                "end_seconds": 0.191417999999999,
+                "delta_seconds": 0.005060000000001008
+              },
+              {
+                "after_source_data_row_1based": 168,
+                "start_seconds": 0.221339,
+                "end_seconds": 0.226399000000001,
+                "delta_seconds": 0.00506000000000098
+              },
+              {
+                "after_source_data_row_1based": 419,
+                "start_seconds": 0.510300999999998,
+                "end_seconds": 0.515360999999999,
+                "delta_seconds": 0.005060000000000953
+              },
+              {
+                "after_source_data_row_1based": 475,
+                "start_seconds": 0.591608999999998,
+                "end_seconds": 0.596668999999999,
+                "delta_seconds": 0.005060000000000953
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              51044,
+              1
+            ],
+            "finite_values": 51044,
+            "nonfinite_values": 0,
+            "minimum": -8.03,
+            "maximum": 16.01,
+            "values_sha256": "1f737309645732b338ed1609395c38e383bfb5a184327269aef1283ef4027c0a"
+          },
+          "trailing_layout_padding_rows": 8956,
+          "source_columns": [
+            "ECG Time [s]",
+            "ECG [mV]"
+          ]
+        },
+        "ppg": {
+          "clock": {
+            "samples": 60000,
+            "first_seconds": 0.000942999999999472,
+            "last_seconds": 60.000942,
+            "span_seconds": 59.999999,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.0009999999999968923,
+            "median_positive_step_seconds": 0.0009999999999994458,
+            "maximum_step_seconds": 0.0019990000000014163,
+            "gaps_above_1_5_median_steps": 1,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 23161,
+                "start_seconds": 23.160943,
+                "end_seconds": 23.162942,
+                "delta_seconds": 0.0019990000000014163
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              60000,
+              3
+            ],
+            "finite_values": 180000,
+            "nonfinite_values": 0,
+            "minimum": 22601.0,
+            "maximum": 29395.0,
+            "values_sha256": "9905dfd0be529111fb59c1e918ea4436933abf6dc2e3dafa39cf98bfde289faf"
+          },
+          "trailing_layout_padding_rows": 0,
+          "source_columns": [
+            "PPG Time [s]",
+            "PPG0",
+            "PPG1",
+            "PPG2"
+          ]
+        }
+      },
+      "inspiratory_indices_count": 10,
+      "clinical_supervision_windows": 0,
+      "processed_HRB_RR_values_are_consecutive_row_indices": null,
+      "timebase_training_ready": false
+    },
+    {
+      "subject": 10,
+      "trial": "PEEP_BH",
+      "processed_path": "Processed_Dataset/ProcessedData_Subject10_PEEP_BH.csv",
+      "independent_all_numeric_CSV_decode_equal": true,
+      "raw_pressure_clock": {
+        "samples": 34902,
+        "first_seconds": 0.0,
+        "last_seconds": 348.52,
+        "span_seconds": 348.52,
+        "all_finite": true,
+        "duplicate_timestamp_steps": 14,
+        "reverse_timestamp_steps": 0,
+        "minimum_step_seconds": 0.0,
+        "median_positive_step_seconds": 0.009999999999990905,
+        "maximum_step_seconds": 0.1139999999999759,
+        "gaps_above_1_5_median_steps": 82,
+        "largest_gaps": [
+          {
+            "after_source_data_row_1based": 34648,
+            "start_seconds": 345.983,
+            "end_seconds": 346.097,
+            "delta_seconds": 0.1139999999999759
+          },
+          {
+            "after_source_data_row_1based": 30645,
+            "start_seconds": 306.008,
+            "end_seconds": 306.041,
+            "delta_seconds": 0.03300000000001546
+          },
+          {
+            "after_source_data_row_1based": 34228,
+            "start_seconds": 341.788,
+            "end_seconds": 341.82,
+            "delta_seconds": 0.031999999999982265
+          },
+          {
+            "after_source_data_row_1based": 27663,
+            "start_seconds": 276.228,
+            "end_seconds": 276.257,
+            "delta_seconds": 0.028999999999996362
+          },
+          {
+            "after_source_data_row_1based": 29247,
+            "start_seconds": 292.049,
+            "end_seconds": 292.072,
+            "delta_seconds": 0.023000000000024556
+          }
+        ]
+      },
+      "raw_pressure_values": {
+        "shape": [
+          34902,
+          3
+        ],
+        "finite_values": 104706,
+        "nonfinite_values": 0,
+        "minimum": 7213.0,
+        "maximum": 9490.0,
+        "values_sha256": "a2227476702c4a9b635f90834f505106e7d97c6e636c446e31ae1dab3b3d22ee"
+      },
+      "raw_ADC_0_or_16383_count": 0,
+      "raw_ADC_integers": true,
+      "raw_and_calibrated_clock_exact_match": true,
+      "calibration_max_abs_error": 4.796163466380676e-14,
+      "processed_pressure_is_exact_calibrated_prefix": true,
+      "raw_pressure_tail_not_in_processed_samples": 98,
+      "raw_tail_is_zero_preallocation_not_acquired_dropout": true,
+      "raw_tail_original_time_seconds": -1.486,
+      "flow_recalculation_max_abs_error": 4.884981308350689e-15,
+      "modalities": {
+        "pressure_flow": {
+          "clock": {
+            "samples": 34902,
+            "first_seconds": 0.0,
+            "last_seconds": 348.52,
+            "span_seconds": 348.52,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 14,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.0,
+            "median_positive_step_seconds": 0.009999999999990905,
+            "maximum_step_seconds": 0.1139999999999759,
+            "gaps_above_1_5_median_steps": 82,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 34648,
+                "start_seconds": 345.983,
+                "end_seconds": 346.097,
+                "delta_seconds": 0.1139999999999759
+              },
+              {
+                "after_source_data_row_1based": 30645,
+                "start_seconds": 306.008,
+                "end_seconds": 306.041,
+                "delta_seconds": 0.03300000000001546
+              },
+              {
+                "after_source_data_row_1based": 34228,
+                "start_seconds": 341.788,
+                "end_seconds": 341.82,
+                "delta_seconds": 0.031999999999982265
+              },
+              {
+                "after_source_data_row_1based": 27663,
+                "start_seconds": 276.228,
+                "end_seconds": 276.257,
+                "delta_seconds": 0.028999999999996362
+              },
+              {
+                "after_source_data_row_1based": 29247,
+                "start_seconds": 292.049,
+                "end_seconds": 292.072,
+                "delta_seconds": 0.023000000000024556
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              34902,
+              5
+            ],
+            "finite_values": 174510,
+            "nonfinite_values": 0,
+            "minimum": -10.5027025932638,
+            "maximum": 13.9249315281475,
+            "values_sha256": "a4de2f790fb89ed1e024beb0cd7038a29c8f79ec6f47db959206bded812d214e"
+          },
+          "trailing_layout_padding_rows": 315099,
+          "source_columns": [
+            "PSD Time [s]",
+            "PSD Gauge Pressure [cmH2O]",
+            "PSD Inspiratory Differential Pressure [cmH2O]",
+            "PSD Expiratory Differential Pressure [cmH2O]",
+            "PSD Flow [L/s]",
+            "PSD Tidal Volume [L]"
+          ]
+        },
+        "global_aeration": {
+          "clock": {
+            "samples": 16984,
+            "first_seconds": 0.0110000000000065,
+            "last_seconds": 339.671,
+            "span_seconds": 339.65999999999997,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.01999999999998181,
+            "median_positive_step_seconds": 0.019999999999999574,
+            "maximum_step_seconds": 0.020000000000038654,
+            "gaps_above_1_5_median_steps": 0,
+            "largest_gaps": []
+          },
+          "values": {
+            "shape": [
+              16984,
+              1
+            ],
+            "finite_values": 16984,
+            "nonfinite_values": 0,
+            "minimum": 0.0,
+            "maximum": 37104.0461363112,
+            "values_sha256": "9182c274d46d8489a618543815c4b164d5b8b1a36a79e8fe433995ef029b732b"
+          },
+          "trailing_layout_padding_rows": 333017,
+          "source_columns": [
+            "EIT Time [s]",
+            "EIT Global Aeration"
+          ]
+        },
+        "ecg": {
+          "clock": {
+            "samples": 350001,
+            "first_seconds": 0.0,
+            "last_seconds": 350.0,
+            "span_seconds": 350.0,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.0009999999999763531,
+            "median_positive_step_seconds": 0.0010000000000047748,
+            "maximum_step_seconds": 0.0010000000000331966,
+            "gaps_above_1_5_median_steps": 0,
+            "largest_gaps": []
+          },
+          "values": {
+            "shape": [
+              350001,
+              1
+            ],
+            "finite_values": 350001,
+            "nonfinite_values": 0,
+            "minimum": -16.02,
+            "maximum": 16.03,
+            "values_sha256": "b84e09329f7eefe27d924e37b02ae9152ff7c4b35b2e06aeb73fb9aed5b54232"
+          },
+          "trailing_layout_padding_rows": 0,
+          "source_columns": [
+            "ECG Time [s]",
+            "ECG [mV]"
+          ]
+        },
+        "ppg": {
+          "clock": {
+            "samples": 350001,
+            "first_seconds": 0.0,
+            "last_seconds": 350.0,
+            "span_seconds": 350.0,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.0009999999999763531,
+            "median_positive_step_seconds": 0.0010000000000047748,
+            "maximum_step_seconds": 0.0010000000000331966,
+            "gaps_above_1_5_median_steps": 0,
+            "largest_gaps": []
+          },
+          "values": {
+            "shape": [
+              350001,
+              3
+            ],
+            "finite_values": 1050003,
+            "nonfinite_values": 0,
+            "minimum": 23449.0,
+            "maximum": 29895.0,
+            "values_sha256": "61dfee7d540837103a6f1814978f22c91c5cfb74fc953c5092411f97f45e4a12"
+          },
+          "trailing_layout_padding_rows": 0,
+          "source_columns": [
+            "PPG Time [s]",
+            "PPG0",
+            "PPG1",
+            "PPG2"
+          ]
+        },
+        "heart_rate_belt": {
+          "clock": {
+            "samples": 1120,
+            "first_seconds": -815.9524287,
+            "last_seconds": 350.8777362,
+            "span_seconds": 1166.8301649,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.23431790000000774,
+            "median_positive_step_seconds": 0.7498454000000017,
+            "maximum_step_seconds": 13.546385799999939,
+            "gaps_above_1_5_median_steps": 150,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 44,
+                "start_seconds": -755.6149747,
+                "end_seconds": -742.0685889,
+                "delta_seconds": 13.546385799999939
+              },
+              {
+                "after_source_data_row_1based": 408,
+                "start_seconds": -402.472268,
+                "end_seconds": -389.4194693,
+                "delta_seconds": 13.052798699999983
+              },
+              {
+                "after_source_data_row_1based": 718,
+                "start_seconds": -113.0962944,
+                "end_seconds": -102.0207849,
+                "delta_seconds": 11.07550950000001
+              },
+              {
+                "after_source_data_row_1based": 15,
+                "start_seconds": -791.0784877,
+                "end_seconds": -780.9927407,
+                "delta_seconds": 10.08574699999997
+              },
+              {
+                "after_source_data_row_1based": 14,
+                "start_seconds": -800.4378305,
+                "end_seconds": -791.0784877,
+                "delta_seconds": 9.359342800000036
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              1120,
+              2
+            ],
+            "finite_values": 2240,
+            "nonfinite_values": 0,
+            "minimum": 1.0,
+            "maximum": 1120.0,
+            "values_sha256": "9e72b21e4cebfed5f3ab16506449bec6003490800cbd67b407af5ec4cbdc47e5"
+          },
+          "trailing_layout_padding_rows": 348881,
+          "source_columns": [
+            "HRB Time [s]",
+            "HRB Heartrate [bpm]",
+            "HRB RR Interval [ms]"
+          ]
+        }
+      },
+      "inspiratory_indices_count": 52,
+      "clinical_supervision_windows": 0,
+      "processed_HRB_RR_values_are_consecutive_row_indices": true,
+      "timebase_training_ready": false
+    },
+    {
+      "subject": 20,
+      "trial": "PEEP_BH",
+      "processed_path": "Processed_Dataset/ProcessedData_Subject20_PEEP_BH.csv",
+      "independent_all_numeric_CSV_decode_equal": true,
+      "raw_pressure_clock": {
+        "samples": 34902,
+        "first_seconds": 0.0,
+        "last_seconds": 348.527,
+        "span_seconds": 348.527,
+        "all_finite": true,
+        "duplicate_timestamp_steps": 57,
+        "reverse_timestamp_steps": 0,
+        "minimum_step_seconds": 0.0,
+        "median_positive_step_seconds": 0.009999999999990905,
+        "maximum_step_seconds": 0.3829999999999991,
+        "gaps_above_1_5_median_steps": 143,
+        "largest_gaps": [
+          {
+            "after_source_data_row_1based": 1128,
+            "start_seconds": 11.25,
+            "end_seconds": 11.633,
+            "delta_seconds": 0.3829999999999991
+          },
+          {
+            "after_source_data_row_1based": 10996,
+            "start_seconds": 109.794,
+            "end_seconds": 109.843,
+            "delta_seconds": 0.049000000000006594
+          },
+          {
+            "after_source_data_row_1based": 32863,
+            "start_seconds": 328.162,
+            "end_seconds": 328.199,
+            "delta_seconds": 0.03700000000003456
+          },
+          {
+            "after_source_data_row_1based": 8145,
+            "start_seconds": 81.323,
+            "end_seconds": 81.358,
+            "delta_seconds": 0.0350000000000108
+          },
+          {
+            "after_source_data_row_1based": 18107,
+            "start_seconds": 180.807,
+            "end_seconds": 180.841,
+            "delta_seconds": 0.034000000000020236
+          }
+        ]
+      },
+      "raw_pressure_values": {
+        "shape": [
+          34902,
+          3
+        ],
+        "finite_values": 104706,
+        "nonfinite_values": 0,
+        "minimum": 7468.0,
+        "maximum": 8858.0,
+        "values_sha256": "475bde8b2ede77765cbcf7aace4e464018c4cb380b30c14ad38ab52dbcf932ea"
+      },
+      "raw_ADC_0_or_16383_count": 0,
+      "raw_ADC_integers": true,
+      "raw_and_calibrated_clock_exact_match": true,
+      "calibration_max_abs_error": 1.4210854715202004e-14,
+      "processed_pressure_is_exact_calibrated_prefix": true,
+      "raw_pressure_tail_not_in_processed_samples": 98,
+      "raw_tail_is_zero_preallocation_not_acquired_dropout": true,
+      "raw_tail_original_time_seconds": -1.48,
+      "flow_recalculation_max_abs_error": 4.884981308350689e-15,
+      "modalities": {
+        "pressure_flow": {
+          "clock": {
+            "samples": 34902,
+            "first_seconds": 0.0,
+            "last_seconds": 348.527,
+            "span_seconds": 348.527,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 57,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.0,
+            "median_positive_step_seconds": 0.009999999999990905,
+            "maximum_step_seconds": 0.3829999999999991,
+            "gaps_above_1_5_median_steps": 143,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 1128,
+                "start_seconds": 11.25,
+                "end_seconds": 11.633,
+                "delta_seconds": 0.3829999999999991
+              },
+              {
+                "after_source_data_row_1based": 10996,
+                "start_seconds": 109.794,
+                "end_seconds": 109.843,
+                "delta_seconds": 0.049000000000006594
+              },
+              {
+                "after_source_data_row_1based": 32863,
+                "start_seconds": 328.162,
+                "end_seconds": 328.199,
+                "delta_seconds": 0.03700000000003456
+              },
+              {
+                "after_source_data_row_1based": 8145,
+                "start_seconds": 81.323,
+                "end_seconds": 81.358,
+                "delta_seconds": 0.0350000000000108
+              },
+              {
+                "after_source_data_row_1based": 18107,
+                "start_seconds": 180.807,
+                "end_seconds": 180.841,
+                "delta_seconds": 0.034000000000020236
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              34902,
+              5
+            ],
+            "finite_values": 174510,
+            "nonfinite_values": 0,
+            "minimum": -7.76706504343513,
+            "maximum": 7.144841600729,
+            "values_sha256": "eaf9dc345fcbb093ee7dcfc07b6a00c31a34a25e1fbca2720bf6981bba965b0f"
+          },
+          "trailing_layout_padding_rows": 310229,
+          "source_columns": [
+            "PSD Time [s]",
+            "PSD Gauge Pressure [cmH2O]",
+            "PSD Inspiratory Differential Pressure [cmH2O]",
+            "PSD Expiratory Differential Pressure [cmH2O]",
+            "PSD Flow [L/s]",
+            "PSD Tidal Volume [L]"
+          ]
+        },
+        "global_aeration": {
+          "clock": {
+            "samples": 16897,
+            "first_seconds": 0.0169999999999976,
+            "last_seconds": 337.937,
+            "span_seconds": 337.92,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.01999999999998181,
+            "median_positive_step_seconds": 0.019999999999999574,
+            "maximum_step_seconds": 0.020000000000038654,
+            "gaps_above_1_5_median_steps": 0,
+            "largest_gaps": []
+          },
+          "values": {
+            "shape": [
+              16897,
+              1
+            ],
+            "finite_values": 16897,
+            "nonfinite_values": 0,
+            "minimum": 0.0,
+            "maximum": 30843.4776728143,
+            "values_sha256": "6b538405bbeff88baf40ce31268ebc3ffaa3ec252a089e3aa97f8d4dab06fc1d"
+          },
+          "trailing_layout_padding_rows": 328234,
+          "source_columns": [
+            "EIT Time [s]",
+            "EIT Global Aeration"
+          ]
+        },
+        "ecg": {
+          "clock": {
+            "samples": 345131,
+            "first_seconds": 0.0,
+            "last_seconds": 380.637,
+            "span_seconds": 380.637,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.0009999999999763531,
+            "median_positive_step_seconds": 0.0010000000000047748,
+            "maximum_step_seconds": 35.50799999999998,
+            "gaps_above_1_5_median_steps": 1,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 345130,
+                "start_seconds": 345.129,
+                "end_seconds": 380.637,
+                "delta_seconds": 35.50799999999998
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              345131,
+              1
+            ],
+            "finite_values": 345131,
+            "nonfinite_values": 0,
+            "minimum": -16.02,
+            "maximum": 16.03,
+            "values_sha256": "b56f10efec1365d06f473d12f171faf6d8734e9975b5d759bcbd5705b347acfe"
+          },
+          "trailing_layout_padding_rows": 0,
+          "source_columns": [
+            "ECG Time [s]",
+            "ECG [mV]"
+          ]
+        },
+        "ppg": {
+          "clock": {
+            "samples": 344972,
+            "first_seconds": 0.0,
+            "last_seconds": 380.637,
+            "span_seconds": 380.637,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.0009999999999763531,
+            "median_positive_step_seconds": 0.0010000000000047748,
+            "maximum_step_seconds": 35.66699999999997,
+            "gaps_above_1_5_median_steps": 1,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 344971,
+                "start_seconds": 344.97,
+                "end_seconds": 380.637,
+                "delta_seconds": 35.66699999999997
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              344972,
+              3
+            ],
+            "finite_values": 1034916,
+            "nonfinite_values": 0,
+            "minimum": 20296.0,
+            "maximum": 29227.0,
+            "values_sha256": "c8e5193ffa17a7741bc4dca02cceb6828a60a3e8c4f56cfaca7445c10de49751"
+          },
+          "trailing_layout_padding_rows": 159,
+          "source_columns": [
+            "PPG Time [s]",
+            "PPG0",
+            "PPG1",
+            "PPG2"
+          ]
+        },
+        "heart_rate_belt": {
+          "clock": {
+            "samples": 409,
+            "first_seconds": 0.964717,
+            "last_seconds": 350.1741052,
+            "span_seconds": 349.2093882,
+            "all_finite": true,
+            "duplicate_timestamp_steps": 0,
+            "reverse_timestamp_steps": 0,
+            "minimum_step_seconds": 0.2342796000000078,
+            "median_positive_step_seconds": 0.7342009999999917,
+            "maximum_step_seconds": 16.496104100000025,
+            "gaps_above_1_5_median_steps": 40,
+            "largest_gaps": [
+              {
+                "after_source_data_row_1based": 213,
+                "start_seconds": 175.3318847,
+                "end_seconds": 191.8279888,
+                "delta_seconds": 16.496104100000025
+              },
+              {
+                "after_source_data_row_1based": 102,
+                "start_seconds": 76.5747351,
+                "end_seconds": 87.4003053,
+                "delta_seconds": 10.825570200000001
+              },
+              {
+                "after_source_data_row_1based": 211,
+                "start_seconds": 169.4114089,
+                "end_seconds": 174.3477437,
+                "delta_seconds": 4.936334799999997
+              },
+              {
+                "after_source_data_row_1based": 72,
+                "start_seconds": 51.6899965,
+                "end_seconds": 56.3763802,
+                "delta_seconds": 4.6863837
+              },
+              {
+                "after_source_data_row_1based": 239,
+                "start_seconds": 217.681258,
+                "end_seconds": 222.1177385,
+                "delta_seconds": 4.436480499999988
+              }
+            ]
+          },
+          "values": {
+            "shape": [
+              409,
+              2
+            ],
+            "finite_values": 818,
+            "nonfinite_values": 0,
+            "minimum": 82.0,
+            "maximum": 641.0,
+            "values_sha256": "1b6376718dc972d2050b63539f9e5217e8986a588e278ab07bc9ee1e373c8ff7"
+          },
+          "trailing_layout_padding_rows": 344722,
+          "source_columns": [
+            "HRB Time [s]",
+            "HRB Heartrate [bpm]",
+            "HRB RR Interval [ms]"
+          ]
+        }
+      },
+      "inspiratory_indices_count": 68,
+      "clinical_supervision_windows": 0,
+      "processed_HRB_RR_values_are_consecutive_row_indices": true,
+      "timebase_training_ready": false
+    }
+  ],
+  "unique_trial_records": 3,
+  "participants_in_pilot": 3,
+  "same_trial_raw_calibrated_processed_views_counted_once": true,
+  "complete_numeric_CSV_files_checked": 9,
+  "same_modality_value_duplicate_groups": [],
+  "full_training_dedup_completed": false,
+  "strict_training_nights_added": 0,
+  "new_TimeBase_inference": 0,
+  "original_EIT_binary_and_all_ECG_PPG_streams_not_claimed_downloaded": true
+}

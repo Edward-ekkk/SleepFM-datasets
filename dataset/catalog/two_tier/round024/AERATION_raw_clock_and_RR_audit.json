@@ -1,0 +1,91 @@
+{
+  "status": "COMPLETE_RAW_CLOCK_AND_RR_ATTRIBUTION",
+  "source20_clock_checks": [
+    {
+      "modality": "ecg",
+      "raw_file": "private_cache/two_tier_round024/AERATION/HRM_rawData/ECG/S20_ECG.csv",
+      "raw_stream_rows": 798258,
+      "matched_start_raw_row_1based": 1329,
+      "processed_complete_values_equal_raw_slice": true,
+      "processed_clock_equal_raw_clock_minus_author_start": true,
+      "largest_gap_seconds": 35.50800000000163,
+      "raw_gap_start_text": "16:52:31.129",
+      "raw_gap_end_text": "16:53:06.637",
+      "raw_clock_gap_confirmed": true,
+      "cause_proven_device_dropout": false,
+      "gap_crosses_nominal350s_trial_boundary": true,
+      "gap_is_not_35s_wholly_inside_the350s_trial": true,
+      "recording_pause_vs_device_failure_not_resolved": true,
+      "nominal_350s_trial_points_after350s": 1
+    },
+    {
+      "modality": "ppg",
+      "raw_file": "private_cache/two_tier_round024/AERATION/HRM_rawData/PPG/S20_PPG.csv",
+      "raw_stream_rows": 797518,
+      "matched_start_raw_row_1based": 1329,
+      "processed_complete_values_equal_raw_slice": true,
+      "processed_clock_equal_raw_clock_minus_author_start": true,
+      "largest_gap_seconds": 35.66700000000128,
+      "raw_gap_start_text": "16:52:30.970",
+      "raw_gap_end_text": "16:53:06.637",
+      "raw_clock_gap_confirmed": true,
+      "cause_proven_device_dropout": false,
+      "gap_crosses_nominal350s_trial_boundary": true,
+      "gap_is_not_35s_wholly_inside_the350s_trial": true,
+      "recording_pause_vs_device_failure_not_resolved": true,
+      "nominal_350s_trial_points_after350s": 1
+    }
+  ],
+  "HRB_checks": [
+    {
+      "subject": 10,
+      "processed_rows": 1120,
+      "raw_row_index_first": 1,
+      "raw_row_index_last": 1120,
+      "processed_HR_matches_raw_HR_at_those_rows": true,
+      "processed_RR_is_source_row_index": true,
+      "actual_raw_rr_ms_stats": {
+        "shape": [
+          1120
+        ],
+        "finite_values": 1120,
+        "nonfinite_values": 0,
+        "minimum": 170.8984375,
+        "maximum": 54172.8515625,
+        "values_sha256": "456aa23cbeff30de7cf37d4a83d121a1f8d67236f3f2f3aa29b988d6211d3dce"
+      },
+      "actual_rr_differs_from_processed_index": true,
+      "source_and_processed_clocks_not_automatically_realigned": true
+    },
+    {
+      "subject": 20,
+      "processed_rows": 409,
+      "raw_row_index_first": 233,
+      "raw_row_index_last": 641,
+      "processed_HR_matches_raw_HR_at_those_rows": true,
+      "processed_RR_is_source_row_index": true,
+      "actual_raw_rr_ms_stats": {
+        "shape": [
+          409
+        ],
+        "finite_values": 409,
+        "nonfinite_values": 0,
+        "minimum": 561.5234375,
+        "maximum": 16139.6484375,
+        "values_sha256": "929b919f0154827f2b442ba585783d9481a6137e79bb9cdf4f5c8f6c7aed0f4f"
+      },
+      "actual_rr_differs_from_processed_index": true,
+      "source_and_processed_clocks_not_automatically_realigned": true
+    }
+  ],
+  "author_code_evidence": {
+    "file": "Code/DataProcessing.m",
+    "RR_assignment_line": 233,
+    "RR_output_line": 463,
+    "zero_allocation_line": 440
+  },
+  "new_participants_added": 0,
+  "new_trial_records_counted": 0,
+  "strict_training_nights_added": 0,
+  "new_TimeBase_inference": 0
+}

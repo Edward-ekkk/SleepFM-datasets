@@ -1,0 +1,48 @@
+{
+  "source_id": "AERATION_2024",
+  "folder_id": "AERATION_2024",
+  "title": "Respiratory and heart rate monitoring dataset from aeration study",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/AERATION_2024/README.md",
+  "source_urls": [
+    "https://physionet.org/content/respiratory-heartrate-dataset/1.0.0/"
+  ],
+  "reason_labels": [
+    "3人3试验压力/气流试读及原始设备回查；分离补零、非均匀时钟与错误RR列，缺目标四路与睡眠事件"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/two_tier/ADDITIONAL_SOURCES.jsonl",
+      "line": 28,
+      "id": "AERATION_2024"
+    }
+  ],
+  "latest_review": {
+    "date": "2026-12-07",
+    "round": "catalog/two_tier/round024",
+    "evidence": [
+      "AERATION_native_audit.json",
+      "AERATION_raw_clock_and_RR_audit.json"
+    ],
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false
+  },
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "record_id": "AERATION_2024",
+      "dataset_id": "AERATION_2024",
+      "title": "Respiratory and heart rate monitoring dataset from aeration study",
+      "source_url": "https://physionet.org/content/respiratory-heartrate-dataset/1.0.0/",
+      "status": "FIXED3_NATIVE_PILOT_PARTIAL_ONLY",
+      "license": "CC-BY-4.0",
+      "checked_date": "2026-12-07"
+    }
+  ]
+}

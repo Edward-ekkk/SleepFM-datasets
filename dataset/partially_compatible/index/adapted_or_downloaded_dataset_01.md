@@ -45,6 +45,7 @@
 | [PSG-Audio](../PSG_AUDIO/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Radar-recorded heart sounds and vital signs](../FIGSHARE_RADAR_9691544/README.md) | 历史排除来源恢复：265段热敏气流与雷达已全点核查；500/2000Hz并存，16段心音长度不同，77段呼吸评级C |
 | [Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological](../respiration_insomnia/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
+| [Respiratory and heart rate monitoring dataset from aeration study](../AERATION_2024/README.md) | 3人3试验压力/气流试读及原始设备回查；分离补零、非均匀时钟与错误RR列，缺目标四路与睡眠事件 |
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](../SIM_APNOEA/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Respiratory Dataset from Three Different Wearable Belt Sensors Across Five Breathing Activities](../THREE_BELT_RESPIRATION/README.md) | 104 原始三带工作簿全核；无实测时间戳/睡眠事件，2 份身份或组别标签待核 |
 | [Respiratory Rythm Phases Classifiction Dataset](../DC-6058989292ce/README.md) | 46 原始/标签对已核；时间支持未定，缺四路和临床事件 |

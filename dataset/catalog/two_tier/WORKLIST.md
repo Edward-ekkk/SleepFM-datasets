@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round023](round023/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round024](round024/README.md)。每个批次是检查点，不是停工点。
 
-1. **AERATION_2024**：Check published hash inventory; fixed numeric first/middle/last trial pilot, raw pressure/flow plus processed separate clocks; count modality versions once.
-2. **PHYSIONET_PEEP_RESPIRATORY**：Restore previously excluded awake PEEP source; reuse existing verified record, fixed pilot before expansion; no apnea truth inferred from protocol.
-3. **GH_1112971838**：New paper search returns already held bistable thermistor data; same DOI and GitHub release, no additional participant count.
+1. **PHYSIONET_PEEP_RESPIRATORY**：Reuse old official-hash-verified Subject01; fixed first/lower-middle/last among80, inspect raw and processed clocks, restore excluded source as partial with README.
+2. **PRIMARY_ACQUISITION_SEARCH**：Continue beyond GitHub for measured airflow/pressure/respiration and acquisition-quality conditions; dedup DOI and known release before download.
+3. **AERATION_2024**：Retain complete pilot and device attribution; expansion requires a specific new acquisition condition and enough storage including LFS peak, not merely additional file counts.
 
 ## 运行与发布状态
 
