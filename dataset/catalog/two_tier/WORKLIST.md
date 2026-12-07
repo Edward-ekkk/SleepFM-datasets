@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round021](round021/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round022](round022/README.md)。每个批次是检查点，不是停工点。
 
-1. **FIGSHARE_RADAR_9691544**：Restore existing excluded card: inspect fixed first/middle/last complete thermal-airflow records and author signal-quality table; no PSG or clinical-event claim; no raw rehosting without license evidence.
-2. **CLINICAL_RADAR_12186516**：Inspect paper and archive schema for actual respiratory reference waveforms, storage and cohort identity before any download.
-3. **PRIMARY_AIRFLOW_SEARCH**：Continue paper/institutional sources; distinguish new cohorts from already held SLEEP_PPG43, APSAA and OSASUD; no repeat download of matching originals.
+1. **CLINICAL_RADAR_12186516**：Inspect all three ZIP inventories, select fixed first/middle/last raw records, then verify measured impedance, button events and separate native clocks; retain licensing hold.
+2. **THREE_BELT_RESPIRATION**：Keep canonical and alias README linked; identical paper-cited archive already held, clinical recruitment not confirmed disease.
+3. **PRIMARY_ACQUISITION_SEARCH**：Continue new measured sensor/quality sources beyond GitHub; exclude existing DOI/version identities before any transfer.
 
 ## 运行与发布状态
 

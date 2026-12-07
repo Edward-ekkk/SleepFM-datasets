@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Thaer83/metaheuristic-elm-sdb-screening](../GH145-ELM_SCREENING/README.md) | 访问或资质条件未满足；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Tharidhi/BreatheSync_](../SOURCE_Tharidhi_BreatheSync_/README.md) | 包含别名/重复发布，不能计新增记录；可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [The Consilience of the Atlantis Narrative: An Exhaustive Triplicate Geological, Archaeological, and Philological Proof](../DC-605cd4ddfe1e/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [The data and program of "Preliminary Study of Real-time Detection of Chicken Embryo Viability Using Photoplethysmography"](../DC-0a16690dd457/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

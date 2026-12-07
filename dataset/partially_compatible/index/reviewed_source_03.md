@@ -125,6 +125,7 @@
 | [gollasudheerbabu09-debug/sleep-apnea-ann-project](../SOURCE_gollasudheerbabu09-debug_sleep-apnea-ann-project/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Gr-Oxmstr-N10N11 Oximetry/Heartrate And Brain Strokes](../DC-e82435e6943f/README.md) | 来源或模型适配证据未完成核查 |
 | [GuanLab/DeepSleep](../GITHUB-GuanLab_DeepSleep/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [GUARDIAN phase1 clinically recorded radar vital signs with reference sensors](../CLINICAL_RADAR_12186516/README.md) | 官方原件入口与首包目录已核；健康成人实验含阻抗和干预按钮，固定试读待执行 |
 | [guransh0925/SRIP_AI_for_Health](../SOURCE_guransh0925_SRIP_AI_for_Health/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [gutendzx/CAISR-App](../GITHUB-gutendzx_CAISR-App/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [gutendzx/DRIVEN](../GITHUB-gutendzx_DRIVEN/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -153,4 +154,3 @@
 | [henryjacobson/Capstone-EveRest](../SOURCE_henryjacobson_Capstone-EveRest/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Heterogeneous Datasets for TinyUStaging](../TINYUSTAGING/README.md) | 来源或模型适配证据未完成核查 |
 | [HFUT ROSA radar study: graph contrastive clustering](../ROSA_HFUT_GAGCC/README.md) | 来源或模型适配证据未完成核查 |
-| [High Loop Gain data and code, BDSP version 2.0](../PRIMARY274_BDSP_HLG_V2/README.md) | 访问或资质条件未满足 |

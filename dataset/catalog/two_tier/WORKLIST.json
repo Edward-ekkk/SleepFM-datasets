@@ -57,28 +57,28 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "FOREGROUND_CONTINUOUS_COLLECTION",
-  "current_round": "round022/WORKLIST.json",
+  "current_round": "round023/WORKLIST.json",
   "application_goal_status_observed": "none",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round021/SUMMARY.json",
+  "latest_completed_round": "round022/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "FIGSHARE_RADAR_9691544",
-      "status": "PRIMARY_COLLECTION_AND_THERMAL_FLOW_CONFIRMED",
-      "action": "Restore existing excluded card: inspect fixed first/middle/last complete thermal-airflow records and author signal-quality table; no PSG or clinical-event claim; no raw rehosting without license evidence."
+      "source": "CLINICAL_RADAR_12186516",
+      "status": "QUEUED_FIXED_PILOT",
+      "action": "Inspect all three ZIP inventories, select fixed first/middle/last raw records, then verify measured impedance, button events and separate native clocks; retain licensing hold."
     },
     {
       "priority": 2,
-      "source": "CLINICAL_RADAR_12186516",
-      "status": "PRIMARY_PAPER_IDENTIFIED",
-      "action": "Inspect paper and archive schema for actual respiratory reference waveforms, storage and cohort identity before any download."
+      "source": "THREE_BELT_RESPIRATION",
+      "status": "EXISTING_COHORT_CONFIRMED_NO_NEW_DOWNLOAD",
+      "action": "Keep canonical and alias README linked; identical paper-cited archive already held, clinical recruitment not confirmed disease."
     },
     {
       "priority": 3,
-      "source": "PRIMARY_AIRFLOW_SEARCH",
+      "source": "PRIMARY_ACQUISITION_SEARCH",
       "status": "RUNNING",
-      "action": "Continue paper/institutional sources; distinguish new cohorts from already held SLEEP_PPG43, APSAA and OSASUD; no repeat download of matching originals."
+      "action": "Continue new measured sensor/quality sources beyond GitHub; exclude existing DOI/version identities before any transfer."
     }
   ],
   "deferred_for_new_evidence": [
@@ -103,7 +103,7 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round021/SUMMARY.json",
+  "latest_checkpoint": "round022/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
