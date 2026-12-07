@@ -99,6 +99,7 @@
 | [puddingss/ASSC](../SOURCE_puddingss_ASSC/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [puddingss/dosed](../SOURCE_puddingss_dosed/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [puddingss/health_sensing](../SOURCE_puddingss_health_sensing/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [Pupillary respiratory-phase response — derived phase and pupil data](../PUPIL_RESP_OSF_NK7ZH/README.md) | 已保留预处理容器；只有呼吸相位，没有实测呼吸波形，停止扩容 |
 | [pushkaltomar1978-ship-it/Sleep-EEG-Analysis-using-Machine-Learning](../SOURCE_pushkaltomar1978-ship-it_Sleep-EEG-Analysis-using-Machine-Learning/README.md) | 访问或资质条件未满足；包含别名/重复发布，不能计新增记录 |
 | [qixiuai/dosed](../SOURCE_qixiuai_dosed/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [QRS-area versus muscle-band ECG-derived respiration: a label-free head-to-head against the thoracic belt in adult polysomnography](../OSF_ECG_RESP_DP6YN/README.md) | 来源或模型适配证据未完成核查 |
@@ -153,4 +154,3 @@
 | [Resting-State EEG Dataset for Depression and Healthy Controls](../DC-e3ed57865575/README.md) | 通道不齐或没有四通道发布证据 |
 | [Resting-State EEG Dataset for Depression and Healthy Controls with BDI & MOCA Score](../DC-c60ba7564dd1/README.md) | 通道不齐或没有四通道发布证据 |
 | [Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks](../PPG_SSTD_260800943/README.md) | 来源或模型适配证据未完成核查 |
-| [Retrospective Analysis of Sleep in Pediatric cohorts](../RASP/README.md) | 来源或模型适配证据未完成核查 |

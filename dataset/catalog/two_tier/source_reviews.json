@@ -1210,5 +1210,20 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# BreathMetrics — author respiratory waveform example\n\n**部分符合／工具箱样例：已取得并完整读取1个作者发布MAT，1000Hz、660,001点，时间跨度660秒。没有足够信息把它认定为新增1名独立受试者或1条完整临床记录。**\n\n[作者GitHub](https://github.com/zelanolab/breathmetrics) · [方法论文](https://doi.org/10.1093/chemse/bjy045)。Torben Noto、Guangyu Zhou及Northwestern Human Neuroscience Lab等维护的呼吸分析工具箱。作者README和demo将本样例指定为humanAirflow；这不是文件级传感器型号或人员身份证明。\n\n| 项目 | 实际文件核查 |\n|---|---|\n| 原件 | sample_data.mat 811,734字节，另取README和demo用于核对；均与GitHub文件清单的Git blob SHA1一致，并保存SHA256 |\n| MAT内容 | 仅resp向量与srate标量，两者均与独立MAT解析逐点一致；不是已存储的BreathMetrics特征对象 |\n| 时间 | 文件srate=1000Hz，660,001点，首末样本跨度660秒、N/fs名义长度660.001秒；没有独立逐样本时钟 |\n| 数值 | 全部有限，最长完全相同数值连续13点；原件没有ADC量程或故障标签，不能用数值极值断言削顶 |\n| 真实/模拟边界 | demo前段读取这个既有MAT；模拟呼吸在另一段代码中生成。本次未执行作者脚本、滤波、特征提取或模拟，但不能仅凭变量名独立证明样例的完整采集来源 |\n| 缺项 | 无传感器型号、物理单位、采集日期、人员ID、独立胸腹带、SpO2、人工呼吸周期或睡眠事件标签 |\n| 去重 | 保存整文件及完整resp值哈希；无法据此排除与其他来源的裁剪/人员重叠，完整训练集去重未完成 |\n\n可用于MAT读取和呼吸波形方法的样例核查。文件数、660秒和后续可生成的呼吸周期都不增加独立临床sample；严格准入、临床事件监督窗口、新模型推理均为0。GitHub许可为空，根目录没有许可文件，原件保留研究缓存，不将论文许可替代数据再分发许可。\n\n```python\nfrom dataset.scripts.breathmetrics_sample_reader import read_breathmetrics_sample\nr = read_breathmetrics_sample('sample_data.mat')\n# resp、sampling_hz、relative_seconds；physical_units和clinical_event_labels均为None。\n```\n\n[原件位置和身份](ORIGINALS_LOCAL_ONLY.json) · [完整数值审计](../../catalog/two_tier/round026/BREATHMETRICS_native_audit.json) · [GitHub原件清单](../../catalog/two_tier/round026/BREATHMETRICS_primary.json) · [读取器](../../scripts/breathmetrics_sample_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "PUPIL_RESP_OSF_NK7ZH": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "已保留预处理容器；只有呼吸相位，没有实测呼吸波形，停止扩容"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round027",
+      "evidence": [
+        "PUPIL_RESP_SCHEMA_GATE.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# The Pupillary Respiratory-Phase Response — 派生数据\n\n**部分符合／派生指标来源：取得第1个实验的预处理MAT和分析代码。没有实测气流波形，不能直接输入TimeBase，不计新增临床原始记录。**\n\nMartin Schaefer等，[论文](https://doi.org/10.1113/JP287205)及[论文全文中的数据声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC11908488/)公开了[OSF只读共享链接](https://osf.io/nk7zh/?view_only=cc85090d703e4c98be421e2bcfe31b6b)。普通OSF入口返回401，使用的是论文公开的共享链接；项目本身的public字段仍为false，不把它写成普通公开节点。论文明确：公开预处理数据及代码，原始数据需向作者申请。\n\n| 项目 | 文件核查结果 |\n|---|---|\n| 实际取得 | data_exp1.mat和analyses_and_figures.m，共26,448,995字节，与OSF提供的SHA256一致；代码只读未执行 |\n| 数据内容 | nose和mouth两组，均为pupilSize、respPhase、subject、pupilSizemm、time；respPhase是角度，不是气流波形 |\n| 人员去重 | 鼻呼吸视图41个编号、口呼吸视图44个，交集38个、并集47个；不能相加为85人，更不等于47条已验证原始临床记录 |\n| 长度与对齐 | 鼻组相位/瞳孔/人员645,821点，独立的瞳孔毫米/时间655,939点；口组分别618,860和677,738点。没有对应掩码，不能把时间列直接配给相位 |\n| 时钟 | 时间字段混有不同人员/试次，不能据此当连续整夜或计算临床监督时长 |\n| 缺项 | 无实测气流、独立胸腹带、SpO2和人工睡眠呼吸事件；相位不能合成后冒充实测气流 |\n| 核查范围 | 完成首容器结构预检；未完成整个发布集的首/中/末人员试读，也未运行独立MAT数值解码。发现缺波形后停止其余大文件下载 |\n\n这些数据可用于呼吸相位与瞳孔关系的复现。临床监督窗口不适用，严格准入、旧1475条修复和新TimeBase推理均为0。整文件哈希及容器内编号已核；完整训练集去重未完成。\n\n原件按项目所附[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)许可保留两份未修改文件，作者、来源及既有预处理性质如上。[许可证据](../../catalog/two_tier/round027/PUPIL_RESP_license.json)与[项目许可关联](../../catalog/two_tier/round027/PUPIL_RESP_primary_author_link.json)可核对；数据无担保。\n\n```python\nfrom dataset.scripts.pupil_resp_derived_reader import read_derived_experiment\nr = read_derived_experiment('data/data_exp1.mat')\n# 保留两组原数组；phase_time_seconds、measured_respiration_waveform均为None。\n```\n\n[原件清单](PAYLOADS.json) · [结构审计](../../catalog/two_tier/round027/PUPIL_RESP_SCHEMA_GATE.json) · [读取器](../../scripts/pupil_resp_derived_reader.py) · [来源身份](metadata.json)\n"
   }
 }

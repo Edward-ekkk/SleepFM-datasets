@@ -14,10 +14,10 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round026](round026/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round027](round027/README.md)。每个批次是检查点，不是停工点。
 
-1. **PUPIL_RESP_OSF_NK7ZH**：Inspect first experiment container before any expansion; raw data require request per paper, public-share files are preprocessed. If actual waveforms exist, fixed first/middle/last participants within disclosed container; retain whole-release pilot incomplete.
-2. **PRIMARY_ACQUISITION_SEARCH**：Continue small primary human airflow and acquisition-condition sources; provenance, waveform versus feature distinction, and known DOI/hold checks before bulk downloads.
+1. **VITALDB**：Cases 1/3200/6388 selected numerically first/lower-middle/last among CO2+SpO2 tracks. CO2 is not airflow. Recover valid BOM clinical table locally; inspect native clocks, missingness and person IDs. No bulk expansion without pilot.
+2. **PRIMARY_ACQUISITION_SEARCH**：Continue primary sources beyond GitHub, prioritize actual respiratory waveforms, real acquisition faults and paired sensors; retain reviewed exclusions without counting samples.
 
 ## 运行与发布状态
 
