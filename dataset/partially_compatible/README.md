@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3883 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round027/README.md)。卡片数不是原始记录数。
+归档保留 3884 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round028/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -65,6 +65,7 @@
 | [Stillness2025: measured thoracic respiration during standstill and walking](STILLNESS2025/README.md) | 0 | 10人实测呼吸及设备质量表已核，5人见边界值，P06时钟倒退93/62ms；无四路与临床事件 |
 | [Stress Recognition in Automobile Drivers](DRIVEDB/README.md) | 0 | 完整18段驾驶原件已核；drive13/14五路整段重复，保守合并16组；无四路PSG及临床事件 |
 | [TexHype textile-integrated respiration recordings](TEXHYPE/README.md) | 0 | 原件10条已取得；8条时间戳可解析，2条原始行拼接异常；按钮与呼吸率不是睡眠事件 |
+| [VitalDB intraoperative capnography and SpO2 fixed three-case pilot](VITALDB/README.md) | 0 | 3个手术病例的CO2和SpO2原件已逐值核；CO2不是气流，缺胸腹带和人工睡眠事件 |
 | [VitaStress wearable stress experiment](VITASTRESS/README.md) | 0 | 3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件 |
 | [WESAD original measured respiration and E4 signals](WESAD/README.md) | 0 | 固定3人胸带原始呼吸及E4已核，约4.95小时胸带；跨设备同步未核，无四路/临床事件，原件再分发暂挂 |
 | [WestRo COPD author native EDF example](WESTRO_COPD_AUTHOR_SAMPLE/README.md) | 0 | 1 条13.5小时原始四路已完整下载及独立解码；无人工事件/分期，再分发许可待明确 |

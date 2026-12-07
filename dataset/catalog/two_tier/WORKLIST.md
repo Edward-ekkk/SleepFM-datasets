@@ -14,10 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round027](round027/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round028](round028/README.md)。每个批次是检查点，不是停工点。
 
-1. **VITALDB**：Cases 1/3200/6388 selected numerically first/lower-middle/last among CO2+SpO2 tracks. CO2 is not airflow. Recover valid BOM clinical table locally; inspect native clocks, missingness and person IDs. No bulk expansion without pilot.
-2. **PRIMARY_ACQUISITION_SEARCH**：Continue primary sources beyond GitHub, prioritize actual respiratory waveforms, real acquisition faults and paired sensors; retain reviewed exclusions without counting samples.
+1. **DC-a8b925363e18**：Inspect chest-belt versus camera CSVs and original recording inventory; fixed first/lower-middle/last sessions, distinct RGB and ToF sessions not assumed simultaneous. Voluntary breath hold is not clinical apnea.
+2. **DC-2cab17f231dd**：Read source schema/README;613.5MB SQLite container exceeds current free-space budget. No bulk download until safe, no fictional full-record audit.
+3. **PRIMARY_ACQUISITION_SEARCH**：Continue primary supplements and repositories; source identity and actual waveform gate before transfer.
 
 ## 运行与发布状态
 

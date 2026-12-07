@@ -3,7 +3,7 @@
 
 [完全符合](fully_compatible/README.md) · [部分符合及历史排除来源](partially_compatible/README.md) · [连续工作清单](catalog/two_tier/WORKLIST.md)
 
-目前 62 个来源已有原件或适配材料，每源单独 README；允许公开的原件放在来源目录的 `data/`，大文件使用 Git LFS。[最新完成的核查批次](catalog/two_tier/round027/README.md)；队列继续下一批。
+目前 63 个来源已有原件或适配材料，每源单独 README；允许公开的原件放在来源目录的 `data/`，大文件使用 Git LFS。[最新完成的核查批次](catalog/two_tier/round028/README.md)；队列继续下一批。
 
 **完全符合类尚无最终准入，历史 1,108 条仍为质量候选。** 下方旧阶段结果保留作审计，不能当成本次训练或 AHI 验证已经通过。文件归档、短实验片段和多传感器版本不累计为新增独立睡眠夜。
 <!-- /continuous-collection-current -->

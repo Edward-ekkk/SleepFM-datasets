@@ -25,3 +25,5 @@ r = read_derived_experiment('data/data_exp1.mat')
 ```
 
 [原件清单](PAYLOADS.json) · [结构审计](../../catalog/two_tier/round027/PUPIL_RESP_SCHEMA_GATE.json) · [读取器](../../scripts/pupil_resp_derived_reader.py) · [来源身份](metadata.json)
+
+[完整公开文件回读](../../catalog/two_tier/round027/PUBLIC_BODY_READBACK.json)：固定提交99b76e41的两份文件均与本地及OSF官方哈希一致。
