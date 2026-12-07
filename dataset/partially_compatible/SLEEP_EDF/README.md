@@ -1,37 +1,32 @@
-# Sleep-EDF Database Expanded
+# Sleep-EDF Expanded — 低采样率口鼻呼吸与人工分期
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：3 个固定抽样 PSG 与人工分期配对已完整下载、核查；口鼻呼吸原始存储仅 1 Hz，缺完整四通道和人工呼吸事件。**
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `SLEEP_EDF` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 通道不齐或没有四通道发布证据 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[PhysioNet 原始来源](https://physionet.org/content/sleep-edfx/1.0.0/) · Bob Kemp 等 · ODC-By-1.0，无需申请。全库发布 197 条记录，不是 197 人；本目录只持有下表 3 条 Sleep Cassette 记录及配套标注，不代表全库已验证。
 
-## 来源与访问
+| 记录 | 实际波形小时 | 呼吸存储频率 | 波形结束后的未知分期 |
+|---|---:|---:|---:|
+| SC4001E0 | 22.083 | 1 Hz | 6900 秒 |
+| SC4401E0 | 21.917 | 1 Hz | 7500 秒 |
+| SC4822G0 | 23.417 | 1 Hz | 2100 秒 |
 
-- [来源入口 1](https://physionet.org/content/sleep-edfx/1.0.0/)
-- [来源入口 2](https://physionet.org/content/sleep-edfx/)
+作者研究包含家庭磁带记录及另一组医院实验，本次只核查家庭磁带部分。原始通道有 EEG、EOG、口鼻呼吸、下颏肌电包络、体温和事件标记；缺 SpO2 及独立胸腹两带。1 Hz 呼吸不具有 32 Hz 的原始信息，插值不能补回高频内容。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+所有下载体均匹配官方 SHA256；经典 EDF 完整字节数、原生定标与独立 pyEDFlib 首/中/末对照通过。PSG 与 hypnogram 的头部起点相同，分期不重叠；作者未知分期可延伸至整日 24 小时，波形已经结束的部分保留原标注并在覆盖统计中明确截取交集，不能填造波形。R&K 分期 1–4、REM、清醒、运动或未知不是 apnea/hypopnea 真值。
 
-## 通道、标签、时间轴和可用性
+本次未发现 3 个 PSG 的完整文件重复；原始通道哈希已保存。完整训练集、同人多夜和局部重叠去重未完成。表中是整段记录跨度，包括清醒，不是人工睡眠时长或可监督时长。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 原件与读取
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+原始 EDF、hypnogram 和官方说明表位于 `data/`，通过 Git LFS 保存；[文件与校验值](PAYLOADS.json)。
 
-## 已有逐项结论
+```python
+from dataset.scripts.sleep_edf_partial_reader import read_sleep_edf_partial
+r = read_sleep_edf_partial(
+    'dataset/partially_compatible/SLEEP_EDF/data/sleep-cassette/SC4001E0-PSG.edf',
+    'dataset/partially_compatible/SLEEP_EDF/data/sleep-cassette/SC4001EC-Hypnogram.edf')
+```
 
-- **EXCLUDED_DOCUMENTED_MISSING_RESPIRATORY_QUARTET**：Official channel documentation lists EEG/EOG/chin EMG and sometimes 1 Hz oro-nasal respiration/temperature, with sleep-stage hypnograms. It does not supply SpO2 plus both effort channels and native apnea/hypopnea intervals.
+读取器保留实际 1 Hz 呼吸和完整分期原表；起点不一致、不同记录配对或缺原始呼吸导联会报错。当前用途是低采样率信号和分期方法研究；事件监督窗口、严格训练新增为 0，不能直接评估当前四通道 TimeBase 的 AHI ACC。
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[逐记录核查](../../catalog/two_tier/round003/SLEEP_EDF_native_audit.json) · [读取器](../../scripts/sleep_edf_partial_reader.py) · [返回目录](../README.md)

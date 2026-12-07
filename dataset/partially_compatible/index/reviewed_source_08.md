@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Smartphone OSA screening longitudinal study](../SNOREFOX_SCREENING_3364/README.md) | 来源或模型适配证据未完成核查 |
 | [smAsifHossain/somnisignal](../SOURCE_smAsifHossain_somnisignal/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [smiteshdas/sleep-breathing-irregularity-detection-with-cnn](../SOURCE_smiteshdas_sleep-breathing-irregularity-detection-with-cnn/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Smoking exposure and REM sleep clinical workbook](../SMOKING_REM_CLINICAL/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [vanshpandey804/Sleep-apnea](../GITHUB-vanshpandey804_Sleep-apnea/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Vestipitant primary-insomnia polysomnography trial](../VIVLI_PSG_TRIAL00002113/README.md) | 来源或模型适配证据未完成核查 |
 | [Vicctor52/Sleep-Stage-Classification](../SOURCE_Vicctor52_Sleep-Stage-Classification/README.md) | 来源或模型适配证据未完成核查 |
+| [vickvey/apnea-event-annotator](../GH142-APNEA_ANNOTATOR/README.md) | 来源或模型适配证据未完成核查 |

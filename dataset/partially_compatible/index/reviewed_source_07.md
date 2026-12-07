@@ -139,7 +139,6 @@
 | [Sleep-Apnea Detection with the Lempel-Ziv Complexity Analysis of the Electrocardiogram and Respiratory Signals](../ZENODO_7474702/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Apnea-Detection](../GITHUB_Himansu97_Sleep-Apnea-Detection/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Apnea-Monitor](../GITHUB_somaiaahmed_Sleep-Apnea-Monitor/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-EDF Database Expanded](../SLEEP_EDF/README.md) | 通道不齐或没有四通道发布证据 |
 | [Sleep-EDF EEG/EOG/EMG image conversion](../WymanYYY_Sleep-EDF-V2/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-EDF Expanded: Whole-Night PSG Recordings](../DC-4910c579ad48/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Sleep-specific phenotypes in chronic fatigue syndrome](../FATIGUE_PHENOTYPES_NETHERLANDS/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [SleePyPhases: A Workflow Framework for Sleep Data Harmonization, Analysis and Machine Learning](../SLEEPYPHASES_FRAMEWORK/README.md) | 来源或模型适配证据未完成核查 |
 | [SlumberNet: Deep learning classification of sleep stages using residual neural networks](../ZENODO_7899654/README.md) | 来源或模型适配证据未完成核查 |
 | [SMART_MATTRESS_COVER](../SMART_MATTRESS_COVER/README.md) | 通道不齐或没有四通道发布证据 |
+| [Smartphone OSA screening longitudinal study](../SNOREFOX_SCREENING_3364/README.md) | 来源或模型适配证据未完成核查 |

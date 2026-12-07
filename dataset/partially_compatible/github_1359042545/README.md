@@ -1,36 +1,31 @@
-# Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)
+# CEBSDB — ECG、呼吸带与心震图
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：固定选取的 3 条原始记录和配套心搏标注已下载并核查；属于清醒实验，缺少 TimeBase 所需四通道及呼吸事件真值。**
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `github:1359042545` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[PhysioNet 原始来源](https://physionet.org/content/cebsdb/1.0.0/) · 官方 DOI 10.13026/C2KW23 · ODC-By-1.0，无需申请。Miguel Ángel García-González、Ariadna Argelagós-Palau 等在西班牙加泰罗尼亚理工大学采集。此目录沿用最初 GitHub 线索编号；本次下载来自 PhysioNet，不把镜像另算队列。
 
-## 来源与访问
+作者全库 20 人、60 条记录，每人基线/听音乐/结束三个阶段，仰卧且保持清醒。当前只下载 b001、m018、p020，分别是作者 1、18、20 号受试者，不能写成已下载全库。
 
-- [来源入口 1](https://github.com/biometric-community/MIT-BIH-Combined-measurement-of-ECG-Breathing-and-Seismocardiograms)
+| 记录 | 实际秒数 | 心搏标记数 | 采集条件 |
+|---|---:|---:|---|
+| b001 | 272.01 | 596 | 基线 |
+| m018 | 3000 | 8210 | 听音乐；作者记录第 34–38 分钟 ECG II 接触不良 |
+| p020 | 300 | 676 | 音乐结束 |
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+Biopac MP36 同步记录 ECG I、ECG II、SS5LB 胸部压阻呼吸带和 LIS344ALH 心震图，存储 5 kHz。虽然恰好有四列，它们并非气流、SpO2、胸带、腹带。`.atr` 是心搏标记，不能当呼吸暂停标注。接触不良是 ECG 条件，也不能自动解释为气流掉线。
 
-## 通道、标签、时间轴和可用性
+完整文件 SHA256 与官方清单一致；字节数和每通道 WFDB 校验和通过。三条头部的初值字段均写 0，与实际首样本不同，保留这项源头不一致；诊断读取不修改头部、不移动样本。独立 WFDB 6.1.0 对照首/中/末数值一致，心搏轴递增且在范围内。逐通道全长哈希未发现抽样三条中的同通道完全重复；训练全集和同人跨队列去重尚未完成。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 原件与读取
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+`data/` 内含原始 `.dat/.hea/.atr` 和作者说明、官方校验表；使用 Git LFS 获取实际文件。[PAYLOADS.json](PAYLOADS.json)。
 
-## 已有逐项结论
+```python
+from dataset.scripts.partial_signal_readers import read_wfdb16
+r = read_wfdb16('dataset/partially_compatible/github_1359042545/data/b001',
+                require_initial_sample=False)  # 诊断模式，返回 initial_sample_mismatches
+```
 
-- **外链数据待核**：README有候选数据链接；外链可访问性、访问条件、实际文件尚未验证。 已有队列提及仅是归属线索，未确认所有文件来源。
+默认严格模式会拒绝上述初值不一致；诊断模式仍强制完整字节数与通道校验和。当前用途是呼吸带/心震图/ECG 方法及已记录接触问题研究。睡眠事件监督窗口、严格训练新增为 0；未运行 TimeBase。
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[逐记录证据](../../catalog/two_tier/round003/CEBSDB_native_audit.json) · [读取核查脚本](../../scripts/audit_physionet_partial_round003.py) · [返回目录](../README.md)

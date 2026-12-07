@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Recursive Thoughtforms and Subspace Dream Lattices](../DC-43056a39d2bf/README.md) | 来源或模型适配证据未完成核查 |
 | [Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring](../DC-cf623a4476fa/README.md) | 来源或模型适配证据未完成核查 |
 | [Relationship between abdominal and neck fat with sleep disorders in obese patients](../DC-616ee77c3257/README.md) | 来源或模型适配证据未完成核查 |
 | [Relationship between composition and organizational levels of nanostructured systems formed by Oleth 10 and PPG-5-Ceteth-20 for potential drug delivery](../DC-15b88dd2b7f5/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [SleepEEGpy: a Python-based software integration package to organize preprocessing, analysis, and visualization of sleep EEG data](../DC-72f7926e430e/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepHealthProject](../github_671271968/README.md) | 来源或模型适配证据未完成核查 |
 | [sleepingcat4/datasets](../github_722561337/README.md) | 来源或模型适配证据未完成核查 |
+| [SleepPilot #](../github_46714925/README.md) | 来源或模型适配证据未完成核查 |

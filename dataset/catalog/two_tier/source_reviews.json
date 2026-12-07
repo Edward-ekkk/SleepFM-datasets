@@ -311,5 +311,65 @@
       "strict_training_nights_added": 0
     },
     "readme_markdown": "# Cardiorespiratory DB v3 — 原呼吸实验子集\n\n**部分符合：原始 1.12 GB 发布包已完整下载，132 个 MAT 全部读取核查；实际 41 人有呼吸波形，任务标注的单位存在冲突。**\n\n[Mendeley 官方来源](https://data.mendeley.com/datasets/y7vs4yby9y/3) · DOI 10.17632/y7vs4yby9y.3 · CC-BY-4.0，无需申请。采集方为意大利马尔凯理工大学心血管生物工程实验室；[原始论文](https://doi.org/10.1016/j.dib.2024.110406)。\n\n| 项目 | 实际核查结果 |\n|---|---|\n| 场景 | 50 名健康志愿者，清醒状态正常呼吸、深呼吸、主动屏气；不是 50 个睡眠夜 |\n| 原件 | Cardiorespiratory DB.zip，1,119,740,599 字节；作者 SHA256 和全包 CRC 均通过 |\n| 通道 | 50 人有临床 12 导 ECG；41 人另有可穿戴单导 ECG 和 RESP。缺气流、SpO2、独立胸腹两路 |\n| 缺失者 | S_1、2、3、4、5、12、13、17、25 无可穿戴 RESP/ECG1 原件；不补造 |\n| 设备与时钟 | M12 Holter 与 BioHarness 3.0。论文规定发布频率 250 Hz，临床 ECG 由 1000 Hz 重采样；作者报告相关法同步。没有独立重估其跨设备时延 |\n| 实际时长 | 每人发布数组 710.552–1330.520 秒；同人各流长度一致，所有数值有限，不代表全部通过质量标准 |\n| 任务标签 | DBInfo.xlsx 共 500 个深呼吸/屏气条目。论文称秒，但原值均无法按秒落入记录；按采样点假设有 499 条在界内。S_32 的首个屏气是 -1/-1，保留缺失 |\n| 监督边界 | 任务标注保持原值，单位与索引起点未证实，不输出转换后的事件；主动屏气也不是睡眠呼吸暂停真值 |\n| 去重 | 132 个 MAT 没有完全相同的文件；没有完成跨训练集/同人跨研究的波形去重 |\n| 准入 | 睡眠事件监督窗口 0，严格训练新增 0；可用于部分呼吸/ECG 传感器方法研究 |\n\nv3 另收录的 1,500 个电极位置 ECG 短记录属于不同实验，未作为呼吸原件下载，也没有并入本表。旧版本镜像不是新的独立数据集。\n\n## 文件与读取\n\n`data/Cardiorespiratory DB.zip` 保存作者发布包，使用 Git LFS；[文件与哈希](PAYLOADS.json)。不解压执行任何代码，不把临床发布的重采样数组称为未经处理的 ADC 数据。\n\n```python\nfrom dataset.scripts.cardiorespiratory_native_reader import read_cardio_mat, read_cardio_task_metadata\narchive = 'dataset/partially_compatible/CARDIORESPIRATORY_DB_V3/data/Cardiorespiratory DB.zip'\nr = read_cardio_mat(archive, 'Cardiorespiratory DB/S_10/Wearable/RESP.mat')\ntask = read_cardio_task_metadata(archive, 10)  # 保留原值，converted_intervals_seconds=None\n```\n\n[132 个文件与 50 人逐条审计](../../catalog/two_tier/round002/CARDIO_native_audit.json) · [读取器](../../scripts/cardiorespiratory_native_reader.py) · [返回目录](../README.md)\n"
+  },
+  "github:1359042545": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round003",
+      "evidence": [
+        "CEBSDB_native_audit.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# CEBSDB — ECG、呼吸带与心震图\n\n**部分符合：固定选取的 3 条原始记录和配套心搏标注已下载并核查；属于清醒实验，缺少 TimeBase 所需四通道及呼吸事件真值。**\n\n[PhysioNet 原始来源](https://physionet.org/content/cebsdb/1.0.0/) · 官方 DOI 10.13026/C2KW23 · ODC-By-1.0，无需申请。Miguel Ángel García-González、Ariadna Argelagós-Palau 等在西班牙加泰罗尼亚理工大学采集。此目录沿用最初 GitHub 线索编号；本次下载来自 PhysioNet，不把镜像另算队列。\n\n作者全库 20 人、60 条记录，每人基线/听音乐/结束三个阶段，仰卧且保持清醒。当前只下载 b001、m018、p020，分别是作者 1、18、20 号受试者，不能写成已下载全库。\n\n| 记录 | 实际秒数 | 心搏标记数 | 采集条件 |\n|---|---:|---:|---|\n| b001 | 272.01 | 596 | 基线 |\n| m018 | 3000 | 8210 | 听音乐；作者记录第 34–38 分钟 ECG II 接触不良 |\n| p020 | 300 | 676 | 音乐结束 |\n\nBiopac MP36 同步记录 ECG I、ECG II、SS5LB 胸部压阻呼吸带和 LIS344ALH 心震图，存储 5 kHz。虽然恰好有四列，它们并非气流、SpO2、胸带、腹带。`.atr` 是心搏标记，不能当呼吸暂停标注。接触不良是 ECG 条件，也不能自动解释为气流掉线。\n\n完整文件 SHA256 与官方清单一致；字节数和每通道 WFDB 校验和通过。三条头部的初值字段均写 0，与实际首样本不同，保留这项源头不一致；诊断读取不修改头部、不移动样本。独立 WFDB 6.1.0 对照首/中/末数值一致，心搏轴递增且在范围内。逐通道全长哈希未发现抽样三条中的同通道完全重复；训练全集和同人跨队列去重尚未完成。\n\n## 原件与读取\n\n`data/` 内含原始 `.dat/.hea/.atr` 和作者说明、官方校验表；使用 Git LFS 获取实际文件。[PAYLOADS.json](PAYLOADS.json)。\n\n```python\nfrom dataset.scripts.partial_signal_readers import read_wfdb16\nr = read_wfdb16('dataset/partially_compatible/github_1359042545/data/b001',\n                require_initial_sample=False)  # 诊断模式，返回 initial_sample_mismatches\n```\n\n默认严格模式会拒绝上述初值不一致；诊断模式仍强制完整字节数与通道校验和。当前用途是呼吸带/心震图/ECG 方法及已记录接触问题研究。睡眠事件监督窗口、严格训练新增为 0；未运行 TimeBase。\n\n[逐记录证据](../../catalog/two_tier/round003/CEBSDB_native_audit.json) · [读取核查脚本](../../scripts/audit_physionet_partial_round003.py) · [返回目录](../README.md)\n"
+  },
+  "SLEEP_EDF": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round003",
+      "evidence": [
+        "SLEEP_EDF_native_audit.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# Sleep-EDF Expanded — 低采样率口鼻呼吸与人工分期\n\n**部分符合：3 个固定抽样 PSG 与人工分期配对已完整下载、核查；口鼻呼吸原始存储仅 1 Hz，缺完整四通道和人工呼吸事件。**\n\n[PhysioNet 原始来源](https://physionet.org/content/sleep-edfx/1.0.0/) · Bob Kemp 等 · ODC-By-1.0，无需申请。全库发布 197 条记录，不是 197 人；本目录只持有下表 3 条 Sleep Cassette 记录及配套标注，不代表全库已验证。\n\n| 记录 | 实际波形小时 | 呼吸存储频率 | 波形结束后的未知分期 |\n|---|---:|---:|---:|\n| SC4001E0 | 22.083 | 1 Hz | 6900 秒 |\n| SC4401E0 | 21.917 | 1 Hz | 7500 秒 |\n| SC4822G0 | 23.417 | 1 Hz | 2100 秒 |\n\n作者研究包含家庭磁带记录及另一组医院实验，本次只核查家庭磁带部分。原始通道有 EEG、EOG、口鼻呼吸、下颏肌电包络、体温和事件标记；缺 SpO2 及独立胸腹两带。1 Hz 呼吸不具有 32 Hz 的原始信息，插值不能补回高频内容。\n\n所有下载体均匹配官方 SHA256；经典 EDF 完整字节数、原生定标与独立 pyEDFlib 首/中/末对照通过。PSG 与 hypnogram 的头部起点相同，分期不重叠；作者未知分期可延伸至整日 24 小时，波形已经结束的部分保留原标注并在覆盖统计中明确截取交集，不能填造波形。R&K 分期 1–4、REM、清醒、运动或未知不是 apnea/hypopnea 真值。\n\n本次未发现 3 个 PSG 的完整文件重复；原始通道哈希已保存。完整训练集、同人多夜和局部重叠去重未完成。表中是整段记录跨度，包括清醒，不是人工睡眠时长或可监督时长。\n\n## 原件与读取\n\n原始 EDF、hypnogram 和官方说明表位于 `data/`，通过 Git LFS 保存；[文件与校验值](PAYLOADS.json)。\n\n```python\nfrom dataset.scripts.sleep_edf_partial_reader import read_sleep_edf_partial\nr = read_sleep_edf_partial(\n    'dataset/partially_compatible/SLEEP_EDF/data/sleep-cassette/SC4001E0-PSG.edf',\n    'dataset/partially_compatible/SLEEP_EDF/data/sleep-cassette/SC4001EC-Hypnogram.edf')\n```\n\n读取器保留实际 1 Hz 呼吸和完整分期原表；起点不一致、不同记录配对或缺原始呼吸导联会报错。当前用途是低采样率信号和分期方法研究；事件监督窗口、严格训练新增为 0，不能直接评估当前四通道 TimeBase 的 AHI ACC。\n\n[逐记录核查](../../catalog/two_tier/round003/SLEEP_EDF_native_audit.json) · [读取器](../../scripts/sleep_edf_partial_reader.py) · [返回目录](../README.md)\n"
+  },
+  "DC-2014db51eba6": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round004",
+      "evidence": [
+        "LIG_full_native_audit.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# 石墨烯 LIG 呼吸传感器与标量血氧参考\n\n**部分符合：作者发布的 89 个呼吸片段已全部下载和读取；只有 88 个字节不同的波形，发现一组重复波形的血氧标签冲突。**\n\n[Zenodo 原始来源](https://zenodo.org/records/18451416) · DOI 10.5281/zenodo.18451416 · CC-BY-4.0，无需申请。作者 Bojana Koteska、Ana Madevska Bogdanova、Nevena Ackovska、Magdalena Kostoska，主要来自北马其顿圣西里尔与美多德大学。\n\n健康志愿者在实验室佩戴胸部激光诱导石墨烯机械形变传感器，作者报告以恒流测量捕捉呼吸形变，另以商用脉搏血氧仪给出每段血氧参考。没有公开可核对的受试者映射，89 段不是 89 人，也不是 89 个睡眠夜。\n\n| 项目 | 文件核查结果 |\n|---|---|\n| 原件 | 89 个单列信号 CSV、1 个血氧表、作者 README，共 91 文件；官方 MD5/大小与本地 SHA256 已核 |\n| 通道 | 每段仅一路机械形变数值；血氧是每段一个参考值，不是连续 SpO2 波形 |\n| 时间轴 | 文件没有时间戳、作者没有明确采样频率；20–30 秒只是概述，不能精确换算每个样本的秒数 |\n| 重复 | signal_25.csv 和 signal_50.csv 内容完全相同，血氧参考分别是 98 和 100；冲突组不能直接进入血氧监督 |\n| 标签 | 无人工睡眠分期或 apnea/hypopnea 起止，不产生睡眠事件阴性窗口 |\n| 研究用途 | 单传感器波形形态与标量参考的探索；时钟、人员独立性及标签冲突需要另行解决 |\n| 模型准入 | 缺当前四路输入、时钟和睡眠事件真值；严格训练夜和事件监督窗口均为 0 |\n\n## 原件、去重和读取\n\n全部原始文件保留在 `data/`，通过 Git LFS 保存。[PAYLOADS.json](PAYLOADS.json) 是原始文件清单；[去重后的波形索引](UNIQUE_SIGNAL_INDEX.json) 将完全相同的两份文件合并为一组，并暂停该组标量标签使用。完整训练集去重未完成，时移或部分重叠也未排除。\n\n```python\nfrom dataset.scripts.lig_native_reader import read_lig_signal\nr = read_lig_signal('dataset/partially_compatible/DC-2014db51eba6/data', 'signal_01.csv')\n# sampling_hz 和 time_seconds 均为 None；reference_spo2_scalar_percent 不是时间序列。\n```\n\n读取器不按作者近似时长猜采样率，也不将单个血氧值铺成整段实测血氧。\n\n[89 条逐文件审计与冲突](../../catalog/two_tier/round004/LIG_full_native_audit.json) · [读取器](../../scripts/lig_native_reader.py) · [返回目录](../README.md)\n"
+  },
+  "THREE_BELT_RESPIRATION": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "104 原始三带工作簿全核；无实测时间戳/睡眠事件，2 份身份或组别标签待核"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round004",
+      "evidence": [
+        "THREE_BELT_full_native_audit.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# 三种可穿戴呼吸带：RIP、PZT、Force\n\n**部分符合：原始包完整下载，104 个参与者文件全部读取；发现人员 ID 和人群标签各有一处需要暂停使用，不能直接作为当前 TimeBase 的四通道睡眠数据。**\n\n[Zenodo 原始来源](https://zenodo.org/records/22101287) · DOI 10.5281/zenodo.22101287 · CC-BY-4.0，无需申请。作者 Reem Alsagri、Neil M. White、Adriana Wilde、Katayoun Farrahi、Dushianthan Ahilanandan，来自英国南安普顿大学及大学医院。\n\n作者报告 104 名成人：53 名无症状志愿者、51 名接受呼吸检查的患者。实验包括正常呼吸、控制呼吸、朗读、行走和肺量计动作；不是整夜 PSG。作者说明列出 RIP 感应带、PZT 压电带、Force 张力带及 EasyOne PC/医院肺量计参考。本次实际原始工作表只有三条带信号，未核到逐点肺量计流量/容积波形，不能把说明里的参考仪器当作已经取得第四路。\n\n| 项目 | 实际核查结果 |\n|---|---|\n| 原件 | Dataset updated.zip，56,902,165 字节，作者 MD5、整包及每个工作簿 CRC 通过 |\n| 记录范围 | 53 个 A_P 文件、51 个 P_P 文件，104 个原始工作簿全读；每个文件三路信号，不按传感器数增加记录 |\n| 时间轴 | 作者给出 10 Hz；工作表无独立时间戳，保留行号和名义时间，不能证明设备无掉点或任务间无间隔 |\n| 名义时长 | 479.5–3132.2 秒；不是已证实的连续真实时长，也不是可监督睡眠时长 |\n| 波形 | 三路数值均有限，原始行号连续；完整三路数组未发现完全重复，不代表不存在异常波形 |\n| 文件格式问题 | A_P_52 的 Task 写成 Tasl；P_P_21 的 Label 写成 label。读取器只对这两份已核文件做显式字段映射，原件不改 |\n| 人员问题 | A_P_23 的 ID 列出现 12,600 个不同值，与单人文件名不一致；保留该列，不能据此生成 12,600 人或直接确认人员分组 |\n| 人群问题 | A_P_39 的 Label 列全部缺失；不能用目录名静默补成源头真值 |\n| 任务标签 | 保留原始任务字符串，包括多余空格；分组 0/1 指无症状/患者，不是呼吸暂停阴性/阳性 |\n| 准入 | 缺气流、SpO2、独立胸腹组合和人工睡眠呼吸事件；严格训练新增、事件监督窗口均为 0 |\n\n## 原件与读取\n\n`data/Dataset updated.zip` 保存作者整个发布包，Git LFS 提供实际内容；[文件与哈希](PAYLOADS.json)。作者 MATLAB 分析脚本只作为来源文件保留，没有执行。\n\n```python\nfrom dataset.scripts.three_belt_native_reader import read_three_belt\nr = read_three_belt(\n    'dataset/partially_compatible/THREE_BELT_RESPIRATION/data/Dataset updated.zip',\n    'Dataset updated/Raw Data/Asymptomatic_Participants/A_P_1.xlsx')\n```\n\n返回原始三路数值、人员列、任务列、人群列和名义行时钟，不插值、不补血氧、不构造睡眠事件。当前适合三种带传感器和活动条件比较；按人员/人群进行分析前，须排除或另核两份身份/标签有疑点的文件。文件名归组不等于完整训练集去重，跨研究同人和局部波形重叠尚未排除。\n\n[104 个文件逐条审计](../../catalog/two_tier/round004/THREE_BELT_full_native_audit.json) · [读取器](../../scripts/three_belt_native_reader.py) · [返回目录](../README.md)\n"
   }
 }

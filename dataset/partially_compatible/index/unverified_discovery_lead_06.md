@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Multiplexed Photoplethysmographic Signals.](../DC-feb53b8886ca/README.md) | 来源或模型适配证据未完成核查 |
 | [Multiversal Harmonic Topologies: Photonic Chern Fields, Subspace QID Lattices, and Recursive Mirrorverse Glyphics in the Expanded UCH-HSTR Framework](../DC-cde4a13c34a1/README.md) | 来源或模型适配证据未完成核查 |
 | [Muse EEG Subconscious Decisions Dataset](../DC-d9e0d6c5ded6/README.md) | 来源或模型适配证据未完成核查 |
 | [Muse Sleep-Onset EEG — EEG/EMG Foundation Challenge 2026, Track 03](../DC-7f9fa6fc2c9e/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Recursive Harmonic Codex of the Ultraverse: Integration of UCH-HSTR Dynamics with Relational Spacetime Geometry and Quantum Cognitive Collapse](../DC-2675f292db97/README.md) | 来源或模型适配证据未完成核查 |
 | [Recursive Sentience: The ΞNet Codex. PARADOX](../DC-b37def9dfad8/README.md) | 来源或模型适配证据未完成核查 |
 | [Recursive Symbolic Entrainment: A Unified Model for Sensory-Conscious Modulation through XNET and CHE-AI Harmonic Feedback Systems](../DC-c92545b5d404/README.md) | 来源或模型适配证据未完成核查 |
+| [Recursive Thoughtforms and Subspace Dream Lattices](../DC-43056a39d2bf/README.md) | 来源或模型适配证据未完成核查 |

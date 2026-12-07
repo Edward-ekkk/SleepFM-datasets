@@ -128,7 +128,6 @@
 | [Cognitive deficit is associated with phase advance of sleep-wake rhythm, daily napping and prolonged sleep duration - a cross-sectional study in 2947 community-dwelling older adults](../DC-235158155c30/README.md) | 来源或模型适配证据未完成核查 |
 | [Cognitive overload and rest dataset. Simultaneous EEG + PPG + ECG + eye-tracking](../DC-0299af104871/README.md) | 来源或模型适配证据未完成核查 |
 | [Cognitive, psychological, and neurophysiological effects of a web-based mindfulness intervention in older adults](../DC-fed83c95a9ab/README.md) | 来源或模型适配证据未完成核查 |
-| [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](../github_1359042545/README.md) | 来源或模型适配证据未完成核查 |
 | [Combined measurements acquired using Finapres, Recapilarizator and remote photoplethysmography](../DC-6af38434841a/README.md) | 来源或模型适配证据未完成核查 |
 | [Communicative and strategic planning-action approach: social technology for the planning of postgraduate programs](../DC-5d90f176a81a/README.md) | 来源或模型适配证据未完成核查 |
 | [Community Embedded Robotics: A Multimodal Dataset on Perceived Safety during Indoor Mobile Robot Encounters](../DC-b4542c0412e5/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [CSL Pulse Oximetry Artifact Labels](../DC-1f2127897597/README.md) | 来源或模型适配证据未完成核查 |
 | [CST-CReST longitudinal dataset](../DC-9b2d19c12fa1/README.md) | 来源或模型适配证据未完成核查 |
 | [Cuff-less Blood Pressure Measurement based on Four-wavelength PPG Signals](../DC-5bb74e473814/README.md) | 来源或模型适配证据未完成核查 |
+| [Customer Purchase Prediction](../github_984841379/README.md) | 来源或模型适配证据未完成核查 |

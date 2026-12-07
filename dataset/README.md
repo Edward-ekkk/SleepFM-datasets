@@ -1,16 +1,14 @@
-<!-- partial-round001-current -->
-**2026-12-06 广泛收集恢复：** 已完成 BIDMC、BOAS、SIM_APNOEA、CPAP_CIRCUM 的部分数据下载与核查；每源 README 已更新，完整训练新增仍为 0。详见[本轮实际结果](catalog/two_tier/round001/README.md)。
-<!-- /partial-round001-current -->
+<!-- continuous-collection-current -->
+# 当前入口：完全符合与部分符合
 
-<!-- two-tier-current -->
-# 当前入口：完整符合与部分符合
+[完全符合](fully_compatible/README.md) · [部分符合及历史排除来源](partially_compatible/README.md) · [连续工作清单](catalog/two_tier/WORKLIST.md)
 
-[完全符合](fully_compatible/README.md) · [部分符合及历史排除来源](partially_compatible/README.md) · [长期目标](catalog/two_tier/WORKLIST.md)
+目前 25 个来源已有原件或适配材料，每源单独 README；允许公开的原件放在来源目录的 `data/`，大文件使用 Git LFS。[最新完成的核查批次](catalog/two_tier/round004/README.md)；队列继续下一批。
 
-每个来源已有独立 README。完整类尚无终审通过条目；历史 1,108 条仍是质量候选。以下旧记录保留作审计，不代表本次重新准入。
-<!-- /two-tier-current -->
+**完全符合类尚无最终准入，历史 1,108 条仍为质量候选。** 下方旧阶段结果保留作审计，不能当成本次训练或 AHI 验证已经通过。文件归档、短实验片段和多传感器版本不累计为新增独立睡眠夜。
+<!-- /continuous-collection-current -->
 
-# 数据目录：当前训练质量清单
+# 历史训练质量清单与审计记录
 
 **2026-12-05 AHI ACC 核查更新：** 已完成基准身份、参考定义、时间轴、覆盖与事件合并对照。相同预测更换参考可显著改变 ACC，不能直接把跨中心差值解释为模型泛化下降。[完整核查与 Excel 表](https://github.com/Edward-ekkk/SleepFM-datasets/tree/main/dataset/catalog/event2000/acquisition_robustness/overnight_20261205/ahi_by_night/attribution_20261205)。
 
@@ -22,7 +20,7 @@ SHHS“仅8,020个原EDF容器哈希”的旧描述仅代表历史阶段；当�
 
 详见公开目录 `catalog/event2000/evidence/round251_validation_hold.json` 与 `round251_reference_and_runtime.json`。
 
-原1,475条逐条复筛后，当前 **1,108条通过，367条未入选**；2,614,494个监督窗口，对应7,262.48小时不重复目标时间。目标2,000条，仍缺892条。其中15条为原未达标记录的实测热敏气流重新适配，每个原始夜晚仍只计一次。
+历史上对1,475条逐条复筛得到 **1,108条质量候选，367条未入选**；2,614,494个监督窗口，对应7,262.48小时不重复目标时间。这个差额是当时的质量筛选口径，当前最终准入数量及距2,000条的差额须待完整终审确定。其中15条为原未达标记录的实测热敏气流重新适配，每个原始夜晚仍只计一次。
 
 新标准同时要求：至少4小时有效监督（1,440个10秒窗）、有效四通道窗口覆盖率≥80%、有效输入中的已知标签比例≥80%，且保留原始完整性、人工时轴、去重及读取验证。新生儿不计成人目标，各传感器/人群/治疗域显式分开。
 

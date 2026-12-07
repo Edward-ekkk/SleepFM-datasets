@@ -1,0 +1,35 @@
+# 三种可穿戴呼吸带：RIP、PZT、Force
+
+**部分符合：原始包完整下载，104 个参与者文件全部读取；发现人员 ID 和人群标签各有一处需要暂停使用，不能直接作为当前 TimeBase 的四通道睡眠数据。**
+
+[Zenodo 原始来源](https://zenodo.org/records/22101287) · DOI 10.5281/zenodo.22101287 · CC-BY-4.0，无需申请。作者 Reem Alsagri、Neil M. White、Adriana Wilde、Katayoun Farrahi、Dushianthan Ahilanandan，来自英国南安普顿大学及大学医院。
+
+作者报告 104 名成人：53 名无症状志愿者、51 名接受呼吸检查的患者。实验包括正常呼吸、控制呼吸、朗读、行走和肺量计动作；不是整夜 PSG。作者说明列出 RIP 感应带、PZT 压电带、Force 张力带及 EasyOne PC/医院肺量计参考。本次实际原始工作表只有三条带信号，未核到逐点肺量计流量/容积波形，不能把说明里的参考仪器当作已经取得第四路。
+
+| 项目 | 实际核查结果 |
+|---|---|
+| 原件 | Dataset updated.zip，56,902,165 字节，作者 MD5、整包及每个工作簿 CRC 通过 |
+| 记录范围 | 53 个 A_P 文件、51 个 P_P 文件，104 个原始工作簿全读；每个文件三路信号，不按传感器数增加记录 |
+| 时间轴 | 作者给出 10 Hz；工作表无独立时间戳，保留行号和名义时间，不能证明设备无掉点或任务间无间隔 |
+| 名义时长 | 479.5–3132.2 秒；不是已证实的连续真实时长，也不是可监督睡眠时长 |
+| 波形 | 三路数值均有限，原始行号连续；完整三路数组未发现完全重复，不代表不存在异常波形 |
+| 文件格式问题 | A_P_52 的 Task 写成 Tasl；P_P_21 的 Label 写成 label。读取器只对这两份已核文件做显式字段映射，原件不改 |
+| 人员问题 | A_P_23 的 ID 列出现 12,600 个不同值，与单人文件名不一致；保留该列，不能据此生成 12,600 人或直接确认人员分组 |
+| 人群问题 | A_P_39 的 Label 列全部缺失；不能用目录名静默补成源头真值 |
+| 任务标签 | 保留原始任务字符串，包括多余空格；分组 0/1 指无症状/患者，不是呼吸暂停阴性/阳性 |
+| 准入 | 缺气流、SpO2、独立胸腹组合和人工睡眠呼吸事件；严格训练新增、事件监督窗口均为 0 |
+
+## 原件与读取
+
+`data/Dataset updated.zip` 保存作者整个发布包，Git LFS 提供实际内容；[文件与哈希](PAYLOADS.json)。作者 MATLAB 分析脚本只作为来源文件保留，没有执行。
+
+```python
+from dataset.scripts.three_belt_native_reader import read_three_belt
+r = read_three_belt(
+    'dataset/partially_compatible/THREE_BELT_RESPIRATION/data/Dataset updated.zip',
+    'Dataset updated/Raw Data/Asymptomatic_Participants/A_P_1.xlsx')
+```
+
+返回原始三路数值、人员列、任务列、人群列和名义行时钟，不插值、不补血氧、不构造睡眠事件。当前适合三种带传感器和活动条件比较；按人员/人群进行分析前，须排除或另核两份身份/标签有疑点的文件。文件名归组不等于完整训练集去重，跨研究同人和局部波形重叠尚未排除。
+
+[104 个文件逐条审计](../../catalog/two_tier/round004/THREE_BELT_full_native_audit.json) · [读取器](../../scripts/three_belt_native_reader.py) · [返回目录](../README.md)

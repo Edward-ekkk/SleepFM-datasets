@@ -57,25 +57,30 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "RUNNING_CONTINUOUS_COLLECTION",
-  "current_round": "round003/WORKLIST.json",
+  "current_round": "round005/WORKLIST.json",
   "application_goal_status_observed": "paused",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round002/SUMMARY.json",
+  "latest_completed_round": "round004/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "CEBSDB_and_SLEEP_EDF",
-      "action": "Complete fixed three-record partial-signal pilots, native clocks, labels, hashes, README and publish originals; no apnea labels inferred."
+      "source": "SLEEP_PPG43",
+      "action": "Reuse already held original MAT and original acquisition license evidence; no duplicate download. Build partial reader and recover files."
     },
     {
       "priority": 2,
-      "source": "paper_and_institutional_supplements",
-      "action": "Continue source identity check, prioritizing measured respiration, sensor differences and original annotations. Advance each useful accessible source after bounded pilot."
+      "source": "FIGSHARE_BCG32_and_CAPNOBASE",
+      "action": "Verify original rights and payload availability first; only research-useful bounded pilots, no assumption from missing current license metadata."
     },
     {
       "priority": 3,
       "source": "DCSM",
-      "action": "Retry established server route after state changes; reuse existing 255 EDF, never duplicate 153 GB download."
+      "action": "Reuse existing server originals when established SSH becomes available; do not redownload 153 GB."
+    },
+    {
+      "priority": 4,
+      "source": "new_paper_institutional_sources",
+      "action": "Continue discovering independent original releases, identity check before pilots."
     }
   ],
   "deferred_for_new_evidence": [
@@ -100,5 +105,5 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round002/SUMMARY.json"
+  "latest_checkpoint": "round004/SUMMARY.json"
 }

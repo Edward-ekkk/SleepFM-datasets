@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3854 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round002/README.md)。卡片数不是原始记录数。
+归档保留 3855 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round004/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -16,8 +16,10 @@
 | [Bitbrain Open Access Sleep dataset](BOAS/README.md) | 0 | 20 夜原件核验，19 夜双气流、12 人；缺人工呼吸事件，完整训练去重待办 |
 | [Cardiorespiratory DB v3](CARDIORESPIRATORY_DB_V3/README.md) | 0 | 原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件 |
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](neonatal_robin/README.md) | 0 | 新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。 |
+| [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](github_1359042545/README.md) | 0 | 原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件 |
 | [Controlled CPAP pressure flow and circumference](CPAP_CIRCUMFERENCE30/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |
+| [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](DC-2014db51eba6/README.md) | 0 | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [MIT-BIH Polysomnographic Database](MITBIH_PSG/README.md) | 0 | 已核原生记录没有同时满足当前模型的完整四通道组合。 |
 | [Obstructive Sleep Apnea Stroke Unit Dataset](OSASUD/README.md) | 24 | 实测血氧缺失与质量问题须逐夜记录；历史 24 条质量候选未获得当前最终准入。 |
 | [PhysioNet Challenge 2018](PHYSIONET_2018/README.md) | 978 | AIRFLOW 的实际传感器及治疗段需继续区分；全体记录的训练集独立性尚未终审。8 夜的专项去重不能代表整个来源。 |
@@ -26,7 +28,9 @@
 | [PSG-Audio](PSG_AUDIO/README.md) | 19 | 原始信号存在与通过质控是两回事；部分气流覆盖不足，短暂触顶放宽仅为敏感性实验。质量候选仍待终审。 |
 | [Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological](respiration_insomnia/README.md) | 0 | 历史严格监督因时钟依据不足暂停；后续 66 夜条件性对齐分析是单独实验，不能自动替代严格准入。 |
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](SIM_APNOEA/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
+| [Respiratory Dataset from Three Different Wearable Belt Sensors Across Five Breathing Activities](THREE_BELT_RESPIRATION/README.md) | 0 | 104 原始三带工作簿全核；无实测时间戳/睡眠事件，2 份身份或组别标签待核 |
 | [RichSleep](RICHSLEEP/README.md) | 0 | 没有已准入的原生呼吸事件真值；分期起点和长度亦未完成证明。 |
+| [Sleep-EDF Database Expanded](SLEEP_EDF/README.md) | 0 | 3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |
 | [WoW - Wearable Respiration Monitoring Dataset](WOW_RESPIRATION/README.md) | 0 | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |
 

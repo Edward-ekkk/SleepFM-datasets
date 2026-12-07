@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [ECG Classification Gateway](../github_275731613/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG Classification with Deep Implicit Layers](../github_684174637/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG dataset UET Lahore](../DC-64e12614a5ca/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG Delineation Preprocessing](../github_1017077461/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Hemispherotomy leads to persistent sleep-like slow waves in the isolated cortex of awake humans](../DC-66d403623f28/README.md) | 来源或模型适配证据未完成核查 |
 | [Hemoglobin Photoplethysmography Dataset](../DC-1a9a3b92dc57/README.md) | 来源或模型适配证据未完成核查 |
 | [Het Amsterdamse Groei en Gezondheids Onderzoek (AGGO) 1976-1997 The Amsterdam Growth and Health Longitudinal Study (AGAHLS) 1976-1997](../DC-aa81cbc8d40e/README.md) | 来源或模型适配证据未完成核查 |
+| [High frequency oscillations detected in the intracranial EEG of epilepsy patients during interictal sleep, patients’ electrode location and outcome of epilepsy surgery CRCNS.org ieeg-1](../DC-1bf3740350ca/README.md) | 来源或模型适配证据未完成核查 |

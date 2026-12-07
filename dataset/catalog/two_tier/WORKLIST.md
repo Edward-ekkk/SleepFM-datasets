@@ -14,12 +14,12 @@
 
 ## 当前执行顺序
 
-1. BOAS 17 夜扩展、WoW 全包和 Cardiorespiratory 原呼吸包已完成核查，发布原件及逐来源 README。
-2. PhysioNet CEBSDB、Sleep-EDF 固定各 3 条原始记录正在下载、核查和归档。
-3. 持续检索论文与机构原件，优先不同传感器、真实缺损；按用途分流，单源缺项时转查其他来源。
-4. DCSM 复用服务器已取得 255 条 EDF；已有连接恢复前不重下 153 GB。
+最新已核批次：[round004](round004/README.md)。每个批次是检查点，不是停工点。
 
-SIM_APNOEA、CPAP_CIRCUM 等待新的时钟依据。先导检查合格且用途明确后扩量；每轮结束立即进入下一项。
+1. **SLEEP_PPG43**：Reuse already held original MAT and original acquisition license evidence; no duplicate download. Build partial reader and recover files.
+2. **FIGSHARE_BCG32_and_CAPNOBASE**：Verify original rights and payload availability first; only research-useful bounded pilots, no assumption from missing current license metadata.
+3. **DCSM**：Reuse existing server originals when established SSH becomes available; do not redownload 153 GB.
+4. **new_paper_institutional_sources**：Continue discovering independent original releases, identity check before pilots.
 
 ## 运行与发布状态
 
