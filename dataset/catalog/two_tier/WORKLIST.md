@@ -14,12 +14,13 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round012](round012/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round013](round013/README.md)。每个批次是检查点，不是停工点。
 
-1. **SHAFIQ_CHEST**：Confirm nasal thermal/belt mapping, actual MAT event fields and original timing; group four Figshare packages under one cohort.
-2. **MMW_REFERENCE**：Audit fixed three participants and six paired conditions; clinical reference pleth is not SpO2; do not treat instructed apnea as clinical annotations.
-3. **RF_PSG20**：Retain earlier channel evidence; official day08 request failed 403, no unchanged repeated attempts.
-4. **PAPER_AND_INSTITUTIONAL_SEARCH**：Search nasal pressure/thermal, measured thoracic/abdominal respiration and acquisition artifacts in primary paper attachments and official repositories.
+1. **WESTRO_COPD_AUTHOR_RELEASE**：Check actual author-linked EDF/NPY originals, anonymous access, channel and label semantics, and redistribution terms; paper alone says request but author README names downloads.
+2. **DREEM_DOD**：Reuse prior 74-file schema audits and locate held originals for partial library restoration. No quartet/clinical-event claim from staging signals.
+3. **VORTAL**：Retain partial relevance and official agreement evidence; no public files in institutional release, no bypass or repeated identical probe.
+4. **SWALLOWING_THERMAL**：Inspect two small author supplements to distinguish protocols/summary tables from raw thermal respiration; do not count 95 described participants as downloaded waves.
+5. **PRIMARY_REPOSITORY_SEARCH**：Continue paper attachments and institutional repositories; measured airway, effort and real acquisition limitations first.
 
 ## 运行与发布状态
 

@@ -196,6 +196,10 @@ def build():
         review = reviews.get(source_id)
         if review:
             entry.update({key: review[key] for key in ("entry_kind", "reason_labels", "latest_review")})
+            if review.get('catalog_title'):
+                entry['title'] = review['catalog_title']
+            if review.get('canonical_source_id'):
+                entry['canonical_source_id'] = review['canonical_source_id']
             kind, issues = entry["entry_kind"], entry["reason_labels"]
         catalog.append(entry)
         for x in reviewed:

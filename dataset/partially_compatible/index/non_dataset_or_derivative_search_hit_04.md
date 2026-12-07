@@ -131,6 +131,7 @@
 | [Intracellular INT-formazan is a dye-dependent optical modulator of nucleic-acid fluorescence in single marine prokaryoplankton cells](../github_1256471793/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Intravenous Ketamine For Prevention Of Post Anesthetic Shivering In Urological Procedures Done Under Spinal Anesthesia: A Randomized Triple-Blinded Placebo-Controlled Trial](../DC-164f650ce73a/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [irahgem/Sleep-Apnea-Detection](../SOURCE_irahgem_Sleep-Apnea-Detection/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Irregular Breathing.zip](../DC-af2cd075d038/README.md) | 同一 Shafiq 队列的条件子包；原件和核查集中归档，不另计来源或参与者 |
 | [ISRUC_EEG](../github_447471118/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Italian TV Commercials Dataset (1980–2024)](../DC-cf27e9bc6839/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [j-v-n/ppg_dalia_heartrate_estimation](../github_461666991/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -153,4 +154,3 @@
 | [Johns-Hopkins-CISRE/MISST](../SOURCE_Johns-Hopkins-CISRE_MISST/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [juanmanueldaza/apnea](../github_575619432/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Judeeme/Real-time-Sleep-Apnoea-Project](../github_1076781766/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [JudyTrangNg/Sleep-related-Respiratory-Events-Classification](../SOURCE_JudyTrangNg_Sleep-related-Respiratory-Events-Classification/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

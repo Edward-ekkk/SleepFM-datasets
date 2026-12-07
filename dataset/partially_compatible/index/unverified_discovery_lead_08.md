@@ -4,8 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [sleepsimR-preprocess](../github_263327686/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepSuiteEEG](../github_1208184253/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepTalking_DREAMEEG_HCTSA_Test](../github_1271884417/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepTools Demo for IEEE CBMS 2017 - paper 113](../DC-c675c98aae59/README.md) | 来源或模型适配证据未完成核查 |
 | [Slow Intrinsic Oscillations in the Ventrolateral Preoptic Nucleus](../DC-1fde94da4dcc/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +152,5 @@
 | [vkatsageorgiou/mouseSleepAnalysis](../github_135936504/README.md) | 来源或模型适配证据未完成核查 |
 | [VTaC: A Benchmark Dataset of Ventricular Tachycardia Alarms from ICU Monitors](../DC-b30a077ef440/README.md) | 来源或模型适配证据未完成核查 |
 | [Wearable heart rate, RR-interval and skin-conductance recordings with Borg CR10 ratings during a treadmill ramp to exhaustion and progressive load walking](../DC-59072270f560/README.md) | 访问或资质条件未满足 |
+| [Wearable Physiological and Blood Pressure Measurements During Activities of Daily Living](../DC-4ef2d3b069c1/README.md) | 来源或模型适配证据未完成核查 |
+| [Wearable PPG Sleep Dataset and Analysis Resources](../github_1192794757/README.md) | 来源或模型适配证据未完成核查 |

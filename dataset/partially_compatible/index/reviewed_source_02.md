@@ -4,13 +4,11 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Bimbara28/Sleep-Apnea-and-Pulse-Oximetry](../SOURCE_Bimbara28_Sleep-Apnea-and-Pulse-Oximetry/README.md) | 来源或模型适配证据未完成核查 |
 | [BioSignal Challenge 2024, Czech NIMH annotated sleep apnea recordings](../PRIMARY278_KLECANY_BIOSIGNAL/README.md) | 来源或模型适配证据未完成核查 |
 | [biring/psg-ml-classifier](../SOURCE_biring_psg-ml-classifier/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Blunted event-locked sleep-depth dynamics around arousals in obstructive sleep apnea](../SLEEP_DEPTH_AROUSAL_DERIVATIVES/README.md) | 来源或模型适配证据未完成核查 |
 | [Boston Children's Hospital Sleep Corpus](../BCH_SLEEP/README.md) | 访问或资质条件未满足 |
 | [Brain Institute - Federal University of Rio Grande do Norte](../DREAM_SET_14/README.md) | 来源或模型适配证据未完成核查 |
-| [Breath Hold.zip](../DC-d9b36b9171bd/README.md) | 来源或模型适配证据未完成核查 |
 | [brendonw1/WatsonLabCode](../GITHUB-brendonw1_WatsonLabCode/README.md) | 来源或模型适配证据未完成核查 |
 | [Brisbane Princess Alexandra Hospital adult PSG series, 2015–2017 (887 records)](../PRIMARY281_BRISBANE_887_PSG_2015_2017/README.md) | 来源或模型适配证据未完成核查 |
 | [Brisbane Princess Alexandra Hospital, 112 diagnostic PSGs with four human respiratory scoring rule sets (January–March 2012)](../PRIMARY286_BRISBANE_PAH_2012_RESCORING/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +152,5 @@
 | [Detection of Respiratory Events during Polysomnography: Nasal-Oral Pressure Sensor Versus Thermocouple Airflow Sensor](../PRIMARY278_ITASAKA_AKITA/README.md) | 来源或模型适配证据未完成核查 |
 | [Determinants of physical activity in newly diagnosed Obstructive Sleep Apnea patients: Testing the Health Action Process Approach](../OSF_GYXS3/README.md) | 来源或模型适配证据未完成核查 |
 | [devangk003/Nidra](../GITHUB-devangk003_Nidra/README.md) | 包含别名/重复发布，不能计新增记录 |
+| [Development of a long-term AI-enabled monitoring device using reliable non-contact sensors for sleep apnea](../RADAR_111334/README.md) | 来源或模型适配证据未完成核查 |
+| [Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter](../PHONE_OXIMETER_CHILDREN/README.md) | 通道不齐或没有四通道发布证据；时间对齐未通过 |

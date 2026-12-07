@@ -8,6 +8,7 @@
 | [43 pediatric PPG and airflow segments](../SLEEP_PPG43/README.md) | 43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值 |
 | [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](../FIGSHARE_BCG32_212NIGHTS/README.md) | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |
 | [A dataset of heart rate variability and respiratory activity during paced and free breathing](../DC-77a9655da58b/README.md) | 全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件 |
+| [A new dataset for millimeter-wave radar vital sensing with reference signals](../DC-99f0ff27f77f/README.md) | 3 人6个雷达/监护配对片段已核；pleth不是SpO2、屏气条件不是临床事件，缺模型四路 |
 | [APNEA HRV+SPO2 DATASET](../hugcdn2014_oxi/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [Apnea-ECG Database](../APNEA_ECG/README.md) | 已有数据/适配材料，最终完整准入未通过 |
 | [APNIWAVE radar sleep-apnea screening dataset](../APNIWAVE/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |
@@ -40,6 +41,7 @@
 | [Respiratory Rythm Phases Classifiction Dataset](../DC-6058989292ce/README.md) | 46 原始/标签对已核；时间支持未定，缺四路和临床事件 |
 | [RichSleep](../RICHSLEEP/README.md) | 已有数据/适配材料，最终完整准入未通过 |
 | [RRest-MIMIC impedance pneumography SQI excerpts](../RREST_MIMIC_SQI/README.md) | 100 条 ICU 一小时片段已核；95 条有逐次呼吸标注，无临床 apnea 标签且缺四路 |
+| [Shafiq multimodal chest motion and nasal thermal dataset](../DC-d9b36b9171bd/README.md) | 72 个原始短实验片段已核；热敏/胸带有实际波形，缺血氧/腹带和临床事件 |
 | [Sleep-EDF Database Expanded](../SLEEP_EDF/README.md) | 3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件 |
 | [SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music](../DC-6de02f22ce1c/README.md) | 3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](../UCDDB/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |

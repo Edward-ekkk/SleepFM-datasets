@@ -27,7 +27,6 @@
 | [A Double-Blind, Dose-Response, Cross-Over Study of TAK-375 With Chronic Insomnia (Phase II Study) -- Polysomnographic Evaluation](../VIVLI_PSG_TRIAL_00002511/README.md) | 访问或资质条件未满足 |
 | [A Low-Cost, Interpretable Machine-Learning System for Sleep Apnea Detection Using ECG and SpO2 Signals](../ZENODO_21343610_HUGCDN_PAPER/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [A multimodal brain imaging dataset on sleep deprivation in young and old humans: The Sleepy Brain Study 1, version 3 Data från en multimodal hjärnavbildningsstudie av yngre och äldre människor: Sleepy Brain 1-studien, version 3](../DC-5ec7be3554b4/README.md) | 来源或模型适配证据未完成核查 |
-| [A new dataset for millimeter-wave radar vital sensing with reference signals](../DC-99f0ff27f77f/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [A Randomized Controlled Study of Adenotonsillectomy for Children With Obstructive Sleep Apnea Syndrome](../DC-50440c9f575f/README.md) | 来源或模型适配证据未完成核查 |
 | [A Randomized, Double-Blind, Placebo-Controlled, Polysomnography Plus Outpatient Study to Determine the Safety and Efficacy of 4 mg Ramelteon in Adults With Chronic Insomnia](../VIVLI_PSG_TRIAL_00002499/README.md) | 访问或资质条件未满足 |
 | [A-Fisk/somnotate](../SOURCE_A-Fisk_somnotate/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [bethalianovike/RBD-Sleep-Detection](../SOURCE_bethalianovike_RBD-Sleep-Detection/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [bharathh1510/Sleep_Stage_Analysis](../bharathh1510_Sleep_Stage_Analysis/README.md) | 通道不齐或没有四通道发布证据 |
 | [BIDSLabUMass/SLAMSS-IFS](../GITHUB-BIDSLabUMass_SLAMSS-IFS/README.md) | 来源或模型适配证据未完成核查 |
+| [Bimbara28/Sleep-Apnea-and-Pulse-Oximetry](../SOURCE_Bimbara28_Sleep-Apnea-and-Pulse-Oximetry/README.md) | 来源或模型适配证据未完成核查 |

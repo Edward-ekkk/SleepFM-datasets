@@ -698,5 +698,72 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# Human Respiration Dataset — ventilator control tables\n\n**部分符合、仅参数表：2 个公开 CSV 已下载核验，不是原始 PSG 或原生呼吸波形。**\n\n[Zenodo 来源](https://zenodo.org/records/7324274) · [论文](https://f1000research.com/articles/11-1570/v1)，Pulido Morales、Buitrago Romero、Ardila Sanchez、Yepes-Calderon；CC-BY-4.0。\n\n| 文件 | 实际内容 | 计数边界 |\n|---|---|---|\n| trainingDS.csv | 1000 行 id、hr、ox、pp、ctrl 参数/控制配方 | 论文称来自 Genesis S.A.S 的 ICU 记录；未提供可确认独立人数的 ID，不能计成 1000 人或原始夜 |\n| patientA_30secs.csv | 10 行心率、血氧、压力和控制频率 | 作者描述为一位清醒健康志愿作者的 5 分钟演示，每 30 秒更新；不是连续原始信号 |\n\n两个文件均与作者 MD5 一致，完整行未发现精确重复。没有逐点波形时间戳、睡眠分期或人工呼吸暂停区间。仅凭四个数字字段，不能把它映射为气流、SpO2、胸带、腹带四通道。\n\n可用于了解论文的参数与控制变量，临床效能未在本库验证。原始波形记录、严格训练夜、事件监督窗口、新 TimeBase 实验均为 0；跨源和完整训练集去重未完成。\n\n## 文件与读取\n\n原件在 data/，标准 Python csv.DictReader 即可读取；保留原列名，不把表格行转成生理窗口。\n\n[文件与哈希](PAYLOADS.json) · [表格核查](../../catalog/two_tier/round012/RESPIRATOR_TRAINING_table_audit.json) · [来源身份](metadata.json)\n"
+  },
+  "DC-d9b36b9171bd": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "catalog_title": "Shafiq multimodal chest motion and nasal thermal dataset",
+    "reason_labels": [
+      "72 个原始短实验片段已核；热敏/胸带有实际波形，缺血氧/腹带和临床事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round013",
+      "evidence": [
+        "SHAFIQ_native_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Shafiq chest-motion dataset — nasal thermal, strain belt and optical motion\n\n**部分符合：当前实际取得 4 个原始 ZIP，共 72 个 MAT 实验片段，均完成数组和成员 CRC 核查。没有临床睡眠事件监督，不能直接作为当前 TimeBase 的完整输入。**\n\n[Figshare 官方合集](https://springernature.figshare.com/collections/3258022) · [论文](https://doi.org/10.1038/sdata.2017.52) · [作者代码](https://github.com/gshafiq/SData_CDM)，Ghufran Shafiq、Kalyana C. Veluvolu，Kyungpook National University。原始数据发布许可 CC0；代码另有自身许可。\n\n| 项目 | 取得和核查结果 |\n|---|---|\n| 采集背景 | 论文报告 11 名男性完成清醒仰卧、自由呼吸、主动屏气、不规则呼吸和运动后恢复；不是整夜睡眠 PSG |\n| 本库原件 | Breath Hold.zip：11 条、Free Breathing.zip：51 条、Irregular Breathing.zip：5 条、Post Exercise.zip：5 条；四个条件包属于同一队列，不计为四个独立数据集 |\n| 生理数组 | mp36_s 四行依次为手持按钮、胸部应变带、ECG Lead II、鼻部热敏；这四行不等于模型的气流/SpO2/胸/腹四路 |\n| 采样和时长 | 原生 100 Hz，实际片段 138.62–280.09 秒；名义相对时间从首个存储点设为零，没有原始逐点时戳 |\n| 运动坐标 | vicon_s 保留全部原始行；1 条不符合论文描述的 60 行布局，具体文件见审计，读取器不强行映射这些行的标记身份 |\n| 实际缺失 | 72 条生理四行均为有限值；Free_T14 的光学坐标约 2.03% 为非有限值，保留原始缺口，未认证其硬件成因 |\n| 事件/同步缺项 | 72/72 条缺少文中 ofst；已取的 11 条屏气片段缺 s_pos/e_pos。按钮仍是原始信号，未自动生成事件区间 |\n\n已核片段的数值、原数组哈希和形状逐条保存在审计；读取器与独立直接 MAT 读取的生理四行逐点一致。论文描述某些松带片段失真，本库保留作者所述条件和原值，不将其直接标成已认证的削顶或掉线。热敏只有一条，没有同步鼻压，不能单独据此评估鼻压与热敏替换的差异。\n\n当前完整组合数组精确重复组 0；这不是完整训练集、时移裁剪或人员去重。原论文说明 S1–S9 与其早期工作重合，不能把前后论文重复计人。缺少 SpO2、独立腹带、人工临床事件及已核整夜分期；严格准入夜和临床监督窗口新增为 0，没有运行 TimeBase。\n\n## 原件与读取\n\ndata/ 保存作者 ZIP 原字节，不另生成大量解压副本；均与官方 MD5 匹配。[文件清单](PAYLOADS.json)。\n\n```python\nfrom dataset.scripts.shafiq_native_reader import read_shafiq_trial\nr = read_shafiq_trial(\n    'dataset/partially_compatible/DC-d9b36b9171bd/data/Breath Hold.zip',\n    'Breath Hold/Hold_T1.mat')\n# r['signals']['nasal_thermal'] 与 r['signals']['sternal_effort_belt']\n# 原幅值、名义时间和缺项标记；不补造人工事件。\n```\n\n[完整审计](../../catalog/two_tier/round013/SHAFIQ_native_audit.json) · [读取器](../../scripts/shafiq_native_reader.py) · [作者通道映射代码依据](../../catalog/two_tier/round013/SHAFIQ_author_reader_evidence.json) · [来源身份](metadata.json)\n"
+  },
+  "DC-af2cd075d038": {
+    "entry_kind": "non_dataset_or_derivative_search_hit",
+    "canonical_source_id": "DC-d9b36b9171bd",
+    "reason_labels": [
+      "同一 Shafiq 队列的条件子包；原件和核查集中归档，不另计来源或参与者"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round013",
+      "evidence": [
+        "SHAFIQ_native_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Irregular Breathing.zip — 同一队列的条件子包\n\n该 Figshare 条目属于 [Shafiq 胸部运动和鼻部热敏数据集](../DC-d9b36b9171bd/README.md)。原始 ZIP、文件哈希、读取代码、通道/时间和缺项核查集中保存于该主目录；这不是被删除的来源，也不单独重复计算人数或数据集。\n\n部分符合。实验条件为清醒呼吸任务，没有已核临床睡眠呼吸事件，严格训练准入为 0。历史来源链接保留在 [metadata.json](metadata.json)。\n"
+  },
+  "DC-d25db6fd73d2": {
+    "entry_kind": "non_dataset_or_derivative_search_hit",
+    "canonical_source_id": "DC-d9b36b9171bd",
+    "reason_labels": [
+      "同一 Shafiq 队列的条件子包；原件和核查集中归档，不另计来源或参与者"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round013",
+      "evidence": [
+        "SHAFIQ_native_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Post Exercise.zip — 同一队列的条件子包\n\n该 Figshare 条目属于 [Shafiq 胸部运动和鼻部热敏数据集](../DC-d9b36b9171bd/README.md)。原始 ZIP、文件哈希、读取代码、通道/时间和缺项核查集中保存于该主目录；这不是被删除的来源，也不单独重复计算人数或数据集。\n\n部分符合。实验条件为清醒呼吸任务，没有已核临床睡眠呼吸事件，严格训练准入为 0。历史来源链接保留在 [metadata.json](metadata.json)。\n"
+  },
+  "DC-99f0ff27f77f": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "3 人6个雷达/监护配对片段已核；pleth不是SpO2、屏气条件不是临床事件，缺模型四路"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round013",
+      "evidence": [
+        "MMW_REFERENCE_native_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Millimeter-wave vital sensing with clinical reference — VS dataset\n\n**部分符合：固定抽取 3 人的静息与主动屏气条件，共 6 组配对记录、12 个 MAT，以及作者说明和参数工作簿；原件完整性、数值和读取器已核。**\n\n[CORA 官方发布](https://doi.org/10.34810/DATA2962)，版本 1.3，CC0；Ruochen Wu、Laura Miró、Albert Aguasca 等，UPC / Hospital Germans Trias i Pujol。作者 [VS_DATASET](https://github.com/Rc-W024/VS_DATASET) 和早期 DOI 10.21227/wq68-sv85 指向相同来源，不重复计为新队列。\n\n| 项目 | 实际取得和核查 |\n|---|---|\n| 全库和抽样 | 作者称 24 名健康人，由临床人员按静息和屏气协议采集；按 ID 排序首/中/末 VS01、VS13、VS24 |\n| 雷达 | 自研 120 GHz FMCW；发布的 VitalSig 是胸部位移处理结果 mm，每条 40000 点，333.333 Hz；不是原始 ADC 回波 |\n| 参考波形 | Mindray ECG 三导联 500 Hz、respiration 256 Hz、pleth 60 Hz；保留原始幅值，未按猜测缩放 |\n| 时间轴 | 雷达有实际 t_frame（0.003–120 秒）；参考按作者 PlotVS.m 用 1/fs 到 N/fs 的名义时间，没有逐点时戳，跨设备偏移未独立认证 |\n| 长度差异 | VS24_Resting 的 respiration 为 30600 点，即 119.53125 秒；其余五条呼吸均 30720 点、120 秒，不补齐尾部 |\n| 数字指标 | HR 和 RR 是监护仪估值；BPS/BPM/BPD 是收缩压/平均压/舒张压，BPM 不是心率 |\n| 单位缺项 | 作者工作簿称 ECG 为 mV、pleth 为 %；实测 ECG 幅值达数百且 pleth 有负数，物理标定未独立核验；pleth 不能当作 SpO2 |\n| 标签 | Apnea 仅实验条件名，没有人工事件起止或睡眠分期；不能拿整段当临床阳性窗口 |\n\n全部下载文件通过官方 MD5，原参数工作簿按 format=original 取得，和服务端转换的 tab 文件大小不同。六组完整数组无精确重复；参考波形与直接 MAT 读取逐点一致。原件可以支持雷达与参考波形研究，不能直接输入当前四通道 TimeBase；未核独立胸/腹带、实测气流和连续 SpO2。\n\n本库获得 3 人、6 个短条件片段；不计整夜 PSG、人工事件监督窗口或新增严格训练夜。没有完成跨来源/完整训练集去重，也没有运行模型。\n\n## 文件与读取\n\n[原件清单及 SHA256](PAYLOADS.json)，data/ 保留作者参与者目录、README.txt 和 Subject Information.xlsx。\n\n```python\nfrom dataset.scripts.mmw_reference_native_reader import read_mmw_reference_pair\nr = read_mmw_reference_pair(\n    'dataset/partially_compatible/DC-99f0ff27f77f/data/VS01/VS01_Apnea.mat',\n    'dataset/partially_compatible/DC-99f0ff27f77f/data/VS01/VS01_Apnea_Mindray.mat')\n# 各路保留自身时轴、长度和幅值，不强制对齐。\n```\n\n[逐条审计](../../catalog/two_tier/round013/MMW_REFERENCE_native_audit.json) · [读取器](../../scripts/mmw_reference_native_reader.py) · [作者时间构造依据](../../catalog/two_tier/round013/MMW_author_plot_evidence.json) · [来源身份](metadata.json)\n"
   }
 }

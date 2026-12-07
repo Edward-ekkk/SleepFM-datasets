@@ -4,8 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Wearable Physiological and Blood Pressure Measurements During Activities of Daily Living](../DC-4ef2d3b069c1/README.md) | 来源或模型适配证据未完成核查 |
-| [Wearable PPG Sleep Dataset and Analysis Resources](../github_1192794757/README.md) | 来源或模型适配证据未完成核查 |
 | [Weekly actigraphic recordings](../DC-7aaa5f9e3721/README.md) | 来源或模型适配证据未完成核查 |
 | [WF-PPG: A Wrist-finger Dual-Channel Dataset for Studying the Impact of Contact Pressure on PPG Morphology](../DC-92d430b3bc57/README.md) | 来源或模型适配证据未完成核查 |
 | [Wi-Fi CSI Sensing for Sleep Disturbances in the Care of Older People](../DC-9ca8e899d83a/README.md) | 来源或模型适配证据未完成核查 |

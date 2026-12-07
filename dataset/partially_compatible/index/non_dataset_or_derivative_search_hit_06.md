@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [no-eeg-sleep-staging](../github_1359618029/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Non-Invasive Glucose Estimation – Machine Learning Model](../github_1069316949/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Non-invasive haemoglobin measurements using a portable multispectral PPG-based prototype](../DC-4cbcd48e100c/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Nonnyjoe/Sleep-and-health-dataset-analysis](../github_1152750457/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -83,6 +84,7 @@
 | [pogo85/Sleep-Stage-Classification](../github_336635175/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [PoliNicos/ApneaApp](../github_1239995233/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Polysomnographic analysis of maternal sleep position and its relationship to pregnancy complications and sleep-disordered breathing](../FIGSHARE_MATERNAL_PSG15089898/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
+| [Post Exercise.zip](../DC-d25db6fd73d2/README.md) | 同一 Shafiq 队列的条件子包；原件和核查集中归档，不另计来源或参与者 |
 | [Post-Landing Orthostatic Intolerance Dataset](../DC-115e8762a276/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Postconvulsive central apnea supporting videos](../DRYAD_SUDEP_1K7D35Q/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [pouyabarani/ECG](../github_1320437233/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
@@ -152,5 +154,3 @@
 | [Raspberry Pi Apnea Recorder (Raw Audio + AWS S3 Upload)](../github_1037544338/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [RAVEN: Software for automated sleep microstructure analysis from electroencephalography](../RAVEN_EEG_SOFTWARE/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Raw 60-GHz FMCW radar recordings with a finger-PPG reference for contactless heart-rate and respiration monitoring](../DC-868ff3480f58/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [raw data - Obstructive Sleep Apnea and the Risk of Overall and 21 Specific Types of Cancer: A Multivariable Mendelian Randomization Study](../ZENODO_SOURCE_15403554/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [raw data for manuscript entitled CORRELATION BETWEEN STRESS, SLEEP QUALITY, BMI, PHYSICAL ACTIVITY, DIETARY HABIT WITH CARDIORESPIRATORY FITNESS AMONG MEDICAL STUDENTS](../FIGSHARE_SOURCE_20363112/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

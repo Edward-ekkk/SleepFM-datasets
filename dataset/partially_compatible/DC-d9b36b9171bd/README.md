@@ -1,36 +1,34 @@
-# Breath Hold.zip
+# Shafiq chest-motion dataset — nasal thermal, strain belt and optical motion
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：当前实际取得 4 个原始 ZIP，共 72 个 MAT 实验片段，均完成数组和成员 CRC 核查。没有临床睡眠事件监督，不能直接作为当前 TimeBase 的完整输入。**
 
-| 项目 | 当前记录 |
+[Figshare 官方合集](https://springernature.figshare.com/collections/3258022) · [论文](https://doi.org/10.1038/sdata.2017.52) · [作者代码](https://github.com/gshafiq/SData_CDM)，Ghufran Shafiq、Kalyana C. Veluvolu，Kyungpook National University。原始数据发布许可 CC0；代码另有自身许可。
+
+| 项目 | 取得和核查结果 |
 |---|---|
-| 来源标识 | `DC-d9b36b9171bd` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 采集背景 | 论文报告 11 名男性完成清醒仰卧、自由呼吸、主动屏气、不规则呼吸和运动后恢复；不是整夜睡眠 PSG |
+| 本库原件 | Breath Hold.zip：11 条、Free Breathing.zip：51 条、Irregular Breathing.zip：5 条、Post Exercise.zip：5 条；四个条件包属于同一队列，不计为四个独立数据集 |
+| 生理数组 | mp36_s 四行依次为手持按钮、胸部应变带、ECG Lead II、鼻部热敏；这四行不等于模型的气流/SpO2/胸/腹四路 |
+| 采样和时长 | 原生 100 Hz，实际片段 138.62–280.09 秒；名义相对时间从首个存储点设为零，没有原始逐点时戳 |
+| 运动坐标 | vicon_s 保留全部原始行；1 条不符合论文描述的 60 行布局，具体文件见审计，读取器不强行映射这些行的标记身份 |
+| 实际缺失 | 72 条生理四行均为有限值；Free_T14 的光学坐标约 2.03% 为非有限值，保留原始缺口，未认证其硬件成因 |
+| 事件/同步缺项 | 72/72 条缺少文中 ofst；已取的 11 条屏气片段缺 s_pos/e_pos。按钮仍是原始信号，未自动生成事件区间 |
 
-## 来源与访问
+已核片段的数值、原数组哈希和形状逐条保存在审计；读取器与独立直接 MAT 读取的生理四行逐点一致。论文描述某些松带片段失真，本库保留作者所述条件和原值，不将其直接标成已认证的削顶或掉线。热敏只有一条，没有同步鼻压，不能单独据此评估鼻压与热敏替换的差异。
 
-- [来源入口 1](https://springernature.figshare.com/articles/dataset/Breath_Hold_zip/3394585)
+当前完整组合数组精确重复组 0；这不是完整训练集、时移裁剪或人员去重。原论文说明 S1–S9 与其早期工作重合，不能把前后论文重复计人。缺少 SpO2、独立腹带、人工临床事件及已核整夜分期；严格准入夜和临床监督窗口新增为 0，没有运行 TimeBase。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+## 原件与读取
 
-## 通道、标签、时间轴和可用性
+data/ 保存作者 ZIP 原字节，不另生成大量解压副本；均与官方 MD5 匹配。[文件清单](PAYLOADS.json)。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+```python
+from dataset.scripts.shafiq_native_reader import read_shafiq_trial
+r = read_shafiq_trial(
+    'dataset/partially_compatible/DC-d9b36b9171bd/data/Breath Hold.zip',
+    'Breath Hold/Hold_T1.mat')
+# r['signals']['nasal_thermal'] 与 r['signals']['sternal_effort_belt']
+# 原幅值、名义时间和缺项标记；不补造人工事件。
+```
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **EXCLUDED_AWAKE_BREATH_HOLD_TRIALS**：Author specifies 11 voluntary breath-hold trials from 10 participants with chest-surface-motion measurement. The 61160127-byte ZIP was not decoded. Such experimental trials do not establish original sleep quartet/event records.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[完整审计](../../catalog/two_tier/round013/SHAFIQ_native_audit.json) · [读取器](../../scripts/shafiq_native_reader.py) · [作者通道映射代码依据](../../catalog/two_tier/round013/SHAFIQ_author_reader_evidence.json) · [来源身份](metadata.json)
