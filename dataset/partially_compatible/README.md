@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3865 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round014/README.md)。卡片数不是原始记录数。
+归档保留 3867 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round015/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -32,6 +32,7 @@
 | [Human Respiration Dataset - ventilator control tables](RESPIRATOR_TRAINING/README.md) | 0 | 公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](DC-2014db51eba6/README.md) | 0 | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [lisa-st19/dataset-bistable-resp](GH_1112971838/README.md) | 0 | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |
+| [LLaMAC: Low-cost Biosignal Sensor based Large Multimodal Dataset for Affective Computing](DC-54391ebd3e79/README.md) | 0 | 3名参与者、150段约60秒原始呼吸已核；情绪问卷非事件标签，原件再分发许可未明确 |
 | [MIT-BIH Polysomnographic Database](MITBIH_PSG/README.md) | 0 | 已核原生记录没有同时满足当前模型的完整四通道组合。 |
 | [Nasal Holter97: Humans have nasal respiratory fingerprints](NASAL_HOLTER97/README.md) | 0 | 3 人连续双鼻孔压力及睡眠子片段已读；无四通道/事件，名义时钟与平台段机制待核，原件再托管待核 |
 | [Nonlinear method to assess autonomic modulation during controlled breathing: summary table only](CONTROLLED_BREATHING_STATS/README.md) | 0 | 原始发布汇总表已取得；无波形/时间轴，不能作为原始训练样本 |
@@ -50,6 +51,8 @@
 | [Sleep-EDF Database Expanded](SLEEP_EDF/README.md) | 0 | 3 条 PSG/人工分期配对原件核验；呼吸 1 Hz，缺血氧/胸腹带/呼吸事件 |
 | [SONATA: Dataset of multimodal physiological signals induced through emotionally-labeled music](DC-6de02f22ce1c/README.md) | 0 | 3 个固定人/曲目导出、33 个 CSV 已核；500 Hz 为作者重采样，PPG 缺失不等于硬件故障真值 |
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |
+| [Stress Recognition in Automobile Drivers](DRIVEDB/README.md) | 0 | 完整18段驾驶原件已核；drive13/14五路整段重复，保守合并16组；无四路PSG及临床事件 |
+| [TexHype textile-integrated respiration recordings](TEXHYPE/README.md) | 0 | 原件10条已取得；8条时间戳可解析，2条原始行拼接异常；按钮与呼吸率不是睡眠事件 |
 | [VitaStress wearable stress experiment](VITASTRESS/README.md) | 0 | 3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件 |
 | [WestRo COPD author native EDF example](WESTRO_COPD_AUTHOR_SAMPLE/README.md) | 0 | 1 条13.5小时原始四路已完整下载及独立解码；无人工事件/分期，再分发许可待明确 |
 | [WoW - Wearable Respiration Monitoring Dataset](WOW_RESPIRATION/README.md) | 0 | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |

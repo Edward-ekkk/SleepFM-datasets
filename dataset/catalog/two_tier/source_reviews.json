@@ -830,5 +830,56 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# Dreem Open Datasets — existing originals and restoration status\n\n**部分符合：已有历史原件结构审计，本轮没有新增下载或恢复转移。**\n\n[Zenodo 官方数据](https://zenodo.org/records/15900394) · [作者项目](https://github.com/Dreem-Organization/dreem-learning-open)，DOD-H / DOD-O，公开发布标注 MIT。\n\n历史审计实际覆盖 DOD-H 25 条、DOD-O 49 条，共74/81个原始 HDF 成员：已核完整成员哈希、CRC和HDF结构，未发现模型四路及非空临床呼吸事件。该结果不是全波形质量筛选或完整训练集去重，不能将74条当成事件监督夜。\n\n本次按“复用已持有原件”的原则尝试定位原服务器文件，已有 lab-server 连接被拒绝，原件转移数为0。保留原审计与恢复状态，不为提高下载计数重新取得同一批大文件。应用队列继续其他公开来源。\n\n睡眠分期可以支持分期研究，但不能用空事件字段产生整夜呼吸阴性真值。作者还说明发布中的一个额外 DOD-O 文件缺少共识分期；发布文件数、论文人数和可评记录数应分开使用。\n\n[本次恢复核查](../../catalog/two_tier/round014/DREEM_existing_original_recovery.json) · [已有74条结构审计](../../catalog/event2000/evidence/round232_dreem_native_body_scope.json) · [历史来源证据](metadata.json)\n"
+  },
+  "DC-54391ebd3e79": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "3名参与者、150段约60秒原始呼吸已核；情绪问卷非事件标签，原件再分发许可未明确"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round015",
+      "evidence": [
+        "LLAMAC_native_audit.json",
+        "LLAMAC_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# LLaMAC — emotion-elicitation respiration recordings\n\n**部分符合：3名参与者、150段原始呼吸试验已经核查。不是150人或150个睡眠夜，当前不能直接用于 TimeBase 事件监督。**\n\n[官方 Figshare v6](https://figshare.com/articles/dataset/28748696/6) · [论文](https://doi.org/10.1038/s41597-025-06165-4)。作者 Chang-Gyu Lee、Joo Young Kim 等以短视频诱发情绪，发布呼吸、脑电、腕带信号和自评问卷。当前官方文件列表包含108个参与者压缩包；本次固定选择数字编号首、中、尾 1、60、114，未把完整发布人数计入已下载。\n\n| 核查项目 | 实际结果 |\n|---|---|\n| 原件 | 3个完整ZIP；官方MD5及全部成员CRC通过。每包151个文件，原有EEG/腕带内容保留但本轮未做数值验证 |\n| 呼吸 | 每人50段，共150段；Time与Force (N)两列，保留原始力值，不冒充气流或血氧 |\n| 时间 | 本地日期时间精确到微秒，时区未注明；每段首末跨度59.900–60.001秒，594–595个样本 |\n| 采样 | 实测时间步长中位数对应约9.895–9.918 Hz；不强行当作精确10 Hz，也不跨设备强行对齐 |\n| 质量 | 全部呼吸值有限、时间严格递增；无超过各段中位步长1.5倍的间隙。这个检查不等于证明硬件从未丢帧 |\n| 标签 | 每段对应1行效价、唤醒度、喜爱程度等情绪自评；不是呼吸暂停起止标注 |\n| 去重 | 150段的完整时间+值哈希、纯值哈希均无精确重复；没有完成跨库裁剪、受试者或完整训练集去重 |\n\n缺少模型完整的实测气流、SpO2及独立胸腹四路，也没有临床事件。单段约60秒，短于当前80秒模型上下文；不能跨试验间隔拼接凑长度。可以用于短时呼吸采集和不规则时间戳研究。新增事件监督窗口、严格训练夜和模型实验均为0。\n\n## 原件与读取\n\n官方当前版及v6的许可字段均为空。作者公开下载可以取得原件，但尚未建立再分发许可；第三方代码仓库的许可描述不能替代原始数据许可。因此原件保存在研究缓存，本目录公开说明、哈希和读取代码。\n\n```python\nfrom dataset.scripts.llamac_native_reader import read_llamac_respiration, read_llamac_questionnaire\nr = read_llamac_respiration('1.zip', 'respiration_1.csv')\nq = read_llamac_questionnaire('1.zip')\n# 原始日期时间、相对时钟与力值保留；不生成临床事件标签。\n```\n\n[原件清单](ORIGINALS_LOCAL_ONLY.json) · [150段逐段审计](../../catalog/two_tier/round015/LLAMAC_native_audit.json) · [读取器](../../scripts/llamac_native_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "DRIVEDB": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "完整18段驾驶原件已核；drive13/14五路整段重复，保守合并16组；无四路PSG及临床事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round016",
+      "evidence": [
+        "DRIVEDB_native_audit.json",
+        "DRIVEDB_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# DriveDB — Stress Recognition in Automobile Drivers\n\n**部分符合：官方全部18段原始波形已下载、逐点核对。发现重复发布的信号视图；按分段和波形重复合并为16个保守记录组，不能当作16名参与者或睡眠夜。**\n\n[PhysioNet 官方来源](https://physionet.org/content/drivedb/1.0.0/) · [数据 DOI](https://doi.org/10.13026/C2SG6B) · [原始研究](https://doi.org/10.1109/TITS.2005.848368) · [许可和引用](NOTICE.md)。Jennifer Healey、Rosalind Picard 的健康志愿者驾驶研究，包含波士顿城市及高速道路条件，原始数据库许可 ODC-By 1.0。\n\n| 核查项目 | 实际结果 |\n|---|---|\n| 原件 | 全部18组hea/dat及官方RECORDS、SHA256SUMS，共38个文件；有官方哈希的文件全部匹配 |\n| 数值读取 | 所有通道全部数字样本与独立WFDB解码一致，头部校验和和初始值通过；原始值未滤波、补齐或重采样 |\n| 时轴 | 各路按WFDB帧率×每帧样本数分别展开；呼吸15.5、30或31Hz，心电多数496Hz，但drive12为356.5Hz、drive15为480.5Hz、drive17a为480Hz |\n| 通道 | ECG、RESP、部分记录含EMG、手/足皮电、设备HR和marker；各记录通道集合不同，缺模型气流/SpO2/独立胸腹完整组合 |\n| 标签 | marker不是临床呼吸事件。官方未发布研究压力评分；也无睡眠分期或人工apnea/hypopnea起止 |\n| 质量 | 全部数字样本无WFDB缺失哨兵，但不等于没有采集异常。drive10呼吸存在约171.39秒完全相同值，保留并标记，不认证成因或当作呼吸暂停 |\n| 单位 | 保留头部增益；多数通道未显式提供物理单位，不能擅自把呼吸数值解释成流量或容积 |\n\n## 实际去重发现\n\ndrive17a/17b是同一次实验的两个分段，不计两个独立实验。进一步逐通道比较发现，drive13与drive14的ECG、EMG、足皮电、marker、RESP共5路完整波形及采样参数相同，持续约80.47分钟；二者其余通道集合不同，完整文件SHA256因此不同。**单靠文件哈希会漏掉这组重复。** 原文件全部保留，实验划分必须使用同组映射。\n\n全部文件合计约22.24小时，包含上述重复；不能把它直接解释为去重后的独立时长。已与本库既有公开原件清单比较完整dat哈希，无额外精确匹配；仍未完成跨库裁剪/平移、受试者及完整训练集去重。\n\n用途是呼吸采样差异、真实驾驶扰动与长平直段研究；严格训练新增、临床监督窗口和新模型实验均为0。\n\n```python\nfrom dataset.scripts.drivedb_native_reader import read_drivedb_native\nr = read_drivedb_native('dataset/partially_compatible/DRIVEDB/data/drive10')\n# r['signals'] 每路分别保留 digital、values、sampling_hz、relative_seconds。\n```\n\n[原件清单](PAYLOADS.json) · [记录组映射](RECORD_GROUPS.json) · [逐记录审计](../../catalog/two_tier/round016/DRIVEDB_native_audit.json) · [读取器](../../scripts/drivedb_native_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "TEXHYPE": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "原件10条已取得；8条时间戳可解析，2条原始行拼接异常；按钮与呼吸率不是睡眠事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round017",
+      "evidence": [
+        "TEXHYPE_native_audit.json",
+        "TEXHYPE_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# TexHype — textile respiration sensor originals\n\n**部分符合：完整作者原件包已公开归档，5个参与者目录、10条坐姿/站姿记录。8条可以按原始时钟读取，2条存在未解决的时间格式问题；没有模型完整四路或临床呼吸事件。**\n\n[作者机构 GitLab](https://git.silicon-austria.com/ELS/texhype_respiratory_rate_dataset) · [论文](https://doi.org/10.3390/electronics15081646) · [许可与引用](NOTICE.md)。Kenneth Egwu 等用胸部纺织应变传感器记录呼吸，受试者按按钮标记吸气峰。作者明确 CC-BY-4.0，原ZIP约1MB，固定到提交9ae19cc3a2fba6ccd9385b39fb8a1b7a8961eaa3。\n\n| 核查项目 | 实际结果 |\n|---|---|\n| 完整性 | GitLab给出的SHA256、Git blob哈希和全部ZIP成员CRC均通过 |\n| 原始格式 | ADC.TXT为数值与HH:MM:SS.mmm时间，Button.TXT保留按钮时间及原始空字符；包内实际目录不同于README概述 |\n| 8条可解析记录 | 来自Subject1–4，单条约314–317秒；时间步长99–101ms，未发现超过150ms的间隔；首个ADC零值保留，不自动删除 |\n| 2条待处理 | Subject0两种姿势在3303行开始出现多条记录粘连和“.1000”时间表示，分别42/41个异常行；读取器明确报错，不猜测修复或直接丢掉这些行 |\n| 标签 | 按钮是参与者吸气峰标记，存在重复时间及不足0.5秒的相邻按压；不自动去抖，也不转换为apnea/hypopnea |\n| 派生文件 | 已解析8条配套CSV共79行，每行300点+BPM；是约30秒的派生片段，不能重复计原始记录，尚未建立逐片段到原始时钟的对应关系 |\n| 派生异常 | Subject1/Standing派生值约−470.92至330.58，未符合README所述0–1范围；保留该差异，不重新归一化掩盖 |\n| 编号冲突 | Subject3目录的CSV名写Subject4，Subject4目录写Subject5；按原目录记录且显式标记，不额外生成参与者 |\n\n8条成功解析记录的数值序列无精确重复；作者清理后的ADC文件在这8条上与原始值、时钟一致。原件已保留，但人员身份、派生窗口映射、跨来源及完整训练集去重仍未完成。\n\n可用于纺织呼吸带采集、按钮标注噪声和读取异常研究。血氧、气流、独立胸腹四路、睡眠分期及临床事件缺失；新增严格训练夜、事件监督窗口及模型实验均为0。\n\n```python\nfrom dataset.scripts.texhype_native_reader import read_texhype_native\nr = read_texhype_native('TexHype_Dataset_Final.zip', 'TexHype_Dataset_Final/Subject1/Sitting')\n# 保留ADC计数和实际时钟；Subject0异常行会报错，不能静默进入训练。\n```\n\n[原件清单](PAYLOADS.json) · [逐记录检查及待处理项](../../catalog/two_tier/round017/TEXHYPE_native_audit.json) · [读取器](../../scripts/texhype_native_reader.py) · [来源身份](metadata.json)\n"
   }
 }

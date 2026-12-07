@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [WF-PPG: A Wrist-finger Dual-Channel Dataset for Studying the Impact of Contact Pressure on PPG Morphology](../DC-92d430b3bc57/README.md) | 来源或模型适配证据未完成核查 |
 | [Wi-Fi CSI Sensing for Sleep Disturbances in the Care of Older People](../DC-9ca8e899d83a/README.md) | 来源或模型适配证据未完成核查 |
 | [Withings real world wearables aggregated dataset (2023-2024)](../DC-c01ee2cf8324/README.md) | 来源或模型适配证据未完成核查 |
 | [wmwv/sleep_eeg](../github_72667405/README.md) | 来源或模型适配证据未完成核查 |

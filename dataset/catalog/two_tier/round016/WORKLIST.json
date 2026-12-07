@@ -1,0 +1,26 @@
+{
+  "status": "RUNNING",
+  "batch_completion_is_not_stop": true,
+  "tasks": [
+    {
+      "priority": 1,
+      "source": "HANDCYCLING",
+      "status": "COMPLETE_NATIVE_MEMBERS_STREAMING_AFTER_CACHE_SPACE_RECOVERY",
+      "action": "Inspect native HDF members in fixed chronological first/middle/last sessions. Preserve individual and session counts; disk-aware range retrieval.",
+      "evidence": "HANDCYCLING_download_manifest.json"
+    },
+    {
+      "priority": 2,
+      "source": "DRIVEDB",
+      "status": "COMPLETE_18_SEGMENTS_16_CONSERVATIVE_GROUPS_PARTIAL_ONLY",
+      "action": "Inspect fixed first/middle/last WFDB records; count split drive17 once, distinguish stress markers from apnea labels.",
+      "evidence": "DRIVEDB_native_audit.json"
+    },
+    {
+      "priority": 3,
+      "source": "PRIMARY_PAPER_SEARCH",
+      "status": "RUNNING",
+      "action": "Continue sources with real measured respiratory waves and useful acquisition conditions; deduplicate source identity before retrieval."
+    }
+  ]
+}

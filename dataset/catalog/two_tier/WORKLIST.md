@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round014](round014/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round015](round015/README.md)。每个批次是检查点，不是停工点。
 
-1. **LLAMAC**：Read actual native respiration timestamps and sensor values, separate emotional questionnaires from apnea labels, preserve official null license fields and do not rehost without source evidence.
-2. **PRIMARY_PAPER_SEARCH**：Continue primary repositories for measured airway/effort and actual acquisition artifacts; compare known-source registry before retrieval.
-3. **HISTORICAL_PARTIAL_RECOVERY**：Prioritize small public originals with useful measured modalities; reuse old hashes and schema findings, do not count mirrors or repeated restores.
+1. **HANDCYCLING**：Inspect native HDF members in fixed chronological first/middle/last sessions. Preserve individual and session counts; disk-aware range retrieval.
+2. **DRIVEDB**：Inspect fixed first/middle/last WFDB records; count split drive17 once, distinguish stress markers from apnea labels.
+3. **PRIMARY_PAPER_SEARCH**：Continue sources with real measured respiratory waves and useful acquisition conditions; deduplicate source identity before retrieval.
 
 ## 运行与发布状态
 

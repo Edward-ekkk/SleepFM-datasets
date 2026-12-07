@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Narcolepsy: the impact of aging, hypocretin deficiency, and years of formal education in olfactory function and abdominal obesity](../DC-0d8c3a95519b/README.md) | 来源或模型适配证据未完成核查 |
 | [National Health and Nutrition Examination Survey (NHANES), 1999-2000 Version 4](../DC-9e4307de4896/README.md) | 来源或模型适配证据未完成核查 |
 | [National Health and Nutrition Examination Survey (NHANES), 2001-2002 Version 5](../DC-5e5680ad01d9/README.md) | 来源或模型适配证据未完成核查 |
 | [National Health and Nutrition Examination Survey (NHANES), 2003-2004 Version 7](../DC-1c8fede91b1e/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Relationship between workload and obesity among dentists in regional health no.8, Northeastern, Thailand](../DC-9050326ad40d/README.md) | 来源或模型适配证据未完成核查 |
 | [Reliable Multimodal Signals for In-Vehicle Heartbeat Detection](../DC-7d9b8e86af55/README.md) | 来源或模型适配证据未完成核查 |
 | [Reliable Multimodal Signals for In-Vehicle Heartbeat Detection: Video files](../DC-36e38516b202/README.md) | 来源或模型适配证据未完成核查 |
+| [REM EEG Slowing J Anderson Masterfile](../DC-70dc2b49d5d2/README.md) | 访问或资质条件未满足 |

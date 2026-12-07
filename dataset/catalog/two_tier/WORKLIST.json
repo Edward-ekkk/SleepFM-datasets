@@ -57,28 +57,28 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "FOREGROUND_CONTINUOUS_COLLECTION",
-  "current_round": "round015/WORKLIST.json",
+  "current_round": "round016/WORKLIST.json",
   "application_goal_status_observed": "none",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round014/SUMMARY.json",
+  "latest_completed_round": "round015/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "LLAMAC",
-      "status": "THREE_PARTICIPANT_PILOT_ACQUISITION",
-      "action": "Read actual native respiration timestamps and sensor values, separate emotional questionnaires from apnea labels, preserve official null license fields and do not rehost without source evidence."
+      "source": "HANDCYCLING",
+      "status": "HEADER_AND_STORAGE_PILOT",
+      "action": "Inspect native HDF members in fixed chronological first/middle/last sessions. Preserve individual and session counts; disk-aware range retrieval."
     },
     {
       "priority": 2,
-      "source": "PRIMARY_PAPER_SEARCH",
-      "status": "RUNNING",
-      "action": "Continue primary repositories for measured airway/effort and actual acquisition artifacts; compare known-source registry before retrieval."
+      "source": "DRIVEDB",
+      "status": "HEADER_PILOT",
+      "action": "Inspect fixed first/middle/last WFDB records; count split drive17 once, distinguish stress markers from apnea labels."
     },
     {
       "priority": 3,
-      "source": "HISTORICAL_PARTIAL_RECOVERY",
-      "status": "QUEUED",
-      "action": "Prioritize small public originals with useful measured modalities; reuse old hashes and schema findings, do not count mirrors or repeated restores."
+      "source": "PRIMARY_PAPER_SEARCH",
+      "status": "RUNNING",
+      "action": "Continue sources with real measured respiratory waves and useful acquisition conditions; deduplicate source identity before retrieval."
     }
   ],
   "deferred_for_new_evidence": [
@@ -103,7 +103,7 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round014/SUMMARY.json",
+  "latest_checkpoint": "round015/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

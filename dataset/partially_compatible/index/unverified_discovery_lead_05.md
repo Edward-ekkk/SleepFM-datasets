@@ -67,7 +67,6 @@
 | [LL-EG01 26A: A Dataset of Neurological, Physiological, and Perceptual Responses during Collaborative Decision-Making in a Simulated Crisis Scenario](../DC-bc61a6fde34c/README.md) | 来源或模型适配证据未完成核查 |
 | [LL-EG02 26A: A Dataset of Neurological, Physiological, and Perceptual Responses during AI-Supported Collaborative Decision-Making](../DC-b897deca3456/README.md) | 来源或模型适配证据未完成核查 |
 | [LL-MH02 26A: A Dataset of Neurological, Physiological, and Perceptual Responses during Clinical Communication Training in Medical Education](../DC-220aeea01a39/README.md) | 来源或模型适配证据未完成核查 |
-| [LLaMAC: Low-cost Biosignal Sensor based Large Multimodal Dataset for Affective Computing](../DC-54391ebd3e79/README.md) | 来源或模型适配证据未完成核查 |
 | [Loneliness and well-being in Finnish immigrants: A multimodal dataset from wearables and passive data collection](../DC-818ecff4349f/README.md) | 来源或模型适配证据未完成核查 |
 | [Long-Term Follow-Up Data of 3,060 COVID-19 Recovered Patients in Kurdistan, Iraq: A One-Year Post-Recovery Study](../DC-0ea2acf87c00/README.md) | 来源或模型适配证据未完成核查 |
 | [Long-term stability and blood pressure change tracking with a cuffless wearable device in hypertensive patients](../DC-231df3cbec89/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Muse Sleep-Onset EEG — EEG/EMG Foundation Challenge 2026, Track 03](../DC-7f9fa6fc2c9e/README.md) | 来源或模型适配证据未完成核查 |
 | [Music Streams Labelled with Listening Situation - [User/Track/Device/Situation] Dataset](../DC-bbe0fc47b744/README.md) | 来源或模型适配证据未完成核查 |
 | [Narcolepsy, Diagnosed](../DC-952e9fc24401/README.md) | 来源或模型适配证据未完成核查 |
+| [Narcolepsy: the impact of aging, hypocretin deficiency, and years of formal education in olfactory function and abdominal obesity](../DC-0d8c3a95519b/README.md) | 来源或模型适配证据未完成核查 |
