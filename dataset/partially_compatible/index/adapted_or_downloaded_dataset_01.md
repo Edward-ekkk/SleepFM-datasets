@@ -28,6 +28,7 @@
 | [EmoWear native chest and wrist sensor pilot](../EMOWEAR/README.md) | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
 | [Fantasia Database](../github_1358907762/README.md) | 原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件 |
 | [Harespod: high-altitude respiration and SpO2 dataset](../HARESPOD_6623344/README.md) | 原排除来源恢复：15主组+8不完整组全部数值已核；发布信号已插值/滤波/归一化，6组高度标记有8小时偏差 |
+| [High-Altitude Pilot Physiological Monitoring Dataset](../HAPP/README.md) | 20人1Hz参数发布版共44.05小时；呼吸率不是气流波形，作者已填缺失，许可未明不再分发 |
 | [Human Respiration Dataset - ventilator control tables](../RESPIRATOR_TRAINING/README.md) | 公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](../DC-2014db51eba6/README.md) | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [lisa-st19/dataset-bistable-resp](../GH_1112971838/README.md) | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |
@@ -36,6 +37,7 @@
 | [Nasal Holter97: Humans have nasal respiratory fingerprints](../NASAL_HOLTER97/README.md) | 3 人连续双鼻孔压力及睡眠子片段已读；无四通道/事件，名义时钟与平台段机制待核，原件再托管待核 |
 | [Nonlinear method to assess autonomic modulation during controlled breathing: summary table only](../CONTROLLED_BREATHING_STATS/README.md) | 原始发布汇总表已取得；无波形/时间轴，不能作为原始训练样本 |
 | [Obstructive Sleep Apnea Stroke Unit Dataset](../OSASUD/README.md) | 已有数据/适配材料，最终完整准入未通过 |
+| [Pattern Analysis of Oxygen Saturation Variability](../OSV/README.md) | 36条发布版SpO2全点已核；8条原始文本含230个>100%点，无呼吸波形及临床事件 |
 | [PhysioNet Challenge 2018](../PHYSIONET_2018/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [PolySomnoGraphic Inter-scorer Performance Assessment](../PSG_IPA/README.md) | 已有数据/适配材料，最终完整准入未通过 |
 | [Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients](../isleeps_combined/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |

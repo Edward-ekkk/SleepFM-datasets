@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3876 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round020/README.md)。卡片数不是原始记录数。
+归档保留 3878 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round021/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -32,6 +32,7 @@
 | [EmoWear native chest and wrist sensor pilot](EMOWEAR/README.md) | 0 | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
 | [Fantasia Database](github_1358907762/README.md) | 0 | 原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件 |
 | [Harespod: high-altitude respiration and SpO2 dataset](HARESPOD_6623344/README.md) | 0 | 原排除来源恢复：15主组+8不完整组全部数值已核；发布信号已插值/滤波/归一化，6组高度标记有8小时偏差 |
+| [High-Altitude Pilot Physiological Monitoring Dataset](HAPP/README.md) | 0 | 20人1Hz参数发布版共44.05小时；呼吸率不是气流波形，作者已填缺失，许可未明不再分发 |
 | [Human Respiration Dataset - ventilator control tables](RESPIRATOR_TRAINING/README.md) | 0 | 公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](DC-2014db51eba6/README.md) | 0 | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [lisa-st19/dataset-bistable-resp](GH_1112971838/README.md) | 0 | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |
@@ -40,6 +41,7 @@
 | [Nasal Holter97: Humans have nasal respiratory fingerprints](NASAL_HOLTER97/README.md) | 0 | 3 人连续双鼻孔压力及睡眠子片段已读；无四通道/事件，名义时钟与平台段机制待核，原件再托管待核 |
 | [Nonlinear method to assess autonomic modulation during controlled breathing: summary table only](CONTROLLED_BREATHING_STATS/README.md) | 0 | 原始发布汇总表已取得；无波形/时间轴，不能作为原始训练样本 |
 | [Obstructive Sleep Apnea Stroke Unit Dataset](OSASUD/README.md) | 24 | 实测血氧缺失与质量问题须逐夜记录；历史 24 条质量候选未获得当前最终准入。 |
+| [Pattern Analysis of Oxygen Saturation Variability](OSV/README.md) | 0 | 36条发布版SpO2全点已核；8条原始文本含230个>100%点，无呼吸波形及临床事件 |
 | [PhysioNet Challenge 2018](PHYSIONET_2018/README.md) | 978 | AIRFLOW 的实际传感器及治疗段需继续区分；全体记录的训练集独立性尚未终审。8 夜的专项去重不能代表整个来源。 |
 | [PolySomnoGraphic Inter-scorer Performance Assessment](PSG_IPA/README.md) | 0 | 评分者不增加原始夜数。呼吸评分 5 夜的有效覆盖不满足历史训练门槛；它们的专项训练集去重不能推广到另一组 5 夜。 |
 | [Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients](isleeps_combined/README.md) | 31 | 跨平台镜像不重复计；SN28 是 SN15 的别名。来源内各记录的时长和信号质量不同，历史 31 条质量候选仍待终审。 |

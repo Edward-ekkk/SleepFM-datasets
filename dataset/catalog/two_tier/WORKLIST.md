@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round020](round020/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round021](round021/README.md)。每个批次是检查点，不是停工点。
 
-1. **OSV**：Verify native WFDB/ASCII paired values and conversion scaling; expand36 only after fixed pilot.
-2. **HAPP**：Check1Hz parameter clocks; distinguish respiratory rate from waveform, paper forward filling and unavailable fault masks; license unresolved originals local only.
-3. **PRIMARY_SOURCE_SEARCH**：Prioritize direct airway-flow and real acquisition conditions; retain useful partial modalities without claiming clinical supervision.
+1. **FIGSHARE_RADAR_9691544**：Restore existing excluded card: inspect fixed first/middle/last complete thermal-airflow records and author signal-quality table; no PSG or clinical-event claim; no raw rehosting without license evidence.
+2. **CLINICAL_RADAR_12186516**：Inspect paper and archive schema for actual respiratory reference waveforms, storage and cohort identity before any download.
+3. **PRIMARY_AIRFLOW_SEARCH**：Continue paper/institutional sources; distinguish new cohorts from already held SLEEP_PPG43, APSAA and OSASUD; no repeat download of matching originals.
 
 ## 运行与发布状态
 

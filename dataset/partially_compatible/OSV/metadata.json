@@ -1,0 +1,48 @@
+{
+  "source_id": "OSV",
+  "folder_id": "OSV",
+  "title": "Pattern Analysis of Oxygen Saturation Variability",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/OSV/README.md",
+  "source_urls": [
+    "https://physionet.org/content/osv/1.0.0/"
+  ],
+  "reason_labels": [
+    "36条发布版SpO2全点已核；8条原始文本含230个>100%点，无呼吸波形及临床事件"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": null,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/two_tier/ADDITIONAL_SOURCES.jsonl",
+      "line": 25,
+      "id": "OSV"
+    }
+  ],
+  "latest_review": {
+    "date": "2026-12-07",
+    "round": "catalog/two_tier/round021",
+    "evidence": [
+      "OSV_native_audit.json",
+      "OSV_download_manifest.json"
+    ],
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false
+  },
+  "schema": "dataset_source_card_v1",
+  "catalog_updated_date": "2026-12-06",
+  "review_date_is_not_reverification": true,
+  "prior_evidence": [
+    {
+      "record_id": "OSV",
+      "dataset_id": "OSV",
+      "title": "Pattern Analysis of Oxygen Saturation Variability",
+      "source_url": "https://physionet.org/content/osv/1.0.0/",
+      "status": "COMPLETE_PUBLISHED_RELEASE_AUDITED_PARTIAL_ONLY",
+      "license": "ODC-By-1.0",
+      "checked_date": "2026-12-07"
+    }
+  ]
+}
