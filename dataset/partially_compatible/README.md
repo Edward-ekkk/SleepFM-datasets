@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3875 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round019/README.md)。卡片数不是原始记录数。
+归档保留 3876 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round020/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -23,6 +23,7 @@
 | [CapnoBase IEEE TBME Respiratory Rate Benchmark](DC-7a3f51a8413a/README.md) | 0 | 42 例全量原件已核；参考轴偏移，0133 重复吸气及 5 个无穷大 RR，原件再托管待核 |
 | [Cardiorespiratory DB v3](CARDIORESPIRATORY_DB_V3/README.md) | 0 | 原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件 |
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](neonatal_robin/README.md) | 0 | 新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。 |
+| [CASE original physiological recordings and continuous affect ratings](CASE/README.md) | 0 | 固定3人原始八路生理与摇杆评分全点核对；评分时钟不均匀，无SpO2/四路和临床事件 |
 | [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](github_1359042545/README.md) | 0 | 原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件 |
 | [Controlled CPAP pressure flow and circumference](CPAP_CIRCUMFERENCE30/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Coordination between respiration and swallowing (Xu et al., 2024)](DC-2e72cab440c1/README.md) | 0 | 2份公开PDF参数表已核；65人表格不等于65条原始波形或睡眠夜 |

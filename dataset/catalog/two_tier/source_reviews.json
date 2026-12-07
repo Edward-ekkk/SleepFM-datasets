@@ -1044,5 +1044,22 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# Harespod — continuous and incomplete released records\n\n**部分符合：此前因通道不足排除的来源已经恢复原件。取得15组主库和8组“不完整”数据，固定3组试读后完成全部23组、115个信号文件的逐点数值检查。它们是作者发布的处理后记录，不是23个睡眠夜。**\n\n[官方集合](https://doi.org/10.6084/m9.figshare.c.6623344.v1) · [论文](https://doi.org/10.1038/s41597-024-03065-x) · [许可和引用](NOTICE.md)。Xi Zhang、Hui Yang等、西北工业大学的低压舱模拟高原实验，使用BerryMed监护设备。原说明列23人、其中8组低质量及2次提前结束；提前结束不额外计成2人。按原始发布分组保留全部数据，不因质量差从目录删除。\n\n## 实际拿到的内容\n\n两个完整7z包和说明文件的官方MD5全部一致。解码得到15组主库各5路CSV及高度时间说明，另有8组不完整记录各5路CSV；共130个文件身份已保存，115个数值CSV逐行复核。先固定113a、310b、328b试读，再以流式方式核查全包，没有全量展开占用磁盘。作者分割版是同一批数据的衍生片段，未重复下载计数；代码附件仅在研究缓存静态审阅，未执行。\n\n| 字段 | 必须保留的区别 |\n|---|---|\n| rsp | 阻抗呼吸，发布版本已经插值至10ms时间网格并滤波；不是鼻压、热敏或独立胸腹双带 |\n| spo | 脉搏波形，不能当成SpO2浓度 |\n| spv | 血氧数值。主库5cut版本已按每条原始范围归一化，0–1值不能直接解释成血氧百分数，简单乘100也不能恢复真实SpO2 |\n| hr / prt | 心率/脉率；5cut版同样归一化。不完整数据还含1reorg或2resam版本，不能用同一套单位假设读取 |\n| 时间 | 波形多数100Hz、数值多数1Hz，均保留实际存储时间；均匀的插值时间轴不能证明原始采集没有丢帧 |\n\n所有115个CSV的读取与独立逐行解析一致。本次完整值哈希未发现同种信号整段重复；这不等于完成跨库裁剪/人员或训练集去重。不完整组保留作者分组，但没有原始逐点故障标签，不能把所有异常都认证成硬件故障。\n\n## 已发现的问题与使用边界\n\n6个主库记录（318a/b/c、321a、328a/b）的高度标记整体比信号晚约8小时，原时轴内没有标记，诊断性减8小时可使5–6个标记进入范围；尚未自动修正。部分其余记录的第一个标记也在裁剪范围外，需保留裁剪与标记时间区别。其他9个主库至少5个标记落入原时间范围。8组不完整数据没有附高度标记文件。\n\n所有呼吸发布文件为3filt或5cut阶段，未取得未经重采样的原始呼吸。因此可研究作者保留的低质量条件、处理版本差异及相对波形，但不能用此版本单独证明真实原始掉线机制、恢复绝对血氧或估计临床AHI。高度变化标记不是人工睡眠呼吸事件。缺完整四路和临床标签，严格训练夜、事件监督窗口及新模型推理仍为0。\n\n```python\nfrom dataset.scripts.harespod_release_reader import read_harespod_csv, read_harespod_markers\nr = read_harespod_csv('spv_5cut.csv')\n# normalized_spv_must_not_be_used_as_percent_SpO2 为True；不得送作绝对血氧。\n# 先用bsdtar等7z读取工具提取所需原始成员；原始压缩包保留不变。\n```\n\n[原件清单](PAYLOADS.json) · [全部23组审计](../../catalog/two_tier/round020/HARESPOD_full_release_audit.json) · [130成员身份](../../catalog/two_tier/round020/HARESPOD_complete_member_hashes.json) · [处理代码核查](../../catalog/two_tier/round020/HARESPOD_source_processing_review.json) · [读取器](../../scripts/harespod_release_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "CASE": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "固定3人原始八路生理与摇杆评分全点核对；评分时钟不均匀，无SpO2/四路和临床事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round020",
+      "evidence": [
+        "CASE_native_audit.json",
+        "CASE_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# CASE — original physiological recordings and continuous emotion ratings\n\n**部分符合：固定sub1、sub15、sub30三人，取得3段完整原始生理记录、3个配套摇杆评分文件和5个说明文件。约2.043小时生理数据，不是睡眠夜或呼吸事件监督样本。**\n\n[官方集合](https://doi.org/10.6084/m9.figshare.c.4260668.v1) · [完整原包](https://doi.org/10.6084/m9.figshare.8869157.v1) · [论文](https://doi.org/10.1038/s41597-019-0209-0) · [CC0和引用](NOTICE.md)。Sharma、Castellini等收集30人观看视频时的生理信号和连续情绪评分；本次只计算实际取得的3人。完整包、两人示例包及插值版本属于同一队列。\n\n| 核查项 | 实测结果与使用限制 |\n|---|---|\n| 生理输入 | ECG、BVP、GSR、呼吸、皮温和三路EMG，共8路。原始列全部为电压；BVP不是SpO2，呼吸不是独立的气流、胸带和腹带三路 |\n| 生理时间 | 原始LabVIEW秒钟保留；每人约2451.6秒、1000Hz。全部时差约1ms，无逆序或超过1.5ms的间隙；这不构成运动伪迹不存在的证明 |\n| 标注时间 | 摇杆名义20Hz，实测并非均匀网格。三人各有22/32/35个间隔超过75ms，最大分别212/304/199ms；sub15、sub30的首个评分早于DAQ起点，分别约1ms和2ms，不自动裁剪或平移 |\n| 标注含义 | 两轴为情绪效价和唤醒度，原始整数范围−26225至26225；全部值在范围内，不是apnea/hypopnea或睡眠分期 |\n| 数值校验 | 三人的8路生理与两路评分全部有限；两种独立文本解析全点一致。所有取得成员CRC通过，下载前后官方原包文件ID、大小、MD5元数据一致；未下载4.55GB完整ZIP，不能宣称整包MD5已验证 |\n| 去重 | 三人同种信号整段值哈希无精确重复。配对文件和处理版本不另计人；尚未完成跨库裁剪/人员及完整训练集去重 |\n\n用于原始呼吸采集、情绪条件及不等间隔人工评分的处理研究。不能直接用于当前四通道TimeBase或整夜AHI评估；本次严格准入、临床监督窗口和模型推理均为0。\n\n```python\nfrom dataset.scripts.case_native_reader import read_case_physiology, read_case_joystick\nr = read_case_physiology('sub1_DAQ.txt')\nj = read_case_joystick('sub1_joystick.txt')\n# 两套原始秒钟保留；读取器不做插值、滤波或标签扩展。\n```\n\n[公开原件清单](PAYLOADS.json) · [逐人完整审计](../../catalog/two_tier/round020/CASE_native_audit.json) · [下载校验](../../catalog/two_tier/round020/CASE_download_manifest.json) · [读取器](../../scripts/case_native_reader.py) · [来源身份](metadata.json)\n"
   }
 }

@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round019](round019/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round020](round020/README.md)。每个批次是检查点，不是停工点。
 
-1. **HARESPOD**：Inspect continuous versus split versus incomplete data; preserve original overlap mapping and prioritize real recorded acquisition failures.
-2. **CASE**：CC0 full and two-person snippet are the same30-person cohort; inspect original native respiratory members with fixed first/middle/last selection and storage guard.
-3. **PRIMARY_PAPER_SEARCH**：Continue useful measured respiratory sources outside GitHub; distinguish original files, conditions, participants and sleep nights.
+1. **OSV**：Verify native WFDB/ASCII paired values and conversion scaling; expand36 only after fixed pilot.
+2. **HAPP**：Check1Hz parameter clocks; distinguish respiratory rate from waveform, paper forward filling and unavailable fault masks; license unresolved originals local only.
+3. **PRIMARY_SOURCE_SEARCH**：Prioritize direct airway-flow and real acquisition conditions; retain useful partial modalities without claiming clinical supervision.
 
 ## 运行与发布状态
 
