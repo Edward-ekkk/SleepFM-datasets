@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3885 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round029/README.md)。卡片数不是原始记录数。
+归档保留 3888 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round030/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -13,7 +13,7 @@
 | [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](FIGSHARE_BCG32_212NIGHTS/README.md) | 0 | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |
 | [A dataset of heart rate variability and respiratory activity during paced and free breathing](DC-77a9655da58b/README.md) | 0 | 全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件 |
 | [A Longitudinal and Multimodal physiological signals dataset of Para handcycling training and race for SCI Rehabilitation](DC-22a47cfe0368/README.md) | 0 | 1人3段完整HDF已核，胸腹呼吸和血氧存在真实时钟间隙；缺气流和临床事件 |
-| [A new dataset for millimeter-wave radar vital sensing with reference signals](DC-99f0ff27f77f/README.md) | 0 | 3 人6个雷达/监护配对片段已核；pleth不是SpO2、屏气条件不是临床事件，缺模型四路 |
+| [A new dataset for millimeter-wave radar vital sensing with reference signals](DC-99f0ff27f77f/README.md) | 0 | 24人48条件全量原件已核，新增42条件、复用6；ECG周期空点保留，无目标四通道和人工睡眠事件 |
 | [APNEA HRV+SPO2 DATASET](hugcdn2014_oxi/README.md) | 0 | 血氧数据本身不足以确认完整四通道和精确人工事件监督。 |
 | [Apnea-ECG Database](APNEA_ECG/README.md) | 0 | 只有分钟级呼吸暂停标签，不能伪造中心 10 秒精确事件真值。8 条呼吸记录是 70 条的子集，不能相加。 |
 | [APNIWAVE radar sleep-apnea screening dataset](APNIWAVE/README.md) | 0 | 没有发布可直接用于当前四通道模型的完整原始 PSG；不能把雷达片段数量当整夜数量。 |

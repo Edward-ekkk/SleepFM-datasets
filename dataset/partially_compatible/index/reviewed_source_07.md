@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks](../PPG_SSTD_260800943/README.md) | 来源或模型适配证据未完成核查 |
 | [Retrospective Analysis of Sleep in Pediatric cohorts](../RASP/README.md) | 来源或模型适配证据未完成核查 |
 | [RezaSadeghiWSU/nsrr](../SOURCE_RezaSadeghiWSU_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [RF polysomnography respiration study, 20 source days](../RF_PSG20/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
@@ -26,6 +27,7 @@
 | [ROSA radar and oximetry apnea-event study, arXiv2409.19217v2](../ROSA_SHANGHAI_RADAR_COHORT/README.md) | 来源或模型适配证据未完成核查 |
 | [rossicecilia/Bachelor_Thesis](../SOURCE_rossicecilia_Bachelor_Thesis/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [RQA sleep apnea paper linked Mendeley data](../RQA_SLEEP_APNEA_MENDELEY_SOURCE_UNRESOLVED/README.md) | 来源或模型适配证据未完成核查 |
+| [RRest-vent impedance pneumography quality cohort — access restricted](../RREST_VENT_PRIVATE/README.md) | 主文数据可用性已确认不公开/需申请；不下载、不计原始记录 |
 | [RuudeResearch/ABED](../SOURCE_RuudeResearch_ABED/README.md) | 来源或模型适配证据未完成核查 |
 | [Ruvee-2008/BreatheSync_](../SOURCE_Ruvee-2008_BreatheSync_/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [rxb123/sleepdata](../SOURCE_HF_rxb123_sleepdata/README.md) | 来源或模型适配证据未完成核查 |
@@ -152,5 +154,3 @@
 | [sleepgpt_checkpoint](../DC-2e104b7c68ec/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepPy: A python package for sleep analysis from accelerometer data](../ZENODO_SOURCE_3572581/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepSEEG: Matlab code for sleep scoring based on intracranial EEG (v.2.2)](../ZENODO_SOURCE_15065944/README.md) | 来源或模型适配证据未完成核查 |
-| [SleePyPhases: A Workflow Framework for Sleep Data Harmonization, Analysis and Machine Learning](../SLEEPYPHASES_FRAMEWORK/README.md) | 来源或模型适配证据未完成核查 |
-| [SlumberNet: Deep learning classification of sleep stages using residual neural networks](../ZENODO_7899654/README.md) | 来源或模型适配证据未完成核查 |

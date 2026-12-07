@@ -1,36 +1,29 @@
-# Millimeter-wave vital sensing with clinical reference — VS dataset
+# Millimeter-wave vital sensing with reference — 全部24人48条件
 
-**部分符合：固定抽取 3 人的静息与主动屏气条件，共 6 组配对记录、12 个 MAT，以及作者说明和参数工作簿；原件完整性、数值和读取器已核。**
+**部分符合：完整24名健康人的静息、主动屏息共48个配对条件片段已下载。第13轮已有3人/6条件，本轮复用原件并新增21人/42条件；不是新增48个，也不计整夜PSG。**
 
-[CORA 官方发布](https://doi.org/10.34810/DATA2962)，版本 1.3，CC0；Ruochen Wu、Laura Miró、Albert Aguasca 等，UPC / Hospital Germans Trias i Pujol。作者 [VS_DATASET](https://github.com/Rc-W024/VS_DATASET) 和早期 DOI 10.21227/wq68-sv85 指向相同来源，不重复计为新队列。
+[CORA官方数据](https://doi.org/10.34810/DATA2962)，版本1.3、CC0；Ruochen Wu、Laura Miró、Albert Aguasca等，UPC / Hospital Germans Trias i Pujol。[2026年论文](https://doi.org/10.1038/s41597-026-07016-6)、IEEE DOI 10.21227/wq68-sv85和[作者GitHub](https://github.com/Rc-W024/VS_DATASET)指向同一健康队列。另一个临床队列尚未发布，未混入此数据。
 
-| 项目 | 实际取得和核查 |
+| 项目 | 完整核查结果 |
 |---|---|
-| 全库和抽样 | 作者称 24 名健康人，由临床人员按静息和屏气协议采集；按 ID 排序首/中/末 VS01、VS13、VS24 |
-| 雷达 | 自研 120 GHz FMCW；发布的 VitalSig 是胸部位移处理结果 mm，每条 40000 点，333.333 Hz；不是原始 ADC 回波 |
-| 参考波形 | Mindray ECG 三导联 500 Hz、respiration 256 Hz、pleth 60 Hz；保留原始幅值，未按猜测缩放 |
-| 时间轴 | 雷达有实际 t_frame（0.003–120 秒）；参考按作者 PlotVS.m 用 1/fs 到 N/fs 的名义时间，没有逐点时戳，跨设备偏移未独立认证 |
-| 长度差异 | VS24_Resting 的 respiration 为 30600 点，即 119.53125 秒；其余五条呼吸均 30720 点、120 秒，不补齐尾部 |
-| 数字指标 | HR 和 RR 是监护仪估值；BPS/BPM/BPD 是收缩压/平均压/舒张压，BPM 不是心率 |
-| 单位缺项 | 作者工作簿称 ECG 为 mV、pleth 为 %；实测 ECG 幅值达数百且 pleth 有负数，物理标定未独立核验；pleth 不能当作 SpO2 |
-| 标签 | Apnea 仅实验条件名，没有人工事件起止或睡眠分期；不能拿整段当临床阳性窗口 |
+| 原件 | 全96个MAT，共32,404,660字节，均核官方MD5及本地SHA256；其中12个复用旧件、84个新取得。保留此前README及原参数工作簿，目录合计98文件 |
+| 数值读取 | 48×6共288个完整波形数组经独立MAT数值解码逐点一致；参考采样标量及HR/RR/血压数值也独立核对。嵌套Radar结构和MeasurementInfo仍由SciPy读取，不宣称独立解析所有MAT结构 |
+| 雷达 | 每条件40,000点、333.333Hz、120秒；实际存储t_frame从0.003至120秒。VitalSig为处理后的胸壁位移mm，不是原始雷达ADC |
+| 参考信号 | Mindray三导联ECG 500Hz、阻抗呼吸256Hz、pleth 60Hz；参考时间按作者代码用1/fs至N/fs名义轴，无逐样本原时戳 |
+| 呼吸长度 | 47条件为120秒；VS24_Resting为30,600点、119.53125秒，未补齐。呼吸总N/fs支持时间5,759.53125秒，不代表监督或质量合格时长 |
+| ECG空值 | 47条件有NaN，三导联缺失位置完全相同，均每隔501个样本出现1个空点，每次2ms。每导联合计5,629个空点；原值保留，不插补 |
+| 缺失原因边界 | 周期空点可能与导出/时钟处理有关，但缺少原始监护数据包和转换证据，原因未确定。雷达、呼吸和pleth无NaN，不能把ECG规律当呼吸传感器掉线 |
+| 单位与监护值 | 原说明ECG为mV、pleth为%；幅值标定未核且pleth存在负值，因此不能当SpO2。BPM是平均血压，HR才是心率；监护数值没有独立时间轴 |
+| 去重 | 健康队列多入口合并；完整六路组合及同通道全值哈希无精确重复。静息和屏息各为独立条件片段，同人需同组划分；未完成裁剪/时移匹配、跨库或完整训练集去重 |
+| 标签 | Apnea只是主动屏息条件名，无人工事件起止和睡眠分期；不能把整段设成临床阳性 |
 
-全部下载文件通过官方 MD5，原参数工作簿按 format=original 取得，和服务端转换的 tab 文件大小不同。六组完整数组无精确重复；参考波形与直接 MAT 读取逐点一致。原件可以支持雷达与参考波形研究，不能直接输入当前四通道 TimeBase；未核独立胸/腹带、实测气流和连续 SpO2。
-
-本库获得 3 人、6 个短条件片段；不计整夜 PSG、人工事件监督窗口或新增严格训练夜。没有完成跨来源/完整训练集去重，也没有运行模型。
-
-## 文件与读取
-
-[原件清单及 SHA256](PAYLOADS.json)，data/ 保留作者参与者目录、README.txt 和 Subject Information.xlsx。
+可以用于雷达与阻抗参考的采集条件研究；缺少实测气流、独立胸腹带和连续SpO2，不能直接输入当前四通道TimeBase。跨设备对齐没有独立认证，也不强制补齐或缩放信号。临床监督窗口不适用，严格准入、旧1475条修复和新模型推理均为0。
 
 ```python
 from dataset.scripts.mmw_reference_native_reader import read_mmw_reference_pair
-r = read_mmw_reference_pair(
-    'dataset/partially_compatible/DC-99f0ff27f77f/data/VS01/VS01_Apnea.mat',
-    'dataset/partially_compatible/DC-99f0ff27f77f/data/VS01/VS01_Apnea_Mindray.mat')
-# 各路保留自身时轴、长度和幅值，不强制对齐。
+r = read_mmw_reference_pair('data/VS12/VS12_Resting.mat',
+                            'data/VS12/VS12_Resting_Mindray.mat')
+# 每一路保留自身时轴、长度、NaN和幅值；pleth_is_not_SpO2为True。
 ```
 
-[逐条审计](../../catalog/two_tier/round013/MMW_REFERENCE_native_audit.json) · [读取器](../../scripts/mmw_reference_native_reader.py) · [作者时间构造依据](../../catalog/two_tier/round013/MMW_author_plot_evidence.json) · [来源身份](metadata.json)
-
-[2026年作者来源关联核查](../../catalog/two_tier/round029/VITALSENSE_SOURCE_IDENTITY.json)：论文DOI、IEEE入口与CORA为同一健康队列；新临床队列仍未发布。
+原件内容未改，按官方CC0发布，保留作者说明与论文归属。[原件清单](PAYLOADS.json) · [全量审计](../../catalog/two_tier/round030/MMW_full_native_audit.json) · [周期ECG空点](../../catalog/two_tier/round030/MMW_periodic_ECG_missingness.json) · [旧试读](../../catalog/two_tier/round013/MMW_REFERENCE_native_audit.json) · [来源去重](../../catalog/two_tier/round029/VITALSENSE_SOURCE_IDENTITY.json) · [读取器](../../scripts/mmw_reference_native_reader.py) · [来源身份](metadata.json)

@@ -9,7 +9,7 @@
 | [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](../FIGSHARE_BCG32_212NIGHTS/README.md) | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |
 | [A dataset of heart rate variability and respiratory activity during paced and free breathing](../DC-77a9655da58b/README.md) | 全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件 |
 | [A Longitudinal and Multimodal physiological signals dataset of Para handcycling training and race for SCI Rehabilitation](../DC-22a47cfe0368/README.md) | 1人3段完整HDF已核，胸腹呼吸和血氧存在真实时钟间隙；缺气流和临床事件 |
-| [A new dataset for millimeter-wave radar vital sensing with reference signals](../DC-99f0ff27f77f/README.md) | 3 人6个雷达/监护配对片段已核；pleth不是SpO2、屏气条件不是临床事件，缺模型四路 |
+| [A new dataset for millimeter-wave radar vital sensing with reference signals](../DC-99f0ff27f77f/README.md) | 24人48条件全量原件已核，新增42条件、复用6；ECG周期空点保留，无目标四通道和人工睡眠事件 |
 | [APNEA HRV+SPO2 DATASET](../hugcdn2014_oxi/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [Apnea-ECG Database](../APNEA_ECG/README.md) | 已有数据/适配材料，最终完整准入未通过 |
 | [APNIWAVE radar sleep-apnea screening dataset](../APNIWAVE/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |

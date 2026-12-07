@@ -144,6 +144,7 @@
 | [RespDB - A Respiratory Signal Database](../DC-2cab17f231dd/README.md) | 官方说明已核，613.5MB数据库超当前保留空间预算；无实际波形入库，元数据CC BY与README MIT范围需区分 |
 | [Respi.AI abdominal patch with clinical PSG reference](../RESPIAI_COOPERATION/README.md) | 来源或模型适配证据未完成核查 |
 | [Respiratory Abnormality Classification System](../GITHUB_moazhassan751_respiratory-abnormality-detection-physiological-signals/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
+| [Respiratory BioZ quality transfer-learning study — request-only](../BIOZ_QUALITY_TRANSFER2022_PRIVATE/README.md) | 主文数据可用性已确认不公开/需申请；不下载、不计原始记录 |
 | [Respiratory effort before and after scored sleep-disordered breathing events in home polygraphy and laboratory polysomnography](../OSF_RESPIRATORY_EFFORT_PREREGISTRATION/README.md) | 来源或模型适配证据未完成核查 |
 | [Respiratory effort burden measured by mandibular jaw movements as a digital marker with clinical insights in obstructive sleep apnea](../PRIMARY-REMOV_NAMUR1000_2026/README.md) | 来源或模型适配证据未完成核查 |
 | [Respiratory Mandibular Movement Signals Reliably Identify Obstructive Hypopnea Events During Sleep](../PRIMARY285_NAMUR_2019_OEP_MM/README.md) | 来源或模型适配证据未完成核查 |
@@ -153,4 +154,3 @@
 | [ResSleepNet four public MAT examples](../RESSLEEPNET_DEMO4/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [Resting-State EEG Dataset for Depression and Healthy Controls](../DC-e3ed57865575/README.md) | 通道不齐或没有四通道发布证据 |
 | [Resting-State EEG Dataset for Depression and Healthy Controls with BDI & MOCA Score](../DC-c60ba7564dd1/README.md) | 通道不齐或没有四通道发布证据 |
-| [Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks](../PPG_SSTD_260800943/README.md) | 来源或模型适配证据未完成核查 |

@@ -14,11 +14,12 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round029](round029/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round030](round030/README.md)。每个批次是检查点，不是停工点。
 
-1. **DC-99f0ff27f77f**：Official CORA v1.3 and CC0 rechecked; reuse prior6pairedconditions/3people and verify unchanged MD5 before downloading remaining21people/42conditions. Preserve native clocks and PPG versus SpO2 distinction.
-2. **DC-2cab17f231dd**：Keep613.5MB database pending; do not repeat transfers while free-space guard fails.
-3. **PRIMARY_ACQUISITION_SEARCH**：Search primary human respiratory waveform releases and differing sensors; same-source versions and unreleased clinical cohorts do not increase record count.
+1. **INFIVISION_EIT_18363391**：Two6.144MB humanEIT mes files, official20Hz; inspect supplied reader code without executing. Determine identity, sample clock and maneuver labels; no PSGfour-channel assumption.
+2. **EITPROCESSING_TEST_17423608**：Review Draeger/Sentec/Timpel format and provenance before bounded fixed pilot. Source includes movement and midnight wraps; pressure-pod values explicitly unrelated, split Sentec files and duplicate software exports are not independent people. Whole release>800MB not bulk downloaded.
+3. **DC-2cab17f231dd**：Retain database/source evidence; switch source while guard fails.
+4. **PRIMARY_ACQUISITION_SEARCH**：Continue primary human acquisition-condition releases; stop nonpublic papers at availability gate.
 
 ## 运行与发布状态
 

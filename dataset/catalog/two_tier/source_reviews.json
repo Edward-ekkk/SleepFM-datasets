@@ -753,18 +753,19 @@
   "DC-99f0ff27f77f": {
     "entry_kind": "adapted_or_downloaded_dataset",
     "reason_labels": [
-      "3 人6个雷达/监护配对片段已核；pleth不是SpO2、屏气条件不是临床事件，缺模型四路"
+      "24人48条件全量原件已核，新增42条件、复用6；ECG周期空点保留，无目标四通道和人工睡眠事件"
     ],
     "latest_review": {
       "date": "2026-12-07",
-      "round": "catalog/two_tier/round013",
+      "round": "catalog/two_tier/round030",
       "evidence": [
-        "MMW_REFERENCE_native_audit.json"
+        "MMW_full_native_audit.json",
+        "MMW_periodic_ECG_missingness.json"
       ],
       "strict_training_nights_added": 0,
       "full_training_dedup_completed": false
     },
-    "readme_markdown": "# Millimeter-wave vital sensing with clinical reference — VS dataset\n\n**部分符合：固定抽取 3 人的静息与主动屏气条件，共 6 组配对记录、12 个 MAT，以及作者说明和参数工作簿；原件完整性、数值和读取器已核。**\n\n[CORA 官方发布](https://doi.org/10.34810/DATA2962)，版本 1.3，CC0；Ruochen Wu、Laura Miró、Albert Aguasca 等，UPC / Hospital Germans Trias i Pujol。作者 [VS_DATASET](https://github.com/Rc-W024/VS_DATASET) 和早期 DOI 10.21227/wq68-sv85 指向相同来源，不重复计为新队列。\n\n| 项目 | 实际取得和核查 |\n|---|---|\n| 全库和抽样 | 作者称 24 名健康人，由临床人员按静息和屏气协议采集；按 ID 排序首/中/末 VS01、VS13、VS24 |\n| 雷达 | 自研 120 GHz FMCW；发布的 VitalSig 是胸部位移处理结果 mm，每条 40000 点，333.333 Hz；不是原始 ADC 回波 |\n| 参考波形 | Mindray ECG 三导联 500 Hz、respiration 256 Hz、pleth 60 Hz；保留原始幅值，未按猜测缩放 |\n| 时间轴 | 雷达有实际 t_frame（0.003–120 秒）；参考按作者 PlotVS.m 用 1/fs 到 N/fs 的名义时间，没有逐点时戳，跨设备偏移未独立认证 |\n| 长度差异 | VS24_Resting 的 respiration 为 30600 点，即 119.53125 秒；其余五条呼吸均 30720 点、120 秒，不补齐尾部 |\n| 数字指标 | HR 和 RR 是监护仪估值；BPS/BPM/BPD 是收缩压/平均压/舒张压，BPM 不是心率 |\n| 单位缺项 | 作者工作簿称 ECG 为 mV、pleth 为 %；实测 ECG 幅值达数百且 pleth 有负数，物理标定未独立核验；pleth 不能当作 SpO2 |\n| 标签 | Apnea 仅实验条件名，没有人工事件起止或睡眠分期；不能拿整段当临床阳性窗口 |\n\n全部下载文件通过官方 MD5，原参数工作簿按 format=original 取得，和服务端转换的 tab 文件大小不同。六组完整数组无精确重复；参考波形与直接 MAT 读取逐点一致。原件可以支持雷达与参考波形研究，不能直接输入当前四通道 TimeBase；未核独立胸/腹带、实测气流和连续 SpO2。\n\n本库获得 3 人、6 个短条件片段；不计整夜 PSG、人工事件监督窗口或新增严格训练夜。没有完成跨来源/完整训练集去重，也没有运行模型。\n\n## 文件与读取\n\n[原件清单及 SHA256](PAYLOADS.json)，data/ 保留作者参与者目录、README.txt 和 Subject Information.xlsx。\n\n```python\nfrom dataset.scripts.mmw_reference_native_reader import read_mmw_reference_pair\nr = read_mmw_reference_pair(\n    'dataset/partially_compatible/DC-99f0ff27f77f/data/VS01/VS01_Apnea.mat',\n    'dataset/partially_compatible/DC-99f0ff27f77f/data/VS01/VS01_Apnea_Mindray.mat')\n# 各路保留自身时轴、长度和幅值，不强制对齐。\n```\n\n[逐条审计](../../catalog/two_tier/round013/MMW_REFERENCE_native_audit.json) · [读取器](../../scripts/mmw_reference_native_reader.py) · [作者时间构造依据](../../catalog/two_tier/round013/MMW_author_plot_evidence.json) · [来源身份](metadata.json)\n\n[2026年作者来源关联核查](../../catalog/two_tier/round029/VITALSENSE_SOURCE_IDENTITY.json)：论文DOI、IEEE入口与CORA为同一健康队列；新临床队列仍未发布。\n"
+    "readme_markdown": "# Millimeter-wave vital sensing with reference — 全部24人48条件\n\n**部分符合：完整24名健康人的静息、主动屏息共48个配对条件片段已下载。第13轮已有3人/6条件，本轮复用原件并新增21人/42条件；不是新增48个，也不计整夜PSG。**\n\n[CORA官方数据](https://doi.org/10.34810/DATA2962)，版本1.3、CC0；Ruochen Wu、Laura Miró、Albert Aguasca等，UPC / Hospital Germans Trias i Pujol。[2026年论文](https://doi.org/10.1038/s41597-026-07016-6)、IEEE DOI 10.21227/wq68-sv85和[作者GitHub](https://github.com/Rc-W024/VS_DATASET)指向同一健康队列。另一个临床队列尚未发布，未混入此数据。\n\n| 项目 | 完整核查结果 |\n|---|---|\n| 原件 | 全96个MAT，共32,404,660字节，均核官方MD5及本地SHA256；其中12个复用旧件、84个新取得。保留此前README及原参数工作簿，目录合计98文件 |\n| 数值读取 | 48×6共288个完整波形数组经独立MAT数值解码逐点一致；参考采样标量及HR/RR/血压数值也独立核对。嵌套Radar结构和MeasurementInfo仍由SciPy读取，不宣称独立解析所有MAT结构 |\n| 雷达 | 每条件40,000点、333.333Hz、120秒；实际存储t_frame从0.003至120秒。VitalSig为处理后的胸壁位移mm，不是原始雷达ADC |\n| 参考信号 | Mindray三导联ECG 500Hz、阻抗呼吸256Hz、pleth 60Hz；参考时间按作者代码用1/fs至N/fs名义轴，无逐样本原时戳 |\n| 呼吸长度 | 47条件为120秒；VS24_Resting为30,600点、119.53125秒，未补齐。呼吸总N/fs支持时间5,759.53125秒，不代表监督或质量合格时长 |\n| ECG空值 | 47条件有NaN，三导联缺失位置完全相同，均每隔501个样本出现1个空点，每次2ms。每导联合计5,629个空点；原值保留，不插补 |\n| 缺失原因边界 | 周期空点可能与导出/时钟处理有关，但缺少原始监护数据包和转换证据，原因未确定。雷达、呼吸和pleth无NaN，不能把ECG规律当呼吸传感器掉线 |\n| 单位与监护值 | 原说明ECG为mV、pleth为%；幅值标定未核且pleth存在负值，因此不能当SpO2。BPM是平均血压，HR才是心率；监护数值没有独立时间轴 |\n| 去重 | 健康队列多入口合并；完整六路组合及同通道全值哈希无精确重复。静息和屏息各为独立条件片段，同人需同组划分；未完成裁剪/时移匹配、跨库或完整训练集去重 |\n| 标签 | Apnea只是主动屏息条件名，无人工事件起止和睡眠分期；不能把整段设成临床阳性 |\n\n可以用于雷达与阻抗参考的采集条件研究；缺少实测气流、独立胸腹带和连续SpO2，不能直接输入当前四通道TimeBase。跨设备对齐没有独立认证，也不强制补齐或缩放信号。临床监督窗口不适用，严格准入、旧1475条修复和新模型推理均为0。\n\n```python\nfrom dataset.scripts.mmw_reference_native_reader import read_mmw_reference_pair\nr = read_mmw_reference_pair('data/VS12/VS12_Resting.mat',\n                            'data/VS12/VS12_Resting_Mindray.mat')\n# 每一路保留自身时轴、长度、NaN和幅值；pleth_is_not_SpO2为True。\n```\n\n原件内容未改，按官方CC0发布，保留作者说明与论文归属。[原件清单](PAYLOADS.json) · [全量审计](../../catalog/two_tier/round030/MMW_full_native_audit.json) · [周期ECG空点](../../catalog/two_tier/round030/MMW_periodic_ECG_missingness.json) · [旧试读](../../catalog/two_tier/round013/MMW_REFERENCE_native_audit.json) · [来源去重](../../catalog/two_tier/round029/VITALSENSE_SOURCE_IDENTITY.json) · [读取器](../../scripts/mmw_reference_native_reader.py) · [来源身份](metadata.json)\n"
   },
   "WESTRO_COPD_AUTHOR_SAMPLE": {
     "entry_kind": "adapted_or_downloaded_dataset",
@@ -1256,7 +1257,7 @@
       "strict_training_nights_added": 0,
       "full_training_dedup_completed": false
     },
-    "readme_markdown": "# AGH RGB / ToF respiratory recordings — 全部24会话\n\n**部分符合：12名成人、每人RGB和ToF各一次，共24次会话；72个信号CSV和5份说明/清单已全部取得并核查。主动屏息与算法标注不能当成人工睡眠事件，尚不能直接用于当前TimeBase监督训练。**\n\n[AGH官方数据](https://doi.org/10.58032/AGH/EGVPXQ)，Molina Arias、Jasiówka、Ciężarek、Zyznawska，2026年发布。Neurobit Optima+ 4 BLE压阻胸带作为参考，MaixSense A075V记录RGB或ToF胸部运动。两种相机模式在不同会话采集；RGB的三种光流算法属于同一会话，不能增加记录或人员数。\n\n先固定数字人员编号、模态顺序中的首/下中位/末三次会话S01-rgb、S06-tof、S12-tof，原值读取通过后扩展到完整发布。所有77份文件匹配官方MD5并保存SHA256；72个信号CSV的全部数值与独立CSV解析一致。\n\n| 核查项 | 全量结果 |\n|---|---|\n| 胸带 | 原始电阻Resistance_kOhm、发布者滤波列、参考呼吸率；15.625Hz，Time_s从首样本起计。0.064秒轴完全规则，不据此宣称已检验硬件采样抖动 |\n| 记录长度 | 胸带首末跨度278.464–376.768秒；24会话N×0.064秒合计7,660.544秒，约2.128小时，是原样本支持时长，不是质量合格或监督时长 |\n| 相机 | RGB为三种算法计算的光流，不是视频原帧；ToF包含Distance_mm及滤波距离。原视频和图像未公开 |\n| 相机时钟 | 保留TimeUnix_s和Elapsed_s；单次跨度约241.685–248.958秒，最大相邻间隔0.164秒，不能强制固定采样率 |\n| 数值与去重 | 全部数值有限；完整数值表和同名原始信号列的整体哈希无精确重复。没有做裁剪/错位匹配、完整训练集或跨库人员去重 |\n| 算法版本 | 同一次RGB会话三文件行数一致，但Unix时间可能差约1ms；保留各自时间，不据此增加会话，也不把同行自动认定为已认证同一帧 |\n| 跨设备对齐 | 胸带相对轴和相机Unix轴不同；session_start无时区标记，长度也不同。未验证偏移，不能把两路起点直接对齐或跨设备套用屏息标签 |\n| 标签 | 作者把主动屏息期间参考RR设为0，再用最长零段等规则重建协议阶段；IsApnea是设备自动输出，二者均非人工临床呼吸事件 |\n| 标签端点 | 全24个屏息阶段的起止等于最长零RR段首、末样本时间。末点与半开区间右边界相差一个0.064秒采样；原值保留，不擅自改标签 |\n| 缺项 | 无目标气流、独立腹带和SpO2，无人工睡眠分期与临床事件；不能计算整夜AHI ACC |\n\n可用于胸带/深度传感器读取、呼吸运动及主动屏息研究。临床监督窗口不适用，严格准入、旧1475条修复和新TimeBase推理均为0。24会话、12人、72信号文件分别统计；不是72个独立sample。\n\n```python\nfrom dataset.scripts.agh_native_reader import read_signal, read_protocol\nb = read_signal('data/RR_Belt_S06_Tof_20260505.csv')\nc = read_signal('data/RR_Tof_S06_20260505.csv')\np = read_protocol('data/03_protocol-phases.csv', 'S06', 'tof')\n# b和c保留各自时钟；p仅为胸带轴上的派生协议阶段。\n```\n\n原件按[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)保留，内容未改；上述作者、数据DOI及作者[原说明](data/00_readme.txt)共同提供归属信息。[原件清单](PAYLOADS.json) · [完整审计](../../catalog/two_tier/round029/AGH_full_native_audit.json) · [先行三会话审计](../../catalog/two_tier/round029/AGH_pilot_native_audit.json) · [读取器](../../scripts/agh_native_reader.py) · [来源身份](metadata.json)\n"
+    "readme_markdown": "# AGH RGB / ToF respiratory recordings — 全部24会话\n\n**部分符合：12名成人、每人RGB和ToF各一次，共24次会话；72个信号CSV和5份说明/清单已全部取得并核查。主动屏息与算法标注不能当成人工睡眠事件，尚不能直接用于当前TimeBase监督训练。**\n\n[AGH官方数据](https://doi.org/10.58032/AGH/EGVPXQ)，Molina Arias、Jasiówka、Ciężarek、Zyznawska，2026年发布。Neurobit Optima+ 4 BLE压阻胸带作为参考，MaixSense A075V记录RGB或ToF胸部运动。两种相机模式在不同会话采集；RGB的三种光流算法属于同一会话，不能增加记录或人员数。\n\n先固定数字人员编号、模态顺序中的首/下中位/末三次会话S01-rgb、S06-tof、S12-tof，原值读取通过后扩展到完整发布。所有77份文件匹配官方MD5并保存SHA256；72个信号CSV的全部数值与独立CSV解析一致。\n\n| 核查项 | 全量结果 |\n|---|---|\n| 胸带 | 原始电阻Resistance_kOhm、发布者滤波列、参考呼吸率；15.625Hz，Time_s从首样本起计。0.064秒轴完全规则，不据此宣称已检验硬件采样抖动 |\n| 记录长度 | 胸带首末跨度278.464–376.768秒；24会话N×0.064秒合计7,660.544秒，约2.128小时，是原样本支持时长，不是质量合格或监督时长 |\n| 相机 | RGB为三种算法计算的光流，不是视频原帧；ToF包含Distance_mm及滤波距离。原视频和图像未公开 |\n| 相机时钟 | 保留TimeUnix_s和Elapsed_s；单次跨度约241.685–248.958秒，最大相邻间隔0.164秒，不能强制固定采样率 |\n| 数值与去重 | 全部数值有限；完整数值表和同名原始信号列的整体哈希无精确重复。没有做裁剪/错位匹配、完整训练集或跨库人员去重 |\n| 算法版本 | 同一次RGB会话三文件行数一致，但Unix时间可能差约1ms；保留各自时间，不据此增加会话，也不把同行自动认定为已认证同一帧 |\n| 跨设备对齐 | 胸带相对轴和相机Unix轴不同；session_start无时区标记，长度也不同。未验证偏移，不能把两路起点直接对齐或跨设备套用屏息标签 |\n| 标签 | 作者把主动屏息期间参考RR设为0，再用最长零段等规则重建协议阶段；IsApnea是设备自动输出，二者均非人工临床呼吸事件 |\n| 标签端点 | 全24个屏息阶段的起止等于最长零RR段首、末样本时间。末点与半开区间右边界相差一个0.064秒采样；原值保留，不擅自改标签 |\n| 缺项 | 无目标气流、独立腹带和SpO2，无人工睡眠分期与临床事件；不能计算整夜AHI ACC |\n\n可用于胸带/深度传感器读取、呼吸运动及主动屏息研究。临床监督窗口不适用，严格准入、旧1475条修复和新TimeBase推理均为0。24会话、12人、72信号文件分别统计；不是72个独立sample。\n\n```python\nfrom dataset.scripts.agh_native_reader import read_signal, read_protocol\nb = read_signal('data/RR_Belt_S06_Tof_20260505.csv')\nc = read_signal('data/RR_Tof_S06_20260505.csv')\np = read_protocol('data/03_protocol-phases.csv', 'S06', 'tof')\n# b和c保留各自时钟；p仅为胸带轴上的派生协议阶段。\n```\n\n原件按[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)保留，内容未改；上述作者、数据DOI及作者[原说明](data/00_readme.txt)共同提供归属信息。[原件清单](PAYLOADS.json) · [完整审计](../../catalog/two_tier/round029/AGH_full_native_audit.json) · [先行三会话审计](../../catalog/two_tier/round029/AGH_pilot_native_audit.json) · [读取器](../../scripts/agh_native_reader.py) · [来源身份](metadata.json)\n\n[公开原件回读](../../catalog/two_tier/round029/PUBLIC_BODY_READBACK.json)：固定提交b0b55f5f的首、中、末会话三份完整代表文件通过SHA256核查。\n"
   },
   "DC-2cab17f231dd": {
     "entry_kind": "reviewed_source",
@@ -1287,5 +1288,50 @@
       "strict_training_nights_added": 0
     },
     "readme_markdown": "# VitalSense cardiovascular inpatient cohort — 尚未发布\n\n**部分符合／预告线索：没有下载到数据，也不增加人员或原始记录数。**\n\n[作者临床队列说明](https://github.com/Rc-W024/VS_DATASET/blob/main/PATIENT.md)报告15名心血管住院者、多次10分钟观察，拟发布约87GB雷达与参考记录。但Figshare位置仍标为“COMING SOON”，研究处于审稿阶段，没有DOI或可下载原件入口。作者提到运动/说话等条件，尚无文件可核其具体标注与时间轴。\n\n同仓库的健康人数据已作为[既有来源](../DC-99f0ff27f77f/README.md)收录，IEEE DOI和CORA备用入口是同源，不重复计数。不能把健康人数据的CC0许可或GitHub代码MIT许可当作尚未发布临床原件的许可。\n\n等待作者公开实际入口；不联系作者、不绕过访问条件、不反复尝试不存在的下载。四通道、人工睡眠事件、人员重叠、原始波形与模型可用性均未核。严格准入和新模型推理为0。\n\n[官方声明与来源去重证据](../../catalog/two_tier/round029/VITALSENSE_SOURCE_IDENTITY.json) · [来源身份](metadata.json)\n"
+  },
+  "THORAXMONITOR_FLOW17_PRIVATE": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "主文数据可用性已确认不公开/需申请；不下载、不计原始记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round030",
+      "evidence": [
+        "PRIMARY_ACCESS_EXCLUSIONS.json"
+      ],
+      "new_raw_records": 0
+    },
+    "readme_markdown": "# Thoraxmonitor respiratory-flow reconstruction — nonpublic study\n\n**部分符合／不可直接公开取得：已核论文的数据访问声明，未取得任何原件。**\n\n[原始论文与数据声明](https://www.mdpi.com/1424-8220/25/23/7114)。Fraunhofer团队研究17人的非接触阻抗与流量计记录。论文数据声明明确：参与者没有同意公开分享，支持数据不提供。论文性能数字不是已公开波形，也不计本库17人。\n\n保留这个来源是为避免重复搜索已明确不公开的材料；不联系作者、不把论文开放许可代替原始数据许可。实际通道、逐记录时轴、人员去重和读取器未验证，不能计算监督窗口、AHI或模型表现。新增原始记录、严格准入和新TimeBase推理均为0。\n\n[排除证据](../../catalog/two_tier/round030/PRIMARY_ACCESS_EXCLUSIONS.json) · [来源身份](metadata.json)\n"
+  },
+  "BIOZ_QUALITY_TRANSFER2022_PRIVATE": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "主文数据可用性已确认不公开/需申请；不下载、不计原始记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round030",
+      "evidence": [
+        "PRIMARY_ACCESS_EXCLUSIONS.json"
+      ],
+      "new_raw_records": 0
+    },
+    "readme_markdown": "# Respiratory BioZ quality transfer-learning study — request-only\n\n**部分符合／不可直接公开取得：已核论文的数据访问声明，未取得任何原件。**\n\n[原始论文与数据声明](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2022.806761/full)。研究涉及呼吸BioZ质量及参考肺量计断开等条件，但数据声明说明因参与者隐私不公开，只接受向作者合理申请。当前无需申请下载的范围不能包括这批原件。\n\n保留这个来源是为避免重复搜索已明确不公开的材料；不联系作者、不把论文开放许可代替原始数据许可。实际通道、逐记录时轴、人员去重和读取器未验证，不能计算监督窗口、AHI或模型表现。新增原始记录、严格准入和新TimeBase推理均为0。\n\n[排除证据](../../catalog/two_tier/round030/PRIMARY_ACCESS_EXCLUSIONS.json) · [来源身份](metadata.json)\n"
+  },
+  "RREST_VENT_PRIVATE": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "主文数据可用性已确认不公开/需申请；不下载、不计原始记录"
+    ],
+    "latest_review": {
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round030",
+      "evidence": [
+        "PRIMARY_ACCESS_EXCLUSIONS.json"
+      ],
+      "new_raw_records": 0
+    },
+    "readme_markdown": "# RRest-vent impedance pneumography quality cohort — access restricted\n\n**部分符合／不可直接公开取得：已核论文的数据访问声明，未取得任何原件。**\n\n[原始论文与数据声明](https://kclpure.kcl.ac.uk/ws/portalfiles/portal/139633177/Impedance_SQI_manuscript_Sept_2020_submission.pdf)。作者论文的数据访问声明明确区分RRest-vent和RRest-mimic：前者受原临床研究限制，目前未公开；后者及代码有公开入口。本库已持有的RRest-MIMIC不能改名当作新增RRest-vent。\n\n保留这个来源是为避免重复搜索已明确不公开的材料；不联系作者、不把论文开放许可代替原始数据许可。实际通道、逐记录时轴、人员去重和读取器未验证，不能计算监督窗口、AHI或模型表现。新增原始记录、严格准入和新TimeBase推理均为0。\n\n[排除证据](../../catalog/two_tier/round030/PRIMARY_ACCESS_EXCLUSIONS.json) · [来源身份](metadata.json)\n"
   }
 }

@@ -30,3 +30,5 @@ p = read_protocol('data/03_protocol-phases.csv', 'S06', 'tof')
 ```
 
 原件按[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)保留，内容未改；上述作者、数据DOI及作者[原说明](data/00_readme.txt)共同提供归属信息。[原件清单](PAYLOADS.json) · [完整审计](../../catalog/two_tier/round029/AGH_full_native_audit.json) · [先行三会话审计](../../catalog/two_tier/round029/AGH_pilot_native_audit.json) · [读取器](../../scripts/agh_native_reader.py) · [来源身份](metadata.json)
+
+[公开原件回读](../../catalog/two_tier/round029/PUBLIC_BODY_READBACK.json)：固定提交b0b55f5f的首、中、末会话三份完整代表文件通过SHA256核查。

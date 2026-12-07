@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [SleePyPhases: A Workflow Framework for Sleep Data Harmonization, Analysis and Machine Learning](../SLEEPYPHASES_FRAMEWORK/README.md) | 来源或模型适配证据未完成核查 |
+| [SlumberNet: Deep learning classification of sleep stages using residual neural networks](../ZENODO_7899654/README.md) | 来源或模型适配证据未完成核查 |
 | [SMART_MATTRESS_COVER](../SMART_MATTRESS_COVER/README.md) | 通道不齐或没有四通道发布证据 |
 | [Smartphone OSA screening longitudinal study](../SNOREFOX_SCREENING_3364/README.md) | 来源或模型适配证据未完成核查 |
 | [smAsifHossain/somnisignal](../SOURCE_smAsifHossain_somnisignal/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -114,6 +116,7 @@
 | [theneao/CV-SAR-Seg-arxiv-daily](../GITHUB-theneao_CV-SAR-Seg-arxiv-daily/README.md) | 来源或模型适配证据未完成核查 |
 | [THERAPEUTIC POTENTIAL OF MICRO-POLARIZATION IN THE TREATMENT OF SLEEP DISORDERS IN SCHOOL-AGED CHILDREN WITH ATTENTION DEFICIT AND HYPERACTIVITY SYNDROME](../DC-c5cff06e5ece/README.md) | 来源或模型适配证据未完成核查 |
 | [This dataset contains information related to physiological measurements and Body Mass Index (BMI) among individuals. It has been used for statistical analyses to generate insights into various health and physiological factors.](../PRIMARY-FIGSHARE_BMI_28297205/README.md) | 来源或模型适配证据未完成核查 |
+| [Thoraxmonitor respiratory-flow reconstruction — nonpublic study](../THORAXMONITOR_FLOW17_PRIVATE/README.md) | 主文数据可用性已确认不公开/需申请；不下载、不计原始记录 |
 | [THouwe/eeg-sleep-stager](../SOURCE_THouwe_eeg-sleep-stager/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Three wearable respiratory belts across five awake breathing activities](../WEARABLE_BELTS_20597741/README.md) | 同一概念DOI20597741的版本来源；已持有原件见THREE_BELT_RESPIRATION，不新增队列或104人 |
 | [Three-night self-applied home PSG feasibility study](../SELF_APPLIED_HOME_PSG_REYKJAVIK/README.md) | 来源或模型适配证据未完成核查 |
@@ -151,6 +154,3 @@
 | [Validation of non-contact sensor quantification of heart rate and respiratory rate dynamics using real-world pretraining and label-efficient fine-tuning on polysomnograms](../PRIMARY-UCSD_BEDSENSOR_PSG106_26356016/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of Sleep Staging with Forehead EEG Patch](../DC-ab0e91c30a9f/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of the Nox-T3 Portable Monitor for Diagnosis of Obstructive Sleep Apnea in Patients With Chronic Obstructive Pulmonary Disease](../PRIMARY276_NOXT3_COPD/README.md) | 来源或模型适配证据未完成核查 |
-| [Validation of the Sonomat: a contactless monitoring system used for the diagnosis of sleep disordered breathing](../PRIMARY280_SONOMAT_ADULT_MATCHED_PSG/README.md) | 来源或模型适配证据未完成核查 |
-| [vanshpandey804/Sleep-apnea](../GITHUB-vanshpandey804_Sleep-apnea/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Vestipitant primary-insomnia polysomnography trial](../VIVLI_PSG_TRIAL00002113/README.md) | 来源或模型适配证据未完成核查 |
