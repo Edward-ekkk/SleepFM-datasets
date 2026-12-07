@@ -57,28 +57,22 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "FOREGROUND_CONTINUOUS_COLLECTION",
-  "current_round": "round026/WORKLIST.json",
+  "current_round": "round027/WORKLIST.json",
   "application_goal_status_observed": "none",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round025/SUMMARY.json",
+  "latest_completed_round": "round026/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "BREATHMETRICS_SAMPLE",
-      "status": "OFFICIAL_SMALL_MAT_ACQUIRED_NUMERIC_AUDIT_PENDING",
-      "action": "Inspect actual sample_data.mat, distinguish measured human trace from simulated/rodent examples, verify clock and labels; no assumed dataset license or clinical events."
+      "source": "PUPIL_RESP_OSF_NK7ZH",
+      "status": "FIRST_CONTAINER_SCHEMA_PREFLIGHT_RUNNING",
+      "action": "Inspect first experiment container before any expansion; raw data require request per paper, public-share files are preprocessed. If actual waveforms exist, fixed first/middle/last participants within disclosed container; retain whole-release pilot incomplete."
     },
     {
       "priority": 2,
-      "source": "STANFORD_OLFACTORY_2026",
-      "status": "HOLD_TLS_EOF_AFTER_ONE_RETRY",
-      "action": "Keep paper-level processed-only lead; do not repeat unchanged failing route or claim full-session original data public."
-    },
-    {
-      "priority": 3,
       "source": "PRIMARY_ACQUISITION_SEARCH",
       "status": "RUNNING",
-      "action": "Continue primary paper supplements and non-GitHub sources; skip existing DOI identities and unchanged documented access holds before transferring data."
+      "action": "Continue small primary human airflow and acquisition-condition sources; provenance, waveform versus feature distinction, and known DOI/hold checks before bulk downloads."
     }
   ],
   "deferred_for_new_evidence": [
@@ -103,7 +97,7 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round025/SUMMARY.json",
+  "latest_checkpoint": "round026/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

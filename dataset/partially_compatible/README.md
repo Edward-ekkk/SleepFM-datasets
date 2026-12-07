@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3881 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round025/README.md)。卡片数不是原始记录数。
+归档保留 3882 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round026/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -20,6 +20,7 @@
 | [Audio-Polygraphy Dataset for Sleep Apnea Analysis](APSAA/README.md) | 31 | 已适配事件窗口；没有 EEG 人工睡眠时长，不能据此直接计算标准整夜 AHI。质量候选仍待训练准入终审。 |
 | [BIDMC PPG and Respiration Dataset](DC-6ec1703b13bd/README.md) | 0 | 53 段 ICU 短记录已下载；缺气流/双呼吸带及人工呼吸暂停起止；部分标记序列异常 |
 | [Bitbrain Open Access Sleep dataset](BOAS/README.md) | 0 | 20 夜原件核验，19 夜双气流、12 人；缺人工呼吸事件，完整训练去重待办 |
+| [BreathMetrics author humanAirflow example vector](BREATHMETRICS_SAMPLE/README.md) | 0 | 660001点作者呼吸样例已逐点解码；样例未给设备/单位/人员身份或标注，不计独立临床记录 |
 | [CapnoBase IEEE TBME Respiratory Rate Benchmark](DC-7a3f51a8413a/README.md) | 0 | 42 例全量原件已核；参考轴偏移，0133 重复吸气及 5 个无穷大 RR，原件再托管待核 |
 | [Cardiorespiratory DB v3](CARDIORESPIRATORY_DB_V3/README.md) | 0 | 原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件 |
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](neonatal_robin/README.md) | 0 | 新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。 |

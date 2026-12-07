@@ -29,3 +29,5 @@ p = read_processed('data/Processed_Dataset/ProcessedData_Subject40.csv')
 ```
 
 原件采用CC BY 4.0，保留作者README、许可及未修改文件。[原件清单](PAYLOADS.json) · [许可](data/LICENSE.txt) · [逐记录审计](../../catalog/two_tier/round025/PEEP_native_audit.json) · [旧文件复用](../../catalog/two_tier/round025/PEEP_EXISTING_RECORD_RESTORATION.json) · [读取器](../../scripts/peep_native_reader.py) · [历史排除证据](metadata.json)
+
+[公开文件体回读](../../catalog/two_tier/round025/PUBLIC_BODY_READBACK.json)：固定提交6c0b6652的3个完整文件匿名下载后核官方SHA256通过，包含复用的1号处理表及80号原始/处理表。

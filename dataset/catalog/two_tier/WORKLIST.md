@@ -14,11 +14,10 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round025](round025/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round026](round026/README.md)。每个批次是检查点，不是停工点。
 
-1. **BREATHMETRICS_SAMPLE**：Inspect actual sample_data.mat, distinguish measured human trace from simulated/rodent examples, verify clock and labels; no assumed dataset license or clinical events.
-2. **STANFORD_OLFACTORY_2026**：Keep paper-level processed-only lead; do not repeat unchanged failing route or claim full-session original data public.
-3. **PRIMARY_ACQUISITION_SEARCH**：Continue primary paper supplements and non-GitHub sources; skip existing DOI identities and unchanged documented access holds before transferring data.
+1. **PUPIL_RESP_OSF_NK7ZH**：Inspect first experiment container before any expansion; raw data require request per paper, public-share files are preprocessed. If actual waveforms exist, fixed first/middle/last participants within disclosed container; retain whole-release pilot incomplete.
+2. **PRIMARY_ACQUISITION_SEARCH**：Continue small primary human airflow and acquisition-condition sources; provenance, waveform versus feature distinction, and known DOI/hold checks before bulk downloads.
 
 ## 运行与发布状态
 
