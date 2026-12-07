@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Mandeep-codes/SRIP_AI_Health](../GITHUB-Mandeep-codes_SRIP_AI_Health/README.md) | 来源或模型适配证据未完成核查 |
 | [Mandibular Movements are a Reliable Noninvasive Alternative to Esophageal Pressure for Measuring Respiratory Effort in Patients with Sleep Apnea Syndrome](../PRIMARY285_NAMUR_2022_PES_MOVEMENT/README.md) | 来源或模型适配证据未完成核查 |
 | [MANIKANDAN-17K/SleepApneaModel](../SOURCE_MANIKANDAN-17K_SleepApneaModel/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [manthansharma6767/Sleep-Disorder](../SOURCE_manthansharma6767_Sleep-Disorder/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [OpenNeuroDatasets-JSONLD/ds005555](../GH146-BOAS_JSONLD/README.md) | 没有合适的精确人工呼吸事件标签；包含别名/重复发布，不能计新增记录 |
 | [OpenNeuroDatasets-JSONLD/ds008108](../SOURCE_OpenNeuroDatasets-JSONLD_ds008108/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenNeuroDatasets/ds004733](../SOURCE_OpenNeuroDatasets_ds004733/README.md) | 来源或模型适配证据未完成核查 |
+| [Oral Sensorimotor Function and Polysomnographic Parameters in Obstructive Sleep Apnea: A Scoping Review](../OSF_QWV2Z/README.md) | 来源或模型适配证据未完成核查 |

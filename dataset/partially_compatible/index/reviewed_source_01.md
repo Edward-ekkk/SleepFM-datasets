@@ -13,7 +13,6 @@
 | [240548/ApneaDetection](../GITHUB_240548_ApneaDetection/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [28ishaan/apneaECG](../GITHUB_28ishaan_apneaECG/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [40 Hz visual stimulation during sleep: Hainke et al. Gamma-Sleep](../OSF_GAMMA_SLEEP_GQ73D/README.md) | 通道不齐或没有四通道发布证据 |
-| [43 pediatric PPG and airflow segments](../SLEEP_PPG43/README.md) | 通道不齐或没有四通道发布证据 |
 | [50 PSG and audio recordings for sleep apnea research, Shenzhen](../SHENZHEN_PSG_AUDIO50/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [64-Channel Nap Polysomnography EEG-EOG-EMG](../DC-1d7852a3e4e3/README.md) | 通道不齐或没有四通道发布证据 |
 | [6aghayeq/sleepecg](../SOURCE_6aghayeq_sleepecg/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -154,3 +153,4 @@
 | [Best Apnea Interventions in Research](../BESTAIR/README.md) | 来源或模型适配证据未完成核查 |
 | [bethalianovike/RBD-Sleep-Detection](../SOURCE_bethalianovike_RBD-Sleep-Detection/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [bharathh1510/Sleep_Stage_Analysis](../bharathh1510_Sleep_Stage_Analysis/README.md) | 通道不齐或没有四通道发布证据 |
+| [BIDSLabUMass/SLAMSS-IFS](../GITHUB-BIDSLabUMass_SLAMSS-IFS/README.md) | 来源或模型适配证据未完成核查 |

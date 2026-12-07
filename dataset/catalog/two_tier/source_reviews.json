@@ -371,5 +371,32 @@
       "strict_training_nights_added": 0
     },
     "readme_markdown": "# 三种可穿戴呼吸带：RIP、PZT、Force\n\n**部分符合：原始包完整下载，104 个参与者文件全部读取；发现人员 ID 和人群标签各有一处需要暂停使用，不能直接作为当前 TimeBase 的四通道睡眠数据。**\n\n[Zenodo 原始来源](https://zenodo.org/records/22101287) · DOI 10.5281/zenodo.22101287 · CC-BY-4.0，无需申请。作者 Reem Alsagri、Neil M. White、Adriana Wilde、Katayoun Farrahi、Dushianthan Ahilanandan，来自英国南安普顿大学及大学医院。\n\n作者报告 104 名成人：53 名无症状志愿者、51 名接受呼吸检查的患者。实验包括正常呼吸、控制呼吸、朗读、行走和肺量计动作；不是整夜 PSG。作者说明列出 RIP 感应带、PZT 压电带、Force 张力带及 EasyOne PC/医院肺量计参考。本次实际原始工作表只有三条带信号，未核到逐点肺量计流量/容积波形，不能把说明里的参考仪器当作已经取得第四路。\n\n| 项目 | 实际核查结果 |\n|---|---|\n| 原件 | Dataset updated.zip，56,902,165 字节，作者 MD5、整包及每个工作簿 CRC 通过 |\n| 记录范围 | 53 个 A_P 文件、51 个 P_P 文件，104 个原始工作簿全读；每个文件三路信号，不按传感器数增加记录 |\n| 时间轴 | 作者给出 10 Hz；工作表无独立时间戳，保留行号和名义时间，不能证明设备无掉点或任务间无间隔 |\n| 名义时长 | 479.5–3132.2 秒；不是已证实的连续真实时长，也不是可监督睡眠时长 |\n| 波形 | 三路数值均有限，原始行号连续；完整三路数组未发现完全重复，不代表不存在异常波形 |\n| 文件格式问题 | A_P_52 的 Task 写成 Tasl；P_P_21 的 Label 写成 label。读取器只对这两份已核文件做显式字段映射，原件不改 |\n| 人员问题 | A_P_23 的 ID 列出现 12,600 个不同值，与单人文件名不一致；保留该列，不能据此生成 12,600 人或直接确认人员分组 |\n| 人群问题 | A_P_39 的 Label 列全部缺失；不能用目录名静默补成源头真值 |\n| 任务标签 | 保留原始任务字符串，包括多余空格；分组 0/1 指无症状/患者，不是呼吸暂停阴性/阳性 |\n| 准入 | 缺气流、SpO2、独立胸腹组合和人工睡眠呼吸事件；严格训练新增、事件监督窗口均为 0 |\n\n## 原件与读取\n\n`data/Dataset updated.zip` 保存作者整个发布包，Git LFS 提供实际内容；[文件与哈希](PAYLOADS.json)。作者 MATLAB 分析脚本只作为来源文件保留，没有执行。\n\n```python\nfrom dataset.scripts.three_belt_native_reader import read_three_belt\nr = read_three_belt(\n    'dataset/partially_compatible/THREE_BELT_RESPIRATION/data/Dataset updated.zip',\n    'Dataset updated/Raw Data/Asymptomatic_Participants/A_P_1.xlsx')\n```\n\n返回原始三路数值、人员列、任务列、人群列和名义行时钟，不插值、不补血氧、不构造睡眠事件。当前适合三种带传感器和活动条件比较；按人员/人群进行分析前，须排除或另核两份身份/标签有疑点的文件。文件名归组不等于完整训练集去重，跨研究同人和局部波形重叠尚未排除。\n\n[104 个文件逐条审计](../../catalog/two_tier/round004/THREE_BELT_full_native_audit.json) · [读取器](../../scripts/three_belt_native_reader.py) · [返回目录](../README.md)\n"
+  },
+  "SLEEP_PPG43": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round005",
+      "existing_records_recovered": 43,
+      "new_acquisition_records": 0,
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# Sleep PPG43：儿童 PPG 与口鼻压力片段\n\n**部分符合：此前已取得的原始 MAT 已恢复到本库，43 个片段全部读取；这是原件恢复，不是新增 43 个成人睡眠夜。**\n\n[Figshare 原始来源](https://doi.org/10.6084/m9.figshare.6683807.v2) · [论文](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.00948/full)。发布者 Parastoo Dehkordi。原始采集时保存的官方元数据为 CC-BY-4.0；当前 API 许可字段为空。本库复用已经持有、哈希相同的许可副本，保存[原始许可证据](../../catalog/two_tier/round005/SLEEP43_original_acquisition_provenance.json)，不将当前空字段描述为新授权。\n\n论文报告 BC Children's Hospital 的 43 名儿童接受睡眠检查，使用 Embla Sandman S4500 PSG，并有额外 Phone Oximeter 采集。公开文件是选出的 PPG 与口鼻压力数组，未包含完整 PSG。原始研究采样设置与发布数组的采样率不同，读取器采用文件中的 10 Hz。\n\n| 项目 | 文件核查结果 |\n|---|---|\n| 原件 | sleepData.mat，12,258,769 字节；发布 MD5 与本地 SHA256 核对通过 |\n| 片段 | subject1–subject43；每段两路各 12,600 点，文件 fs=10 Hz，数组跨度 1,260 秒（21 分钟） |\n| 描述差异 | 论文称约 20 分钟；保留实际数组和原采样率，不静默裁成 20 分钟 |\n| 缺少输入 | 没有公开实测 SpO2、胸带、腹带，不能直接填入 TimeBase 四路输入 |\n| 标签 | 有 PPG SQI、气流 artifact、呼吸频率参考；没有可区分的 apnea/hypopnea 起止真值 |\n| artifact 的含义 | 论文把暂停、低通气也列入气流 artifact；18 个片段包含此标记，不能将它当成纯粹掉线标签或独立呼吸事件标签 |\n| 窗口参考 | 每段 winRR 有 40 个值，但未核清逐值时间轴，读取器不补造窗口时间 |\n| 去重 | 43 组完整 PPG+气流数组未发现完全相同；未完成完整训练集及局部重叠核查 |\n| 准入 | 儿童短片段、缺通道与事件真值；新增严格训练夜、事件监督窗口均为 0 |\n\n## 原件和读取\n\n`data/sleepData.mat` 通过 Git LFS 保存实际文件；[文件清单](PAYLOADS.json)。适合 PPG/压力呼吸信息与信号质量的辅助研究；不能直接据此计算整夜 AHI。\n\n```python\nfrom dataset.scripts.sleep_ppg43_native_reader import read_sleep_ppg43\nr = read_sleep_ppg43('dataset/partially_compatible/SLEEP_PPG43/data/sleepData.mat', 'subject1')\n# 原始 artifact 保存在 airflow_mixed_artifact_mask；apnea_event_truth 为 None。\n```\n\n[43 段逐条核查](../../catalog/two_tier/round005/SLEEP43_native_audit.json) · [读取器](../../scripts/sleep_ppg43_native_reader.py) · [返回目录](../README.md)\n"
+  },
+  "DC-7a3f51a8413a": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "3 个原始病例已下载读取；参考轴偏移待核、无完整四通道/睡眠事件，原件再托管待核"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round005",
+      "new_acquisition_records": 3,
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# CapnoBase IEEE TBME Respiratory Rate Benchmark\n\n**部分符合：固定抽取的 3 个原始病例已下载并读取，存在参考时间轴疑点；尚未将全部 42 个病例描述为已核查。**\n\n[Borealis 官方来源](https://doi.org/10.5683/SP2/NLB8IT)。发布者 Walter Karlen、J. Mark Ansermino、Guy A. Dumont。该来源是麻醉监护中的 CO2、ECG、PPG 呼吸频率基准，包含儿童与成人，不是整夜睡眠暂停数据库。\n\n原站无需申请可下载，采用自定义使用条款；[官方条款与文件清单快照](../../catalog/two_tier/round005/CAPNOBASE_RR_source_manifest.json)允许研究、比较和结果验证，禁止尝试识别受试者。捕获条款未明确授予本库原件再托管权，因此原件保存在本地研究缓存，GitHub 提供读取代码、核查结果及官方直链；不声称原件已经上传本库。\n\n| 项目 | 三份原件核查结果 |\n|---|---|\n| 固定抽样 | 按文件名排序首、中、末：0009_8min、0128_8min、0370_8min；抽样不按波形或指标好坏选择 |\n| 波形 | CO2、ECG、pleth 各 144,001 点，300 Hz，末样本时间 480 秒；保留首尾端点 |\n| 标签 | 吸气/呼气位置、心搏位置、部分伪影位置；无睡眠分期或暂停/低通气事件真值 |\n| 空数组 | MATLAB_empty 数组正确解为空，不能把内部 [0,0] 表示当成两个有效标注 |\n| 时间疑点 | 三例发布 RR 横轴等于后一个吸气样本位置/300 + 16 秒，部分超出末样本；RR 数值与吸气间距计算一致 |\n| 解释范围 | 16 秒是测得的数值关系，不等于已解释的生理延迟；不自动平移，样本索引起点仍待核 |\n| 去重 | 三例整组波形未发现完全相同；完整训练集去重未完成 |\n| 四通道/准入 | CO2 不能补足气流、SpO2、胸腹四路；新增严格训练夜、事件监督窗口均为 0 |\n\n## 下载和读取\n\n[已下载文件与官方链接](../../catalog/two_tier/round005/CAPNOBASE_download_manifest.json)记录每个文件发布 MD5 核对与 SHA256。将官方 MAT 下载至自己的研究目录后：\n\n```python\nfrom dataset.scripts.capnobase_native_reader import read_capnobase\nr = read_capnobase('your_research_cache/0009_8min.mat')\n# reference_series 保留发布横轴；不自动减去 16 秒，不制造暂停标签。\n```\n\n同站另一条目“8-minute (long)”出现重合病例编号。不同 DOI、不同文件 MD5 均不能证明人员独立，不将这两条目直接累加为独立队列。这里只核对原站去标识化发布编号，不作个人身份识别。\n\n[逐例原件核查](../../catalog/two_tier/round005/CAPNOBASE_native_audit.json) · [来源版本对照](../../catalog/two_tier/round005/CAPNOBASE_long_vs_RR_identity.json) · [读取器](../../scripts/capnobase_native_reader.py) · [返回目录](../README.md)\n"
   }
 }

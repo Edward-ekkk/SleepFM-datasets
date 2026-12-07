@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [vidhimishra2007/AI-for-Health](../SOURCE_vidhimishra2007_AI-for-Health/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [vinay200523/AI-Health-SRIP-2026](../SOURCE_vinay200523_AI-Health-SRIP-2026/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [vinibfranc/mysleep_app](../SOURCE_vinibfranc_mysleep_app/README.md) | 来源或模型适配证据未完成核查 |
 | [vinuni-vishc/MPCNN-Sleep-Apnea](../GITHUB_vinuni-vishc_MPCNN-Sleep-Apnea/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |

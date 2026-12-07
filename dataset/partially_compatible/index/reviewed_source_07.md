@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [RezaSadeghiWSU/nsrr](../SOURCE_RezaSadeghiWSU_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [RF polysomnography respiration study, 20 source days](../RF_PSG20/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [RGGPiva/respiratoryEvents](../GITHUB-RGGPiva_respiratoryEvents/README.md) | 来源或模型适配证据未完成核查 |
 | [RichieLiu1986/SciFairPPG](../SOURCE_RichieLiu1986_SciFairPPG/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -154,3 +153,4 @@
 | [SlumberNet: Deep learning classification of sleep stages using residual neural networks](../ZENODO_7899654/README.md) | 来源或模型适配证据未完成核查 |
 | [SMART_MATTRESS_COVER](../SMART_MATTRESS_COVER/README.md) | 通道不齐或没有四通道发布证据 |
 | [Smartphone OSA screening longitudinal study](../SNOREFOX_SCREENING_3364/README.md) | 来源或模型适配证据未完成核查 |
+| [smAsifHossain/somnisignal](../SOURCE_smAsifHossain_somnisignal/README.md) | 包含别名/重复发布，不能计新增记录 |

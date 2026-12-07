@@ -57,30 +57,25 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-06",
   "execution_status": "RUNNING_CONTINUOUS_COLLECTION",
-  "current_round": "round005/WORKLIST.json",
+  "current_round": "round006/WORKLIST.json",
   "application_goal_status_observed": "paused",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round004/SUMMARY.json",
+  "latest_completed_round": "round005/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "SLEEP_PPG43",
-      "action": "Reuse already held original MAT and original acquisition license evidence; no duplicate download. Build partial reader and recover files."
+      "source": "CAPNOBASE_RR",
+      "action": "Acquire remaining 39 original MAT files for research, preserving 3 existing pilots and source reference axes; do not rehost raw under unclear custom terms."
     },
     {
       "priority": 2,
-      "source": "FIGSHARE_BCG32_and_CAPNOBASE",
-      "action": "Verify original rights and payload availability first; only research-useful bounded pilots, no assumption from missing current license metadata."
+      "source": "FIGSHARE_BCG32",
+      "action": "Use captured original CC-BY metadata and range-based ZIP extraction for fixed respiration pilots; avoid 1.6 GB full download on low disk."
     },
     {
       "priority": 3,
-      "source": "DCSM",
-      "action": "Reuse existing server originals when established SSH becomes available; do not redownload 153 GB."
-    },
-    {
-      "priority": 4,
-      "source": "new_paper_institutional_sources",
-      "action": "Continue discovering independent original releases, identity check before pilots."
+      "source": "ZENODO_RESPIRATION_NEW",
+      "action": "Check 19115193 latest version and 19235325 source identity, rights and actual reference waveform availability, then bounded originals."
     }
   ],
   "deferred_for_new_evidence": [
@@ -105,5 +100,5 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round004/SUMMARY.json"
+  "latest_checkpoint": "round005/SUMMARY.json"
 }

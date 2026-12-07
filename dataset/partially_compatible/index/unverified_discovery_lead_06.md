@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Multiversal Harmonic Topologies: Photonic Chern Fields, Subspace QID Lattices, and Recursive Mirrorverse Glyphics in the Expanded UCH-HSTR Framework](../DC-cde4a13c34a1/README.md) | 来源或模型适配证据未完成核查 |
 | [Muse EEG Subconscious Decisions Dataset](../DC-d9e0d6c5ded6/README.md) | 来源或模型适配证据未完成核查 |
 | [Muse Sleep-Onset EEG — EEG/EMG Foundation Challenge 2026, Track 03](../DC-7f9fa6fc2c9e/README.md) | 来源或模型适配证据未完成核查 |
 | [Music Streams Labelled with Listening Situation - [User/Track/Device/Situation] Dataset](../DC-bbe0fc47b744/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Recursive Sentience: The ΞNet Codex. PARADOX](../DC-b37def9dfad8/README.md) | 来源或模型适配证据未完成核查 |
 | [Recursive Symbolic Entrainment: A Unified Model for Sensory-Conscious Modulation through XNET and CHE-AI Harmonic Feedback Systems](../DC-c92545b5d404/README.md) | 来源或模型适配证据未完成核查 |
 | [Recursive Thoughtforms and Subspace Dream Lattices](../DC-43056a39d2bf/README.md) | 来源或模型适配证据未完成核查 |
+| [Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring](../DC-cf623a4476fa/README.md) | 来源或模型适配证据未完成核查 |

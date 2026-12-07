@@ -91,7 +91,6 @@
 | [CalciumImaging](../github_450059696/README.md) | 来源或模型适配证据未完成核查 |
 | [Caloric Intake in Adolescents using a Forced Desynchrony Design Version 1](../DC-16ded5d644a8/README.md) | 来源或模型适配证据未完成核查 |
 | [CAN-STEESS](../DC-c80c3271ff2d/README.md) | 来源或模型适配证据未完成核查 |
-| [CapnoBase IEEE TBME Respiratory Rate Benchmark](../DC-7a3f51a8413a/README.md) | 来源或模型适配证据未完成核查 |
 | [Capturing sleep–wake cycles by using day-to-day smartphone touchscreen interactions](../DC-1cc6c2bf5f43/README.md) | 来源或模型适配证据未完成核查 |
 | [Cardiac Interoceptive Prediction in Humans and Large Language Models: Behavioral, ECG, and Simulated Data from a Heartbeat Expectation-Violation Task 人类与大语言模型的心脏内感受预测：心跳预期违背任务的行为、心电与模拟实验数据](../DC-1c2252f22106/README.md) | 来源或模型适配证据未完成核查 |
 | [CARDIOMETABOLIC RISK CLUSTERING AND EARLY BLOOD PRESSURE ELEVATION IN YOUNG ADULTS: IMPLICATIONS FOR PRIMARY PREVENTION](../DC-fba4d1f3d070/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [CST-CReST longitudinal dataset](../DC-9b2d19c12fa1/README.md) | 来源或模型适配证据未完成核查 |
 | [Cuff-less Blood Pressure Measurement based on Four-wavelength PPG Signals](../DC-5bb74e473814/README.md) | 来源或模型适配证据未完成核查 |
 | [Customer Purchase Prediction](../github_984841379/README.md) | 来源或模型适配证据未完成核查 |
+| [Daily adolescent sleep, Mexico 2019 [dataset]](../DC-3e6a0049f681/README.md) | 来源或模型适配证据未完成核查 |

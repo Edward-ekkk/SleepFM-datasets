@@ -14,12 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round004](round004/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round005](round005/README.md)。每个批次是检查点，不是停工点。
 
-1. **SLEEP_PPG43**：Reuse already held original MAT and original acquisition license evidence; no duplicate download. Build partial reader and recover files.
-2. **FIGSHARE_BCG32_and_CAPNOBASE**：Verify original rights and payload availability first; only research-useful bounded pilots, no assumption from missing current license metadata.
-3. **DCSM**：Reuse existing server originals when established SSH becomes available; do not redownload 153 GB.
-4. **new_paper_institutional_sources**：Continue discovering independent original releases, identity check before pilots.
+1. **CAPNOBASE_RR**：Acquire remaining 39 original MAT files for research, preserving 3 existing pilots and source reference axes; do not rehost raw under unclear custom terms.
+2. **FIGSHARE_BCG32**：Use captured original CC-BY metadata and range-based ZIP extraction for fixed respiration pilots; avoid 1.6 GB full download on low disk.
+3. **ZENODO_RESPIRATION_NEW**：Check 19115193 latest version and 19235325 source identity, rights and actual reference waveform availability, then bounded originals.
 
 ## 运行与发布状态
 
