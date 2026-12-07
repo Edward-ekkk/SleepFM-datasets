@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round008](round008/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round009](round009/README.md)。每个批次是检查点，不是停工点。
 
-1. **MARSH**：Download official thermistor/impedance/ECG/PPG release; inspect native clocks and breath-mark provenance, recover useful previously excluded data.
-2. **RESPIRATION_PERCEPTUAL_REVERSALS**：Inspect Zenodo 17868201 primary metadata and smallest fixed pilots; distinguish native respiratory waveforms from processed behavioral arrays.
-3. **PRIMARY_SOURCE_SEARCH**：Continue paper/institutional search for real acquisition faults, paired airflow, or independently scored sleep events; screen before bulk download.
+1. **RSA_TOOLBOX_HUMAN**：Download CC-BY human nasal respiration/ECG original excerpts; verify actual 15 records, 1 kHz clock and native numeric columns; keep rat data separate.
+2. **SONATA**：Inspect 2.37 GB official ZIP via bounded range or author per-file release; select three respiration examples before bulk and within available disk.
+3. **NEURAL_BREATHING**：Check whether deposited results contain original respiratory waveforms; do not substitute statistics/maps for raw recordings.
 
 ## 运行与发布状态
 

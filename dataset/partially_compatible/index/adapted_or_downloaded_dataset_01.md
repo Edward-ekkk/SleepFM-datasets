@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| ['MARSH' - respiratory signal repository](../DC-f010c851ca7e/README.md) | 29 条热敏/阻抗等原件已核；缺模型四路和临床事件，标注时基 HOLD |
 | [43 pediatric PPG and airflow segments](../SLEEP_PPG43/README.md) | 43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值 |
 | [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](../FIGSHARE_BCG32_212NIGHTS/README.md) | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |
 | [A dataset of heart rate variability and respiratory activity during paced and free breathing](../DC-77a9655da58b/README.md) | 全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件 |
@@ -20,6 +21,7 @@
 | [Controlled CPAP pressure flow and circumference](../CPAP_CIRCUMFERENCE30/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](../pediatric_psg9/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](../DC-2014db51eba6/README.md) | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
+| [lisa-st19/dataset-bistable-resp](../GH_1112971838/README.md) | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |
 | [MIT-BIH Polysomnographic Database](../MITBIH_PSG/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |
 | [Nasal Holter97: Humans have nasal respiratory fingerprints](../NASAL_HOLTER97/README.md) | 3 人连续双鼻孔压力及睡眠子片段已读；无四通道/事件，名义时钟与平台段机制待核，原件再托管待核 |
 | [Nonlinear method to assess autonomic modulation during controlled breathing: summary table only](../CONTROLLED_BREATHING_STATS/README.md) | 原始发布汇总表已取得；无波形/时间轴，不能作为原始训练样本 |

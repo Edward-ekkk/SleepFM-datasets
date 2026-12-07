@@ -1,36 +1,37 @@
-# 'MARSH' - respiratory signal repository
+# MARSH — respiratory signal repository
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：29 个来源记录、233 个波形及配套原件全部下载核验；有真实热敏气流，缺模型要求的 SpO2/胸腹带及人工呼吸事件，峰值标注的时钟存在待核问题。**
 
-| 项目 | 当前记录 |
+[Zenodo 原件](https://zenodo.org/records/3673924) · DOI 10.5281/zenodo.3673924 · [Tampere University 论文入口](https://researchportal.tuni.fi/en/publications/fusion-enhancement-for-tracking-of-respiratory-rate-through-intri/)。Mikko Pirhonen、Antti Vehkaoja，CC-BY-4.0，无需申请。
+
+| 项目 | 实际核查 |
 |---|---|
-| 来源标识 | `DC-f010c851ca7e` |
-| 条目类型 | `non_dataset_or_derivative_search_hit`；不是独立队列数量证明 |
-| 尚缺条件 | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 采集用途 | 健康年轻成人的呼吸率研究，包含不同呼吸频率；不是整夜睡眠呼吸暂停队列 |
+| 下载完整性 | 官方 MARSH.rar 142,835,384 字节，发布者 MD5 和本地 SHA256 核验；233 个数据/说明文件均已提取并逐文件记录 SHA256 |
+| 原生模态 | ECG、阻抗呼吸 IP、面罩热敏 NASAL、PPG；四种信号不等于模型所需的气流、SpO2、胸带、腹带 |
+| 记录单位 | 29 个四位来源 ID，全部四路数组可读且值有限；同一来源的模态和标注不增加记录数 |
+| 采样说明 | 论文报告 IP 250 Hz、PPG 500 Hz；MAT 本身没有频率或时间向量，本轮没有充分证据为 ECG/NASAL 的原生率和标注时基赋值 |
+| 参考时长 | 按论文 PPG 频率计算，记录名义时长 448.762–1011.148 秒；不是睡眠时长或有效事件监督时长 |
+| 标签 | ECG R 峰、IP/NASAL 呼吸峰位置；IP 参考峰在论文中描述为算法识别后人工修正，不是 apnea/hypopnea 起止 |
 
-## 来源与访问
+## 标注与时钟限制
 
-- [来源入口 1](https://zenodo.org/record/3673924)
+20/29 个 ECG 标记表存在超过对应 ECG 数组长度的值，按 0 或 1 起始索引检查均不能全部落在波形内。0005、2655、5757 的 IP 标记以及 0048 的 NASAL 标记有不递增项，读取器原样保留，不静默排序、去重或截断。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+27 个记录的 NASAL 标记最大位置接近 IP 数组长度，8000 和 8722 则接近约四倍长度；这提示不同标注时基，但仅凭比值不能证明正确转换。所有标注到秒的换算保持 HOLD，不统一除以某个频率，也不通过改标签来凑有效监督。
 
-## 通道、标签、时间轴和可用性
+29 个完整四路数值组合没有精确重复；不代表已排除同人、裁剪/时移或完整训练集重叠。当前用途为原生热敏/阻抗/PPG 信号研究；事件监督窗口、严格训练夜新增均为 0，没有运行 TimeBase 或 AHI 评估。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 文件与读取
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+所有原件在 data/，Git LFS 保存内容；[逐文件清单](PAYLOADS.json)。
 
-## 已有逐项结论
+```python
+from dataset.scripts.marsh_native_reader import read_marsh_native
+r = read_marsh_native('dataset/partially_compatible/DC-f010c851ca7e/data', '0005')
+thermal = r['signals']['NASAL']
+# source_peak_positions 原样返回；annotation_time_seconds 为 None。
+# 不拼成模型四通道，不自动对齐不同长度的通道。
+```
 
-- **outside_sleep_scope**：No sleep/apnea/drowsiness terms found in official title/description; review only for general signal pretraining.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[29 条逐条核查](../../catalog/two_tier/round009/MARSH_native_audit.json) · [读取异常保留验证](../../catalog/two_tier/round009/MARSH_reader_checks.json) · [官方获取回执](../../catalog/two_tier/round009/MARSH_download_manifest.json) · [来源身份](metadata.json)

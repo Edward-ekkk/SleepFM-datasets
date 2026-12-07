@@ -131,7 +131,6 @@
 | [LifeSnaps Fitbit longitudinal dataset](../LIFESNAPS/README.md) | 通道不齐或没有四通道发布证据 |
 | [lilFlibby/apneaProject](../GITHUB_lilFlibby_apneaProject/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [LINGESH-7/sleep-apnea-audio-raw](../SOURCE_HF_LINGESH-7_sleep-apnea-audio-raw/README.md) | 通道不齐或没有四通道发布证据 |
-| [lisa-st19/dataset-bistable-resp](../GH_1112971838/README.md) | 来源或模型适配证据未完成核查 |
 | [littlecat1988/Polysomnography](../SOURCE_littlecat1988_Polysomnography/README.md) | 访问或资质条件未满足 |
 | [lkorczowski/Tinnitus-n-Sleep](../SOURCE_lkorczowski_Tinnitus-n-Sleep/README.md) | 来源或模型适配证据未完成核查 |
 | [LODE](../DREAM_SET_3/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Maintenance of Wakefulness Test recordings](../MWT/README.md) | 通道不齐或没有四通道发布证据 |
 | [Man-on-the-Run/ApneaApp](../GITHUB_Man-on-the-Run_ApneaApp/README.md) | 来源或模型适配证据未完成核查 |
 | [mandavi-singh/AI-Health](../SOURCE_mandavi-singh_AI-Health/README.md) | 来源或模型适配证据未完成核查 |
+| [Mandeep-codes/SRIP_AI_Health](../GITHUB-Mandeep-codes_SRIP_AI_Health/README.md) | 来源或模型适配证据未完成核查 |
