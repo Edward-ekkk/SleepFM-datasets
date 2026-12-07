@@ -635,20 +635,21 @@
     "readme_markdown": "# VitaStress — wearable stress experiment pilot\n\n**部分符合：已取得 3 名参与者的 15 个原始 CSV 导出，并核对时轴与任务标签；不具备当前模型的四通道和人工呼吸事件。**\n\n[Zenodo v1.1](https://zenodo.org/records/22206150) · [作者 GitHub v1.1](https://github.com/paulvincenz/VitaStress/tree/v1.1)。Schreiber、Cinar、Mackert、Burbach、Maleshkova，Helmut Schmidt University 等；全库说明为 21 人的实验室压力任务。固定提交 d3d308cffe4bfe95a17a406cfdf90ac54e6cab5b 与 v1.1 标签一致，不把 GitHub 与 Zenodo 算两个队列。\n\n| 项目 | 实测结果 |\n|---|---|\n| 抽样 | 21 个原 UUID 排序首/中/末，取 0a73…、87bf…、f951…；每人 bioz、activity、emography、rr_interval、annotation 各一份 |\n| 采集条件 | Corsano 腕部设备；基线、身体活动、认知任务、公开演讲等阶段。没有夜间 PSG |\n| bioz 时间轴 | 正常步长 40 ms（25 Hz），三条跨度约 90、84.25、90 分钟；分别 10、6、10 个超过 60 ms 的间隔，最大 10.04、16.04、13.04 秒 |\n| 信号语义 | bioz 字段为 metric_id=0x3d 的原值，不能仅凭名称认定为呼吸波形；rr_interval 是心搏间期 |\n| 呼吸/血氧字段 | activity 每人 180 行，包含设备计算 respiration_rate、spo2 和质量字段；大量 0/缺失，不能视为连续原生气流，也不据此诊断暂停 |\n| 标签 | 53、51、65 个时间标记是任务和备注；前两人各有 1 个标记超出 bioz 时段。没有临床呼吸事件或睡眠分期 |\n\n三个 bioz 全数组没有精确重复，时间均单调；保留实际缺口、空字段、原阶段名称和来源日期。发布日期值落在 2035 年，本库不假设它是真实采集日，也不擅自平移日历或校准设备。时间缺口可以研究数据不连续，不能直接称为已确认的硬件掉线。\n\n新增已取得参与者抽样为 3，严格训练夜、临床事件监督窗口均为 0；完整训练集去重未完成。没有运行 TimeBase。\n\n## 许可和读取\n\nZenodo 元数据标 CC-BY-4.0，但相同版本作者 README 写 **CC-BY-NC-4.0**。本库保留作者非商业限制及完整说明，不把它改写为无限制许可。[作者说明](data/AUTHOR_README.md)。原始 15 个 CSV 均验证 Git blob 哈希及 SHA256；data/ 保留原 UUID 层级。\n\n```python\nfrom dataset.scripts.vitastress_native_reader import read_vitastress_csv\n# r = read_vitastress_csv('...原始 CSV 路径...')\n# 返回原始行和精确微秒时间；不插值，不自动生成睡眠或呼吸标签。\n```\n\n[逐文件时钟和数值核查](../../catalog/two_tier/round011/VITASTRESS_native_audit.json) · [原件清单](PAYLOADS.json) · [来源身份](metadata.json)\n"
   },
   "DC-acb04cc12c51": {
-    "entry_kind": "reviewed_source",
+    "entry_kind": "adapted_or_downloaded_dataset",
     "reason_labels": [
-      "已确认公开老年人智能背心原始数据来源；大包原件尚未下载"
+      "30 个背心原始文件已取得，3 条完整数值抽样已核；无气流/血氧/独立腹带及临床事件"
     ],
     "latest_review": {
-      "date": "2026-12-06",
-      "round": "catalog/two_tier/round011",
+      "date": "2026-12-07",
+      "round": "catalog/two_tier/round012",
       "evidence": [
-        "WWBS_primary.json"
+        "WWBS_download_manifest.json",
+        "WWBS_native_audit.json"
       ],
       "strict_training_nights_added": 0,
       "full_training_dedup_completed": false
     },
-    "readme_markdown": "# WWBS Metrics — older adults smart-vest recordings\n\n**部分符合，来源与下载条件已核；原始数据尚未取得，不能标成已验证实验数据。**\n\n[官方 Zenodo](https://zenodo.org/records/2671608)，DOI 10.5281/zenodo.2671608，CC-BY-4.0，SMARTEX 的 Roberto Orselli 及合作机构。此前的“可能非数据集”搜索判断已纠正。\n\n作者描述为老年人日常活动时穿戴 SMARTEX 智能背心：ECG 250 Hz、胸部 RespPiezo 25 Hz、运动和姿态传感器；每路是时间戳/数值对，另有呼吸率和设备质量指标。描述同时使用 piezoresistive 和 piezoelectric 措辞，尚未靠实际文件/设备说明进一步确认，不能据此写成鼻压或热敏气流。\n\n公开 RAR 为 1086722597 字节，下载无需申请。因当前本地存储有限，先保留固定发布元数据，后续按容量再取得并验证；未确认实际记录数、时间连续性、数值质量或跨来源重复。设备质量值不是人工睡眠事件。原件下载数、严格训练夜和临床监督窗口均为 0。\n\n[发布清单快照](../../catalog/two_tier/round011/WWBS_primary.json) · [来源身份](metadata.json)\n"
+    "readme_markdown": "# WWBS Metrics — older adults smart-vest recordings\n\n**部分符合：完整原始 RAR 已下载，30 个 CSV 在包内保留；固定 3 条已完整读取核查，不能把其余 27 条写成验证通过。**\n\n[Zenodo 官方发布](https://zenodo.org/records/2671608)，Roberto Orselli / SMARTEX 等，CC-BY-4.0。老年人日常活动的智能背心采集，不是鼻气流 PSG。\n\n| 项目 | 核查结果 |\n|---|---|\n| 原件 | 1,086,722,597 字节 RAR，官方 MD5 通过；包含 30 个 CSV，解压总量约 20.05 GB，本库按成员流式读取 |\n| 固定抽样 | 按文件名排序首/中/末：1084.csv、2082.csv、2584.csv；三个成员均完整读完，解压字节数及 SHA256 留存 |\n| 文件格式 | UTF-16、制表符分隔；首行是设备与日期，次行 60 列即 30 路时间/数值对 |\n| 实测呼吸 | RespPiezo 25 Hz；首末点跨度 9217.28、10302.04、20039.96 秒，均有限值、时间递增 |\n| ECG / 时钟 | 官方 ECG 250 Hz、呼吸 25 Hz；原始时戳步长分别 4 和 40，据此按毫秒解释，保留原始 ticks |\n| 不同频率 | 通道按各自序号并排列出；尾部空格是较短通道的填充，不是同一时刻掉线，不能按表格行同步 |\n| 呼吸率 BR | 实际每 15 秒更新，和描述中的 5 秒不同；三条分别有 491/542、6/603、582/1336 个零，不能当人工呼吸事件 |\n| 信号质量 | RespQuality 与 Markers 三条均为空；1084 呼吸有约 197.16 秒连续相同值，不据此断言为已确认硬件削顶 |\n\n胸部传感器在作者描述中同时出现 piezoresistive / piezoelectric 措辞，具体技术未独立认证。该通道不是鼻压或热敏气流；缺少 SpO2、独立腹部呼吸带和人工 apnea/hypopnea，不能直接输入当前 TimeBase 或计算受验证的整夜 AHI。\n\n三条完整呼吸时间/数值数组没有精确重复；跨来源、人员和完整训练集去重尚未完成。30 个文件不是已确认的 30 人或 30 夜。新增严格准入夜、临床监督窗口、旧 1475 池修复、新模型实验均为 0。\n\n## 文件与读取\n\n原始压缩包保留在 data/，通过 Git LFS 分发。[文件与哈希](PAYLOADS.json)。读取器需要 Python、NumPy 和支持 RAR 的 tar；不展开全部 20 GB。\n\n```python\nfrom dataset.scripts.wwbs_native_reader import read_wwbs_channels\nr = read_wwbs_channels(\n    'dataset/partially_compatible/DC-acb04cc12c51/data/WWBS Metrics Datasets.rar',\n    '1084.csv', channels=('RespPiezo', 'BR'))\n# 各通道使用各自时间向量；不自动插值或生成临床标签。\n```\n\n[读取器](../../scripts/wwbs_native_reader.py) · [逐条核查](../../catalog/two_tier/round012/WWBS_native_audit.json) · [官方元数据](../../catalog/two_tier/round011/WWBS_primary.json) · [来源身份](metadata.json)\n"
   },
   "VISIBLE_THERMAL_APNEA_STUDY": {
     "entry_kind": "reviewed_source",
@@ -665,5 +666,37 @@
       "full_training_dedup_completed": false
     },
     "readme_markdown": "# Visible-thermal apnea imaging study\n\n**部分符合、论文线索保留；尚未找到可公开下载的原始数据，实际下载记录为 0。**\n\n[原论文](https://link.springer.com/article/10.1007/s11760-025-03959-2)，Maurya、Zwiggelaar、Chawla、Mahapatra，2025；[机构全文](https://pure.port.ac.uk/ws/portalfiles/portal/101684372/Contactless_apnea_event_detection_using_visible-thermal_imaging.pdf)。\n\n使用 FLIR E60 热像、Logitech C922 可见光相机和 Go Direct 呼吸带，健康志愿者完成正常呼吸、动作/说话和自主屏气。论文中的 apnea 是实验条件下的呼吸停止，不能当作经过整夜 PSG 确认的临床睡眠暂停；热成像也不等于接触式热敏通道。\n\n核对正文链接和作者/标题定向检索后，尚未定位独立原始数据发布。论文报告的 168、58 个采集片段不能计作已下载记录或独立人数。保留来源和未满足条件，只有发现明确的新发布证据才重新开启下载核查；不能据此断言数据永远不公开。\n\n没有模型四通道、原始时轴或训练集去重的实际验证，也未运行模型。\n\n[来源核查](../../catalog/two_tier/round011/VISIBLE_THERMAL_APNEA_review.json) · [来源身份](metadata.json)\n"
+  },
+  "EMOWEAR": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round012",
+      "evidence": [
+        "EMOWEAR_native_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# EmoWear — native chest and wrist sensor pilot\n\n**部分符合：3 人的原生胸带与腕带 ZIP 已取得并核查；没有当前 TimeBase 所需四通道和人工睡眠呼吸事件。**\n\n[Zenodo 官方发布](https://zenodo.org/records/10407279) · [原论文](https://doi.org/10.1038/s41597-024-03429-3)，Rahmani、Symons、Sobhani、Berkvens、Weyn，University of Antwerp / imec，CC-BY-4.0。\n\n| 项目 | 来源和实测结果 |\n|---|---|\n| 全库背景 | 49 人观看情绪视频，另含走路、说话、饮水任务；清醒实验，不是整夜 PSG |\n| 固定抽样 | 原始 BH3 目录排序首/中/末：01-9TZK、25-9VNK、49-9WEW；每人 bh3.zip、e4.zip，共 6 个完整成员 |\n| 胸带原生采集 | Zephyr BioHarness 3：RESP 25 Hz，ECG 250 Hz；CSV 带逐点设备时间戳 |\n| 实际呼吸时长 | 首末点跨度 5200.96、6319.96、7009.96 秒；分别 130025、158000、175250 点 |\n| 时间与数值 | 三条 RESP 步长均 40 ms，ECG 均 4 ms，没有逆序或重复时间；RESP 未出现作者声明的无效哨兵 0 或 16777216 |\n| 腕带 | Empatica E4 BVP 64 Hz，326810、385946、447678 点；仅起点 UTC 与名义采样率，没有逐点实际时钟，BVP 不是 SpO2 |\n| 标注含义 | BH3 Event_Data 是自检、佩戴、算法或按钮日志，不是人工 apnea/hypopnea；BB 是设备估计的呼吸间期且时间列全部为空，不擅自补造事件时间 |\n\n三人原生 RESP/ECG/BVP 的完整数组组合无精确重复；未完成跨队列或完整训练集去重。BH3 本地时钟未声明时区，E4 使用 UTC，**本轮没有强行同步两台设备**。作者另发布的清洗同步版和 MAT 版是同一批采集的衍生版本，未重复计数。\n\n原件来自 6.49 GB raw.zip 的指定完整成员：核对固定发布前后文件 ID/体积/作者校验信息，所有选定成员 CRC 和内部 ZIP 全部 CRC 通过，保存 SHA256；整份父压缩包 MD5 未验证。数值核查覆盖 RESP、ECG、BVP，其他原包模态保留，不宣称逐路标定完成。\n\n本次获得 3 人原生配对片段；严格训练夜、临床事件监督窗口及新模型实验均为 0。缺少实测气流、SpO2、独立腹带和临床呼吸事件，不能直接作为当前模型评估集。\n\n## 文件与读取\n\ndata/ 保留参与者目录和原始两个 ZIP，不重复展开大文件。[原件清单](PAYLOADS.json)。\n\n```python\nfrom dataset.scripts.emowear_native_reader import read_bh3_waveform, read_e4_bvp\nr = read_bh3_waveform('dataset/partially_compatible/EMOWEAR/data/01-9TZK/bh3.zip', 'RESP')\n# 原生设备时轴、原 ADC 值及无效样本掩码；不生成临床事件。\n```\n\n[逐记录核查](../../catalog/two_tier/round012/EMOWEAR_native_audit.json) · [获取依据](../../catalog/two_tier/round012/EMOWEAR_download_manifest.json) · [来源身份](metadata.json)\n"
+  },
+  "RESPIRATOR_TRAINING": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample"
+    ],
+    "latest_review": {
+      "date": "2026-12-06",
+      "round": "catalog/two_tier/round012",
+      "evidence": [
+        "RESPIRATOR_TRAINING_table_audit.json"
+      ],
+      "strict_training_nights_added": 0,
+      "full_training_dedup_completed": false
+    },
+    "readme_markdown": "# Human Respiration Dataset — ventilator control tables\n\n**部分符合、仅参数表：2 个公开 CSV 已下载核验，不是原始 PSG 或原生呼吸波形。**\n\n[Zenodo 来源](https://zenodo.org/records/7324274) · [论文](https://f1000research.com/articles/11-1570/v1)，Pulido Morales、Buitrago Romero、Ardila Sanchez、Yepes-Calderon；CC-BY-4.0。\n\n| 文件 | 实际内容 | 计数边界 |\n|---|---|---|\n| trainingDS.csv | 1000 行 id、hr、ox、pp、ctrl 参数/控制配方 | 论文称来自 Genesis S.A.S 的 ICU 记录；未提供可确认独立人数的 ID，不能计成 1000 人或原始夜 |\n| patientA_30secs.csv | 10 行心率、血氧、压力和控制频率 | 作者描述为一位清醒健康志愿作者的 5 分钟演示，每 30 秒更新；不是连续原始信号 |\n\n两个文件均与作者 MD5 一致，完整行未发现精确重复。没有逐点波形时间戳、睡眠分期或人工呼吸暂停区间。仅凭四个数字字段，不能把它映射为气流、SpO2、胸带、腹带四通道。\n\n可用于了解论文的参数与控制变量，临床效能未在本库验证。原始波形记录、严格训练夜、事件监督窗口、新 TimeBase 实验均为 0；跨源和完整训练集去重未完成。\n\n## 文件与读取\n\n原件在 data/，标准 Python csv.DictReader 即可读取；保留原列名，不把表格行转成生理窗口。\n\n[文件与哈希](PAYLOADS.json) · [表格核查](../../catalog/two_tier/round012/RESPIRATOR_TRAINING_table_audit.json) · [来源身份](metadata.json)\n"
   }
 }

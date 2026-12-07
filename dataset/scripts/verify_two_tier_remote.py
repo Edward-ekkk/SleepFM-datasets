@@ -23,7 +23,7 @@ def main():
         assert size==item['bytes'] and h.hexdigest()==item['sha256'],item['path']
         return {'path':item['path'],'bytes':size,'sha256':h.hexdigest(),'unauthenticated_public_body_verified':True}
     result=[]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
         for value in pool.map(one,selected):result.append(value);print(json.dumps({'public_body_verified':value['path']}),flush=True);dump(output,{'status':'RUNNING' if len(result)<len(selected) else 'PASS_SELECTED_FULL_BODIES','ref':a.ref,'files':result,'scope':'Full body readback for selected files only; LFS push verifies upload of remaining objects.'})
 
 if __name__=='__main__':main()

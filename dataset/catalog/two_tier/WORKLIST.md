@@ -14,15 +14,17 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round011](round011/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round012](round012/README.md)。每个批次是检查点，不是停工点。
 
-1. **EMOWEAR**：Audit fixed native BH3/E4 pilot clocks, respiratory chest belt and event-marker meaning; avoid duplicate synchronized formats.
-2. **RESPIRATOR_TRAINING**：Inspect small author tables and provenance; keep synthetic/control rows separate from physiological originals.
-3. **WWBS_METRICS**：Obtain raw smart-vest archive when local headroom allows, retain capacity and hash guards.
-4. **PUBLIC_RESPIRATION_SEARCH**：Continue paper supplements and institutional repositories; prioritize measured respiration and clear source clocks; retain restricted or partial leads with explicit status.
+1. **SHAFIQ_CHEST**：Confirm nasal thermal/belt mapping, actual MAT event fields and original timing; group four Figshare packages under one cohort.
+2. **MMW_REFERENCE**：Audit fixed three participants and six paired conditions; clinical reference pleth is not SpO2; do not treat instructed apnea as clinical annotations.
+3. **RF_PSG20**：Retain earlier channel evidence; official day08 request failed 403, no unchanged repeated attempts.
+4. **PAPER_AND_INSTITUTIONAL_SEARCH**：Search nasal pressure/thermal, measured thoracic/abdominal respiration and acquisition artifacts in primary paper attachments and official repositories.
 
 ## 运行与发布状态
 
-用户已经要求恢复，以上恢复批次已在本次会话实际执行。应用目标工具仍返回 paused，当前没有恢复/改目标正文接口，因此这里不声称后台自动引擎已经恢复。持久化队列已写入，后续从下一批继续；原模型准入门槛保持不变。
+2026-12-07 实查应用目标为空（get_goal 返回 null）。当前依照用户授权在本会话持续执行已接受的计划，持久化队列继续推进；没有创建新的应用长期目标或后台服务。
 
-初始目录发布证据见 [PUBLICATION.json](PUBLICATION.json)；本批发布后回读证据单独记录在 round001，不能用旧回执代替本次发布。
+下载最多同时 2 项；每来源先按固定首/中/末抽样至多 3 条，再决定扩展。单来源失败合理重试一次后换源；预算包括原件、展开空间和 LFS 缓存，保留至少 1 GB 空闲。默认不新增模型推理。
+
+新增采集、归档恢复、旧数据修复、严格准入和模型实验分别记录。每轮检查点发布后继续下一项；实际发布和匿名文件体回读见各轮回执，旧回执不代替新文件的验证。

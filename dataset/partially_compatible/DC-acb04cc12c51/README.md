@@ -1,11 +1,34 @@
 # WWBS Metrics — older adults smart-vest recordings
 
-**部分符合，来源与下载条件已核；原始数据尚未取得，不能标成已验证实验数据。**
+**部分符合：完整原始 RAR 已下载，30 个 CSV 在包内保留；固定 3 条已完整读取核查，不能把其余 27 条写成验证通过。**
 
-[官方 Zenodo](https://zenodo.org/records/2671608)，DOI 10.5281/zenodo.2671608，CC-BY-4.0，SMARTEX 的 Roberto Orselli 及合作机构。此前的“可能非数据集”搜索判断已纠正。
+[Zenodo 官方发布](https://zenodo.org/records/2671608)，Roberto Orselli / SMARTEX 等，CC-BY-4.0。老年人日常活动的智能背心采集，不是鼻气流 PSG。
 
-作者描述为老年人日常活动时穿戴 SMARTEX 智能背心：ECG 250 Hz、胸部 RespPiezo 25 Hz、运动和姿态传感器；每路是时间戳/数值对，另有呼吸率和设备质量指标。描述同时使用 piezoresistive 和 piezoelectric 措辞，尚未靠实际文件/设备说明进一步确认，不能据此写成鼻压或热敏气流。
+| 项目 | 核查结果 |
+|---|---|
+| 原件 | 1,086,722,597 字节 RAR，官方 MD5 通过；包含 30 个 CSV，解压总量约 20.05 GB，本库按成员流式读取 |
+| 固定抽样 | 按文件名排序首/中/末：1084.csv、2082.csv、2584.csv；三个成员均完整读完，解压字节数及 SHA256 留存 |
+| 文件格式 | UTF-16、制表符分隔；首行是设备与日期，次行 60 列即 30 路时间/数值对 |
+| 实测呼吸 | RespPiezo 25 Hz；首末点跨度 9217.28、10302.04、20039.96 秒，均有限值、时间递增 |
+| ECG / 时钟 | 官方 ECG 250 Hz、呼吸 25 Hz；原始时戳步长分别 4 和 40，据此按毫秒解释，保留原始 ticks |
+| 不同频率 | 通道按各自序号并排列出；尾部空格是较短通道的填充，不是同一时刻掉线，不能按表格行同步 |
+| 呼吸率 BR | 实际每 15 秒更新，和描述中的 5 秒不同；三条分别有 491/542、6/603、582/1336 个零，不能当人工呼吸事件 |
+| 信号质量 | RespQuality 与 Markers 三条均为空；1084 呼吸有约 197.16 秒连续相同值，不据此断言为已确认硬件削顶 |
 
-公开 RAR 为 1086722597 字节，下载无需申请。因当前本地存储有限，先保留固定发布元数据，后续按容量再取得并验证；未确认实际记录数、时间连续性、数值质量或跨来源重复。设备质量值不是人工睡眠事件。原件下载数、严格训练夜和临床监督窗口均为 0。
+胸部传感器在作者描述中同时出现 piezoresistive / piezoelectric 措辞，具体技术未独立认证。该通道不是鼻压或热敏气流；缺少 SpO2、独立腹部呼吸带和人工 apnea/hypopnea，不能直接输入当前 TimeBase 或计算受验证的整夜 AHI。
 
-[发布清单快照](../../catalog/two_tier/round011/WWBS_primary.json) · [来源身份](metadata.json)
+三条完整呼吸时间/数值数组没有精确重复；跨来源、人员和完整训练集去重尚未完成。30 个文件不是已确认的 30 人或 30 夜。新增严格准入夜、临床监督窗口、旧 1475 池修复、新模型实验均为 0。
+
+## 文件与读取
+
+原始压缩包保留在 data/，通过 Git LFS 分发。[文件与哈希](PAYLOADS.json)。读取器需要 Python、NumPy 和支持 RAR 的 tar；不展开全部 20 GB。
+
+```python
+from dataset.scripts.wwbs_native_reader import read_wwbs_channels
+r = read_wwbs_channels(
+    'dataset/partially_compatible/DC-acb04cc12c51/data/WWBS Metrics Datasets.rar',
+    '1084.csv', channels=('RespPiezo', 'BR'))
+# 各通道使用各自时间向量；不自动插值或生成临床标签。
+```
+
+[读取器](../../scripts/wwbs_native_reader.py) · [逐条核查](../../catalog/two_tier/round012/WWBS_native_audit.json) · [官方元数据](../../catalog/two_tier/round011/WWBS_primary.json) · [来源身份](metadata.json)

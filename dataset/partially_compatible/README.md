@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3862 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round011/README.md)。卡片数不是原始记录数。
+归档保留 3864 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round012/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -25,7 +25,9 @@
 | [Controlled CPAP pressure flow and circumference](CPAP_CIRCUMFERENCE30/README.md) | 0 | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |
 | [Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"](DC-f6e10cc88fb3/README.md) | 0 | 15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |
+| [EmoWear native chest and wrist sensor pilot](EMOWEAR/README.md) | 0 | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
 | [Fantasia Database](github_1358907762/README.md) | 0 | 原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件 |
+| [Human Respiration Dataset - ventilator control tables](RESPIRATOR_TRAINING/README.md) | 0 | 公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](DC-2014db51eba6/README.md) | 0 | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [lisa-st19/dataset-bistable-resp](GH_1112971838/README.md) | 0 | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |
 | [MIT-BIH Polysomnographic Database](MITBIH_PSG/README.md) | 0 | 已核原生记录没有同时满足当前模型的完整四通道组合。 |
@@ -47,6 +49,7 @@
 | [St Vincent's / University College Dublin Sleep Apnea Database](UCDDB/README.md) | 25 | 四通道和事件窗口已有适配；人工分期起点仍有待证实，不能把窗口适配视为整夜 TST/AHI 通过。质量候选待终审。 |
 | [VitaStress wearable stress experiment](VITASTRESS/README.md) | 0 | 3 人可穿戴抽样已核，实测时间缺口；无原生气流及胸腹双带、无呼吸事件 |
 | [WoW - Wearable Respiration Monitoring Dataset](WOW_RESPIRATION/README.md) | 0 | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |
+| [WWBS Metrics](DC-acb04cc12c51/README.md) | 0 | 30 个背心原始文件已取得，3 条完整数值抽样已核；无气流/血氧/独立腹带及临床事件 |
 
 ## 全量来源索引
 

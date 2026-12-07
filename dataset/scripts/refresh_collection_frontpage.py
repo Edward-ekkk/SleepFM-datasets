@@ -49,6 +49,15 @@ def main():
     p=ROOT/'catalog/two_tier/WORKLIST.md';old=p.read_text('utf8');a=old.index('## 当前执行顺序') if '## 当前执行顺序' in old else old.index('## 下一批执行顺序');b=old.index('## 运行与发布状态')
     nextlines='\n'.join(str(i+1)+'. **'+r['source']+'**：'+r['action'] for i,r in enumerate(work['next_batch']))
     old=old[:a]+'## 当前执行顺序\n\n最新已核批次：['+latest.split('/')[-2]+']('+latest.removeprefix('catalog/two_tier/')+')。每个批次是检查点，不是停工点。\n\n'+nextlines+'\n\n'+old[b:]
+    if work.get('application_goal_status_observed') == 'none':
+        old = old[:old.index('## 运行与发布状态')] + '''## 运行与发布状态
+
+2026-12-07 实查应用目标为空（get_goal 返回 null）。当前依照用户授权在本会话持续执行已接受的计划，持久化队列继续推进；没有创建新的应用长期目标或后台服务。
+
+下载最多同时 2 项；每来源先按固定首/中/末抽样至多 3 条，再决定扩展。单来源失败合理重试一次后换源；预算包括原件、展开空间和 LFS 缓存，保留至少 1 GB 空闲。默认不新增模型推理。
+
+新增采集、归档恢复、旧数据修复、严格准入和模型实验分别记录。每轮检查点发布后继续下一项；实际发布和匿名文件体回读见各轮回执，旧回执不代替新文件的验证。
+'''
     p.write_text(old,encoding='utf8')
     print(f'Front pages refreshed: {count} held/adapted sources, {latest}.')
 

@@ -38,7 +38,6 @@
 | [wsgan001/fuckingpapers](../SOURCE_wsgan001_fuckingpapers/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [wshuv-o/isleeps-sleep-staging](../SOURCE_wshuv-o_isleeps-sleep-staging/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [wshuv-o/MM-Net](../SOURCE_wshuv-o_MM-Net/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [WWBS Metrics](../DC-acb04cc12c51/README.md) | 已确认公开老年人智能背心原始数据来源；大包原件尚未下载 |
 | [xdl1216/Holter-to-Sleep](../SOURCE_xdl1216_Holter-to-Sleep/README.md) | 来源或模型适配证据未完成核查 |
 | [xiaochen233/insomnia-psg-cap-subset](../SOURCE_HF_xiaochen233_insomnia-psg-cap-subset/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Xig007/ASSC](../SOURCE_Xig007_ASSC/README.md) | 包含别名/重复发布，不能计新增记录 |
