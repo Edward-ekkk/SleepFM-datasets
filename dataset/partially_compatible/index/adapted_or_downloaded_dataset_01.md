@@ -26,6 +26,7 @@
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](../pediatric_psg9/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [EmoWear native chest and wrist sensor pilot](../EMOWEAR/README.md) | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
 | [Fantasia Database](../github_1358907762/README.md) | 原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件 |
+| [Harespod: high-altitude respiration and SpO2 dataset](../HARESPOD_6623344/README.md) | 原排除来源恢复：15主组+8不完整组全部数值已核；发布信号已插值/滤波/归一化，6组高度标记有8小时偏差 |
 | [Human Respiration Dataset - ventilator control tables](../RESPIRATOR_TRAINING/README.md) | 公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](../DC-2014db51eba6/README.md) | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [lisa-st19/dataset-bistable-resp](../GH_1112971838/README.md) | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |

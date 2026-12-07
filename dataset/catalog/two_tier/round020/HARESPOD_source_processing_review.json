@@ -1,0 +1,22 @@
+{
+  "source": "HARESPOD_6623344",
+  "canonical_existing_source_retained": true,
+  "archive_groups": {
+    "continuous": 15,
+    "incomplete": 8
+  },
+  "split_archive_downloaded": false,
+  "pilot_fixed_ids": [
+    "113a",
+    "310b",
+    "328b"
+  ],
+  "author_code_review": {
+    "rsp_spo_2resample": "10ms pandas resample mean followed by linear interpolation",
+    "rsp_spo_3filter": "minmax normalization then Butterworth lowpass",
+    "all_5cut": "minmax-normalizes rsp, hr, spo, spv, prt before cropping",
+    "code_executed": false
+  },
+  "unit_note": "spv_5cut is normalized, not original percent SpO2; spv_1reorg retains source numeric scale pending data audit",
+  "timing_note": "310b marker times overlap signal clock; 328b marker clock is8h later despite note claiming shared zone. No correction applied."
+}

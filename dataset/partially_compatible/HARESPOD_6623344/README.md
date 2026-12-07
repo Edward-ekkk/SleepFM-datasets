@@ -1,36 +1,34 @@
-# Harespod: high-altitude respiration and SpO2 dataset
+# Harespod — continuous and incomplete released records
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：此前因通道不足排除的来源已经恢复原件。取得15组主库和8组“不完整”数据，固定3组试读后完成全部23组、115个信号文件的逐点数值检查。它们是作者发布的处理后记录，不是23个睡眠夜。**
 
-| 项目 | 当前记录 |
+[官方集合](https://doi.org/10.6084/m9.figshare.c.6623344.v1) · [论文](https://doi.org/10.1038/s41597-024-03065-x) · [许可和引用](NOTICE.md)。Xi Zhang、Hui Yang等、西北工业大学的低压舱模拟高原实验，使用BerryMed监护设备。原说明列23人、其中8组低质量及2次提前结束；提前结束不额外计成2人。按原始发布分组保留全部数据，不因质量差从目录删除。
+
+## 实际拿到的内容
+
+两个完整7z包和说明文件的官方MD5全部一致。解码得到15组主库各5路CSV及高度时间说明，另有8组不完整记录各5路CSV；共130个文件身份已保存，115个数值CSV逐行复核。先固定113a、310b、328b试读，再以流式方式核查全包，没有全量展开占用磁盘。作者分割版是同一批数据的衍生片段，未重复下载计数；代码附件仅在研究缓存静态审阅，未执行。
+
+| 字段 | 必须保留的区别 |
 |---|---|
-| 来源标识 | `HARESPOD_6623344` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 通道不齐或没有四通道发布证据 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| rsp | 阻抗呼吸，发布版本已经插值至10ms时间网格并滤波；不是鼻压、热敏或独立胸腹双带 |
+| spo | 脉搏波形，不能当成SpO2浓度 |
+| spv | 血氧数值。主库5cut版本已按每条原始范围归一化，0–1值不能直接解释成血氧百分数，简单乘100也不能恢复真实SpO2 |
+| hr / prt | 心率/脉率；5cut版同样归一化。不完整数据还含1reorg或2resam版本，不能用同一套单位假设读取 |
+| 时间 | 波形多数100Hz、数值多数1Hz，均保留实际存储时间；均匀的插值时间轴不能证明原始采集没有丢帧 |
 
-## 来源与访问
+所有115个CSV的读取与独立逐行解析一致。本次完整值哈希未发现同种信号整段重复；这不等于完成跨库裁剪/人员或训练集去重。不完整组保留作者分组，但没有原始逐点故障标签，不能把所有异常都认证成硬件故障。
 
-- [来源入口 1](https://figshare.com/collections/_/6623344)
+## 已发现的问题与使用边界
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+6个主库记录（318a/b/c、321a、328a/b）的高度标记整体比信号晚约8小时，原时轴内没有标记，诊断性减8小时可使5–6个标记进入范围；尚未自动修正。部分其余记录的第一个标记也在裁剪范围外，需保留裁剪与标记时间区别。其他9个主库至少5个标记落入原时间范围。8组不完整数据没有附高度标记文件。
 
-## 通道、标签、时间轴和可用性
+所有呼吸发布文件为3filt或5cut阶段，未取得未经重采样的原始呼吸。因此可研究作者保留的低质量条件、处理版本差异及相对波形，但不能用此版本单独证明真实原始掉线机制、恢复绝对血氧或估计临床AHI。高度变化标记不是人工睡眠呼吸事件。缺完整四路和临床标签，严格训练夜、事件监督窗口及新模型推理仍为0。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+```python
+from dataset.scripts.harespod_release_reader import read_harespod_csv, read_harespod_markers
+r = read_harespod_csv('spv_5cut.csv')
+# normalized_spv_must_not_be_used_as_percent_SpO2 为True；不得送作绝对血氧。
+# 先用bsdtar等7z读取工具提取所需原始成员；原始压缩包保留不变。
+```
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **EXCLUDED_NATIVE_SIGNALS_NO_QUARTET_NO_SLEEP_EVENTS_UNDER4H**：Completeofficialcollectionhas5artifacts,all181436154B publisherMD5/independentSHAverified. Four7zarchivesallmemberCRC/extractedSHApass:518files944773692B,including485two-columnCSV/21381555rows,15altitude-timefiles,18code/supportfiles.15continuousIDs and8incompleteIDs;15segmentedIDs exactlymatchcontinuousIDs. Everyrowof370splitCSV(8392020rows) exactlymatchestimestamp+valueincontinuousparent,so splits/componentsnotnewrecords. Signaltypesareimpedancerespiration,PPGwaveform,SpO2,heart/pulserates;noFloworseparateThor/Abdo. AllCSVclocksincreasing/finite;longestfile3458.99s(<1h),farbelow4htarget.15keytimestampfilesdescribealtitudeprotocolratherthanmanualsleeprespiratoryevents.23releaseIDsnotindependentlyprovenuniqueparticipants. No nativequartet/eventadmission orMESA/MrOScrosspersondedup performed.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[原件清单](PAYLOADS.json) · [全部23组审计](../../catalog/two_tier/round020/HARESPOD_full_release_audit.json) · [130成员身份](../../catalog/two_tier/round020/HARESPOD_complete_member_hashes.json) · [处理代码核查](../../catalog/two_tier/round020/HARESPOD_source_processing_review.json) · [读取器](../../scripts/harespod_release_reader.py) · [来源身份](metadata.json)

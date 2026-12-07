@@ -135,7 +135,6 @@
 | [handue/somnibeat](../GH145-SOMNIBEAT/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [hannay-sen/sleep-architecture-analysis](../SOURCE_hannay-sen_sleep-architecture-analysis/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [happy2234/ECG-Based-Sleep-Apnea-Detection](../SOURCE_happy2234_ECG-Based-Sleep-Apnea-Detection/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
-| [Harespod: high-altitude respiration and SpO2 dataset](../HARESPOD_6623344/README.md) | 通道不齐或没有四通道发布证据 |
 | [Harishbala123/ecg-transfer-learning-classification](../SOURCE_Harishbala123_ecg-transfer-learning-classification/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Harmonised derived overnight EEG features across six PSG cohorts](../EEG_DERIVED6/README.md) | 来源或模型适配证据未完成核查 |
 | [harshallostinthewind/sleepingwithoutbrains](../SOURCE_harshallostinthewind_sleepingwithoutbrains/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -154,3 +153,4 @@
 | [henryjacobson/Capstone-EveRest](../SOURCE_henryjacobson_Capstone-EveRest/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Heterogeneous Datasets for TinyUStaging](../TINYUSTAGING/README.md) | 来源或模型适配证据未完成核查 |
 | [HFUT ROSA radar study: graph contrastive clustering](../ROSA_HFUT_GAGCC/README.md) | 来源或模型适配证据未完成核查 |
+| [High Loop Gain data and code, BDSP version 2.0](../PRIMARY274_BDSP_HLG_V2/README.md) | 访问或资质条件未满足 |
