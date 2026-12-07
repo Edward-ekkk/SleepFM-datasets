@@ -1,0 +1,206 @@
+{
+  "created": "2026-10-30T21:31:45.048157+00:00",
+  "modified": "2026-10-30T21:31:45.338645+00:00",
+  "id": 23820925,
+  "conceptrecid": "19115192",
+  "doi": "10.5281/zenodo.23820925",
+  "conceptdoi": "10.5281/zenodo.19115192",
+  "doi_url": "https://doi.org/10.5281/zenodo.23820925",
+  "metadata": {
+    "title": "A dataset of heart rate variability and respiratory activity during paced and free breathing",
+    "doi": "10.5281/zenodo.23820925",
+    "publication_date": "2026-10-30",
+    "description": "<h1>Overview</h1>\n<p>This dataset contains physiological recordings of respiratory activity and heart rate variability (RR intervals). The data were collected to investigate and analyze respiratory sinus arrhythmia (RSA). All files are provided in .xlsx, .csv, and .txt format to ensure broad interoperability and are optimized for analysis in software such as R, Python, or MATLAB.</p>\n<p>Version 1.1.2 update: Standardized all column headers across processed datasets to English; uncropped raw data time series (raw_data_RSA.xlsx); included supplementary breathing frequency metrics (breathing_frequency.xlsx). Incorporated an extended RSA metrics sheet (Porges&ndash;Bohrer amplitudes, spectral coherence, phase, and respiratory energy ratios) alongside a comprehensive Data Dictionary (Data_Dictionary.xlsx)</p>\n<h1>Data Content</h1>\n<p>The repository includes heart rate variability (HRV) and respiration data to map cardiorespiratory coupling.&nbsp;</p>\n<ul>\n<li>Heart rate variability data: Provided in both wide (RR_hrvb.csv) and long (RR_long_format.csv) format. It contains the time intervals between successive heartbeats (RR intervals), suitable for HRV analysis.&nbsp;</li>\n<li>HRV parameters (hrv_indexes.xlsx): Time and frequency domain indexes for each participant, session and breathing frequency. Furthermore, an RSA metrics sheet was incorporated.&nbsp;</li>\n<li>Respiration data in long format (resp_hrvb.txt): Provided in long format.&nbsp;</li>\n<li>Uncropped and unfiltered raw data (raw_data_RSA.xlsx): Continuous, unfiltered raw RR time series as directly exported from the acquisition server.</li>\n<li>Breathing frequency metrics (breathing_frequency.xlsx): Derived breathing frequency values (breaths per minute) calculated for each participant, session, and protocol step.</li>\n<li>Data dictionary: Dataset file, variable name(s), description, data type, unids, and valid range / coding.&nbsp;</li>\n</ul>\n<p>Column name conventions in the HRV wide format file:</p>\n<p>Column names begin by specifying the variable as RR (rr) and timestamps (time). The variable name is followed by the participant number and session. This is the original file downloaded from the server where the data is stored.</p>\n<p>Variables (column names) across the HRV long format file includes:&nbsp;</p>\n<ul>\n<li>participant_id: Unique identifier for each participant.</li>\n<li>session_id: Session number (from 1 to 6).</li>\n<li>rr: RR interval in milliseconds (ms).</li>\n<li>timestamps: Time of recording in seconds from start.</li>\n<li>protocol_step: Respiratory frequency from 1 to 10.&nbsp;</li>\n<li>output: Binary indicator where 1 represents paced breathing and 0 represents spontaneous breathing.</li>\n</ul>\n<p>Variables (column names) across the Respiration long format file includes:&nbsp;</p>\n<ul>\n<li>participant_id: Unique identifier for each participant.</li>\n<li>session_id: Session number (from 1 to 6).</li>\n<li>resp_amplitude: Signal amplitude in millivolts (this is directly the output of Sleepsense band).</li>\n<li>timestamps: Time of recording in seconds from start.</li>\n<li>protocol_step: Respiratory frequency from 1 to 10.&nbsp;</li>\n<li>output: Binary indicator where 1 represents paced breathing and 0 represents spontaneous breathing.</li>\n</ul>\n<p>Variables (column names) across the HRV indexes file includes:&nbsp;</p>\n<ul>\n<li>participant_id: Unique identifier for each participant.</li>\n<li>session_id: Session number (from 1 to 6).</li>\n<li>protocol_step: Respiratory frequency from 1 to 10.&nbsp;</li>\n<li>MeanHR</li>\n<li>mRR</li>\n<li>SDNN</li>\n<li>RMSSD</li>\n<li>pNN50</li>\n<li>VLF_peak</li>\n<li>LF_peak</li>\n<li>HF_peak</li>\n<li>VLF_power</li>\n<li>LF_power</li>\n<li>HF_power</li>\n<li>VLF_norm</li>\n<li>LF_norm</li>\n<li>HF_norm</li>\n<li>LF_nu</li>\n<li>HF_nu</li>\n<li>LF_HF_ratio</li>\n<li>Total_power</li>\n<li>output: Binary indicator where 1 represents paced breathing and 0 represents spontaneous breathing.</li>\n</ul>\n<p>Variables (column names) across the HRV indexes file, RSA sheet includes:</p>\n<ul>\n<li>participant_id: Unique identifier assigned to each subject (e.g., 001 to 035).</li>\n<li>session_id: The optimal RF session number (ranging from 1 to 6).</li>\n<li>resp_freq: Target respiratory frequency (ranging from 4.5 to 6.5 breaths/min).</li>\n<li>RSA_index: RSA index computed with the Porges&ndash;Bohrer algorithm in ln(ms&sup2;) units.</li>\n<li>Cxy_rsa: Spectral coherence between RR and the respiratory signal at frequency Fpeak_rsa.</li>\n<li>ang_rsa: Phase of the cross-spectrum between RR and the respiratory signal at frequency Fpeak_rsa in degrees.</li>\n<li>%RSA(0.004-0.16Hz): Percentage of energy of the respiratory peak, within a bandwidth of 2 breaths/min (0.033 Hz), of the respiration signal relative to its total energy between 0.004 and 0.16 Hz.</li>\n<li>%RSA(0.004-0.4Hz): Percentage of energy of the respiratory peak, within a bandwidth of 2 breaths/min (0.033 Hz), of the RSA signal relative to its total energy between 0.004 and 0.4 Hz.</li>\n</ul>\n<p>Variables (column names) across the breathing_frequency.xlsx file include:</p>\n<ul>\n<li>participant_id: Unique identifier for each participant.</li>\n<li>session_id: Session number (from 1 to 6).</li>\n<li>resp_pct_6.5 to resp_pct_4.5: Percentage of target paced breathing compliance at each metronomic rate (6.5, 6.0, 5.5, 5.0, and 4.5 bpm).</li>\n<li>bb_6.5 to bb_4.5: Measured breathing frequency (breaths per minute, bpm) derived via time-domain breath-by-breath peak detection for each target rate.</li>\n<li>sdbb_6.5 to sdbb_4.5: Standard deviation of breath-by-breath respiratory rate (breaths per minute) during each target paced breathing step.</li>\n<li>FFT6.5 to FFT4.5: Peak respiratory frequency (bpm) calculated via spectral Fast Fourier Transform analysis for each target step.&nbsp;</li>\n<li>BW6.5 to BW4.5: Respiratory bandwidth metrics derived for each target breathing rate.</li>\n</ul>\n<h1>Data acquisition</h1>\n<p>The dataset includes 35 healthy participants, 16 men (average age = 30.5 &plusmn; 13.10 years) and 19 women (average age = 25.63 &plusmn; 7.26 years). The study consisted of six weekly sessions of optimal resonance frequency protocol. Each session comprised 20 minutes of continuous, synchronized recording of RR intervals and respiration.<br>Each session began with two minutes of paced breathing guided by an audio metronome set at 6.5 breaths per minute (bpm). This phase was immediately followed by a period of spontaneous breathing, during which no metronome was displayed (free breathing). The sequence of paced and free breathing phases alternated throughout the session. During each subsequent paced breathing phase, the breathing rate was progressively reduced by 0.5 bpm compared to the previous one, until reaching a final paced breathing rate of 4.5 bpm.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Estrella, Tony",
+        "affiliation": "Universitat Autònoma de Barcelona",
+        "orcid": "0000-0002-8688-1317"
+      },
+      {
+        "name": "Ramos Castro, Juan",
+        "affiliation": "Universitat Politècnica de Catalunya",
+        "orcid": "0000-0001-9413-2001"
+      },
+      {
+        "name": "Losilla, Josep-Maria",
+        "affiliation": "Universitat Autònoma de Barcelona",
+        "orcid": "0000-0002-5140-5847"
+      },
+      {
+        "name": "Capdevila, Lluis",
+        "affiliation": "Autonomous University of Barcelona. School of Psychology.",
+        "orcid": "0000-0002-7319-4745"
+      }
+    ],
+    "keywords": [
+      "(MeSH) Respiratory Sinus Arrhythmia",
+      "(MeSH) Heart Rate",
+      "Heart Rate Variability",
+      "HRV",
+      "HRVB",
+      "Heart Rate Variability Biofeedback"
+    ],
+    "version": "1.1.2",
+    "language": "eng",
+    "custom": {
+      "code:programmingLanguage": [
+        {
+          "id": "r",
+          "title": {
+            "en": "R"
+          }
+        },
+        {
+          "id": "python",
+          "title": {
+            "en": "Python"
+          }
+        },
+        {
+          "id": "matlab",
+          "title": {
+            "en": "MATLAB"
+          }
+        }
+      ],
+      "code:developmentStatus": {
+        "id": "active",
+        "title": {
+          "en": "Active"
+        }
+      }
+    },
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 3,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19115192"
+          }
+        }
+      ]
+    }
+  },
+  "title": "A dataset of heart rate variability and respiratory activity during paced and free breathing",
+  "links": {
+    "self": "https://zenodo.org/api/records/23820925",
+    "self_html": "https://zenodo.org/records/23820925",
+    "preview_html": "https://zenodo.org/records/23820925?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.23820925",
+    "self_doi": "https://doi.org/10.5281/zenodo.23820925",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23820925",
+    "reserve_doi": "https://zenodo.org/api/records/23820925/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/19115192",
+    "parent_html": "https://zenodo.org/records/19115192",
+    "parent_doi": "https://doi.org/10.5281/zenodo.19115192",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19115192",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23820925/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23820925/sequence/default",
+    "files": "https://zenodo.org/api/records/23820925/files",
+    "media_files": "https://zenodo.org/api/records/23820925/media-files",
+    "latest": "https://zenodo.org/api/records/23820925/versions/latest",
+    "latest_html": "https://zenodo.org/records/23820925/latest",
+    "versions": "https://zenodo.org/api/records/23820925/versions",
+    "draft": "https://zenodo.org/api/records/23820925/draft",
+    "access_links": "https://zenodo.org/api/records/23820925/access/links",
+    "access_grants": "https://zenodo.org/api/records/23820925/access/grants",
+    "access_users": "https://zenodo.org/api/records/23820925/access/users",
+    "access_request": "https://zenodo.org/api/records/23820925/access/request",
+    "access": "https://zenodo.org/api/records/23820925/access",
+    "communities": "https://zenodo.org/api/records/23820925/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/23820925/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/23820925/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/23820925/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/23820925/quota-increase",
+    "requests": "https://zenodo.org/api/records/23820925/requests"
+  },
+  "updated": "2026-10-30T21:31:45.338645+00:00",
+  "recid": "23820925",
+  "revision": 4,
+  "files": [
+    {
+      "id": "33b7ad79-84db-4f22-ad70-107d3a7372e7",
+      "key": "resp_hrvb.txt",
+      "size": 47534597,
+      "checksum": "md5:9e951c6cf854bbaba4912a0d9269eea5",
+      "links": {
+        "self": "https://zenodo.org/api/records/23820925/files/resp_hrvb.txt/content"
+      }
+    },
+    {
+      "id": "7b291c2e-a487-460a-8640-cbd4f28cfe88",
+      "key": "hrv_indexes.xlsx",
+      "size": 637398,
+      "checksum": "md5:6daf8bdd0df36fcc7bd4856545533f56",
+      "links": {
+        "self": "https://zenodo.org/api/records/23820925/files/hrv_indexes.xlsx/content"
+      }
+    },
+    {
+      "id": "017e4d4f-2cb5-423f-b53c-47431595db34",
+      "key": "data_dictionary.xlsx",
+      "size": 12377,
+      "checksum": "md5:cb7f1eb3476df379ae5af90e58f61d5d",
+      "links": {
+        "self": "https://zenodo.org/api/records/23820925/files/data_dictionary.xlsx/content"
+      }
+    },
+    {
+      "id": "0970a018-fd19-4a3e-99a2-0ee03c328aa1",
+      "key": "breathing_frequency.xlsx",
+      "size": 46690,
+      "checksum": "md5:0898e70c4bae36f2a993250ee1a6f02e",
+      "links": {
+        "self": "https://zenodo.org/api/records/23820925/files/breathing_frequency.xlsx/content"
+      }
+    },
+    {
+      "id": "5ccd8c9f-8a77-41c4-995d-cf08f4190798",
+      "key": "RR_long_format.csv",
+      "size": 9854140,
+      "checksum": "md5:442c270c69726026437b387bc88be61b",
+      "links": {
+        "self": "https://zenodo.org/api/records/23820925/files/RR_long_format.csv/content"
+      }
+    },
+    {
+      "id": "2784175a-5b20-409c-85b0-86c43b44c92a",
+      "key": "raw_data_RSA.xlsx",
+      "size": 5275337,
+      "checksum": "md5:a4ae1e1acf93f7cd11a12219b60469e0",
+      "links": {
+        "self": "https://zenodo.org/api/records/23820925/files/raw_data_RSA.xlsx/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1580296"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 752,
+    "unique_downloads": 654,
+    "views": 474,
+    "unique_views": 438,
+    "version_downloads": 302,
+    "version_unique_downloads": 291,
+    "version_unique_views": 155,
+    "version_views": 162
+  },
+  "state": "done",
+  "submitted": true
+}

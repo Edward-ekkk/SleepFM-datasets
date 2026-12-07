@@ -1,0 +1,24 @@
+{
+  "status": "RUNNING",
+  "batch_completion_is_not_stop": true,
+  "tasks": [
+    {
+      "priority": 1,
+      "source": "NASAL_HOLTER97",
+      "action": "Verify fixed three raw nasal-airflow records from independent paper source; clocks, sensor identity and real plateau evidence; no raw rehosting without license.",
+      "status": "RUNNING"
+    },
+    {
+      "priority": 2,
+      "source": "BCG32_pairing",
+      "action": "Acquire same-night BCG for the three existing respiration pilots; preserve filename and source timestamps, no additional night count.",
+      "status": "QUEUED"
+    },
+    {
+      "priority": 3,
+      "source": "new_paper_sources",
+      "action": "Continue original waveforms and actual sensor/clock evidence; retain feature-only exclusions with README.",
+      "status": "QUEUED"
+    }
+  ]
+}

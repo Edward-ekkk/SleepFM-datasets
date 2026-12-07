@@ -19,7 +19,6 @@
 | [708san/DATA_JSON_OUTPUT](../SOURCE_708san_DATA_JSON_OUTPUT/README.md) | 来源或模型适配证据未完成核查 |
 | [8-hour ECG in healthy persons during sleep from Movesense belt](../DC-9129f71dbff4/README.md) | 来源或模型适配证据未完成核查 |
 | [<b>Towards a Wearable Polysomnography Approach: A Dataset of Key Physiology and Body Position Metrics Validated Against In-Laboratory Polysomnography</b>](../DC-695c6b9a48b3/README.md) | 没有合适的精确人工呼吸事件标签 |
-| [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](../FIGSHARE_BCG32_212NIGHTS/README.md) | 来源或模型适配证据未完成核查 |
 | [A clinical evaluation of a low-cost strain gauge respiration belt and machine learning to detect sleep apnea](../HINT247_STRAIN_BELT_210102595/README.md) | 来源或模型适配证据未完成核查 |
 | [A Comprehensive Multimodal Dataset for Investigating Cognitive Impairment in Obstructive Sleep Apnea](../OPENNEURO_DS008108/README.md) | 通道不齐或没有四通道发布证据；没有合适的精确人工呼吸事件标签 |
 | [A Cross-Sectional Dataset of Sleep Disorder Indicators Among Bangladeshi University Students](../BANGLADESH_UNIVERSITY_SLEEP_SURVEY/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [bethalianovike/RBD-Sleep-Detection](../SOURCE_bethalianovike_RBD-Sleep-Detection/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [bharathh1510/Sleep_Stage_Analysis](../bharathh1510_Sleep_Stage_Analysis/README.md) | 通道不齐或没有四通道发布证据 |
 | [BIDSLabUMass/SLAMSS-IFS](../GITHUB-BIDSLabUMass_SLAMSS-IFS/README.md) | 来源或模型适配证据未完成核查 |
+| [Bimbara28/Sleep-Apnea-and-Pulse-Oximetry](../SOURCE_Bimbara28_Sleep-Apnea-and-Pulse-Oximetry/README.md) | 来源或模型适配证据未完成核查 |

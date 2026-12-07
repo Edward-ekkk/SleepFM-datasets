@@ -1,36 +1,33 @@
-# A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments
+# BCG32：自然睡眠中的床垫 BCG 与参考传感器
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合：3 个完整原始呼吸带文件已下载并逐点读取，另保留作者说明和处理脚本；没有把发布的 212 夜全部记作已取得或可训练。**
 
-| 项目 | 当前记录 |
+[Figshare 原始来源](https://doi.org/10.6084/m9.figshare.26013157.v1) · [原始论文](https://www.nature.com/articles/s41597-024-03950-5)。作者 Yong-Xian Li 等。已保存的官方原始元数据为 CC-BY-4.0，当前 API 许可字段为空；[原始许可及文件身份](../../catalog/two_tier/round006/BCG_original_license_metadata.json)保留对应的 ZIP 文件 ID 与发布 MD5。
+
+研究在自然睡眠环境采集床垫 BCG，部分夜还有 Polar H9 心搏间期和电容式胸带参考。原发布共 32 人、212 个 BCG 夜，压缩包仅有 53 个呼吸带 CSV；参考传感器并非每夜齐全。
+
+| 项目 | 本次实际核查 |
 |---|---|
-| 来源标识 | `FIGSHARE_BCG32_212NIGHTS` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 固定抽样 | 53 份呼吸带文件按名字排序的首、中、末：07_20231116、24_20231201、32_20240125 |
+| 原件完整性 | HTTP 范围读取整个所选 ZIP 成员，逐成员 CRC、SHA256 通过；未下载或验证整个 1.6 GB ZIP 的 MD5 |
+| 输入 | 每份只有 Resp 胸带数值；本次未下载配对 BCG，不能声称已获得四路同步输入 |
+| 时间 | 第二行保存起始 Unix 毫秒时间和 20 Hz，之后每行一个呼吸值，没有独立逐点时间戳 |
+| 名义跨度 | 33,836.15、23,223.25、26,006.10 秒，约 6.45–9.40 小时；不是已核监督时长 |
+| 完整性限制 | 三份数值有限；等间隔轴由文件 fs 构造，无法仅凭行数排除设备实际掉点 |
+| 标签 | 无人工睡眠呼吸事件；不能把没有标注的时间当阴性 |
+| 去重 | 三份完整呼吸数组不同；公开人员号不同不等于完整训练集去重已完成 |
+| 准入 | 缺气流、SpO2、腹带及人工事件；新增严格训练夜和事件窗口为 0 |
 
-## 来源与访问
+## 原件和读取
 
-- [来源入口 1](https://doi.org/10.6084/m9.figshare.26013157.v1)
+原始成员保留在 `data/dataset/`，不改作者目录或 CSV 内容；[文件清单](PAYLOADS.json)。共 3 个呼吸 CSV、1 个说明工作簿、4 个作者脚本；脚本仅归档，没有执行其插补、异常值替换逻辑。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+```python
+from dataset.scripts.bcg32_native_reader import read_bcg32_resp
+r = read_bcg32_resp('dataset/partially_compatible/FIGSHARE_BCG32_212NIGHTS/data/dataset/data/07/Reference/resp/07_20231116_resp.csv')
+# 保留 source_first_timestamp_unix_ms；nominal_relative_time_seconds 是名义时钟。
+```
 
-## 通道、标签、时间轴和可用性
+适合后续扩展床垫/胸带的条件比较。当前只有胸带原件抽样，不能报告同夜 BCG 对比或整夜 AHI。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **EXCLUDED_NATIVE_BCG_RR_OR_CHEST_ONLY_NO_PSG_REFERENCE**：The complete officialZIP central directory contains212BCG,42RR and53resp waveform/interval CSVs plus one subject table, oneXLSX and fourMATLAB files. Representative headers were read for all3signal categories, with strictHTTP206/ETag evidence. Author methods identifies PolarH9 interbeat reference or a single capacitive chest belt and explicitly noPSGgold-standard recording. It lacks the required native quartet/manual clinical respiratory-event supervision. ZIP entries are not additional canonical event-ready records; only partial member prefixes were decoded and no full archive checksum, signalQC or model/dedup validation is claimed.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[下载与范围证据](../../catalog/two_tier/round006/BCG_download_manifest.json) · [逐条核查](../../catalog/two_tier/round006/BCG_native_audit.json) · [读取器](../../scripts/bcg32_native_reader.py) · [返回目录](../README.md)

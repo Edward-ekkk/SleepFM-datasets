@@ -14,11 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round005](round005/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round006](round006/README.md)。每个批次是检查点，不是停工点。
 
-1. **CAPNOBASE_RR**：Acquire remaining 39 original MAT files for research, preserving 3 existing pilots and source reference axes; do not rehost raw under unclear custom terms.
-2. **FIGSHARE_BCG32**：Use captured original CC-BY metadata and range-based ZIP extraction for fixed respiration pilots; avoid 1.6 GB full download on low disk.
-3. **ZENODO_RESPIRATION_NEW**：Check 19115193 latest version and 19235325 source identity, rights and actual reference waveform availability, then bounded originals.
+1. **NASAL_HOLTER97**：Verify fixed three raw nasal-airflow records from independent paper source; clocks, sensor identity and real plateau evidence; no raw rehosting without license.
+2. **BCG32_pairing**：Acquire same-night BCG for the three existing respiration pilots; preserve filename and source timestamps, no additional night count.
+3. **new_paper_sources**：Continue original waveforms and actual sensor/clock evidence; retain feature-only exclusions with README.
 
 ## 运行与发布状态
 

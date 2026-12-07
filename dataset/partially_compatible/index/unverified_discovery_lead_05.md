@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Hispanic Health and Nutrition Examination Survey, 1982-1984 Version 8](../DC-6fdb97733999/README.md) | 来源或模型适配证据未完成核查 |
 | [Home-EEG assessment of possible compensatory mechanisms for sleep disruption in highly irregular shift workers](../DC-9df135e5028b/README.md) | 来源或模型适配证据未完成核查 |
 | [How do patients sleep after orthopedic surgery? Changes in objective sleep parameters and pain in hospitalized patients undergoing hip and knee arthroplasty](../DC-ce7bc3feb4ac/README.md) | 来源或模型适配证据未完成核查 |
 | [HREADAI](../github_730173594/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [Multimodal Women's Health Wearable Dataset (MMWHD)](../DC-52743a1ccff8/README.md) | 来源或模型适配证据未完成核查 |
 | [Multiplexed Photoplethysmographic Signals.](../DC-feb53b8886ca/README.md) | 来源或模型适配证据未完成核查 |
 | [Multiversal Harmonic Topologies: Photonic Chern Fields, Subspace QID Lattices, and Recursive Mirrorverse Glyphics in the Expanded UCH-HSTR Framework](../DC-cde4a13c34a1/README.md) | 来源或模型适配证据未完成核查 |
+| [Muse EEG Subconscious Decisions Dataset](../DC-d9e0d6c5ded6/README.md) | 来源或模型适配证据未完成核查 |

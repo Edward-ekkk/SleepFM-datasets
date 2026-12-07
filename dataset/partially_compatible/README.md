@@ -2,20 +2,22 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3855 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round005/README.md)。卡片数不是原始记录数。
+归档保留 3855 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round006/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
 | [43 pediatric PPG and airflow segments](SLEEP_PPG43/README.md) | 0 | 43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值 |
+| [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](FIGSHARE_BCG32_212NIGHTS/README.md) | 0 | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |
+| [A dataset of heart rate variability and respiratory activity during paced and free breathing](DC-77a9655da58b/README.md) | 0 | 全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件 |
 | [APNEA HRV+SPO2 DATASET](hugcdn2014_oxi/README.md) | 0 | 血氧数据本身不足以确认完整四通道和精确人工事件监督。 |
 | [Apnea-ECG Database](APNEA_ECG/README.md) | 0 | 只有分钟级呼吸暂停标签，不能伪造中心 10 秒精确事件真值。8 条呼吸记录是 70 条的子集，不能相加。 |
 | [APNIWAVE radar sleep-apnea screening dataset](APNIWAVE/README.md) | 0 | 没有发布可直接用于当前四通道模型的完整原始 PSG；不能把雷达片段数量当整夜数量。 |
 | [Audio-Polygraphy Dataset for Sleep Apnea Analysis](APSAA/README.md) | 31 | 已适配事件窗口；没有 EEG 人工睡眠时长，不能据此直接计算标准整夜 AHI。质量候选仍待训练准入终审。 |
 | [BIDMC PPG and Respiration Dataset](DC-6ec1703b13bd/README.md) | 0 | 53 段 ICU 短记录已下载；缺气流/双呼吸带及人工呼吸暂停起止；部分标记序列异常 |
 | [Bitbrain Open Access Sleep dataset](BOAS/README.md) | 0 | 20 夜原件核验，19 夜双气流、12 人；缺人工呼吸事件，完整训练去重待办 |
-| [CapnoBase IEEE TBME Respiratory Rate Benchmark](DC-7a3f51a8413a/README.md) | 0 | 3 个原始病例已下载读取；参考轴偏移待核、无完整四通道/睡眠事件，原件再托管待核 |
+| [CapnoBase IEEE TBME Respiratory Rate Benchmark](DC-7a3f51a8413a/README.md) | 0 | 42 例全量原件已核；参考轴偏移，0133 重复吸气及 5 个无穷大 RR，原件再托管待核 |
 | [Cardiorespiratory DB v3](CARDIORESPIRATORY_DB_V3/README.md) | 0 | 原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件 |
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](neonatal_robin/README.md) | 0 | 新生儿不属于成人目标；EDF 头部与作者协议采样率相差 10 倍，必须显式使用已审计的作者时钟。 |
 | [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](github_1359042545/README.md) | 0 | 原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件 |

@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [DailySense: a Daily Self-reports and Physiological Signals Sensing Dataset for Subjective Health Research in the Wild](../DC-7c7aa6a02759/README.md) | 来源或模型适配证据未完成核查 |
 | [Daridorexant for adults with attention deficit hyperactivity disorder (ADHD) and insomnia disorder: an exploratory study.](../DC-e84b40321696/README.md) | 来源或模型适配证据未完成核查 |
 | [Data (The glymphatic system clears amyloid beta and tau from brain to plasma in humans)](../DC-7cc24da3e15d/README.md) | 访问或资质条件未满足 |
 | [DATA - IMPACT OF SLEEP RESTRICTION AND TRAINING INTENSIFICATION ON MUCOSAL IMMUNITY AND PSYCHOLOGICAL RESPONSES IN YOUNG SOCCER PLAYERS](../DC-cf551a56a7ff/README.md) | 来源或模型适配证据未完成核查 |
@@ -154,3 +153,4 @@
 | [ECG Arrythmia Detection](../github_389492793/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG Classification Gateway](../github_275731613/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG Classification with Deep Implicit Layers](../github_684174637/README.md) | 来源或模型适配证据未完成核查 |
+| [ECG dataset UET Lahore](../DC-64e12614a5ca/README.md) | 来源或模型适配证据未完成核查 |

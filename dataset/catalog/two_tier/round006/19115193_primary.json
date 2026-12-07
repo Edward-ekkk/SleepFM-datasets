@@ -1,0 +1,188 @@
+{
+  "created": "2026-05-28T08:17:52.555712+00:00",
+  "modified": "2026-05-28T08:26:41.844207+00:00",
+  "id": 19115193,
+  "conceptrecid": "19115192",
+  "doi": "10.5281/zenodo.19115193",
+  "conceptdoi": "10.5281/zenodo.19115192",
+  "doi_url": "https://doi.org/10.5281/zenodo.19115193",
+  "metadata": {
+    "title": "A dataset of heart rate variability and respiratory activity during paced and free breathing",
+    "doi": "10.5281/zenodo.19115193",
+    "publication_date": "2026-03-19",
+    "description": "<h1>Overview</h1>\n<p>This dataset contains physiological recordings of respiratory activity and heart rate variability (RR intervals). The data were collected to investigate and analyze respiratory sinus arrhythmia (RSA). All files are provided in .xlsx, .csv, and .txt format to ensure broad interoperability and are optimized for analysis in software such as R, Python, or MATLAB.</p>\n<h1>Data Content</h1>\n<p>The repository includes heart rate variability (HRV) and respiration data to map cardiorespiratory coupling.&nbsp;</p>\n<ul>\n<li>Heart rate variability data: Provided in both wide (RR_hrvb.csv) and long (RR_long_format.csv) format. It contains the time intervals between successive heartbeats (RR intervals), suitable for HRV analysis.</li>\n<li>HRV parameters (hrv_indexes.xlsx): Time and frequency domain indexes for each participant, session and breathing frequency.</li>\n<li>Respiration data in long format (resp_hrvb.txt): Provided in long format.&nbsp;</li>\n</ul>\n<p>Column name conventions in the HRV wide format file:</p>\n<p>Column names begin by specifying the variable as RR (rr) and timestamps (time). The variable name is followed by the participant number and session. This is the original file downloaded from the server where the data is stored.</p>\n<p>Variables (column names) across the HRV long format file includes:&nbsp;</p>\n<ul>\n<li>Participante: Unique identifier for each participant.</li>\n<li>Sesion: Session number (from 1 to 6).</li>\n<li>rr: RR interval in milliseconds / seconds.</li>\n<li>timestamp: Time of recording in seconds from start.</li>\n<li>resp: Respiratory frequency from 1 to 10.&nbsp;</li>\n<li>output: Binary indicator where 1 represents paced breathing and 0 represents spontaneous breathing.</li>\n</ul>\n<p>Variables (column names) across the Respiration long format file includes:&nbsp;</p>\n<ul>\n<li>Participante: Unique identifier for each participant.</li>\n<li>Sesion: Session number (from 1 to 6).</li>\n<li>resp_val: RR interval in milliseconds / seconds.</li>\n<li>timestamp: Time of recording in seconds from start.</li>\n<li>resp: Respiratory frequency from 1 to 10.&nbsp;</li>\n<li>output: Binary indicator where 1 represents paced breathing and 0 represents spontaneous breathing.</li>\n</ul>\n<p>Variables (column names) across the HRV indexes file includes:&nbsp;</p>\n<ul>\n<li>Participante: Unique identifier for each participant.</li>\n<li>Sesion: Session number (from 1 to 6).</li>\n<li>resp: Respiratory frequency from 1 to 10.&nbsp;</li>\n<li>MeanHR</li>\n<li>mRR</li>\n<li>SDNN</li>\n<li>RMSSD</li>\n<li>pNN50</li>\n<li>VLF_peak</li>\n<li>LF_peak</li>\n<li>HF_peak</li>\n<li>VLF_power</li>\n<li>LF_power</li>\n<li>HF_power</li>\n<li>VLF_norm</li>\n<li>LF_norm</li>\n<li>HF_norm</li>\n<li>LF_nu</li>\n<li>HF_nu</li>\n<li>LF_HF_ratio</li>\n<li>Total_power</li>\n<li>output: Binary indicator where 1 represents paced breathing and 0 represents spontaneous breathing.</li>\n</ul>\n<h1>Data acquisition</h1>\n<p>The dataset includes 35 healthy participants, 16 men (average age = 30.5 &plusmn; 13.10 years) and 19 women (average age = 25.63 &plusmn; 7.26 years). The study consisted of six weekly sessions of optimal resonance frequency protocol. Each session comprised 20 minutes of continuous, synchronized recording of RR intervals and respiration.<br>Each session began with two minutes of paced breathing guided by an audio metronome set at 6.5 breaths per minute (bpm). This phase was immediately followed by a period of spontaneous breathing, during which no metronome was displayed (free breathing). The sequence of paced and free breathing phases alternated throughout the session. During each subsequent paced breathing phase, the breathing rate was progressively reduced by 0.5 bpm compared to the previous one, until reaching a final paced breathing rate of 4.5 bpm.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Estrella, Tony",
+        "affiliation": "Universitat Autònoma de Barcelona",
+        "orcid": "0000-0002-8688-1317"
+      },
+      {
+        "name": "Ramos Castro, Juan",
+        "affiliation": "Universitat Politècnica de Catalunya",
+        "orcid": "0000-0001-9413-2001"
+      },
+      {
+        "name": "Losilla, Josep-Maria",
+        "affiliation": "Universitat Autònoma de Barcelona",
+        "orcid": "0000-0002-5140-5847"
+      },
+      {
+        "name": "Capdevila, Lluis",
+        "affiliation": "Autonomous University of Barcelona. School of Psychology.",
+        "orcid": "0000-0002-7319-4745"
+      }
+    ],
+    "keywords": [
+      "(MeSH) Respiratory Sinus Arrhythmia",
+      "(MeSH) Heart Rate",
+      "Heart Rate Variability",
+      "HRV",
+      "HRVB",
+      "Heart Rate Variability Biofeedback"
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "custom": {
+      "code:programmingLanguage": [
+        {
+          "id": "r",
+          "title": {
+            "en": "R"
+          }
+        },
+        {
+          "id": "python",
+          "title": {
+            "en": "Python"
+          }
+        },
+        {
+          "id": "matlab",
+          "title": {
+            "en": "MATLAB"
+          }
+        }
+      ],
+      "code:developmentStatus": {
+        "id": "active",
+        "title": {
+          "en": "Active"
+        }
+      }
+    },
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19115192"
+          }
+        }
+      ]
+    }
+  },
+  "title": "A dataset of heart rate variability and respiratory activity during paced and free breathing",
+  "links": {
+    "self": "https://zenodo.org/api/records/19115193",
+    "self_html": "https://zenodo.org/records/19115193",
+    "preview_html": "https://zenodo.org/records/19115193?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.19115193",
+    "self_doi": "https://doi.org/10.5281/zenodo.19115193",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19115193",
+    "reserve_doi": "https://zenodo.org/api/records/19115193/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/19115192",
+    "parent_html": "https://zenodo.org/records/19115192",
+    "parent_doi": "https://doi.org/10.5281/zenodo.19115192",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19115192",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:19115193/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:19115193/sequence/default",
+    "files": "https://zenodo.org/api/records/19115193/files",
+    "media_files": "https://zenodo.org/api/records/19115193/media-files",
+    "latest": "https://zenodo.org/api/records/19115193/versions/latest",
+    "latest_html": "https://zenodo.org/records/19115193/latest",
+    "versions": "https://zenodo.org/api/records/19115193/versions",
+    "draft": "https://zenodo.org/api/records/19115193/draft",
+    "access_links": "https://zenodo.org/api/records/19115193/access/links",
+    "access_grants": "https://zenodo.org/api/records/19115193/access/grants",
+    "access_users": "https://zenodo.org/api/records/19115193/access/users",
+    "access_request": "https://zenodo.org/api/records/19115193/access/request",
+    "access": "https://zenodo.org/api/records/19115193/access",
+    "communities": "https://zenodo.org/api/records/19115193/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/19115193/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/19115193/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/19115193/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/19115193/quota-increase",
+    "requests": "https://zenodo.org/api/records/19115193/requests"
+  },
+  "updated": "2026-05-28T08:26:41.844207+00:00",
+  "recid": "19115193",
+  "revision": 6,
+  "files": [
+    {
+      "id": "95038d9e-42e0-485f-b13a-325567e3e8de",
+      "key": "resp_hrvb.txt",
+      "size": 47552694,
+      "checksum": "md5:d44cec8e56872dbc03ae241e310651d8",
+      "links": {
+        "self": "https://zenodo.org/api/records/19115193/files/resp_hrvb.txt/content"
+      }
+    },
+    {
+      "id": "9095168d-a645-4329-846a-e23f7367535c",
+      "key": "RR_long_format.csv",
+      "size": 13100046,
+      "checksum": "md5:a80d67e1ea6168f45382df479d05960c",
+      "links": {
+        "self": "https://zenodo.org/api/records/19115193/files/RR_long_format.csv/content"
+      }
+    },
+    {
+      "id": "01fd2c4b-426c-414c-9546-b06c7824c853",
+      "key": "hrv_indexes.xlsx",
+      "size": 576593,
+      "checksum": "md5:bf8ee8c0a2b82ae98d6680642564240f",
+      "links": {
+        "self": "https://zenodo.org/api/records/19115193/files/hrv_indexes.xlsx/content"
+      }
+    },
+    {
+      "id": "fecd94d7-e5b5-4b43-a187-f77bbce511c1",
+      "key": "RR_hrvb.csv",
+      "size": 5562036,
+      "checksum": "md5:f474ab7ac926b82ac5c604a76fbbaef4",
+      "links": {
+        "self": "https://zenodo.org/api/records/19115193/files/RR_hrvb.csv/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1580296"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 752,
+    "unique_downloads": 654,
+    "views": 474,
+    "unique_views": 438,
+    "version_downloads": 282,
+    "version_unique_downloads": 219,
+    "version_unique_views": 171,
+    "version_views": 195
+  },
+  "state": "done",
+  "submitted": true
+}

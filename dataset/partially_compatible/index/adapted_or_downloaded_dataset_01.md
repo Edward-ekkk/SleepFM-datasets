@@ -5,13 +5,15 @@
 | 来源 | 当前限制 |
 |---|---|
 | [43 pediatric PPG and airflow segments](../SLEEP_PPG43/README.md) | 43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值 |
+| [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](../FIGSHARE_BCG32_212NIGHTS/README.md) | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |
+| [A dataset of heart rate variability and respiratory activity during paced and free breathing](../DC-77a9655da58b/README.md) | 全部 6 发布文件取得；184 呼吸会话/208 RR 会话，部分参考缺失与会话编号待核，无四通道/睡眠事件 |
 | [APNEA HRV+SPO2 DATASET](../hugcdn2014_oxi/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [Apnea-ECG Database](../APNEA_ECG/README.md) | 已有数据/适配材料，最终完整准入未通过 |
 | [APNIWAVE radar sleep-apnea screening dataset](../APNIWAVE/README.md) | 已有数据/适配材料，最终完整准入未通过；通道不齐或没有四通道发布证据 |
 | [Audio-Polygraphy Dataset for Sleep Apnea Analysis](../APSAA/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [BIDMC PPG and Respiration Dataset](../DC-6ec1703b13bd/README.md) | 53 段 ICU 短记录已下载；缺气流/双呼吸带及人工呼吸暂停起止；部分标记序列异常 |
 | [Bitbrain Open Access Sleep dataset](../BOAS/README.md) | 20 夜原件核验，19 夜双气流、12 人；缺人工呼吸事件，完整训练去重待办 |
-| [CapnoBase IEEE TBME Respiratory Rate Benchmark](../DC-7a3f51a8413a/README.md) | 3 个原始病例已下载读取；参考轴偏移待核、无完整四通道/睡眠事件，原件再托管待核 |
+| [CapnoBase IEEE TBME Respiratory Rate Benchmark](../DC-7a3f51a8413a/README.md) | 42 例全量原件已核；参考轴偏移，0133 重复吸气及 5 个无穷大 RR，原件再托管待核 |
 | [Cardiorespiratory DB v3](../CARDIORESPIRATORY_DB_V3/README.md) | 原呼吸包 132 MAT 全核；41 人有 RESP，标注单位冲突，缺四通道及睡眠事件 |
 | [Cardiorespiratory polysomnography recordings of neonates with Robin sequence](../neonatal_robin/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](../github_1359042545/README.md) | 原源 3 条清醒 ECG/呼吸带/心震图核验；非模型四通道，缺呼吸事件 |
