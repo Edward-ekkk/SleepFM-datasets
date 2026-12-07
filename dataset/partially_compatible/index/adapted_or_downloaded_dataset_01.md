@@ -27,12 +27,14 @@
 | [Coordination between respiration and swallowing (Xu et al., 2024)](../DC-2e72cab440c1/README.md) | 2份公开PDF参数表已核；65人表格不等于65条原始波形或睡眠夜 |
 | [Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"](../DC-f6e10cc88fb3/README.md) | 15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](../pediatric_psg9/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
+| [EITprocessing healthy-volunteer device tests](../EITPROCESSING_TEST_17423608/README.md) | Dräger六导出全帧独立读取；跨午夜两版本同记录去重；气流缺失、压力不配对，无睡眠事件 |
 | [EmoWear native chest and wrist sensor pilot](../EMOWEAR/README.md) | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
 | [Fantasia Database](../github_1358907762/README.md) | 原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件 |
 | [GUARDIAN phase1 clinically recorded radar vital signs with reference sensors](../CLINICAL_RADAR_12186516/README.md) | 3条临床环境雷达/胸阻抗原件已核；缺TimeBase四路和睡眠事件；存在参数越界与ICG非有限值 |
 | [Harespod: high-altitude respiration and SpO2 dataset](../HARESPOD_6623344/README.md) | 原排除来源恢复：15主组+8不完整组全部数值已核；发布信号已插值/滤波/归一化，6组高度标记有8小时偏差 |
 | [High-Altitude Pilot Physiological Monitoring Dataset](../HAPP/README.md) | 20人1Hz参数发布版共44.05小时；呼吸率不是气流波形，作者已填缺失，许可未明不再分发 |
 | [Human Respiration Dataset - ventilator control tables](../RESPIRATOR_TRAINING/README.md) | 公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample |
+| [Infivision ET1000 healthy breathing EIT examples](../INFIVISION_EIT_18363391/README.md) | 两份EIT原件全浮点解码通过；缺四路PSG与人工睡眠事件，人数及物理标度未核 |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](../DC-2014db51eba6/README.md) | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
 | [lisa-st19/dataset-bistable-resp](../GH_1112971838/README.md) | 20 人处理后热敏片段已核；行为片段不可计为独立 PSG 或临床事件监督 |
 | [LLaMAC: Low-cost Biosignal Sensor based Large Multimodal Dataset for Affective Computing](../DC-54391ebd3e79/README.md) | 3名参与者、150段约60秒原始呼吸已核；情绪问卷非事件标签，原件再分发许可未明确 |

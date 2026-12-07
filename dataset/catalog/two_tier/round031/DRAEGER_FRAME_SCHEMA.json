@@ -1,0 +1,572 @@
+{
+  "source_git_blob_sha1": "5fb048fd8367c45a74c39a4116bddba909095954",
+  "source_url": "https://github.com/EIT-ALIVE/eitprocessing/blob/main/eitprocessing/datahandling/loading/draeger.py",
+  "source_license": "Apache-2.0",
+  "extraction": "AST literal-only extraction; no upstream code executed",
+  "formats": {
+    "original": {
+      "frame_size": 4358,
+      "medibus_fields": [
+        {
+          "signal_name": "airway pressure",
+          "unit": "mbar",
+          "continuous": true
+        },
+        {
+          "signal_name": "flow",
+          "unit": "L/min",
+          "continuous": true
+        },
+        {
+          "signal_name": "volume",
+          "unit": "mL",
+          "continuous": true
+        },
+        {
+          "signal_name": "CO2 (%)",
+          "unit": "%",
+          "continuous": true
+        },
+        {
+          "signal_name": "CO2 (kPa)",
+          "unit": "kPa",
+          "continuous": true
+        },
+        {
+          "signal_name": "CO2 (mmHg)",
+          "unit": "mmHg",
+          "continuous": true
+        },
+        {
+          "signal_name": "dynamic compliance",
+          "unit": "mL/mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "resistance",
+          "unit": "mbar/L/s",
+          "continuous": false
+        },
+        {
+          "signal_name": "r^2",
+          "unit": "",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous inspiratory time",
+          "unit": "s",
+          "continuous": false
+        },
+        {
+          "signal_name": "minimal pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "P0.1",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "mean pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "plateau pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "PEEP",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "intrinsic PEEP",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory respiratory rate",
+          "unit": "/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory minute volume",
+          "unit": "L/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "peak inspiratory pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory tidal volume",
+          "unit": "L",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous tidal volume",
+          "unit": "L",
+          "continuous": false
+        },
+        {
+          "signal_name": "trapped volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory expiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous expiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory inspiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous inspiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "negative inspiratory force",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "leak minute volume",
+          "unit": "L/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "leak percentage",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous respiratory rate",
+          "unit": "/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "percentage of spontaneous minute volume",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous minute volume",
+          "unit": "L/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "minute volume",
+          "unit": "L/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "airway temperature",
+          "unit": "degrees C",
+          "continuous": false
+        },
+        {
+          "signal_name": "rapid shallow breating index",
+          "unit": "1/min/L",
+          "continuous": false
+        },
+        {
+          "signal_name": "respiratory rate",
+          "unit": "/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "inspiratory:expiratory ratio",
+          "unit": "",
+          "continuous": false
+        },
+        {
+          "signal_name": "CO2 flow",
+          "unit": "mL/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "dead space volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "percentage dead space of expiratory tidal volume",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "end-tidal CO2",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "end-tidal CO2",
+          "unit": "kPa",
+          "continuous": false
+        },
+        {
+          "signal_name": "end-tidal CO2",
+          "unit": "mmHg",
+          "continuous": false
+        },
+        {
+          "signal_name": "fraction inspired O2",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous inspiratory:expiratory ratio",
+          "unit": "",
+          "continuous": false
+        },
+        {
+          "signal_name": "elastance",
+          "unit": "mbar/L",
+          "continuous": false
+        },
+        {
+          "signal_name": "time constant",
+          "unit": "s",
+          "continuous": false
+        },
+        {
+          "signal_name": "ratio between upper 20% pressure range and total dynamic compliance",
+          "unit": "",
+          "continuous": false
+        },
+        {
+          "signal_name": "end-inspiratory pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "expiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "time at low pressure",
+          "unit": "s",
+          "continuous": false
+        }
+      ],
+      "medibus_count": 52,
+      "fixed_fields_bytes": 4150
+    },
+    "pressure_pod": {
+      "frame_size": 4382,
+      "medibus_fields": [
+        {
+          "signal_name": "airway pressure",
+          "unit": "mbar",
+          "continuous": true
+        },
+        {
+          "signal_name": "flow",
+          "unit": "L/min",
+          "continuous": true
+        },
+        {
+          "signal_name": "volume",
+          "unit": "mL",
+          "continuous": true
+        },
+        {
+          "signal_name": "CO2 (%)",
+          "unit": "%",
+          "continuous": true
+        },
+        {
+          "signal_name": "CO2 (kPa)",
+          "unit": "kPa",
+          "continuous": true
+        },
+        {
+          "signal_name": "CO2 (mmHg)",
+          "unit": "mmHg",
+          "continuous": true
+        },
+        {
+          "signal_name": "dynamic compliance",
+          "unit": "mL/mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "resistance",
+          "unit": "mbar/L/s",
+          "continuous": false
+        },
+        {
+          "signal_name": "r^2",
+          "unit": "",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous inspiratory time",
+          "unit": "s",
+          "continuous": false
+        },
+        {
+          "signal_name": "minimal pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "P0.1",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "mean pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "plateau pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "PEEP",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "intrinsic PEEP",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory respiratory rate",
+          "unit": "/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory minute volume",
+          "unit": "L/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "peak inspiratory pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory tidal volume",
+          "unit": "L",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous tidal volume",
+          "unit": "L",
+          "continuous": false
+        },
+        {
+          "signal_name": "trapped volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory expiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous expiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "mandatory inspiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous inspiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "negative inspiratory force",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "leak minute volume",
+          "unit": "L/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "leak percentage",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous respiratory rate",
+          "unit": "/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "percentage of spontaneous minute volume",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous minute volume",
+          "unit": "L/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "minute volume",
+          "unit": "L/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "airway temperature",
+          "unit": "degrees C",
+          "continuous": false
+        },
+        {
+          "signal_name": "rapid shallow breating index",
+          "unit": "1/min/L",
+          "continuous": false
+        },
+        {
+          "signal_name": "respiratory rate",
+          "unit": "/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "inspiratory:expiratory ratio",
+          "unit": "",
+          "continuous": false
+        },
+        {
+          "signal_name": "CO2 flow",
+          "unit": "mL/min",
+          "continuous": false
+        },
+        {
+          "signal_name": "dead space volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "percentage dead space of expiratory tidal volume",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "end-tidal CO2",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "end-tidal CO2",
+          "unit": "kPa",
+          "continuous": false
+        },
+        {
+          "signal_name": "end-tidal CO2",
+          "unit": "mmHg",
+          "continuous": false
+        },
+        {
+          "signal_name": "fraction inspired O2",
+          "unit": "%",
+          "continuous": false
+        },
+        {
+          "signal_name": "spontaneous inspiratory:expiratory ratio",
+          "unit": "",
+          "continuous": false
+        },
+        {
+          "signal_name": "elastance",
+          "unit": "mbar/L",
+          "continuous": false
+        },
+        {
+          "signal_name": "time constant",
+          "unit": "s",
+          "continuous": false
+        },
+        {
+          "signal_name": "ratio between upper 20% pressure range and total dynamic compliance",
+          "unit": "",
+          "continuous": false
+        },
+        {
+          "signal_name": "end-inspiratory pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "expiratory tidal volume",
+          "unit": "mL",
+          "continuous": false
+        },
+        {
+          "signal_name": "high pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "low pressure",
+          "unit": "mbar",
+          "continuous": false
+        },
+        {
+          "signal_name": "time at low pressure",
+          "unit": "s",
+          "continuous": false
+        },
+        {
+          "signal_name": "airway pressure (pod)",
+          "unit": "mbar",
+          "continuous": true
+        },
+        {
+          "signal_name": "esophageal pressure (pod)",
+          "unit": "mbar",
+          "continuous": true
+        },
+        {
+          "signal_name": "transpulmonary pressure (pod)",
+          "unit": "mbar",
+          "continuous": true
+        },
+        {
+          "signal_name": "gastric pressure/auxiliary pressure (pod)",
+          "unit": "mbar",
+          "continuous": true
+        }
+      ],
+      "medibus_count": 58,
+      "fixed_fields_bytes": 4150
+    }
+  }
+}

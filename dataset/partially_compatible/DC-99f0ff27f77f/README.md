@@ -27,3 +27,5 @@ r = read_mmw_reference_pair('data/VS12/VS12_Resting.mat',
 ```
 
 原件内容未改，按官方CC0发布，保留作者说明与论文归属。[原件清单](PAYLOADS.json) · [全量审计](../../catalog/two_tier/round030/MMW_full_native_audit.json) · [周期ECG空点](../../catalog/two_tier/round030/MMW_periodic_ECG_missingness.json) · [旧试读](../../catalog/two_tier/round013/MMW_REFERENCE_native_audit.json) · [来源去重](../../catalog/two_tier/round029/VITALSENSE_SOURCE_IDENTITY.json) · [读取器](../../scripts/mmw_reference_native_reader.py) · [来源身份](metadata.json)
+
+[公开原件回读](../../catalog/two_tier/round030/PUBLIC_BODY_READBACK.json)：固定提交e8b40b48的三份新增完整MAT匿名下载后SHA256一致，范围为三份，不宣称全96份重读。

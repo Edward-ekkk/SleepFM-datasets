@@ -14,12 +14,12 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round030](round030/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round031](round031/README.md)。每个批次是检查点，不是停工点。
 
-1. **INFIVISION_EIT_18363391**：Two6.144MB humanEIT mes files, official20Hz; inspect supplied reader code without executing. Determine identity, sample clock and maneuver labels; no PSGfour-channel assumption.
-2. **EITPROCESSING_TEST_17423608**：Review Draeger/Sentec/Timpel format and provenance before bounded fixed pilot. Source includes movement and midnight wraps; pressure-pod values explicitly unrelated, split Sentec files and duplicate software exports are not independent people. Whole release>800MB not bulk downloaded.
-3. **DC-2cab17f231dd**：Retain database/source evidence; switch source while guard fails.
-4. **PRIMARY_ACQUISITION_SEARCH**：Continue primary human acquisition-condition releases; stop nonpublic papers at availability gate.
+1. **EITPROCESSING_TEST_17423608**：Inspect author Sentec loader and split-record identity before bounded pilot; do not count a/b as separate people. Timpel storage gate remains.
+2. **PRIMARY_ACQUISITION_SEARCH**：Continue non-GitHub primary waveform releases; DOI/subject aliases dedup first, human/raw/label gate before download, fixed first/middle/last pilots.
+3. **DC-2cab17f231dd**：613MB database plus LFS copy still exceeds 1GiB reserve budget; no unchanged download retry.
+4. **PUBLICATION_AND_MIRROR**：Anonymous full-body selected readback; metadata-only D mirror update preserving unrelated MARSH local file.
 
 ## 运行与发布状态
 
