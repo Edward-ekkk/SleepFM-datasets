@@ -1,0 +1,28 @@
+name: Archive verified source originals
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['dataset/catalog/cloud_archive/20261210/batch01.json']
+permissions:
+  contents: write
+concurrency:
+  group: verified-originals-batch01
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          persist-credentials: false
+          sparse-checkout: |
+            dataset/catalog/cloud_archive
+            dataset/scripts/publish_source_originals.py
+          sparse-checkout-cone-mode: false
+      - name: Fetch source bytes, check SHA-256, publish and read back anonymously
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python dataset/scripts/publish_source_originals.py dataset/catalog/cloud_archive/20261210/batch01.json
