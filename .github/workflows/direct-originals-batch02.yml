@@ -1,0 +1,31 @@
+name: Publish 661 individually downloadable original files
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/direct-originals-batch02.yml'
+      - 'dataset/catalog/cloud_archive/20261210/direct02.json'
+      - 'dataset/scripts/publish_direct_originals.py'
+permissions:
+  contents: write
+concurrency:
+  group: direct-originals-20261210-02
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /dataset/catalog/cloud_archive/20261210/direct02.json
+            /dataset/catalog/cloud_archive/20261210/batch02.json
+            /dataset/scripts/publish_direct_originals.py
+      - name: Verify five source packages, publish unchanged originals, verify all anonymous links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python dataset/scripts/publish_direct_originals.py
