@@ -14,11 +14,10 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round033](round033/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round034](round034/README.md)。每个批次是检查点，不是停工点。
 
-1. **PAAWS_AND_PUBLIC_ADULT_PSG**：核对 PAAWS 更正后信号与标签的官方公开入口，继续筛查其他成人 PSG 来源。
-2. **EITPROCESSING_TEST_17423608**：Timpel 两份原件前 15 帧均已读取，其中一份开头气流列有变化。核对全记录数值、单位和缺项。
-3. **TRAINING_REFERENCE_DEDUP**：服务器可达后取最新比对回执，核对 SHHS 主库缺 212 条、MESA/MrOS 缺 980 条的历史覆盖缺口及 7 个未决公共比对。
+1. **PUBLIC_CLINICAL_EVENT_SEARCH**：从成人诊断 PSG 对照研究的论文数据声明、临床机构仓库及补充文件检索。先核可公开下载的同夜波形与人工事件，再抽样。受限队列有新入口证据时复查。
+2. **TRAINING_REFERENCE_DEDUP**：服务器可达后核对 SHHS 主库及 MESA/MrOS 缺回执的批次，补核 7 对连续有效时长不足的公共比对。
 
 ## 运行与发布状态
 

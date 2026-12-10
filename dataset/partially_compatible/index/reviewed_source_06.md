@@ -39,7 +39,7 @@
 | [Personal health-data application](../GH244_thetahealth_mirobody/README.md) | 来源或模型适配证据未完成核查 |
 | [PeterZs/RF-Vital-Sensing](../SOURCE_PeterZs_RF-Vital-Sensing/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [PhyMask textile sleep sensing study](../PHYMASK_210607645/README.md) | 来源或模型适配证据未完成核查 |
-| [Physical Activity Assessment Using Wearable Sensors sleep protocol](../PAAWS/README.md) | 来源或模型适配证据未完成核查 |
+| [Physical Activity Assessment Using Wearable Sensors sleep protocol](../PAAWS/README.md) | 代码本证实独立胸腹带、鼻压、血氧及五类人工呼吸事件；当前尚未取得同夜原件。 |
 | [PhysioEx dataset readers and models](../GH244_guidogagl_physioex/README.md) | 访问或资质条件未满足 |
 | [PhysioNet2018 held-out test waveforms](../PHYSIONET_2018_TEST/README.md) | 来源或模型适配证据未完成核查 |
 | [PHYSIONET_2026_HSP_CHALLENGE](../PHYSIONET_2026_HSP_CHALLENGE/README.md) | 访问或资质条件未满足 |

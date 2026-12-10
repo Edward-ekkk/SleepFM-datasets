@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-10",
+  "scope": "Primary-source download-route and event-label follow-up for adult clinical candidates. Prior access failures retained from their named receipts. No duplicate waveform requests were made.",
+  "strict_event_records_added": 0,
+  "new_clinical_sources_with_waveform_bodies": 0,
+  "new_inference": 0,
+  "paaws": {
+    "source_id": "PAAWS",
+    "decision": "HIGH_PRIORITY_DOCUMENTED_MANUAL_EVENTS_OFFICIAL_PAYLOAD_STILL_UNAVAILABLE",
+    "primary_sources": {
+      "project": "https://www.paawsstudy.org/data.html",
+      "codebook": "https://docs.google.com/document/d/1oJIXT5HGtopxDnHx2rU654WnPld_AC2BDyzJ8nILFDs/edit",
+      "codebook_modified_utc": "2026-11-24T01:57:36.725Z",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893702/",
+      "research_group_code_hub": "https://github.com/mHealth-Research-Group/paaws-study",
+      "paper_supplement": "https://github.com/mHealth-Research-Group/paaws-benchmarking",
+      "handle_registry": "https://hdl.handle.net/api/handles/2047/D20806901"
+    },
+    "released_scope_from_study": {
+      "people": 156,
+      "nights": 282,
+      "r1": {
+        "version": "1.4",
+        "people": 15,
+        "nights": 29
+      },
+      "r2_additional": {
+        "version": "1.3",
+        "people": 141,
+        "nights": 253
+      },
+      "population": "Original study recruited adults. The 156 is the current project sleep-release denominator; per-record ages not examined."
+    },
+    "channel_evidence": "Codebook Table 13 lists nasal pressure, thorax RIP, abdomen RIP and SpO2. The flow field is derived from the cannula pressure signal on Nox A1. RIP flow is a derivative of the summed belt signals. Neither field supplies an independent thermistor measurement.",
+    "event_evidence": {
+      "table": "Codebook Tables 14–15",
+      "expected_files": "Within the participant sleep folder, DS_ID-Sleep-Night[1/2].edf and DS_ID-Sleep-Night[1/2]_scored_events.csv.",
+      "columns": [
+        "Event",
+        "Duration",
+        "Start time",
+        "End time",
+        "Start epoch",
+        "End epoch"
+      ],
+      "five_manual_respiratory_codes": [
+        "A. Central",
+        "A. Mixed",
+        "A. Obstructive",
+        "H. Central",
+        "H. Obstructive"
+      ],
+      "timing": "Start/end datetimes described to seconds, duration as floating-point seconds, start/end epochs at 30-second resolution. EDF origin and any residual offset need validation on original paired files.",
+      "artifact_reference": "Both Desat and Artifact are software-assisted with human editing. Artifact refers specifically to unreliable SpO2. Do not treat it as expert airflow clipping or use it as a respiratory event."
+    },
+    "access_evidence": {
+      "paper_pid_handle": "2047/D20806901",
+      "handle_registry_response_code": 1,
+      "resolved_url": "https://repository.library.northeastern.edu/collections/neu:cn69m462g",
+      "canonical_r2_url": "https://repository.library.northeastern.edu/collections/neu%3Agb19f5810",
+      "result": "The paper PID resolves to the same R1 DRS collection linked by the project. The paper DOI is bibliographic; the author code hub also points to the R1 Handle. Official study terms direct public raw downloads only to Northeastern DRS; no separate authorized release of the clinical files was identified. The benchmarking repository is for code and benchmarking assets.",
+      "prior_access_receipt": "../../event2000/evidence/paaws_official_source_review.json",
+      "previous_ordinary_get_http": 403,
+      "new_raw_requests": 0,
+      "redistribution": "The study prohibits public rehosting of the raw data."
+    },
+    "next_evidence_needed": "An accessible official current EDF and same-night CSV; check EDF channel names and rates, event codes, EDF recording start vs event datetimes/duration, and reference coverage before using any night. Keep raw data private."
+  },
+  "independent_clinical_sources": [
+    {
+      "source_id": "CPS",
+      "catalog_status": "existing reviewed source",
+      "site": "Klinikum Esslingen, Germany",
+      "primary_url": "https://physionet.org/content/cps-dataset-sleep/1.0.0/",
+      "documentation_n": 113,
+      "signals": "Adult diagnostic PSG with Druck Flow (pressure, 256 Hz), Flow Th (thermal, 32 Hz), thoracic and abdominal RIP (32 Hz), and SpO2 (4 Hz) at original acquisition. The harmonized WFDB is upsampled to 256 Hz.",
+      "labels": "Flow Events.txt carries apnea/hypopnea event annotations. The authors describe DOMINO suggestions and expert manual review of arousals and other diagnostic data. The exact manual provenance of every respiratory file was not verified.",
+      "access": "Credentialed users only. The publisher requires CITI Data or Specimens Only Research training and a signed DUA. No individual file requested.",
+      "decision": "A technically relevant paired-sensor candidate outside the no-application criterion."
+    },
+    {
+      "source_id": "SLEEPLAB_SPLIT_COMORBIDITY_144",
+      "catalog_status": "No prior match by study title, PMC ID or SleepLab Split string in the existing two-tier catalog. Same-patient overlap with other studies has not been checked.",
+      "site": "University Hospital Centre Split, Croatia",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12900160/",
+      "documentation_n": 144,
+      "signals": "144 clinically supervised ALICE 6 overnight PSGs. Nasal pressure airflow and SpO2 were used in the paper; individual dual-belt channels not demonstrated in any accessible EDF.",
+      "labels": "Published study uses clinical comorbidity targets and AHI. Per-event expert start/end files were not established.",
+      "access": "The article states that the original patient EDF and associated raw data are unavailable publicly due to privacy and ethics restrictions.",
+      "decision": "Retain as clinical source metadata. No download, independent-night credit, waveform adaptation or event admission."
+    }
+  ]
+}

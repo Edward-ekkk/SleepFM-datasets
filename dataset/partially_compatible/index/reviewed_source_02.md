@@ -75,7 +75,7 @@
 | [Comparison of Two Hypoxic Burden Metrics in Polysomnography of Obstructive Sleep Apnea Patients](../ZENODO_SOURCE_22838420/README.md) | 来源或模型适配证据未完成核查 |
 | [Comprehensive effects of LVAD speed changes on alveolar gas exchange, sleep ventilatory pattern, and exercise performance](../LVAD_SLEEP_VENTILATION/README.md) | 来源或模型适配证据未完成核查 |
 | [Comprehensive heart rate variability estimation in relation to sleep state architecture: a retrospective observational cohort study on Apple Watch heart rate data](../DC-7317a49655da/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Comprehensive Polysomnography Dataset](../CPS/README.md) | 访问或资质条件未满足 |
+| [Comprehensive Polysomnography Dataset](../CPS/README.md) | 113份成人诊断PSG发布说明含双气流、胸腹带及血氧；须资质认证、CITI 培训并签署使用协议。 |
 | [Comprehensive Sleep Laboratory Data: August–October 2024](../HDN_SLEEP_LAB/README.md) | 访问或资质条件未满足 |
 | [Computed Tomography-Measured Abdominal Subcutaneous Fat Thickness and Obstructive Sleep Apnea Risk: A Cross-Sectional Observational Study](../DC-b8ca25dc177f/README.md) | 访问或资质条件未满足 |
 | [Concentration apnea in healthy humans: breathing pattern and apnea data](../CONCENTRATION_APNEA_HEALTHY/README.md) | 访问或资质条件未满足 |

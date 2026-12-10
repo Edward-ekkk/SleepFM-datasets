@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Validation of non-contact sensor quantification of heart rate and respiratory rate dynamics using real-world pretraining and label-efficient fine-tuning on polysomnograms](../PRIMARY-UCSD_BEDSENSOR_PSG106_26356016/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of Sleep Staging with Forehead EEG Patch](../DC-ab0e91c30a9f/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of the Nox-T3 Portable Monitor for Diagnosis of Obstructive Sleep Apnea in Patients With Chronic Obstructive Pulmonary Disease](../PRIMARY276_NOXT3_COPD/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of the Sonomat: a contactless monitoring system used for the diagnosis of sleep disordered breathing](../PRIMARY280_SONOMAT_ADULT_MATCHED_PSG/README.md) | 来源或模型适配证据未完成核查 |

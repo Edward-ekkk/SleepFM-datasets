@@ -1,4 +1,4 @@
-# EITprocessing 健康志愿者采集（Dräger、Sentec）
+# EITprocessing 健康志愿者采集（Dräger、Sentec、Timpel）
 
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
@@ -7,6 +7,26 @@
 
 正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
 <!-- /task-usability-current -->
+
+## Timpel Enlight 的设备气流
+
+两份健康志愿者半卧位导出的气流列都有变化。文件 1 的前 1,284 帧全为零，之后出现非零气流。
+
+| 文件 | 总帧数 | 气流为零的帧数 | 最长连续零值段（名义 50 Hz） |
+|---|---:|---:|---:|
+| 1 | 36,768 | 9,735 | 52.10 秒 |
+| 2 | 41,849 | 12,528 | 35.20 秒 |
+
+每行含 1,024 个影像像素、气道压力、气流、容量及三个设备标记。文件没有逐帧实测时戳。来源描述包含稳定呼吸与运动伪迹，零值的成因、气流传感器类型与逐帧伪迹真值尚未确认。当前缺同步胸带、腹带、血氧及人工睡眠呼吸事件。
+
+```python
+from dataset.scripts.timpel_native_reader import read_blocks
+for block in read_blocks("data/timpel_healthy_volunteer_1.txt"):
+    flow = block.flow
+    seconds = block.nominal_seconds
+```
+
+[作者原件及校验值](ORIGINALS_SOURCE_DOWNLOAD.json) · [全记录字段核查](../../catalog/two_tier/round034/TIMPEL_native_audit.json) · [逐段读取代码](../../scripts/timpel_native_reader.py)
 
 ## Sentec LuMon 的两次分段采集
 
@@ -34,7 +54,7 @@ Sentec 原件可从作者仓库下载，保存到下列清单中的 data 路径�
 
 [官方发布](https://zenodo.org/records/17423608)，Peter Somhorst / Erasmus MC，2025年10月、v1.0、CC BY 4.0。健康志愿者数据为软件测试采集，部分从其他数据选择而来，来源说明已获受试者及数据所有者公开许可。受试者人数及跨来源人员身份没有完整列表，仍未确认。
 
-原发布有12个文件，含Dräger、Sentec、Timpel三种设备。本轮先固定抽Dräger文件名首、中、末三份，独立解码通过后补齐六份Dräger文件，共105,985,360字节。第32轮已补齐四个 Sentec 分段。两份 Timpel 文件另列于工作清单。官方描述把两种time_wrap导出重复写为v120文件名，实际文件清单及内容已分别核对。
+原发布有12个文件，含Dräger、Sentec、Timpel三种设备。本轮先固定抽Dräger文件名首、中、末三份，独立解码通过后补齐六份Dräger文件，共105,985,360字节。第32轮已补齐四个 Sentec 分段。第 34 轮已取得两份 Timpel 文件并检查全部帧。官方描述把两种time_wrap导出重复写为v120文件名，实际文件清单及内容已分别核对。
 
 | 导出文件（省略draeger_前缀） | 帧数 | 首末时间跨度/秒 | 时钟核查 |
 |---|---:|---:|---|

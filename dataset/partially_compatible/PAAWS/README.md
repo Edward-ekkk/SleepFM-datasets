@@ -1,36 +1,7 @@
-# Physical Activity Assessment Using Wearable Sensors sleep protocol
+# PAAWS 居家睡眠队列
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**官方发布 156 人、282 夜。** 代码本确认 Nox A1 记录鼻压、胸部 RIP、腹部 RIP 和 SpO₂。“Cannula Flow”由鼻压计算，“RIP Flow”由胸腹带计算。研究这批数据中的气流采集条件时，应将气流归为鼻压来源。作者未列出独立热敏通道。[研究发布](https://www.paawsstudy.org/data.html) · [代码本表 13–15](https://docs.google.com/document/d/1oJIXT5HGtopxDnHx2rU654WnPld_AC2BDyzJ8nILFDs/edit)
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `PAAWS` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+每夜 EDF 配同一人同一夜的 scored_events.csv。代码本表 15 将中枢、混合、阻塞性呼吸暂停和中枢、阻塞性低通气五类标为人工评分。表 14 给出事件名、秒数、起止时间和首末 30 秒 epoch。低氧和 SpO₂ 伪差采用软件标注后人工编辑。这些信息来自代码本，逐夜有效时长、标签覆盖和时钟偏移仍需文件验证。
 
-## 来源与访问
-
-- [来源入口 1](https://www.paawsstudy.org/data.html)
-
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
-
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **HOLD_OFFICIAL_DOWNLOAD_ACCESS_AND_NATIVE_QC_PENDING**：Current author page still lists156 participants/282 PSG nights with release1v1.4 and release2 corrections. It explicitly explains repository throttling and possible403/institutional-login responses. Official download links are unchanged; no new repository request or payload acquisition was made this round. Raw redistribution remains prohibited; original-signal, label, clock, quality and private-rebuild checks are still pending.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+第一批 15 人、29 夜，第二批新增 141 人、253 夜。作者先后修订时长和 PSG 对齐，当前对应第一批 v1.4、第二批 v1.3。经 Handle 注册库确认，论文中的第一批永久标识符指向同一个 Northeastern DRS 集合。作者要求原始数据通过 DRS 下载，禁止公开托管。此前普通请求返回 403，此次核对了代码本和 Handle 解析信息。当前已取得 0 夜，可计入事件监督 0 夜。[官方第一批 Handle](https://hdl.handle.net/2047/D20806901) · [本轮核查](../../catalog/two_tier/round034/CLINICAL_SOURCE_FOLLOWUP.json) · [以前的访问核查](../../catalog/event2000/evidence/paaws_official_source_review.json) · [来源记录](metadata.json)

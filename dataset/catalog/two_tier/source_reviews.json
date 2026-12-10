@@ -1354,19 +1354,20 @@
   "EITPROCESSING_TEST_17423608": {
     "entry_kind": "adapted_or_downloaded_dataset",
     "reason_labels": [
-      "Dräger 六个导出、Sentec 两次分段采集已核，可研究设备时间轴，缺四通道和人工睡眠呼吸事件。"
+      "Dräger、Sentec 和 Timpel 共 12 个导出已检查。两份 Timpel 设备气流列均有变化，传感器类型和持续零值成因待核。缺同步胸腹带、血氧及人工睡眠事件。"
     ],
     "latest_review": {
       "date": "2026-12-10",
-      "round": "catalog/two_tier/round032",
+      "round": "catalog/two_tier/round034",
       "evidence": [
-        "SENTEC_native_audit.json",
-        "SENTEC_download_manifest.json",
+        "TIMPEL_native_audit.json",
+        "TIMPEL_download_manifest.json",
+        "../round032/SENTEC_native_audit.json",
         "../round031/DRAEGER_EIT_full_native_audit.json"
       ],
       "strict_training_nights_added": 0
     },
-    "readme_markdown": "# EITprocessing 健康志愿者采集（Dräger、Sentec）\n\n## Sentec LuMon 的两次分段采集\n\n健康志愿者在半卧位稳定呼吸。每次采集分为 a、b 两个文件。四个原件共 78,777,202 字节，官方 MD5 和本地 SHA-256 均已核对。可用原始电阻抗断层影像检查设备采样间隔和分段边界。来源没有提供同步的气流、胸带、腹带、血氧或人工睡眠呼吸事件，独立受试者人数未知。\n\n| 采集组 | a 段帧数 | b 段帧数 | a 末帧至 b 首帧 |\n|---|---:|---:|---:|\n| 1 | 4,332 | 4,114 | 29.864757 秒 |\n| 2 | 4,792 | 4,826 | 12.602574 秒 |\n\n读取器逐帧保留原始 32 × 32 像素阵列和设备微秒计时。文件内相邻帧间隔为 19,660–19,661 微秒，约 50.86 Hz。数据包时间戳有 70 处重复，按设备计时读取可保持真实帧顺序。全体 18,064 帧的像素、设备计时和帧包时间戳均与第二种读取方式吻合。段间间隔按原值保留，其成因未经作者确认。\n\n```python\nfrom dataset.scripts.sentec_zri_reader import read_sentec_zri\nrecord = read_sentec_zri(\"data/sentec_healthy_volunteer_1a.zri\")\nframes = record.raw_pixels\nseconds = record.relative_seconds()\n```\n\nSentec 原件可从作者仓库下载，保存到下列清单中的 data 路径即可运行示例。[Sentec 原件下载及 SHA-256](ORIGINALS_SOURCE_DOWNLOAD.json) · [逐文件核验](../../catalog/two_tier/round032/SENTEC_native_audit.json) · [Sentec 读取代码](../../scripts/sentec_zri_reader.py) · [Dräger 公开文件回读](../../catalog/two_tier/round031/PUBLIC_BODY_READBACK.json)\n\n## Dräger 的五组内容\n\n**部分符合：取得六份Dräger原始导出，逐帧独立解码通过。两份跨午夜文件是同一次记录的不同软件导出版本，计入同一组；六个文件只形成五个内容组，不能当六名受试者或六夜PSG。**\n\n[官方发布](https://zenodo.org/records/17423608)，Peter Somhorst / Erasmus MC，2025年10月、v1.0、CC BY 4.0。健康志愿者数据为软件测试采集，部分从其他数据选择而来，来源说明已获受试者及数据所有者公开许可。受试者人数及跨来源人员身份没有完整列表，仍未确认。\n\n原发布有12个文件，含Dräger、Sentec、Timpel三种设备。本轮先固定抽Dräger文件名首、中、末三份，独立解码通过后补齐六份Dräger文件，共105,985,360字节。第32轮已补齐四个 Sentec 分段。两份 Timpel 文件另列于工作清单。官方描述把两种time_wrap导出重复写为v120文件名，实际文件清单及内容已分别核对。\n\n| 导出文件（省略draeger_前缀） | 帧数 | 首末时间跨度/秒 | 时钟核查 |\n|---|---:|---:|---|\n| 20Hz_healthy_volunteer.bin | 6920 | 345.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_fixed_rr.bin | 7340 | 366.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_pressure_pod.bin | 1320 | 65.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_time_wrap_v120.bin | 2460 | 122.95 | MIDNIGHT_DIAGNOSTIC |\n| 20Hz_healthy_volunteer_time_wrap_v130.bin | 2460 | 122.95 | MIDNIGHT_DIAGNOSTIC |\n| 50Hz_healthy_volunteer_pressure_pod.bin | 3700 | 73.98 | ALREADY_MONOTONIC |\n\n上述跨度不是人工睡眠时长或可监督时长。每帧是32×32重建阻抗图像，保留时间、未命名字段、设备极值标志、事件编号及原文、时序错误标志、52或58个Medibus字段。全体帧和字段均经NumPy与独立struct解码逐值一致；所有影像值有限，时序错误标志为0。\n\n| 项目 | 结果及使用限制 |\n|---|---|\n| 采样及跨午夜 | 四份非跨午夜记录的实际时戳符合20或50Hz；两种跨午夜导出都在零基索引1496之后回零。另给加一天的诊断轴，步长约0.05秒，无额外间断；原始时轴始终保留，无日期可用于跨设备对齐 |\n| 版本去重 | v120/v130的完整影像及原始时间数组完全相同，虽然文件SHA不同；按同一内容组计数，其余全影像哈希不同。尚未做裁剪/时移匹配、人员或训练集去重 |\n| 标准气流等字段 | 气道压力、气流、容量、三种CO2字段全是来源读取器定义的缺失哨兵；不能因为列存在就声称有真实气流 |\n| 数值有效性 | 多个其他Medibus参数恒为−1000，虽未触发来源的＜−1e30哨兵规则，也不能当成物理有效值。读取器明确区分“未命中哨兵”与“生理有效” |\n| pressure pod | 两份文件的附加压力数据被作者明确注明与受试者呼吸无关。50Hz文件四个附加压力字段各有2个哨兵点；保留原值，不插补、不当成配对气流真值 |\n| 条件及标签 | 来源包含混乱呼吸、讲话、运动、固定呼吸节律及床垫充气标志。设备极值、记录标记和约两分钟的操纵阶段均不是人工睡眠呼吸事件，不生成临床阳性标签 |\n\n该源可用于设备格式、时钟回零和记录版本去重研究。没有目标四通道组合、人工睡眠呼吸事件或睡眠分期，不能直接推理当前TimeBase。临床监督窗口不适用；严格准入、旧1475条修复及新模型推理均为0。\n\n```python\nfrom dataset.scripts.draeger_eit_native_reader import read_draeger_eit, diagnose_midnight_wrap\nr = read_draeger_eit('data/draeger_20Hz_healthy_volunteer_time_wrap_v130.bin')\noriginal_time = r['raw_seconds_of_day']\ndiagnostic = diagnose_midnight_wrap(original_time)  # 单独返回，不覆盖原时轴\n# r['medibus_present_by_upstream_sentinel'] 不是生理有效性判定。\n```\n\n原件按CC BY 4.0保留来源署名。[读取格式依据](https://github.com/EIT-ALIVE/eitprocessing/blob/main/eitprocessing/datahandling/loading/draeger.py)来自Apache-2.0项目，固定Git blob见证据，未执行上游代码。\n\n[原件清单](PAYLOADS.json) · [全帧审计与去重](../../catalog/two_tier/round031/DRAEGER_EIT_full_native_audit.json) · [原始元数据](../../catalog/two_tier/round031/ZENODO_17423608_primary.json) · [字段定义](../../catalog/two_tier/round031/DRAEGER_FRAME_SCHEMA.json) · [读取器](../../scripts/draeger_eit_native_reader.py) · [来源身份](metadata.json)\n"
+    "readme_markdown": "# EITprocessing 健康志愿者采集（Dräger、Sentec、Timpel）\n\n## Timpel Enlight 的设备气流\n\n两份健康志愿者半卧位导出的气流列都有变化。文件 1 的前 1,284 帧全为零，之后出现非零气流。\n\n| 文件 | 总帧数 | 气流为零的帧数 | 最长连续零值段（名义 50 Hz） |\n|---|---:|---:|---:|\n| 1 | 36,768 | 9,735 | 52.10 秒 |\n| 2 | 41,849 | 12,528 | 35.20 秒 |\n\n每行含 1,024 个影像像素、气道压力、气流、容量及三个设备标记。文件没有逐帧实测时戳。来源描述包含稳定呼吸与运动伪迹，零值的成因、气流传感器类型与逐帧伪迹真值尚未确认。当前缺同步胸带、腹带、血氧及人工睡眠呼吸事件。\n\n```python\nfrom dataset.scripts.timpel_native_reader import read_blocks\nfor block in read_blocks(\"data/timpel_healthy_volunteer_1.txt\"):\n    flow = block.flow\n    seconds = block.nominal_seconds\n```\n\n[作者原件及校验值](ORIGINALS_SOURCE_DOWNLOAD.json) · [全记录字段核查](../../catalog/two_tier/round034/TIMPEL_native_audit.json) · [逐段读取代码](../../scripts/timpel_native_reader.py)\n\n## Sentec LuMon 的两次分段采集\n\n健康志愿者在半卧位稳定呼吸。每次采集分为 a、b 两个文件。四个原件共 78,777,202 字节，官方 MD5 和本地 SHA-256 均已核对。可用原始电阻抗断层影像检查设备采样间隔和分段边界。来源没有提供同步的气流、胸带、腹带、血氧或人工睡眠呼吸事件，独立受试者人数未知。\n\n| 采集组 | a 段帧数 | b 段帧数 | a 末帧至 b 首帧 |\n|---|---:|---:|---:|\n| 1 | 4,332 | 4,114 | 29.864757 秒 |\n| 2 | 4,792 | 4,826 | 12.602574 秒 |\n\n读取器逐帧保留原始 32 × 32 像素阵列和设备微秒计时。文件内相邻帧间隔为 19,660–19,661 微秒，约 50.86 Hz。数据包时间戳有 70 处重复，按设备计时读取可保持真实帧顺序。全体 18,064 帧的像素、设备计时和帧包时间戳均与第二种读取方式吻合。段间间隔按原值保留，其成因未经作者确认。\n\n```python\nfrom dataset.scripts.sentec_zri_reader import read_sentec_zri\nrecord = read_sentec_zri(\"data/sentec_healthy_volunteer_1a.zri\")\nframes = record.raw_pixels\nseconds = record.relative_seconds()\n```\n\nSentec 原件可从作者仓库下载，保存到下列清单中的 data 路径即可运行示例。[Sentec 原件下载及 SHA-256](ORIGINALS_SOURCE_DOWNLOAD.json) · [逐文件核验](../../catalog/two_tier/round032/SENTEC_native_audit.json) · [Sentec 读取代码](../../scripts/sentec_zri_reader.py) · [Dräger 公开文件回读](../../catalog/two_tier/round031/PUBLIC_BODY_READBACK.json)\n\n## Dräger 的五组内容\n\n**部分符合：取得六份Dräger原始导出，逐帧独立解码通过。两份跨午夜文件是同一次记录的不同软件导出版本，计入同一组；六个文件只形成五个内容组，不能当六名受试者或六夜PSG。**\n\n[官方发布](https://zenodo.org/records/17423608)，Peter Somhorst / Erasmus MC，2025年10月、v1.0、CC BY 4.0。健康志愿者数据为软件测试采集，部分从其他数据选择而来，来源说明已获受试者及数据所有者公开许可。受试者人数及跨来源人员身份没有完整列表，仍未确认。\n\n原发布有12个文件，含Dräger、Sentec、Timpel三种设备。本轮先固定抽Dräger文件名首、中、末三份，独立解码通过后补齐六份Dräger文件，共105,985,360字节。第32轮已补齐四个 Sentec 分段。第 34 轮已取得两份 Timpel 文件并检查全部帧。官方描述把两种time_wrap导出重复写为v120文件名，实际文件清单及内容已分别核对。\n\n| 导出文件（省略draeger_前缀） | 帧数 | 首末时间跨度/秒 | 时钟核查 |\n|---|---:|---:|---|\n| 20Hz_healthy_volunteer.bin | 6920 | 345.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_fixed_rr.bin | 7340 | 366.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_pressure_pod.bin | 1320 | 65.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_time_wrap_v120.bin | 2460 | 122.95 | MIDNIGHT_DIAGNOSTIC |\n| 20Hz_healthy_volunteer_time_wrap_v130.bin | 2460 | 122.95 | MIDNIGHT_DIAGNOSTIC |\n| 50Hz_healthy_volunteer_pressure_pod.bin | 3700 | 73.98 | ALREADY_MONOTONIC |\n\n上述跨度不是人工睡眠时长或可监督时长。每帧是32×32重建阻抗图像，保留时间、未命名字段、设备极值标志、事件编号及原文、时序错误标志、52或58个Medibus字段。全体帧和字段均经NumPy与独立struct解码逐值一致；所有影像值有限，时序错误标志为0。\n\n| 项目 | 结果及使用限制 |\n|---|---|\n| 采样及跨午夜 | 四份非跨午夜记录的实际时戳符合20或50Hz；两种跨午夜导出都在零基索引1496之后回零。另给加一天的诊断轴，步长约0.05秒，无额外间断；原始时轴始终保留，无日期可用于跨设备对齐 |\n| 版本去重 | v120/v130的完整影像及原始时间数组完全相同，虽然文件SHA不同；按同一内容组计数，其余全影像哈希不同。尚未做裁剪/时移匹配、人员或训练集去重 |\n| 标准气流等字段 | 气道压力、气流、容量、三种CO2字段全是来源读取器定义的缺失哨兵；不能因为列存在就声称有真实气流 |\n| 数值有效性 | 多个其他Medibus参数恒为−1000，虽未触发来源的＜−1e30哨兵规则，也不能当成物理有效值。读取器明确区分“未命中哨兵”与“生理有效” |\n| pressure pod | 两份文件的附加压力数据被作者明确注明与受试者呼吸无关。50Hz文件四个附加压力字段各有2个哨兵点；保留原值，不插补、不当成配对气流真值 |\n| 条件及标签 | 来源包含混乱呼吸、讲话、运动、固定呼吸节律及床垫充气标志。设备极值、记录标记和约两分钟的操纵阶段均不是人工睡眠呼吸事件，不生成临床阳性标签 |\n\n该源可用于设备格式、时钟回零和记录版本去重研究。没有目标四通道组合、人工睡眠呼吸事件或睡眠分期，不能直接推理当前TimeBase。临床监督窗口不适用；严格准入、旧1475条修复及新模型推理均为0。\n\n```python\nfrom dataset.scripts.draeger_eit_native_reader import read_draeger_eit, diagnose_midnight_wrap\nr = read_draeger_eit('data/draeger_20Hz_healthy_volunteer_time_wrap_v130.bin')\noriginal_time = r['raw_seconds_of_day']\ndiagnostic = diagnose_midnight_wrap(original_time)  # 单独返回，不覆盖原时轴\n# r['medibus_present_by_upstream_sentinel'] 不是生理有效性判定。\n```\n\n原件按CC BY 4.0保留来源署名。[读取格式依据](https://github.com/EIT-ALIVE/eitprocessing/blob/main/eitprocessing/datahandling/loading/draeger.py)来自Apache-2.0项目，固定Git blob见证据，未执行上游代码。\n\n[原件清单](PAYLOADS.json) · [全帧审计与去重](../../catalog/two_tier/round031/DRAEGER_EIT_full_native_audit.json) · [原始元数据](../../catalog/two_tier/round031/ZENODO_17423608_primary.json) · [字段定义](../../catalog/two_tier/round031/DRAEGER_FRAME_SCHEMA.json) · [读取器](../../scripts/draeger_eit_native_reader.py) · [来源身份](metadata.json)\n"
   },
   "NOSEMIC_18670626": {
     "entry_kind": "reviewed_source",
@@ -1428,5 +1429,50 @@
       "strict_training_nights_added": 0
     },
     "readme_markdown": "# 嗅觉任务中的面罩气流记录（Zenodo 18791231）\n\n**部分符合。** 这份作者发布的图 2A 分析文件含两条连续气流波形，可用于检查吸气起点、任务内波形形态以及采样索引的读取。受试者清醒完成气味辨别任务。传感器是接在鼻口面罩上的 Hans Rudolph 气流计，信号直接进入 Neuralynx ATLAS。来源是 Northwestern 团队的论文及配套文件。[论文方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC13330860/) · [作者发布](https://zenodo.org/records/18791231)\n\n| 图 2A 中的任务记录 | 波形点数 | 按论文分析采样率换算的时长 | 空气 / 气味吸气起点 |\n|---|---:|---:|---:|\n| anosmic，无嗅觉组 | 432,640 | 865.280 秒 | 20 / 20 |\n| normosmic，正常嗅觉组 | 445,824 | 891.648 秒 | 20 / 20 |\n\n论文报告设备采样率为 2,000 Hz，分析采样率为 500 Hz。作者对气流序列去均值，并作 10 Hz 低通。图表 MAT 中保存的是分析波形，两条记录分别从各自的第一个样本计时。MAT 没有原始时间戳、采样率字段或物理标度。上表时长取自样本数除以论文分析采样率。作者脚本将空气和气味的吸气起点保存成 MATLAB 从 1 开始的样本索引。80 个起点逐个位于相应波形内，两种任务条件的起点互不重合。\n\n本次核对一个完整 MAT（13,393,712 字节）和两份作者脚本。波形点均为有限值，两条完整向量的哈希不同。NEMAR nm001054 收录了同一研究。参与者跨来源身份和训练集去重待核。完整研究有 7 名参与者，当前读取范围限图 2A 的两条任务记录。文件缺胸腹双带、血氧、人工睡眠呼吸事件和分期，可用于临床事件监督的窗口为 0，当前 TimeBase 适配及训练准入为 0。面罩气流适合单独作为采集方式研究，同夜鼻压与热敏对照仍需其他来源。\n\nGitHub 保存读取代码和核查清单。请从 Zenodo 下载此 MAT，按下方示例放到该来源文件夹的 `data/` 目录。文件体积为 13,393,712 字节，SHA256 为 `fe30def46c22e7b9862d41e7aea8b8c133e3bde8c4304ea470c687b147690f68`。[直接下载图 2A 的 MAT](https://zenodo.org/records/18791231/files/data_fig2a.mat?download=1) · [文件校验与预期位置](ORIGINALS_SOURCE_DOWNLOAD.json)\n\n```python\nfrom dataset.scripts.olfactory_airflow_reader import read_figure2a\n\nrecords = read_figure2a(\"data/data_fig2a.mat\")\nflow = records[\"anosmic\"].samples\nodor_onsets = records[\"anosmic\"].sniff_indices(\"odor\")  # Python 的零基索引\n```\n\n来源许可为 CC BY 4.0。作者、版本 DOI、文件校验值及脚本依据见下载清单。[读取代码](../../scripts/olfactory_airflow_reader.py) · [原生读取核查](../../catalog/two_tier/round033/OLFACTORY_native_audit.json) · [下载清单](../../catalog/two_tier/round033/OLFACTORY_download_manifest.json)\n"
+  },
+  "PAAWS": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "代码本证实独立胸腹带、鼻压、血氧及五类人工呼吸事件；当前尚未取得同夜原件。"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round034",
+      "evidence": [
+        "CLINICAL_SOURCE_FOLLOWUP.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# PAAWS 居家睡眠队列\n\n**官方发布 156 人、282 夜。** 代码本确认 Nox A1 记录鼻压、胸部 RIP、腹部 RIP 和 SpO₂。“Cannula Flow”由鼻压计算，“RIP Flow”由胸腹带计算。研究这批数据中的气流采集条件时，应将气流归为鼻压来源。作者未列出独立热敏通道。[研究发布](https://www.paawsstudy.org/data.html) · [代码本表 13–15](https://docs.google.com/document/d/1oJIXT5HGtopxDnHx2rU654WnPld_AC2BDyzJ8nILFDs/edit)\n\n每夜 EDF 配同一人同一夜的 scored_events.csv。代码本表 15 将中枢、混合、阻塞性呼吸暂停和中枢、阻塞性低通气五类标为人工评分。表 14 给出事件名、秒数、起止时间和首末 30 秒 epoch。低氧和 SpO₂ 伪差采用软件标注后人工编辑。这些信息来自代码本，逐夜有效时长、标签覆盖和时钟偏移仍需文件验证。\n\n第一批 15 人、29 夜，第二批新增 141 人、253 夜。作者先后修订时长和 PSG 对齐，当前对应第一批 v1.4、第二批 v1.3。经 Handle 注册库确认，论文中的第一批永久标识符指向同一个 Northeastern DRS 集合。作者要求原始数据通过 DRS 下载，禁止公开托管。此前普通请求返回 403，此次核对了代码本和 Handle 解析信息。当前已取得 0 夜，可计入事件监督 0 夜。[官方第一批 Handle](https://hdl.handle.net/2047/D20806901) · [本轮核查](../../catalog/two_tier/round034/CLINICAL_SOURCE_FOLLOWUP.json) · [以前的访问核查](../../catalog/event2000/evidence/paaws_official_source_review.json) · [来源记录](metadata.json)\n"
+  },
+  "CPS": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "113份成人诊断PSG发布说明含双气流、胸腹带及血氧；须资质认证、CITI 培训并签署使用协议。"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round034",
+      "evidence": [
+        "CLINICAL_SOURCE_FOLLOWUP.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# CPS · 德国埃斯林根成人诊断 PSG\n\n**CPS 描述了 113 份成人诊断 PSG，适合研究同夜双气流。** Klinikum Esslingen 使用 SOMNOscreen 与 DOMINO 采集和评分，纳入常规诊断检查，排除正在接受正压治疗的患者。原始采样频率为鼻压气流 256 Hz、热敏气流 32 Hz、胸腹 RIP 各 32 Hz 和 SpO₂ 4 Hz。转成 WFDB 后统一上采样到 256 Hz。不同传感器的原始频率需分别保留。[PhysioNet 1.0.0 数据说明](https://physionet.org/content/cps-dataset-sleep/1.0.0/)\n\n来源发布说明列出 Flow Events.txt 中的呼吸暂停和低通气事件。DOMINO 提供自动建议，专家手工评分觉醒及其他关键诊断信息。每夜呼吸事件的具体人工审核范围、起止与波形对齐、信号覆盖和训练集去重仍待原件核验。ALPEC 论文使用同一 CPS 来源。[ALPEC 论文](https://arxiv.org/abs/2409.13367)\n\nPhysioNet 要求先完成用户资质审核、CITI 培训并签署数据使用协议，当前未取得受限文件。按无需申请的公开下载口径，新增可用夜为 0。[核查记录](../../catalog/two_tier/round034/CLINICAL_SOURCE_FOLLOWUP.json) · [既有来源及别名依据](metadata.json)\n"
+  },
+  "SLEEPLAB_SPLIT_COMORBIDITY_144": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "144例夜间PSG，论文明确原始数据未公开；人工呼吸事件起止未核。"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round034",
+      "evidence": [
+        "CLINICAL_SOURCE_FOLLOWUP.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# SleepLab Split 夜间 PSG 临床队列\n\n克罗地亚斯普利特大学医院睡眠中心使用 ALICE 6 采集了 144 位患者的整夜 PSG，并导出 EDF。论文分析了鼻压气流和血氧、AHI 及临床合并症。未能从公开原件核实两条独立胸腹带及人工呼吸事件的起止时间。\n\n作者在数据声明中说明，出于隐私和伦理限制，原始数据不公开。本目录收录该临床来源及其限制。当前已取得的原始夜和可用于事件监督的记录均为 0。\n\n[研究论文及数据声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC12900160/) · [筛查记录](../../catalog/two_tier/round034/CLINICAL_SOURCE_FOLLOWUP.json)\n"
   }
 }

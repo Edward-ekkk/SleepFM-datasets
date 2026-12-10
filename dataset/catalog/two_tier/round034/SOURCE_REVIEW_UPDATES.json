@@ -1,0 +1,32 @@
+{
+  "PAAWS": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "代码本证实独立胸腹带、鼻压、血氧及五类人工呼吸事件；当前尚未取得同夜原件。"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round034",
+      "evidence": [
+        "CLINICAL_SOURCE_FOLLOWUP.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# PAAWS 居家睡眠队列\n\n**官方发布 156 人、282 夜。** 代码本确认 Nox A1 记录鼻压、胸部 RIP、腹部 RIP 和 SpO₂。“Cannula Flow”由鼻压计算，“RIP Flow”由胸腹带计算。研究这批数据中的气流采集条件时，应将气流归为鼻压来源。作者未列出独立热敏通道。[研究发布](https://www.paawsstudy.org/data.html) · [代码本表 13–15](https://docs.google.com/document/d/1oJIXT5HGtopxDnHx2rU654WnPld_AC2BDyzJ8nILFDs/edit)\n\n每夜 EDF 配同一人同一夜的 scored_events.csv。代码本表 15 将中枢、混合、阻塞性呼吸暂停和中枢、阻塞性低通气五类标为人工评分。表 14 给出事件名、秒数、起止时间和首末 30 秒 epoch。低氧和 SpO₂ 伪差采用软件标注后人工编辑。这些信息来自代码本，逐夜有效时长、标签覆盖和时钟偏移仍需文件验证。\n\n第一批 15 人、29 夜，第二批新增 141 人、253 夜。作者先后修订时长和 PSG 对齐，当前对应第一批 v1.4、第二批 v1.3。经 Handle 注册库确认，论文中的第一批永久标识符指向同一个 Northeastern DRS 集合。作者要求原始数据通过 DRS 下载，禁止公开托管。此前普通请求返回 403，此次核对了代码本和 Handle 解析信息。当前已取得 0 夜，可计入事件监督 0 夜。[官方第一批 Handle](https://hdl.handle.net/2047/D20806901) · [本轮核查](../../catalog/two_tier/round034/CLINICAL_SOURCE_FOLLOWUP.json) · [以前的访问核查](../../catalog/event2000/evidence/paaws_official_source_review.json) · [来源记录](metadata.json)\n"
+  },
+  "CPS": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "113份成人诊断PSG发布说明含双气流、胸腹带及血氧；须资质认证、CITI 培训并签署使用协议。"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round034",
+      "evidence": [
+        "CLINICAL_SOURCE_FOLLOWUP.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# CPS · 德国埃斯林根成人诊断 PSG\n\n**CPS 描述了 113 份成人诊断 PSG，适合研究同夜双气流。** Klinikum Esslingen 使用 SOMNOscreen 与 DOMINO 采集和评分，纳入常规诊断检查，排除正在接受正压治疗的患者。原始采样频率为鼻压气流 256 Hz、热敏气流 32 Hz、胸腹 RIP 各 32 Hz 和 SpO₂ 4 Hz。转成 WFDB 后统一上采样到 256 Hz。不同传感器的原始频率需分别保留。[PhysioNet 1.0.0 数据说明](https://physionet.org/content/cps-dataset-sleep/1.0.0/)\n\n来源发布说明列出 Flow Events.txt 中的呼吸暂停和低通气事件。DOMINO 提供自动建议，专家手工评分觉醒及其他关键诊断信息。每夜呼吸事件的具体人工审核范围、起止与波形对齐、信号覆盖和训练集去重仍待原件核验。ALPEC 论文使用同一 CPS 来源。[ALPEC 论文](https://arxiv.org/abs/2409.13367)\n\nPhysioNet 要求先完成用户资质审核、CITI 培训并签署数据使用协议，当前未取得受限文件。按无需申请的公开下载口径，新增可用夜为 0。[核查记录](../../catalog/two_tier/round034/CLINICAL_SOURCE_FOLLOWUP.json) · [既有来源及别名依据](metadata.json)\n"
+  }
+}

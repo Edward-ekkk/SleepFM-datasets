@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-10",
+  "author_reader_git_blob": "2a93107f752f08dea686cd5f533df2096cd49a80",
+  "timing": "Frame index / nominal 50 Hz, no recorded per-frame timestamps.",
+  "pressure_flow_volume_units_as_named_in_author_reader": [
+    "cmH2O",
+    "L/s",
+    "L"
+  ],
+  "physical_scale_independently_calibrated": false,
+  "field_interpretation": "The author reader maps -1000 to missing in pixels only. Auxiliary -1000 values remain raw with unconfirmed meaning. Zero flow can be breathing physiology, disconnection, an inactive channel or another device state; zeros alone do not identify dropouts or apneas.",
+  "sensor_type_nasal_pressure_or_thermistor_confirmed": false,
+  "sampling_setting": "Timpel Enlight, healthy volunteers semi-recumbent, stable breathing and movement artefacts described by provider. Artefact intervals lack timed ground truth.",
+  "inputs_available": "32x32 EIT image and the six export columns evaluated per file below.",
+  "channels_missing_for_timebase": [
+    "thoracic effort belt",
+    "abdominal effort belt",
+    "SpO2"
+  ],
+  "manual_sleep_respiratory_events": false,
+  "model_admissions": 0,
+  "files": [
+    {
+      "name": "timpel_healthy_volunteer_1.txt",
+      "frames": 36768,
+      "nominal_duration_s": 735.36,
+      "last_nominal_timestamp_s": 735.34,
+      "columns_per_frame": 1030,
+      "masked_pixel_values": 18420768,
+      "all_pixels_masked_frames": 0,
+      "all_available_pixels_zero_frames": 0,
+      "pixel_locations_ever_finite": 523,
+      "pixel_locations_with_time_variation": 523,
+      "auxiliary": {
+        "pressure": {
+          "minimum": -3.5,
+          "maximum": 1.8,
+          "distinct_values": 54,
+          "zeros": 17935,
+          "nonzero_samples": 18833,
+          "one_samples": 8,
+          "raw_minus_1000_samples": 0
+        },
+        "flow": {
+          "minimum": -63.5,
+          "maximum": 81.9,
+          "distinct_values": 1140,
+          "zeros": 9735,
+          "nonzero_samples": 27033,
+          "one_samples": 2,
+          "raw_minus_1000_samples": 0
+        },
+        "volume": {
+          "minimum": -712.0,
+          "maximum": 2962.0,
+          "distinct_values": 2421,
+          "zeros": 6069,
+          "nonzero_samples": 30699,
+          "one_samples": 34,
+          "raw_minus_1000_samples": 0
+        },
+        "minimum_marker": {
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "distinct_values": 2,
+          "zeros": 36680,
+          "nonzero_samples": 88,
+          "one_samples": 88,
+          "raw_minus_1000_samples": 0,
+          "counts_by_code": {
+            "0.0": 36680,
+            "1.0": 88
+          }
+        },
+        "maximum_marker": {
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "distinct_values": 2,
+          "zeros": 36682,
+          "nonzero_samples": 86,
+          "one_samples": 86,
+          "raw_minus_1000_samples": 0,
+          "counts_by_code": {
+            "0.0": 36682,
+            "1.0": 86
+          }
+        },
+        "qrs_marker": {
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "distinct_values": 2,
+          "zeros": 35880,
+          "nonzero_samples": 888,
+          "one_samples": 888,
+          "raw_minus_1000_samples": 0,
+          "counts_by_code": {
+            "0.0": 35880,
+            "1.0": 888
+          }
+        }
+      },
+      "first_nonzero_flow_frame": 1284,
+      "last_nonzero_flow_frame": 36405,
+      "flow_adjacent_changes": 24129,
+      "flow_longest_exact_zero_run_frames": 2605,
+      "flow_positive_frames": 10891,
+      "flow_negative_frames": 16142,
+      "auxiliary_samples_parsed_independently": 220608,
+      "whole_pixel_frames_independently_compared": 37
+    },
+    {
+      "name": "timpel_healthy_volunteer_2.txt",
+      "frames": 41849,
+      "nominal_duration_s": 836.98,
+      "last_nominal_timestamp_s": 836.96,
+      "columns_per_frame": 1030,
+      "masked_pixel_values": 20966349,
+      "all_pixels_masked_frames": 0,
+      "all_available_pixels_zero_frames": 0,
+      "pixel_locations_ever_finite": 523,
+      "pixel_locations_with_time_variation": 523,
+      "auxiliary": {
+        "pressure": {
+          "minimum": -3.5,
+          "maximum": 3.0,
+          "distinct_values": 65,
+          "zeros": 21632,
+          "nonzero_samples": 20217,
+          "one_samples": 27,
+          "raw_minus_1000_samples": 0
+        },
+        "flow": {
+          "minimum": -82.2,
+          "maximum": 83.4,
+          "distinct_values": 1183,
+          "zeros": 12528,
+          "nonzero_samples": 29321,
+          "one_samples": 2,
+          "raw_minus_1000_samples": 0
+        },
+        "volume": {
+          "minimum": -1000.0,
+          "maximum": 2122.0,
+          "distinct_values": 1910,
+          "zeros": 5954,
+          "nonzero_samples": 35895,
+          "one_samples": 58,
+          "raw_minus_1000_samples": 334
+        },
+        "minimum_marker": {
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "distinct_values": 2,
+          "zeros": 41710,
+          "nonzero_samples": 139,
+          "one_samples": 139,
+          "raw_minus_1000_samples": 0,
+          "counts_by_code": {
+            "0.0": 41710,
+            "1.0": 139
+          }
+        },
+        "maximum_marker": {
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "distinct_values": 2,
+          "zeros": 41711,
+          "nonzero_samples": 138,
+          "one_samples": 138,
+          "raw_minus_1000_samples": 0,
+          "counts_by_code": {
+            "0.0": 41711,
+            "1.0": 138
+          }
+        },
+        "qrs_marker": {
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "distinct_values": 2,
+          "zeros": 40905,
+          "nonzero_samples": 944,
+          "one_samples": 944,
+          "raw_minus_1000_samples": 0,
+          "counts_by_code": {
+            "0.0": 40905,
+            "1.0": 944
+          }
+        }
+      },
+      "first_nonzero_flow_frame": 0,
+      "last_nonzero_flow_frame": 40410,
+      "flow_adjacent_changes": 27106,
+      "flow_longest_exact_zero_run_frames": 1760,
+      "flow_positive_frames": 13114,
+      "flow_negative_frames": 16207,
+      "auxiliary_samples_parsed_independently": 251094,
+      "whole_pixel_frames_independently_compared": 42
+    }
+  ]
+}

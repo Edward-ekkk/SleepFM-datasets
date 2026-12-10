@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "status": "ACTIVE",
+  "tasks": [
+    {
+      "priority": 1,
+      "source": "PUBLIC_CLINICAL_EVENT_SEARCH",
+      "status": "NEXT_PRIMARY_SCREEN",
+      "action": "从成人诊断 PSG 对照研究的论文数据声明、临床机构仓库及补充文件检索。先核可公开下载的同夜波形与人工事件，再抽样。受限队列有新入口证据时复查。"
+    },
+    {
+      "priority": 2,
+      "source": "TRAINING_REFERENCE_DEDUP",
+      "status": "WAIT_SERVER_RECEIPTS",
+      "action": "服务器可达后核对 SHHS 主库及 MESA/MrOS 缺回执的批次，补核 7 对连续有效时长不足的公共比对。"
+    }
+  ],
+  "batch_completion_is_not_stop": true,
+  "primary_screen_opened": {
+    "date": "2026-12-10",
+    "route": "Adult diagnostic PSG + raw EDF + respiratory event annotations in paper supplements and institutional releases",
+    "inspected_primary_hits": [
+      {
+        "id": "isleeps_combined",
+        "url": "https://www.nature.com/articles/s41597-026-06747-w",
+        "finding": "Published EDF+annotations with alternate distribution portals; existing stroke cohort, no additional independent records established."
+      },
+      {
+        "id": "APPLES",
+        "url": "https://sleepdata.org/datasets/apples",
+        "finding": "Existing NSRR data request route. No new open-download acquisition."
+      }
+    ],
+    "additional_strict_records": 0
+  }
+}
