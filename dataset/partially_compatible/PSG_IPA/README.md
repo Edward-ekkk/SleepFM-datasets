@@ -1,5 +1,22 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+1 个原始路径，对应 1 份不同内容，共 790 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+本批新增作者的受试者总体说明文件。
+
+Alvarez-Estevez D. (2026). PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database, version 1.0.0. PhysioNet. https://doi.org/10.13026/esx0-nw71 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [作者发布](https://physionet.org/content/psg-ipa/1.0.0/)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [subject-info.txt](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/PSG_IPA/subject-info.txt) | 790 | [来源](https://physionet.org/files/psg-ipa/1.0.0/subject-info.txt) |
+
+<!-- end-verified-originals-wave-4 -->
+
 <!-- verified-originals-wave-3 -->
 ## 原件逐文件下载 · 第 3 批
 

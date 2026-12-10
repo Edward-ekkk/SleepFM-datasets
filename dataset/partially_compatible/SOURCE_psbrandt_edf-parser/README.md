@@ -1,5 +1,22 @@
 # psbrandt/edf-parser
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+1 个原始路径，对应 1 份不同内容，共 1,275,936 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+这里只有一份解析器用作示例的 EEG 文件，已按 PhysioNet EEG Motor Movement/Imagery Database 的官方散列核对来源。它可用于测试 EDF 读取。
+
+Schalk G, McFarland DJ, Hinterberger T, Birbaumer N, Wolpaw JR (2004). BCI2000; EEG Motor Movement/Imagery Dataset v1.0.0, PhysioNet, doi:10.13026/C28G6P. [ODC-By-1.0](https://physionet.org/content/eegmmidb/view-license/1.0.0/) · [作者发布](https://physionet.org/content/eegmmidb/1.0.0/)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [S001/S001R01.edf](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/SOURCE_psbrandt_edf-parser/S001/S001R01.edf) | 1,275,936 | [来源](https://physionet.org/files/eegmmidb/1.0.0/S001/S001R01.edf) |
+
+<!-- end-verified-originals-wave-4 -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

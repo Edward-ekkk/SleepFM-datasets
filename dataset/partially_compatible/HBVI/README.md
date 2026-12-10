@@ -1,5 +1,38 @@
 # Hypoxic Burden Variability Index
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+17 个原始路径，对应 17 份不同内容，共 42,927 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+收录作者的汇总统计、相关性和模型结果表。这些表可用于方法比较，不提供逐夜的原始呼吸信号。
+
+Xiaoqing Tang and Xiaochuan Cui. Hypoxic Burden Variability Index, Mendeley Data v1, doi:10.17632/hj6rpm8tyr.1. [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [作者发布](https://doi.org/10.17632/hj6rpm8tyr.1)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [HBVI Rdata/Descriptive_Results/All_Groups_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/All_Groups_Descriptive_Stats.csv) | 13,712 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/Deep_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/Deep_Descriptive_Stats.csv) | 1,826 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/Drop_Rate_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/Drop_Rate_Descriptive_Stats.csv) | 1,981 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/Hold_Area_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/Hold_Area_Descriptive_Stats.csv) | 1,908 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/PE_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/PE_Descriptive_Stats.csv) | 321 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/Raise_Rate_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/Raise_Rate_Descriptive_Stats.csv) | 1,964 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/SampEn_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/SampEn_Descriptive_Stats.csv) | 323 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/SpO2_Area_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/SpO2_Area_Descriptive_Stats.csv) | 1,897 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/Squ_Area_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/Squ_Area_Descriptive_Stats.csv) | 1,940 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/Descriptive_Results/Tri_Area_Descriptive_Stats.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/Descriptive_Results/Tri_Area_Descriptive_Stats.csv) | 1,921 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/model_results/HBVI_correlations.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/model_results/HBVI_correlations.csv) | 1,115 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/model_results/HBVI_normality_test.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/model_results/HBVI_normality_test.csv) | 584 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/model_results/clinical_desc_by_hbvi.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/model_results/clinical_desc_by_hbvi.csv) | 1,152 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/model_results/correlation of HBVI.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/model_results/correlation%20of%20HBVI.csv) | 439 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/model_results/correlation_summary.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/model_results/correlation_summary.csv) | 7,993 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/model_results/hbvi_segmentation_rules.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/model_results/hbvi_segmentation_rules.csv) | 1,014 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+| [HBVI Rdata/model_results/relationship.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/HBVI/HBVI%20Rdata/model_results/relationship.csv) | 2,837 | [原包](https://data.mendeley.com/public-files/datasets/hj6rpm8tyr/files/380c4af7-7918-4b3d-9ad0-b735931ef5da/file_downloaded) |
+
+<!-- end-verified-originals-wave-4 -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

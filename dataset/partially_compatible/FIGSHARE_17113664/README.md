@@ -1,5 +1,24 @@
 # Supplementary Data 1.zip
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+3 个原始路径，对应 3 份不同内容，共 260,905,344 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+收录论文附带的三份原始数值数组，每份含整夜 EEG 和人工分期。单件与作者补充包内的对应成员逐字节一致。
+
+Claus Metzner, Achim Schilling, Holger Schulze, Maximilian Traxdorf, Patrick Krauss. Supplementary Data 1, doi:10.6084/m9.figshare.17113664.v1. Sleep as a random walk, University Hospital Erlangen. [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [作者发布](https://figshare.com/articles/dataset/Supplementary_Data_1_zip/17113664)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [SupplementaryData1/Prg_Figure4/raw_08.npy](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/raw_08.npy) | 100,915,328 | [原包](https://ndownloader.figshare.com/files/31645235) |
+| [SupplementaryData1/Prg_Figure6/rawEEGData/raw_15.npy](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/raw_15.npy) | 75,571,328 | [原包](https://ndownloader.figshare.com/files/31645235) |
+| [SupplementaryData1/Prg_Figure6/rawEEGData/raw_28.npy](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/raw_28.npy) | 84,418,688 | [原包](https://ndownloader.figshare.com/files/31645235) |
+
+<!-- end-verified-originals-wave-4 -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

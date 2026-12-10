@@ -1,5 +1,22 @@
 # PPG_raw_data
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+1 个原始路径，对应 1 份不同内容，共 719,662 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+收录作者的原始 RAR，内含睡眠磨牙与对照受试者的 PPG 数值序列。
+
+Ömer Eriş, Seval Bulut Eriş, Mehmet Recep Bozkurt, Cahit Bilgin — PPG_raw_data, doi:10.6084/m9.figshare.25550922.v1 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [作者发布](https://figshare.com/articles/dataset/PPG_raw_data/25550922/1)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [edit.rar](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/PPG_RAW/edit.rar) | 719,662 | [来源](https://ndownloader.figshare.com/files/45470742) |
+
+<!-- end-verified-originals-wave-4 -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

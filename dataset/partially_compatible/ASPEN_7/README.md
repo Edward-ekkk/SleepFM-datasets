@@ -1,5 +1,30 @@
 # ASPEN wearable sleep recordings
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+9 个原始路径，对应 8 份不同内容，共 57,776,562 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+G-ID005.dat 与 G-ID007.dat 在原发布中内容相同。保留原始命名和技术头，头声明的时长差异详见本来源已有核查记录。
+
+Ben Brandwood et al. ASPEN wearable sleep recordings, Figshare v1, doi:10.6084/m9.figshare.33399838.v1. [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [作者发布](https://doi.org/10.6084/m9.figshare.33399838.v1)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [G-ID001.hea](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID001.hea) | 404 | [来源](https://ndownloader.figshare.com/files/68077798) |
+| [G-ID002.hea](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID002.hea) | 394 | [来源](https://ndownloader.figshare.com/files/68077804) |
+| [G-ID003.hea](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID003.hea) | 399 | [来源](https://ndownloader.figshare.com/files/68077810) |
+| [G-ID004.hea](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID004.hea) | 403 | [来源](https://ndownloader.figshare.com/files/68077816) |
+| [G-ID005.dat](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID005.dat) | 57,773,772 | [来源](https://ndownloader.figshare.com/files/68077858) |
+| [G-ID005.hea](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID005.hea) | 394 | [来源](https://ndownloader.figshare.com/files/68077825) |
+| [G-ID006.hea](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID006.hea) | 399 | [来源](https://ndownloader.figshare.com/files/68077831) |
+| [G-ID007.dat](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID007.dat) | 57,773,772 | [来源](https://ndownloader.figshare.com/files/68077864) |
+| [G-ID007.hea](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID007.hea) | 397 | [来源](https://ndownloader.figshare.com/files/68077834) |
+
+<!-- end-verified-originals-wave-4 -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

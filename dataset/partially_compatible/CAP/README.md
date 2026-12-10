@@ -1,5 +1,22 @@
 # CAP Sleep Database
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+1 个原始路径，对应 1 份不同内容，共 11,618 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+本批补录作者提供的研究编号、性别与年龄工作簿，供解释既有 CAP 记录使用。
+
+Ospedale Maggiore di Parma Sleep Disorders Center, M.G. Terzano et al.; CAP Sleep Database v1.0.0, PhysioNet, doi:10.13026/C2VC79 [ODC-By-1.0](https://physionet.org/content/capslpdb/view-license/1.0.0/) · [作者发布](https://physionet.org/content/capslpdb/1.0.0/)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [gender-age.xlsx](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/CAP/gender-age.xlsx) | 11,618 | [来源](https://physionet.org/files/capslpdb/1.0.0/gender-age.xlsx) |
+
+<!-- end-verified-originals-wave-4 -->
+
 ## 原件归档 · 2026-12-10 第二批
 
 104 份原始评分 TXT，来自发作性睡病、癫痫、失眠等多个分组。第一批次已收录的四份 SDB 评分另见该批清单。本批收录 104 份不同内容，共 6,946,514 字节。

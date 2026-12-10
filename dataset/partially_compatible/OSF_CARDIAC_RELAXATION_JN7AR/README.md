@@ -1,5 +1,26 @@
 # Cardiac responses to word-induced relaxation during sleep
 
+<!-- verified-originals-wave-5 -->
+## 原件逐文件下载 · 第 5 批
+
+5 个原始路径，对应 5 份不同内容，共 91,381 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-05/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/author_analysis_tables.json)
+
+收录论文作者公开的五份心搏和慢波分析结果 CSV，可以分别下载。可评夜数和四通道呼吸事件监督仍按各夜的原始波形与标注判定。
+
+Koroma, Matthieu; Beck, Jonas; Schmidt, Christina; Rasch, Björn; Demertzi, Athena. Cardiac markers of induced sleep deepening by relaxation words during NREM sleep, OSF, doi:10.17605/OSF.IO/JN7AR; related article doi:10.1111/jsr.14160. [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [作者发布](https://osf.io/jn7ar/)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [cardiac_relaxation_beck/data/SWA.export.long.F_N3.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-05/OSF_CARDIAC_RELAXATION_JN7AR/cardiac_relaxation_beck/data/SWA.export.long.F_N3.csv) | 35,723 | [原包](https://osf.io/download/ak2fu/) |
+| [cardiac_relaxation_beck/data/df_cardiac_brain_behavior.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-05/OSF_CARDIAC_RELAXATION_JN7AR/cardiac_relaxation_beck/data/df_cardiac_brain_behavior.csv) | 8,893 | [原包](https://osf.io/download/ak2fu/) |
+| [cardiac_relaxation_beck/data/df_mean_RR.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-05/OSF_CARDIAC_RELAXATION_JN7AR/cardiac_relaxation_beck/data/df_mean_RR.csv) | 25,581 | [原包](https://osf.io/download/ak2fu/) |
+| [cardiac_relaxation_beck/data/df_mean_cardiac_reponses.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-05/OSF_CARDIAC_RELAXATION_JN7AR/cardiac_relaxation_beck/data/df_mean_cardiac_reponses.csv) | 10,703 | [原包](https://osf.io/download/ak2fu/) |
+| [cardiac_relaxation_beck/data/df_mean_cardiac_reponses_neurokit.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-05/OSF_CARDIAC_RELAXATION_JN7AR/cardiac_relaxation_beck/data/df_mean_cardiac_reponses_neurokit.csv) | 10,481 | [原包](https://osf.io/download/ak2fu/) |
+
+<!-- end-verified-originals-wave-5 -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

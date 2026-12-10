@@ -1,5 +1,22 @@
 # RichSleep
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+1 个原始路径，对应 1 份不同内容，共 1,115 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+本批提供作者对采集和文件组织的说明。
+
+Liu, Zhi; Zhang, Qinhan; Luo, Sixin; Qin, Meiqiao; Lei, Xu. RichSleep. Mendeley Data V1. doi:10.17632/35dp3db8yj.1 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [作者发布](https://data.mendeley.com/datasets/35dp3db8yj/1)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [illustrate.txt](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/RICHSLEEP/illustrate.txt) | 1,115 | [原包](https://data.mendeley.com/public-files/datasets/35dp3db8yj/files/f9656502-1fd2-4b94-b664-f9f1da0009a9/file_downloaded) |
+
+<!-- end-verified-originals-wave-4 -->
+
 ## 原件归档 · 2026-12-10 第二批
 
 24 份 XLSX 和 9 份 TXT，均为分期注释。波形 EDF 和整包的身份字段已有隔离记录。本批收录 33 份不同内容，共 517,755 字节。

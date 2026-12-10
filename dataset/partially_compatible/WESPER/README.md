@@ -1,5 +1,25 @@
 # Wesper Lab home sleep studies used for training and testing the Wesper autoscoring algorithm for the detection of central apnea events
 
+<!-- verified-originals-wave-4 -->
+## 原件逐文件下载 · 第 4 批
+
+4 个原始路径，对应 4 份不同内容，共 88,137,181 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/supplementary_originals.json)
+
+发布者在 Figshare 条目链接至原始 Drive 目录。收录两组完整信号和评分；实验标注与设备算法输出需按来源说明使用。
+
+Chelsie Rohrscheib et al., Wesper Lab home sleep studies, Figshare v1, doi:10.6084/m9.figshare.27941196.v1. [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [作者发布](https://doi.org/10.6084/m9.figshare.27941196.v1)
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [Clinical/4/scores.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/WESPER/Clinical/4/scores.csv) | 12,037 | [来源](https://drive.usercontent.google.com/download?id=1tLlUPJs0hujfVmkraJPQ2x2raQNlbclu&export=download&confirm=t) |
+| [Clinical/4/signal.csv](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04-80ed1a54b137801a/signal.csv) | 28,904,601 | [来源](https://drive.usercontent.google.com/download?id=1Aedb9hwBfftOf0OD6LDBZwb95ovcNIkM&export=download&confirm=t) |
+| [HSAT/Train/21/scores.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/WESPER/HSAT/Train/21/scores.csv) | 27,094 | [来源](https://drive.usercontent.google.com/download?id=1Fx8nztTArm-y5_uAVnN-41vPi3K4exS4&export=download&confirm=t) |
+| [HSAT/Train/21/signal.csv](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-04-d1b56ab13ba9ccee/signal.csv) | 59,193,449 | [来源](https://drive.usercontent.google.com/download?id=1tSwK1j33iV7N5hWj5eeChu-1FCtd0FD6&export=download&confirm=t) |
+
+<!-- end-verified-originals-wave-4 -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

@@ -1,5 +1,7 @@
 # 三种可穿戴呼吸带：RIP、PZT、Force
 
+**版本核对（2026-12-10）**　新版与仓库已收录旧版的 104 份信号工作簿逐件 SHA-256 一致。新版更新了采集说明和两份队列描述表。说明书位于作者 ZIP 内的 `Dataset updated/Documentation/README.txt`，长度 4,383 字节，SHA-256 为 `7d861f7a1db7ae9784f4f8028673cfe72f70bc9679c4993a72e11f8970f04bb8`。[作者新版发布](https://zenodo.org/records/23023871) · [作者原始 ZIP](https://zenodo.org/api/records/23023871/files/Dataset%20updated%202.zip/content)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 
