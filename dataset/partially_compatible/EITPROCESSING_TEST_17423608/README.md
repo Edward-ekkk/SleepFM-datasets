@@ -1,5 +1,15 @@
 # EITprocessing 健康志愿者采集（Dräger、Sentec、Timpel）
 
+## 下载与恢复
+
+本次归档包含6 个 Dräger、4 个 Sentec 和 2 个 Timpel 设备导出。文件名、字节数、SHA-256 和逐文件下载地址见[恢复清单](ORIGINALS_SOURCE_DOWNLOAD.json)。[GitHub Release](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/originals-20261210-01)
+
+在仓库根目录运行以下命令可将文件恢复到该来源的 `data/`。脚本逐文件核对大小和 SHA-256；GitHub 下载失败时会重试清单中的作者地址。
+
+```shell
+python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/EITPROCESSING_TEST_17423608 --prefer-github
+```
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

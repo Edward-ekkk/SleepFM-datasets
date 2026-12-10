@@ -1,5 +1,15 @@
 # RespDB 放疗胸壁运动数据库
 
+## 下载与恢复
+
+本次归档包含包含全部 2,511 条放疗胸壁运动记录的 SQLite 原件。文件名、字节数、SHA-256 和逐文件下载地址见[恢复清单](ORIGINALS_SOURCE_DOWNLOAD.json)。[GitHub Release](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/originals-20261210-01)
+
+在仓库根目录运行以下命令可将文件恢复到该来源的 `data/`。脚本逐文件核对大小和 SHA-256；GitHub 下载失败时会重试清单中的作者地址。
+
+```shell
+python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC-2cab17f231dd --prefer-github
+```
+
 **部分符合。** 本地已从汉堡大学取得完整 SQLite 原件，并读取全部 2,511 条记录。该来源适合研究胸壁运动和采样时钟。Varian RPM 红外相机跟踪胸壁标记块，记录单轴位移、时间和照射束状态。患者在 4D CT、CBCT 或放疗剂量递送期间自由呼吸。四路睡眠 PSG 输入与人工呼吸暂停或低通气事件标注均缺失，新增 TimeBase 事件监督记录为 0。[汉堡大学数据发布](https://doi.org/10.25592/uhhfdm.17691) · [原始研究](https://doi.org/10.1002/mp.17038)
 
 | 库内采集条件 | 记录数 | 由已保存时间戳估算的采样率 | 实测时钟情况 |
@@ -12,7 +22,7 @@
 
 完整记录之间没有发现字节完全相同的位移数组或时间、位移、束状态组合。裁剪副本、跨队列患者重合及临床睡眠表现仍未评估。[逐记录指标](../../catalog/two_tier/round033/RESPDB_record_metrics.jsonl) · [原生读取与拆分核查](../../catalog/two_tier/round033/RESPDB_native_audit.json)
 
-原数据库为 613,515,264 字节，官方 MD5 和本地 SHA-256 已核验。GitHub 提供下载清单和读取代码，文件体由汉堡大学提供。发布平台元数据列 CC BY 4.0，作者 README 同时链接 MIT，两项来源说明均予保留。[下载原数据库](https://www.fdr.uni-hamburg.de/api/files/08963015-66ee-428d-aa88-beda0869e74b/open_access_rpm_signals_master.db) · [文件大小、SHA-256 与官方 MD5](ORIGINALS_SOURCE_DOWNLOAD.json)
+原数据库为 613,515,264 字节，官方 MD5 和本地 SHA-256 已核验。汉堡大学提供原始数据库，GitHub Release 提供同一文件。发布平台元数据列 CC BY 4.0，作者 README 同时链接 MIT，两项来源说明均予保留。[下载原数据库](https://www.fdr.uni-hamburg.de/api/files/08963015-66ee-428d-aa88-beda0869e74b/open_access_rpm_signals_master.db) · [文件大小、SHA-256 与官方 MD5](ORIGINALS_SOURCE_DOWNLOAD.json)
 
 在仓库根目录运行以下命令，把官方下载的数据库路径传给脚本。依赖为 Python 3.11 或更高版本及 NumPy。全库命令可指定单独输出目录。
 

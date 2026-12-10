@@ -1,6 +1,16 @@
 # CAP Sleep Database
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 下载与恢复
+
+本次归档包含SDB 亚组的 4 夜，共 4 个 EDF 和 4 个配对标注文件。文件名、字节数、SHA-256 和逐文件下载地址见[恢复清单](ORIGINALS_SOURCE_DOWNLOAD.json)。[GitHub Release](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/originals-20261210-01)
+
+在仓库根目录运行以下命令可将文件恢复到该来源的 `data/`。脚本逐文件核对大小和 SHA-256；GitHub 下载失败时会重试清单中的作者地址。
+
+```shell
+python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/CAP --prefer-github
+```
+
+归档：**部分符合／待核查**。已取得并校验 SDB 亚组的 4 夜。完整模型训练准入仍待核实。
 
 | 项目 | 当前记录 |
 |---|---|
