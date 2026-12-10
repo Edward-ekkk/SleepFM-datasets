@@ -1,15 +1,15 @@
 {
   "source_id": "DC-2cab17f231dd",
   "folder_id": "DC-2cab17f231dd",
-  "title": "RespDB - A Respiratory Signal Database",
+  "title": "RespDB · Varian RPM 放疗胸壁运动",
   "tier": "partially_compatible",
-  "entry_kind": "reviewed_source",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/DC-2cab17f231dd/README.md",
   "source_urls": [
     "https://www.fdr.uni-hamburg.de/record/17691"
   ],
   "reason_labels": [
-    "官方说明已核，613.5MB数据库超当前保留空间预算；无实际波形入库，元数据CC BY与README MIT范围需区分"
+    "放疗胸壁位移 2,511 条及 418 个库内人员 ID 已全核，CBCT 保存时钟约 15 Hz，缺四路 PSG 与人工睡眠呼吸事件"
   ],
   "historical_quality_candidates": 0,
   "current_final_verified_records": null,
@@ -22,10 +22,11 @@
     }
   ],
   "latest_review": {
-    "date": "2026-12-07",
-    "round": "catalog/two_tier/round029",
+    "date": "2026-12-10",
+    "round": "catalog/two_tier/round033",
     "evidence": [
-      "RESPDB_STORAGE_GATE.json"
+      "RESPDB_native_audit.json",
+      "RESPDB_record_metrics.jsonl"
     ],
     "strict_training_nights_added": 0
   },

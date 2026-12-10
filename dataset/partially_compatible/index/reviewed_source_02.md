@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Bimbara28/Sleep-Apnea-and-Pulse-Oximetry](../SOURCE_Bimbara28_Sleep-Apnea-and-Pulse-Oximetry/README.md) | 来源或模型适配证据未完成核查 |
 | [BioSignal Challenge 2024, Czech NIMH annotated sleep apnea recordings](../PRIMARY278_KLECANY_BIOSIGNAL/README.md) | 来源或模型适配证据未完成核查 |
 | [biring/psg-ml-classifier](../SOURCE_biring_psg-ml-classifier/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Blunted event-locked sleep-depth dynamics around arousals in obstructive sleep apnea](../SLEEP_DEPTH_AROUSAL_DERIVATIVES/README.md) | 来源或模型适配证据未完成核查 |
@@ -153,4 +154,3 @@
 | [Determinants of physical activity in newly diagnosed Obstructive Sleep Apnea patients: Testing the Health Action Process Approach](../OSF_GYXS3/README.md) | 来源或模型适配证据未完成核查 |
 | [devangk003/Nidra](../GITHUB-devangk003_Nidra/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Development of a long-term AI-enabled monitoring device using reliable non-contact sensors for sleep apnea](../RADAR_111334/README.md) | 来源或模型适配证据未完成核查 |
-| [Development of a Screening Tool for Sleep Disordered Breathing in Children Using the Phone Oximeter](../PHONE_OXIMETER_CHILDREN/README.md) | 通道不齐或没有四通道发布证据；时间对齐未通过 |

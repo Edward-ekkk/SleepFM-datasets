@@ -1,17 +1,32 @@
-# RespDB — 放疗胸壁运动，原数据库待取得
+# RespDB 放疗胸壁运动数据库
 
-**部分符合／来源与说明已核：已取得官方README并校验MD5，尚未下载数据库或任何实际波形。作者公布的数量不计本库已取得sample。**
+**部分符合。** 本地已从汉堡大学取得完整 SQLite 原件，并读取全部 2,511 条记录。该来源适合研究胸壁运动和采样时钟。Varian RPM 红外相机跟踪胸壁标记块，记录单轴位移、时间和照射束状态。患者在 4D CT、CBCT 或放疗剂量递送期间自由呼吸。四路睡眠 PSG 输入与人工呼吸暂停或低通气事件标注均缺失，新增 TimeBase 事件监督记录为 0。[汉堡大学数据发布](https://doi.org/10.25592/uhhfdm.17691) · [原始研究](https://doi.org/10.1002/mp.17038)
 
-[汉堡大学官方仓库](https://doi.org/10.25592/uhhfdm.17691)，Wimmert、Madesta、Gauer、Werner；[研究论文](https://doi.org/10.1002/mp.17038)。Varian RPM红外相机跟踪胸壁标记块，发布单轴位移。应用为放疗前CT、CBCT和剂量递送，不是自然睡眠PSG；没有目标四通道或人工睡眠事件证据。
+| 库内采集条件 | 记录数 | 由已保存时间戳估算的采样率 | 实测时钟情况 |
+|---|---:|---:|---|
+| 4D CT | 482 | 25 Hz | 125 条有超过本记录正步长中位数 1.5 倍的时间间隔 |
+| CBCT | 251 | 15 Hz | 作者 README 给出 66 Hz，发布序列均约为 15 Hz，形成原因待核 |
+| 剂量递送（LINAC） | 1,778 | 约 66.67 Hz | 389 条出现重复时间戳，未见倒序 |
 
-| 项目 | 目前证据范围 |
-|---|---|
-| 作者公布规模 | 2,510条信号、419人；按人员划分的训练/验证/测试表使用2,502条、416人，作者明确剔除8条损坏信号。未通过实际数据库复核这些数字 |
-| 采样 | 官方说明CT为25Hz，CBCT/剂量递送为66Hz；原始时间轴、实际采样与损坏机制未核 |
-| 文件 | open_access_rpm_signals_master.db，613,515,264字节；官方MD5已记清单，本地未取得，因此不能写成哈希通过 |
-| 当前阻碍 | C盘可用空间不足以下载后仍保留至少1GiB；D盘也不足。停止大型传输，继续其他小型来源，并保留可恢复入口 |
-| 许可 | 平台元数据CC BY 4.0；作者README又链接MIT。保留两项原证据，未把代码或文档许可自动扩大为整个数据库的唯一许可 |
+共核验 **418 个库内人员 ID、19,488,229 个采样点**。官方 README 给出 2,510 条、419 人，数据库文件内实际读出 2,511 条、418 个 ID。2,510 条有作者划分，另有 1 条未分配且未标损。按作者客户端再排除 `is_corrupted=1` 后得到 2,502 条、416 人，训练、验证、测试分别为 1,262、514、726 条，三个集合的人员 ID 互不重复。库内八条作者标损记录对应八个 ID，原说明写的是三人，其中七人还有其他通过记录。编号 2125 的标损记录有 19 个重复时间戳，数据库没有提供逐条损坏原因。[作者原说明](documentation/source_README.md) · [作者查询代码](https://github.com/IPMI-ICNS-UKE/respiratory-signal-database/blob/main/resp_db/client.py)
 
-下一步在存储条件满足后，先按固定首/中/末记录核表结构、人员分组和实际位移，特别检查作者排除的8条记录能否提供真实采集异常证据。当前原始记录、临床监督窗口、严格准入和新模型推理均为0。
+完整记录之间没有发现字节完全相同的位移数组或时间、位移、束状态组合。裁剪副本、跨队列患者重合及临床睡眠表现仍未评估。[逐记录指标](../../catalog/two_tier/round033/RESPDB_record_metrics.jsonl) · [原生读取与拆分核查](../../catalog/two_tier/round033/RESPDB_native_audit.json)
 
-[官方原说明](documentation/source_README.md) · [说明文件身份](SOURCE_DOCUMENTS.json) · [空间与范围证据](../../catalog/two_tier/round029/RESPDB_STORAGE_GATE.json) · [官方文件清单](../../catalog/two_tier/round029/RESPDB_file_bucket.json) · [来源身份](metadata.json)
+原数据库为 613,515,264 字节，官方 MD5 和本地 SHA-256 已核验。GitHub 提供下载清单和读取代码，文件体由汉堡大学提供。发布平台元数据列 CC BY 4.0，作者 README 同时链接 MIT，两项来源说明均予保留。[下载原数据库](https://www.fdr.uni-hamburg.de/api/files/08963015-66ee-428d-aa88-beda0869e74b/open_access_rpm_signals_master.db) · [文件大小、SHA-256 与官方 MD5](ORIGINALS_SOURCE_DOWNLOAD.json)
+
+在仓库根目录运行以下命令，把官方下载的数据库路径传给脚本。依赖为 Python 3.11 或更高版本及 NumPy。全库命令可指定单独输出目录。
+
+```shell
+python dataset/scripts/audit_respdb.py /path/to/open_access_rpm_signals_master.db --out /path/to/audit
+```
+
+也可以从 Python 中按整数信号 ID 读一条原始记录。
+
+```python
+from dataset.scripts.respdb_rpm_reader import read_respdb_signal
+
+trace = read_respdb_signal("/path/to/open_access_rpm_signals_master.db", 1)
+time_s, displacement, beam = trace["time"], trace["amplitude"], trace["beam_on"]
+```
+
+读取器使用只读 SQLite，检查两种已核实的序列化布局后直接取数值缓冲区。遇到其他布局会报错。返回发布版的样本值及索引，保留重复时间戳。原论文客户端另外提供束开启区间裁剪、重采样和基线平移，选择这些处理会改变输入。[读取器](../../scripts/respdb_rpm_reader.py) · [全库复核程序](../../scripts/audit_respdb.py)

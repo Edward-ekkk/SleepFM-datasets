@@ -1,31 +1,32 @@
 {
   "date": "2026-12-10",
-  "status": "RUNNING",
+  "status": "CHECKPOINT_COMPLETE_CONTINUE",
   "tasks": [
     {
       "priority": 1,
       "source": "PUBLIC_ADULT_PSG",
-      "status": "ACTIVE_PRIMARY_SOURCE_SCREEN",
+      "status": "SCREENED_TEN_SOURCE_FAMILIES",
       "action": "复核公开成人 PSG 原件、四实测通道和人工事件标注，候选先核身份及访问条件。"
     },
     {
       "priority": 2,
       "source": "DC-2cab17f231dd",
-      "status": "ACTIVE_ORIGINAL_DOWNLOAD_AND_SCHEMA_REVIEW",
+      "status": "VERIFIED_NATIVE_COMPLETE",
       "action": "磁盘容量已满足要求，核对汉堡大学 RespDB 原数据库、作者标记的 8 条异常和固定抽样的胸壁位移。"
     },
     {
       "priority": 3,
       "source": "TRAINING_REFERENCE_DEDUP",
-      "status": "ACTIVE_RECEIPT_RECONCILIATION",
+      "status": "RECONCILED_ARCHIVED_RECEIPTS",
       "action": "核对 1,108 条质量候选在完整训练参照中的分批回执，定位仍缺的比对。"
     },
     {
       "priority": 4,
       "source": "EITPROCESSING_TEST_17423608",
-      "status": "QUEUED_DEVICE_FORMAT_REVIEW",
+      "status": "PREFIX_READ_COMPLETE_FULL_REVIEW_CONTINUES",
       "action": "检查作者 Timpel 读取方式与实际采集字段，再确定两份 TXT 的使用范围。"
     }
   ],
-  "batch_completion_is_not_stop": true
+  "batch_completion_is_not_stop": true,
+  "continuation": "../round034/WORKLIST.json"
 }

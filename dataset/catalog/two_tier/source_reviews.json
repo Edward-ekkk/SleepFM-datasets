@@ -1260,19 +1260,21 @@
     "readme_markdown": "# AGH RGB / ToF respiratory recordings — 全部24会话\n\n**部分符合：12名成人、每人RGB和ToF各一次，共24次会话；72个信号CSV和5份说明/清单已全部取得并核查。主动屏息与算法标注不能当成人工睡眠事件，尚不能直接用于当前TimeBase监督训练。**\n\n[AGH官方数据](https://doi.org/10.58032/AGH/EGVPXQ)，Molina Arias、Jasiówka、Ciężarek、Zyznawska，2026年发布。Neurobit Optima+ 4 BLE压阻胸带作为参考，MaixSense A075V记录RGB或ToF胸部运动。两种相机模式在不同会话采集；RGB的三种光流算法属于同一会话，不能增加记录或人员数。\n\n先固定数字人员编号、模态顺序中的首/下中位/末三次会话S01-rgb、S06-tof、S12-tof，原值读取通过后扩展到完整发布。所有77份文件匹配官方MD5并保存SHA256；72个信号CSV的全部数值与独立CSV解析一致。\n\n| 核查项 | 全量结果 |\n|---|---|\n| 胸带 | 原始电阻Resistance_kOhm、发布者滤波列、参考呼吸率；15.625Hz，Time_s从首样本起计。0.064秒轴完全规则，不据此宣称已检验硬件采样抖动 |\n| 记录长度 | 胸带首末跨度278.464–376.768秒；24会话N×0.064秒合计7,660.544秒，约2.128小时，是原样本支持时长，不是质量合格或监督时长 |\n| 相机 | RGB为三种算法计算的光流，不是视频原帧；ToF包含Distance_mm及滤波距离。原视频和图像未公开 |\n| 相机时钟 | 保留TimeUnix_s和Elapsed_s；单次跨度约241.685–248.958秒，最大相邻间隔0.164秒，不能强制固定采样率 |\n| 数值与去重 | 全部数值有限；完整数值表和同名原始信号列的整体哈希无精确重复。没有做裁剪/错位匹配、完整训练集或跨库人员去重 |\n| 算法版本 | 同一次RGB会话三文件行数一致，但Unix时间可能差约1ms；保留各自时间，不据此增加会话，也不把同行自动认定为已认证同一帧 |\n| 跨设备对齐 | 胸带相对轴和相机Unix轴不同；session_start无时区标记，长度也不同。未验证偏移，不能把两路起点直接对齐或跨设备套用屏息标签 |\n| 标签 | 作者把主动屏息期间参考RR设为0，再用最长零段等规则重建协议阶段；IsApnea是设备自动输出，二者均非人工临床呼吸事件 |\n| 标签端点 | 全24个屏息阶段的起止等于最长零RR段首、末样本时间。末点与半开区间右边界相差一个0.064秒采样；原值保留，不擅自改标签 |\n| 缺项 | 无目标气流、独立腹带和SpO2，无人工睡眠分期与临床事件；不能计算整夜AHI ACC |\n\n可用于胸带/深度传感器读取、呼吸运动及主动屏息研究。临床监督窗口不适用，严格准入、旧1475条修复和新TimeBase推理均为0。24会话、12人、72信号文件分别统计；不是72个独立sample。\n\n```python\nfrom dataset.scripts.agh_native_reader import read_signal, read_protocol\nb = read_signal('data/RR_Belt_S06_Tof_20260505.csv')\nc = read_signal('data/RR_Tof_S06_20260505.csv')\np = read_protocol('data/03_protocol-phases.csv', 'S06', 'tof')\n# b和c保留各自时钟；p仅为胸带轴上的派生协议阶段。\n```\n\n原件按[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)保留，内容未改；上述作者、数据DOI及作者[原说明](data/00_readme.txt)共同提供归属信息。[原件清单](PAYLOADS.json) · [完整审计](../../catalog/two_tier/round029/AGH_full_native_audit.json) · [先行三会话审计](../../catalog/two_tier/round029/AGH_pilot_native_audit.json) · [读取器](../../scripts/agh_native_reader.py) · [来源身份](metadata.json)\n\n[公开原件回读](../../catalog/two_tier/round029/PUBLIC_BODY_READBACK.json)：固定提交b0b55f5f的首、中、末会话三份完整代表文件通过SHA256核查。\n"
   },
   "DC-2cab17f231dd": {
-    "entry_kind": "reviewed_source",
+    "entry_kind": "adapted_or_downloaded_dataset",
     "reason_labels": [
-      "官方说明已核，613.5MB数据库超当前保留空间预算；无实际波形入库，元数据CC BY与README MIT范围需区分"
+      "放疗胸壁位移 2,511 条及 418 个库内人员 ID 已全核，CBCT 保存时钟约 15 Hz，缺四路 PSG 与人工睡眠呼吸事件"
     ],
     "latest_review": {
-      "date": "2026-12-07",
-      "round": "catalog/two_tier/round029",
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round033",
       "evidence": [
-        "RESPDB_STORAGE_GATE.json"
+        "RESPDB_native_audit.json",
+        "RESPDB_record_metrics.jsonl"
       ],
       "strict_training_nights_added": 0
     },
-    "readme_markdown": "# RespDB — 放疗胸壁运动，原数据库待取得\n\n**部分符合／来源与说明已核：已取得官方README并校验MD5，尚未下载数据库或任何实际波形。作者公布的数量不计本库已取得sample。**\n\n[汉堡大学官方仓库](https://doi.org/10.25592/uhhfdm.17691)，Wimmert、Madesta、Gauer、Werner；[研究论文](https://doi.org/10.1002/mp.17038)。Varian RPM红外相机跟踪胸壁标记块，发布单轴位移。应用为放疗前CT、CBCT和剂量递送，不是自然睡眠PSG；没有目标四通道或人工睡眠事件证据。\n\n| 项目 | 目前证据范围 |\n|---|---|\n| 作者公布规模 | 2,510条信号、419人；按人员划分的训练/验证/测试表使用2,502条、416人，作者明确剔除8条损坏信号。未通过实际数据库复核这些数字 |\n| 采样 | 官方说明CT为25Hz，CBCT/剂量递送为66Hz；原始时间轴、实际采样与损坏机制未核 |\n| 文件 | open_access_rpm_signals_master.db，613,515,264字节；官方MD5已记清单，本地未取得，因此不能写成哈希通过 |\n| 当前阻碍 | C盘可用空间不足以下载后仍保留至少1GiB；D盘也不足。停止大型传输，继续其他小型来源，并保留可恢复入口 |\n| 许可 | 平台元数据CC BY 4.0；作者README又链接MIT。保留两项原证据，未把代码或文档许可自动扩大为整个数据库的唯一许可 |\n\n下一步在存储条件满足后，先按固定首/中/末记录核表结构、人员分组和实际位移，特别检查作者排除的8条记录能否提供真实采集异常证据。当前原始记录、临床监督窗口、严格准入和新模型推理均为0。\n\n[官方原说明](documentation/source_README.md) · [说明文件身份](SOURCE_DOCUMENTS.json) · [空间与范围证据](../../catalog/two_tier/round029/RESPDB_STORAGE_GATE.json) · [官方文件清单](../../catalog/two_tier/round029/RESPDB_file_bucket.json) · [来源身份](metadata.json)\n"
+    "readme_markdown": "# RespDB 放疗胸壁运动数据库\n\n**部分符合。** 本地已从汉堡大学取得完整 SQLite 原件，并读取全部 2,511 条记录。该来源适合研究胸壁运动和采样时钟。Varian RPM 红外相机跟踪胸壁标记块，记录单轴位移、时间和照射束状态。患者在 4D CT、CBCT 或放疗剂量递送期间自由呼吸。四路睡眠 PSG 输入与人工呼吸暂停或低通气事件标注均缺失，新增 TimeBase 事件监督记录为 0。[汉堡大学数据发布](https://doi.org/10.25592/uhhfdm.17691) · [原始研究](https://doi.org/10.1002/mp.17038)\n\n| 库内采集条件 | 记录数 | 由已保存时间戳估算的采样率 | 实测时钟情况 |\n|---|---:|---:|---|\n| 4D CT | 482 | 25 Hz | 125 条有超过本记录正步长中位数 1.5 倍的时间间隔 |\n| CBCT | 251 | 15 Hz | 作者 README 给出 66 Hz，发布序列均约为 15 Hz，形成原因待核 |\n| 剂量递送（LINAC） | 1,778 | 约 66.67 Hz | 389 条出现重复时间戳，未见倒序 |\n\n共核验 **418 个库内人员 ID、19,488,229 个采样点**。官方 README 给出 2,510 条、419 人，数据库文件内实际读出 2,511 条、418 个 ID。2,510 条有作者划分，另有 1 条未分配且未标损。按作者客户端再排除 `is_corrupted=1` 后得到 2,502 条、416 人，训练、验证、测试分别为 1,262、514、726 条，三个集合的人员 ID 互不重复。库内八条作者标损记录对应八个 ID，原说明写的是三人，其中七人还有其他通过记录。编号 2125 的标损记录有 19 个重复时间戳，数据库没有提供逐条损坏原因。[作者原说明](documentation/source_README.md) · [作者查询代码](https://github.com/IPMI-ICNS-UKE/respiratory-signal-database/blob/main/resp_db/client.py)\n\n完整记录之间没有发现字节完全相同的位移数组或时间、位移、束状态组合。裁剪副本、跨队列患者重合及临床睡眠表现仍未评估。[逐记录指标](../../catalog/two_tier/round033/RESPDB_record_metrics.jsonl) · [原生读取与拆分核查](../../catalog/two_tier/round033/RESPDB_native_audit.json)\n\n原数据库为 613,515,264 字节，官方 MD5 和本地 SHA-256 已核验。GitHub 提供下载清单和读取代码，文件体由汉堡大学提供。发布平台元数据列 CC BY 4.0，作者 README 同时链接 MIT，两项来源说明均予保留。[下载原数据库](https://www.fdr.uni-hamburg.de/api/files/08963015-66ee-428d-aa88-beda0869e74b/open_access_rpm_signals_master.db) · [文件大小、SHA-256 与官方 MD5](ORIGINALS_SOURCE_DOWNLOAD.json)\n\n在仓库根目录运行以下命令，把官方下载的数据库路径传给脚本。依赖为 Python 3.11 或更高版本及 NumPy。全库命令可指定单独输出目录。\n\n```shell\npython dataset/scripts/audit_respdb.py /path/to/open_access_rpm_signals_master.db --out /path/to/audit\n```\n\n也可以从 Python 中按整数信号 ID 读一条原始记录。\n\n```python\nfrom dataset.scripts.respdb_rpm_reader import read_respdb_signal\n\ntrace = read_respdb_signal(\"/path/to/open_access_rpm_signals_master.db\", 1)\ntime_s, displacement, beam = trace[\"time\"], trace[\"amplitude\"], trace[\"beam_on\"]\n```\n\n读取器使用只读 SQLite，检查两种已核实的序列化布局后直接取数值缓冲区。遇到其他布局会报错。返回发布版的样本值及索引，保留重复时间戳。原论文客户端另外提供束开启区间裁剪、重采样和基线平移，选择这些处理会改变输入。[读取器](../../scripts/respdb_rpm_reader.py) · [全库复核程序](../../scripts/audit_respdb.py)\n",
+    "catalog_title": "RespDB · Varian RPM 放疗胸壁运动"
   },
   "VITALSENSE_CLINICAL_ANNOUNCED": {
     "entry_kind": "reviewed_source",
@@ -1365,5 +1367,66 @@
       "strict_training_nights_added": 0
     },
     "readme_markdown": "# EITprocessing 健康志愿者采集（Dräger、Sentec）\n\n## Sentec LuMon 的两次分段采集\n\n健康志愿者在半卧位稳定呼吸。每次采集分为 a、b 两个文件。四个原件共 78,777,202 字节，官方 MD5 和本地 SHA-256 均已核对。可用原始电阻抗断层影像检查设备采样间隔和分段边界。来源没有提供同步的气流、胸带、腹带、血氧或人工睡眠呼吸事件，独立受试者人数未知。\n\n| 采集组 | a 段帧数 | b 段帧数 | a 末帧至 b 首帧 |\n|---|---:|---:|---:|\n| 1 | 4,332 | 4,114 | 29.864757 秒 |\n| 2 | 4,792 | 4,826 | 12.602574 秒 |\n\n读取器逐帧保留原始 32 × 32 像素阵列和设备微秒计时。文件内相邻帧间隔为 19,660–19,661 微秒，约 50.86 Hz。数据包时间戳有 70 处重复，按设备计时读取可保持真实帧顺序。全体 18,064 帧的像素、设备计时和帧包时间戳均与第二种读取方式吻合。段间间隔按原值保留，其成因未经作者确认。\n\n```python\nfrom dataset.scripts.sentec_zri_reader import read_sentec_zri\nrecord = read_sentec_zri(\"data/sentec_healthy_volunteer_1a.zri\")\nframes = record.raw_pixels\nseconds = record.relative_seconds()\n```\n\nSentec 原件可从作者仓库下载，保存到下列清单中的 data 路径即可运行示例。[Sentec 原件下载及 SHA-256](ORIGINALS_SOURCE_DOWNLOAD.json) · [逐文件核验](../../catalog/two_tier/round032/SENTEC_native_audit.json) · [Sentec 读取代码](../../scripts/sentec_zri_reader.py) · [Dräger 公开文件回读](../../catalog/two_tier/round031/PUBLIC_BODY_READBACK.json)\n\n## Dräger 的五组内容\n\n**部分符合：取得六份Dräger原始导出，逐帧独立解码通过。两份跨午夜文件是同一次记录的不同软件导出版本，计入同一组；六个文件只形成五个内容组，不能当六名受试者或六夜PSG。**\n\n[官方发布](https://zenodo.org/records/17423608)，Peter Somhorst / Erasmus MC，2025年10月、v1.0、CC BY 4.0。健康志愿者数据为软件测试采集，部分从其他数据选择而来，来源说明已获受试者及数据所有者公开许可。受试者人数及跨来源人员身份没有完整列表，仍未确认。\n\n原发布有12个文件，含Dräger、Sentec、Timpel三种设备。本轮先固定抽Dräger文件名首、中、末三份，独立解码通过后补齐六份Dräger文件，共105,985,360字节。第32轮已补齐四个 Sentec 分段。两份 Timpel 文件另列于工作清单。官方描述把两种time_wrap导出重复写为v120文件名，实际文件清单及内容已分别核对。\n\n| 导出文件（省略draeger_前缀） | 帧数 | 首末时间跨度/秒 | 时钟核查 |\n|---|---:|---:|---|\n| 20Hz_healthy_volunteer.bin | 6920 | 345.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_fixed_rr.bin | 7340 | 366.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_pressure_pod.bin | 1320 | 65.95 | ALREADY_MONOTONIC |\n| 20Hz_healthy_volunteer_time_wrap_v120.bin | 2460 | 122.95 | MIDNIGHT_DIAGNOSTIC |\n| 20Hz_healthy_volunteer_time_wrap_v130.bin | 2460 | 122.95 | MIDNIGHT_DIAGNOSTIC |\n| 50Hz_healthy_volunteer_pressure_pod.bin | 3700 | 73.98 | ALREADY_MONOTONIC |\n\n上述跨度不是人工睡眠时长或可监督时长。每帧是32×32重建阻抗图像，保留时间、未命名字段、设备极值标志、事件编号及原文、时序错误标志、52或58个Medibus字段。全体帧和字段均经NumPy与独立struct解码逐值一致；所有影像值有限，时序错误标志为0。\n\n| 项目 | 结果及使用限制 |\n|---|---|\n| 采样及跨午夜 | 四份非跨午夜记录的实际时戳符合20或50Hz；两种跨午夜导出都在零基索引1496之后回零。另给加一天的诊断轴，步长约0.05秒，无额外间断；原始时轴始终保留，无日期可用于跨设备对齐 |\n| 版本去重 | v120/v130的完整影像及原始时间数组完全相同，虽然文件SHA不同；按同一内容组计数，其余全影像哈希不同。尚未做裁剪/时移匹配、人员或训练集去重 |\n| 标准气流等字段 | 气道压力、气流、容量、三种CO2字段全是来源读取器定义的缺失哨兵；不能因为列存在就声称有真实气流 |\n| 数值有效性 | 多个其他Medibus参数恒为−1000，虽未触发来源的＜−1e30哨兵规则，也不能当成物理有效值。读取器明确区分“未命中哨兵”与“生理有效” |\n| pressure pod | 两份文件的附加压力数据被作者明确注明与受试者呼吸无关。50Hz文件四个附加压力字段各有2个哨兵点；保留原值，不插补、不当成配对气流真值 |\n| 条件及标签 | 来源包含混乱呼吸、讲话、运动、固定呼吸节律及床垫充气标志。设备极值、记录标记和约两分钟的操纵阶段均不是人工睡眠呼吸事件，不生成临床阳性标签 |\n\n该源可用于设备格式、时钟回零和记录版本去重研究。没有目标四通道组合、人工睡眠呼吸事件或睡眠分期，不能直接推理当前TimeBase。临床监督窗口不适用；严格准入、旧1475条修复及新模型推理均为0。\n\n```python\nfrom dataset.scripts.draeger_eit_native_reader import read_draeger_eit, diagnose_midnight_wrap\nr = read_draeger_eit('data/draeger_20Hz_healthy_volunteer_time_wrap_v130.bin')\noriginal_time = r['raw_seconds_of_day']\ndiagnostic = diagnose_midnight_wrap(original_time)  # 单独返回，不覆盖原时轴\n# r['medibus_present_by_upstream_sentinel'] 不是生理有效性判定。\n```\n\n原件按CC BY 4.0保留来源署名。[读取格式依据](https://github.com/EIT-ALIVE/eitprocessing/blob/main/eitprocessing/datahandling/loading/draeger.py)来自Apache-2.0项目，固定Git blob见证据，未执行上游代码。\n\n[原件清单](PAYLOADS.json) · [全帧审计与去重](../../catalog/two_tier/round031/DRAEGER_EIT_full_native_audit.json) · [原始元数据](../../catalog/two_tier/round031/ZENODO_17423608_primary.json) · [字段定义](../../catalog/two_tier/round031/DRAEGER_FRAME_SCHEMA.json) · [读取器](../../scripts/draeger_eit_native_reader.py) · [来源身份](metadata.json)\n"
+  },
+  "NOSEMIC_18670626": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "Zenodo API 显示文件受限，公开文件清单为空。"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round032",
+      "evidence": [
+        "PRIMARY_SOURCE_SCREEN_20261210.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# NoseMic\n\n**部分符合，保留来源信息。** Zenodo API 显示文件受限，公开文件清单为空。\n\n论文配套数据记录了清醒运动前后的鼻旁麦克风音频，并使用 Zephyr 胸部传感器作为呼吸率参考。作者报告招募 21 人，部分人因信号质量被排除，剩余人数待核。30 秒窗口相邻重叠 15 秒，标注的是窗口平均呼吸率。\n\n作者在 Zenodo 将文件访问设置为 restricted，公开 API 的 files 数组为空。元数据列有 CC BY 4.0。当前保留采集方法与来源信息，已取得原件 0 个，人工睡眠事件监督记录 0 条。\n\n[作者发布](https://zenodo.org/records/18670626) · [文件访问元数据](https://zenodo.org/api/records/18670626) · [本轮来源筛查](../../catalog/two_tier/round032/PRIMARY_SOURCE_SCREEN_20261210.json)\n"
+  },
+  "NEMO_OLFACTION_7636722": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "原作者要求提交访客访问申请后取得呼吸文件。"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round032",
+      "evidence": [
+        "PRIMARY_SOURCE_SCREEN_20261210.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# Neural Encoding Models of Olfaction (NEMO)\n\n**部分符合，保留来源信息。** 原作者要求提交访客访问申请后取得呼吸文件。\n\n3 名参与者在 fMRI 扫描期间完成多次嗅觉任务。作者列出按参与者分组的 breathing ZIP，其中应含未预处理的 MAT 嗅吸信号。呼吸和行为记录有独立的时间轴，作者提供了对齐说明。\n\n作者要求 guest access 申请和接受使用条款。尚未取得参与者呼吸文件，通道头、时间轴和参考标签均待文件核验。仓库保留该源作为嗅吸测量及跨设备同步候选，人工睡眠事件监督记录 0 条。\n\n[作者发布与访问条件](https://zenodo.org/records/7636722) · [本轮来源筛查](../../catalog/two_tier/round032/PRIMARY_SOURCE_SCREEN_20261210.json)\n"
+  },
+  "TONGREN_TAS_PHASE_2026": {
+    "entry_kind": "reviewed_source",
+    "reason_labels": [
+      "个体整夜记录需向作者申请，论文参考为算法提取的胸带呼吸相位点。"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round032",
+      "evidence": [
+        "PRIMARY_SOURCE_SCREEN_20261210.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# Beijing Tongren triaxial accelerometry and RIP phase-landmark study\n\n**部分符合，保留来源信息。** 个体整夜记录需向作者申请，论文参考为算法提取的胸带呼吸相位点。\n\n研究报告 10 人的三轴加速度和整夜 PSG 同步记录。胸部三轴加速度用于估计胸部 RIP 曲线的谷值位置。论文中的 75,499 个参考点由算法产生，可用于解释相位检测任务。\n\n数据声明明确说明个体记录因隐私和伦理条件需要向通讯作者索取。尚未取得连续加速度或原始 PSG，源文件有效时长和人工呼吸暂停起止标签均待核。人工睡眠事件监督记录 0 条。\n\n[论文与数据声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC13701435/) · [本轮来源筛查](../../catalog/two_tier/round032/PRIMARY_SOURCE_SCREEN_20261210.json)\n"
+  },
+  "OLFACTORY_NASAL_AIRFLOW_18791231": {
+    "entry_kind": "adapted_or_downloaded_dataset",
+    "reason_labels": [
+      "嗅觉任务两条面罩气流发布版波形和80个吸气起点已核，缺胸腹双带、血氧与临床睡眠事件"
+    ],
+    "latest_review": {
+      "date": "2026-12-10",
+      "round": "catalog/two_tier/round033",
+      "evidence": [
+        "OLFACTORY_native_audit.json",
+        "OLFACTORY_download_manifest.json"
+      ],
+      "strict_training_nights_added": 0
+    },
+    "readme_markdown": "# 嗅觉任务中的面罩气流记录（Zenodo 18791231）\n\n**部分符合。** 这份作者发布的图 2A 分析文件含两条连续气流波形，可用于检查吸气起点、任务内波形形态以及采样索引的读取。受试者清醒完成气味辨别任务。传感器是接在鼻口面罩上的 Hans Rudolph 气流计，信号直接进入 Neuralynx ATLAS。来源是 Northwestern 团队的论文及配套文件。[论文方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC13330860/) · [作者发布](https://zenodo.org/records/18791231)\n\n| 图 2A 中的任务记录 | 波形点数 | 按论文分析采样率换算的时长 | 空气 / 气味吸气起点 |\n|---|---:|---:|---:|\n| anosmic，无嗅觉组 | 432,640 | 865.280 秒 | 20 / 20 |\n| normosmic，正常嗅觉组 | 445,824 | 891.648 秒 | 20 / 20 |\n\n论文报告设备采样率为 2,000 Hz，分析采样率为 500 Hz。作者对气流序列去均值，并作 10 Hz 低通。图表 MAT 中保存的是分析波形，两条记录分别从各自的第一个样本计时。MAT 没有原始时间戳、采样率字段或物理标度。上表时长取自样本数除以论文分析采样率。作者脚本将空气和气味的吸气起点保存成 MATLAB 从 1 开始的样本索引。80 个起点逐个位于相应波形内，两种任务条件的起点互不重合。\n\n本次核对一个完整 MAT（13,393,712 字节）和两份作者脚本。波形点均为有限值，两条完整向量的哈希不同。NEMAR nm001054 收录了同一研究。参与者跨来源身份和训练集去重待核。完整研究有 7 名参与者，当前读取范围限图 2A 的两条任务记录。文件缺胸腹双带、血氧、人工睡眠呼吸事件和分期，可用于临床事件监督的窗口为 0，当前 TimeBase 适配及训练准入为 0。面罩气流适合单独作为采集方式研究，同夜鼻压与热敏对照仍需其他来源。\n\nGitHub 保存读取代码和核查清单。请从 Zenodo 下载此 MAT，按下方示例放到该来源文件夹的 `data/` 目录。文件体积为 13,393,712 字节，SHA256 为 `fe30def46c22e7b9862d41e7aea8b8c133e3bde8c4304ea470c687b147690f68`。[直接下载图 2A 的 MAT](https://zenodo.org/records/18791231/files/data_fig2a.mat?download=1) · [文件校验与预期位置](ORIGINALS_SOURCE_DOWNLOAD.json)\n\n```python\nfrom dataset.scripts.olfactory_airflow_reader import read_figure2a\n\nrecords = read_figure2a(\"data/data_fig2a.mat\")\nflow = records[\"anosmic\"].samples\nodor_onsets = records[\"anosmic\"].sniff_indices(\"odor\")  # Python 的零基索引\n```\n\n来源许可为 CC BY 4.0。作者、版本 DOI、文件校验值及脚本依据见下载清单。[读取代码](../../scripts/olfactory_airflow_reader.py) · [原生读取核查](../../catalog/two_tier/round033/OLFACTORY_native_audit.json) · [下载清单](../../catalog/two_tier/round033/OLFACTORY_download_manifest.json)\n"
   }
 }

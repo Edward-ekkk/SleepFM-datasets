@@ -1,0 +1,133 @@
+{
+  "review_date": "2026-12-10",
+  "question": "复核公共参考库第 2 批剩余七对与第 1 批四个恢复缺口。",
+  "batch_numbering": "1-based in this report. The reference checker uses 0-based ordinals.",
+  "second_batch": {
+    "queries": 64,
+    "reference_views_with_verified_results": 1630,
+    "distinct_query_reference_pairs_compared": 104320,
+    "same_canonical_pairs_with_hits": 64,
+    "distinct_canonical_pairs_with_primary_hits": 0,
+    "unresolved_pairs": 7,
+    "pairs_by_bound_source": {
+      "PHYSIONET_2018 -> PSG_IPA": 6,
+      "PHYSIONET_2018 -> respiration_insomnia": 1
+    },
+    "affected_reference_views": 3,
+    "native_lag_positions": 44602,
+    "positions_satisfying_primary_contiguous_two_lead_600s_rule_on_any_start_phase": 0,
+    "positions_passing_600s_joint_finite_support_with_gaps": 44602,
+    "secondary_candidate_threshold": 0.95,
+    "highest_secondary_correlation_across_pairs": 0.09470793034027282,
+    "secondary_positions_above_candidate_threshold": 0,
+    "archived_direct_waveform_crosschecks": 105,
+    "scope_note": "后续回执记录了全部七对的分段波形复核，和完整第 2 批的未决数量、时移总数吻合。采集地登记分别为美国 MGH、荷兰海牙及伊朗克尔曼沙阿。独立比较所需的连续十分钟双通道在这些时移上不足。",
+    "pair_identity_boundary": "已归档的公共摘要没有每对的查询键、参考键、有效区间或单对最大分值。六个 MGH/PSG-IPA 记录对目前只能按组核对，MGH/Respiration Insomnia 的唯一一对也没有记录键。最高分为七对总体值。",
+    "next_read_only_step": "服务器恢复后读取 public_alignment_batch01_round266 的复核结果，按绑定的查询序号和参考序号提取七对标识及原始有效区间。逐对导出隐去身份的覆盖量、分段相关性及判定依据后，再评估能否用独立原件或已核采集来源完成判定。"
+  },
+  "first_batch": {
+    "original_verified_views": 1508,
+    "target_recovery_views": 122,
+    "carryover_verified_views": 63,
+    "packed_additional_distinct_verified_views": 55,
+    "views_in_both_compared_and_reconciled": 54,
+    "recovery_verified_union": 118,
+    "total_verified_views_including_originals": 1626,
+    "required_total_views": 1630,
+    "missing_verified_recovery_views": 4,
+    "additional_local_status_snapshot_utc": "2026-12-04T09:26:37.950680+00:00",
+    "later_unverified_sidecar_counts": {
+      "first_batch_recovery": 63,
+      "packed_first_batch_recovery": 110
+    },
+    "first_recovery_max_secondary_corr": 0.051304394034858744,
+    "unresolved_distinct_pairs_in_verified_recovery": 5,
+    "scope_note": "最后一次完整对账时，打包程序有 109 个已核结果，其中 54 个与旧结果重合。后来状态显示 110 个打包结果文件及 63 个旧结果文件，但没有第 110 个的序号、文件体和身份回执。四个缺口仍缺独立核验。这四个视图与已核结果里仍未决的五对分属不同计数。",
+    "next_read_only_step": "从原失败视图清单取 122 个参考序号，按既有回执核验器校验旧与打包结果的运行身份、结果体哈希及重合结果，再以集合差列出剩余序号。仅对仍无有效结果的序号重新计算。"
+  },
+  "local_control_replay": {
+    "source_sha256": "acd3113d743c830e75fedd25f75d26b9dc5a7d284f19a25056149f2754a14e9d",
+    "results": {
+      "masked_shifted_copy_recovered": true,
+      "negative_controls_separated": true,
+      "insufficient_shared_leads_remain_unresolved": true,
+      "near_threshold_direct_cases": 4,
+      "synthetic_direct_checks": 23
+    },
+    "actual_record_waveforms_replayed": 0
+  },
+  "archived_receipts": {
+    "phase": {
+      "artifact": "second_batch_unresolved_native_phase_check.actual.json",
+      "sha256": "e605e2d01a6429aeb4c5327bb8dcc48b48cf67c7088539720d35065216faabc8",
+      "linked_public_evidence_exact_section_matches": [
+        "dataset/catalog/event2000/evidence/round268_public_batch3_and_unresolved_phase_diagnostics.json"
+      ]
+    },
+    "support": {
+      "artifact": "second_batch_unresolved_finite_overlap.actual.json",
+      "sha256": "0df2ca7b38889f5b4a649432662bd5c9cba032eea9e48152c0131fc331874159",
+      "linked_public_evidence_exact_section_matches": [
+        "dataset/catalog/event2000/evidence/round269_public_batch4_joint_finite_support_and_source_access.json"
+      ]
+    },
+    "fragmented": {
+      "artifact": "second_batch_fragmented_waveforms.actual.json",
+      "sha256": "1ba921973cba69bac7737a38fda1eda2afe481c1600d08d0e3f1ed99c4c63de6",
+      "linked_public_evidence_exact_section_matches": [
+        "dataset/catalog/event2000/evidence/round270_shhs_check_and_public_fragmented_waveform_results.json"
+      ]
+    },
+    "sites": {
+      "artifact": "second_batch_unresolved_source_binding.actual.json",
+      "sha256": "29c811ab35b9fdb3dac5676f801eafbfe9db1fe44127a53137c9f88eaefb1d06",
+      "linked_public_evidence_exact_section_matches": [
+        "dataset/catalog/event2000/evidence/round270_shhs_check_and_public_fragmented_waveform_results.json"
+      ]
+    },
+    "second_final": {
+      "artifact": "second_public_batch_independent_complete.actual.json",
+      "sha256": "0c52a47df8eaef53705f2101deaf489cf742a6d7da736eb4581b5e048d11394a",
+      "linked_public_evidence_exact_section_matches": [
+        "dataset/catalog/event2000/evidence/round271_packed_public_recovery_and_original_source_checks.json"
+      ]
+    },
+    "first_original": {
+      "artifact": "public_retained_artifacts.actual.json",
+      "sha256": "eca343752ce7ebb709e307d83da297fb6b3294fd3a3d9d0cb50df43a025a2054",
+      "linked_public_evidence_exact_section_matches": [
+        "dataset/catalog/event2000/evidence/round264_reference_reconciliation_and_metadata_routes.json"
+      ]
+    },
+    "first_recovery": {
+      "artifact": "packed_recovery_independent_final.actual.json",
+      "sha256": "be736ee38b2ab46a8ba14bfe64c5d54e4a55316d83a4a58100cf11b0ffc24956",
+      "linked_public_evidence_exact_section_matches": [
+        "dataset/catalog/event2000/evidence/round272_primary_release_and_cross_cohort_checks.json"
+      ]
+    },
+    "first_frag": {
+      "artifact": "first_batch_fragmented_waveforms.actual.json",
+      "sha256": "0c64939f4a678337a3080131d729dd6c8fa2f40628b8950cd4546bd81fe9857d",
+      "linked_public_evidence_exact_section_matches": [
+        "dataset/catalog/event2000/evidence/round272_primary_release_and_cross_cohort_checks.json"
+      ]
+    },
+    "later_snapshot": {
+      "artifact": "public_jobs_with_seventh.actual.json",
+      "sha256": "7bd1166ae1de7ebca1314f4fb025e344e1bc57e95e00fbb46bd8301557720651",
+      "linked_public_evidence_exact_section_matches": []
+    }
+  },
+  "public_evidence_file_sha256": {
+    "dataset/catalog/event2000/evidence/round264_reference_reconciliation_and_metadata_routes.json": "f17bf668e579f180c4320c5e9c817de8da9c334ef1751ea2cfe69789ef4a5d41",
+    "dataset/catalog/event2000/evidence/round268_public_batch3_and_unresolved_phase_diagnostics.json": "cdb0310f7cf620ff6cbf7e1eb4b918f1f9b98b5b3efbf6a9fc7a49cff15adb73",
+    "dataset/catalog/event2000/evidence/round269_public_batch4_joint_finite_support_and_source_access.json": "491fee5cfb135b26ac6aca96ee14713d03ed6a1627d9c0ad5ab134f460e67292",
+    "dataset/catalog/event2000/evidence/round270_shhs_check_and_public_fragmented_waveform_results.json": "02bf4a343b4d7bc0a6815eb8ae20f619cd17a21797bc5806158a035ef5254323",
+    "dataset/catalog/event2000/evidence/round271_packed_public_recovery_and_original_source_checks.json": "228d44e2ce8fc7c1388fbe712f156ab28009b2224b22fb6df01ae577af2378a1",
+    "dataset/catalog/event2000/evidence/round272_primary_release_and_cross_cohort_checks.json": "6089324b37a27f32d80f2c7790e41876cc0b559049d9bb0cb2f510f0dacc75a0"
+  },
+  "new_resolved_pairs": 0,
+  "new_verified_recovery_views": 0,
+  "new_training_admissions": 0
+}

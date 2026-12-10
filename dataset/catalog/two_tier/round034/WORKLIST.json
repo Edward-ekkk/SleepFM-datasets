@@ -1,0 +1,25 @@
+{
+  "status": "RUNNING",
+  "date": "2026-12-10",
+  "tasks": [
+    {
+      "priority": 1,
+      "source": "PAAWS_AND_PUBLIC_ADULT_PSG",
+      "status": "ACTIVE_PRIMARY_RELEASE_CHECK",
+      "action": "核对 PAAWS 更正后信号与标签的官方公开入口，继续筛查其他成人 PSG 来源。"
+    },
+    {
+      "priority": 2,
+      "source": "EITPROCESSING_TEST_17423608",
+      "status": "ACTIVE_TIMPEL_FULL_RECORD_REVIEW",
+      "action": "Timpel 两份原件前 15 帧均已读取，其中一份开头气流列有变化。核对全记录数值、单位和缺项。"
+    },
+    {
+      "priority": 3,
+      "source": "TRAINING_REFERENCE_DEDUP",
+      "status": "WAIT_SERVER_RECEIPTS",
+      "action": "服务器可达后取最新比对回执，核对 SHHS 主库缺 212 条、MESA/MrOS 缺 980 条的历史覆盖缺口及 7 个未决公共比对。"
+    }
+  ],
+  "batch_completion_is_not_stop": true
+}

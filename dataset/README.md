@@ -3,7 +3,7 @@
 
 [完全符合](fully_compatible/README.md) · [部分符合及历史排除来源](partially_compatible/README.md) · [连续工作清单](catalog/two_tier/WORKLIST.md)
 
-目前 66 个来源已有原件或适配材料，每源单独 README；允许公开的原件放在来源目录的 `data/`，大文件使用 Git LFS。[最新完成的核查批次](catalog/two_tier/round032/README.md)；队列继续下一批。
+目前 68 个来源已有原件或适配材料，每源单独 README；允许公开的原件放在来源目录的 `data/`，大文件使用 Git LFS。[最新完成的核查批次](catalog/two_tier/round033/README.md)；队列继续下一批。
 
 **2026-12-07 用途排查记录了 12 个已完成当前四通道模型推理的来源，其中 7 个完成过成人呼吸事件对照。** 各来源的可评子集和条件见[逐源可用性清单](catalog/two_tier/usability_audit_20261207/README.md)。
 

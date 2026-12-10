@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [SleepPy: A python package for sleep analysis from accelerometer data](../ZENODO_SOURCE_3572581/README.md) | 来源或模型适配证据未完成核查 |
+| [SleepSEEG: Matlab code for sleep scoring based on intracranial EEG (v.2.2)](../ZENODO_SOURCE_15065944/README.md) | 来源或模型适配证据未完成核查 |
 | [SleePyPhases: A Workflow Framework for Sleep Data Harmonization, Analysis and Machine Learning](../SLEEPYPHASES_FRAMEWORK/README.md) | 来源或模型适配证据未完成核查 |
 | [SlumberNet: Deep learning classification of sleep stages using residual neural networks](../ZENODO_7899654/README.md) | 来源或模型适配证据未完成核查 |
 | [SMART_MATTRESS_COVER](../SMART_MATTRESS_COVER/README.md) | 通道不齐或没有四通道发布证据 |
@@ -152,5 +154,3 @@
 | [Validation of a proprietary program and the Checkme O2 device for diagnosing obstructive sleep apnea in adults](../CHECKME_O2_8006426/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of nasal pressure for the identification of apneas/hypopneas during sleep.](../PRIMARY279_MASK_PNEUMOTACH_NASAL_VALIDATION/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of non-contact sensor quantification of heart rate and respiratory rate dynamics using real-world pretraining and label-efficient fine-tuning on polysomnograms](../PRIMARY-UCSD_BEDSENSOR_PSG106_26356016/README.md) | 来源或模型适配证据未完成核查 |
-| [Validation of Sleep Staging with Forehead EEG Patch](../DC-ab0e91c30a9f/README.md) | 来源或模型适配证据未完成核查 |
-| [Validation of the Nox-T3 Portable Monitor for Diagnosis of Obstructive Sleep Apnea in Patients With Chronic Obstructive Pulmonary Disease](../PRIMARY276_NOXT3_COPD/README.md) | 来源或模型适配证据未完成核查 |

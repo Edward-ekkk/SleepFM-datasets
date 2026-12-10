@@ -4,6 +4,9 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [OpenNeuroDatasets/ds004733](../SOURCE_OpenNeuroDatasets_ds004733/README.md) | 来源或模型适配证据未完成核查 |
+| [Oral Sensorimotor Function and Polysomnographic Parameters in Obstructive Sleep Apnea: A Scoping Review](../OSF_QWV2Z/README.md) | 来源或模型适配证据未完成核查 |
+| [Ordinal Sleep Depth - Data and Code](../DC-5be2971ed1dd/README.md) | 访问或资质条件未满足 |
 | [OSA (Huifu Li)](../FIGSHARE_OSA_26503255/README.md) | 来源或模型适配证据未完成核查 |
 | [OSA and memory performance in older adults: test materials](../OSF_9P7ZN/README.md) | 来源或模型适配证据未完成核查 |
 | [OSA cognitive impairment by sex: CIMA-Q study materials](../OSF_TVNFW/README.md) | 来源或模型适配证据未完成核查 |
@@ -141,7 +144,6 @@
 | [Reproducible patient-level HR and SpO2 respiratory-event window benchmark](../SCIENCEDB19070_HRSPO_SECONDARY_BENCHMARK/README.md) | 来源或模型适配证据未完成核查 |
 | [Research Data - Occurrence of Sleep-Disordered Breathing in Children and Adolescents with 22q11.2 Deletion Syndrome Spectrum and Its Relationship with Nasal Obstruction and Cardiorespiratory Capacity](../PEDIATRIC_22Q11_SLEEP_QUESTIONNAIRE/README.md) | 来源或模型适配证据未完成核查 |
 | [ResMed CPAP bridge firmware](../GH244_m-kozlowski_aircannect/README.md) | 通道不齐或没有四通道发布证据 |
-| [RespDB - A Respiratory Signal Database](../DC-2cab17f231dd/README.md) | 官方说明已核，613.5MB数据库超当前保留空间预算；无实际波形入库，元数据CC BY与README MIT范围需区分 |
 | [Respi.AI abdominal patch with clinical PSG reference](../RESPIAI_COOPERATION/README.md) | 来源或模型适配证据未完成核查 |
 | [Respiratory Abnormality Classification System](../GITHUB_moazhassan751_respiratory-abnormality-detection-physiological-signals/README.md) | 通道不齐或没有四通道发布证据；包含别名/重复发布，不能计新增记录 |
 | [Respiratory BioZ quality transfer-learning study — request-only](../BIOZ_QUALITY_TRANSFER2022_PRIVATE/README.md) | 主文数据可用性已确认不公开/需申请；不下载、不计原始记录 |
@@ -152,5 +154,3 @@
 | [Respiratory phase orchestrates human olfactory cortical dynamics — processed release](../STANFORD_OLFACTORY_2026/README.md) | 论文说明公开的是17人的预处理呼吸/EEG；原始整段不公开，Stanford原件入口当前TLS失败，尚未下载 |
 | [Respiratory Rate Monitoring And Sleep Apnea Alert System With Automatic Airflow Activation](../ROUTE252_ZENODO_23311716/README.md) | 来源或模型适配证据未完成核查 |
 | [ResSleepNet four public MAT examples](../RESSLEEPNET_DEMO4/README.md) | 没有合适的精确人工呼吸事件标签 |
-| [Resting-State EEG Dataset for Depression and Healthy Controls](../DC-e3ed57865575/README.md) | 通道不齐或没有四通道发布证据 |
-| [Resting-State EEG Dataset for Depression and Healthy Controls with BDI & MOCA Score](../DC-c60ba7564dd1/README.md) | 通道不齐或没有四通道发布证据 |

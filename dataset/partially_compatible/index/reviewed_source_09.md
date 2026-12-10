@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Validation of Sleep Staging with Forehead EEG Patch](../DC-ab0e91c30a9f/README.md) | 来源或模型适配证据未完成核查 |
+| [Validation of the Nox-T3 Portable Monitor for Diagnosis of Obstructive Sleep Apnea in Patients With Chronic Obstructive Pulmonary Disease](../PRIMARY276_NOXT3_COPD/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of the Sonomat: a contactless monitoring system used for the diagnosis of sleep disordered breathing](../PRIMARY280_SONOMAT_ADULT_MATCHED_PSG/README.md) | 来源或模型适配证据未完成核查 |
 | [vanshpandey804/Sleep-apnea](../GITHUB-vanshpandey804_Sleep-apnea/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Vestipitant primary-insomnia polysomnography trial](../VIVLI_PSG_TRIAL00002113/README.md) | 来源或模型适配证据未完成核查 |

@@ -14,12 +14,11 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round032](round032/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round033](round033/README.md)。每个批次是检查点，不是停工点。
 
-1. **PUBLIC_ADULT_PSG**：复核公开成人 PSG 原件、四实测通道和人工事件标注，候选先核身份及访问条件。
-2. **DC-2cab17f231dd**：磁盘容量已满足要求，核对汉堡大学 RespDB 原数据库、作者标记的 8 条异常和固定抽样的胸壁位移。
-3. **TRAINING_REFERENCE_DEDUP**：核对 1,108 条质量候选在完整训练参照中的分批回执，定位仍缺的比对。
-4. **EITPROCESSING_TEST_17423608**：检查作者 Timpel 读取方式与实际采集字段，再确定两份 TXT 的使用范围。
+1. **PAAWS_AND_PUBLIC_ADULT_PSG**：核对 PAAWS 更正后信号与标签的官方公开入口，继续筛查其他成人 PSG 来源。
+2. **EITPROCESSING_TEST_17423608**：Timpel 两份原件前 15 帧均已读取，其中一份开头气流列有变化。核对全记录数值、单位和缺项。
+3. **TRAINING_REFERENCE_DEDUP**：服务器可达后取最新比对回执，核对 SHHS 主库缺 212 条、MESA/MrOS 缺 980 条的历史覆盖缺口及 7 个未决公共比对。
 
 ## 运行与发布状态
 

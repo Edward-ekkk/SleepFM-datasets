@@ -33,6 +33,7 @@
 | [GUARDIAN phase1 clinically recorded radar vital signs with reference sensors](../CLINICAL_RADAR_12186516/README.md) | 3条临床环境雷达/胸阻抗原件已核；缺TimeBase四路和睡眠事件；存在参数越界与ICG非有限值 |
 | [Harespod: high-altitude respiration and SpO2 dataset](../HARESPOD_6623344/README.md) | 原排除来源恢复：15主组+8不完整组全部数值已核；发布信号已插值/滤波/归一化，6组高度标记有8小时偏差 |
 | [High-Altitude Pilot Physiological Monitoring Dataset](../HAPP/README.md) | 20人1Hz参数发布版共44.05小时；呼吸率不是气流波形，作者已填缺失，许可未明不再分发 |
+| [Human olfactory task: published mask airflow and sniff landmarks](../OLFACTORY_NASAL_AIRFLOW_18791231/README.md) | 嗅觉任务两条面罩气流发布版波形和80个吸气起点已核，缺胸腹双带、血氧与临床睡眠事件 |
 | [Human Respiration Dataset - ventilator control tables](../RESPIRATOR_TRAINING/README.md) | 公开两份生理参数/控制表已核；没有原始波形，1000 行不能计作1000个sample |
 | [Infivision ET1000 healthy breathing EIT examples](../INFIVISION_EIT_18363391/README.md) | 两份EIT原件全浮点解码通过；缺四路PSG与人工睡眠事件，人数及物理标度未核 |
 | [Laser-induced graphene sensor measurement dataset for respiration monitoring and SpO2 estimation](../DC-2014db51eba6/README.md) | 89 原始片段全核，88 个唯一波形；一组血氧标签冲突，无精确时钟/四通道 |
@@ -48,6 +49,7 @@
 | [Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients](../isleeps_combined/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [PSG-Audio](../PSG_AUDIO/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Radar-recorded heart sounds and vital signs](../FIGSHARE_RADAR_9691544/README.md) | 历史排除来源恢复：265段热敏气流与雷达已全点核查；500/2000Hz并存，16段心音长度不同，77段呼吸评级C |
+| [RespDB · Varian RPM 放疗胸壁运动](../DC-2cab17f231dd/README.md) | 放疗胸壁位移 2,511 条及 418 个库内人员 ID 已全核，CBCT 保存时钟约 15 Hz，缺四路 PSG 与人工睡眠呼吸事件 |
 | [Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological](../respiration_insomnia/README.md) | 已有数据/适配材料，最终完整准入未通过；包含别名/重复发布，不能计新增记录 |
 | [Respiratory and heart rate monitoring dataset from aeration study](../AERATION_2024/README.md) | 3人3试验压力/气流试读及原始设备回查；分离补零、非均匀时钟与错误RR列，缺目标四路与睡眠事件 |
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](../SIM_APNOEA/README.md) | 3 个短试验已抽样；缺完整四通道/人工睡眠呼吸事件，原始时钟异常，暂停扩量 |

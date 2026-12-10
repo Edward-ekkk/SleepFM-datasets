@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Resting-State EEG Dataset for Depression and Healthy Controls](../DC-e3ed57865575/README.md) | 通道不齐或没有四通道发布证据 |
+| [Resting-State EEG Dataset for Depression and Healthy Controls with BDI & MOCA Score](../DC-c60ba7564dd1/README.md) | 通道不齐或没有四通道发布证据 |
 | [Rethinking PPG-based Sleep Staging: Datasets, Metrics, and Benchmarks](../PPG_SSTD_260800943/README.md) | 来源或模型适配证据未完成核查 |
 | [Retrospective Analysis of Sleep in Pediatric cohorts](../RASP/README.md) | 来源或模型适配证据未完成核查 |
 | [RezaSadeghiWSU/nsrr](../SOURCE_RezaSadeghiWSU_nsrr/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -152,5 +154,3 @@
 | [Sleep_apnea_SpO2](../GITHUB_arlenejohn_Sleep_apnea_SpO2/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleepal AI Lamp concurrent radar/PSG sleep-staging study](../SLEEPAL_RADAR_PSG_RESEARCH_COHORT/README.md) | 来源或模型适配证据未完成核查 |
 | [sleepgpt_checkpoint](../DC-2e104b7c68ec/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepPy: A python package for sleep analysis from accelerometer data](../ZENODO_SOURCE_3572581/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepSEEG: Matlab code for sleep scoring based on intracranial EEG (v.2.2)](../ZENODO_SOURCE_15065944/README.md) | 来源或模型适配证据未完成核查 |

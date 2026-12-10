@@ -148,9 +148,9 @@
 | [Bayesian Model Search for Nonstationary Periodic Time Series](../BAYESIAN_PERIODIC/README.md) | 来源或模型适配证据未完成核查 |
 | [BCGNet under-pillow sleep monitoring cohorts](../BCGNET_MULTICENTER_REQUEST_ONLY/README.md) | 来源或模型适配证据未完成核查 |
 | [bdsp-core/CAISR-App](../SOURCE_bdsp-core_CAISR-App/README.md) | 来源或模型适配证据未完成核查 |
+| [Beijing Tongren triaxial accelerometry and RIP phase-landmark study](../TONGREN_TAS_PHASE_2026/README.md) | 个体整夜记录需向作者申请，论文参考为算法提取的胸带呼吸相位点。 |
 | [benedikthth/BreathFinder](../GH138-BREATHFINDER/README.md) | 来源或模型适配证据未完成核查 |
 | [Best Apnea Interventions in Research](../BESTAIR/README.md) | 来源或模型适配证据未完成核查 |
 | [bethalianovike/RBD-Sleep-Detection](../SOURCE_bethalianovike_RBD-Sleep-Detection/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [bharathh1510/Sleep_Stage_Analysis](../bharathh1510_Sleep_Stage_Analysis/README.md) | 通道不齐或没有四通道发布证据 |
 | [BIDSLabUMass/SLAMSS-IFS](../GITHUB-BIDSLabUMass_SLAMSS-IFS/README.md) | 来源或模型适配证据未完成核查 |
-| [Bimbara28/Sleep-Apnea-and-Pulse-Oximetry](../SOURCE_Bimbara28_Sleep-Apnea-and-Pulse-Oximetry/README.md) | 来源或模型适配证据未完成核查 |

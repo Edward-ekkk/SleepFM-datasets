@@ -1,0 +1,370 @@
+{
+  "database_sha256": "4013981e2269fe2f40d26fa3dfee4821c25afdb7aa8cac18860c75dcd4cd0554",
+  "official_md5": "md5:3cca57d393d5be55d803db70ade9c5b5",
+  "bytes": 613515264,
+  "sqlite_integrity_check": "ok",
+  "signal_rows_read_full": 2511,
+  "distinct_patient_ids": 418,
+  "total_native_samples": 19488229,
+  "scalar_bit_checks_against_original_buffer": 22599,
+  "modality": {
+    "LINAC": {
+      "signals": 1778,
+      "samples": 17532625,
+      "records_with_nonpositive_time_step": 389,
+      "records_with_repeated_timestamp": 389,
+      "records_with_reversed_step": 0,
+      "records_with_any_nonfinite_time_displacement_or_beam_state": 0,
+      "effective_hz_from_each_record_median_positive_step_rounded_3dp": {
+        "66.667": 1778
+      },
+      "median_of_record_median_positive_steps_seconds": 0.015000000000000568,
+      "records_with_step_over_1_5x_median": 0,
+      "native_endpoint_duration_sum_seconds": 262635.0283587196
+    },
+    "4DCT": {
+      "signals": 482,
+      "samples": 1730792,
+      "records_with_nonpositive_time_step": 0,
+      "records_with_repeated_timestamp": 0,
+      "records_with_reversed_step": 0,
+      "records_with_any_nonfinite_time_displacement_or_beam_state": 0,
+      "effective_hz_from_each_record_median_positive_step_rounded_3dp": {
+        "25.0": 482
+      },
+      "median_of_record_median_positive_steps_seconds": 0.03999999999999915,
+      "records_with_step_over_1_5x_median": 125,
+      "native_endpoint_duration_sum_seconds": 69221.808
+    },
+    "CBCT": {
+      "signals": 251,
+      "samples": 224812,
+      "records_with_nonpositive_time_step": 0,
+      "records_with_repeated_timestamp": 0,
+      "records_with_reversed_step": 0,
+      "records_with_any_nonfinite_time_displacement_or_beam_state": 0,
+      "effective_hz_from_each_record_median_positive_step_rounded_3dp": {
+        "15.0": 251
+      },
+      "median_of_record_median_positive_steps_seconds": 0.06666666666666643,
+      "records_with_step_over_1_5x_median": 0,
+      "native_endpoint_duration_sum_seconds": 14970.733333333334
+    }
+  },
+  "split_memberships": 2510,
+  "distinct_assigned_patient_ids": 417,
+  "split_counts": [
+    {
+      "project": "short-term-prediction",
+      "split": "test",
+      "records": 729,
+      "patient_ids": 117
+    },
+    {
+      "project": "short-term-prediction",
+      "split": "train",
+      "records": 1265,
+      "patient_ids": 215
+    },
+    {
+      "project": "short-term-prediction",
+      "split": "val",
+      "records": 516,
+      "patient_ids": 85
+    }
+  ],
+  "author_client_filtered_splits": [
+    {
+      "project": "short-term-prediction",
+      "split": "test",
+      "records": 726,
+      "patient_ids": 117
+    },
+    {
+      "project": "short-term-prediction",
+      "split": "train",
+      "records": 1262,
+      "patient_ids": 215
+    },
+    {
+      "project": "short-term-prediction",
+      "split": "val",
+      "records": 514,
+      "patient_ids": 84
+    }
+  ],
+  "author_client_filtered_total": 2502,
+  "author_client_filtered_distinct_patient_ids": 416,
+  "author_flagged_distinct_patient_ids": 8,
+  "author_flagged_patient_ids_also_present_in_filtered_splits": 7,
+  "publication_readme_comparison": {
+    "reference": "dataset/partially_compatible/DC-2cab17f231dd/documentation/source_README.md",
+    "readme_total_signals_patients": [
+      2510,
+      419
+    ],
+    "readme_flagged_signals_patients": [
+      8,
+      3
+    ],
+    "readme_client_filtered_signals_patients": [
+      2502,
+      416
+    ],
+    "native_cadence_caution": "README specifies CBCT 66 Hz. All stored CBCT series have approximately 15 Hz from measured timestamp spacing. Original hardware rate, any prior reduction and cause are unverified."
+  },
+  "patient_ids_shared_across_splits_per_project": 0,
+  "n_excluded_patient_ids": 1,
+  "excluded_also_included_patient_ids": 0,
+  "signals_missing_author_split": [
+    1728
+  ],
+  "source_flag_differs_from_split_exclusion": [
+    585,
+    784,
+    1114,
+    1202,
+    1626,
+    1728,
+    1822,
+    2102,
+    2125
+  ],
+  "records_flagged_corrupted_by_author": [
+    {
+      "id": 585,
+      "modality": "4DCT",
+      "author_flag_is_corrupted": true,
+      "samples": 2853,
+      "native_duration_seconds": 114.077,
+      "database_length_secs": 114.08,
+      "median_positive_delta_seconds": 0.03999999999999915,
+      "nonpositive_time_deltas": 0,
+      "repeated_timestamps": 0,
+      "reversed_time_steps": 0,
+      "time_steps_over_1_5x_median": 0,
+      "nonfinite_times": 0,
+      "nonfinite_amplitudes": 0,
+      "nonfinite_beam_states": 0,
+      "beam_states": [
+        0.0,
+        1.0
+      ],
+      "distinct_finite_amplitudes": 1785,
+      "index_present": true,
+      "split": [
+        {
+          "project": "short-term-prediction",
+          "split": "test"
+        }
+      ]
+    },
+    {
+      "id": 784,
+      "modality": "LINAC",
+      "author_flag_is_corrupted": true,
+      "samples": 3675,
+      "native_duration_seconds": 55.1084054074891,
+      "database_length_secs": 55.11,
+      "median_positive_delta_seconds": 0.015000000000000568,
+      "nonpositive_time_deltas": 0,
+      "repeated_timestamps": 0,
+      "reversed_time_steps": 0,
+      "time_steps_over_1_5x_median": 0,
+      "nonfinite_times": 0,
+      "nonfinite_amplitudes": 0,
+      "nonfinite_beam_states": 0,
+      "beam_states": [
+        0.0,
+        1.0
+      ],
+      "distinct_finite_amplitudes": 3672,
+      "index_present": true,
+      "split": [
+        {
+          "project": "short-term-prediction",
+          "split": "train"
+        }
+      ]
+    },
+    {
+      "id": 1114,
+      "modality": "LINAC",
+      "author_flag_is_corrupted": true,
+      "samples": 5952,
+      "native_duration_seconds": 89.2590007486486,
+      "database_length_secs": 89.26,
+      "median_positive_delta_seconds": 0.015000000000000568,
+      "nonpositive_time_deltas": 0,
+      "repeated_timestamps": 0,
+      "reversed_time_steps": 0,
+      "time_steps_over_1_5x_median": 0,
+      "nonfinite_times": 0,
+      "nonfinite_amplitudes": 0,
+      "nonfinite_beam_states": 0,
+      "beam_states": [
+        0.0,
+        1.0
+      ],
+      "distinct_finite_amplitudes": 5950,
+      "index_present": true,
+      "split": [
+        {
+          "project": "short-term-prediction",
+          "split": "val"
+        }
+      ]
+    },
+    {
+      "id": 1202,
+      "modality": "LINAC",
+      "author_flag_is_corrupted": true,
+      "samples": 17600,
+      "native_duration_seconds": 263.985,
+      "database_length_secs": 263.98,
+      "median_positive_delta_seconds": 0.015000000000000568,
+      "nonpositive_time_deltas": 0,
+      "repeated_timestamps": 0,
+      "reversed_time_steps": 0,
+      "time_steps_over_1_5x_median": 0,
+      "nonfinite_times": 0,
+      "nonfinite_amplitudes": 0,
+      "nonfinite_beam_states": 0,
+      "beam_states": [
+        0.0,
+        1.0
+      ],
+      "distinct_finite_amplitudes": 13729,
+      "index_present": true,
+      "split": [
+        {
+          "project": "short-term-prediction",
+          "split": "train"
+        }
+      ]
+    },
+    {
+      "id": 1626,
+      "modality": "CBCT",
+      "author_flag_is_corrupted": true,
+      "samples": 895,
+      "native_duration_seconds": 59.6,
+      "database_length_secs": 59.6,
+      "median_positive_delta_seconds": 0.06666666666666643,
+      "nonpositive_time_deltas": 0,
+      "repeated_timestamps": 0,
+      "reversed_time_steps": 0,
+      "time_steps_over_1_5x_median": 0,
+      "nonfinite_times": 0,
+      "nonfinite_amplitudes": 0,
+      "nonfinite_beam_states": 0,
+      "beam_states": [
+        0.0
+      ],
+      "distinct_finite_amplitudes": 895,
+      "index_present": true,
+      "split": [
+        {
+          "project": "short-term-prediction",
+          "split": "test"
+        }
+      ]
+    },
+    {
+      "id": 1822,
+      "modality": "4DCT",
+      "author_flag_is_corrupted": true,
+      "samples": 1466,
+      "native_duration_seconds": 58.593,
+      "database_length_secs": 58.59,
+      "median_positive_delta_seconds": 0.03999999999999915,
+      "nonpositive_time_deltas": 0,
+      "repeated_timestamps": 0,
+      "reversed_time_steps": 0,
+      "time_steps_over_1_5x_median": 0,
+      "nonfinite_times": 0,
+      "nonfinite_amplitudes": 0,
+      "nonfinite_beam_states": 0,
+      "beam_states": [
+        0.0
+      ],
+      "distinct_finite_amplitudes": 1305,
+      "index_present": true,
+      "split": [
+        {
+          "project": "short-term-prediction",
+          "split": "val"
+        }
+      ]
+    },
+    {
+      "id": 2102,
+      "modality": "4DCT",
+      "author_flag_is_corrupted": true,
+      "samples": 6767,
+      "native_duration_seconds": 270.615,
+      "database_length_secs": 270.62,
+      "median_positive_delta_seconds": 0.03999999999999915,
+      "nonpositive_time_deltas": 0,
+      "repeated_timestamps": 0,
+      "reversed_time_steps": 0,
+      "time_steps_over_1_5x_median": 0,
+      "nonfinite_times": 0,
+      "nonfinite_amplitudes": 0,
+      "nonfinite_beam_states": 0,
+      "beam_states": [
+        0.0,
+        1.0
+      ],
+      "distinct_finite_amplitudes": 5385,
+      "index_present": true,
+      "split": [
+        {
+          "project": "short-term-prediction",
+          "split": "train"
+        }
+      ]
+    },
+    {
+      "id": 2125,
+      "modality": "LINAC",
+      "author_flag_is_corrupted": true,
+      "samples": 9082,
+      "native_duration_seconds": 135.923264792564,
+      "database_length_secs": 135.92,
+      "median_positive_delta_seconds": 0.015000000000000568,
+      "nonpositive_time_deltas": 19,
+      "repeated_timestamps": 19,
+      "reversed_time_steps": 0,
+      "time_steps_over_1_5x_median": 0,
+      "nonfinite_times": 0,
+      "nonfinite_amplitudes": 0,
+      "nonfinite_beam_states": 0,
+      "beam_states": [
+        0.0,
+        1.0
+      ],
+      "distinct_finite_amplitudes": 9054,
+      "index_present": true,
+      "split": [
+        {
+          "project": "short-term-prediction",
+          "split": "test"
+        }
+      ]
+    }
+  ],
+  "duplicate_serialized_blob_groups": [],
+  "duplicate_native_time_amplitude_beam_groups": [],
+  "duplicate_native_amplitude_groups": [],
+  "duplicate_author_hash_groups": [],
+  "corruption_reason_per_record": "No cause column in signal. Native clock, nonfinite values, amplitude variation and beam states describe the observed signal only.",
+  "clinical_scope": "Anteroposterior chest wall motion during radiation treatment, with beam state. Manual sleep respiratory events and four TimeBase PSG channels unavailable.",
+  "time_processing": "Native time and sample values used before beam cropping, interpolation or baseline adjustment.",
+  "dedup_scope": "Intra-database exact native arrays and author split membership. Partial waveform overlap or patient overlap with external cohorts is untested.",
+  "client_schema_reference": {
+    "repository": "IPMI-ICNS-UKE/respiratory-signal-database",
+    "resp_db/client.py": "d0eca2f3300b2c5ca93aeac40e0de739b94676a1",
+    "resp_db/sql.py": "6f4b8c7588594e51e90f8f4d2d561f96d1ed7f9c"
+  }
+}
