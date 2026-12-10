@@ -50,29 +50,35 @@
   "policy": "POLICY.md",
   "application_goal_state_at_edit": "active",
   "application_goal_objective_edited": true,
-  "engine_note": "The persistent collection objective was re-established on 2026-12-10 and returned active.",
+  "engine_note": "The user requested dataset-level description screening in chat. The application goal was observed paused at this checkpoint.",
   "secondary_target_original_nights": 2000,
   "current_final_count": null,
   "partial_records_count_towards_strict_target": false,
   "user_resume_requested": true,
   "user_resume_date": "2026-12-10",
-  "execution_status": "ACTIVE_GOAL_CONTINUOUS_COLLECTION",
-  "current_round": "round035/WORKLIST.json",
-  "application_goal_status_observed": "active",
+  "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
+  "current_round": "round036/SUMMARY.json",
+  "application_goal_status_observed": "paused",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round034/SUMMARY.json",
+  "latest_completed_round": "round036/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "PUBLIC_CLINICAL_EVENT_SEARCH",
-      "status": "NEXT_PRIMARY_SCREEN",
-      "action": "从成人诊断 PSG 对照研究的论文数据声明、临床机构仓库及补充文件检索。先核可公开下载的同夜波形与人工事件，再抽样。受限队列有新入口证据时复查。"
+      "source": "DATASET_DESCRIPTION_SCREEN",
+      "status": "NEXT",
+      "action": "优先检索医院、论文随附档案、机构数据仓库的成人整夜呼吸数据。先按官方发布介绍、数据字典和访问说明归类，记录原始队列或镜像、四路、事件时间、双气流及缺损声明。"
     },
     {
       "priority": 2,
+      "source": "DOCUMENTATION_GAPS",
+      "status": "NEXT_WHEN_NEW_DOCUMENTATION",
+      "action": "仅对介绍不详但高度相关的来源看一个官方补充说明。若仍缺项，注明未说明并转查下个来源。"
+    },
+    {
+      "priority": 3,
       "source": "TRAINING_REFERENCE_DEDUP",
-      "status": "WAIT_SERVER_RECEIPTS",
-      "action": "服务器可达后核对 SHHS 主库及 MESA/MrOS 缺回执的批次，补核 7 对连续有效时长不足的公共比对。"
+      "status": "DEFERRED_TO_RECORD_ADMISSION",
+      "action": "在后续正式实验准入时核对逐夜质量与完整训练集回执。"
     }
   ],
   "deferred_for_new_evidence": [
@@ -94,14 +100,14 @@
       "no independent useful work remains while all routes are externally blocked"
     ],
     "source_failure": "Record cause and switch to another source. Do not stop the whole task.",
-    "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
+    "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round034/SUMMARY.json",
+  "latest_checkpoint": "round036/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
-    "pilot_selection": "Fixed first/middle/last at most three original records before bulk expansion; paired modalities belong to the same selected record.",
+    "pilot_selection": "Reserved for separately requested experiment admission and batch acquisition. Routine source screening ends after the documentation decision.",
     "retry_limit": "One reasonable retry, then persist reason and switch source.",
     "disk_guard": "Account for download, extraction and Git LFS cache peak; retain at least 1 GB free.",
     "partial_is_not_ready": true,
@@ -113,6 +119,7 @@
       "existing record repair",
       "strict admission",
       "new inference"
-    ]
+    ],
+    "primary_screen": "Dataset level, using official documentation. No individual waveform checks required for description-based classification."
   }
 }

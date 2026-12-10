@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-10",
+  "scope": "Clinical article supplements, equipment-validation cohorts, recorded dropout and scoring studies",
+  "strict_new_records": 0,
+  "new_waveform_downloads": 0,
+  "technical_supplements_sampled": 3,
+  "strict_records_admitted": [],
+  "sources": [
+    {
+      "key": "RIP_VENTILATION_3618403",
+      "doi": "10.1109/TBME.2025.3618403",
+      "title": "Respiratory Inductance Plethysmography to Quantify Changes in Ventilation in Obstructive Sleep Apnea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12989205/",
+      "files_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12989205/supplementaryFiles",
+      "status": "paper_only_no_public_recording_identified",
+      "review": "作者报告原研究中 8 夜因口鼻气流低质或缺失被排除，另有 2 夜因腹部 RIP 带连接故障被排除。实取公开 1,148,338 字节 DOCX，含 22 个图像部件、无内嵌数据附件。未找到这些故障夜的波形或可与波形配对的人工事件起止。",
+      "asset_sha256": "652c3da742b23629f2038a68fcc1ac9ad9fc712be7a9aaebf33da084b75d5c57"
+    },
+    {
+      "key": "RIP_BELT_DESIGN_02268",
+      "doi": "10.1007/s11325-020-02268-x",
+      "title": "The design of RIP belts impacts the reliability and quality of the measured respiratory signals",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8376735/",
+      "files_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8376735/supplementaryFiles",
+      "status": "paper_only_no_public_recording_identified",
+      "review": "767 次临床居家睡眠检查比较鼻导管与三种 RIP 带，发表材料能解释设备质量差异。公开 DOCX 实读 923,166 字节，11 个图像部件、无内嵌数据附件。未发现公开的逐夜原始信号和配套人工呼吸事件。",
+      "asset_sha256": "1b3ab4c7943aa1b6f01ec24c74044ba2aadb10b6bca7412b3fb743ebb271adda"
+    },
+    {
+      "key": "ESOPHAGEAL_EFFORT_AAMAG344",
+      "doi": "10.1093/ajrccm/aamag344",
+      "title": "Respiratory effort during sleep predicts mortality in patients with suspected obstructive sleep apnea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721115/",
+      "files_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13721115/supplementaryFiles",
+      "status": "paper_only_no_public_recording_identified",
+      "review": "实取 6,742,938 字节研究附件 ZIP，外层为补充文档及另一份 ZIP。文档含统计表与图，内层仅有 8 份作者利益披露文档，无可读整夜记录或事件表。",
+      "asset_sha256": "83423b0ce1274bd362a1780a23f8a033935c8e37b94bcb850c56ca3e2e42922f"
+    },
+    {
+      "key": "SAUDI_TYPE_III_HSAT_100_26",
+      "doi": "10.4103/sjmms.sjmms_100_26",
+      "title": "Technical Performance and Automated–manual Scoring Agreement in Type III Home Sleep Apnea Testing",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727058/",
+      "status": "author_request_required",
+      "review": "真实有故障的检查中，作者报告鼻气流的信号质量最差，并与人工评分比较。作者声明数据须联系通讯作者申请。未发现公开波形附件。"
+    },
+    {
+      "key": "REST_PEDIATRIC_ARTEFACTS_13630",
+      "doi": "10.1038/s41598-025-13630-y",
+      "title": "Artificial intelligence based platform for the automatic and simultaneous explainable detection of apnoea, oxygen desaturation, and artefacts in paediatric polygraphy exams (REST)",
+      "url": "https://www.nature.com/articles/s41598-025-13630-y#data-availability",
+      "status": "author_request_required",
+      "review": "儿科呼吸监测研究含伪迹对照，作者的数据声明要求按合理请求联系通讯作者。"
+    },
+    {
+      "key": "TOUCHLESS_FLOW_11486",
+      "doi": "10.5664/jcsm.11486",
+      "title": "Noncontact respiratory monitoring during sleep: comparison of the touchless flow signal with respiratory inductance plethysmography flow (RIPflow) signal to assess respiratory events",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11965096/",
+      "status": "supplement_is_video_no_night_pair",
+      "review": "论文公开附件清单仅列 Supplemental Video 1（MP4）。未找到可读取的配套 PSG 原件及逐事件人工标签。"
+    }
+  ],
+  "matched_existing": [
+    {"source_id":"PRIMARY285_NAMUR_2019_OEP_MM","url":"https://doi.org/10.3389/fneur.2019.00828","disposition":"下颌运动与阻塞性低通气研究已收录，作者声明数据不公开并给出申请方式。"},
+    {"source_id":"RADAR_PSG60","url":"https://doi.org/10.1038/s41597-026-08474-8","disposition":"同一篇论文和 ScienceDB 来源，已公开字段不能证明原始气流与 SpO₂。"},
+    {"source_id":"DAZHOU_SLEEP83_1929036","url":"https://doi.org/10.3389/fneur.2026.1929036","disposition":"达州临床队列已有来源卡，文章复用的公开 PSG-Audio 也已登记。"},
+    {"source_id":"GH138-BREATHFINDER","url":"https://doi.org/10.2147/NSS.S468431","disposition":"作者发布同一 BreathFinder 代码资源。"},
+    {"source_id":"PHYSIONET_PEEP_RESPIRATORY","url":"https://khdp.net/database/data-search-detail/respiratory-dataset","disposition":"韩国 KHDP 同名来源对应 PhysioNet 坎特伯雷 PEEP 呼气阻断试验，已登记。"}
+  ],
+  "dedup_scope": "Existing-source identities checked by publication, repository and study identifier. No newly obtained paired waveform was eligible for record-level or training-set duplicate checks. A resolved source identity is not a cross-cohort subject deduplication result."
+}

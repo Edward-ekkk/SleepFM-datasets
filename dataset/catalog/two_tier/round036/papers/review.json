@@ -1,0 +1,65 @@
+{
+  "as_of_local_date": "2026-12-10",
+  "searched": {
+    "registry": "DataCite 6 saved queries covering versions and aliases, effort, event labels, Chinese terminology, home monitoring and acquisition defects",
+    "literature": "Europe PMC search with requirement for data or supplements, plus primary publishers and multilingual title/device/cohort searches",
+    "saved_searches": "search_audit.json",
+    "raw_deduplicated_by_doi_display_only": 87,
+    "new_fully_verified_recordings": 0
+  },
+  "sources": [
+    {
+      "source_id": "AKERSHUS_APNEAGRAPH83",
+      "title": "Akershus simultaneous Nox A1 and ApneaGraph Spiro validation",
+      "catalog_status": "new partial lead in local 3895-row snapshot, verified by DOI, device and title",
+      "source_url": "https://link.springer.com/article/10.1007/s11325-021-02374-4",
+      "paper_doi": "10.1007/s11325-021-02374-4",
+      "publication_reported_successful_paired_nights": 83,
+      "waveform_nights_downloaded": 0,
+      "source_verification": "同夜两台设备。Nox A1 采集鼻导管气流、胸腹 RIP、SpO2，由独立技师按 AASM 2012b 评分，低通气采用 4% 去饱和。ApneaGraph Spiro 在鼻及咽部使用热敏元件，研究使用其自动评分。该热敏安装方式不同于常规口鼻热敏。",
+      "acquisition_defects": "在失败配对中作者报告 14 次设备故障、20 次 ApneaGraph 探头或血氧丢失、21 次 PSG 质量不足。不同类别有交叠，不相加。文章还指出 PSG 最主要的问题是血氧信号丢失。",
+      "reason_for_partial": "论文的图表和汇总可读，未定位无需申请下载的整夜数字波形和人工事件时间表，也未证实失败记录被保留。论文病例数仅描述研究规模。",
+      "license": "期刊提供公开论文，未核实原始波形的再分发许可。",
+      "reopen_if": "出现官方可下载的同夜两设备原件与人工事件导出。"
+    },
+    {
+      "source_id": "ULSAN_INTEGRATED_SENSOR31",
+      "title": "Ulsan integrated temperature and capacitive sensor system",
+      "catalog_status": "new partial/excluded access lead in local snapshot, checked by paper DOI and title",
+      "source_url": "https://www.nature.com/articles/s41598-025-26119-5",
+      "paper_doi": "10.1038/s41598-025-26119-5",
+      "publication_reported_participants": 31,
+      "waveform_nights_downloaded": 0,
+      "source_verification": "31 人同时佩戴温度气流、电容呼吸努力系统与 ApneaLink Air。论文报告每人采集 2–8 小时，采用自动识别。",
+      "reason_for_partial": "Data availability 明确要求向通讯作者提出合理申请；两条独立胸腹波形及人工事件的起止时间未核实。出版商附一份 DOCX，正文说明含传感器实验方法、图和佩戴示意。",
+      "license": "论文 CC BY-NC-ND 4.0，不作为研究原件再分发凭据。",
+      "reopen_if": "作者之后另行公开原始数据与人工事件时钟。"
+    },
+    {
+      "source_id": "DRYAD_BENCH_NOX1",
+      "title": "Nox T3 demonstration polygraph and simulated bench response",
+      "catalog_status": "previously cataloged; same dataset DOI",
+      "source_url": "https://datadryad.org/dataset/doi%3A10.5061/dryad.55nc054",
+      "paper_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0225766",
+      "official_file_metadata": "https://datadryad.org/api/v2/files/191248",
+      "metadata_http": 200,
+      "browser_download_http": 403,
+      "api_download_http": 401,
+      "dataone_exact_doi_catalog_results": 0,
+      "declared_archive": "Bench_test_raw_data.zip",
+      "declared_bytes": 24066965,
+      "declared_sha256": "27531cf157ca113aec6ee6423a59077f882e73d91f6e43529c93f97173754c9d",
+      "verified_archive_sha256": null,
+      "license": "Dryad release CC0-1.0",
+      "source_verification": "作者说明包含一夜临床示范：鼻压 200 Hz、胸腹 RIP 各 25 Hz、SpO2 3 Hz，另含 RIP 衍生气流与台架实验。原始包未在本次取得。论文方法用信号检测并比较呼吸事件，汇总的149个共同检出暂停未证实为独立人工评分。",
+      "reason_for_partial": "缺少经原件验证的数字波形与人工事件时间边界。单独台架输出不另计人夜，RIP 衍生气流不计热敏。",
+      "waveform_nights_downloaded": 0
+    }
+  ],
+  "additional_aliases_not_new": [
+    {"doi":"10.5281/zenodo.22311446","canonical":"APSAA_ACOUSTIC_DERIVATIVE_22311447","reason":"作者说明为已有 APSAA v2 的声学分段和结果衍生表，无原始 PG 或临床人工标签。"},
+    {"doi":"10.26183/j6by-k507","canonical":"ASPEN_7","reason":"7 名志愿者的 ASPEN 数据已查过；作者发放可穿戴传感器，未随附参考 PSG 和呼吸事件。"},
+    {"doi":"10.57760/sciencedb.01dxz","canonical":"Sleep-EDF","reason":"建模资料作者列明实测部分来自既有 Sleep-EDF 的 7 人睡眠分期，未公开独立临床事件。"},
+    {"doi":"10.82901/nemar.nm000225","canonical":"PhysioNet Challenge 2018","reason":"NEMAR 题名直接标识为 PhysioNet 2018 训练集的再发布。"}
+  ]
+}
