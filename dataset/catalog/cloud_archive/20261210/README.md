@@ -1,5 +1,7 @@
 # 2026-12-10 原件归档第二批
 
+[返回原始文件下载与校验总入口](FINAL.md)
+
 **单独下载一份原件**：在下表点击来源，进入“逐文件下载”后点击文件名。672 条路径中，671 条直接从 GitHub 下载；另 1 条是作者提供的完整 `PressureFlow.rar`，GitHub 保留可重组同一原件的三卷备份。
 
 新增的 661 条逐文件路径完成了匿名整件回读，另外 10 条直接使用已核验的 GitHub 完整资产。归档回执覆盖全部 671 份不同内容，并列出 ZIP 成员或分卷与原件的对应关系。[661 条逐文件回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/DIRECT_READBACK.json) · [18 个归档资产与 671 份原件回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json)

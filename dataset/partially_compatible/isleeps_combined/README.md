@@ -1,5 +1,119 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+<!-- verified-originals-wave-3 -->
+## 原件逐文件下载 · 第 3 批
+
+100 个原始路径，对应 100 份不同内容，共 18,466,252,282 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/final_originals.json)
+
+本批开放 100 份 EDF 波形。已核对所有 EDF 头及内嵌标注的去标识情况。每夜评分工作簿和临床总表在本库保留作者入口。
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [SN1.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN1.edf) | 244,803,814 | [来源](https://ndownloader.figshare.com/files/55164521) |
+| [SN10.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN10.edf) | 156,948,832 | [来源](https://ndownloader.figshare.com/files/55164254) |
+| [SN100.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN100.edf) | 162,081,216 | [来源](https://ndownloader.figshare.com/files/55164242) |
+| [SN11.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN11.edf) | 157,659,904 | [来源](https://ndownloader.figshare.com/files/55164266) |
+| [SN12.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN12.edf) | 179,466,912 | [来源](https://ndownloader.figshare.com/files/55164434) |
+| [SN13.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN13.edf) | 272,702,528 | [来源](https://zenodo.org/api/records/14873844/files/SN13.edf/content) |
+| [SN14.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN14.edf) | 161,554,048 | [来源](https://ndownloader.figshare.com/files/55164284) |
+| [SN15.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN15.edf) | 169,844,640 | [来源](https://ndownloader.figshare.com/files/55164374) |
+| [SN16.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN16.edf) | 169,791,616 | [来源](https://ndownloader.figshare.com/files/55164371) |
+| [SN17.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN17.edf) | 346,456,128 | [来源](https://zenodo.org/api/records/14873844/files/SN17.edf/content) |
+| [SN18.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN18.edf) | 115,883,104 | [来源](https://ndownloader.figshare.com/files/55164218) |
+| [SN19.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN19.edf) | 165,166,208 | [来源](https://ndownloader.figshare.com/files/55164299) |
+| [SN2.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN2.edf) | 381,510,484 | [来源](https://zenodo.org/api/records/14873844/files/SN2.edf/content) |
+| [SN20.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN20.edf) | 148,606,912 | [来源](https://ndownloader.figshare.com/files/55164236) |
+| [SN21.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN21.edf) | 177,003,456 | [来源](https://ndownloader.figshare.com/files/55164305) |
+| [SN22.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN22.edf) | 192,260,160 | [来源](https://ndownloader.figshare.com/files/55164419) |
+| [SN23.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN23.edf) | 182,271,264 | [来源](https://ndownloader.figshare.com/files/55164347) |
+| [SN24.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN24.edf) | 168,281,664 | [来源](https://ndownloader.figshare.com/files/55164257) |
+| [SN25.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN25.edf) | 199,521,888 | [来源](https://ndownloader.figshare.com/files/55164437) |
+| [SN26.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN26.edf) | 174,205,536 | [来源](https://ndownloader.figshare.com/files/55164281) |
+| [SN27.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN27.edf) | 173,851,456 | [来源](https://ndownloader.figshare.com/files/55164278) |
+| [SN28.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN28.edf) | 169,844,640 | [来源](https://ndownloader.figshare.com/files/55164275) |
+| [SN29.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN29.edf) | 186,104,736 | [来源](https://ndownloader.figshare.com/files/55164383) |
+| [SN3.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN3.edf) | 161,757,248 | [来源](https://ndownloader.figshare.com/files/55164290) |
+| [SN30.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN30.edf) | 192,002,880 | [来源](https://ndownloader.figshare.com/files/55164380) |
+| [SN31.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN31.edf) | 201,168,480 | [来源](https://ndownloader.figshare.com/files/55164443) |
+| [SN32.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN32.edf) | 195,476,160 | [来源](https://ndownloader.figshare.com/files/55164416) |
+| [SN33.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN33.edf) | 179,235,360 | [来源](https://ndownloader.figshare.com/files/55164308) |
+| [SN34.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN34.edf) | 183,930,720 | [来源](https://ndownloader.figshare.com/files/55164362) |
+| [SN35.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN35.edf) | 175,041,696 | [来源](https://ndownloader.figshare.com/files/55164296) |
+| [SN36.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN36.edf) | 151,822,176 | [来源](https://ndownloader.figshare.com/files/55164230) |
+| [SN37.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN37.edf) | 91,039,776 | [来源](https://ndownloader.figshare.com/files/55164206) |
+| [SN38.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN38.edf) | 184,644,672 | [来源](https://ndownloader.figshare.com/files/55164368) |
+| [SN39.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN39.edf) | 190,793,664 | [来源](https://ndownloader.figshare.com/files/55164392) |
+| [SN4.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN4.edf) | 154,639,840 | [来源](https://ndownloader.figshare.com/files/55164239) |
+| [SN40.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN40.edf) | 196,961,952 | [来源](https://ndownloader.figshare.com/files/55164413) |
+| [SN41.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN41.edf) | 170,468,544 | [来源](https://ndownloader.figshare.com/files/55164338) |
+| [SN42.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN42.edf) | 179,402,592 | [来源](https://ndownloader.figshare.com/files/55164386) |
+| [SN43.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN43.edf) | 198,814,368 | [来源](https://ndownloader.figshare.com/files/55164497) |
+| [SN44.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN44.edf) | 183,332,544 | [来源](https://ndownloader.figshare.com/files/55164428) |
+| [SN45.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN45.edf) | 204,474,528 | [来源](https://ndownloader.figshare.com/files/55164506) |
+| [SN46.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN46.edf) | 169,960,416 | [来源](https://ndownloader.figshare.com/files/55164314) |
+| [SN47.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN47.edf) | 195,881,376 | [来源](https://ndownloader.figshare.com/files/55164470) |
+| [SN48.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN48.edf) | 178,592,160 | [来源](https://ndownloader.figshare.com/files/55164404) |
+| [SN49.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN49.edf) | 220,586,688 | [来源](https://ndownloader.figshare.com/files/55164518) |
+| [SN5.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN5.edf) | 124,998,240 | [来源](https://ndownloader.figshare.com/files/55164221) |
+| [SN50.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN50.edf) | 186,902,304 | [来源](https://ndownloader.figshare.com/files/55164455) |
+| [SN51.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN51.edf) | 206,166,144 | [来源](https://ndownloader.figshare.com/files/55164509) |
+| [SN52.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN52.edf) | 158,762,304 | [来源](https://ndownloader.figshare.com/files/55164248) |
+| [SN53.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN53.edf) | 173,864,640 | [来源](https://ndownloader.figshare.com/files/55164365) |
+| [SN54.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN54.edf) | 170,938,080 | [来源](https://ndownloader.figshare.com/files/55164353) |
+| [SN55.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN55.edf) | 165,914,688 | [来源](https://ndownloader.figshare.com/files/55164287) |
+| [SN56.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN56.edf) | 183,859,968 | [来源](https://ndownloader.figshare.com/files/55164431) |
+| [SN57.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN57.edf) | 199,779,168 | [来源](https://ndownloader.figshare.com/files/55164500) |
+| [SN58.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN58.edf) | 167,953,632 | [来源](https://ndownloader.figshare.com/files/55164320) |
+| [SN59.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN59.edf) | 185,757,408 | [来源](https://ndownloader.figshare.com/files/55164452) |
+| [SN6.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN6.edf) | 168,478,784 | [来源](https://ndownloader.figshare.com/files/55164356) |
+| [SN60.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN60.edf) | 190,266,240 | [来源](https://ndownloader.figshare.com/files/55164485) |
+| [SN61.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN61.edf) | 227,346,720 | [来源](https://ndownloader.figshare.com/files/55164515) |
+| [SN62.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN62.edf) | 160,904,160 | [来源](https://ndownloader.figshare.com/files/55164263) |
+| [SN63.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN63.edf) | 202,216,896 | [来源](https://ndownloader.figshare.com/files/55164494) |
+| [SN64.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN64.edf) | 196,859,040 | [来源](https://ndownloader.figshare.com/files/55164473) |
+| [SN65.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN65.edf) | 181,370,784 | [来源](https://ndownloader.figshare.com/files/55164395) |
+| [SN66.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN66.edf) | 180,528,192 | [来源](https://ndownloader.figshare.com/files/55164389) |
+| [SN67.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN67.edf) | 183,467,616 | [来源](https://ndownloader.figshare.com/files/55164410) |
+| [SN68.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN68.edf) | 185,815,296 | [来源](https://ndownloader.figshare.com/files/55164407) |
+| [SN69.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN69.edf) | 194,530,656 | [来源](https://ndownloader.figshare.com/files/55164458) |
+| [SN7.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN7.edf) | 164,644,512 | [来源](https://ndownloader.figshare.com/files/55164302) |
+| [SN70.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN70.edf) | 160,833,408 | [来源](https://ndownloader.figshare.com/files/55164251) |
+| [SN71.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN71.edf) | 189,848,160 | [来源](https://ndownloader.figshare.com/files/55164446) |
+| [SN72.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN72.edf) | 208,996,224 | [来源](https://ndownloader.figshare.com/files/55164503) |
+| [SN73.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN73.edf) | 163,766,400 | [来源](https://ndownloader.figshare.com/files/55164272) |
+| [SN74.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN74.edf) | 198,113,280 | [来源](https://ndownloader.figshare.com/files/55164482) |
+| [SN75.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN75.edf) | 225,095,520 | [来源](https://ndownloader.figshare.com/files/55164512) |
+| [SN76.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN76.edf) | 160,775,520 | [来源](https://ndownloader.figshare.com/files/55164260) |
+| [SN77.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN77.edf) | 173,928,960 | [来源](https://ndownloader.figshare.com/files/55164359) |
+| [SN78.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN78.edf) | 206,809,344 | [来源](https://ndownloader.figshare.com/files/55164491) |
+| [SN79.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN79.edf) | 168,924,864 | [来源](https://ndownloader.figshare.com/files/55164293) |
+| [SN8.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN8.edf) | 179,433,280 | [来源](https://ndownloader.figshare.com/files/55164425) |
+| [SN80.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN80.edf) | 192,035,040 | [来源](https://ndownloader.figshare.com/files/55164461) |
+| [SN81.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN81.edf) | 197,322,144 | [来源](https://ndownloader.figshare.com/files/55164449) |
+| [SN82.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN82.edf) | 192,260,160 | [来源](https://ndownloader.figshare.com/files/55164440) |
+| [SN83.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN83.edf) | 214,238,304 | [来源](https://ndownloader.figshare.com/files/55164488) |
+| [SN84.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN84.edf) | 207,857,760 | [来源](https://ndownloader.figshare.com/files/55164467) |
+| [SN85.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN85.edf) | 166,313,472 | [来源](https://ndownloader.figshare.com/files/55164269) |
+| [SN86.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN86.edf) | 186,574,272 | [来源](https://ndownloader.figshare.com/files/55164398) |
+| [SN87.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN87.edf) | 212,315,136 | [来源](https://ndownloader.figshare.com/files/55164479) |
+| [SN88.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN88.edf) | 174,777,984 | [来源](https://ndownloader.figshare.com/files/55164341) |
+| [SN89.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN89.edf) | 146,054,336 | [来源](https://ndownloader.figshare.com/files/55164227) |
+| [SN9.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN9.edf) | 129,620,320 | [来源](https://ndownloader.figshare.com/files/55164224) |
+| [SN90.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN90.edf) | 190,092,576 | [来源](https://ndownloader.figshare.com/files/55164401) |
+| [SN91.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN91.edf) | 175,247,520 | [来源](https://ndownloader.figshare.com/files/55164311) |
+| [SN92.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN92.edf) | 175,916,448 | [来源](https://ndownloader.figshare.com/files/55164317) |
+| [SN93.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN93.edf) | 200,255,136 | [来源](https://ndownloader.figshare.com/files/55164464) |
+| [SN94.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN94.edf) | 208,571,712 | [来源](https://ndownloader.figshare.com/files/55164476) |
+| [SN95.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN95.edf) | 180,341,664 | [来源](https://ndownloader.figshare.com/files/55164377) |
+| [SN96.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN96.edf) | 162,422,112 | [来源](https://ndownloader.figshare.com/files/55164245) |
+| [SN97.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN97.edf) | 177,543,744 | [来源](https://ndownloader.figshare.com/files/55164350) |
+| [SN98.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN98.edf) | 187,326,816 | [来源](https://ndownloader.figshare.com/files/55164422) |
+| [SN99.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/SN99.edf) | 175,466,208 | [来源](https://ndownloader.figshare.com/files/55164344) |
+
+<!-- end-verified-originals-wave-3 -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：成人四通道及人工事件对照：已有限定条件模型实验。**
 

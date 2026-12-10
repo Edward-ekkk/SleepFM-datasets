@@ -1,5 +1,24 @@
 # Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological
 
+<!-- verified-originals-wave-3 -->
+## 原件逐文件下载 · 第 3 批
+
+5 个原始路径，对应 5 份不同内容，共 898,821 字节。所有下列 GitHub 地址都已完成匿名整件下载与 SHA-256 核验。
+
+[逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-03/DIRECT_READBACK.json) · [带 SHA-256 的清单](../../catalog/cloud_archive/20261210/final_originals.json)
+
+这些是作者原样发布的监测导出文件，保留原文件名、原始时间轴和配套说明。
+
+| 原文件 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [Flow Events_txt.rar](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-03/respiration_insomnia/Flow%20Events_txt.rar) | 76,293 | [来源](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/22623e72-bd7c-496f-a35d-dbf62d65b72c/file_downloaded) |
+| [Sleep Profile Reliability_txt.rar](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-03/respiration_insomnia/Sleep%20Profile%20Reliability_txt.rar) | 238,141 | [来源](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/cac94563-8575-48df-8f50-7d917dc7048c/file_downloaded) |
+| [Sleep profile_txt.rar](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-03/respiration_insomnia/Sleep%20profile_txt.rar) | 177,611 | [来源](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/6cdbcbde-08a4-4839-aac3-164165c27677/file_downloaded) |
+| [SpO2 Events_txt.rar](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-03/respiration_insomnia/SpO2%20Events_txt.rar) | 40,160 | [来源](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/71e13ce6-e521-4380-944a-f3bac175fba1/file_downloaded) |
+| [SpO2_txt.rar](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-03/respiration_insomnia/SpO2_txt.rar) | 366,616 | [来源](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/b3ad73b0-6b58-4ff9-a18b-4a0cc31a5e96/file_downloaded) |
+
+<!-- end-verified-originals-wave-3 -->
+
 ## 原件归档 · 2026-12-10 第二批
 
 五个作者原始波形 RAR，分别保存鼻压、热敏、胸带、腹带和血氧。本批收录 5 份不同内容，共 4,430,050,846 字节。

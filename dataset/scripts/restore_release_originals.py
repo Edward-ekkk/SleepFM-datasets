@@ -234,6 +234,55 @@ def restore(manifest, selected, output, cache, links=None):
         print(f"{row['sha256']}  {row['source']}/{paths[0]} ({len(paths)} path(s))")
 
 
+def restore_individual_catalog(manifest, args):
+    """Read the catalogs whose URLs point directly at unchanged original files."""
+    if manifest.get("repository") != REPO:
+        raise ValueError("Unexpected repository in the original-file catalog")
+    available = {row["source"] for row in manifest["files"]}
+    if set(args.source) - available or (args.file and len(set(args.source)) != 1):
+        raise ValueError("Use an existing --source and select one source when using --file")
+    selected = [row for row in manifest["files"]
+                if (not args.source or row["source"] in args.source)
+                and (not args.file or row["path"] in args.file)]
+    if not selected or set(args.file) - {row["path"] for row in selected}:
+        raise ValueError("No complete match for the selected source/files")
+    outputs = set()
+    for row in selected:
+        check_identity(row)
+        source = valid_relative(row["source"])
+        if len(source.parts) != 1:
+            raise ValueError("Invalid source name")
+        name = str(source / valid_relative(row["path"]))
+        if name.casefold() in outputs:
+            raise ValueError(f"Duplicate output: {name}")
+        outputs.add(name.casefold())
+        if args.list:
+            print(f"{name}\t{row['bytes']}\t{row['sha256']}")
+            continue
+        dest = checked_path(args.output, name)
+        if dest.exists():
+            verify(dest, row)
+            continue
+        urls = [row["url"]]
+        if not args.archive_only and row.get("origin_kind", "direct_file") == "direct_file":
+            origin = row.get("origin_url")
+            if origin and origin not in urls:
+                urls.append(origin)
+        if any(urlsplit(url).scheme != "https" or not urlsplit(url).hostname or
+               urlsplit(url).username or urlsplit(url).password for url in urls):
+            raise ValueError(f"Invalid URL for {name}")
+        if args.cache:
+            cache = checked_path(args.cache, row["sha256"])
+            if cache.exists():
+                verify(cache, row)
+            elif not download_original(urls, cache, row):
+                raise ValueError(f"Could not restore {name}")
+            copy_checked((cache.open("rb"),), dest, row)
+        elif not download_original(urls, dest, row):
+            raise ValueError(f"Could not restore {name}")
+        print(f"{row['sha256']}  {name}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
@@ -247,6 +296,9 @@ def main():
     if not args.list and args.output is None:
         parser.error("--output is required when restoring")
     manifest = json.loads(args.manifest.read_text(encoding="utf-8-sig"))
+    if manifest.get("files") and "path" in manifest["files"][0]:
+        restore_individual_catalog(manifest, args)
+        return
     selected = selected_files(manifest, args.source, args.file)
     if args.list:
         for row, paths in selected:
