@@ -1,0 +1,48 @@
+name: Verify existing GitHub dataset bodies
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-existing-archive.yml']
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /dataset/partially_compatible/*/PAYLOADS.json
+            /dataset/scripts/verify_archived_payloads.py
+      - run: python dataset/scripts/verify_archived_payloads.py ${{ matrix.part }} 6 public-${{ matrix.part }}.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-${{ matrix.part }}
+          path: public-*.jsonl
+          retention-days: 7
+  receipts:
+    needs: read
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: public-*
+          merge-multiple: true
+      - name: Publish verification receipts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag="body-verification-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$tag" public-*.jsonl --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false --title "Existing public files · SHA-256 readback" --notes "Per-file results for 6,670 distinct archived objects. Only rows with anonymous_full_body_verified=true passed a fresh full-body download and SHA-256 comparison."
