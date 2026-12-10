@@ -1,5 +1,25 @@
 # GUARDIAN phase 0 — measured thermal airflow, radar, ECG and heart sounds
 
+## 原件归档 · 2026-12-10 第二批
+
+一个完整的原始 ZIP，含 11 名参与者的 265 段记录。本批收录 1 份不同内容，共 583,572,264 字节。此版本在出版方登记的 DOI 元数据中明确采用 CC BY 4.0，补全了早期 Figshare 接口缺失的许可字段。[版本许可记录](https://api.datacite.org/dois/10.6084/m9.figshare.9691544.v1)
+
+署名为 Kilin Shi、Sven Schellenberger。原件保留来源许可。[原始发布](https://doi.org/10.6084/m9.figshare.9691544.v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+在仓库根目录运行 `python dataset/scripts/restore_release_originals.py --source FIGSHARE_RADAR_9691544 --output restored` 即可按原文件名下载并校验。[批次清单与恢复说明](../../catalog/cloud_archive/20261210/README.md)
+
+<!-- public-original-files:start -->
+### 逐文件下载
+
+点击左列文件名即可单独下载。右列追溯到作者的原始发布；若标有 ZIP 名称，可在该包中按列出的路径找到同一文件。每件的完整 SHA-256 见[逐文件清单](../../catalog/cloud_archive/20261210/direct_files.json)。
+
+1 个作者压缩包均能从 GitHub 单独下载，已匿名回读并核验大小和 SHA-256。[归档回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json)
+
+| 原始文件名和下载链接 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [datasets_scidata_vsmdb.zip](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/FIGSHARE_RADAR_9691544--datasets_scidata_vsmdb.zip) | 583,572,264 | [作者原文件](https://ndownloader.figshare.com/files/17357702) |
+<!-- public-original-files:end -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 
@@ -26,7 +46,7 @@
 
 作者已同步并裁去部分序列，因此这是作者发布的原件，不等于未处理ADC输出。物理电压/流量标定尚未独立核实，读取器保留原数值。A/B/C是整段主观可辨识质量，不是逐点掉线或削顶真值；主动屏气条件也不是人工睡眠apnea/hypopnea。
 
-可用于热敏气流质量、真实活动条件及读取器稳健性研究。原件许可字段目前为空，完整ZIP留研究缓存，本目录公开证据和读取代码。严格准入、临床监督窗口和新模型推理为0。
+可用于热敏气流质量、真实活动条件及读取器稳健性研究。早期 Figshare 接口缺少许可，当时在研究缓存保留完整 ZIP，本目录记录证据和读取代码。该版本现已核对出版方登记的 CC BY 4.0 许可。严格准入、临床监督窗口和新模型推理为0。
 
 ```python
 import zipfile

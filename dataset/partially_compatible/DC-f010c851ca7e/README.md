@@ -1,5 +1,25 @@
 # MARSH — respiratory signal repository
 
+## 原件归档 · 2026-12-10 第二批
+
+一个作者发布的 MARSH.rar 原始压缩包，保留原成员结构。本批收录 1 份不同内容，共 142,835,384 字节。
+
+署名为 Mikko Pirhonen、Antti Vehkaoja。原件保留来源许可。[原始发布](https://doi.org/10.5281/zenodo.3673924) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+在仓库根目录运行 `python dataset/scripts/restore_release_originals.py --source DC-f010c851ca7e --output restored` 即可按原文件名下载并校验。[批次清单与恢复说明](../../catalog/cloud_archive/20261210/README.md)
+
+<!-- public-original-files:start -->
+### 逐文件下载
+
+点击左列文件名即可单独下载。右列追溯到作者的原始发布；若标有 ZIP 名称，可在该包中按列出的路径找到同一文件。每件的完整 SHA-256 见[逐文件清单](../../catalog/cloud_archive/20261210/direct_files.json)。
+
+1 个作者压缩包均能从 GitHub 单独下载，已匿名回读并核验大小和 SHA-256。[归档回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json)
+
+| 原始文件名和下载链接 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [MARSH.rar](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/DC-f010c851ca7e--MARSH.rar) | 142,835,384 | [作者原文件](https://zenodo.org/api/records/3673924/files/MARSH.rar/content) |
+<!-- public-original-files:end -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

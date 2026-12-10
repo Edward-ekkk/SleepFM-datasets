@@ -1,5 +1,25 @@
 # Cardiorespiratory polysomnography recordings of neonates with Robin sequence
 
+## 原件归档 · 2026-12-10 第二批
+
+作者原始 ZIP，内含 19 份 EDF 与配对的 19 份标注 TXT。使用信号和标注前请核对本页既有的采样率与时间轴说明。本批收录 1 份不同内容，共 961,250,582 字节。
+
+署名为 Julius Vetter、Kathleen Lim、Tjeerd M. H. Dijkstra、Peter A. Dargaville、Oliver Kohlbacher、Jakob H. Macke、Christian F. Poets。原件保留来源许可。[原始发布](https://doi.org/10.5281/zenodo.7711137) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+在仓库根目录运行 `python dataset/scripts/restore_release_originals.py --source neonatal_robin --output restored` 即可按原文件名下载并校验。[批次清单与恢复说明](../../catalog/cloud_archive/20261210/README.md)
+
+<!-- public-original-files:start -->
+### 逐文件下载
+
+点击左列文件名即可单独下载。右列追溯到作者的原始发布；若标有 ZIP 名称，可在该包中按列出的路径找到同一文件。每件的完整 SHA-256 见[逐文件清单](../../catalog/cloud_archive/20261210/direct_files.json)。
+
+1 个作者压缩包均能从 GitHub 单独下载，已匿名回读并核验大小和 SHA-256。[归档回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json)
+
+| 原始文件名和下载链接 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [neonatal_robin_polysomnography.zip](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/neonatal_robin--neonatal_robin_polysomnography.zip) | 961,250,582 | [作者原文件](https://zenodo.org/api/records/7711137/files/neonatal_robin_polysomnography.zip/content) |
+<!-- public-original-files:end -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：已有模型推理：参考、时钟或人群限制需单列。**
 

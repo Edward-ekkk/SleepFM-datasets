@@ -1,9 +1,31 @@
 # LLaMAC — emotion-elicitation respiration recordings
 
+## 原件归档 · 2026-12-10 第二批
+
+原发布中编号 1、60、114 的三个参与者 ZIP，研究任务为情绪诱发。本批收录 3 份不同内容，共 89,746,096 字节。此版本在出版方登记的 DOI 元数据中明确采用 CC BY 4.0，补全了早期 Figshare 接口缺失的许可字段。[版本许可记录](https://api.datacite.org/dois/10.6084/m9.figshare.28748696.v6)
+
+署名为 Chang-Gyu Lee、Joo Young Kim。原件保留来源许可。[原始发布](https://doi.org/10.6084/m9.figshare.28748696.v6) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+在仓库根目录运行 `python dataset/scripts/restore_release_originals.py --source DC-54391ebd3e79 --output restored` 即可按原文件名下载并校验。[批次清单与恢复说明](../../catalog/cloud_archive/20261210/README.md)
+
+<!-- public-original-files:start -->
+### 逐文件下载
+
+点击左列文件名即可单独下载。右列追溯到作者的原始发布；若标有 ZIP 名称，可在该包中按列出的路径找到同一文件。每件的完整 SHA-256 见[逐文件清单](../../catalog/cloud_archive/20261210/direct_files.json)。
+
+3 个作者压缩包均能从 GitHub 单独下载，已匿名回读并核验大小和 SHA-256。[归档回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json)
+
+| 原始文件名和下载链接 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [1.zip](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/DC-54391ebd3e79--1.zip) | 30,429,659 | [作者原文件](https://ndownloader.figshare.com/files/53570540) |
+| [114.zip](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/DC-54391ebd3e79--114.zip) | 29,309,239 | [作者原文件](https://ndownloader.figshare.com/files/53570486) |
+| [60.zip](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/DC-54391ebd3e79--60.zip) | 30,007,198 | [作者原文件](https://ndownloader.figshare.com/files/53570684) |
+<!-- public-original-files:end -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 
-按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3名参与者、150段约60秒原始呼吸已核；情绪问卷非事件标签，原件再分发许可未明确
+按已核原件开展部分模态读取、信号或采集条件诊断；具体参考/时钟限制：3名参与者、150段约60秒原始呼吸已核；情绪问卷非事件标签，当时仍待核原件许可。该版本的许可补证见本页第二批归档说明
 
 正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
 <!-- /task-usability-current -->
@@ -26,7 +48,7 @@
 
 ## 原件与读取
 
-官方当前版及v6的许可字段均为空。作者公开下载可以取得原件，但尚未建立再分发许可；第三方代码仓库的许可描述不能替代原始数据许可。因此原件保存在研究缓存，本目录公开说明、哈希和读取代码。
+早期核查时，Figshare 当前接口及 v6 接口均未填写许可，当时仅公开了说明、哈希和读取代码。此后通过出版方登记的 v6 DOI 元数据确认了 CC BY 4.0，见本页第二批归档说明。
 
 ```python
 from dataset.scripts.llamac_native_reader import read_llamac_respiration, read_llamac_questionnaire

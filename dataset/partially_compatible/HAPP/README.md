@@ -1,5 +1,44 @@
 # HAPP — High-Altitude Pilot Physiological Monitoring Dataset
 
+## 原件归档 · 2026-12-10 第二批
+
+20 份已发布的参数 CSV，每人一份，呼吸率为监护设备输出。本批收录 20 份不同内容，共 6,771,096 字节。此版本在出版方登记的 DOI 元数据中明确采用 CC BY 4.0，补全了早期 Figshare 接口缺失的许可字段。[版本许可记录](https://api.datacite.org/dois/10.6084/m9.figshare.29947679.v1)
+
+署名为 Chunyang Jia 等。原件保留来源许可。[原始发布](https://doi.org/10.6084/m9.figshare.29947679.v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+在仓库根目录运行 `python dataset/scripts/restore_release_originals.py --source HAPP --output restored` 即可按原文件名下载并校验。[批次清单与恢复说明](../../catalog/cloud_archive/20261210/README.md)
+
+<!-- public-original-files:start -->
+### 逐文件下载
+
+点击左列文件名即可单独下载。右列追溯到作者的原始发布；若标有 ZIP 名称，可在该包中按列出的路径找到同一文件。每件的完整 SHA-256 见[逐文件清单](../../catalog/cloud_archive/20261210/direct_files.json)。
+
+本来源 20 个原始路径已通过 GitHub 匿名整件回读和 SHA-256 核验。[逐文件回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/DIRECT_READBACK.json)
+
+| 原始文件名和下载链接 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [0609b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0609b.csv) | 343,539 | [作者原文件](https://ndownloader.figshare.com/files/57303830) |
+| [0610b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0610b.csv) | 309,340 | [作者原文件](https://ndownloader.figshare.com/files/57303833) |
+| [0613b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0613b.csv) | 447,671 | [作者原文件](https://ndownloader.figshare.com/files/57303836) |
+| [0620a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0620a.csv) | 297,587 | [作者原文件](https://ndownloader.figshare.com/files/57303839) |
+| [0620b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0620b.csv) | 386,990 | [作者原文件](https://ndownloader.figshare.com/files/57303842) |
+| [0623a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0623a.csv) | 378,356 | [作者原文件](https://ndownloader.figshare.com/files/57303845) |
+| [0624a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0624a.csv) | 336,376 | [作者原文件](https://ndownloader.figshare.com/files/57303848) |
+| [0624b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0624b.csv) | 363,952 | [作者原文件](https://ndownloader.figshare.com/files/57303851) |
+| [0626a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0626a.csv) | 321,358 | [作者原文件](https://ndownloader.figshare.com/files/57303854) |
+| [0626b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0626b.csv) | 350,832 | [作者原文件](https://ndownloader.figshare.com/files/57303857) |
+| [0627a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0627a.csv) | 310,340 | [作者原文件](https://ndownloader.figshare.com/files/57303860) |
+| [0714a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0714a.csv) | 302,408 | [作者原文件](https://ndownloader.figshare.com/files/57303863) |
+| [0714b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0714b.csv) | 344,885 | [作者原文件](https://ndownloader.figshare.com/files/57303866) |
+| [0715a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0715a.csv) | 280,790 | [作者原文件](https://ndownloader.figshare.com/files/57303869) |
+| [0717b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0717b.csv) | 336,298 | [作者原文件](https://ndownloader.figshare.com/files/57303872) |
+| [0721b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0721b.csv) | 388,074 | [作者原文件](https://ndownloader.figshare.com/files/57303875) |
+| [0722a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0722a.csv) | 293,809 | [作者原文件](https://ndownloader.figshare.com/files/57303878) |
+| [0722b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0722b.csv) | 333,959 | [作者原文件](https://ndownloader.figshare.com/files/57303881) |
+| [0723b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0723b.csv) | 267,936 | [作者原文件](https://ndownloader.figshare.com/files/57303884) |
+| [0728b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/HAPP/0728b.csv) | 376,596 | [作者原文件](https://ndownloader.figshare.com/files/57303887) |
+<!-- public-original-files:end -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 
@@ -22,7 +61,7 @@
 | 血氧范围 | 70–100%；连续存储时轴不能证明原始采集无掉线，因为作者已填补缺失 |
 | 标签 | 高度与气体环境参数，不是人工apnea/hypopnea起止或睡眠分期 |
 | 去重 | 20条完整数值数组无精确重复；固定三条属于这20条，未另计。尚未完成跨库裁剪、人员及训练集去重 |
-| 许可 | Figshare许可字段为空，原件只保留在研究缓存；不以论文许可替代数据再分发许可 |
+| 许可 | 初核时 Figshare 接口许可字段为空，随后按精确版本 DOI 核实数据许可为 CC BY 4.0 |
 
 可用于不同氧环境下血氧数值及参数分布研究，不能认证原始掉线机制或直接用于当前四通道TimeBase。严格训练夜、临床监督窗口、新推理均为0。
 

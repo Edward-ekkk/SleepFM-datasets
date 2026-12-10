@@ -1,5 +1,28 @@
 # GUARDIAN phase 1 — clinical-setting radar and reference sensors
 
+## 原件归档 · 2026-12-10 第二批
+
+3 份原始 MAT 及 1 份配套工作表，来自清醒实验。本批收录 4 份不同内容，共 132,474,865 字节。此版本在出版方登记的 DOI 元数据中明确采用 CC BY 4.0，补全了早期 Figshare 接口缺失的许可字段。[版本许可记录](https://api.datacite.org/dois/10.6084/m9.figshare.12186516.v2)
+
+署名为 Sven Schellenberger、Kilin Shi、Tobias Steigleder 等。原件保留来源许可。[原始发布](https://doi.org/10.6084/m9.figshare.12186516.v2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+在仓库根目录运行 `python dataset/scripts/restore_release_originals.py --source CLINICAL_RADAR_12186516 --output restored` 即可按原文件名下载并校验。[批次清单与恢复说明](../../catalog/cloud_archive/20261210/README.md)
+
+<!-- public-original-files:start -->
+### 逐文件下载
+
+点击左列文件名即可单独下载。右列追溯到作者的原始发布；若标有 ZIP 名称，可在该包中按列出的路径找到同一文件。每件的完整 SHA-256 见[逐文件清单](../../catalog/cloud_archive/20261210/direct_files.json)。
+
+本来源 4 个原始路径已通过 GitHub 匿名整件回读和 SHA-256 核验。[逐文件回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/DIRECT_READBACK.json)
+
+| 原始文件名和下载链接 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [additional_data.xlsx](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/original-files-20261210-02/CLINICAL_RADAR_12186516/additional_data.xlsx) | 21,363 | [作者原文件](https://ndownloader.figshare.com/files/22515782) |
+| [GDN0001_1_Resting.mat](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/GDN0001_1_Resting.mat) | 42,020,805 | [作者 ZIP · datasets_subject_01_to_10_scidata.zip](https://ndownloader.figshare.com/files/22515785) 内的 `GDN0001/GDN0001_1_Resting.mat` |
+| [GDN0015_1_Resting.mat](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/GDN0015_1_Resting.mat) | 44,976,465 | [作者 ZIP · datasets_subject_11_to_20_scidata.zip](https://ndownloader.figshare.com/files/22516136) 内的 `GDN0015/GDN0015_1_Resting.mat` |
+| [GDN0030_5_TiltDown.mat](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/GDN0030_5_TiltDown.mat) | 45,456,232 | [作者 ZIP · datasets_subject_21_to_30_scidata.zip](https://ndownloader.figshare.com/files/22521941) 内的 `GDN0030/GDN0030_5_TiltDown.mat` |
+<!-- public-original-files:end -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 
@@ -26,7 +49,7 @@
 
 作者在发布前已用同步序列估计重采样比例并校正延迟，因此发布的TFM采样率约为设备导出采样率的两倍。读取器不再重采样、不补齐末端，也不把规则生成的相对轴当作独立硬件时间戳；同步序列未随合并数据发布，无法在这里重新验证全部同步过程。作者给出雷达/ECG的mV、血压mmHg、阻抗ohm、ICG ohm/s和按钮V，物理标定未独立复核。
 
-可用于阻抗／雷达跨设备读取、同步边界和原始缺值处理研究。缺少四个目标传感器与人工睡眠事件，严格准入0、新模型推理0。数据许可字段为空，原件留本地研究缓存；公开库提供README、定位清单、证据和读取器。
+可用于阻抗／雷达跨设备读取、同步边界和原始缺值处理研究。缺少四个目标传感器与人工睡眠事件，严格准入0、新模型推理0。早期 Figshare 接口的许可字段为空，当时仅公布了定位清单、证据与读取器。精确版本的许可依据见本页第二批归档说明。
 
 ```python
 from dataset.scripts.clinical_radar_native_reader import read_clinical_radar

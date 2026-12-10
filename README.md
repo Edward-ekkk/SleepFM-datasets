@@ -1,5 +1,7 @@
 # SleepFM 数据来源与模型适配目录
 
+**[2026-12-10 原件归档第二批](dataset/catalog/cloud_archive/20261210/README.md)** 收录 10 个来源的 671 份不同文件内容，保留 672 条原始路径。点击来源页“逐文件下载”的文件名即可获取单件。671 条路径直接从 GitHub 下载，`PressureFlow.rar` 提供作者的完整单文件和 GitHub 三卷备份。[逐文件回读](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/DIRECT_READBACK.json) · [全部归档回读](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json) · [逐文件下载清单](dataset/catalog/cloud_archive/20261210/direct_files.json)
+
 按你要求分为两个目录，每个数据集/来源均有独立 README：
 
 - [完全符合当前模型标准](dataset/fully_compatible/README.md)：仅收录完成全部逐记录终审的子集。

@@ -1,5 +1,31 @@
 # Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological
 
+## 原件归档 · 2026-12-10 第二批
+
+五个作者原始波形 RAR，分别保存鼻压、热敏、胸带、腹带和血氧。本批收录 5 份不同内容，共 4,430,050,846 字节。
+
+署名为 Mohammad Rezaei、Habibolah Khazaie。原件保留来源许可。[原始发布](https://doi.org/10.17632/zt4rgyf5yf.2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+在仓库根目录运行 `python dataset/scripts/restore_release_originals.py --source respiration_insomnia --output restored` 即可按原文件名下载并校验。[批次清单与恢复说明](../../catalog/cloud_archive/20261210/README.md)
+
+<!-- public-original-files:start -->
+### 逐文件下载
+
+点击左列文件名即可单独下载。右列追溯到作者的原始发布；若标有 ZIP 名称，可在该包中按列出的路径找到同一文件。每件的完整 SHA-256 见[逐文件清单](../../catalog/cloud_archive/20261210/direct_files.json)。
+
+4 个 GitHub 完整文件和作者的鼻压原包均已核验，GitHub 另保留可重组鼻压原包的三卷备份。[归档回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json)
+
+| 原始文件名和下载链接 | 字节 | 作者发布 |
+| --- | ---: | --- |
+| [Abdom.rar](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/respiration_insomnia--Abdom.rar) | 449,215,786 | [作者原文件](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/d1d3b4e1-68af-463e-9e65-cdc729fd063c/file_downloaded) |
+| [FlowTh.rar](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/respiration_insomnia--FlowTh.rar) | 379,615,675 | [作者原文件](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/029f617f-4fa8-4ad9-b0c3-1af68b8a1170/file_downloaded) |
+| [PressureFlow.rar](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/6da8b71f-9f25-443c-bbcb-df26b8f461d4/file_downloaded) | 3,173,197,322 | [作者原文件](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/6da8b71f-9f25-443c-bbcb-df26b8f461d4/file_downloaded) |
+| [SpO2.rar](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/respiration_insomnia--SpO2.rar) | 396,739 | [作者原文件](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/e8440291-865f-45a1-bf56-9238771243c5/file_downloaded) |
+| [Thorax.rar](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/respiration_insomnia--Thorax.rar) | 427,625,324 | [作者原文件](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/78d28b5f-f85f-498e-ac8c-e1355db40633/file_downloaded) |
+
+作者的 `PressureFlow.rar` 已通过匿名整件回读。文件为 3,173,197,322 字节，SHA-256 为 `64695b0e581f56051a322c82e26cada0c5e867809c31f7d2667878328bbf90cb`。该仓库的 Git LFS 对上传返回了 2 GiB 单对象上限；GitHub 备份保留三卷。使用 GitHub 分卷备份时，脚本会依清单顺序拼接并核验同一整件哈希。[作者完整单文件](https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/6da8b71f-9f25-443c-bbcb-df26b8f461d4/file_downloaded) · [GitHub 分卷清单](../../catalog/cloud_archive/20261210/batch02.json)
+<!-- public-original-files:end -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：已有模型推理：参考、时钟或人群限制需单列。**
 
