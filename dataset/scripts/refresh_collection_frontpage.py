@@ -31,6 +31,12 @@ def main():
 
 原件按来源放在 `dataset/partially_compatible/<来源>/data/`，各源 `PAYLOADS.json` 列出文件角色、来源与 SHA256。Git LFS 保存大文件实际内容；下载时需取得 LFS 文件体，指针不是波形。已将历史公开的 5,338 个数据及配套文件归入 14 个来源目录，这是归档恢复，不是新增 5,338 夜。
 
+2026-12-10 的 Sentec、RespDB 和嗅觉面罩气流原件由作者仓库提供。来源目录的 `ORIGINALS_SOURCE_DOWNLOAD.json` 列出文件地址和 SHA-256。在本仓库根目录运行下列命令即可把原件保存到对应的 `data/`，并按校验值验证内容。将参数换成另一份来源清单所在的目录即可下载该来源。[读取与下载脚本](dataset/scripts/fetch_source_originals.py)
+
+```shell
+python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC-2cab17f231dd
+```
+
 **当前没有最终晋升到完全符合目录的记录；历史 1,108 条仍为质量候选，完整训练集去重等终审未结束。** 已完成的限定条件模型实验保留，部分信号读取不等于 TimeBase 或 AHI 评估通过。
 
 [最新核查检查点](dataset/{latest}) · [持续工作清单](dataset/catalog/two_tier/WORKLIST.md) · [机器队列](dataset/catalog/two_tier/WORKLIST.json) · [分类标准](dataset/catalog/two_tier/POLICY.md) · [旧实验读取包](dataset/experiment_ready/README.md)
