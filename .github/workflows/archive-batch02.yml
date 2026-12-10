@@ -1,0 +1,27 @@
+name: Publish and publicly verify 671 originals
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['dataset/catalog/cloud_archive/20261210/batch02.json', '.github/workflows/archive-batch02.yml']
+permissions:
+  contents: write
+concurrency:
+  group: archive-originals-batch02
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /dataset/catalog/cloud_archive/20261210/batch02.json
+            /dataset/scripts/publish_archive_batch02.py
+      - name: Check source bytes, publish the release and verify each original anonymously
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python dataset/scripts/publish_archive_batch02.py
