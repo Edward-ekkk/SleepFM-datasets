@@ -1,0 +1,28 @@
+name: Publish original source files and verify every public download
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['dataset/catalog/cloud_archive/20261210/final_originals.json','.github/workflows/final-originals.yml','dataset/scripts/publish_verified_source_files.py']
+permissions:
+  contents: write
+concurrency:
+  group: final-original-files-20261210-03
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 210
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /dataset/catalog/cloud_archive/20261210/final_originals.json
+            /dataset/scripts/publish_verified_source_files.py
+            /dataset/scripts/publish_direct_originals.py
+      - name: Fetch, upload and re-download unchanged original files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python dataset/scripts/publish_verified_source_files.py
