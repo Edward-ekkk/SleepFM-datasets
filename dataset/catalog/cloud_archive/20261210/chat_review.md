@@ -2,7 +2,7 @@
 
 这次复核针对自 2026 年 11 月 29 日起专项采集的额外来源，排除 MESA、MrOS、SHHS 三个基准队列。早期下载回执、历史试读和公开文件按 SHA-256 与长度核对。候选卡、实验使用记录及文件在旧电脑上出现的时间，只能作为不同类型的来源证据。
 
-合并前五批、旧 Git LFS 和本次补归档，GitHub 可恢复 **8,472 份不同文件内容，共 64,421,381,023 字节**。本次补迁 **228 份不同内容**，保留 307 条作者路径。新增训练或评估夜数为 0。[逐件下载](chat_files.md) · [按批次核验](chat_verified_totals.json)
+合并前五批、旧 Git LFS 和本次补归档，GitHub 可恢复 **8,508 份不同文件内容，共 67,120,886,239 字节**。本次补迁 **264 份不同内容**，保留 343 条作者路径。新增训练或评估夜数为 0。[逐件下载](chat_files.md) · [按批次核验](chat_verified_totals.json)
 
 | 补归档批次 | 作者路径 | 不同内容 | 字节 | 公开验证 |
 | --- | ---: | ---: | ---: | --- |
@@ -10,6 +10,13 @@
 | 7 | 30 | 30 | 10,818,776 | [文件清单](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-07/ORIGINALS.json) · [逐件回读 SHA-256](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-07/DIRECT_READBACK.json) |
 | 8 | 15 | 15 | 3,787,199 | [文件清单](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-08/ORIGINALS.json) · [逐件回读 SHA-256](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-08/DIRECT_READBACK.json) |
 | 9 | 62 | 62 | 9,543,372 | [文件清单](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-09/ORIGINALS.json) · [逐件回读 SHA-256](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-09/DIRECT_READBACK.json) |
+| 10 | 9 | 9 | 2,691,916,368 | [文件清单](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-10/ORIGINALS.json) · [逐件回读 SHA-256](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/DIRECT_READBACK.json) |
+| 11 | 14 | 14 | 4,151,207 | [文件清单](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/ORIGINALS.json) · [逐件回读 SHA-256](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-11/DIRECT_READBACK.json) |
+| 12 | 4 | 4 | 1,056,319 | [文件清单](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-12/ORIGINALS.json) · [逐件回读 SHA-256](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-12/DIRECT_READBACK.json) |
+| 13 | 1 | 1 | 103,299 | [文件清单](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-13/ORIGINALS.json) · [逐件回读 SHA-256](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-13/DIRECT_READBACK.json) |
+| 14 | 8 | 8 | 2,278,023 | [文件清单](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/ORIGINALS.json) · [逐件回读 SHA-256](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-14/DIRECT_READBACK.json) |
+
+本次补迁涉及的 36 个来源全部可追溯至专项采集与评审记录。第十四批含为本次归档补取的两份作者 MIT 许可原文。两份合成数据和研究项目的派生结果均按文件统计，合成记录和特征窗口不计入独立受试者或实验夜数。
 
 ## 最初六份下载回执
 
@@ -20,17 +27,27 @@
 | [APNEA_ECG](../../../partially_compatible/APNEA_ECG/README.md) | 421 | 421 | 0 | — |
 | [APNIWAVE](../../../partially_compatible/APNIWAVE/README.md) | 2 | 2 | 0 | — |
 | [MITBIH_PSG](../../../partially_compatible/MITBIH_PSG/README.md) | 115 | 115 | 0 | — |
-| [OSASUD](../../../partially_compatible/OSASUD/README.md) | 2 | 0 | 2 | 原始 pickle 及配套笔记本涉及临床日期或识别信息，已发布材料和原件分开计数。 |
+| [OSASUD](../../../partially_compatible/OSASUD/README.md) | 2 | 0 | 2 | 原始 pickle 含临床日期。笔记本还保存有按秒的临床测量和按患者的呼吸事件结果。 |
 | [PSG_IPA](../../../partially_compatible/PSG_IPA/README.md) | 1026 | 1026 | 0 | — |
-| [RICHSLEEP](../../../partially_compatible/RICHSLEEP/README.md) | 1 | 0 | 1 | 作者 ZIP 内混有不同用途及敏感材料，整个 ZIP 留存。 |
+| [RICHSLEEP](../../../partially_compatible/RICHSLEEP/README.md) | 1 | 0 | 1 | 34 份说明及评分已公开回读，24 份原始波形头含各异患者字段和采集期日期。整个 ZIP 留存。 |
 | [UCDDB](../../../partially_compatible/UCDDB/README.md) | 103 | 103 | 0 | — |
 | [GITHUB_peempat_homework-time-series-tutorial](../../../partially_compatible/GITHUB_peempat_homework-time-series-tutorial/README.md) | 46 | 0 | 46 | 作者提供下载，所核版本缺少数据再分发许可，设备记录含可识别字段。 |
 | [github_1192794757](../../../partially_compatible/github_1192794757/README.md) | 32 | 2 | 30 | 临床文件含可识别字段。作者 README 和许可另行归档。 |
 | [hugcdn2014_oxi](../../../partially_compatible/hugcdn2014_oxi/README.md) | 1 | 1 | 0 | — |
 | [isleeps_combined](../../../partially_compatible/isleeps_combined/README.md) | 201 | 100 | 101 | 评分或临床工作簿含个人或临床时间信息。100 份 EDF 波形已在第三批归档。 |
 | [neonatal_robin](../../../partially_compatible/neonatal_robin/README.md) | 1 | 1 | 0 | — |
-| [pediatric_psg9](../../../partially_compatible/pediatric_psg9/README.md) | 1 | 0 | 1 | 作者 ZIP 内有未获准再发布的个人记录，整个 ZIP 留存。 |
+| [pediatric_psg9](../../../partially_compatible/pediatric_psg9/README.md) | 1 | 0 | 1 | 作者 ZIP 中有 9 份 EDF 和 9 份 XDF。作者说明数据已经脱敏，XDF 仍有含义未明的内部字段，保留作者原包。9 份原始 EDF 已逐件公开回读。 |
 | [respiration_insomnia](../../../partially_compatible/respiration_insomnia/README.md) | 11 | 10 | 1 | 保留含个体临床信息的工作簿。五个原始 RAR 已归档。 |
+
+## 其他已下载但保留作者入口的材料
+
+| 来源 | 核到的实物和保留原因 |
+| --- | --- |
+| Stanford/MNC | 旧下载中有 1,175 件。原发布提供研究下载，此次未查到允许第三方公开镜像这些原件的条款。 |
+| ISRUC | 245 个原始评分工作簿。作者提供下载，镜像的许可栏标作 n/a，尚无足以重新托管这些工作簿的依据。[原站](https://sleeptight.isr.uc.pt/index.html%40page_id%3D48.html) · [NEMAR 记录](https://www.nemar.org/dataset/nm000111) |
+| 雅典 PSG-Audio 历史评分导出 | 读取了 35 份原始 XML。出生日期、录制日各有 18 个不同值，另有患者及设备字段，保留作者入口和既有适配材料。 |
+| CapnoBase、SAR20、WESAD、Nasal Holter、WestRo、BreathMetrics | 较早缓存中有 109 件。逐组查过作者条款、数据出处或下载条件，未找到足以公开镜像这些原件的依据。 |
+| B(R)EAT(H) 和呼吸 ICU 项目 | 前者有 69 个呼吸设备测试 CSV，后者有 3 个临床采集或评估文件。作者材料未确认可转授底层数据，保留原发布入口。 |
 
 ## 历史来源目录与归属
 

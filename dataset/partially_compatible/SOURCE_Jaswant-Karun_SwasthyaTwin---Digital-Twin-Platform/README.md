@@ -1,5 +1,9 @@
 # Jaswant-Karun/SwasthyaTwin---Digital-Twin-Platform
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 2 条原始文件路径、2 份不同内容。本次为作者的分类汇总指标和许可文本。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-source_jaswant-karun_swasthyatwin---digital-twin-platform)
+<!-- /public-historical-migration -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

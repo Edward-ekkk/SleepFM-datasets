@@ -1,5 +1,9 @@
 # swe74-29/Rum_IGDTUW
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 5 条原始文件路径、5 份不同内容。收录作者基于 MIT-BIH 的窗口特征和演示结果、一份合成临床示例以及作者许可。窗口和模拟个体不增加原始夜数。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-source_swe74-29_rum_igdtuw)
+<!-- /public-historical-migration -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

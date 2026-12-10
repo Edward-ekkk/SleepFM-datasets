@@ -1,5 +1,9 @@
 # The DREAM database
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 2 条原始文件路径、2 份不同内容。收录 DREAM 的公开数据集目录和记录可用性索引。底层队列的脑电及梦境叙述须按各出处取得。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-dc-1751b19a627d)
+<!-- /public-historical-migration -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

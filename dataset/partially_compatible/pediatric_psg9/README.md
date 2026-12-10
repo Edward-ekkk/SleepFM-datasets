@@ -1,5 +1,9 @@
 # Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 9 条原始文件路径、9 份不同内容。九份均为去标识的原始整夜 EDF 波形。设备导出的九份 XDF 评分文件仍从作者原包取得，评分时间与 EDF 的对齐条件见下方用途说明。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-pediatric_psg9)
+<!-- /public-historical-migration -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：已有模型推理：参考、时钟或人群限制需单列。**
 

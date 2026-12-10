@@ -13,6 +13,18 @@
 | --- | --- | ---: | --- |
 | 7 | [AiCumene-EEG-BCI-Sleep-Wake-Dataset-docs.zip](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-07/AiCumene-EEG-BCI-Sleep-Wake-Dataset-docs.zip) | 5,572,578 | `93b332413e8e9a9cbff6e7812eecb7e4b143d460250c9b9cd026f0562fd6f782` |
 
+<a id="src-bayesian_periodic"></a>
+## BAYESIAN_PERIODIC
+
+[来源说明](../../../partially_compatible/BAYESIAN_PERIODIC/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 11 | [Supplemental_Material/Data/rats_a.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/FIGSHARE_BAYESIAN_PERIODIC_PHYSIOLOGY/Supplemental_Material/Data/rats_a.csv) | 350,905 | `5cff2e2e820b7a445df0366c0bea70ba852b4066a579848220cada2a83a701bd` |
+| 11 | [Supplemental_Material/Data/rats_b.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/FIGSHARE_BAYESIAN_PERIODIC_PHYSIOLOGY/Supplemental_Material/Data/rats_b.csv) | 354,562 | `ddfafcdf80189a01fcee0d4d7da87e0f65bf0f82d854ad0bba0d6478fb565483` |
+| 11 | [Supplemental_Material/Data/rats_c.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/FIGSHARE_BAYESIAN_PERIODIC_PHYSIOLOGY/Supplemental_Material/Data/rats_c.csv) | 353,187 | `0f7dd15107014b87821d186a44f7b846e4e602e9ef29fa9a96faaa27c26ed177` |
+| 11 | [Supplemental_Material/Data/temperature.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/FIGSHARE_BAYESIAN_PERIODIC_PHYSIOLOGY/Supplemental_Material/Data/temperature.csv) | 6,636 | `363d2f32c6a8c05e74f650de96aa9c68ce1477ee45cdb233f80efd21fbf08ae0` |
+
 <a id="src-boas"></a>
 ## BOAS
 
@@ -222,6 +234,16 @@
 | --- | --- | ---: | --- |
 | 8 | [Base estudio_Inglés.xlsx](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-08/HARVARD_DATAVERSE_LLJM2U/Base%20estudio_Ingl%C3%A9s.xlsx) | 21,052 | `53fd3c96a7ef9ef18b56c37fa1a37f38998a29618a6a825d3a9e465714f8a818` |
 
+<a id="src-dc-1751b19a627d"></a>
+## DC-1751b19a627d
+
+[来源说明](../../../partially_compatible/DC-1751b19a627d/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 12 | [Data records.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-12/DREAM_EEG_MENTATION_CATALOG/Data%20records.csv) | 412,932 | `100a516116a787fea4818d647220b158d820c5607869f23841484abdfd906999` |
+| 12 | [Datasets.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-12/DREAM_EEG_MENTATION_CATALOG/Datasets.csv) | 180,569 | `27af95e3f146dc68b493a10d6884de000830bc4811e7791c3ab7f2091d7413dd` |
+
 <a id="src-dc-2903d1bd458c"></a>
 ## DC-2903d1bd458c
 
@@ -310,6 +332,22 @@
 | 9 | [annotations/fine/01-03-0004.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-09/MASS_EX_EXPERT_SLEEP_STAGES/annotations/fine/01-03-0004.csv) | 1,341,490 | `fad468598e6a5eb951da5b76b9b0488399b1082f2f2c97b314de70806a2f5a98` |
 | 9 | [annotations/fine/01-03-0005.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-09/MASS_EX_EXPERT_SLEEP_STAGES/annotations/fine/01-03-0005.csv) | 1,561,812 | `d2a7fdbe1000a169d10b6aacd1bbd244c75d08d413ea63a373557f11acfb34af` |
 
+<a id="src-dc-f5e940960205"></a>
+## DC-f5e940960205
+
+[来源说明](../../../partially_compatible/DC-f5e940960205/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 11 | [data/processed/en/data.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/OROFACIAL_MYOFUNCTIONAL_THERAPY_OSA/data/processed/en/data.csv) | 12,774 | `08a10541ee08c8d950dda2ee060e65692fb778cf2a392bbd1d1ea978b953437e` |
+| 11 | [data/processed/en/data.dictionary.json](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/OROFACIAL_MYOFUNCTIONAL_THERAPY_OSA/data/processed/en/data.dictionary.json) | 11,525 | `2b0c1c1677375b2c012ec71426746a68a483932c78705559ad4769aa81fcc8a5` |
+| 11 | [data/processed/en/data.json](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/OROFACIAL_MYOFUNCTIONAL_THERAPY_OSA/data/processed/en/data.json) | 136,498 | `1ecb1e75bf5f39def2fcc31ee0310406eab1549448eb44eeb8e7f28615d57a6a` |
+| 11 | [data/processed/en/data.xml](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/OROFACIAL_MYOFUNCTIONAL_THERAPY_OSA/data/processed/en/data.xml) | 217,825 | `61555d03fe29e2ffb926aea50cef8484a4c29d844a813abf1a1c8c02594d998a` |
+| 11 | [data/processed/es/data.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/OROFACIAL_MYOFUNCTIONAL_THERAPY_OSA/data/processed/es/data.csv) | 12,686 | `acf3dfa7f8e4e021676ad1010a2b6d074cb1e45bf474fa4b30011137f4af5837` |
+| 11 | [data/processed/es/data.dictionary.json](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/OROFACIAL_MYOFUNCTIONAL_THERAPY_OSA/data/processed/es/data.dictionary.json) | 9,723 | `b79b3a5864d5e3ccac627b10cf64f7ad3ba691f26cee1c1f3f0e9cac2888904d` |
+| 11 | [data/processed/es/data.json](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/OROFACIAL_MYOFUNCTIONAL_THERAPY_OSA/data/processed/es/data.json) | 125,410 | `fddadd5be064187afb9f6943d88de7518b02c8d26a9f55e68d01bb205c231c01` |
+| 11 | [data/processed/es/data.xml](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/OROFACIAL_MYOFUNCTIONAL_THERAPY_OSA/data/processed/es/data.xml) | 195,649 | `78ffeaee86f76d5d0b2b91bbacd3813a82876045817dd78c1ff1063a14e0ccbe` |
+
 <a id="src-figshare_9788903"></a>
 ## FIGSHARE_9788903
 
@@ -391,6 +429,16 @@
 | --- | --- | ---: | --- |
 | 7 | [SleepPosition_accuracy.xlsx](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-07/FIGSHARE_NATU_SLEEP_POSITION/SleepPosition_accuracy.xlsx) | 2,727,144 | `3f19e1e06ff386f2c95ea52b3e05f21be7483836872aec3120c04974a35bc4f2` |
 
+<a id="src-physionet_2018"></a>
+## PHYSIONET_2018
+
+[来源说明](../../../partially_compatible/PHYSIONET_2018/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 12 | [training/tr03-0005/tr03-0005-arousal.mat](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-12/PHYSIONET_2018/training/tr03-0005/tr03-0005-arousal.mat) | 462,157 | `53a9db25147fcc7fe90fa43cfc16dbc170bb276556236c78adf88ca4ce599494` |
+| 12 | [training/tr03-0005/tr03-0005.hea](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-12/PHYSIONET_2018/training/tr03-0005/tr03-0005.hea) | 661 | `c1f61e772f2bcd53910111bc87f20367df08b0fb701aba64920dace3e0d34b4b` |
+
 <a id="src-primary-intrathecal_4013274"></a>
 ## PRIMARY-INTRATHECAL_4013274
 
@@ -421,6 +469,15 @@
 | 7 | [RECORDS](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-07/PSG_IPA/RECORDS) | 754 | `4957da17f9c2dd4a160d6f199ce8dc84128e5184e93811c494c20f56b4348d2a` |
 | 7 | [SHA256SUMS.txt](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-07/PSG_IPA/SHA256SUMS.txt) | 136,912 | `3a7af8542aa07417f027ba49d05185340f51abd051f2305cbf17a240dd111c52` |
 
+<a id="src-sleep_transition_annotation_export"></a>
+## SLEEP_TRANSITION_ANNOTATION_EXPORT
+
+[来源说明](../../../partially_compatible/SLEEP_TRANSITION_ANNOTATION_EXPORT/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 13 | [Result_Data.xlsx](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-13/ZENODO_23558725_SLEEP_STAGE_TRANSITIONS/Result_Data.xlsx) | 103,299 | `a2808037d6b2e4c9ca1dd8a917d99b4eeaf3253b1c2200b83afcb2e778ff7916` |
+
 <a id="src-source_ccs-nimhans_ccs_sleepstudio"></a>
 ## SOURCE_CCS-NIMHANS_CCS_SleepStudio
 
@@ -432,6 +489,16 @@
 | 8 | [SamplePSGData/ManualScorings/AS_CNT_08_Night2.edf](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-08/CCS_NIMHANS_SLEEPSTUDIO/SamplePSGData/ManualScorings/AS_CNT_08_Night2.edf) | 16,896 | `23a08764d539b805a3026757199af50ec69c472a348d7addc20ae02b8a275b87` |
 | 8 | [SamplePSGData/ManualScorings/AS_CNT_10_Night1.edf](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-08/CCS_NIMHANS_SLEEPSTUDIO/SamplePSGData/ManualScorings/AS_CNT_10_Night1.edf) | 16,896 | `53506115839a8c4d19ea344b1ea753c105678a5d312017b9776f2224e5c8e46f` |
 | 8 | [SamplePSGData/ManualScorings/AS_CNT_10_Night2.edf](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-08/CCS_NIMHANS_SLEEPSTUDIO/SamplePSGData/ManualScorings/AS_CNT_10_Night2.edf) | 16,896 | `488f79834435ca0c50c09d37f7cc616745c8819584b6cb0e55f05abfa8a2e901` |
+
+<a id="src-source_jaswant-karun_swasthyatwin---digital-twin-platform"></a>
+## SOURCE_Jaswant-Karun_SwasthyaTwin---Digital-Twin-Platform
+
+[来源说明](../../../partially_compatible/SOURCE_Jaswant-Karun_SwasthyaTwin---Digital-Twin-Platform/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 14 | [LICENSE](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/SOURCE_Jaswant-Karun_SwasthyaTwin---Digital-Twin-Platform/LICENSE) | 1,179 | `365b39acbffd376e70277f141b677cc330e96b4bb95eac37fce4db62e17d9aaa` |
+| 14 | [reports/per_class_metrics.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/SOURCE_Jaswant-Karun_SwasthyaTwin---Digital-Twin-Platform/reports/per_class_metrics.csv) | 246 | `ea90cb3ba7f0fb926ce000939f612154e64d0f720b9fbeda2046c1efcd8e3566` |
 
 <a id="src-source_lauraear1_bmen600_22"></a>
 ## SOURCE_LauraEar1_BMEN600_22
@@ -445,6 +512,15 @@
 | 8 | [results/report_figures/primary_model_performance.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-08/LAURAEAR1_CAP_REPORT/results/report_figures/primary_model_performance.csv) | 739 | `0ef7c80aeeaf906c0414747fca5e9414d9894341b91fc0d77ddea25c5d2da7e6` |
 | 8 | [results/report_figures/sensitivity_analyses.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-08/LAURAEAR1_CAP_REPORT/results/report_figures/sensitivity_analyses.csv) | 930 | `8d47d5de60dfeac3849b39b8b2ce7686924cd2c58ad4c64691650d290c4df134` |
 
+<a id="src-source_mid112_sleep-health-analytics-pipeline"></a>
+## SOURCE_Mid112_sleep-health-analytics-pipeline
+
+[来源说明](../../../partially_compatible/SOURCE_Mid112_sleep-health-analytics-pipeline/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 14 | [Sleep_health_and_lifestyle_dataset.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/SOURCE_Mid112_sleep-health-analytics-pipeline/Sleep_health_and_lifestyle_dataset.csv) | 24,137 | `1efe7b6f781ff88078d08d81fe136cff98b1b0c32560f35f8650ca5984b77841` |
+
 <a id="src-source_sixarm_european-data-format-rust-crate"></a>
 ## SOURCE_SixArm_european-data-format-rust-crate
 
@@ -454,6 +530,28 @@
 | --- | --- | ---: | --- |
 | 8 | [examples/example.edf](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-08/SIXARM_EDF_FIXTURE/examples/example.edf) | 5,008 | `1de1956bed0b54877b9442d2e55d0abbce286543d0d647f2569b984bdce34c54` |
 
+<a id="src-source_swe74-29_rum_igdtuw"></a>
+## SOURCE_swe74-29_Rum_IGDTUW
+
+[来源说明](../../../partially_compatible/SOURCE_swe74-29_Rum_IGDTUW/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 14 | [LICENSE](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/SOURCE_swe74-29_Rum_IGDTUW/LICENSE) | 1,059 | `77fa74c876a8a0621af5a99931605b7c0cc2b5bf1cdcdeb779a190be7639937d` |
+| 14 | [fusion_demo_timeline.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/SOURCE_swe74-29_Rum_IGDTUW/fusion_demo_timeline.csv) | 54,433 | `151e6c86aab84b069f701a86fa484618613daddfd585a38afdafaf9be974ca20` |
+| 14 | [osa_predictive_dataset.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/SOURCE_swe74-29_Rum_IGDTUW/osa_predictive_dataset.csv) | 1,843,828 | `334343fe7691fdb140cf6defb1487dae1b82c83f7f3b55344cb40857610ef14e` |
+| 14 | [osa_spo2_dataset.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/SOURCE_swe74-29_Rum_IGDTUW/osa_spo2_dataset.csv) | 285,348 | `98959caa3e05314961454cfc7b9ccdcd7d967a8547d9d34b3b3a0aa94eb56640` |
+| 14 | [synthetic_ehr_osa_risk.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-14/SOURCE_swe74-29_Rum_IGDTUW/synthetic_ehr_osa_risk.csv) | 67,793 | `1dc249eec9cf9f73077503565357880b5b40d0c79704f1ad8c3c74a1a7a02b29` |
+
+<a id="src-spo2_documentation_23192517"></a>
+## SPO2_DOCUMENTATION_23192517
+
+[来源说明](../../../partially_compatible/SPO2_DOCUMENTATION_23192517/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 11 | [SpO2_OSAS_multimodal_classification.zip](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/SPO2_OSAS_MULTIMODAL_CLASSIFICATION_DOCS/SpO2_OSAS_multimodal_classification.zip) | 6,410 | `bdfab70803f944be30fe6afdb72d6ff309103edb58badbc9827f1d0be5119c46` |
+
 <a id="src-three_belt_respiration"></a>
 ## THREE_BELT_RESPIRATION
 
@@ -462,6 +560,15 @@
 | 批次 | 作者文件路径 | 字节 | SHA-256 |
 | --- | --- | ---: | --- |
 | 6 | [Dataset updated/Documentation/README.txt](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-06/THREE_BELT_RESPIRATION/Dataset%20updated/Documentation/README.txt) | 4,383 | `7d861f7a1db7ae9784f4f8028673cfe72f70bc9679c4993a72e11f8970f04bb8` |
+
+<a id="src-turkapne_comisa_minimal_clinical_table"></a>
+## TURKAPNE_COMISA_MINIMAL_CLINICAL_TABLE
+
+[来源说明](../../../partially_compatible/TURKAPNE_COMISA_MINIMAL_CLINICAL_TABLE/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 11 | [TURKAPNE_COMISA_CVD_MinimalDataSet.csv](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-11/TURKAPNE_COMISA_CVD/TURKAPNE_COMISA_CVD_MinimalDataSet.csv) | 2,357,417 | `24836a56b24cf11445f1c59701811f4756044dec898eda4bd97d03bd6152cd90` |
 
 <a id="src-zenodo_18383374"></a>
 ## ZENODO_18383374
@@ -510,3 +617,20 @@
 | --- | --- | ---: | --- |
 | 7 | [LICENSE](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-07/github_wearable_ppg_sleep_2p/LICENSE) | 1,074 | `9e9f8b71ac091a59d7971cc2b63faaf97c0da472662b5e11b3a75f9bedc2706e` |
 | 7 | [README.md](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-07/github_wearable_ppg_sleep_2p/README.md) | 1,361 | `671364f3e43fbc7409c139ec075cc3282ecfc01415fdb0d1393fb126f2d569bd` |
+
+<a id="src-pediatric_psg9"></a>
+## pediatric_psg9
+
+[来源说明](../../../partially_compatible/pediatric_psg9/README.md)
+
+| 批次 | 作者文件路径 | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| 10 | [EX6X7PHBFD88YETH.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EX6X7PHBFD88YETH.edf) | 320,995,936 | `0edefe68c8f39290bb905b2fb560cdab2909f66052bc0631f4a9911f657a82ba` |
+| 10 | [EX6X7PHBFD8L2QGZ.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EX6X7PHBFD8L2QGZ.edf) | 283,323,392 | `9368ca6ff6a84b429ce702a4e63366f2e91e1f544872340b75174b6f014039c7` |
+| 10 | [EX6X7PHBFD8S2EM9_1.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EX6X7PHBFD8S2EM9_1.edf) | 296,492,192 | `5b205cb3cd4c26eba7bc2bb893e03dafc0c2d1a0870f84a1f9fa6fa69d5621c9` |
+| 10 | [EX6X7PHBFD8Y8NOG.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EX6X7PHBFD8Y8NOG.edf) | 327,727,792 | `1ecce5f8bdd185d053ca04d56f5bc8cf55039150eb4cac19bd393fd45d4e0bf7` |
+| 10 | [EX6X7PHBFD8YSZIE.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EX6X7PHBFD8YSZIE.edf) | 298,190,992 | `51a5ddc39cfbc67647d02fa4d09c451979e64c57571405895644509ed34ee80e` |
+| 10 | [EX6X7PHBG88L1NRN.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EX6X7PHBG88L1NRN.edf) | 299,976,656 | `cfe01ebe429acb31257578753f8f31024ea5c8214b662d77ea730f9583ee95c9` |
+| 10 | [EX6X7PHBG88YVPFX.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EX6X7PHBG88YVPFX.edf) | 346,364,992 | `91aa75148a410aa0ef3f29b9a988c5dd1a1a2e7b0cf3e5d6b2937b978249678c` |
+| 10 | [EXR8A4X3FQ96TXA9.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EXR8A4X3FQ96TXA9.edf) | 177,319,168 | `92eb079696af9bcc07da439e1f083995bf9958b572d429beb175230014ffcd38` |
+| 10 | [EXR8A4X3FQA3LHOX.edf](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/verified-original-files-20261210-10/EXR8A4X3FQA3LHOX.edf) | 341,525,248 | `59c7353e035d07c09ef2700f3e12e10beae13e81beeba7a325266d9f47847e7c` |
