@@ -1,17 +1,17 @@
-# Wearable PPG Sleep Dataset and Analysis Resources
+# 可穿戴 PPG 睡眠研究与同步多导睡眠监测
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 2 条原始文件路径、2 份不同内容。补件为作者说明与许可文本。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-github_1192794757)
+<!-- /public-historical-migration -->
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `github:1192794757` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+本来源对应论文配套仓库 `ngahoangvn02/wearable-ppg-sleep-dataset`。本项目下载并校验过作者版本中的 32 个文件，其中有 2 次整夜 PSG 和 2 次生理条件测试。16 个主要 PSG 波形文件按通道拆分，属于同一批两夜。两个条件测试与整夜记录的参与者是否重叠尚未确认。[作者仓库与所核版本](https://github.com/ngahoangvn02/wearable-ppg-sleep-dataset/tree/8d19279a8f6f13af052a2578c670f6195c019ab0)
 
-## 来源与访问
+**模型用途**　两夜有睡眠分期，合计 1,882 个完整的 30 秒分期时段。所核文件缺少呼吸暂停和低通气事件标注，PPG 与 PSG 的硬件同步尚未证实。目前仅列为部分符合来源。
+
+**原件访问**　作者的 MIT 许可涵盖软件及附属说明，原版 README 和 LICENSE 可随许可一并归档。临床原件含可识别字段，数据再分发与同意范围也未获证实。原件由作者入口提供。历史工作名为 `github_wearable_ppg_sleep_2p`。[许可](https://github.com/ngahoangvn02/wearable-ppg-sleep-dataset/blob/8d19279a8f6f13af052a2578c670f6195c019ab0/LICENSE)
+
+## 历史来源与核查依据
+
 
 - [来源入口 1](https://github.com/ngahoangvn02/wearable-ppg-sleep-dataset)
 

@@ -1,5 +1,9 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 4 条原始文件路径、4 份不同内容。本次补件含作者的两个查看器配置及两个文件索引。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-psg_ipa)
+<!-- /public-historical-migration -->
+
 <!-- verified-originals-wave-4 -->
 ## 原件逐文件下载 · 第 4 批
 

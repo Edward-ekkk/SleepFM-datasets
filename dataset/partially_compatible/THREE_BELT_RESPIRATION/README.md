@@ -1,5 +1,9 @@
 # 三种可穿戴呼吸带：RIP、PZT、Force
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 1 条原始文件路径、1 份不同内容。本次补件是新版作者说明，104 份呼吸带信号此前已归档。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-three_belt_respiration)
+<!-- /public-historical-migration -->
+
 **版本核对（2026-12-10）**　新版与仓库已收录旧版的 104 份信号工作簿逐件 SHA-256 一致。新版更新了采集说明和两份队列描述表。说明书位于作者 ZIP 内的 `Dataset updated/Documentation/README.txt`，长度 4,383 字节，SHA-256 为 `7d861f7a1db7ae9784f4f8028673cfe72f70bc9679c4993a72e11f8970f04bb8`。[作者新版发布](https://zenodo.org/records/23023871) · [作者原始 ZIP](https://zenodo.org/api/records/23023871/files/Dataset%20updated%202.zip/content)
 
 <!-- task-usability-current -->

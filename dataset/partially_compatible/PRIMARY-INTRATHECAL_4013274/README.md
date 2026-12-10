@@ -1,5 +1,9 @@
 # DATASET OF "Intrathecal morphine and sleep apnoea severity in patients undergoing hip arthroplasty: a randomised, controlled, triple- blinded trial"
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 1 条原始文件路径、1 份不同内容。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-primary-intrathecal_4013274)
+<!-- /public-historical-migration -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

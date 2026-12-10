@@ -1,6 +1,10 @@
 # SleepFM 数据来源与模型适配目录
 
-**截至 2026-12-10，公开归档可恢复 8,244 份不同文件内容，共 64.39 GB。** 该数按 SHA-256 合并旧 Git LFS 和五批下载回执，包含波形、标注、附件和适配材料。按来源打开 README 即可单独下载和查找作者原始发布。训练与评估资格见下方两个模型适配目录。[原始文件下载与校验总入口](dataset/catalog/cloud_archive/20261210/FINAL.md)
+<!-- chat-archive-summary -->
+**截至本次补迁，公开可恢复 8,472 份不同文件内容，合计 64.42 GB。** [本次逐来源对账、直接下载与保留原因](dataset/catalog/cloud_archive/20261210/chat_review.md)
+<!-- /chat-archive-summary -->
+
+**本次补迁前，公开归档可恢复 8,244 份不同文件内容，共 64.39 GB。** 该数按 SHA-256 合并旧 Git LFS 和五批下载回执，包含波形、标注、附件和适配材料。按来源打开 README 即可单独下载和查找作者原始发布。训练与评估资格见下方两个模型适配目录。[原始文件下载与校验总入口](dataset/catalog/cloud_archive/20261210/FINAL.md)
 
 **[2026-12-10 原件归档第二批](dataset/catalog/cloud_archive/20261210/README.md)** 收录 10 个来源的 671 份不同文件内容，保留 672 条原始路径。点击来源页“逐文件下载”的文件名即可获取单件。671 条路径直接从 GitHub 下载，`PressureFlow.rar` 提供作者的完整单文件和 GitHub 三卷备份。[逐文件回读](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/DIRECT_READBACK.json) · [全部归档回读](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json) · [逐文件下载清单](dataset/catalog/cloud_archive/20261210/direct_files.json)
 

@@ -1,17 +1,13 @@
-# 🛏️ Time Series Challenge: Intelligent Sleep Apnea Screening
+# Megawiz 居家睡眠监测教学数据
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+该课程项目提供 15 次居家睡眠监测的 EDF、设备容器和事件表。15 个目录能区分记录，受试者人数尚未独立确认。本项目共下载 46 个文件，全部与所核作者版本的文件大小和 Git 对象标识相符。[作者仓库与所核版本](https://github.com/peempat/homework-time-series-tutorial/tree/b8e20a5babcaa654092f70d15d89687a4edb87c2)
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `GITHUB_peempat_homework-time-series-tutorial` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 包含别名/重复发布，不能计新增记录 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+**模型用途**　数据含鼻压、胸部努力和血氧，缺少独立腹部努力通道。事件时段可定位，评分人员的资质及是否逐事件人工确认尚未证实。原生总睡眠时长缺失，无法直接验证标准整夜 AHI。设备容器与外置 EDF 的对照也有部分记录仍待厘清。目前列为部分符合来源。
 
-## 来源与访问
+**原件访问**　所核上游仓库和项目说明中未找到明确授予数据再分发权的许可。设备容器含患者和设备元数据，原件由作者入口提供。历史工作名为 `github_megawiz_hst_15`。[作者项目说明](https://github.com/peempat/homework-time-series-tutorial/blob/b8e20a5babcaa654092f70d15d89687a4edb87c2/README.md)
+
+## 历史来源与核查依据
+
 
 - [来源入口 1](https://github.com/peempat/homework-time-series-tutorial)
 

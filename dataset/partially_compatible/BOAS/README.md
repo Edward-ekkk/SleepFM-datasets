@@ -1,5 +1,9 @@
 # Bitbrain Open Access Sleep (BOAS)
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 192 条原始文件路径、113 份不同内容。其中包括相对时间的睡眠分期与通道说明表。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-boas)
+<!-- /public-historical-migration -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：原生四通道已核：尚未完成当前模型适配。**
 

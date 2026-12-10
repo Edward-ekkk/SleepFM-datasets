@@ -1,5 +1,9 @@
 # Comparison of sleep position monitoring between NaTu sensor and video-validated polysomnography in patients with obstructive sleep apnea
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 1 条原始文件路径、1 份不同内容。公开的作者工作簿含 76,516 行 PSG 与设备的配对体位分类，可用于比较体位一致性。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-natu_position_comparison)
+<!-- /public-historical-migration -->
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

@@ -1,5 +1,9 @@
 # PSG-Audio
 
+<!-- public-historical-migration -->
+补归档已匿名逐件回读，共 1 条原始文件路径、1 份不同内容。本次补件是出版方的研究说明 CSV。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-psg_audio)
+<!-- /public-historical-migration -->
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：成人四通道及人工事件对照：已有限定条件模型实验。**
 
