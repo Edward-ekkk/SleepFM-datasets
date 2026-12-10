@@ -1,6 +1,6 @@
 # SleepFM 数据来源与模型适配目录
 
-**[原始文件下载与校验总入口](dataset/catalog/cloud_archive/20261210/FINAL.md)** 按来源查找原文件、作者发布页和匿名下载校验结果。训练与评估资格见下方两个模型适配目录。
+**截至 2026-12-10，公开归档可恢复 8,244 份不同文件内容，共 64.39 GB。** 该数按 SHA-256 合并旧 Git LFS 和五批下载回执，包含波形、标注、附件和适配材料。按来源打开 README 即可单独下载和查找作者原始发布。训练与评估资格见下方两个模型适配目录。[原始文件下载与校验总入口](dataset/catalog/cloud_archive/20261210/FINAL.md)
 
 **[2026-12-10 原件归档第二批](dataset/catalog/cloud_archive/20261210/README.md)** 收录 10 个来源的 671 份不同文件内容，保留 672 条原始路径。点击来源页“逐文件下载”的文件名即可获取单件。671 条路径直接从 GitHub 下载，`PressureFlow.rar` 提供作者的完整单文件和 GitHub 三卷备份。[逐文件回读](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/original-files-20261210-02/DIRECT_READBACK.json) · [全部归档回读](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-02/PUBLIC_READBACK.json) · [逐文件下载清单](dataset/catalog/cloud_archive/20261210/direct_files.json)
 
@@ -13,11 +13,11 @@
 
 该次排查覆盖 67 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
-当前 68 个来源标记为已有原件或适配材料，优先展示在部分符合首页。其余来源卡片包括候选、镜像、受限来源、派生附件和非数据命中，卡片数不是数据集数或原始夜数。
+此前整理的来源索引将 68 个来源标记为已有原件或适配材料，优先展示在部分符合首页。其余来源卡片还包括候选、镜像、受限来源、派生附件和非数据命中。
 
-全库 56 个来源目录有公开 LFS 原件或原始附件清单，共 6754 个文件条目、6670 个不同文件哈希。文件数包含信号、标签和表格附件。文件身份见[核对清单](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)。
+旧版 LFS 原件与附件清单覆盖 56 个来源目录，当时登记 6,754 个文件条目、6,670 个不同文件哈希。[旧版清单与统计范围](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)
 
-原件按来源放在 `dataset/partially_compatible/<来源>/data/`，各源 `PAYLOADS.json` 列出文件角色、来源与 SHA256。Git LFS 保存大文件实际内容；下载时需取得 LFS 文件体，指针不是波形。已将历史公开的 5,338 个数据及配套文件归入 14 个来源目录，这是归档恢复，不是新增 5,338 夜。
+旧版 LFS 文件按来源放在 `dataset/partially_compatible/<来源>/data/`，各来源的 `PAYLOADS.json` 列出文件角色、来源与 SHA-256。下载这些大文件时需取得 LFS 文件体。历史上公开的 5,338 个数据及配套文件已归入 14 个来源目录。后续批次的 GitHub 单件地址和 Release 附件列在各来源 README 与上方下载总入口。
 
 2026-12-10 已将 CAP 的 4 夜信号及标注、EITprocessing 的 3 种设备导出、RespDB 数据库和嗅觉面罩气流附件归档到本仓库的 Releases。22 个原件共 2,306,540,067 字节，已逐个匿名下载并核对 SHA-256。每个来源的 `ORIGINALS_SOURCE_DOWNLOAD.json` 保留作者下载地址和 GitHub 镜像。在仓库根目录运行下方命令可恢复文件到对应的 `data/`。[下载这批原件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/originals-20261210-01) · [逐文件校验回执](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-01/PUBLIC_READBACK.json)
 
