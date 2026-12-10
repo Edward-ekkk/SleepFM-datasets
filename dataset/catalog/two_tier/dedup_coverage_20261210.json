@@ -1,0 +1,137 @@
+{
+  "review_date": "2026-12-10",
+  "scope": "本次逐条核对当前历史质量候选清单与去重计划，并对账已保存的批次回执。表中数量是截至可复核回执的覆盖下界。",
+  "query_registry": {
+    "path": "dataset/experiment_ready/training_ready_v2/registry.jsonl",
+    "sha256": "190d41860106edb3d3a08a2908b60add218d5b148664810a6ca296280f49e476",
+    "query_rows": 1108,
+    "unique_record_keys": 1108,
+    "unique_stored_signal_sha256": 1108,
+    "matched_record_key_source_signal_and_registry_hash_rows": 1108,
+    "server_plan_query_rows_digest_matched": "868d90330580775be092f2ed52d5b1677a16f57e80605180f8fce7fbffd955ea"
+  },
+  "reference_scope_receipts": {
+    "SHHS_main": {
+      "checked_result_receipt_UTC": "2026-12-04T08:28:46.622967+00:00",
+      "receipt": "dataset/catalog/event2000/evidence/round270_shhs_check_and_public_fragmented_waveform_results.json",
+      "section": "SHHS_main_completed_batches",
+      "receipt_sha256": "02bf4a343b4d7bc0a6815eb8ae20f619cd17a21797bc5806158a035ef5254323",
+      "original_aggregate_receipt_sha256": "ec1ce1e668d0d178e71e245668d6a9583e25ecbe7a8f7284a22aa76ec2640a2d",
+      "run_id": "3a1c305cffa2ddb918f036c9b91778f1e84cdbde133342b25ec11e123340b49d",
+      "reference_views_per_query": 8080,
+      "query_batches_verified": 14,
+      "planned_batches": 18,
+      "query_rows_with_full_scope_batch_receipts": 896,
+      "query_rows_without_full_scope_batch_receipts": 212,
+      "checked_query_reference_pairs": 7239680,
+      "planned_query_reference_pairs": 8952640,
+      "candidate_peak_entries_in_verified_batches": 0,
+      "strong_candidate_peak_entries_in_verified_batches": 0,
+      "remaining_zero_based_batch_ids": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "SHHS_additional_views": {
+      "checked_result_receipt_UTC": "2026-12-04T16:17:39.108107+00:00",
+      "receipt": "dataset/catalog/event2000/evidence/round274_manifest_first_discovery.json",
+      "section": "stock_validation",
+      "receipt_sha256": "c602654b933251b7960eab1497eea8f920f56b873172a351a6cdeaff1d4170ee",
+      "original_aggregate_receipt_sha256": "86786f1bdfd1bfaff3a035aac0a712a65e3b7dde8ad28be56c8c2521aa7cc181",
+      "run_id": "089a4c617e6b1653f8ef8ceb1627ea6fe5b89e9fd467d52424e5d35aebb2b61d",
+      "reference_views_per_query": 541,
+      "query_batches_verified": 18,
+      "planned_batches": 18,
+      "query_rows_with_full_scope_batch_receipts": 1108,
+      "query_rows_without_full_scope_batch_receipts": 0,
+      "checked_query_reference_pairs": 599428,
+      "planned_query_reference_pairs": 599428,
+      "candidate_peak_entries_in_verified_batches": 0,
+      "strong_candidate_peak_entries_in_verified_batches": 0,
+      "remaining_zero_based_batch_ids": []
+    },
+    "MESA_MrOS": {
+      "checked_result_receipt_UTC": "2026-12-04T09:23:10.256936+00:00",
+      "receipt": "dataset/catalog/event2000/evidence/round272_primary_release_and_cross_cohort_checks.json",
+      "section": "mesa_mros_completed",
+      "receipt_sha256": "6089324b37a27f32d80f2c7790e41876cc0b559049d9bb0cb2f510f0dacc75a0",
+      "original_aggregate_receipt_sha256": "5073913ad62a23703ba5271d5047ff17337b56518897bfd1b2b464a44e85debe",
+      "run_id": "0ea3aad06d513127d2fd4023465604de85caf54bf095189bed369e3ebcdd6239",
+      "reference_views_per_query": 5542,
+      "query_batches_verified": 2,
+      "planned_batches": 18,
+      "query_rows_with_full_scope_batch_receipts": 128,
+      "query_rows_without_full_scope_batch_receipts": 980,
+      "checked_query_reference_pairs": 709376,
+      "planned_query_reference_pairs": 6140536,
+      "candidate_peak_entries_in_verified_batches": 0,
+      "strong_candidate_peak_entries_in_verified_batches": 0,
+      "remaining_zero_based_batch_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified_query_counts_by_source": {
+        "APSAA": 31,
+        "OSASUD": 24,
+        "PHYSIONET_2018": 73
+      },
+      "reference_counts_by_cohort": {
+        "mesa": 1874,
+        "mros1": 2738,
+        "mros2": 930
+      }
+    }
+  },
+  "selected_public_reference_receipts": {
+    "second_public_batch_complete_verified": {
+      "receipt": "dataset/catalog/event2000/evidence/round271_packed_public_recovery_and_original_source_checks.json",
+      "sha256": "228d44e2ce8fc7c1388fbe712f156ab28009b2224b22fb6df01ae577af2378a1",
+      "section": "second_public_batch_complete_verified",
+      "reference_views_independently_verified": 1630,
+      "reference_views_expected_in_this_receipt": 1630,
+      "all_views_in_this_receipt_verified": true,
+      "unresolved_distinct_pairs_in_this_receipt": 7
+    },
+    "first_public_batch_recovery": {
+      "receipt": "dataset/catalog/event2000/evidence/round272_primary_release_and_cross_cohort_checks.json",
+      "sha256": "6089324b37a27f32d80f2c7790e41876cc0b559049d9bb0cb2f510f0dacc75a0",
+      "section": "first_public_batch_recovery",
+      "reference_views_independently_verified": 118,
+      "reference_views_expected_in_this_receipt": 122,
+      "all_views_in_this_receipt_verified": false,
+      "unresolved_distinct_pairs_in_this_receipt": 5
+    },
+    "seventh_public_batch_partial": {
+      "receipt": "dataset/catalog/event2000/evidence/round272_primary_release_and_cross_cohort_checks.json",
+      "sha256": "6089324b37a27f32d80f2c7790e41876cc0b559049d9bb0cb2f510f0dacc75a0",
+      "section": "seventh_public_batch_partial",
+      "reference_views_independently_verified": 52,
+      "reference_views_expected_in_this_receipt": 1630,
+      "all_views_in_this_receipt_verified": false,
+      "unresolved_distinct_pairs_in_this_receipt": 0
+    }
+  },
+  "public_scope_note": "公开参考库的目标为 1,630 个视图。首批的 118/122 只统计恢复部分。第 2 批 1,630 个视图均有结果，仍有 7 个不同记录对的局部比较缺少足够联合有效波形。各批次与各类回执的数量不能相加成独立夜数。",
+  "current_server_observation": "2026-12-10 read-only SSH probe to the configured study server could not connect. Current worker state and receipts created after the archived snapshots remain unknown.",
+  "next_check": "实验服务器连通后先回读现有结果，对 SHHS 主库第 15 至 18 批、MESA/MrOS 第 3 至 18 批和公开库恢复输出逐个核验现有批次回执与结果文件，再复核未决记录对。批次号在本说明里从 1 起算。",
+  "admission_status": "HOLD_FINAL_VALIDATION_PENDING",
+  "training_admission_sha256": "5dcee5f1c05ce376c925ae57c78e0a8cb7260b5d4e80a0f4a4a220fa4bf249e7",
+  "new_admissions": 0,
+  "new_waveform_comparisons": 0
+}

@@ -1,6 +1,6 @@
 {
   "schema": "broad_collection_two_tiers_v1",
-  "updated_date": "2026-12-07",
+  "updated_date": "2026-12-10",
   "objective": "持续搜集与睡眠呼吸及真实采集条件研究有关的数据来源，不限于 GitHub，覆盖论文附件、机构仓库和公开数据平台。保留此前因通道、标签、时长、质量、人群、时间对齐或访问条件不满足而排除的来源；分为完全符合当前 TimeBase 模型标准和部分符合两个目录。每个数据集/候选来源单独提供 README，记录来源、采集条件、通道、标签、时钟、原始记录数、有效时长和监督窗口、去重、读取方式、许可、现有用途与缺项。可合法公开取得且有明确研究用途的部分模态数据也允许抽样、下载和适配，不再只因未达到完整训练门槛而从目录丢弃。访问受限或资质未满足的来源保留元数据与原因，不绕过条件或再分发受限原件。完全符合类须逐记录完成四个实测通道、人工事件时间轴、完整性、质量/时长、实际模型读取及完整训练集去重的核验；既有训练门槛不降低。来源不等于原始夜，镜像、评分者、传感器版本和窗口不重复计样本；保留每一原始夜的状态。继续服务于冻结 TimeBase 在不同设备、气流传感器及真实缺损条件下的验证，按条件、来源和可评范围报告结果。2,000 条无需新申请即可下载的独立成人事件监督原始记录仍为次要严格目标，部分符合和仅线索不计入；新增采集、既有修复、归档恢复与严格准入分开统计。",
   "tasks": [
     {
@@ -48,43 +48,43 @@
   "all_source_cards": "catalog.jsonl",
   "source_mapping": "worklist_mapping.json",
   "policy": "POLICY.md",
-  "application_goal_state_at_edit": "none",
-  "application_goal_objective_edited": false,
-  "engine_note": "get_goal returned null on 2026-12-07. User requested implementation of the plan; execution continues in this foreground task. No application goal or background service was created.",
+  "application_goal_state_at_edit": "active",
+  "application_goal_objective_edited": true,
+  "engine_note": "The persistent collection objective was re-established on 2026-12-10 and returned active.",
   "secondary_target_original_nights": 2000,
   "current_final_count": null,
   "partial_records_count_towards_strict_target": false,
   "user_resume_requested": true,
-  "user_resume_date": "2026-12-06",
-  "execution_status": "FOREGROUND_CONTINUOUS_COLLECTION",
-  "current_round": "round032/WORKLIST.json",
-  "application_goal_status_observed": "none",
+  "user_resume_date": "2026-12-10",
+  "execution_status": "ACTIVE_GOAL_CONTINUOUS_COLLECTION",
+  "current_round": "round033/WORKLIST.json",
+  "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round031/SUMMARY.json",
+  "latest_completed_round": "round032/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
-      "source": "EITPROCESSING_TEST_17423608",
-      "status": "SENTEC_FORMAT_PREFLIGHT",
-      "action": "Inspect author Sentec loader and split-record identity before bounded pilot; do not count a/b as separate people. Timpel storage gate remains."
+      "source": "PUBLIC_ADULT_PSG",
+      "status": "ACTIVE_PRIMARY_SOURCE_SCREEN",
+      "action": "复核公开成人 PSG 原件、四实测通道和人工事件标注，候选先核身份及访问条件。"
     },
     {
       "priority": 2,
-      "source": "PRIMARY_ACQUISITION_SEARCH",
-      "status": "RUNNING",
-      "action": "Continue non-GitHub primary waveform releases; DOI/subject aliases dedup first, human/raw/label gate before download, fixed first/middle/last pilots."
+      "source": "DC-2cab17f231dd",
+      "status": "ACTIVE_ORIGINAL_DOWNLOAD_AND_SCHEMA_REVIEW",
+      "action": "磁盘容量已满足要求，核对汉堡大学 RespDB 原数据库、作者标记的 8 条异常和固定抽样的胸壁位移。"
     },
     {
       "priority": 3,
-      "source": "DC-2cab17f231dd",
-      "status": "HOLD_STORAGE_PEAK_BUDGET",
-      "action": "613MB database plus LFS copy still exceeds 1GiB reserve budget; no unchanged download retry."
+      "source": "TRAINING_REFERENCE_DEDUP",
+      "status": "ACTIVE_RECEIPT_RECONCILIATION",
+      "action": "核对 1,108 条质量候选在完整训练参照中的分批回执，定位仍缺的比对。"
     },
     {
       "priority": 4,
-      "source": "PUBLICATION_AND_MIRROR",
-      "status": "AFTER_CHECKPOINT_PUSH",
-      "action": "Anonymous full-body selected readback; metadata-only D mirror update preserving unrelated MARSH local file."
+      "source": "EITPROCESSING_TEST_17423608",
+      "status": "QUEUED_DEVICE_FORMAT_REVIEW",
+      "action": "检查作者 Timpel 读取方式与实际采集字段，再确定两份 TXT 的使用范围。"
     }
   ],
   "deferred_for_new_evidence": [
@@ -109,7 +109,7 @@
     "payload_destination": "dataset/{fully_compatible|partially_compatible}/SOURCE/data with README and PAYLOADS.json; actual allowed raw files via Git LFS",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round031/SUMMARY.json",
+  "latest_checkpoint": "round032/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

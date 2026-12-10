@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-10",
+  "scope": "Selected author/publisher records and repository deposits. Catalog identity crosscheck used source URLs, DOIs, aliases, article titles and linked author deposit IDs from the 3890-card catalog snapshot. This describes discovery coverage, not independent participant matching.",
+  "selected_source_or_study_families": 10,
+  "preexisting_catalog_family_matches": 6,
+  "no_catalog_match_before_this_screen": 4,
+  "newly_piloted_partial_sources": 1,
+  "new_strict_event_supervision_records": 0,
+  "pilot_evidence_relative_path": "../round033/OLFACTORY_native_audit.json",
+  "candidates": [
+    {
+      "source": "PAAWS",
+      "existing_catalog_id": "PAAWS",
+      "status": "ACCESS_HOLD",
+      "primary_links": [
+        "https://www.paawsstudy.org/data.html",
+        "https://repository.library.northeastern.edu/collections/neu%3Agb19f5810"
+      ],
+      "finding": "Nox A1 nasal pressure, both RIP belts, SpO2 and expert apnea/hypopnea scoring. The 156 participants and 282 nights are published totals. Versions R1 v1.4 and R2 v1.3 correct alignment. Official collection links could not be retrieved via web tool in this screen. Earlier ordinary GET returned 403. Raw rehosting is forbidden.",
+      "decision": "Resume a private paired signal/annotation pilot only when the official corrected release is accessible."
+    },
+    {
+      "source": "KVSS",
+      "existing_catalog_id": "KVSS",
+      "status": "CONTROLLED_ACCESS",
+      "primary_links": [
+        "https://doi.org/10.1038/s41467-026-73915-2"
+      ],
+      "finding": "936 patient cases across three hospitals with scored PSG and infrared video. Article requires controlled NIA AI Hub access to individual clinical recordings.",
+      "decision": "Retain metadata. No public-download sample."
+    },
+    {
+      "source": "RADAR_PSG60",
+      "existing_catalog_id": "RADAR_PSG60",
+      "status": "PARTIAL_SCHEMA_ALREADY_REVIEWED",
+      "primary_links": [
+        "https://doi.org/10.1038/s41597-026-08474-8",
+        "https://www.scidb.cn/detail?dataSetId=4d3cecbb86504334829bd31142a6732f"
+      ],
+      "finding": "60 synchronized radar/PSG participants in publication, with effort and event timing. Actual release of the target nasal flow and oxygen waveform remains unsupported by the published schema and previous source review.",
+      "decision": "Retain radar–effort analysis as a separate partial use."
+    },
+    {
+      "source": "Kyungpook 37 cases",
+      "existing_catalog_id": "APNEA_MANUSCRIPT_CODE_ONLY",
+      "status": "PUBLIC_ATTACHMENT_CODE_ONLY",
+      "primary_links": [
+        "https://doi.org/10.1038/s41598-026-73457-z",
+        "https://zenodo.org/records/20728661"
+      ],
+      "finding": "Study describes 37 patient PSGs with PTAF and thermistor. Its data availability section directs inquiries to authors. Its Zenodo deposit accompanies the code statement and was previously checked as code without individual waveform files.",
+      "decision": "Retain as an unacquired paired-sensor cohort."
+    },
+    {
+      "source": "Harmonized PSG schemas",
+      "existing_catalog_id": "PLOS_HARMONIZED_PSG_0361116",
+      "status": "REUSE_EXISTING_COHORTS",
+      "primary_links": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361116"
+      ],
+      "finding": "Eight underlying NSRR cohorts are ABC, APPLES, CFS, MESA, MrOS, SHHS, SOF and WSC. Also indexed as HARMONIZED_PSG_SCHEMA_21090107.",
+      "decision": "Reuse mapping only, count zero new independent acquisitions."
+    },
+    {
+      "source": "Southampton wearable belt dataset",
+      "existing_catalog_id": "THREE_BELT_RESPIRATION",
+      "status": "EXACT_DEPOSIT_ALREADY_HELD",
+      "primary_links": [
+        "https://doi.org/10.1038/s41597-026-08572-7",
+        "https://zenodo.org/records/22101287"
+      ],
+      "finding": "Publication identifies the same Zenodo release previously decoded as THREE_BELT_RESPIRATION. 104 adult awake-task acquisitions using RIP, piezo and force sensors. Article and newer versions refer to the same cohort.",
+      "decision": "Keep existing source and per-record quality notes."
+    },
+    {
+      "source": "NoseMic",
+      "existing_catalog_id": null,
+      "status": "RESTRICTED_FILE_ACCESS",
+      "primary_links": [
+        "https://zenodo.org/api/records/18670626",
+        "https://zenodo.org/records/18670626"
+      ],
+      "finding": "Direct record API returned access_right=restricted and files=[] despite a CC BY 4.0 metadata license. Concept DOI 10.5281/zenodo.18670625. Nasal audio with chest-sensor rate estimates in exercise participants, overlapping 30-second windows.",
+      "decision": "Do not download or count."
+    },
+    {
+      "source": "NEMO",
+      "existing_catalog_id": null,
+      "status": "GUEST_REQUEST_REQUIRED",
+      "primary_links": [
+        "https://zenodo.org/records/7636722"
+      ],
+      "finding": "Author record requires a guest request for original sniff traces. Three subjects underwent repeated fMRI odor trials. Raw collection and behavioral signals have alignment constraints.",
+      "decision": "Retain as a gated respiration source."
+    },
+    {
+      "source": "Beijing Tongren TAS phase-landmark pilot",
+      "existing_catalog_id": null,
+      "status": "AUTHOR_REQUEST_REQUIRED",
+      "primary_links": [
+        "https://doi.org/10.3390/bioengineering13101205",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13701435/"
+      ],
+      "finding": "Ten synchronized overnight recordings. The reference is an algorithmically derived RIP trough. Individual data are available upon reasonable request and withheld publicly for ethical and privacy reasons.",
+      "decision": "Retain paper and access condition."
+    },
+    {
+      "source": "OLFACTORY_NASAL_AIRFLOW_18791231",
+      "existing_catalog_id": null,
+      "status": "PARTIAL_PILOT_BODY_VERIFIED",
+      "primary_links": [
+        "https://zenodo.org/records/18791231",
+        "https://doi.org/10.1126/sciadv.aee1002",
+        "https://nemar.org/dataset/nm001054"
+      ],
+      "finding": "The authors deposited Figure 2A data and scripts openly. The pilot decoded two processed awake task waveform vectors from the complete 13,393,712-byte MAT. A mask pneumotachometer measured airflow. No adult sleep-event supervision.",
+      "decision": "Evidence and reader in round033. Merge the NEMAR representation with the original Zenodo concept."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source_url": "https://github.com/EIT-ALIVE/eitprocessing/blob/main/eitprocessing/datahandling/loading/sentec.py",
+  "git_blob_sha1": "5a252eda26284b063c91e461ab919e81e618007a",
+  "code_license": "Apache-2.0",
+  "code_executed": false,
+  "notes": [
+    "Little-endian tagged fields, header versionbyte",
+    "Reader discards packetuint64timestamp and framequalitybyte; our reader must retain both",
+    "Reader negates reconstructed images; retain raw values and separate derived sign view",
+    "Source uses uint32max unwrap period; our diagnostic must use 2**32 on evidence, raw ticks preserved",
+    "Only2recordings represented by4splitfiles; no independent subject count"
+  ]
+}

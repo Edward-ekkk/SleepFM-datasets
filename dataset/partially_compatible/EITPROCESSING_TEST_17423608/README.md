@@ -1,4 +1,4 @@
-# EITprocessing测试数据 — Dräger部分已核
+# EITprocessing 健康志愿者采集（Dräger、Sentec）
 
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
@@ -8,11 +8,33 @@
 正式训练终审仍未通过；以下用途仅限已核子集和既有实验条件。[本来源用途清单](USABILITY.json) · [全部来源与统计口径](../../catalog/two_tier/usability_audit_20261207/README.md)
 <!-- /task-usability-current -->
 
+## Sentec LuMon 的两次分段采集
+
+健康志愿者在半卧位稳定呼吸。每次采集分为 a、b 两个文件。四个原件共 78,777,202 字节，官方 MD5 和本地 SHA-256 均已核对。可用原始电阻抗断层影像检查设备采样间隔和分段边界。来源没有提供同步的气流、胸带、腹带、血氧或人工睡眠呼吸事件，独立受试者人数未知。
+
+| 采集组 | a 段帧数 | b 段帧数 | a 末帧至 b 首帧 |
+|---|---:|---:|---:|
+| 1 | 4,332 | 4,114 | 29.864757 秒 |
+| 2 | 4,792 | 4,826 | 12.602574 秒 |
+
+读取器逐帧保留原始 32 × 32 像素阵列和设备微秒计时。文件内相邻帧间隔为 19,660–19,661 微秒，约 50.86 Hz。数据包时间戳有 70 处重复，按设备计时读取可保持真实帧顺序。全体 18,064 帧的像素、设备计时和帧包时间戳均与第二种读取方式吻合。段间间隔按原值保留，其成因未经作者确认。
+
+```python
+from dataset.scripts.sentec_zri_reader import read_sentec_zri
+record = read_sentec_zri("data/sentec_healthy_volunteer_1a.zri")
+frames = record.raw_pixels
+seconds = record.relative_seconds()
+```
+
+Sentec 原件可从作者仓库下载，保存到下列清单中的 data 路径即可运行示例。[Sentec 原件下载及 SHA-256](ORIGINALS_SOURCE_DOWNLOAD.json) · [逐文件核验](../../catalog/two_tier/round032/SENTEC_native_audit.json) · [Sentec 读取代码](../../scripts/sentec_zri_reader.py) · [Dräger 公开文件回读](../../catalog/two_tier/round031/PUBLIC_BODY_READBACK.json)
+
+## Dräger 的五组内容
+
 **部分符合：取得六份Dräger原始导出，逐帧独立解码通过。两份跨午夜文件是同一次记录的不同软件导出版本，计入同一组；六个文件只形成五个内容组，不能当六名受试者或六夜PSG。**
 
 [官方发布](https://zenodo.org/records/17423608)，Peter Somhorst / Erasmus MC，2025年10月、v1.0、CC BY 4.0。健康志愿者数据为软件测试采集，部分从其他数据选择而来，来源说明已获受试者及数据所有者公开许可。受试者人数及跨来源人员身份没有完整列表，仍未确认。
 
-原发布有12个文件，含Dräger、Sentec、Timpel三种设备。本轮先固定抽Dräger文件名首、中、末三份，独立解码通过后补齐六份Dräger文件，共105,985,360字节。Sentec的a/b是同一记录的分段，Timpel文件较大；它们本轮未下载，也不计入已核数量。官方描述把两种time_wrap导出重复写为v120文件名，实际文件清单及内容已分别核对。
+原发布有12个文件，含Dräger、Sentec、Timpel三种设备。本轮先固定抽Dräger文件名首、中、末三份，独立解码通过后补齐六份Dräger文件，共105,985,360字节。第32轮已补齐四个 Sentec 分段。两份 Timpel 文件另列于工作清单。官方描述把两种time_wrap导出重复写为v120文件名，实际文件清单及内容已分别核对。
 
 | 导出文件（省略draeger_前缀） | 帧数 | 首末时间跨度/秒 | 时钟核查 |
 |---|---:|---:|---|

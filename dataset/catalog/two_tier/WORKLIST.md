@@ -14,17 +14,13 @@
 
 ## 当前执行顺序
 
-最新已核批次：[round031](round031/README.md)。每个批次是检查点，不是停工点。
+最新已核批次：[round032](round032/README.md)。每个批次是检查点，不是停工点。
 
-1. **EITPROCESSING_TEST_17423608**：Inspect author Sentec loader and split-record identity before bounded pilot; do not count a/b as separate people. Timpel storage gate remains.
-2. **PRIMARY_ACQUISITION_SEARCH**：Continue non-GitHub primary waveform releases; DOI/subject aliases dedup first, human/raw/label gate before download, fixed first/middle/last pilots.
-3. **DC-2cab17f231dd**：613MB database plus LFS copy still exceeds 1GiB reserve budget; no unchanged download retry.
-4. **PUBLICATION_AND_MIRROR**：Anonymous full-body selected readback; metadata-only D mirror update preserving unrelated MARSH local file.
+1. **PUBLIC_ADULT_PSG**：复核公开成人 PSG 原件、四实测通道和人工事件标注，候选先核身份及访问条件。
+2. **DC-2cab17f231dd**：磁盘容量已满足要求，核对汉堡大学 RespDB 原数据库、作者标记的 8 条异常和固定抽样的胸壁位移。
+3. **TRAINING_REFERENCE_DEDUP**：核对 1,108 条质量候选在完整训练参照中的分批回执，定位仍缺的比对。
+4. **EITPROCESSING_TEST_17423608**：检查作者 Timpel 读取方式与实际采集字段，再确定两份 TXT 的使用范围。
 
 ## 运行与发布状态
 
-2026-12-07 实查应用目标为空（get_goal 返回 null）。当前依照用户授权在本会话持续执行已接受的计划，持久化队列继续推进；没有创建新的应用长期目标或后台服务。
-
-下载最多同时 2 项；每来源先按固定首/中/末抽样至多 3 条，再决定扩展。单来源失败合理重试一次后换源；预算包括原件、展开空间和 LFS 缓存，保留至少 1 GB 空闲。默认不新增模型推理。
-
-新增采集、归档恢复、旧数据修复、严格准入和模型实验分别记录。每轮检查点发布后继续下一项；实际发布和匿名文件体回读见各轮回执，旧回执不代替新文件的验证。
+2026-12-10 已确认长期目标处于 active 状态。本页列出的任务与机器清单同步。每轮在 GitHub 保存可核查的记录，训练准入以逐夜终审结果为准。

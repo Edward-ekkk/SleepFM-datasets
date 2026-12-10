@@ -13,9 +13,9 @@ def main():
     audit=json.loads(audit_path.read_text('utf8')) if audit_path.exists() else None
     usability_intro=''
     if audit:
-        usability_intro=f'''**按用途核查：{audit['current_model_adapter_and_actual_inference_sources']}个来源已有当前四通道模型适配和实际推理，其中{audit['adult_event_evaluation_sources']}个有成人原生人工事件对照实验；正式训练终审仍为0。** 不是所有来源或所有记录都能直接用于相同实验。详见[逐源可用性清单](dataset/catalog/two_tier/usability_audit_20261207/README.md)。
+        usability_intro=f'''**{audit['date']} 用途排查记录了 {audit['current_model_adapter_and_actual_inference_sources']} 个已完成当前四通道模型推理的来源，其中 {audit['adult_event_evaluation_sources']} 个完成过成人呼吸事件对照。** 各来源的可评子集和条件见[逐源可用性清单](dataset/catalog/two_tier/usability_audit_20261207/README.md)。
 
-本次核查覆盖{audit['material_source_union_audited']}个材料来源：原66个已有材料条目，加一个此前归在reviewed_source的已公开相位派生来源。它们不是67个独立临床队列；本次没有新增采集或模型推理。
+该次排查覆盖 {audit['material_source_union_audited']} 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
 '''
     text=f'''# SleepFM 数据来源与模型适配目录
@@ -27,7 +27,7 @@ def main():
 
 {usability_intro}当前 {count} 个来源标记为已有原件或适配材料，优先展示在部分符合首页。其余来源卡片包括候选、镜像、受限来源、派生附件和非数据命中，卡片数不是数据集数或原始夜数。
 
-全库 {summary.get('public_lfs_payload_manifest_sources', '待统计')} 个来源目录有公开 LFS 原件或原始附件清单，共 {summary.get('public_lfs_payload_manifest_file_entries', '待统计')} 个文件条目、{summary.get('public_lfs_payload_manifest_distinct_sha256', '待统计')} 个不同文件哈希。该统计与上述材料标签并非包含关系：此次核查为55个重合来源加1个派生来源。文件中包含信号、标签和表格附件，不能换算成独立睡眠夜；[文件身份核对](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)也不代替波形或受试者去重。
+全库 {summary.get('public_lfs_payload_manifest_sources', '待统计')} 个来源目录有公开 LFS 原件或原始附件清单，共 {summary.get('public_lfs_payload_manifest_file_entries', '待统计')} 个文件条目、{summary.get('public_lfs_payload_manifest_distinct_sha256', '待统计')} 个不同文件哈希。文件数包含信号、标签和表格附件。文件身份见[核对清单](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)。
 
 原件按来源放在 `dataset/partially_compatible/<来源>/data/`，各源 `PAYLOADS.json` 列出文件角色、来源与 SHA256。Git LFS 保存大文件实际内容；下载时需取得 LFS 文件体，指针不是波形。已将历史公开的 5,338 个数据及配套文件归入 14 个来源目录，这是归档恢复，不是新增 5,338 夜。
 
@@ -71,6 +71,11 @@ def main():
 
 新增采集、归档恢复、旧数据修复、严格准入和模型实验分别记录。每轮检查点发布后继续下一项；实际发布和匿名文件体回读见各轮回执，旧回执不代替新文件的验证。
 '''
+    elif work.get('application_goal_status_observed') == 'active':
+        old = old[:old.index('## 运行与发布状态')] + f"""## 运行与发布状态
+
+{work['updated_date']} 已确认长期目标处于 active 状态。本页列出的任务与机器清单同步。每轮在 GitHub 保存可核查的记录，训练准入以逐夜终审结果为准。
+"""
     p.write_text(old,encoding='utf8')
     print(f'Front pages refreshed: {count} held/adapted sources, {latest}.')
 

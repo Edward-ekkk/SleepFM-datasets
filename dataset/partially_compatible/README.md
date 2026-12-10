@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3890 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round031/README.md)。卡片数不是原始记录数。
+归档保留 3890 张来源卡片；原始目录整理没有新增下载。后续实际下载、抽样和缺项分别见[最新批次](../catalog/two_tier/round032/README.md)。卡片数不是原始记录数。
 
 ## 已有数据或适配材料
 
@@ -31,7 +31,7 @@
 | [Coordination between respiration and swallowing (Xu et al., 2024)](DC-2e72cab440c1/README.md) | 0 | 2份公开PDF参数表已核；65人表格不等于65条原始波形或睡眠夜 |
 | [Dataset to reproduce firgures for the paper "A unifying method to study Respiratory Sinus Arrhythmia dynamics implemented in a new toolbox"](DC-f6e10cc88fb3/README.md) | 0 | 15 条人体原生鼻部呼吸/ECG 已核；另含 1 个动物示例，缺模型四路及睡眠事件 |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](pediatric_psg9/README.md) | 0 | XDF 标注与 EDF 信号的时钟关系未完成严格证明；人群亦不属于成人目标。 |
-| [EITprocessing healthy-volunteer device tests](EITPROCESSING_TEST_17423608/README.md) | 0 | Dräger六导出全帧独立读取；跨午夜两版本同记录去重；气流缺失、压力不配对，无睡眠事件 |
+| [EITprocessing healthy-volunteer device tests](EITPROCESSING_TEST_17423608/README.md) | 0 | Dräger 六个导出、Sentec 两次分段采集已核，可研究设备时间轴，缺四通道和人工睡眠呼吸事件。 |
 | [EmoWear native chest and wrist sensor pilot](EMOWEAR/README.md) | 0 | 原生胸带呼吸/ECG 与腕带 BVP 三人配对已核，缺模型气流/血氧/独立腹带及临床事件 |
 | [Fantasia Database](github_1358907762/README.md) | 0 | 原生 RESP/ECG 长静息记录已抽样核验；心搏标签不是呼吸事件 |
 | [GUARDIAN phase1 clinically recorded radar vital signs with reference sensors](CLINICAL_RADAR_12186516/README.md) | 0 | 3条临床环境雷达/胸阻抗原件已核；缺TimeBase四路和睡眠事件；存在参数越界与ICG非有限值 |

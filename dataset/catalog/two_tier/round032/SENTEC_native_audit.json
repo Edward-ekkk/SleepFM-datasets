@@ -1,0 +1,231 @@
+{
+  "status": "PASS_NATIVE_EIT_ONLY",
+  "source_doi": "10.5281/zenodo.17423608",
+  "author_decoder_git_blob": "5a252eda26284b063c91e461ab919e81e618007a",
+  "verification_method": "Full-file packet decode compared bit for bit (via SHA-256) with a second streaming scan of encoded image, measurement-tick and frame packet timestamp fields. Author source used for layout and display-sign convention; author package not executed.",
+  "schema": "ZRI v1, no per-frame quality byte in this version, packets preserve raw unsigned stamps of unspecified epoch; 32x32 float32 EIT image, device tick in microseconds.",
+  "source_protocol": "Sentec LuMon, semi-recumbent healthy volunteer, relatively stable breathing, two recordings each split into a and b according to Zenodo description.",
+  "interpretation": "Acquisition and within-file EIT cadence analyses only. Preserve observed gaps at a/b boundaries; frames have no manual respiratory event or sleep label. No synchronized TimeBase airflow, thorax, abdomen and SpO2.",
+  "files": [
+    {
+      "file": "sentec_healthy_volunteer_1a.zri",
+      "file_sha256": "6484bc6197d6cee313deaabc384c57a0d0bbff578a88cdd2cb4d1a09c5400aaa",
+      "bytes": 18892250,
+      "version": 1,
+      "packets": 8671,
+      "paired_images_and_ticks": 4332,
+      "shape": [
+        4332,
+        32,
+        32
+      ],
+      "pixels_total": 4435968,
+      "pixels_finite": 4435968,
+      "finite_range": [
+        -215.5399169921875,
+        7.028093338012695
+      ],
+      "configured_frequency_values_hz": [
+        50.86000061035156
+      ],
+      "cadence_from_median_tick_interval_hz": 50.86211281216622,
+      "device_ticks_us_first_last": [
+        284570239,
+        369721169
+      ],
+      "tick_delta_us_min_median_max": [
+        19660,
+        19661.0,
+        19661
+      ],
+      "tick_delta_over_1_5x_median_count": 0,
+      "tick_delta_under_0_5x_median_count": 0,
+      "frame_packet_timestamps_first_last_raw": [
+        63778630941080,
+        63778631026229
+      ],
+      "repeated_frame_packet_timestamps": 19,
+      "reversed_frame_packet_timestamps": 0,
+      "within_file_elapsed_seconds": 85.15093,
+      "unique_raw_images": 4332,
+      "duplicate_image_occurrences": 0,
+      "signed_view_all_pixel_bits_match_sign_flip": true,
+      "image_bytes_sha256": "f497403046b88e480a41ae6ea3aeb6df09ee589eaa0b0a524754e2c2fd87a774",
+      "tick_bytes_sha256": "47d4e89a2ff6a52b42a617eaf5f9a7f790d8795b65c77a19d30d12f31e6b3802",
+      "paired_packet_timestamps_sha256": "68217c1fef484d92e1ce7923684fe84f5e1bb058c4e90bd1cf172d063aa8d833",
+      "independent_stream_vs_decoded_array_hashes_match": true
+    },
+    {
+      "file": "sentec_healthy_volunteer_1b.zri",
+      "file_sha256": "6e5c975a21b6dc5d7f6e36dc17c74a0aa0350bf29c302a2eb5b5564ee817e74c",
+      "bytes": 17941977,
+      "version": 1,
+      "packets": 8234,
+      "paired_images_and_ticks": 4114,
+      "shape": [
+        4114,
+        32,
+        32
+      ],
+      "pixels_total": 4212736,
+      "pixels_finite": 4212736,
+      "finite_range": [
+        -214.34619140625,
+        6.985561370849609
+      ],
+      "configured_frequency_values_hz": [
+        50.86000061035156,
+        50.86000061035156
+      ],
+      "cadence_from_median_tick_interval_hz": 50.86211281216622,
+      "device_ticks_us_first_last": [
+        399585926,
+        480450801
+      ],
+      "tick_delta_us_min_median_max": [
+        19660,
+        19661.0,
+        19661
+      ],
+      "tick_delta_over_1_5x_median_count": 0,
+      "tick_delta_under_0_5x_median_count": 0,
+      "frame_packet_timestamps_first_last_raw": [
+        63778631056090,
+        63778631136958
+      ],
+      "repeated_frame_packet_timestamps": 12,
+      "reversed_frame_packet_timestamps": 0,
+      "within_file_elapsed_seconds": 80.864875,
+      "unique_raw_images": 4114,
+      "duplicate_image_occurrences": 0,
+      "signed_view_all_pixel_bits_match_sign_flip": true,
+      "image_bytes_sha256": "44e44ded9eece54822bb57a07f5d5e1dba24ffb74259a6288cde6729139691ca",
+      "tick_bytes_sha256": "d84f5c246ef56031a6dabf4eccbe537b29028313f7af83d8a1b169499e6f92c4",
+      "paired_packet_timestamps_sha256": "4a957c781085ae9006f620e284f50bae335cb521e0b2d3d68cdf52feb53a2cde",
+      "independent_stream_vs_decoded_array_hashes_match": true
+    },
+    {
+      "file": "sentec_healthy_volunteer_2a.zri",
+      "file_sha256": "a3772355f16060b9cbbee01601958f561033496fc2afa14ea63e36bf2778d03c",
+      "bytes": 20897379,
+      "version": 1,
+      "packets": 9590,
+      "paired_images_and_ticks": 4792,
+      "shape": [
+        4792,
+        32,
+        32
+      ],
+      "pixels_total": 4907008,
+      "pixels_finite": 4907008,
+      "finite_range": [
+        -147.65603637695312,
+        5.9930315017700195
+      ],
+      "configured_frequency_values_hz": [
+        50.86000061035156,
+        50.86000061035156
+      ],
+      "cadence_from_median_tick_interval_hz": 50.86211281216622,
+      "device_ticks_us_first_last": [
+        470856332,
+        565051230
+      ],
+      "tick_delta_us_min_median_max": [
+        19660,
+        19661.0,
+        19661
+      ],
+      "tick_delta_over_1_5x_median_count": 0,
+      "tick_delta_under_0_5x_median_count": 0,
+      "frame_packet_timestamps_first_last_raw": [
+        63778791831008,
+        63778791925201
+      ],
+      "repeated_frame_packet_timestamps": 17,
+      "reversed_frame_packet_timestamps": 0,
+      "within_file_elapsed_seconds": 94.194898,
+      "unique_raw_images": 4792,
+      "duplicate_image_occurrences": 0,
+      "signed_view_all_pixel_bits_match_sign_flip": true,
+      "image_bytes_sha256": "7c9baeb45d86b360a7412b1dd1c6c47b9d11cc72479308c06a8a80e7b899af97",
+      "tick_bytes_sha256": "9d24fe4288eb04d2828adeb0e830f7270baaa2587b56bb6163871b21818a5695",
+      "paired_packet_timestamps_sha256": "46d4942d8469276db2e2c76a2856034fa599011a3cb9e3ff7cdce9f761ffe168",
+      "independent_stream_vs_decoded_array_hashes_match": true
+    },
+    {
+      "file": "sentec_healthy_volunteer_2b.zri",
+      "file_sha256": "bc220f544b187530645d86db0d5111f65dd1012c41d3989a438e220d61cb2691",
+      "bytes": 21045596,
+      "version": 1,
+      "packets": 9659,
+      "paired_images_and_ticks": 4826,
+      "shape": [
+        4826,
+        32,
+        32
+      ],
+      "pixels_total": 4941824,
+      "pixels_finite": 4941824,
+      "finite_range": [
+        -125.94984436035156,
+        5.503150939941406
+      ],
+      "configured_frequency_values_hz": [
+        50.86000061035156
+      ],
+      "cadence_from_median_tick_interval_hz": 50.86211281216622,
+      "device_ticks_us_first_last": [
+        577653804,
+        672517169
+      ],
+      "tick_delta_us_min_median_max": [
+        19660,
+        19661.0,
+        19661
+      ],
+      "tick_delta_over_1_5x_median_count": 0,
+      "tick_delta_under_0_5x_median_count": 0,
+      "frame_packet_timestamps_first_last_raw": [
+        63778791937804,
+        63778792032666
+      ],
+      "repeated_frame_packet_timestamps": 22,
+      "reversed_frame_packet_timestamps": 0,
+      "within_file_elapsed_seconds": 94.863365,
+      "unique_raw_images": 4826,
+      "duplicate_image_occurrences": 0,
+      "signed_view_all_pixel_bits_match_sign_flip": true,
+      "image_bytes_sha256": "272239ef7df431506b29be1fc96fdf05735c4a7fd4b0fdf49615c1e5c1051bdf",
+      "tick_bytes_sha256": "758ea476f75f7326b97980c1a737738aaef21c0b0e11d576bd43f721004b84d7",
+      "paired_packet_timestamps_sha256": "306329580fa1aeaf00cf42bf59dd26312830127e009b91598a86e7026ed489b0",
+      "independent_stream_vs_decoded_array_hashes_match": true
+    }
+  ],
+  "split_recording_groups": [
+    {
+      "group": 1,
+      "split_files": [
+        "sentec_healthy_volunteer_1a.zri",
+        "sentec_healthy_volunteer_1b.zri"
+      ],
+      "device_elapsed_from_last_a_to_first_b_seconds": 29.864757,
+      "identical_frame_hashes_across_parts": 0
+    },
+    {
+      "group": 2,
+      "split_files": [
+        "sentec_healthy_volunteer_2a.zri",
+        "sentec_healthy_volunteer_2b.zri"
+      ],
+      "device_elapsed_from_last_a_to_first_b_seconds": 12.602574,
+      "identical_frame_hashes_across_parts": 0
+    }
+  ],
+  "total_frames": 18064,
+  "distinct_file_sha256": 4,
+  "identical_raw_frame_hashes_between_recording_groups": 0,
+  "independent_subject_count": null,
+  "training_admissions_added": 0,
+  "file_and_frame_hash_comparison_scope": "Within these four exports only; hash equality tests identical decoded bytes, not participant identity."
+}

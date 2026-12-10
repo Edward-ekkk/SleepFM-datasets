@@ -1,30 +1,32 @@
 {
-  "status": "RUNNING",
+  "status": "SENTEC_CHECKPOINT_PUBLISHED_ON_PUSH_OTHER_WORK_CONTINUES",
   "batch_completion_is_not_stop": true,
   "tasks": [
     {
       "priority": 1,
       "source": "EITPROCESSING_TEST_17423608",
-      "status": "SENTEC_FORMAT_PREFLIGHT",
-      "action": "Inspect author Sentec loader and split-record identity before bounded pilot; do not count a/b as separate people. Timpel storage gate remains."
+      "status": "PASS_NATIVE_EIT_ONLY",
+      "action": "Inspect author Sentec loader and split-record identity before bounded pilot; do not count a/b as separate people. Timpel storage gate remains.",
+      "evidence": "SENTEC_native_audit.json"
     },
     {
       "priority": 2,
       "source": "PRIMARY_ACQUISITION_SEARCH",
-      "status": "RUNNING",
+      "status": "CONTINUING_PRIMARY_SCREEN",
       "action": "Continue non-GitHub primary waveform releases; DOI/subject aliases dedup first, human/raw/label gate before download, fixed first/middle/last pilots."
     },
     {
       "priority": 3,
       "source": "DC-2cab17f231dd",
-      "status": "HOLD_STORAGE_PEAK_BUDGET",
+      "status": "DOWNLOAD_RESUMED_STORAGE_AVAILABLE",
       "action": "613MB database plus LFS copy still exceeds 1GiB reserve budget; no unchanged download retry."
     },
     {
       "priority": 4,
       "source": "PUBLICATION_AND_MIRROR",
-      "status": "AFTER_CHECKPOINT_PUSH",
+      "status": "VERIFY_AFTER_PUSH",
       "action": "Anonymous full-body selected readback; metadata-only D mirror update preserving unrelated MARSH local file."
     }
-  ]
+  ],
+  "continuation": "../round033/WORKLIST.json"
 }
