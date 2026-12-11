@@ -6,7 +6,7 @@
 
 准入维持四个实测通道、原件完整性、人工事件时间轴、有效时长/窗口、质量、完整训练集去重及实际读取验证。整夜 AHI 另需独立核验人工睡眠时长和参考口径；四通道事件模型兼容不等于完整 PSG 或 AHI 已验证。
 
-[分类标准](../catalog/two_tier/POLICY.md) · [当前顶层准入证据](../experiment_ready/training_ready_v2/admission.json) · [部分符合来源](../partially_compatible/README.md)
+[分类标准](../catalog/two_tier/POLICY.md) · [当前顶层准入证据](../experiment_ready/training_ready_v2/admission.json) · [部分符合来源](../partially_compatible/README.md) · [最近一批筛选与结果](../catalog/two_tier/WORKLIST.md)
 
 ## 2026-12-10 核查进展
 

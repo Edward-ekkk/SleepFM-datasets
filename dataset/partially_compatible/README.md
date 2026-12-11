@@ -2,12 +2,13 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,915 张来源卡片，含已有数据、研究说明、受限入口和镜像。[新核公开呼吸原件与读取代码](../catalog/two_tier/round041/README.md) · [同夜双气流复核](../catalog/two_tier/round040/README.md)
+归档保留 3,917 张来源卡片，含已有数据、研究说明、受限入口和镜像。[本次居家设备核查](../catalog/two_tier/round042/README.md) · [热敏与视频呼吸原件](../catalog/two_tier/round041/README.md)
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [Levanger 居家 Nox T3 与 Somnofy](./LEVANGER_SOMNOFY_NOX_T3/README.md) | 0 | 3 份原表可读，雷达摘要与整夜严重度可研究，缺四路原始波形与人工事件文件 |
 | [Hypnodyne 热敏与视频呼吸](./HYPNODYNE_NASAL_VIDEO_RESPIRATION/README.md) | 0 | 三个公开原包与读取器；有真实运动干扰说明，缺逐段人工临床标签 |
 | ['MARSH' - respiratory signal repository](DC-f010c851ca7e/README.md) | 0 | 29 条热敏/阻抗等原件已核；缺模型四路和临床事件，标注时基 HOLD |
 | [43 pediatric PPG and airflow segments](SLEEP_PPG43/README.md) | 0 | 43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值 |
