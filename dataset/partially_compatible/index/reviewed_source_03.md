@@ -107,7 +107,7 @@
 | [franksfc/Apnea-Detection-App](../GITHUB-franksfc_Apnea-Detection-App/README.md) | 时长、信号质量或采集条件有差异；包含别名/重复发布，不能计新增记录 |
 | [Frederik-D-Weber/sigtoedf](../Frederik-D-Weber_sigtoedf/README.md) | 来源或模型适配证据未完成核查 |
 | [Frequency and characterization of movement disorders in anti-IgLON5 disease](../DRYAD_000000040/README.md) | 来源或模型适配证据未完成核查 |
-| [Fukuoka National Hospital group 2, 119 paired thermocouple and nasal-pressure PSGs](../PRIMARY288_FUKUOKA_DUAL_AIRFLOW_119/README.md) | 来源或模型适配证据未完成核查 |
+| [Fukuoka National Hospital group 2: 119 studies with nasal pressure or thermocouple airflow](../PRIMARY288_FUKUOKA_DUAL_AIRFLOW_119/README.md) | 来源或模型适配证据未完成核查 |
 | [Gas exchange dynamics in bottlenose dolphins around 2 min apneas conform to values for terrestrial mammals](../OSF_N4YDH/README.md) | 来源或模型适配证据未完成核查 |
 | [Gaussian-copula O-information is blind to higher-order synergy: a benchmark on human sleep EEG](../ZENODO_SOURCE_22568326/README.md) | 来源或模型适配证据未完成核查 |
 | [GellaNagaSaiKrishna/Summer-Research-Intern--Sustainability_labs](../GITHUB-GellaNagaSaiKrishna_Summer-Research-Intern--Sustainability_labs/README.md) | 包含别名/重复发布，不能计新增记录 |

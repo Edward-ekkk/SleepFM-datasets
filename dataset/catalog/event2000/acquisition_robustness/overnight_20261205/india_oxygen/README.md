@@ -33,4 +33,4 @@ python analyze.py --dataset "$DATASET_ROOT" --raw "$INDIA_EDF_XLSX" --prediction
 python summarize.py
 ```
 
-另核查日本福冈的 119 份同夜双气流记录。研究的低通气判读主要参考胸腹努力总和，部分记录允许参考气流。当前未找到无需申请可下载的配套波形和人工事件时间表。ATS/NSRR 的人工吸气流量受限评分挑战按单次呼吸判读 60 秒片段，不满足本实验的原始整夜及事件标签要求。本轮新增原始夜、修复和训练准入均为 0。[福冈原论文](https://publications.ersnet.org/content/erj/29/4/728) · [ATS 原报告](https://pmc.ncbi.nlm.nih.gov/articles/PMC5566295/) · [来源与准入判定](source_review.json)
+另核查日本福冈的 119 份至少有一种气流的记录。按论文汇总推算，其中 114 份同时含鼻压与热电偶。研究的低通气判读主要参考胸腹努力总和，部分记录允许参考气流。当前未找到无需申请可下载的配套波形和人工事件时间表。ATS/NSRR 的人工吸气流量受限评分挑战按单次呼吸判读 60 秒片段，不满足本实验的原始整夜及事件标签要求。本轮新增原始夜、修复和训练准入均为 0。[福冈原论文](https://publications.ersnet.org/content/erj/29/4/728) · [ATS 原报告](https://pmc.ncbi.nlm.nih.gov/articles/PMC5566295/) · [来源与准入判定](source_review.json)

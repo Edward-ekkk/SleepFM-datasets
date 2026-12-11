@@ -50,23 +50,23 @@
   "policy": "POLICY.md",
   "application_goal_state_at_edit": "active",
   "application_goal_objective_edited": true,
-  "engine_note": "The user requested dataset-level description screening in chat. The application goal was observed paused at this checkpoint.",
+  "engine_note": "The application goal was observed active on 2026-12-11. Dataset descriptions govern this search phase.",
   "secondary_target_original_nights": 2000,
   "current_final_count": null,
   "partial_records_count_towards_strict_target": false,
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round039/SUMMARY.json",
-  "application_goal_status_observed": "paused",
+  "current_round": "round040/SUMMARY.json",
+  "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round039/SUMMARY.json",
+  "latest_completed_round": "round040/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "以数据存储库和公开文件字典为入口追查成人家庭睡眠监测项目；优先独立采集、人工事件时间表、双气流或实测缺损。OpenAIRE 已检三个关键词完整结果，不重跑同一索引。"
+      "action": "法国 Recherche Data Gouv、DataverseNL 和 4TU 已跑本批检索式，只在加入本地词或新来源时重开。下一步从 J-STAGE 支持材料原生目录、JaLC/Japan Search 和 NBDC 睡眠研究条目追原始发布，不沿用已失败的 DataCite 发布者过滤条件。"
     },
     {
       "priority": 2,
@@ -103,7 +103,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round039/SUMMARY.json",
+  "latest_checkpoint": "round040/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

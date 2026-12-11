@@ -1,4 +1,4 @@
-# Fukuoka National Hospital group 2, 119 paired thermocouple and nasal-pressure PSGs
+# Fukuoka National Hospital group 2: 119 studies with nasal pressure or thermocouple airflow
 
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
@@ -25,7 +25,7 @@
 
 ## 已有逐项结论
 
-- **HOLD_NO_VERIFIED_OPEN_NATIVE_PAIRED_WAVEFORMS_AND_REFERENCE**：The Japanese study's second validation group had 119 simultaneous nasal-pressure and thermocouple recordings. Reference hypopneas were usually scored from summed respiratory effort; airflow could be consulted in some cases. The 299-study validation series using another thermal sensor is distinct. Automated airflow-index comparisons are not two independently rescored whole-night clinical references. Primary full text and the article-linked registrations checked did not provide download-ready native paired PSG and event tables.
+- **HOLD_NO_VERIFIED_OPEN_NATIVE_PAIRED_WAVEFORMS_AND_REFERENCE**：The paper reports 119 records with at least one airflow sensor, 117 with nasal pressure and 116 with thermocouple. This implies 114 records with both by inclusion-exclusion; the record-level pairing was not verified. Reference hypopneas were usually scored from summed respiratory effort; airflow could be consulted in some cases. The 299-study validation series using another thermal sensor is distinct. Automated airflow-index comparisons are not two independently rescored whole-night clinical references. Primary full text and the article-linked registrations checked did not provide download-ready native paired PSG and event tables.
 
 原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
 
@@ -34,3 +34,7 @@
 先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
 
 [返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+
+## 两种气流都可比较的记录数
+
+第二组最初 120 份，有 1 份因呼吸运动通道故障被排除。119 份中有鼻压 117 份、热电偶 116 份，按至少一种可用的总数推算，两种均有的为 117 + 116 − 119 = 114 份。没有逐夜配对表或公开原始波形可验证同时有效时长。目录标识中的 119 保留作旧链接索引。[原论文](https://publications.ersnet.org/content/erj/29/4/728)

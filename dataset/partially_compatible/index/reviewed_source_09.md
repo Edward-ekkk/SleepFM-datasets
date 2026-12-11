@@ -116,3 +116,7 @@
 
 - [MACS 家庭自装 PSG（美国多中心）](../MACS_SELF_APPLIED_HOME_PSG/README.md)　有四路、人工呼吸评分和真实鼻压脱落记录；须向项目申请，未发现免申请下载的原始 PSG 与事件文件。
 - [Calgary MATRx plus 与同夜临床 PSG](../CALGARY_MATRX_PLUS_PSG/README.md)　同夜设备比较及技师人工评分已确认；注册表明确不共享个体数据，缺免申请的配对原件。
+
+## 同夜接触式双气流与热成像
+
+- [荷兰 Kempenhaeghe 七名成人的整夜热成像与接触式双气流 PSG](../KEMPENHAEGHE_THERMAL_PSG7/README.md)　明确同夜采集鼻导管、鼻部热敏、胸腹带和指端血氧。作者的分析片段专选无呼吸异常时段；未发现公开原件和人工事件时间表。
