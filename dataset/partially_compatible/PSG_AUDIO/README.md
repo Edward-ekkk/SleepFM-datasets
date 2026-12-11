@@ -73,3 +73,9 @@
 ## 仓库中的实际文件
 
 历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。
+
+## ECG2PSG 镜像来源
+
+Kaggle 上的 ECG2PSG 数据卡明确标为本来源的处理副本，作者标示 286 条记录。本轮按上游来源归并，未把镜像再计为独立原始夜。[Kaggle 数据卡](https://www.kaggle.com/datasets/monjurul1/ecg2psg-psgaudio)
+
+ScienceDB V3 原始 EDF 和 RML 文件名可配对出 287 个记录编号，270 个已在项目旧质量表，另 5 个在旧登记表，余下 12 个均有既往暂缓记录。本次只比对目录编号。镜像未提供本次可用的逐条对应关系，286 与 287 的差额未归因。[清单对账](../../catalog/two_tier/round039/athens_identifier_audit.json)

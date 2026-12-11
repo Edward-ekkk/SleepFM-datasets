@@ -1170,3 +1170,7 @@ Alvarez-Estevez D. (2026). PSG-IPA: A PolySomnoGraphic Inter-scorer Performance 
 ## 仓库中的实际文件
 
 历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。
+
+## ECG2PSG 镜像来源
+
+Kaggle 上的 ECG2PSG 数据卡明确标为本来源的处理副本，作者标示 5 条记录。本轮按上游来源归并，未把镜像再计为独立原始夜。[Kaggle 数据卡](https://www.kaggle.com/datasets/monjurul1/ecg2psg-psgipa)

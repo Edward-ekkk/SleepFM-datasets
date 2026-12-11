@@ -111,3 +111,8 @@
 | 来源 | 初筛结论 |
 |---|---|
 | [Loewenstein Hospital overnight PSG series, Raanana, 2007–2009](../LOEWENSTEIN_RAANANA_PSG_2007_2009/README.md) | 典型配置包括双气流、两条努力带、脉氧和人工事件；数据共享逐项审批。 |
+
+## 家庭 PSG 和同夜设备对照
+
+- [MACS 家庭自装 PSG（美国多中心）](../MACS_SELF_APPLIED_HOME_PSG/README.md)　有四路、人工呼吸评分和真实鼻压脱落记录；须向项目申请，未发现免申请下载的原始 PSG 与事件文件。
+- [Calgary MATRx plus 与同夜临床 PSG](../CALGARY_MATRX_PLUS_PSG/README.md)　同夜设备比较及技师人工评分已确认；注册表明确不共享个体数据，缺免申请的配对原件。
