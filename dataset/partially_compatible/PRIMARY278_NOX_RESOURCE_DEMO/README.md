@@ -34,3 +34,7 @@
 先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
 
 [返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+
+## 同夜配对及 T3s 双气流的适用范围
+
+厂商明确说明常规 PSG 与 Nox SAS 两个演示包是在同一人、同一晚同步采集，由同一位具有 RPSGT 资格的技师人工评分，同时提供软件自动评分。两包应视作一份配对记录；原件目录均列鼻压、胸腹带、SpO₂ 与评分数据库。此说明仅适用于这对示例，不能移用于 A1s Mild 或 T3s。单列的 T3s 包明确同时含 raw pressure、thermistor、胸部、腹部及血氧；目录未证明其呼吸事件由谁、按何规则评分。本次均未做逐记录实验准入。[厂商评分说明](https://noxmedical.com/wp-content/uploads/2023/08/Nox-SAS-Comparison-Notes.docx.pdf) · [三个原包目录与文件名](../../catalog/two_tier/round041/nox_directories.json)

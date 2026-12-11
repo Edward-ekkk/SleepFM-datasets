@@ -72,3 +72,7 @@
 | [WestRo COPD author native EDF example](../WESTRO_COPD_AUTHOR_SAMPLE/README.md) | 1 条13.5小时原始四路已完整下载及独立解码；无人工事件/分期，再分发许可待明确 |
 | [WoW - Wearable Respiration Monitoring Dataset](../WOW_RESPIRATION/README.md) | 全包 120 原始 CSV 已核；缺血氧/人工呼吸事件，保留不规则时钟和多传感器研究用途 |
 | [WWBS Metrics](../DC-acb04cc12c51/README.md) | 30 个背心原始文件已取得，3 条完整数值抽样已核；无气流/血氧/独立腹带及临床事件 |
+
+## 公开热敏与视频呼吸原件
+
+- [Hypnodyne 示范录制](../HYPNODYNE_NASAL_VIDEO_RESPIRATION/README.md) 提供三个已校验的原包与 EDF 读取器，缺临床呼吸事件真值。

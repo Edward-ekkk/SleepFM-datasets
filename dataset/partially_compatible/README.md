@@ -2,12 +2,13 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,913 张来源卡片，含已有数据、研究说明、受限入口和镜像。[同夜双气流与福冈数量更正](../catalog/two_tier/round040/README.md) · [家庭 PSG、掉线与雅典版本复核](../catalog/two_tier/round039/README.md)
+归档保留 3,915 张来源卡片，含已有数据、研究说明、受限入口和镜像。[新核公开呼吸原件与读取代码](../catalog/two_tier/round041/README.md) · [同夜双气流复核](../catalog/two_tier/round040/README.md)
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [Hypnodyne 热敏与视频呼吸](./HYPNODYNE_NASAL_VIDEO_RESPIRATION/README.md) | 0 | 三个公开原包与读取器；有真实运动干扰说明，缺逐段人工临床标签 |
 | ['MARSH' - respiratory signal repository](DC-f010c851ca7e/README.md) | 0 | 29 条热敏/阻抗等原件已核；缺模型四路和临床事件，标注时基 HOLD |
 | [43 pediatric PPG and airflow segments](SLEEP_PPG43/README.md) | 0 | 43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值 |
 | [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](FIGSHARE_BCG32_212NIGHTS/README.md) | 0 | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |

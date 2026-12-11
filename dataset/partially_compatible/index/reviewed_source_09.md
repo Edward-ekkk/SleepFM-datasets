@@ -120,3 +120,7 @@
 ## 同夜接触式双气流与热成像
 
 - [荷兰 Kempenhaeghe 七名成人的整夜热成像与接触式双气流 PSG](../KEMPENHAEGHE_THERMAL_PSG7/README.md)　明确同夜采集鼻导管、鼻部热敏、胸腹带和指端血氧。作者的分析片段专选无呼吸异常时段；未发现公开原件和人工事件时间表。
+
+## 日本 RIKEN 睡眠研究
+
+- [睡眠中的呼吸带与指端 PPG](../RIKEN_SLEEP_CSF_RESPIRATION/README.md) 装置与采样率已明确，个体数据免申请下载尚未核实。
