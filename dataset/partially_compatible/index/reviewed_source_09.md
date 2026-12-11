@@ -95,3 +95,13 @@
 | [A validation study of an esophageal probe–based polygraph against polysomnography in obstructive sleep apnea](../AKERSHUS_APNEAGRAPH83/README.md) | 同夜鼻压和热敏设备对照，未找到公开原始夜及配套人工事件 |
 | [Clinical study of an integrated sensor system for detection and classification of obstructive sleep apnea (OSA)](../ULSAN_INTEGRATED_SENSOR31/README.md) | 温度及电容传感器与 ApneaLink 同夜比较，原始数据需申请 |
 | [Pediatric Ehlers–Danlos syndrome and obstructive sleep apnea study supplement](../EDS_PEDIATRIC_FIG7392299/README.md) | 儿科 EDS 亚型及诊断条件汇总，公开附件缺逐夜 PSG 和人工事件 |
+
+## 2026-12-11 新核查来源
+
+| 新来源 | 初筛结论 |
+|---|---|
+| [Vietnam Society of Sleep Medicine simultaneous Alice PDx and NightOne study](../VSSM_ALICE_PAIRED11/README.md) | 同夜双气流明确；原始波形及事件须申请。 |
+| [Hospital Universitario Río Hortega paired nasal-pressure and thermistor recordings](../RIO_HORTEGA_PAIRED315/README.md) | 明确同步双气流 315 人，公开入口仅确认论文。 |
+| [Houston thermal infrared airflow comparison with conventional polysomnography](../HOUSTON_TIRI_27/README.md) | 双气流和人工评分明确，检查时长 1–2 小时，未找到开放原件。 |
+| [Acute high altitude exposure, acclimatization and re-exposure on nocturnal breathing](../CHILE_ALTITUDE_NCT02730143/README.md) | 四路实测有说明，开放附件为 PDF，原始波形与事件须另行取得。 |
+| [Sleep-disordered breathing and breast cancer aggressiveness home polygraphy study](../SDB_BREAST_FIG6936389/README.md) | 公开的是临床统计资料，未列同夜四路波形与逐事件文件。 |

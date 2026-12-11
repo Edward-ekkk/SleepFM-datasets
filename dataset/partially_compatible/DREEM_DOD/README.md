@@ -11,3 +11,7 @@
 睡眠分期可以支持分期研究，但不能用空事件字段产生整夜呼吸阴性真值。作者还说明发布中的一个额外 DOD-O 文件缺少共识分期；发布文件数、论文人数和可评记录数应分开使用。
 
 [本次恢复核查](../../catalog/two_tier/round014/DREEM_existing_original_recovery.json) · [已有74条结构审计](../../catalog/event2000/evidence/round232_dreem_native_body_scope.json) · [历史来源证据](metadata.json)
+
+## 公开版本与呼吸事件论文的区别
+
+2026 年 ABED 论文报告在 DREEM 的 55 份 PSG 上利用五位专家的呼吸事件进行评估，数据声明将 PSG 链接到 Zenodo。发布者列出的 DOD 为睡眠分期数据；仅凭该论文不能确认 Zenodo 提供上述呼吸事件文件。目录保留原来的部分符合结论。[ABED 论文](https://www.nature.com/articles/s41467-026-69163-z) · [DOD 发布入口](https://zenodo.org/records/15900394)
