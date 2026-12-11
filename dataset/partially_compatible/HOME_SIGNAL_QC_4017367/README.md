@@ -34,3 +34,7 @@
 先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
 
 [返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+
+## 版本去重
+
+DataCite 将两个既有入口列在[同一 Zenodo 数据发布](https://doi.org/10.5281/zenodo.4017366)下。工作清单用[主来源目录](../HOME_SIGNAL_QC_4017367/README.md)跟进，保留[历史别名](../PRIMARY-HOME_SLEEP_QUALITY_4017366/README.md)供查找。发布文件或访问条件变化时再核查，同一发布的两个入口不增加独立来源或实验夜。[版本关联核查](../../catalog/two_tier/round045/version_families.json)

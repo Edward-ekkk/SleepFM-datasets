@@ -29,3 +29,5 @@
 鼻压原件进度：109/113 已核。原站给出的限流恢复时间为 09:00 UTC（北京时间 17:00），之后补核剩余 4 份。[回执](round044/waveform_receipts.json)
 
 已核实意大利 X10X/Y 居家监测的五级质量示例，两条 Zenodo 地址指向同一版本。后续关注开放数值信号和逐段故障标注的来源。[公开附图与去重](round045/quality_grades_and_identity.json)
+
+检索遇到已有 Zenodo 版本时先查对应的主来源。已核 199 个首链接标识，4 个系列覆盖 8 张卡片。[版本去重清单](round045/version_families.json)
