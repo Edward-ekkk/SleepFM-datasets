@@ -80,3 +80,7 @@
 - [Levanger 居家呼吸监测与雷达睡眠表](../LEVANGER_SOMNOFY_NOX_T3/README.md) 提供 3 份可验证原表，无逐段呼吸事件时轴。
 
 - [人体鼻周期 33 人的左右鼻压原件](../NASAL_CYCLE_33_PRESSURE/README.md) 提供约 24 小时气流，原包、公开镜像与字段说明均已核验。
+
+- [帕金森病与对照 61 人的双鼻孔记录](../NASAL_HOLTER_PD61/README.md) 可从作者原库恢复，缺四通道与临床事件。
+
+- [嗅觉缺失与对照 52 人的双鼻孔记录](../WEIZMANN_ANOSMIA_NASAL52/README.md) 可从作者原库恢复，缺四通道与临床事件。

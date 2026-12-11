@@ -126,3 +126,5 @@
 - [睡眠中的呼吸带与指端 PPG](../RIKEN_SLEEP_CSF_RESPIRATION/README.md) 装置与采样率已明确，个体数据免申请下载尚未核实。
 
 - [顺天堂大学人工与自动评分对照](../JUNTENDO_TYPE3_MANUAL_EVENTS/README.md) 报告 20 人、鼻压和单条努力带，临床记录须申请。
+
+- [ATS 吸气流量受限判读](../ATS_INSPIRATORY_FLOW_LIMITATION/README.md) 有滤波条件对照，原评分活动已过期。

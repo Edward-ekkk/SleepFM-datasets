@@ -57,22 +57,22 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round043/SUMMARY.json",
+  "current_round": "round044/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round043/SUMMARY.json",
+  "latest_completed_round": "round044/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "转查机构仓库的 PSG 原始文件目录与事件导出，先用单项格式或设备词找到候选，再从数据集说明联合核查四通道、人工事件和实际下载入口。优先双气流。"
+      "action": "从带人体整夜公开原件的机构仓库继续筛选，优先人工暂停/低通气评分与鼻压、热敏、独立胸腹努力和血氧能配对的来源。MASS 的登记条件与受限波形已分别核实，不重复试取。"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "沿鼻压/口鼻热敏参照的研究数据附件和呼吸传感器质量标注查新，优先公开的临床事件导出；已比对的鼻周期 Figshare 与 Zenodo 不重复下载。"
+      "action": "GitLab 标示 09:00 UTC（北京时间17:00）解除限流。届时只补核剩余 4 个原件、作者参与者字典与读取器。同期继续查带人工评分的不同设备公开原件。"
     },
     {
       "priority": 3,
@@ -103,7 +103,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round043/SUMMARY.json",
+  "latest_checkpoint": "round044/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

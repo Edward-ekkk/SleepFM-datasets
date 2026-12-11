@@ -1,0 +1,218 @@
+{
+  "new_source_files_listed": 113,
+  "uniquely_verified_file_bodies": 109,
+  "bytes": 2021176627,
+  "distinct_sha256": 109,
+  "per_source": {
+    "PD": {
+      "listed": 61,
+      "verified": 61
+    },
+    "ANOSMIA": {
+      "listed": 52,
+      "verified": 48
+    }
+  },
+  "seed_samples": [
+    {
+      "name": "snifferdata_C01.csv",
+      "bytes": 32292883,
+      "sha256": "dcabb8875206534b3e0e5b696717ff7f0fdf43b2eab92bbdd923d54aee415e52",
+      "first_line_column_count": 10
+    },
+    {
+      "name": "snifferdata_PD01.csv",
+      "bytes": 31831588,
+      "sha256": "61ff65a0da70b8b1cbac9b81b90983e9f8d3398cf86eeecdb617e6337e6bf0df",
+      "first_line_column_count": 10
+    },
+    {
+      "name": "Ano 01.mat",
+      "bytes": 1643078,
+      "sha256": "28f3d96546d3eb1313306a1872ab9ee1c02748c803168e6d96425cd95d39e071",
+      "mat_variables": [
+        {
+          "name": "Code",
+          "shape": [
+            1
+          ],
+          "dtype": "<U6",
+          "fields": []
+        },
+        {
+          "name": "Group",
+          "shape": [
+            1
+          ],
+          "dtype": "<U7",
+          "fields": []
+        },
+        {
+          "name": "Gender",
+          "shape": [
+            1
+          ],
+          "dtype": "<U1",
+          "fields": []
+        },
+        {
+          "name": "Age",
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "|u1",
+          "fields": []
+        },
+        {
+          "name": "SampleLength",
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "<f8",
+          "fields": []
+        },
+        {
+          "name": "SleepIndex",
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "<i4",
+          "fields": []
+        },
+        {
+          "name": "WakeUpIndex",
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "<i4",
+          "fields": []
+        },
+        {
+          "name": "Data",
+          "shape": [
+            523991,
+            2
+          ],
+          "dtype": "<f8",
+          "fields": []
+        }
+      ]
+    },
+    {
+      "name": "Nor 01.mat",
+      "bytes": 1483661,
+      "sha256": "86be1ac52323afaa051d323419cd7d1312aba788fd5cfe1552e4d227b3f376ea",
+      "mat_variables": [
+        {
+          "name": "Code",
+          "shape": [
+            1
+          ],
+          "dtype": "<U6",
+          "fields": []
+        },
+        {
+          "name": "Group",
+          "shape": [
+            1
+          ],
+          "dtype": "<U9",
+          "fields": []
+        },
+        {
+          "name": "Gender",
+          "shape": [
+            1
+          ],
+          "dtype": "<U1",
+          "fields": []
+        },
+        {
+          "name": "Age",
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "|u1",
+          "fields": []
+        },
+        {
+          "name": "SampleLength",
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "<f8",
+          "fields": []
+        },
+        {
+          "name": "SleepIndex",
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "<i4",
+          "fields": []
+        },
+        {
+          "name": "WakeUpIndex",
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "<i4",
+          "fields": []
+        },
+        {
+          "name": "Data",
+          "shape": [
+            477905,
+            2
+          ],
+          "dtype": "<f8",
+          "fields": []
+        }
+      ]
+    }
+  ],
+  "source_clock_counts": {
+    "0.18_seconds": 42,
+    "approx_one_sixth_second": 10
+  },
+  "reader_tests": {
+    "pd_originals": [
+      {
+        "file": "snifferdata_C01.csv",
+        "field_order_verified": true,
+        "rows": 64,
+        "columns": 10
+      },
+      {
+        "file": "snifferdata_PD01.csv",
+        "field_order_verified": true,
+        "rows": 64,
+        "columns": 10
+      }
+    ],
+    "mat_synthetic_reader_check": "Both source sample intervals, original indices and NaN preserved; original files separately loaded by SciPy and dimensions recorded."
+  },
+  "compare_existing_nasal97": {
+    "tree": "123c457b696247e0052fb8bbba3821815270ec6a",
+    "mat_paths": 654,
+    "distinct_mat_blobs": 606,
+    "matched_native_git_blobs": 0,
+    "scope": "Exact Git blob identity only, not person identity or re-encoding/cropping."
+  },
+  "pending_original_paths": [
+    "Data/Nor 09.mat",
+    "Data/Nor 29.mat",
+    "Data/Nor 30.mat",
+    "Data/Nor 31.mat"
+  ],
+  "download_staging": "Verified complete bodies read in memory, author-hosted originals. No new Release assets.",
+  "clinical_deduplication": "No matched complete four-channel clinical records available; no full training-set dedup performed."
+}
