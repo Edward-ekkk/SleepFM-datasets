@@ -78,3 +78,5 @@
 - [Hypnodyne 示范录制](../HYPNODYNE_NASAL_VIDEO_RESPIRATION/README.md) 提供三个已校验的原包与 EDF 读取器，缺临床呼吸事件真值。
 
 - [Levanger 居家呼吸监测与雷达睡眠表](../LEVANGER_SOMNOFY_NOX_T3/README.md) 提供 3 份可验证原表，无逐段呼吸事件时轴。
+
+- [人体鼻周期 33 人的左右鼻压原件](../NASAL_CYCLE_33_PRESSURE/README.md) 提供约 24 小时气流，原包、公开镜像与字段说明均已核验。

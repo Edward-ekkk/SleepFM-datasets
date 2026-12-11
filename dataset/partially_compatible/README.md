@@ -2,12 +2,13 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,917 张来源卡片，含已有数据、研究说明、受限入口和镜像。[本次居家设备核查](../catalog/two_tier/round042/README.md) · [热敏与视频呼吸原件](../catalog/two_tier/round041/README.md)
+归档保留 3,918 张来源卡片，含已有数据、研究说明、受限入口和镜像。[双鼻孔鼻压原始记录](../catalog/two_tier/round043/README.md) · [居家设备公开附件](../catalog/two_tier/round042/README.md)
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [33 人左右鼻压](./NASAL_CYCLE_33_PRESSURE/README.md) | 0 | 33 个长时原始记录文件；仅鼻压模态，缺事件监督 |
 | [Levanger 居家 Nox T3 与 Somnofy](./LEVANGER_SOMNOFY_NOX_T3/README.md) | 0 | 3 份原表可读，雷达摘要与整夜严重度可研究，缺四路原始波形与人工事件文件 |
 | [Hypnodyne 热敏与视频呼吸](./HYPNODYNE_NASAL_VIDEO_RESPIRATION/README.md) | 0 | 三个公开原包与读取器；有真实运动干扰说明，缺逐段人工临床标签 |
 | ['MARSH' - respiratory signal repository](DC-f010c851ca7e/README.md) | 0 | 29 条热敏/阻抗等原件已核；缺模型四路和临床事件，标注时基 HOLD |
