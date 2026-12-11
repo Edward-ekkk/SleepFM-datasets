@@ -105,3 +105,9 @@
 | [Houston thermal infrared airflow comparison with conventional polysomnography](../HOUSTON_TIRI_27/README.md) | 双气流和人工评分明确，检查时长 1–2 小时，未找到开放原件。 |
 | [Acute high altitude exposure, acclimatization and re-exposure on nocturnal breathing](../CHILE_ALTITUDE_NCT02730143/README.md) | 四路实测有说明，开放附件为 PDF，原始波形与事件须另行取得。 |
 | [Sleep-disordered breathing and breast cancer aggressiveness home polygraphy study](../SDB_BREAST_FIG6936389/README.md) | 公开的是临床统计资料，未列同夜四路波形与逐事件文件。 |
+
+## 2026-12-11 双中心来源追溯
+
+| 来源 | 初筛结论 |
+|---|---|
+| [Loewenstein Hospital overnight PSG series, Raanana, 2007–2009](../LOEWENSTEIN_RAANANA_PSG_2007_2009/README.md) | 典型配置包括双气流、两条努力带、脉氧和人工事件；数据共享逐项审批。 |

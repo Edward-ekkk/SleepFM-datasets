@@ -35,3 +35,7 @@
 先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
 
 [返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+
+## DREAMS Apnea 子集的公开说明
+
+作者手册单列 12 份有专家暂停及低通气标注的整夜 PSG，列出了鼻气流、腹部和胸部感应带，未列出脉氧或气流传感器类型。总库中其他子集的模态和伪迹类别不移用于这 12 份记录。[作者手册，DREAMS Apnea 章节](https://zenodo.org/records/2650142/files/The%20DREAMS%20Databases%20and%20Assessment%20Algorithm.pdf?download=1#page=29)
