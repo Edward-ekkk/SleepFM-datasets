@@ -34,3 +34,11 @@
 先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
 
 [返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+
+## 能直接下载的五份呼吸信号质量示例
+
+研究中受试者同夜在家佩戴 SOMNOtouch RESP 和 X10X/Y。参考设备有鼻导管、胸腹传感器及指脉氧；衣服用三条呼吸应变传感器记录胸部、剑突和腹部运动。软件先标记呼吸事件，再由两名操作人员确认。专家对两台设备的呼吸总和信号分级，每半小时选取 8 分钟评估可读性。评分对象和模型的呼吸事件标签不同。[期刊方法](https://doi.org/10.1371/journal.pone.0249470)
+
+S1 至 S5 是五个等级的原版 Word 附图。每份内含一张 PNG，五份均已完整下载并校验，共 657,659 字节。图中给出的等级可用于讨论什么样的信号仍可判读，没有发布同夜四通道数值、逐秒故障或人工事件时间表。从仓库根目录运行 `python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/TYPE3_NO_FLOWMETER` 可按校验值取得附图。[分级和下载清单](ORIGINALS_SOURCE_DOWNLOAD.json)
+
+Zenodo 5840885 是概念 DOI，5840886 是其当前发布版本，二者返回同一条受限记录。两个历史入口共对应一个来源，独立实验夜新增 0。[旧入口](../PRIMARY-FLOWMETER_FREE_5840885/README.md) · [发布方回执](../../catalog/two_tier/round045/quality_grades_and_identity.json)

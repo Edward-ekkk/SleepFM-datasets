@@ -10,3 +10,7 @@
 另复核了两个易重复登记的来源。韩国 AI-Hub 的 10,253 次检查已由 [KISS](../../../partially_compatible/KISS/README.md) 记录，其中 7,745 次为常规 PSG，获取原件需申请。捷克 [Klecany 竞赛](../../../partially_compatible/PRIMARY278_KLECANY_BIOSIGNAL/README.md) 的临床记录确有运动和暂时掉线，开放说明只列 ECG、气流、血氧三路；训练集提供暂停区间，测试集不含真值，两者不能合并为可监督夜。原文件获取须经参赛登记批准。两项都沿用已有来源卡片。[韩国发布页](https://www.aihub.or.kr/aihubdata/data/view.do?dataSetSn=210) · [捷克主办方](https://bsch.fel.cvut.cz/info-2024/)
 
 新增来源 2，已有来源排重 2，新增可下载四通道原始夜 0，既有记录修复 0，新模型评估 0。DataCite 只覆盖已登记关联的资料；若作者将来释出数值文件，再复查这两项日本研究。[发布证据](publisher_files.json) · [工作清单](../WORKLIST.md)
+
+## 五级质量附图与来源去重
+
+用 PMC 的三组检索式查双气流、真实掉线和公开附件，在按现有来源的 DOI 与标题初筛后读取了 58/58 篇论文的结构化全文。PLOS 的一项居家监测研究公开了五种质量等级的图，每份 DOCX 含一张示例图。五份均已回读并校验；可以参考其分级标准，无法恢复对应时段的原始波形。其 Zenodo 概念 DOI 和版本 DOI 经发布方解析为同一份受限数据，两个旧入口已互相标明。新增附件 5 份，新增独立临床来源和实验夜均为 0。[下载五级附图](../../../partially_compatible/TYPE3_NO_FLOWMETER/README.md) · [来源身份与文件校验](quality_grades_and_identity.json) · [文献查询范围](supplement_search.json)
