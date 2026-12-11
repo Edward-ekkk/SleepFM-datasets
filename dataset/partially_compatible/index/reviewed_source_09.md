@@ -128,3 +128,7 @@
 - [顺天堂大学人工与自动评分对照](../JUNTENDO_TYPE3_MANUAL_EVENTS/README.md) 报告 20 人、鼻压和单条努力带，临床记录须申请。
 
 - [ATS 吸气流量受限判读](../ATS_INSPIRATORY_FLOW_LIMITATION/README.md) 有滤波条件对照，原评分活动已过期。
+
+- [藤田医科大学 58 名成人同夜 Somnoscreen PSG 与 LS-140 检查](../FUJITA_LS140_PAIRED_58/README.md) 论文报告同夜双气流和人工呼吸评分，未核实原件开放。
+
+- [藤田医科大学 Bantane 医院 30 名成人的整夜吞咽与呼吸研究](../FUJITA_DEGLUTITION_PSG/README.md) 论文报告同夜双气流和人工呼吸评分，未核实原件开放。

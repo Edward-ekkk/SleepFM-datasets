@@ -1,0 +1,12 @@
+# 同夜双气流与真实掉线的两项日本临床研究
+
+两篇研究的方法都确认同一人、同一夜采集了鼻压、热敏、胸腹努力和血氧，并由技师判读呼吸事件。期刊公开材料没有列出可取回的整夜数值波形和事件文件。两个来源已各建 README，均归入部分符合。
+
+| 研究 | 可以确认的采集条件 | 公开材料 | 新增实验夜 |
+|---|---|---|---:|
+| [藤田 LS-140 配对研究](../../../partially_compatible/FUJITA_LS140_PAIRED_58/README.md) | 58 名成人。鼻压导管分流到两台设备；一人的便携血氧传感器实际脱落。 | 论文、补充统计图与日文稿；未公开掉线时间段。 | 0 |
+| [Bantane 吞咽与呼吸研究](../../../partially_compatible/FUJITA_DEGLUTITION_PSG/README.md) | 30 名成人，Embla N7000 记录双气流与胸腹运动；技师目视确认事件。 | 论文与波形插图，全文 XML 没有数值附件。 | 0 |
+
+另复核了两个易重复登记的来源。韩国 AI-Hub 的 10,253 次检查已由 [KISS](../../../partially_compatible/KISS/README.md) 记录，其中 7,745 次为常规 PSG，获取原件需申请。捷克 [Klecany 竞赛](../../../partially_compatible/PRIMARY278_KLECANY_BIOSIGNAL/README.md) 的临床记录确有运动和暂时掉线，开放说明只列 ECG、气流、血氧三路；训练集提供暂停区间，测试集不含真值，两者不能合并为可监督夜。原文件获取须经参赛登记批准。两项都沿用已有来源卡片。[韩国发布页](https://www.aihub.or.kr/aihubdata/data/view.do?dataSetSn=210) · [捷克主办方](https://bsch.fel.cvut.cz/info-2024/)
+
+新增来源 2，已有来源排重 2，新增可下载四通道原始夜 0，既有记录修复 0，新模型评估 0。DataCite 只覆盖已登记关联的资料；若作者将来释出数值文件，再复查这两项日本研究。[发布证据](publisher_files.json) · [工作清单](../WORKLIST.md)
