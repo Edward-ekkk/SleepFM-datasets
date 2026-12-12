@@ -2,12 +2,14 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,932 张来源卡片，含已有数据、研究说明、受限入口和镜像。[注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 3,935 张来源卡片，含已有数据、研究说明、受限入口和镜像。[同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [巴利亚多利德同夜双气流](./VALLADOLID_HOME_PSG_AHI96/README.md) | 0 | 同一组 96 人有三种 AHI 估计，原始波形需申请 |
+| [新潟鼻阻力随访](./NIIGATA_NASAL_RESISTANCE_CPAP/README.md) | 0 | 260 人有诊断 AHI，缺事件起止及波形 |
 | [塞萨洛尼基临床研究](./THESSALONIKI_NONLINEAR_PSG/README.md) | 0 | 135 人有人工评分汇总，没有逐事件波形 |
 | [布拉格同步呼吸频率](./PRAGUE_SMARTWATCH_RESP_RATE/README.md) | 0 | 58 份清醒呼吸频率表，不含临床睡眠事件 |
 | [布拉格手表血氧](./PRAGUE_SMARTWATCH_HYPOXEMIA/README.md) | 0 | 离散参考与实测空格，不含整夜波形 |

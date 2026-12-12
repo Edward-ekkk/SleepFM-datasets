@@ -88,3 +88,5 @@
 - [塞萨洛尼基 PSG 与人工评分汇总表](../THESSALONIKI_NONLINEAR_PSG/README.md) 公开患者级 AHI 和 PSG 派生指标，未公开本表对应的逐事件波形。
 - [布拉格手表与三种临床参考呼吸频率](../PRAGUE_SMARTWATCH_RESP_RATE/README.md) 公开清醒呼吸频率及部分血氧，缺四通道睡眠事件。
 - [布拉格三款手表与参考血氧仪的受控低氧测量](../PRAGUE_SMARTWATCH_HYPOXEMIA/README.md) 可读手表及参考血氧离散测量，缺整夜四通道和事件。
+- [巴利亚多利德居家双气流 PSG 与 96 人配对 AHI](../VALLADOLID_HOME_PSG_AHI96/README.md) 同夜双气流、胸腹带和血氧有方法学证据，公开附件限于每人参考 AHI 和作者模型估计。
+- [新潟大学医院 OSA 诊断、鼻阻力及 CPAP 随访](../NIIGATA_NASAL_RESISTANCE_CPAP/README.md) 260 人公开匿名临床表含诊断 AHI 和鼻阻力，缺整夜波形与逐次事件。

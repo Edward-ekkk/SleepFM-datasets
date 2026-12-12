@@ -31,6 +31,6 @@ python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC
 
 **当前没有最终晋升到完全符合目录的记录；历史 1,108 条仍为质量候选，完整训练集去重等终审未结束。** 已完成的限定条件模型实验保留，部分信号读取不等于 TimeBase 或 AHI 评估通过。
 
-[注册试验与实际可读的临床表、设备测量](dataset/catalog/two_tier/round047/README.md) · [临床掉线资料与 AHI 配对数据](dataset/catalog/two_tier/round046/README.md) · [最新核查与待办](dataset/catalog/two_tier/WORKLIST.md) · [日本同夜鼻压与热敏研究](dataset/catalog/two_tier/round045/README.md) · [MASS 评分与两个长时鼻压作者库](dataset/catalog/two_tier/round044/README.md) · [机器队列](dataset/catalog/two_tier/WORKLIST.json) · [分类标准](dataset/catalog/two_tier/POLICY.md) · [旧实验读取包](dataset/experiment_ready/README.md)
+[同夜双气流研究与公开 AHI 原表](dataset/catalog/two_tier/round048/README.md) · [注册试验与实际可读的临床表、设备测量](dataset/catalog/two_tier/round047/README.md) · [临床掉线资料与 AHI 配对数据](dataset/catalog/two_tier/round046/README.md) · [最新核查与待办](dataset/catalog/two_tier/WORKLIST.md) · [日本同夜鼻压与热敏研究](dataset/catalog/two_tier/round045/README.md) · [MASS 评分与两个长时鼻压作者库](dataset/catalog/two_tier/round044/README.md) · [机器队列](dataset/catalog/two_tier/WORKLIST.json) · [分类标准](dataset/catalog/two_tier/POLICY.md) · [旧实验读取包](dataset/experiment_ready/README.md)
 
 执行规则是搜索、原件核查、下载、分类、更新 README 和发布后继续下一项，不因完成一轮而停下。新增来源、既有原件恢复、已有数据修复和严格训练准入分开统计。原件再分发遵循作者许可；受限原件保留取得方式与具体缺项。

@@ -24,7 +24,7 @@
     {
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
-      "action": "按已持有原件和明确实验用途优先，补核缺通道/标签、时钟不充分和信号质量不足的数据；每轮最多 10 个来源、每来源先 3 个样本。缺项保留，不为目录分类反复做全量 QC。",
+      "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
       "evidence": "round001/README.md"
     },
     {
@@ -57,18 +57,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round047/SUMMARY.json",
+  "current_round": "round048/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round047/SUMMARY.json",
+  "latest_completed_round": "round048/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "继续从其他临床注册库及医学期刊的数据声明反查原始波形与事件附件。ClinicalTrials.gov 本批 241 个注册号在研究更新或有新的附件之前不重复筛选，优先处理明确给出 PSG 发布编号的研究。",
+      "action": "先查未关闭的 BioStudies 附件和其上游原始数据 DOI，优先同夜双气流、真实缺损或四路与人工事件均有文件入口的来源。已判定只公开 AHI 的来源等新版本或新链接再复查。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round047/registry.json"
+      "latest_evidence": "round048/search.json"
     },
     {
       "priority": 2,
@@ -105,7 +105,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round047/SUMMARY.json",
+  "latest_checkpoint": "round048/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
