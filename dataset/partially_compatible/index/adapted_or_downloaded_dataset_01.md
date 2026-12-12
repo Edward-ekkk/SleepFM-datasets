@@ -93,3 +93,4 @@
 - [武汉同济 PSG 与非接触光纤床垫](../WUHAN_OPTICAL_MATTRESS_PSG/README.md) 同夜 108 人有 PSG 和床垫的 AHI 与睡眠时长，缺逐次事件和原始信号。
 - [千叶大学内镜镇静下鼻压和呼气末二氧化碳监测](../CHIBA_NASAL_PRESSURE_CAPNOGRAPHY/README.md) 43 人有两种设备的配对监测汇总；1 人开机故障，无整夜 PSG。
 - [因斯布鲁克 UPGRADE 起搏治疗与睡眠呼吸指标](../INNSBRUCK_UPGRADE_PSG/README.md) 旧版 XLS 含呼吸指标及血氧分布，缺原始波形和事件时间。
+- [巴西坎皮纳斯大学 FOSQ-10 与 PSG 汇总](../UNICAMP_FOSQ10_PSG182/README.md) 182 行有 AHI、暂停及低通气指数；公开材料只有临床原表和变量字典。
