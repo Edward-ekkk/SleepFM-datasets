@@ -1,8 +1,8 @@
 {
   "new_source_files_listed": 113,
-  "uniquely_verified_file_bodies": 109,
-  "bytes": 2021176627,
-  "distinct_sha256": 109,
+  "uniquely_verified_file_bodies": 113,
+  "bytes": 2035294967,
+  "distinct_sha256": 113,
   "per_source": {
     "PD": {
       "listed": 61,
@@ -10,7 +10,7 @@
     },
     "ANOSMIA": {
       "listed": 52,
-      "verified": 48
+      "verified": 52
     }
   },
   "seed_samples": [
@@ -183,23 +183,48 @@
     "0.18_seconds": 42,
     "approx_one_sixth_second": 10
   },
-  "reader_tests": {
-    "pd_originals": [
-      {
-        "file": "snifferdata_C01.csv",
-        "field_order_verified": true,
-        "rows": 64,
-        "columns": 10
-      },
-      {
-        "file": "snifferdata_PD01.csv",
-        "field_order_verified": true,
-        "rows": 64,
-        "columns": 10
-      }
-    ],
-    "mat_synthetic_reader_check": "Both source sample intervals, original indices and NaN preserved; original files separately loaded by SciPy and dimensions recorded."
-  },
+  "reader_tests": [
+    {
+      "source": "PD",
+      "file": "snifferdata_C01.csv",
+      "rows_checked": 64,
+      "fields_checked": [
+        "time",
+        "pressure1",
+        "pressure2",
+        "counter",
+        "session"
+      ]
+    },
+    {
+      "source": "PD",
+      "file": "snifferdata_PD01.csv",
+      "rows_checked": 64,
+      "fields_checked": [
+        "time",
+        "pressure1",
+        "pressure2",
+        "counter",
+        "session"
+      ]
+    },
+    {
+      "source": "ANOSMIA",
+      "file": "Ano 01.mat",
+      "rows": 523991,
+      "columns": 2,
+      "sample_interval_seconds": 0.18,
+      "diary_indices_within_trace": true
+    },
+    {
+      "source": "ANOSMIA",
+      "file": "Nor 01.mat",
+      "rows": 477905,
+      "columns": 2,
+      "sample_interval_seconds": 0.18,
+      "diary_indices_within_trace": true
+    }
+  ],
   "compare_existing_nasal97": {
     "tree": "123c457b696247e0052fb8bbba3821815270ec6a",
     "mat_paths": 654,
@@ -207,30 +232,7 @@
     "matched_native_git_blobs": 0,
     "scope": "Exact Git blob identity only, not person identity or re-encoding/cropping."
   },
-  "pending_original_paths": [
-    "Data/Nor 09.mat",
-    "Data/Nor 29.mat",
-    "Data/Nor 30.mat",
-    "Data/Nor 31.mat"
-  ],
+  "pending_original_paths": [],
   "download_staging": "Verified complete bodies read in memory, author-hosted originals. No new Release assets.",
-  "clinical_deduplication": "No matched complete four-channel clinical records available; no full training-set dedup performed.",
-  "last_author_download_retry": {
-    "provider": "GitLab",
-    "checked_at_utc": "2026-12-11T09:00:05Z",
-    "http_status": 429,
-    "retry_after_seconds_range": [
-      3596,
-      3597
-    ],
-    "provider_reset_epoch": 1796983200,
-    "earliest_next_utc": "2026-12-11T10:00:00Z",
-    "verified_new_files": 0,
-    "unverified_filenames": [
-      "Data/Nor 09.mat",
-      "Data/Nor 29.mat",
-      "Data/Nor 30.mat",
-      "Data/Nor 31.mat"
-    ]
-  }
+  "clinical_deduplication": "No matched complete four-channel clinical records available; no full training-set dedup performed."
 }

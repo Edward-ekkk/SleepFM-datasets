@@ -1,6 +1,6 @@
 {
   "schema": "broad_collection_two_tiers_v1",
-  "updated_date": "2026-12-11",
+  "updated_date": "2026-12-12",
   "objective": "持续搜集与睡眠呼吸及真实采集条件研究有关的数据来源，不限于 GitHub，覆盖论文附件、机构仓库和公开数据平台。保留此前因通道、标签、时长、质量、人群、时间对齐或访问条件不满足而排除的来源；分为完全符合当前 TimeBase 模型标准和部分符合两个目录。每个数据集/候选来源单独提供 README，记录来源、采集条件、通道、标签、时钟、原始记录数、有效时长和监督窗口、去重、读取方式、许可、现有用途与缺项。可合法公开取得且有明确研究用途的部分模态数据也允许抽样、下载和适配，不再只因未达到完整训练门槛而从目录丢弃。访问受限或资质未满足的来源保留元数据与原因，不绕过条件或再分发受限原件。完全符合类须逐记录完成四个实测通道、人工事件时间轴、完整性、质量/时长、实际模型读取及完整训练集去重的核验；既有训练门槛不降低。来源不等于原始夜，镜像、评分者、传感器版本和窗口不重复计样本；保留每一原始夜的状态。继续服务于冻结 TimeBase 在不同设备、气流传感器及真实缺损条件下的验证，按条件、来源和可评范围报告结果。2,000 条无需新申请即可下载的独立成人事件监督原始记录仍为次要严格目标，部分符合和仅线索不计入；新增采集、既有修复、归档恢复与严格准入分开统计。",
   "tasks": [
     {
@@ -57,24 +57,24 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round045/SUMMARY.json",
+  "current_round": "round046/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round045/SUMMARY.json",
+  "latest_completed_round": "round046/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "优先跟进发布方已给出成人多通道原始文件或真实伪迹下载清单的独立队列。藤田两项研究已查期刊附件和关联 DOI，等待新的数值文件。KISS 与 Klecany 沿用原来源，无需再查原入口。",
-      "catalogue_search_receipt": "round045/regional_catalogues_followup.json"
+      "action": "转向医院临床数据库、论文附件和直接可下载的原始记录清单，优先同时提供同夜双气流和人工逐事件文件的来源。布宜诺斯艾利斯、北京 NightOne 和 Soroka 待新的原件发布时再查。",
+      "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
+      "latest_evidence": "round046/evidence.json"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
-      "status": "WAIT_FOR_PROVIDER_RESET",
-      "action": "北京时间 17:00 回访时 GitLab 对余下 4 个文件仍返回 429，最新恢复时间 18:00（10:00 UTC）。下次先请求一个原件；若再次限流则按站点给出的时间退避。其余来源继续搜索。",
-      "next_eligible_at_utc": "2026-12-11T10:00:00Z"
+      "status": "NEXT",
+      "action": "两项作者库的 113 份长时波形已完整校验，两个读取器已在原件上验证。继续优先找四通道与人工呼吸事件能匿名取得的独立来源。"
     },
     {
       "priority": 3,
@@ -105,7 +105,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round045/SUMMARY.json",
+  "latest_checkpoint": "round046/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

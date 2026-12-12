@@ -132,3 +132,6 @@
 - [藤田医科大学 58 名成人同夜 Somnoscreen PSG 与 LS-140 检查](../FUJITA_LS140_PAIRED_58/README.md) 论文报告同夜双气流和人工呼吸评分，未核实原件开放。
 
 - [藤田医科大学 Bantane 医院 30 名成人的整夜吞咽与呼吸研究](../FUJITA_DEGLUTITION_PSG/README.md) 论文报告同夜双气流和人工呼吸评分，未核实原件开放。
+- [布宜诺斯艾利斯两中心的无人值守 PSG 与气流信号质量](../BUENOS_AIRES_UNATTENDED_FLOW150/README.md) 论文记录了故障原因与各通道质量，未核实开放原始波形或逐事件标签。
+- [北京大学人民医院 Alice NightOne 单带与标准 PSG 对照](../PEKING_NIGHTONE_SINGLE_BELT/README.md) 原件需联系通讯作者；便携设备只有一条努力带。
+- [Soroka 整夜非接触呼吸音与人工睡眠/清醒评分研究](../SOROKA_SLEEP_WAKE_AUDIO150/README.md) 公开的 S1 Dataset 是两幅图的 PDF；没有从附件取得音频、PSG 或人工呼吸事件。

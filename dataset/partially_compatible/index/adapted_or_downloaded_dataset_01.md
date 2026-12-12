@@ -84,3 +84,4 @@
 - [帕金森病与对照 61 人的双鼻孔记录](../NASAL_HOLTER_PD61/README.md) 可从作者原库恢复，缺四通道与临床事件。
 
 - [嗅觉缺失与对照 52 人的双鼻孔记录](../WEIZMANN_ANOSMIA_NASAL52/README.md) 可从作者原库恢复，缺四通道与临床事件。
+- [Drexel 实验室 PSG 与居家 PAP 设备 AHI 配对表](../DREXEL_PSG_PAP_AHI/README.md) 已取得患者级 AHI 工作簿，缺原始波形和逐事件时间轴。

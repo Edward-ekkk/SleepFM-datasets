@@ -2,12 +2,13 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,923 张来源卡片，含已有数据、研究说明、受限入口和镜像。[日本同夜双气流与血氧脱落](../catalog/two_tier/round045/README.md) · [MASS 标注与长时鼻压](../catalog/two_tier/round044/README.md)
+归档保留 3,927 张来源卡片，含已有数据、研究说明、受限入口和镜像。[临床掉线与 AHI 配对表](../catalog/two_tier/round046/README.md) · [日本双气流研究](../catalog/two_tier/round045/README.md)
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [Drexel 实验室和居家 PAP AHI](./DREXEL_PSG_PAP_AHI/README.md) | 0 | 163 人有配对汇总指标，缺波形和逐事件标签 |
 | [帕金森病与对照的鼻压](./NASAL_HOLTER_PD61/README.md) | 0 | 原始鼻压与运动，缺临床呼吸事件 |
 | [先天嗅觉缺失与对照的鼻压](./WEIZMANN_ANOSMIA_NASAL52/README.md) | 0 | 有两种采样间隔及日记睡眠索引，缺临床事件 |
 | [33 人左右鼻压](./NASAL_CYCLE_33_PRESSURE/README.md) | 0 | 33 个长时原始记录文件；仅鼻压模态，缺事件监督 |
