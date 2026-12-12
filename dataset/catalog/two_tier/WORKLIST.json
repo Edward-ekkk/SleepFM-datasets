@@ -57,18 +57,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round048/SUMMARY.json",
+  "current_round": "round049/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round048/SUMMARY.json",
+  "latest_completed_round": "round049/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "先查未关闭的 BioStudies 附件和其上游原始数据 DOI，优先同夜双气流、真实缺损或四路与人工事件均有文件入口的来源。已判定只公开 AHI 的来源等新版本或新链接再复查。",
+      "action": "根据原始 DOI 和注册号转查含原始波形及人工逐次呼吸事件的数据仓库。已确认的论文插图、NSRR/UCDDB 派生结果、同夜双气流但无公开原件的研究等新版本再复查。优先有明确开放数据编号和通道清单者。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round048/search.json"
+      "latest_evidence": "round049/triage.json"
     },
     {
       "priority": 2,
@@ -105,7 +105,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round048/SUMMARY.json",
+  "latest_checkpoint": "round049/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
@@ -140,6 +140,16 @@
     {
       "nct": "NCT07414420",
       "trigger": "注册库或论文公布实际 Zenodo 或 Figshare 数据集 DOI"
+    }
+  ],
+  "attachment_followup": [
+    {
+      "pmc": "PMC5703515",
+      "task": "两批血氧指标表与既存巴利亚多利德队列的招募及来源去重，未提供身份证据前保留为派生/待核。"
+    },
+    {
+      "pmc": "PMC6603515",
+      "task": "两项纺织 ECG 研究对照，区分验证阶段、波形与统计表。"
     }
   ]
 }

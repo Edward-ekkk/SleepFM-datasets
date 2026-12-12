@@ -90,3 +90,6 @@
 - [布拉格三款手表与参考血氧仪的受控低氧测量](../PRAGUE_SMARTWATCH_HYPOXEMIA/README.md) 可读手表及参考血氧离散测量，缺整夜四通道和事件。
 - [巴利亚多利德居家双气流 PSG 与 96 人配对 AHI](../VALLADOLID_HOME_PSG_AHI96/README.md) 同夜双气流、胸腹带和血氧有方法学证据，公开附件限于每人参考 AHI 和作者模型估计。
 - [新潟大学医院 OSA 诊断、鼻阻力及 CPAP 随访](../NIIGATA_NASAL_RESISTANCE_CPAP/README.md) 260 人公开匿名临床表含诊断 AHI 和鼻阻力，缺整夜波形与逐次事件。
+- [武汉同济 PSG 与非接触光纤床垫](../WUHAN_OPTICAL_MATTRESS_PSG/README.md) 同夜 108 人有 PSG 和床垫的 AHI 与睡眠时长，缺逐次事件和原始信号。
+- [千叶大学内镜镇静下鼻压和呼气末二氧化碳监测](../CHIBA_NASAL_PRESSURE_CAPNOGRAPHY/README.md) 43 人有两种设备的配对监测汇总；1 人开机故障，无整夜 PSG。
+- [因斯布鲁克 UPGRADE 起搏治疗与睡眠呼吸指标](../INNSBRUCK_UPGRADE_PSG/README.md) 旧版 XLS 含呼吸指标及血氧分布，缺原始波形和事件时间。

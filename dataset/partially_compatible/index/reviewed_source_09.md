@@ -138,3 +138,4 @@
 - [布拉格 SLEEPRESPRATE 夜间手表与 PSG 注册研究](../PRAGUE_SLEEPRESPRATE_NCT07977554/README.md) 登记阶段或拟共享，未核实面向本项研究的原始文件。
 - [苏黎世侧倾床与睡眠呼吸暂停注册研究](../ETH_SIDEBED_NCT04265118/README.md) 登记阶段或拟共享，未核实面向本项研究的原始文件。
 - [东京两院肺手术后双侧胸壁应变监测](../TOKYO_POSTOP_CHEST_STRAIN/README.md) 左右胸壁贴片用于术后监测，公开附件仅含统计表，缺四路波形与 PSG 事件时间戳。
+- [密歇根睡眠中心鼻压与 Pro-Tech P1273 热电偶研究](../MICHIGAN_THERMAL_FLOW_P1273/README.md) 同夜采集鼻压和热电偶口鼻气流，未找到对应 96 人的免申请原件。
