@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-12",
+  "checks": {
+    "rr_DATA": {
+      "source_download": "https://ventilation.fbmi.cvut.cz/wp-content/uploads/2026/06/DATA.zip",
+      "bytes": 260105,
+      "sha256": "cdb398ae4d3bdc3574c426960a4c461ee51aac90c914c653a4c70d375d810614",
+      "record_tables": 58,
+      "data_fields": [
+        "Exp_time",
+        "HR",
+        "Insp_time",
+        "RR_AF",
+        "RR_CO2",
+        "RR_EKG",
+        "RR_Watch",
+        "TV_in",
+        "TV_out",
+        "Time",
+        "Watch_HR",
+        "Watch_HRV",
+        "Watch_PPI",
+        "Watch_PVI",
+        "Watch_SPO2"
+      ],
+      "table_row_range": [
+        139,
+        139
+      ],
+      "tables_with_strict_5s_clock": 58,
+      "tables_with_field": {
+        "Exp_time": 57,
+        "HR": 57,
+        "Insp_time": 57,
+        "RR_AF": 58,
+        "RR_CO2": 58,
+        "RR_EKG": 58,
+        "RR_Watch": 58,
+        "TV_in": 57,
+        "TV_out": 57,
+        "Time": 58,
+        "Watch_HR": 57,
+        "Watch_HRV": 57,
+        "Watch_PPI": 57,
+        "Watch_PVI": 57,
+        "Watch_SPO2": 57
+      },
+      "per_field_missing_when_present": {
+        "Exp_time": 9,
+        "HR": 1,
+        "Insp_time": 4,
+        "RR_AF": 0,
+        "RR_CO2": 142,
+        "RR_EKG": 24,
+        "RR_Watch": 17,
+        "TV_in": 4,
+        "TV_out": 156,
+        "Time": 0,
+        "Watch_HR": 0,
+        "Watch_HRV": 120,
+        "Watch_PPI": 0,
+        "Watch_PVI": 36,
+        "Watch_SPO2": 222
+      },
+      "unique_member_names": 58
+    },
+    "spo2_Apple": {
+      "source_download": "https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Apple.xlsx",
+      "bytes": 13051,
+      "sha256": "bbfdd001497bc523600ae4de056ddb1400bff3c4a8190a3f1b294d6e5077cd23",
+      "scheduled": 288,
+      "reference_present": 274,
+      "watch_blank": 14,
+      "numeric_pairs_by_position": 274,
+      "numeric_pairs_with_matching_intervals": 256,
+      "nonmatching_intervals": [
+        [
+          15,
+          "(datetime.time(10, 10), datetime.time(10, 25))",
+          "(datetime.time(10, 10), datetime.time(10, 35))"
+        ]
+      ]
+    },
+    "spo2_Samsung": {
+      "source_download": "https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Samsung.xlsx",
+      "bytes": 12342,
+      "sha256": "4266ab703400a4a41b949efeaf07d19a77ef49e795ec27146f62336ae920c765",
+      "scheduled": 288,
+      "reference_present": 283,
+      "watch_blank": 5,
+      "numeric_pairs_by_position": 283,
+      "numeric_pairs_with_matching_intervals": 283,
+      "nonmatching_intervals": []
+    },
+    "spo2_Withings": {
+      "source_download": "https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Withings.xlsx",
+      "bytes": 11924,
+      "sha256": "292275d1e40c218c1e4014ce92f3ac9da3131974d0865b8bb70fdc699fb4adfa",
+      "scheduled": 288,
+      "reference_present": 238,
+      "watch_blank": 50,
+      "numeric_pairs_by_position": 238,
+      "numeric_pairs_with_matching_intervals": 238,
+      "nonmatching_intervals": []
+    },
+    "greek_S2 Table": {
+      "source_download": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0150163.s003",
+      "bytes": 1105408,
+      "sha256": "6179d721517a6dfe7773c4b16825f314046f9d2e0449b5e93bc858849636ec8d",
+      "numbered_patients": 135,
+      "fields_nonmissing": {
+        "A/A": 135,
+        "AHI": 135,
+        "AI": 135,
+        "HI": 135,
+        "TST": 97,
+        "T90": 135
+      }
+    }
+  },
+  "greek_workbook_doi": "10.1371/journal.pone.0150163.s003",
+  "greek_publisher_md5": "faa19a80a38300d7db359978449cec3a",
+  "historical_exact_object_screen": {
+    "new_distinct_sha256": 5,
+    "matched_in_pre_round_root_lfs_objects": 0,
+    "matched_in_materialized_pre_round_catalog_receipts": 0,
+    "scope": "File identity only, not patient or episode identity."
+  }
+}

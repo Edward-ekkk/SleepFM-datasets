@@ -57,18 +57,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round046/SUMMARY.json",
+  "current_round": "round047/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round046/SUMMARY.json",
+  "latest_completed_round": "round047/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "转向医院临床数据库、论文附件和直接可下载的原始记录清单，优先同时提供同夜双气流和人工逐事件文件的来源。布宜诺斯艾利斯、北京 NightOne 和 Soroka 待新的原件发布时再查。",
+      "action": "继续从其他临床注册库及医学期刊的数据声明反查原始波形与事件附件。ClinicalTrials.gov 本批 241 个注册号在研究更新或有新的附件之前不重复筛选，优先处理明确给出 PSG 发布编号的研究。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round046/evidence.json"
+      "latest_evidence": "round047/registry.json"
     },
     {
       "priority": 2,
@@ -105,7 +105,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round046/SUMMARY.json",
+  "latest_checkpoint": "round047/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
@@ -127,5 +127,19 @@
   "provider_version_identity_screen": {
     "evidence": "round045/version_families.json",
     "action": "检索到同一 Zenodo 系列时沿已指定的来源卡跟进。出现新版本先比文件清单与标注，不重复计来源，也不把平台版本相同视作人员去重。"
-  }
+  },
+  "registry_followup": [
+    {
+      "nct": "NCT07977554",
+      "trigger": "作者门户出现夜间同步 PSG 及评分文件"
+    },
+    {
+      "nct": "NCT04265118",
+      "trigger": "出现能对应侧倾床试验的公开数据集 DOI"
+    },
+    {
+      "nct": "NCT07414420",
+      "trigger": "注册库或论文公布实际 Zenodo 或 Figshare 数据集 DOI"
+    }
+  ]
 }

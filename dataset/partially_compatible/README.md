@@ -2,12 +2,15 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,927 张来源卡片，含已有数据、研究说明、受限入口和镜像。[临床掉线与 AHI 配对表](../catalog/two_tier/round046/README.md) · [日本双气流研究](../catalog/two_tier/round045/README.md)
+归档保留 3,932 张来源卡片，含已有数据、研究说明、受限入口和镜像。[注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [塞萨洛尼基临床研究](./THESSALONIKI_NONLINEAR_PSG/README.md) | 0 | 135 人有人工评分汇总，没有逐事件波形 |
+| [布拉格同步呼吸频率](./PRAGUE_SMARTWATCH_RESP_RATE/README.md) | 0 | 58 份清醒呼吸频率表，不含临床睡眠事件 |
+| [布拉格手表血氧](./PRAGUE_SMARTWATCH_HYPOXEMIA/README.md) | 0 | 离散参考与实测空格，不含整夜波形 |
 | [Drexel 实验室和居家 PAP AHI](./DREXEL_PSG_PAP_AHI/README.md) | 0 | 163 人有配对汇总指标，缺波形和逐事件标签 |
 | [帕金森病与对照的鼻压](./NASAL_HOLTER_PD61/README.md) | 0 | 原始鼻压与运动，缺临床呼吸事件 |
 | [先天嗅觉缺失与对照的鼻压](./WEIZMANN_ANOSMIA_NASAL52/README.md) | 0 | 有两种采样间隔及日记睡眠索引，缺临床事件 |

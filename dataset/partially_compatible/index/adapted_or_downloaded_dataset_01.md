@@ -85,3 +85,6 @@
 
 - [嗅觉缺失与对照 52 人的双鼻孔记录](../WEIZMANN_ANOSMIA_NASAL52/README.md) 可从作者原库恢复，缺四通道与临床事件。
 - [Drexel 实验室 PSG 与居家 PAP 设备 AHI 配对表](../DREXEL_PSG_PAP_AHI/README.md) 已取得患者级 AHI 工作簿，缺原始波形和逐事件时间轴。
+- [塞萨洛尼基 PSG 与人工评分汇总表](../THESSALONIKI_NONLINEAR_PSG/README.md) 公开患者级 AHI 和 PSG 派生指标，未公开本表对应的逐事件波形。
+- [布拉格手表与三种临床参考呼吸频率](../PRAGUE_SMARTWATCH_RESP_RATE/README.md) 公开清醒呼吸频率及部分血氧，缺四通道睡眠事件。
+- [布拉格三款手表与参考血氧仪的受控低氧测量](../PRAGUE_SMARTWATCH_HYPOXEMIA/README.md) 可读手表及参考血氧离散测量，缺整夜四通道和事件。
