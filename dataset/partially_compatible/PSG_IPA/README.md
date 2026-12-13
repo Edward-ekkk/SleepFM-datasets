@@ -1174,3 +1174,7 @@ Alvarez-Estevez D. (2026). PSG-IPA: A PolySomnoGraphic Inter-scorer Performance 
 ## ECG2PSG 镜像来源
 
 Kaggle 上的 ECG2PSG 数据卡明确标为本来源的处理副本，作者标示 5 条记录。本轮按上游来源归并，未把镜像再计为独立原始夜。[Kaggle 数据卡](https://www.kaggle.com/datasets/monjurul1/ecg2psg-psgipa)
+
+## NEMAR 版本是否增加了独立夜
+
+NEMAR v1.0.2 的 20 份 EDF 共 2,685,212,136 字节。镜像更改了 EDF 的患者字段、记录字段、日期和时间；20 份整文件 SHA-256 因此全部改变。流式读取每份完整镜像，再放回 PhysioNet 的原始 256 字节固定头，20 份重建文件都吻合发布者的整文件 SHA-256。这证明信号、通道头和文件其余部分逐字节相同。四组任务各取 5 人，编号 SN1–SN5 在组间重用，呼吸评分任务本身是 5 夜。多名评分者以及这个镜像新增独立夜均为 0。NEMAR 此版本只有信号，呼吸评分从 PhysioNet 获取。[逐文件校验](../../catalog/two_tier/round066/README.md) · [原始波形和评分](https://physionet.org/content/psg-ipa/1.0.0/) · [镜像方法](https://data.nemar.org/nm001152/v1.0.2/README.md)

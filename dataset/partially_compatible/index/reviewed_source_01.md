@@ -175,3 +175,9 @@
 - [波士顿药物诱导睡眠内镜口鼻气流研究](../BOSTON_DISE_ORONASAL_CLOSURE/README.md) 口鼻分别由两台气流计实测，注册记录不共享个体数据。
 
 - [西北大学睡眠呼吸与海马振荡](../DC-44149f489ac3/README.md) 6 人中 2 人缺鼻气流；Zenodo 原件限权。
+
+- [悉尼 Westmead 成人整夜口鼻气流研究](../WESTMEAD_ORONASAL_PSG41/README.md) 41 名成人整夜同采鼻压及分别测鼻、口的热电偶，未找到免申请原始文件。
+
+- [冰岛 EuroPrevall-iFAAM 儿童居家口鼻气流](../ICELAND_EUROPREVALL_ORONASAL111/README.md) 111 名儿童的居家 PSG 有口鼻分路压力，原始数据受伦理约束。
+
+- [弗里堡清醒口鼻呼吸与脑电实验](../FRIBOURG_ORAL_NASAL_EEG/README.md) 成人口鼻呼吸分两次清醒任务采集；公开代码，个体信号需索取。
