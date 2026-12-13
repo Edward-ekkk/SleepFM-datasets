@@ -86,7 +86,6 @@
 | [swickner/dosed](../SOURCE_swickner_dosed/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Swiss ApneaSense wearable/PSG study,486participants](../SWISS_APNEASENSE_486/README.md) | 来源或模型适配证据未完成核查 |
 | [swostikpati/Bioengineering-Case-Study](../GITHUB_swostikpati_Bioengineering-Case-Study/README.md) | 来源或模型适配证据未完成核查 |
-| [Synchronized overnight PSG-radar dataset for 60 participants](../RADAR_PSG60/README.md) | 通道不齐或没有四通道发布证据 |
 | [Systematic review: the influence of nasal obstruction on sleep apnea](../PRIMARY-FIGSHARE_14289173/README.md) | 来源或模型适配证据未完成核查 |
 | [TalakshRabari/AiforHealth](../SOURCE_TalakshRabari_AiforHealth/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [tandemloop/awesome-sleep-tracking](../SOURCE_tandemloop_awesome-sleep-tracking/README.md) | 包含别名/重复发布，不能计新增记录 |

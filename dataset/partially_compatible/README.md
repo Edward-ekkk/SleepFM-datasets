@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,000 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,003 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
 ## 已有数据或适配材料
 
@@ -29,6 +29,7 @@
 | [韩国 KVSS](./KVSS/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
 | [胡志明市 185 人 PSG 研究](./PRIMARY257_HCMC_PSG185_ZSAG247/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
 | [ResSleepNet](./RESSLEEPNET_DEMO4/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
+| [韩国同步 PSG 与雷达](./RADAR_PSG60/README.md) | 0 | 60 个文件的作者下载清单，1 个完整 MAT 原件，含腹带及事件。 |
 | [八队列 PSG 通道字典](./HARMONIZED_PSG_SCHEMA_21090107/README.md) | 0 | 适配字典；无患者波形或事件 |
 | [65 人配对治疗 AHI](./MAD_PAIRED_PSG65/README.md) | 0 | 仅治疗前后临床指标，无逐事件波形 |
 | [米兰 BreathWISE](./BREATHWISE_MILAN/README.md) | 0 | 12 人四种呼吸条件的清醒运动统计表 |

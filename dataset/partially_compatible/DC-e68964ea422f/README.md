@@ -1,5 +1,7 @@
 # Radar Sleep Dataset
 
+Figshare V1 当前列出的 34 个 MAT 均与 ScienceDB 同文件。已在主来源页登记原件、读取代码及部分符合条件。[对应主来源](../RADAR_PSG60/README.md)
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

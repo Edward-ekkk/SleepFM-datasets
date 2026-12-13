@@ -4,6 +4,9 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [巴西圣保罗大学里贝朗普雷图双气流 PSG](../USP_RIBEIRAO_PRETO_DUAL_FLOW/README.md) | 确认同夜鼻压、口鼻热电偶、独立胸腹带、指氧；研究报告原始数据由作者提供。 |
+| [日本虎之门医院 PSG 与腕式设备队列](../TORANOMON_PSG_WEARABLE_HOSPITAL/README.md) | 有 234 人各一夜，技师人工标注呼吸事件；原始 PSG 需作者和机构批准。 |
+| [日本实验室志愿者 PSG 与腕式设备队列](../JAPAN_VOLUNTEER_PSG_WEARABLE_318/README.md) | 318 夜有人工分期和觉醒评分，作者明确这组没有评分呼吸事件；原件获取受限。 |
 | ["Demographic Profile of surgical approaches to Obstructive Sleep Apnea in the United States from 2004 to 2020: a descriptive study"](../OSF_H235F/README.md) | 来源或模型适配证据未完成核查 |
 | [06-aakash-06/sudosleep](../GITHUB-06-aakash-06_sudosleep/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [1000-case adult PSG respiratory-scoring study](../SAGE_PARK1000_REQUEST_ONLY/README.md) | 来源或模型适配证据未完成核查 |
