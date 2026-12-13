@@ -105,3 +105,5 @@
 - [米兰 BreathWISE 口鼻呼吸运动条件](../BREATHWISE_MILAN/README.md) 12 人四种呼吸条件的原始发布表；清醒运动，无整夜事件。
 
 - [下颌前移器治疗前后配对 AHI](../MAD_PAIRED_PSG65/README.md) 65 名成人的治疗前后 AHI 均可读取，公开附件仅有研究指标和字段说明。
+
+- [跨队列 PSG 通道与参数字典](../HARMONIZED_PSG_SCHEMA_21090107/README.md) 作者的原始适配材料，覆盖八个队列。

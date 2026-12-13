@@ -56,7 +56,6 @@
 | [Polysomnographic Sleep Data (Dataset)](../PRIMARY-FIGSHARE_PSG_METADATA_30929867/README.md) | 来源或模型适配证据未完成核查 |
 | [Polysomnographic titration of non-invasive ventilation in motor neurone disease (3TLA) - A Multi-centre Randomised Controlled Tr](../PRIMARY-3TLA_31856797/README.md) | 来源或模型适配证据未完成核查 |
 | [Polysomnography data with slow-wave sleep suppression during night sleep](../SWS_SUPPRESSION/README.md) | 来源或模型适配证据未完成核查 |
-| [Polysomnography harmonization schemes: A multi-institutional sleep research resource](../HARMONIZED_PSG_SCHEMA_21090107/README.md) | 来源或模型适配证据未完成核查 |
 | [Polysomnography harmonization schemes: A multi-institutional sleep research resource](../PLOS_HARMONIZED_PSG_0361116/README.md) | 来源或模型适配证据未完成核查 |
 | [Polysomnography validation of SANSA to detect obstructive sleep apnea](../PRIMARY262_SANSA_NCT06070389/README.md) | 来源或模型适配证据未完成核查 |
 | [Polysonographic changes in obese patients with indication of bariatric surgery](../FIGSHARE-19961991/README.md) | 来源或模型适配证据未完成核查 |

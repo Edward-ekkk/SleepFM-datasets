@@ -8,6 +8,7 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [八队列 PSG 通道字典](./HARMONIZED_PSG_SCHEMA_21090107/README.md) | 0 | 适配字典；无患者波形或事件 |
 | [65 人配对治疗 AHI](./MAD_PAIRED_PSG65/README.md) | 0 | 仅治疗前后临床指标，无逐事件波形 |
 | [米兰 BreathWISE](./BREATHWISE_MILAN/README.md) | 0 | 12 人四种呼吸条件的清醒运动统计表 |
 | [伯明翰两次午睡的热敏气流与吸气峰](./BIRMINGHAM_NAP_THERMISTOR/README.md) | 0 | 两次午睡、一个实测热敏样例与 40 份吸气峰标记 |
