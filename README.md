@@ -46,3 +46,5 @@ python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC
 [开放呼吸数据目录交叉核查](dataset/catalog/two_tier/round074/README.md)列出 8 项已有来源、外部目录漏标的血氧，以及 PAAWS 的两个时间轴修订。
 
 [双气流医院资料、都柏林 25 夜对时与跨库复核](dataset/catalog/two_tier/round075/README.md)列出新取得的两份作者附件、各类实验边界和公开复算结果。
+
+[东阳、塞维利亚、广州和新加坡的同夜设备与临床评分资料](dataset/catalog/two_tier/round076/README.md)提供两份原始附件、两张可读的论文数据表，以及跨库复核尚有差异的具体导联。

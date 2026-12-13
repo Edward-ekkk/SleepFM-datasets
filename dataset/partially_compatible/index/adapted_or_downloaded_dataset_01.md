@@ -115,3 +115,11 @@
 - [都柏林 UCDDB 人工事件与血氧对时方法](../UCDDB_OXIMETRY_CLOCK_S26237431/README.md) 同一批 UCDDB 的论文配套代码；可核查时钟和评分，独立新增夜数为 0。
 
 - [上海中山医院 · 同夜血氧、三种参考设备与气流丢失](../ZHONGSHAN_PM50B_PAIRED_PSG/README.md) 三种参考设备中仅 37 人的 I 型组明确同时记录鼻压和热敏；公开附件提供两张统计表，原始数据须索取。
+
+- [浙江东阳 · 同夜三设备的 48 名脊髓灰质炎后成人](../DONGYANG_POLIO_SIMULTANEOUS48/README.md) 同一鼻压经 Y 形接头分给两设备，PSG 同录口鼻热敏和四路；可公开读取按 AHI 阈值的比较表。
+
+- [新加坡 · 同夜光纤床垫、PSG 与体动干扰](../SINGAPORE_MFOS_PSG10/README.md) 床垫与 PSG 同夜记录；公开表含 10 人的人工 AHI 和四类事件计数，没有逐事件时戳和四路波形。
+
+- [西班牙塞维利亚 · 声学监测与双气流 PSG](../SEVILLE_ACUPEBBLE_SA100/README.md) 80 人中 63 人可配对分析，17 人未进入比较；作者分别记录了参考设备、操作者和算法输出问题。
+
+- [广州 · 127 人基线 PSG 与 CPAP 治疗比较](../GUANGZHOU_SIMPLE_CPAP127/README.md) 原始附件有 5 张 PDF 表及 1 张 JPG。基线 PSG 表保留 127 个个体编号及 AHI、睡眠时长和血氧指标。

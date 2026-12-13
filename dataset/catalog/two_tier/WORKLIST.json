@@ -58,21 +58,22 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round075/SUMMARY.json",
+  "current_round": "round076/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round075/SUMMARY.json",
+  "latest_completed_round": "round076/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "继续从双气流论文提取实际数据存档与附件，优先有成套原始信号和人工逐事件评分的入口。上海及赫罗纳只在发布个体数据时复审。",
+      "action": "优先提取队列中未核论文的真实数据仓储链接，返回作者原件清单。临床汇总、同夜重复设备、监管限定资料分别记录。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round073/README.md",
+      "latest_evidence": "round076/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
-      "paired_sensor_literature": "round075/literature_search.json"
+      "paired_sensor_literature": "round075/literature_search.json",
+      "literature_queue": "round076/literature_queue.json"
     },
     {
       "priority": 2,
@@ -87,7 +88,7 @@
       "source": "TRAINING_REFERENCE_DEDUP",
       "status": "DEFERRED_TO_RECORD_ADMISSION",
       "action": "优先核实已定位配对的来源身份与剩余参考回执，单独复现字节不同的输入。跨训练库、公开库及受试者身份门槛继续适用。",
-      "latest_evidence": "round075/README.md",
+      "latest_evidence": "round076/two_apsaa_inputs.json",
       "first_batch_query_queries_verified": 62,
       "first_batch_held_conversion_inputs": [
         {
@@ -98,7 +99,8 @@
           "key": "20220211B",
           "reason": "Reconstructed four-channel array for 20220211B differs from archived input"
         }
-      ]
+      ],
+      "first_batch_two_apsaa_peak_pairs_still_held": 0
     },
     {
       "priority": 4,
@@ -130,7 +132,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round075/SUMMARY.json",
+  "latest_checkpoint": "round076/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

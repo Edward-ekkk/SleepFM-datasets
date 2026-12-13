@@ -206,3 +206,5 @@
 - [泰国春武里医院 · 儿童 PSG 与肝脏指标](../PEDIATRIC_MASLD_PSG/README.md) 儿童研究，公开附件为个体临床、整夜 PSG 指标及字典。
 
 - [西班牙赫罗纳 · 基层 HSAT 与医院双气流 PSG](../GIRONA_PRIMARY_CARE_DUAL_FLOW/README.md) 院内 PSG 有鼻压与口鼻热敏，研究数据须索取；居家和医院测量平均相隔 101 天。
+
+- [透析人群睡眠呼吸障碍综述 · Figshare 数据表](../DIALYSIS_SDB_FIGSHARE_26893147/README.md) 原工作簿可免申请下载，记录研究级患病率、阻塞性与中枢性比例及置信区间。

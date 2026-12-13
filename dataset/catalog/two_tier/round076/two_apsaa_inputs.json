@@ -1,0 +1,1714 @@
+{
+  "query_input_evidence": [
+    {
+      "key": "20211107B",
+      "channels": {
+        "Flow": {
+          "native_file_sha256": "070177ad08448b73bc7dd769a369d469a982e00bce7022a2c321d9da8905cb8d",
+          "archived": "aa6fc2d6a4fa3ff392f002e9a3c4efb06b11695a090398e6346566d3649b34d4",
+          "reconstructed": "aa6fc2d6a4fa3ff392f002e9a3c4efb06b11695a090398e6346566d3649b34d4",
+          "identical": true
+        },
+        "SpO2": {
+          "native_file_sha256": "f3dd793d45b1b340eb3c6954a12a12a38e414bf0482adaaaef14103b53356905",
+          "archived": "7744046c692ba098f28a37c62d3f40284782815eed1a82c6bf3b9fe1bde92f67",
+          "reconstructed": "7744046c692ba098f28a37c62d3f40284782815eed1a82c6bf3b9fe1bde92f67",
+          "identical": true
+        },
+        "Thor": {
+          "native_file_sha256": "9373badd7a5de155173092688c11bb01fe853ab0d5c0ad7baff7499aa508c3d0",
+          "archived": "9f5bdcaf930f200f2b6ba832c56ec8a857176c04dc8b700cfdb9019e53f7cc5b",
+          "reconstructed": "9f5bdcaf930f200f2b6ba832c56ec8a857176c04dc8b700cfdb9019e53f7cc5b",
+          "identical": true
+        },
+        "Abdo": {
+          "native_file_sha256": "9c4ead1a38870269a51b52f36445ed4ec8c6b0ce0b759e144f0364edb75151ce",
+          "archived": "9b292d7a7356fa579673885e50aadc4ef47f401cbd661d7bdfd805895b72a128",
+          "reconstructed": "c5d849551d20e5b713e3b5024f9be9e9da5c109dc8da937109876c063baab459",
+          "identical": false
+        }
+      }
+    },
+    {
+      "key": "20220211B",
+      "channels": {
+        "Flow": {
+          "native_file_sha256": "69677a9d796e3ebe2580a01ff51a5b5547c8babe6a154070537b366a3467af8b",
+          "archived": "6b9886ca2c592f3c7094755bfcd589f01ca3bc66cdee4145857880bca440caef",
+          "reconstructed": "6b9886ca2c592f3c7094755bfcd589f01ca3bc66cdee4145857880bca440caef",
+          "identical": true
+        },
+        "SpO2": {
+          "native_file_sha256": "d7b3df1fc2ed19c0dd10980658c3b3b1875469eb8b6a7db5cf2ec3415ca4eb75",
+          "archived": "58f8e887f2163d4fb9c9ea1f02bc244f64ee052c54862025ea9e3ee37fc304ca",
+          "reconstructed": "58f8e887f2163d4fb9c9ea1f02bc244f64ee052c54862025ea9e3ee37fc304ca",
+          "identical": true
+        },
+        "Thor": {
+          "native_file_sha256": "2c013daf90225053965f6a3b7f7719470cb63602ee0fa852b89c4e29a14f05cc",
+          "archived": "cc7581674319ba0e4da2908726d1555d7b450acc015223d8f47d08ea3a3971ca",
+          "reconstructed": "cc7581674319ba0e4da2908726d1555d7b450acc015223d8f47d08ea3a3971ca",
+          "identical": true
+        },
+        "Abdo": {
+          "native_file_sha256": "65d2562319524d8c01fe6d61a3064a8bfd6e996af1ed077008d3032042366210",
+          "archived": "e8d86895a9cba3ae9bc85c6bafc38d68bb03958a0efd474ba77f0f5a0d868482",
+          "reconstructed": "fd9145d2adf0e496664f5b41ea68c10d61cb4ccaf62d64372b490821df3e60a8",
+          "identical": false
+        }
+      }
+    }
+  ],
+  "total_pairs": 40,
+  "pairs_with_continuous_support_at_every_template_shift": 7,
+  "coarse_locations_from_byte_identical_spo2_and_thor": true,
+  "pairs_without_proven_support_at_selected_peaks": [],
+  "pairs_without_this_gap_at_selected_peaks": 40,
+  "covered_definition": "Two identical reconstructed query leads and corresponding reference leads admit a jointly finite varying continuous 600-second anchor at every possible shift of every frozen template. This screens support geometry only; no duplicate identity decision or admission.",
+  "strict_added": 0,
+  "pairs": [
+    {
+      "query": "20211107B",
+      "reference": "SN1_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8220
+          },
+          "shift_gaps_samples": [
+            [
+              -263040,
+              -73106
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 11460
+          },
+          "shift_gaps_samples": [
+            [
+              -366720,
+              -73106
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -73106
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 5400
+          },
+          "shift_gaps_samples": [
+            [
+              -172800,
+              -73106
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 16080
+          },
+          "shift_gaps_samples": [
+            [
+              -514560,
+              -73106
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -73106
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN1_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8460
+          },
+          "shift_gaps_samples": [
+            [
+              -270720,
+              -97522
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 16440
+          },
+          "shift_gaps_samples": [
+            [
+              -526080,
+              -97522
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -97522
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 8100
+          },
+          "shift_gaps_samples": [
+            [
+              -259200,
+              -97522
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 10140
+          },
+          "shift_gaps_samples": [
+            [
+              -324480,
+              -97522
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -97522
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN1_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [],
+      "all_template_shifts_covered": true
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN1_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [],
+      "all_template_shifts_covered": true
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN1_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 11460
+          },
+          "shift_gaps_samples": [
+            [
+              -366720,
+              -280116
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -280116
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 5400
+          },
+          "shift_gaps_samples": [
+            [
+              534015,
+              552993
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 16080
+          },
+          "shift_gaps_samples": [
+            [
+              -514560,
+              -280116
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -280116
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN1_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 16440
+          },
+          "shift_gaps_samples": [
+            [
+              -526080,
+              -304532
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -304532
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 10140
+          },
+          "shift_gaps_samples": [
+            [
+              -324480,
+              -304532
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -304532
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN1_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8220
+          },
+          "shift_gaps_samples": [
+            [
+              -263040,
+              -251025
+            ],
+            [
+              559649,
+              583105
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 11460
+          },
+          "shift_gaps_samples": [
+            [
+              -366720,
+              -251025
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -251025
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 5400
+          },
+          "shift_gaps_samples": [
+            [
+              559649,
+              673345
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 16080
+          },
+          "shift_gaps_samples": [
+            [
+              -514560,
+              -251025
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -251025
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN1_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8460
+          },
+          "shift_gaps_samples": [
+            [
+              559649,
+              575425
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 16440
+          },
+          "shift_gaps_samples": [
+            [
+              -526080,
+              -275441
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -275441
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 8100
+          },
+          "shift_gaps_samples": [
+            [
+              559649,
+              586945
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 10140
+          },
+          "shift_gaps_samples": [
+            [
+              -324480,
+              -275441
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -275441
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN2_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -680333
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN2_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -704749
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN2_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -522105
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -522105
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN2_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -546521
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -546521
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN2_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -738366
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN2_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -762782
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN2_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -466533
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 16080
+          },
+          "shift_gaps_samples": [
+            [
+              -514560,
+              -466533
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -466533
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN2_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 16440
+          },
+          "shift_gaps_samples": [
+            [
+              -526080,
+              -490949
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -490949
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -490949
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN3_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 5400
+          },
+          "shift_gaps_samples": [
+            [
+              707612,
+              744481
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN3_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [],
+      "all_template_shifts_covered": true
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN3_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [],
+      "all_template_shifts_covered": true
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN3_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [],
+      "all_template_shifts_covered": true
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN3_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8220
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              474497
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 11460
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              370817
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -731319
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 5400
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              564737
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 16080
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              222977
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN3_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8460
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              466817
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 16440
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              211457
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -755735
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 8100
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              478337
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 10140
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              413057
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              69499,
+              115457
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN3_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -589329
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -589329
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN3_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -613745
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -613745
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN4_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [],
+      "all_template_shifts_covered": true
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN4_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [],
+      "all_template_shifts_covered": true
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN4_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -590197
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -590197
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN4_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -614613
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -614613
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN4_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -731030
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN4_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -755446
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN4_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -510717
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 16080
+          },
+          "shift_gaps_samples": [
+            [
+              -514560,
+              -510717
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -510717
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN4_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -535133
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -535133
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN5_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -738095
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 5400
+          },
+          "shift_gaps_samples": [
+            [
+              768549,
+              822305
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN5_EEGarousals",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -762511
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN5_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -482638
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 16080
+          },
+          "shift_gaps_samples": [
+            [
+              -514560,
+              -482638
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -482638
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN5_LimbMovements",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 16440
+          },
+          "shift_gaps_samples": [
+            [
+              -526080,
+              -507054
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -507054
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -507054
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN5_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8220
+          },
+          "shift_gaps_samples": [
+            [
+              553813,
+              569409
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -638765
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 5400
+          },
+          "shift_gaps_samples": [
+            [
+              553813,
+              659649
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -638765
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN5_Respiration",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8460
+          },
+          "shift_gaps_samples": [
+            [
+              553813,
+              561729
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -663181
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 8100
+          },
+          "shift_gaps_samples": [
+            [
+              553813,
+              573249
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20211107B",
+      "reference": "SN5_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8220
+          },
+          "shift_gaps_samples": [
+            [
+              -263040,
+              -161267
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 11460
+          },
+          "shift_gaps_samples": [
+            [
+              -366720,
+              -161267
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 23400
+          },
+          "shift_gaps_samples": [
+            [
+              -748800,
+              -161267
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 5400
+          },
+          "shift_gaps_samples": [
+            [
+              -172800,
+              -161267
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 16080
+          },
+          "shift_gaps_samples": [
+            [
+              -514560,
+              -161267
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 21060
+          },
+          "shift_gaps_samples": [
+            [
+              -673920,
+              -161267
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    },
+    {
+      "query": "20220211B",
+      "reference": "SN5_SleepStages",
+      "examined_templates": 6,
+      "templates_with_unproven_shifts": [
+        {
+          "template": {
+            "kind": 0,
+            "region": 0,
+            "start_seconds": 8460
+          },
+          "shift_gaps_samples": [
+            [
+              -270720,
+              -185683
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 1,
+            "start_seconds": 16440
+          },
+          "shift_gaps_samples": [
+            [
+              -526080,
+              -185683
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 0,
+            "region": 2,
+            "start_seconds": 24720
+          },
+          "shift_gaps_samples": [
+            [
+              -791040,
+              -185683
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 0,
+            "start_seconds": 8100
+          },
+          "shift_gaps_samples": [
+            [
+              -259200,
+              -185683
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 1,
+            "start_seconds": 10140
+          },
+          "shift_gaps_samples": [
+            [
+              -324480,
+              -185683
+            ]
+          ]
+        },
+        {
+          "template": {
+            "kind": 1,
+            "region": 2,
+            "start_seconds": 19440
+          },
+          "shift_gaps_samples": [
+            [
+              -622080,
+              -185683
+            ]
+          ]
+        }
+      ],
+      "all_template_shifts_covered": false
+    }
+  ]
+}
