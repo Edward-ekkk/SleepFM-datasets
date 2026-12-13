@@ -8,7 +8,7 @@
 | [加拿大 MATRx plus](../../../partially_compatible/CALGARY_MATRX_PLUS_PSG/README.md) | 家用设备与人工评分 PSG 同夜同步；设备的双路鼻导管都测压力。 | 新增部分符合。试验登记明确不共享个体数据。 |
 | [雅典 PSG-Audio](../../../partially_compatible/PSG_AUDIO/README.md) | Kaggle 发布者声明其 286 条为加工副本。 | 来源已登记，回查 ScienceDB V3，无新增夜。 |
 | [PSG-IPA](../../../partially_compatible/PSG_IPA/README.md) 和 [OSASUD](../../../partially_compatible/OSASUD/README.md) | 两个 ECG2PSG 卡分别标示 5 条和 30 条，并指明各自的上游发布。 | 镜像链接分别写回原卡。 |
-| [ScienceDB 同步雷达与 PSG](../../../partially_compatible/RADAR_PSG60/README.md) | 发布说明提供胸腹努力、分期、临床事件和雷达。本库已有的字段审查仍缺原生气流和连续血氧。 | 同一 60 人来源，保留现有用途。[ScienceDB](https://doi.org/10.57760/sciencedb.010gz) |
+| [ScienceDB 同步雷达与 PSG](../../../partially_compatible/RADAR_PSG60/README.md) | 摘要提到胸腹努力；逐字段表明确列出腹带、分期和事件，胸带字段待核，原生气流及连续血氧未列出。[版本与字段核查](../round069/radar_version_inventory.json) | 同一 60 人来源，保留现有用途。[ScienceDB](https://doi.org/10.57760/sciencedb.010gz) |
 | [西班牙 HuGCDN2014-OXI](../../../partially_compatible/hugcdn2014_oxi/README.md) | 发布内容有 83 人的 ECG、血氧，以及专家每分钟有无暂停标签。缺气流、胸腹带与事件边界。 | 已登记，保留分钟级参考。[Mendeley Data](https://data.mendeley.com/datasets/cdxs63gdzc/1) |
 
 ### 雅典 V3 有没有漏收的新夜？

@@ -189,3 +189,11 @@
 - [Sleep Number 智能床与同夜人工 PSG](../SLEEP_NUMBER_PSG104/README.md) 同夜鼻压、热敏、胸腹和血氧均有记录，原始波形受知情同意限制，需向作者申请。
 
 - [加拿大唇腭裂婴儿睡眠通气研究方案](../ALBERTA_INFANT_VENT_CONTROL_PROTOCOL/README.md) Borealis 公开 5 个方案与空表，未发布婴儿级呼吸波形或事件。
+
+- [悉尼下颌前移器研究 · OSAMAS](../SYDNEY_OSAMAS_MAS/README.md) 41 人，鼻压采样以 10 Hz 为主，另见 32、100、200、256 Hz；大学仓库仅列论文。
+
+- [悉尼下颌前移器研究 · CRC](../SYDNEY_CRC_MAS/README.md) 37 人，鼻压采样为 100 Hz；大学仓库仅列论文。
+
+- [悉尼下颌前移器研究 · PhysMAS](../SYDNEY_PHYSMAS_MAS/README.md) 24 人，鼻压采样为 250 Hz；大学仓库仅列论文。
+
+- [牛津 VitalCSI 坐位鼻压与无线呼吸测量](../OXFORD_VITALCSI/README.md) 15 名健康成人清醒坐位记录，鼻压 32 Hz，个体数据因隐私需向作者索取。
