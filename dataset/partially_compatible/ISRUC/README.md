@@ -16,3 +16,7 @@
 使用 Python 和 openpyxl 运行 `python read_positive_epochs.py 原始评分表.xlsx`。输出的 `epoch_start_s` 和 `epoch_end_s` 是相对原始评分起点的 30 秒片段边界。可通过 `--expected-epochs` 检查该夜原始 REC 头时长除以 30 的结果。官网另有经过裁剪的 MATLAB 版本，作者说明末尾省去 30 个片段，使用前需另行核实时轴。[读取代码](read_positive_epochs.py) · [MATLAB 导出说明](https://sleeptight.isr.uc.pt/index.html@page_id=76.html)
 
 此前读过 127 个 REC 头，一个目录内两个头不同的容器具有相同原始采样内容，已合并为一夜。四路有效时长和精准事件起止均未通过模型终审。再分发原始评分表的许可未确认，此处提供读取代码与无姓名汇总。[历史原件核查](../../catalog/event2000/evidence/round171_isruc_complete_annotation_scope.json) · [完整来源记录](metadata.json)
+
+## 另一项研究的呼吸标签来自哪里
+
+MM-Net 公开了 ISRUC 的读取代码。它从原评分 XLSX 的 `Sheet1` 每行读取分期和事件字段，只要该行包含六类暂停／低通气代码之一，就给这个分期时段赋值 1。代码不读取逐次事件的精确起止。其说明也明确数据目录为空。这个后续项目可用来复核标签口径，没有为 ISRUC 新增逐秒人工边界或独立夜数。[固定提交的标签读取代码](https://github.com/wshuv-o/MM-Net/blob/ddf6929ba177a5996d0e1a078ff530a137fcc562/preprocessing/build_isruc_external.py#L130-L141) · [项目数据说明](https://github.com/wshuv-o/MM-Net/blob/ddf6929ba177a5996d0e1a078ff530a137fcc562/README.md)
