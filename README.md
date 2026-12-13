@@ -17,7 +17,7 @@
 
 该次排查覆盖 67 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
-此前整理的来源索引将 68 个来源标记为已有原件或适配材料，优先展示在部分符合首页。其余来源卡片还包括候选、镜像、受限来源、派生附件和非数据命中。
+截至 2026-12-13 第 77 批，3,996 张来源卡中有 107 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。最新取得的材料和计数口径见[本批结果](dataset/catalog/two_tier/round077/README.md)。
 
 旧版 LFS 原件与附件清单覆盖 56 个来源目录，当时登记 6,754 个文件条目、6,670 个不同文件哈希。[旧版清单与统计范围](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)
 
@@ -48,3 +48,5 @@ python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC
 [双气流医院资料、都柏林 25 夜对时与跨库复核](dataset/catalog/two_tier/round075/README.md)列出新取得的两份作者附件、各类实验边界和公开复算结果。
 
 [东阳、塞维利亚、广州和新加坡的同夜设备与临床评分资料](dataset/catalog/two_tier/round076/README.md)提供两份原始附件、两张可读的论文数据表，以及跨库复核尚有差异的具体导联。
+
+[卡利亚里、Belun、院内与居家血氧、住院便携监测](dataset/catalog/two_tier/round077/README.md)新增 4 项部分符合来源。两项确实采集了同夜鼻压与热敏，公开附件只含临床或设备结果。

@@ -123,3 +123,11 @@
 - [西班牙塞维利亚 · 声学监测与双气流 PSG](../SEVILLE_ACUPEBBLE_SA100/README.md) 80 人中 63 人可配对分析，17 人未进入比较；作者分别记录了参考设备、操作者和算法输出问题。
 
 - [广州 · 127 人基线 PSG 与 CPAP 治疗比较](../GUANGZHOU_SIMPLE_CPAP127/README.md) 原始附件有 5 张 PDF 表及 1 张 JPG。基线 PSG 表保留 127 个个体编号及 AHI、睡眠时长和血氧指标。
+
+- [卡利亚里卒中住院队列的同夜鼻压与口部热敏](../CAGLIARI_STROKE_HSAT/README.md) 同夜有两种气流和人工事件，公开附件只有患者级变量。
+
+- [Belun 戒指与实验室 PSG 的同夜 AHI 和睡眠时长](../BELUN_RING_PSG_PAIRED/README.md) 同夜有戒指及双气流 PSG，公开表提供 AHI 和睡眠时长。
+
+- [巴利亚多利德院内与居家血氧的 COPD 对照](../VALLADOLID_PORTABLE_OXIMETRY_COPD/README.md) 有两份按人配对的设备汇总，缺少气流波形与事件时间。
+
+- [住院便携监测与出院后 PSG 的 AHI 配对](../INPATIENT_PORTABLE_PSG_FOLLOWUP/README.md) 有住院和出院后两次检查的配对结果，两次采集日期不同。

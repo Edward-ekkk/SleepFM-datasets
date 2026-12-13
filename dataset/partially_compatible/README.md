@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,992 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 3,996 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
 ## 已有数据或适配材料
 
@@ -17,6 +17,10 @@
 | [新加坡 · 同夜光纤床垫、PSG 与体动干扰](./SINGAPORE_MFOS_PSG10/README.md) | 0 | 床垫与 PSG 同夜记录；公开表含 10 人的人工 AHI 和四类事件计数，没有逐事件时戳和四路波形。 |
 | [西班牙塞维利亚 · 声学监测与双气流 PSG](./SEVILLE_ACUPEBBLE_SA100/README.md) | 0 | 80 人中 63 人可配对分析，17 人未进入比较；作者分别记录了参考设备、操作者和算法输出问题。 |
 | [广州 · 127 人基线 PSG 与 CPAP 治疗比较](./GUANGZHOU_SIMPLE_CPAP127/README.md) | 0 | 原始附件有 5 张 PDF 表及 1 张 JPG。基线 PSG 表保留 127 个个体编号及 AHI、睡眠时长和血氧指标。 |
+| [卡利亚里卒中住院队列的同夜鼻压与口部热敏](./CAGLIARI_STROKE_HSAT/README.md) | 0 | 同夜有两种气流和人工事件，公开附件只有患者级变量。 |
+| [Belun 戒指与实验室 PSG 的同夜 AHI 和睡眠时长](./BELUN_RING_PSG_PAIRED/README.md) | 0 | 同夜有戒指及双气流 PSG，公开表提供 AHI 和睡眠时长。 |
+| [巴利亚多利德院内与居家血氧的 COPD 对照](./VALLADOLID_PORTABLE_OXIMETRY_COPD/README.md) | 0 | 有两份按人配对的设备汇总，缺少气流波形与事件时间。 |
+| [住院便携监测与出院后 PSG 的 AHI 配对](./INPATIENT_PORTABLE_PSG_FOLLOWUP/README.md) | 0 | 有住院和出院后两次检查的配对结果，两次采集日期不同。 |
 | [八队列 PSG 通道字典](./HARMONIZED_PSG_SCHEMA_21090107/README.md) | 0 | 适配字典；无患者波形或事件 |
 | [65 人配对治疗 AHI](./MAD_PAIRED_PSG65/README.md) | 0 | 仅治疗前后临床指标，无逐事件波形 |
 | [米兰 BreathWISE](./BREATHWISE_MILAN/README.md) | 0 | 12 人四种呼吸条件的清醒运动统计表 |
