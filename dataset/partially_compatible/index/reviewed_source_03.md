@@ -99,7 +99,6 @@
 | [Extraction of premolars in orthodontic treatment does not negatively affect upper airway volume and minimum cross-sectional area: a systematic review with meta-analysis](../ZENODO_14558018/README.md) | 访问或资质条件未满足 |
 | [Farhan2580/Sleep-EDF-Thesis](../SOURCE_Farhan2580_Sleep-EDF-Thesis/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [FDCSR sleep dataset linked from PILLOW](../FDCSR/README.md) | 来源或模型适配证据未完成核查 |
-| [FDU-HSH cohort in interpretable sleep-apnea assessment study](../FDU_HSH_TRANSPARENT_AI_62864/README.md) | 来源或模型适配证据未完成核查 |
 | [FechL/ApneaECG-filtering](../GITHUB_FechL_ApneaECG-filtering/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Fine-Grained and Lightweight OSA Detection: A CRNN-Based Model for Precise Temporal Localization of Respiratory Events in Sleep Audio](../PAPER246_TONGREN_DIAGNOSTICS16040577/README.md) | 来源或模型适配证据未完成核查 |
 | [foustgeorge/LC_Projections](../SOURCE_foustgeorge_LC_Projections/README.md) | 来源或模型适配证据未完成核查 |

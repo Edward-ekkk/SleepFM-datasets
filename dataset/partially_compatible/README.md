@@ -25,6 +25,10 @@
 | [TuCASA 青少年 STOP-Bang 与 PSG 资料](./TUCASA_TEEN_STOP_BANG/README.md) | 0 | 附件 352 行，论文分析 312 名 9–17 岁儿童，开放资料为临床和问卷变量。 |
 | [颈围与 CPAP 治疗反应的三份临床表](./CPAP_NECK_CIRCUMFERENCE_CLINICAL/README.md) | 0 | 有可复算的治疗前后 AHI，缺少原始波形与逐事件标注。 |
 | [耳鼻喉科鼻部症状与 PSG 参数研究](./ENT_NASAL_SYMPTOMS_PSG/README.md) | 0 | 628 人研究公开 7 张分组与回归表，未发布逐夜气流或事件时间。 |
+| [复旦华山医院](./FDU_HSH_TRANSPARENT_AI_62864/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
+| [韩国 KVSS](./KVSS/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
+| [胡志明市 185 人 PSG 研究](./PRIMARY257_HCMC_PSG185_ZSAG247/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
+| [ResSleepNet](./RESSLEEPNET_DEMO4/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
 | [八队列 PSG 通道字典](./HARMONIZED_PSG_SCHEMA_21090107/README.md) | 0 | 适配字典；无患者波形或事件 |
 | [65 人配对治疗 AHI](./MAD_PAIRED_PSG65/README.md) | 0 | 仅治疗前后临床指标，无逐事件波形 |
 | [米兰 BreathWISE](./BREATHWISE_MILAN/README.md) | 0 | 12 人四种呼吸条件的清醒运动统计表 |

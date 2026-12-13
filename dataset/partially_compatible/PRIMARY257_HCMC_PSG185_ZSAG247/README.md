@@ -1,11 +1,17 @@
 # Multimodal respiratory event detection leveraging signal complementarity under intermittent SpO₂ loss
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 已取得的公开材料（2026-12-14）
+
+作者将血氧平线、异常值及突然中断纳入低质量判据，留出集 27,193 个 30 秒时段中有 8,351 个被标记为低质量（30.7%）。作者表中 50,891 个可分析事件里，29,859 个的最低血氧出现在事件结束后的下一个时段（58.7%）。这些汇总说明按照事件结束的时段即时查找血氧最低点会漏掉部分反应。公开附件有 9 张表，逐夜原始 PSG 需申请，暂时无法用这批资料实测 TimeBase 在掉线时的表现。
+
+[研究说明](https://doi.org/10.1093/sleep/zsag247) · [作者附件](https://pmc-oa-opendata.s3.amazonaws.com/PMC13855187.1/supplementary_zsag247.docx) · [GitHub 原件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/clinical-figure-tables-20261214/supplementary_zsag247.docx) · [核验范围和文件身份](PUBLISHER_SUPPLEMENT.json) · [读取代码](../../catalog/two_tier/round079/read_publisher_files.py)
+
+归档：**部分符合／待核查**。已核对作者公开附件，逐夜训练资格见下方记录。
 
 | 项目 | 当前记录 |
 |---|---|
 | 来源标识 | `PRIMARY257_HCMC_PSG185_ZSAG247` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
 | 尚缺条件 | 来源或模型适配证据未完成核查 |
 | 历史质量候选 | 0 条；不等于最终准入数量 |
 | 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |

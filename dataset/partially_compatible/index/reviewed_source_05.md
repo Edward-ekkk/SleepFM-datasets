@@ -62,7 +62,6 @@
 | [Multimodal Deep Learning and Feature Fusion for Automated Sleep Apnea Event Detection Using ECG and Respiratory Signals](../ZENODO_23413248/README.md) | 来源或模型适配证据未完成核查 |
 | [Multimodal Fusion of SpO₂ Time Series and Clinical Data for Explainable Classification of Obstructive Sleep Apnea Severity: Code Documentation](../SPO2_DOCUMENTATION_23192517/README.md) | 来源或模型适配证据未完成核查 |
 | [Multimodal polysomnographic respiratory-arousal signal analysis thesis](../MAINZ_AROUSAL_THESIS/README.md) | 来源或模型适配证据未完成核查 |
-| [Multimodal respiratory event detection leveraging signal complementarity under intermittent SpO₂ loss](../PRIMARY257_HCMC_PSG185_ZSAG247/README.md) | 来源或模型适配证据未完成核查 |
 | [Multimodal Signals Fusion Multiscale Transformer Model: Xi’an510-person OSA study](../PRIMARY-XIAN_MSFM_510_2025/README.md) | 来源或模型适配证据未完成核查 |
 | [Multisensor data fusion for sleep apnea monitoring and classification](../HINT247_UBC_10368970/README.md) | 来源或模型适配证据未完成核查 |
 | [Multisensory prototype for the investigation of sleep-related respiratory events: verification of functional integration and signal processing capability.](../ZENODO_23214952_BENCH_PROTOTYPE/README.md) | 时长、信号质量或采集条件有差异 |

@@ -4,6 +4,10 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [ResSleepNet](../RESSLEEPNET_DEMO4/README.md) | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
+| [胡志明市 185 人 PSG 研究](../PRIMARY257_HCMC_PSG185_ZSAG247/README.md) | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
+| [韩国 KVSS](../KVSS/README.md) | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
+| [复旦华山医院](../FDU_HSH_TRANSPARENT_AI_62864/README.md) | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
 | [伯明翰两次午睡的热敏气流与吸气峰](../BIRMINGHAM_NAP_THERMISTOR/README.md) | 40 份吸气标记及 1 份热敏样例，缺模型四路和人工暂停事件 |
 | [ISRUC-Sleep](../ISRUC/README.md) | 121 夜有人工阳性片段，可定位到 30 秒，缺逐事件起止 |
 | ['MARSH' - respiratory signal repository](../DC-f010c851ca7e/README.md) | 29 条热敏/阻抗等原件已核；缺模型四路和临床事件，标注时基 HOLD |

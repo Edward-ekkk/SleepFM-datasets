@@ -103,7 +103,6 @@
 | [Knowledge, Attitude & Practice regarding obstructive sleep apnea among physical therapy practitioners](../DC-1af9ed58ddcd/README.md) | 来源或模型适配证据未完成核查 |
 | [komehz/multi-output-psg](../GITHUB-komehz_multi-output-psg/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Korea Institute Sleep Study respiratory annotations](../KISS/README.md) | 访问或资质条件未满足 |
-| [Korea Video Sleep Study](../KVSS/README.md) | 来源或模型适配证据未完成核查 |
 | [kripa56/sleep-staging](../SOURCE_kripa56_sleep-staging/README.md) | 来源或模型适配证据未完成核查 |
 | [KristofBalint/ppke_sleep_analysis](../SOURCE_KristofBalint_ppke_sleep_analysis/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [KUC99/Apnea_data](../GITHUB_KUC99_Apnea_data/README.md) | 来源或模型适配证据未完成核查 |

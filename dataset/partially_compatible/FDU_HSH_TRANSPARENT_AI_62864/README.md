@@ -1,11 +1,17 @@
 # FDU-HSH cohort in interpretable sleep-apnea assessment study
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 已取得的公开材料（2026-12-14）
+
+华山医院的两批测试数据分别有 350 和 297 人。出版方公开的 34 页工作簿记录回顾组 327 人、前瞻组 265 人进入分析。两组分别有 21 人和 30 人因睡眠时长不足 4 小时排除，各有 2 人因未满 18 岁排除。这个图表把两组因缺通道排除的人数均列为 0。可以复算研究的入组流程；院内逐夜 PSG 和人工事件文件需另行申请。
+
+[研究说明](https://doi.org/10.1038/s41467-025-62864-x) · [作者附件](https://pmc-oa-opendata.s3.amazonaws.com/PMC12354915.1/41467_2025_62864_MOESM8_ESM.xlsx) · [GitHub 原件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/clinical-figure-tables-20261214/41467_2025_62864_MOESM8_ESM.xlsx) · [核验范围和文件身份](PUBLISHER_SUPPLEMENT.json) · [读取代码](../../catalog/two_tier/round079/read_publisher_files.py)
+
+归档：**部分符合／待核查**。已核对作者公开附件，逐夜训练资格见下方记录。
 
 | 项目 | 当前记录 |
 |---|---|
 | 来源标识 | `FDU_HSH_TRANSPARENT_AI_62864` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
 | 尚缺条件 | 来源或模型适配证据未完成核查 |
 | 历史质量候选 | 0 条；不等于最终准入数量 |
 | 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
