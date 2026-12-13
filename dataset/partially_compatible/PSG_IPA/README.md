@@ -1178,3 +1178,7 @@ Kaggle 上的 ECG2PSG 数据卡明确标为本来源的处理副本，作者标�
 ## NEMAR 版本是否增加了独立夜
 
 NEMAR v1.0.2 的 20 份 EDF 共 2,685,212,136 字节。镜像更改了 EDF 的患者字段、记录字段、日期和时间；20 份整文件 SHA-256 因此全部改变。流式读取每份完整镜像，再放回 PhysioNet 的原始 256 字节固定头，20 份重建文件都吻合发布者的整文件 SHA-256。这证明信号、通道头和文件其余部分逐字节相同。四组任务各取 5 人，编号 SN1–SN5 在组间重用，呼吸评分任务本身是 5 夜。多名评分者以及这个镜像新增独立夜均为 0。NEMAR 此版本只有信号，呼吸评分从 PhysioNet 获取。[逐文件校验](../../catalog/two_tier/round066/README.md) · [原始波形和评分](https://physionet.org/content/psg-ipa/1.0.0/) · [镜像方法](https://data.nemar.org/nm001152/v1.0.2/README.md)
+
+## 与 MGH 第二批的去重复核
+
+第二批 64 个 MGH 夜的 6 对荷兰未决比较只涉及 SN1_SleepStages 和 SN4_LimbMovements。该批没有涉及 5 个专门人工呼吸事件任务夜的未决比较。其他批次及训练集独立性另核。[逐记录证据与公开复算](../../catalog/two_tier/round070/README.md)
