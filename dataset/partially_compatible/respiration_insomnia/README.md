@@ -1,5 +1,7 @@
 # Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological
 
+82 夜已有四通道推理材料。其中 8 夜的血氧波形已与呼吸事件报告的时钟对应，气流和两条呼吸带的导出起点仍待核对。[血氧时钟与逐夜结果](../../catalog/two_tier/round062/README.md)
+
 <!-- verified-originals-wave-3 -->
 ## 原件逐文件下载 · 第 3 批
 
@@ -110,3 +112,11 @@
 ## 仓库中的实际文件
 
 历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。
+
+## 哪些血氧文件已有明确对应
+
+**82 夜中有 8 夜能把带时间戳的血氧数值唯一对应到 4 Hz 血氧 MAT。** 61 夜只给出规则的 30 秒血氧报告，保留作汇总。其余 21 夜逐次记录了不规则时刻的血氧数值，合计 58,165 个可读数值。本轮检验覆盖了这 21 夜及所有 82 份原始血氧波形。
+
+其中 8 夜合计 22,500 个数值都能在相应 MAT 中逐值匹配，无越界、无不一致。以“MAT 经过时间 = 血氧 TXT 距其文件起点的时间 + 偏移”表示，5 夜偏移为 0 秒，3 夜为 +1 秒。时间戳落在相邻 4 Hz 采样点正中时，两种取整方法都给出相同的 8 夜和偏移。
+
+这 8 夜的呼吸事件 TXT 和血氧 TXT 打印的起点逐夜完全一致，睡眠分期 TXT 的起点则早 8–26 秒。读取分期时须使用该夜自己的时间差。 这个结果把血氧报告连到了血氧波形。气流、胸带、腹带各自 MAT 样本零点与事件报告的关系仍需证据，8 夜继续列在部分符合。此前已可用于信号推理的 82 夜记录数维持原数。[逐夜校验](../../catalog/two_tier/round062/oxygen_clock.json) · [方法与限制](../../catalog/two_tier/round062/README.md) · [作者数据](https://doi.org/10.17632/zt4rgyf5yf.2)

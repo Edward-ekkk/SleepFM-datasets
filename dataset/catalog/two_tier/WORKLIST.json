@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round061/SUMMARY.json",
+  "current_round": "round062/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round061/SUMMARY.json",
+  "latest_completed_round": "round062/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "继续找明确公开原始四路与人工呼吸事件、特别是同夜双气流的数据源。检索额外标注时先按队列清点实际呼吸标签和来源，区分复用与新增；对更换导出格式引入的滤波与设备真实缺失分别记录。",
+      "action": "继续检索免申请的整夜四路与人工事件。对口鼻气流研究，查明是同夜同步测量，还是清醒状态下的独立呼吸动作。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round061/README.md"
+      "latest_evidence": "round062/README.md"
     },
     {
       "priority": 2,
@@ -83,6 +83,13 @@
       "status": "DEFERRED_TO_RECORD_ADMISSION",
       "action": "从已有回执继续 MESA/MrOS 第 3–18 批（批次从 1 起算）、SHHS 主参考余下 4 批和公开参考未决对。MGH 978 条候选的官方成人身份及四种原件哈希已经核对。",
       "latest_evidence": "round060/README.md"
+    },
+    {
+      "priority": 4,
+      "source": "IRAN_OTHER_SIGNAL_CLOCKS",
+      "status": "AWAITING_NEW_SOURCE_EVIDENCE",
+      "latest_evidence": "round062/oxygen_clock.json",
+      "action": "优先寻找作者导出日志、同步采集说明或另一原始时间戳，绑定鼻压/热敏和双带到已定位的血氧起点；只有新证据才重新跑时钟比对。"
     }
   ],
   "deferred_for_new_evidence": [
@@ -107,7 +114,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round061/SUMMARY.json",
+  "latest_checkpoint": "round062/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
