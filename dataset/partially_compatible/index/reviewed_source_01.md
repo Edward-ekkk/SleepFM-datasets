@@ -199,3 +199,8 @@
 - [牛津 VitalCSI 坐位鼻压与无线呼吸测量](../OXFORD_VITALCSI/README.md) 15 名健康成人清醒坐位记录，鼻压 32 Hz，个体数据因隐私需向作者索取。
 
 - [佐治亚理工与忠南大学 · 鼻部形变贴片和鼻导管对照](../GATECH_NASAL_DEFORMATION_PATCH/README.md) 1 名健康成人男性自然睡眠超过 5 小时，贴片与鼻导管同步。公开附录和演示视频未提供整夜四路 PSG 和人工事件表。
+
+- [韩国亚洲大学医院 · 成人双气流 PSG](../AJOU_EMBLA_PSG3432/README.md) 3,432 人使用双气流及四路配置，期刊附件为 ROC 图和两张统计表。
+- [法国格勒诺布尔 · 重度 OSA 与步态](../GRENOBLE_CPAP_GAIT/README.md) 方案有同期鼻压和口鼻热敏，五份公开附件为方案、核查表、伦理文件和示意图。
+- [澳大利亚悉尼睡眠门诊 · PSG 与血管内膜中层厚度](../SLEEP_CLINIC_ARTERIAL_IMT/README.md) 列出的临床数据、统计数据和代码附件未建立可读的 PSG 与逐事件配对。
+- [泰国春武里医院 · 儿童 PSG 与肝脏指标](../PEDIATRIC_MASLD_PSG/README.md) 儿童研究，公开附件为个体临床、整夜 PSG 指标及字典。

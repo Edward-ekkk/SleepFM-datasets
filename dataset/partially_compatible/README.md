@@ -2,12 +2,15 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,977 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 3,984 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [喀麦隆雅温得中央医院 · 便携四通道监测](./YAOUNDE_YCH_OSAHS/README.md) | 0 | 359 人总表包含 111 人监测子表，公开整夜指标缺少四路波形和人工事件时间。 |
+| [POSA 围手术期队列 · 同夜鼻压与独立血氧仪](./POSA_HSAT_ODI/README.md) | 0 | 公开表含 609 人的 AHI 和 ODI，未提供逐时信号或逐事件评分。 |
+| [法国 COBRA 重症哮喘队列 · 鼻压与口部热敏](./COBRA_EMBLETTA_ASTHMA/README.md) | 0 | 同夜采集鼻压、口部热敏、胸带、腹带和血氧，原附件只给分组的整夜指标。 |
 | [八队列 PSG 通道字典](./HARMONIZED_PSG_SCHEMA_21090107/README.md) | 0 | 适配字典；无患者波形或事件 |
 | [65 人配对治疗 AHI](./MAD_PAIRED_PSG65/README.md) | 0 | 仅治疗前后临床指标，无逐事件波形 |
 | [米兰 BreathWISE](./BREATHWISE_MILAN/README.md) | 0 | 12 人四种呼吸条件的清醒运动统计表 |

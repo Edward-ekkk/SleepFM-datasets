@@ -40,3 +40,5 @@ python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC
 [Nox 公开双气流演示及评分来源](dataset/catalog/two_tier/round071/README.md)列出可从厂家获取的 9 个包、人工与自动事件行数和同步包的重复证据。
 
 [训练参考库的气流名称、设备和原始采样率](dataset/catalog/two_tier/round072/README.md)包括可直接下载复核的八队列适配字典。
+
+[临床四通道与双气流研究的公开附件](dataset/catalog/two_tier/round073/README.md)包括雅温得、POSA 和法国 COBRA 的原表、读取代码及可用范围。

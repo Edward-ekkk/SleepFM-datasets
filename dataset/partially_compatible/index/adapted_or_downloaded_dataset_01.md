@@ -107,3 +107,7 @@
 - [下颌前移器治疗前后配对 AHI](../MAD_PAIRED_PSG65/README.md) 65 名成人的治疗前后 AHI 均可读取，公开附件仅有研究指标和字段说明。
 
 - [跨队列 PSG 通道与参数字典](../HARMONIZED_PSG_SCHEMA_21090107/README.md) 作者的原始适配材料，覆盖八个队列。
+
+- [喀麦隆雅温得中央医院 · 便携四通道监测](../YAOUNDE_YCH_OSAHS/README.md) 359 人总表包含 111 人监测子表，公开整夜指标缺少四路波形和人工事件时间。
+- [POSA 围手术期队列 · 同夜鼻压与独立血氧仪](../POSA_HSAT_ODI/README.md) 公开表含 609 人的 AHI 和 ODI，未提供逐时信号或逐事件评分。
+- [法国 COBRA 重症哮喘队列 · 鼻压与口部热敏](../COBRA_EMBLETTA_ASTHMA/README.md) 同夜采集鼻压、口部热敏、胸带、腹带和血氧，原附件只给分组的整夜指标。
