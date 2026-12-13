@@ -3,12 +3,16 @@
   "folder_id": "ASPEN_7",
   "title": "ASPEN wearable sleep recordings",
   "tier": "partially_compatible",
-  "entry_kind": "reviewed_source",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/ASPEN_7/README.md",
   "source_urls": [
-    "https://doi.org/10.6084/m9.figshare.33399838"
+    "https://doi.org/10.6084/m9.figshare.33399838",
+    "https://doi.org/10.6084/m9.figshare.33399838.v1",
+    "https://doi.org/10.3390/sci8090233",
+    "https://doi.org/10.26183/j6by-k507"
   ],
   "reason_labels": [
+    "6 对 WFDB 波形与头部完整匹配，可做穿戴质控。发布编号 005 与 007 波形重复；缺参考 PSG 和人工事件。",
     "包含别名/重复发布，不能计新增记录"
   ],
   "historical_quality_candidates": 0,
@@ -27,7 +31,7 @@
     }
   ],
   "schema": "dataset_source_card_v1",
-  "catalog_updated_date": "2026-12-06",
+  "catalog_updated_date": "2026-12-13",
   "review_date_is_not_reverification": true,
   "prior_evidence": [
     {
@@ -96,5 +100,15 @@
       ],
       "canonical_work_id": "PRIMARY-ASPEN_FIGSHARE33399838"
     }
-  ]
+  ],
+  "latest_review": {
+    "date": "2026-12-13",
+    "round": "catalog/two_tier/round053",
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false,
+    "evidence": [
+      "catalog/two_tier/round053/pair_audit.json",
+      "catalog/two_tier/round053/public_readback.json"
+    ]
+  }
 }

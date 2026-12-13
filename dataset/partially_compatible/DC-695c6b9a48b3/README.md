@@ -1,5 +1,7 @@
 # <b>Towards a Wearable Polysomnography Approach: A Dataset of Key Physiology and Body Position Metrics Validated Against In-Laboratory Polysomnography</b>
 
+**同一 Figshare 版本的索引入口。** 7 个发布编号里有 6 对有效 WFDB 文件，完整读取和实验资格见 [ASPEN 主来源](../ASPEN_7/README.md)。本页贡献独立夜数为 0。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

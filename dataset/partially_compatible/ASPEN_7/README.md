@@ -1,5 +1,23 @@
 # ASPEN wearable sleep recordings
 
+**可用于穿戴设备信号质控。** 在 Figshare v1 的 7 个编号中，6 对 WFDB 记录头和波形通过完整校验，合计 59.80 小时。作者保留了部分传感器接触不良、调整设备和身体移动造成的干扰，未提供这些干扰的时间标记。正式的呼吸事件监督准入为 0 夜。[作者论文的采集与处理方法](https://doi.org/10.3390/sci8090233) · [公开原件](https://doi.org/10.6084/m9.figshare.33399838.v1)
+
+| 发布编号 | 原头声明时长（小时） | 实际波形（小时） | 配对检查 | 下载 |
+|---|---:|---:|---|---|
+| G-ID001 | 9.86 | 9.86 | 通过 | [头](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID001.hea) · [波形](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/aspen-wearable-figshare-v1/G-ID001.dat) |
+| G-ID002 | 8.17 | 8.17 | 通过 | [头](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID002.hea) · [波形](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/aspen-wearable-figshare-v1/G-ID002.dat) |
+| G-ID003 | 8.31 | 8.31 | 通过 | [头](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID003.hea) · [波形](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/aspen-wearable-figshare-v1/G-ID003.dat) |
+| G-ID004 | 8.96 | 8.96 | 通过 | [头](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID004.hea) · [波形](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/aspen-wearable-figshare-v1/G-ID004.dat) |
+| G-ID005 | 12.46 | 11.46 | 与 007 的波形字节完全相同，与 005 头不符 | [头](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID005.hea) · [波形](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID005.dat) |
+| G-ID006 | 13.04 | 13.04 | 通过 | [头](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID006.hea) · [波形](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/aspen-wearable-figshare-v1/G-ID006.dat) |
+| G-ID007 | 11.46 | 11.46 | 通过 | [头](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID007.hea) · [波形](https://raw.githubusercontent.com/Edward-ekkk/SleepFM-datasets/verified-original-files-20261210-04/ASPEN_7/G-ID007.dat) |
+
+**采集与信号。** 作者招募了 7 名已诊断睡眠呼吸暂停的成年男性，在阿德莱德的睡眠实验室同步使用 ASPEN 衣带和临床 PSG。衣带采集两路弹性位移、单导 ECG、三轴加速度和皮肤温度，发布帧率为 100 Hz。皮温为重采样数据。作者移除了首尾准备和拆卸段，保留中间的干扰。公开包不含配套 Compumedics PSG 或人工呼吸事件。两路位移的独立胸部与腹部位置未获文件证实，皮温也未测量气流。[大学资料与访问说明](https://doi.org/10.26183/j6by-k507)
+
+**如何读取。** 下载表格中同一行的 `.hea` 和 `.dat`，保持发布文件名。运行 `python read_wfdb.py 下载目录 G-ID007` 核对完整字节、帧数、七列首样本和七列 WFDB 校验和。可用 `read_span(目录, "G-ID007", 0, 6000)` 读取首 60 秒的校准数值和物理单位。原头内部使用另一组文件名，导出信号列没有文字名称。读取器按文件列顺序和各列增益、基线换算，遇到不匹配的 005 将拒绝生成波形，避免把同一波形分配给两人。[读取代码](read_wfdb.py) · [逐条结果](../../catalog/two_tier/round053/pair_audit.json)
+
+**归档与版本。** 本次补齐了 5 个 DAT 和 9 个作者说明文件，新增 243,624,464 字节。加上此前归档的 9 个原始路径，23 个文件名均可从 GitHub 匿名下载，合计 22 份不同内容。大学的同名 ZIP 在本次下载时返回 HTTP 403，其内部文件身份仍待核实。本页读取结论对应作者的 Figshare v1。原件按 CC BY 4.0 署名复用，保留作者字节。[全部 23 个文件、作者、许可与校验值](ORIGINALS.json) · [本次 Release](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/aspen-wearable-figshare-v1) · [匿名回读结果](../../catalog/two_tier/round053/public_readback.json)
+
 <!-- verified-originals-wave-4 -->
 ## 原件逐文件下载 · 第 4 批
 
@@ -30,7 +48,7 @@ Ben Brandwood et al. ASPEN wearable sleep recordings, Figshare v1, doi:10.6084/m
 | 项目 | 当前记录 |
 |---|---|
 | 来源标识 | `ASPEN_7` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
 | 尚缺条件 | 包含别名/重复发布，不能计新增记录 |
 | 历史质量候选 | 0 条；不等于最终准入数量 |
 | 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |

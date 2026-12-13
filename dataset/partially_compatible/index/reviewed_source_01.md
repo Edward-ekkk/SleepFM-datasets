@@ -115,7 +115,6 @@
 | [aryanguptacsvtu/Health-Sensing](../SOURCE_aryanguptacsvtu_Health-Sensing/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [aSAGA retrospective-validation cohorts](../PRIMARY-ASAGA_14362/README.md) | 来源或模型适配证据未完成核查 |
 | [ASHMEET555/AI-for-Health-](../SOURCE_ASHMEET555_AI-for-Health-/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [ASPEN wearable sleep recordings](../ASPEN_7/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Assessing the Severity of Sleep Apnea Syndrome Based on Ballistocardiogram (BCG)](../BCG136/README.md) | 来源或模型适配证据未完成核查 |
 | [Association between Arterial Hypertension and Laboratory Markers, Body Composition, Obstructive Sleep Apnea and Autonomic Parameters in Obese Patients](../FIGSHARE_23702024/README.md) | 来源或模型适配证据未完成核查 |
 | [Association Between Circadian Rhythm Sleep Disorder and Noninfectious Uveitis: A Retrospective Cohort Study](../DC-e44bb079e2e1/README.md) | 来源或模型适配证据未完成核查 |
@@ -155,3 +154,5 @@
 | [bharathh1510/Sleep_Stage_Analysis](../bharathh1510_Sleep_Stage_Analysis/README.md) | 通道不齐或没有四通道发布证据 |
 | [BIDSLabUMass/SLAMSS-IFS](../GITHUB-BIDSLabUMass_SLAMSS-IFS/README.md) | 来源或模型适配证据未完成核查 |
 - [西北大学胸骨上切迹无线传感器与同夜 PSG](../NORTHWESTERN_WIRELESS_MA_SLEEP/README.md) 同夜双气流与胸腹传感器，原件需申请。
+- [睡眠呼吸暂停患者的吞咽压力统计表](../OSA_SWALLOW_PRESSURE_TABLES_20014363/README.md) 22 名睡眠呼吸暂停患者接受吞咽检查和测压。公开附件为 6 张 XLS 表，研究的压力指标描述吞咽时的咽与食管收缩。没有公开的整夜呼吸事件配对波形。
+- [脊髓损伤患者呼吸肌训练与夜间呼吸的综述附件](../SCI_RESP_MUSCLE_REVIEW_33071105/README.md) 作者对 6 项既有研究作范围综述。公开的 5 个 DOCX 是该综述的附件，无法从中取得独立受试者的原始整夜记录。
