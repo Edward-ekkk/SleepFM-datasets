@@ -1,5 +1,13 @@
 # Sleep PPG43：儿童 PPG 与口鼻压力片段
 
+## 原件下载
+
+[下载 sleepData.mat](<https://ndownloader.figshare.com/files/12209393>)
+
+作者 MAT 含 43 个儿童片段及伪影标记，适合儿童 PPG 信号质量研究。
+
+[发布方原始记录（可能需要浏览器打开）](<https://figshare.com/articles/dataset/sleepData_mat/6683807>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

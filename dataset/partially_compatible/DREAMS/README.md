@@ -1,5 +1,13 @@
 # DREAMS Apnea · 比利时睡眠呼吸暂停子集
 
+## 原件下载
+
+[DatabaseApnea.rar：12 夜 EDF 和专家呼吸事件](<https://zenodo.org/records/2650142/files/DatabaseApnea.rar?download=1>)
+
+DREAMS 的 Apnea 子库含 12 夜四路实测信号及 4,058 条专家事件，鼻气流传感器类型未证实。作者列出 CC BY-NC-ND 3.0 条款。
+
+[原发布许可](<https://zenodo.org/records/2650142/files/Dreams%20License.txt?download=1>) · [发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/2650142>) · [项目文件清单或核查记录](<../../catalog/event2000/evidence/dreams_apnea_archive_inventory.json>)
+
 **分类为部分符合。** 比利时沙勒罗瓦睡眠实验室以 MEDATEC Brainnet 设备整夜采集，由专家判读呼吸事件。以下数据只涵盖 Apnea 子集。[采集手册](https://zenodo.org/records/2650142/files/The%20DREAMS%20Databases%20and%20Assessment%20Algorithm.pdf?download=1#page=29)
 
 **原始文件确认 12 夜均有四个实测通道和人工呼吸事件。** EDF 中的 `NAF1` 为鼻气流，`SAO2` 为血氧，`VTH`、`VAB` 分别为胸腹努力。作者手册的简表漏列血氧，气流传感器原理仍未核实。12 份不同 EDF 共记录 104.025 小时，包含 4,058 条专家事件，其中阻塞性暂停 2,079 条、混合性暂停 405 条、中枢性暂停 134 条、低通气 1,440 条。这是原始记录时长，尚未扣除低质量和未监督时段。[原始文件核查](../../catalog/event2000/evidence/dreams_all12_unmodified_native_QC.json) · [作者下载页](https://zenodo.org/records/2650142)

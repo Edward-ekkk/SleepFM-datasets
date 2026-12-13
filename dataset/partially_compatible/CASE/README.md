@@ -1,5 +1,13 @@
 # CASE — original physiological recordings and continuous emotion ratings
 
+## 原件下载
+
+[CASE_full.zip 作者原始研究包](<https://ndownloader.figshare.com/files/16260497>)
+
+公开多导生理信号及情绪摇杆评分。已对 3 人的八路生理实测核查，摇杆时间不均匀。未提供 SpO₂ 或睡眠呼吸事件。
+
+[Figshare 作者发布元数据](<https://api.figshare.com/v2/collections/4260668/articles>) · [发布方原始记录（可能需要浏览器打开）](<https://doi.org/10.6084/m9.figshare.c.4260668.v1>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

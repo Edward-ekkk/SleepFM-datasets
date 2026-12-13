@@ -1,5 +1,13 @@
 # PSG-Audio
 
+## 原件下载
+
+[雅典 V3 第一组记录的第1个原始 EDF 分段](<https://china.scidb.cn/download?fileId=61a0ca3f89f14b48842cf1ef>)
+
+同一夜分为多个 EDF，需要同时下载同组其余分段和匹配的人工 RML 评分。V3 文件目录可配出287个记录编号；原件可能有床旁音频和临床字段。
+
+[同组的原始 RML 评分](<https://china.scidb.cn/download?fileId=61a0ca3f89f14b48842cee7f>) · [发布方说明](<https://doi.org/10.11922/sciencedb.00345>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/downloads/athens_isleeps/athens_v3.md>)
+
 [逐组点击下载 EDF 与 RML：V3](../../catalog/cloud_archive/downloads/athens_isleeps/athens_v3.md) · [旧版已核子集](../../catalog/cloud_archive/downloads/athens_isleeps/athens_legacy.md)。
 
 [作者 ScienceDB 数据门户](https://doi.org/10.11922/sciencedb.00345) · [下载一个原始 EDF 分段](https://china.scidb.cn/download?fileId=60704c3beec2af7e8d0033e1)。同一夜需要取齐该次采集的各 EDF 分段及匹配的 RML 人工评分。

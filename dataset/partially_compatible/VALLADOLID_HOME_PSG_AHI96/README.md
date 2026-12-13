@@ -1,5 +1,13 @@
 # 巴利亚多利德居家双气流 PSG 与 96 人配对 AHI
 
+## 原件下载
+
+[下载补充工作簿 1（XLSX）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7093547.1/41598_2020_62223_MOESM1_ESM.xlsx>)
+
+三个工作簿提供每人的参考 AHI 和作者估计。整夜双气流波形及逐事件评分未随表公开。
+
+[补充工作簿 2](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7093547.1/41598_2020_62223_MOESM2_ESM.xlsx>) · [补充工作簿 3](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7093547.1/41598_2020_62223_MOESM3_ESM.xlsx>) · [发布方说明](<https://doi.org/10.1038/s41598-020-62223-4>)
+
 **部分符合。** 同夜双气流、胸腹带和血氧有方法学证据，公开附件限于每人参考 AHI 和作者模型估计。
 
 研究人员为成人在家安装 Embletta MPR 与 ST+。同一晚同步记录了鼻压、口部热敏气流、独立胸腹呼吸感应带和指脉氧。一位受训专家按 AASM 2012 规则人工评分。研究最终纳入 239 人，其中 143 人用于建模，96 人用于测试。[采集、评分和样本筛选](https://pmc.ncbi.nlm.nih.gov/articles/PMC7093547/)

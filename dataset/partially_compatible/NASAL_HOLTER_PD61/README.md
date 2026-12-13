@@ -1,5 +1,13 @@
 # 帕金森病研究：居家 Nasal Holter 长时鼻压
 
+## 原件下载
+
+[对照记录 snifferdata_C01.csv](<https://raw.githubusercontent.com/michalandelman/PD-classification-data/043a35e604c7fc79724ce91c1288f9084f552434/Control/snifferdata_C01.csv>)
+
+作者开放61人长时佩戴式原始 CSV，含鼻压、温度字段、体动和时间。温度字段未证实为独立口鼻热敏气流；缺胸腹、血氧和人工暂停/低通气起止。
+
+[发布方说明](<https://github.com/michalandelman/PD-classification-data>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 **部分符合。** 作者公开了 28 名帕金森病患者和 33 名对照的 61 个原始 CSV。佩戴者在门诊装好设备后照常生活约 24 小时。采集器以鼻导管连接压力传感器，同时测量体动。61 个原件全部从作者固定版本读回，合计 1,919,384,041 字节。[论文](https://doi.org/10.1038/s43856-024-00660-2) · [作者数据目录](https://github.com/michalandelman/PD-classification-data/tree/043a35e604c7fc79724ce91c1288f9084f552434)
 
 | 项目 | 可以确认什么 |

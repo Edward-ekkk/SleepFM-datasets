@@ -1,5 +1,13 @@
 # Infivision ET1000 — 健康呼吸EIT示例
 
+## 原件下载
+
+[含屏息段的 EIT 原始测量 Healthy_Lung_Breate_Hold.mes](<https://zenodo.org/records/18363391/files/Healthy_Lung_Breate_Hold.mes?download=1>)
+
+两份原始 MES 各含 6,000 帧电阻抗测量，可测试成像设备读取；缺四路 PSG、临床呼吸事件和独立人数证明。
+
+[作者目录另列的正常呼吸 MES](<https://zenodo.org/records/18363391/files/Healthy_Lung.mes?download=1>) · [发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/18363391>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

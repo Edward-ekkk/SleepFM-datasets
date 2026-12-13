@@ -1,5 +1,13 @@
 # Synchronized overnight PSG-radar dataset for 60 participants
 
+## 原件下载
+
+[作者发布的 PolysomnographyDataset_912_d230426.mat](<https://ndownloader.figshare.com/files/62900329>)
+
+ScienceDB 有60个同步雷达/PSG 参考 MAT；作者 Figshare 的34个已与其中的同名文件匹配。参考结构有腹带、分期和呼吸事件，缺实测气流、胸带、血氧。
+
+[同一文件在 ScienceDB 的地址](<https://china.scidb.cn/download?fileId=fb4c98cd2dd221cf0ba2f1d44ea0c29d>) · [发布方说明](<https://www.scidb.cn/detail?dataSetId=4d3cecbb86504334829bd31142a6732f>) · [项目文件清单或核查记录](<../../catalog/two_tier/round080/radar_downloads.json>)
+
 [逐文件选择 ScienceDB、Figshare 或已有 GitHub 镜像](../../catalog/cloud_archive/downloads/radar.md)。
 
 [60 个 MAT 的作者下载地址、大小与 MD5](../../catalog/two_tier/round080/radar_downloads.json) · [GitHub 已镜像的一份 MAT](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/psg-radar-reference-20261214)。两版 60 个原件的名称、大小及发布方 MD5 逐个相同，一版共 38.59 GB。

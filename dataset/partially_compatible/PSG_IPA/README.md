@@ -1,5 +1,13 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+## 原件下载
+
+[呼吸评分组 SN1_Respiration.edf 原始 PSG](<https://physionet.org/files/psg-ipa/1.0.0/Resp_events/PSG/SN1_Respiration.edf>)
+
+呼吸评分组5夜有专家呼吸事件；多位评分者对应同一记录。另设 EEG 觉醒与肢体运动材料。部分通道的可用覆盖限制整夜训练。
+
+[同夜评分者1的人工呼吸事件](<https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer1.edf>) · [发布方说明](<https://physionet.org/content/psg-ipa/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- public-historical-migration -->
 补归档已匿名逐件回读，共 4 条原始文件路径、4 份不同内容。本次补件含作者的两个查看器配置及两个文件索引。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-psg_ipa)
 <!-- /public-historical-migration -->

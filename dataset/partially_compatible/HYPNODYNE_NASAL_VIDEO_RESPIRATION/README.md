@@ -1,5 +1,13 @@
 # Hypnodyne 的鼻部热敏、视频呼吸与真实运动干扰示例
 
+## 原件下载
+
+[同段鼻部热敏与视频呼吸原始 EDF 压缩包](<https://hypnodynecorp.com/downloads/nasal-v-test-20251124004903.zip>)
+
+厂商示例含左右鼻孔热敏和视频估计的呼吸，另有约十小时记录及血氧样例包；没有专家逐事件标签，示例之间不视为同夜四路。
+
+[长时鼻部传感器记录](<https://hypnodynecorp.com/downloads/nasalv-10hrs.zip>) · [独立血氧样例](<https://hypnodynecorp.com/downloads/Hypnodyne_sample_files_oximetry.zip>) · [发布方原始记录（可能需要浏览器打开）](<https://hypnodynecorp.com/ncrs.php>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 **部分符合。** 可研究同段热敏气流与视频呼吸的差异，以及人在画面中移动或离开后的视频信号变化。发布方未给出逐段掉线、削顶或人工暂停/低通气标签，也未说明可核对的独立参与者人数。新增事件监督原始夜 0。[视频呼吸示例](https://hypnodynecorp.com/ncrs.php) · [鼻部传感器原理](https://hypnodynecorp.com/azdiff.php)
 
 | 作者原包 | 包内可读信号与时长 | 可以回答的问题 |

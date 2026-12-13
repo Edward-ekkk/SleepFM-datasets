@@ -1,5 +1,13 @@
 # EITprocessing 健康志愿者采集（Dräger、Sentec、Timpel）
 
+## 原件下载
+
+[三种 EIT 设备原生导出文件目录](<https://zenodo.org/records/17423608>)
+
+健康志愿者的 Dräger、Sentec 和 Timpel 三种设备提供 EIT 原生导出，包含实采运动伪迹。作者目录给出文件和 MD5。Sentec 和 Timpel 样例可从 Zenodo 读取。Dräger pressure-pod 文件的 Zenodo 请求返回 403，已从项目 Releases 完整读回 5,784,240 字节，SHA-256 与归档一致。这批记录缺整夜四通道和人工临床呼吸事件。
+
+[Sentec ZRI 示例](<https://zenodo.org/records/17423608/files/sentec_healthy_volunteer_1a.zri?download=1>) · [Timpel TXT 示例](<https://zenodo.org/records/17423608/files/timpel_healthy_volunteer_1.txt?download=1>) · [本库原件镜像：Dräger 20 Hz pressure-pod BIN，匿名整件 SHA-256 已核](<https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-01/draeger_20Hz_healthy_volunteer_pressure_pod.bin>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 ## 下载与恢复
 
 本次归档包含6 个 Dräger、4 个 Sentec 和 2 个 Timpel 设备导出。文件名、字节数、SHA-256 和逐文件下载地址见[恢复清单](ORIGINALS_SOURCE_DOWNLOAD.json)。[GitHub Release](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/originals-20261210-01)

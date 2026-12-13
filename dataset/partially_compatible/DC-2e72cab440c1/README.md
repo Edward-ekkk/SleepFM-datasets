@@ -1,5 +1,13 @@
 # Respiration and swallowing — Xu et al. 2024 supplements
 
+## 原件下载
+
+[S1 呼吸与吞咽研究参数表（PDF）](<https://ndownloader.figshare.com/files/48294823>)
+
+作者附件是两份 PDF 参数表，不含连续波形或睡眠呼吸事件。
+
+[Figshare 作者发布元数据](<https://api.figshare.com/v2/articles/26524717/versions/1>) · [发布方原始记录（可能需要浏览器打开）](<https://asha.figshare.com/articles/dataset/Coordination_between_respiration_and_swallowing_Xu_et_al_2024_/26524717/1>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：仅参数表、汇总表或派生数据。**
 

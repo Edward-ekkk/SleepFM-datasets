@@ -1,5 +1,13 @@
 # 节律与自由呼吸：Sleepsense 呼吸带和心搏间期
 
+## 原件下载
+
+[resp_hrvb.txt 呼吸带处理序列](<https://zenodo.org/api/records/23820925/files/resp_hrvb.txt/content>)
+
+作者 6 个文件中有 184 个呼吸会话和 208 个 RR 会话，另提供 RR 原始工作簿。部分会话缺测，没有睡眠呼吸事件与四通道。
+
+[RR 原始工作簿](<https://zenodo.org/records/23820925/files/raw_data_RSA.xlsx?download=1>) · [发布方说明](<https://zenodo.org/records/23820925>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

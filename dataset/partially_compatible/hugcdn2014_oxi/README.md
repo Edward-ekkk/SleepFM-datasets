@@ -1,5 +1,13 @@
 # APNEA HRV+SPO2 DATASET
 
+## 原件下载
+
+[HuGCDN2014-OXI.zip：医院队列的公开血氧与心率资料](<https://data.mendeley.com/public-files/datasets/cdxs63gdzc/files/e6438bb1-d143-483e-b159-e488ca6302af/file_downloaded>)
+
+公开为 83 人的 ECG／血氧资料与按分钟标记，已有样例读取到 RR 间期和血氧序列。医院母库另有气流，此公开子集缺同步四路与逐事件起止。
+
+[发布方说明](<https://data.mendeley.com/datasets/cdxs63gdzc/1>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

@@ -1,5 +1,13 @@
 # Nasal Holter97：约 24 小时的双鼻孔压力记录
 
+## 原件下载
+
+[原始全天双鼻孔压力 subj_001/All.mat](<https://raw.githubusercontent.com/TimnaSoroka/identification_paper/123c457b696247e0052fb8bbba3821815270ec6a/subj_001/All.mat>)
+
+作者目录97人，139份全天 MAT 含复测；sleep 文件是原记录中的片段。约24小时连续鼻压，缺血氧、双带和人工呼吸事件。
+
+[发布方说明](<https://github.com/TimnaSoroka/identification_paper>) · [项目文件清单或核查记录](<../../catalog/two_tier/round007/NASAL_HOLTER_download_manifest.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

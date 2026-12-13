@@ -1,5 +1,13 @@
 # Controlled CPAP pressure, flow and circumference
 
+## 原件下载
+
+[第 1 位参与者 0 cmH₂O 正常呼吸 CSV](<https://physionet.org/files/pressure-flow-circum-cpap/1.0.0/raw-data/01/CPAP2022_Subjecct1_0cmH2O_norm.csv>)
+
+公开受控 CPAP 下的压力、气流和动态胸腹围度，部分本地试读出现非单调时钟。缺整夜睡眠事件监督。
+
+[发布方说明](<https://physionet.org/content/pressure-flow-circum-cpap/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

@@ -1,5 +1,13 @@
 # AERATION 2024 — pressure, airflow and independently clocked devices
 
+## 原件下载
+
+[原始压力与气流 CSV（Subject1_FEM_raw）](<https://physionet.org/files/respiratory-heartrate-dataset/1.0.0/PQ_rawData/Subject1_FEM_raw.csv>)
+
+发布呼吸操作实验的原始及处理后导出。项目核过 3 人各一项试验。该实验未提供整夜四通道与人工睡眠呼吸事件。
+
+[发布方说明](<https://physionet.org/content/respiratory-heartrate-dataset/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

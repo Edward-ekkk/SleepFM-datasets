@@ -1,5 +1,13 @@
 # GUARDIAN phase 0 — measured thermal airflow, radar, ECG and heart sounds
 
+## 原件下载
+
+[11 人雷达生命体征及参考波形 ZIP](<https://ndownloader.figshare.com/files/17357702>)
+
+265 段雷达与实测热敏气流等参考信号，另有心音及质量分级；缺整夜四通道和人工呼吸暂停时间。
+
+[发布方原始记录（可能需要浏览器打开）](<https://figshare.com/articles/dataset/9691544>)
+
 ## 原件归档 · 2026-12-10 第二批
 
 一个完整的原始 ZIP，含 11 名参与者的 265 段记录。本批收录 1 份不同内容，共 583,572,264 字节。此版本在出版方登记的 DOI 元数据中明确采用 CC BY 4.0，补全了早期 Figshare 接口缺失的许可字段。[版本许可记录](https://api.datacite.org/dois/10.6084/m9.figshare.9691544.v1)

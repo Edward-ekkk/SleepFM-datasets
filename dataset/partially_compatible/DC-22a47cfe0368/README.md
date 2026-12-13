@@ -1,5 +1,13 @@
 # Para-handcycling — N-of-1 physiological recordings
 
+## 原件下载
+
+[20230714.zip 手摇车训练 HDF 原包](<https://zenodo.org/api/records/23168228/files/20230714.zip/content>)
+
+实测胸腹呼吸与血氧记录，已有 1 人 3 段 HDF 的核查，时间轴有真实间隙。研究未发布与这些时段对应的气流与临床睡眠事件。
+
+[发布方说明](<https://zenodo.org/records/23168228>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

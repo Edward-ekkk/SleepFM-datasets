@@ -1,5 +1,13 @@
 # TexHype — textile respiration sensor originals
 
+## 原件下载
+
+[作者 GitLab 数据包（ZIP）](<https://git.silicon-austria.com/api/v4/projects/701/repository/files/TexHype_Dataset_Final.zip/raw?ref=9ae19cc3a2fba6ccd9385b39fb8a1b7a8961eaa3>)
+
+含 5 人的 10 份坐姿及站姿呼吸带记录。保留作者原始设备时钟。
+
+[发布方说明](<https://git.silicon-austria.com/ELS/texhype_respiratory_rate_dataset>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

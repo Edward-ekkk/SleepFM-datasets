@@ -1,5 +1,13 @@
 # SONATA — paired medical and wearable device exports
 
+## 原件下载
+
+[SONATA.zip 音乐诱发生理数据](<https://zenodo.org/records/22641079/files/SONATA.zip?download=1>)
+
+音乐条件下的多模态生理导出，已核 3 个参与者与曲目组合的 33 份 CSV。500 Hz 为作者重采样。没有整夜睡眠事件。 作者完整 ZIP 为 2,369,336,482 字节。官网直链与 API 均实际返回一致 ZIP 文件头。
+
+[作者 API 备用下载](<https://zenodo.org/api/records/22641079/files/SONATA.zip/content?download=1>) · [已核对的呼吸 CSV 样例（1.25 MB 项目镜像）](<https://media.githubusercontent.com/media/Edward-ekkk/SleepFM-datasets/dc4f39130812850844a321ed7dcb3de301f90a40/dataset/partially_compatible/DC-6de02f22ce1c/data/1/Song1/Medicom/RESP_medicom_1_S1.csv>) · [发布方说明](<https://zenodo.org/records/22641079>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

@@ -1,5 +1,13 @@
 # DriveDB — Stress Recognition in Automobile Drivers
 
+## 原件下载
+
+[18 段驾驶记录的 WFDB 信号与头文件目录](<https://physionet.org/files/drivedb/1.0.0/>)
+
+驾驶压力实验含呼吸、ECG 等监护信号；18 段中的两条五路信号完全相同。缺整夜 PSG 及临床呼吸事件。
+
+[驾驶记录波形示例](<https://physionet.org/files/drivedb/1.0.0/drive01.dat>) · [同一波形的 WFDB 头](<https://physionet.org/files/drivedb/1.0.0/drive01.hea>) · [发布方说明](<https://physionet.org/content/drivedb/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

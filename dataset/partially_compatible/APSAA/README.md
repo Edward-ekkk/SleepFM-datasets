@@ -1,5 +1,13 @@
 # Audio-Polygraphy Dataset for Sleep Apnea Analysis
 
+## 原件下载
+
+[作者完整 APSAA.zip](<https://zenodo.org/api/records/14096541/files/APSAA.zip/content>)
+
+32 夜同步音频与呼吸监测，含鼻压、热敏、血氧、胸腹努力及人工事件文件。缺逐夜人工睡眠时长和发布方临床 AHI。
+
+[发布方说明](<https://zenodo.org/records/14096541>) · [项目文件清单或核查记录](<../../experiment_ready/event2000_apsaa_b001/official_archive_validation.json>)
+
 [作者完整 ZIP，3.93 GB](https://zenodo.org/records/14096541/files/APSAA.zip?download=1) · [原件校验](../../experiment_ready/event2000_apsaa_b001/official_archive_validation.json) · [二次分析代码与汇总表的 GitHub 镜像](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/apsaa-temporal-compaction-software-v1.0.0)。公开转发整套临床数据须取得[作者书面同意](https://zenodo.org/records/14096541)。
 
 <!-- task-usability-current -->

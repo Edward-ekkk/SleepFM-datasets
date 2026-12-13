@@ -1,5 +1,13 @@
 # Millimeter-wave vital sensing with reference — 全部24人48条件
 
+## 原件下载
+
+[静息／屏息原件示例：VS01_Apnea.mat](<https://dataverse.csuc.cat/api/access/datafile/403514>)
+
+24 人、48 个静息或屏息条件下的毫米波雷达与监护仪参考导出；有呼吸和脉搏信号，缺整夜 PSG 四通道和人工呼吸事件。
+
+[同次监护仪参考 MAT](<https://dataverse.csuc.cat/api/access/datafile/403463>) · [发布方说明](<https://dataverse.csuc.cat/dataset.xhtml?persistentId=doi:10.34810/DATA2962>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

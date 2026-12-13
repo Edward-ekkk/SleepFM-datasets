@@ -1,5 +1,13 @@
 # HAPP — High-Altitude Pilot Physiological Monitoring Dataset
 
+## 原件下载
+
+[一份原作者监护参数 CSV](<https://ndownloader.figshare.com/files/57303830>)
+
+高空飞行监测包中每人一个 CSV，含设备计算的呼吸率等参数，缺气流波形和人工睡眠事件。
+
+[全部 20 个 CSV 的作者文件清单（JSON 内的 download_url）](<https://api.figshare.com/v2/articles/29947679/versions/1>) · [发布方原始记录（可能需要浏览器打开）](<https://figshare.com/articles/dataset/High-Altitude_Pilot_Physiological_Monitoring_Dataset_Respiratory_Performance_and_SpO_Analysis/29947679/1>)
+
 ## 原件归档 · 2026-12-10 第二批
 
 20 份已发布的参数 CSV，每人一份，呼吸率为监护设备输出。本批收录 20 份不同内容，共 6,771,096 字节。此版本在出版方登记的 DOI 元数据中明确采用 CC BY 4.0，补全了早期 Figshare 接口缺失的许可字段。[版本许可记录](https://api.datacite.org/dois/10.6084/m9.figshare.29947679.v1)

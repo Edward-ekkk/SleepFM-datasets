@@ -1,5 +1,13 @@
 # FDU-HSH cohort in interpretable sleep-apnea assessment study
 
+## 原件下载
+
+[华山研究图表源数据工作簿（MOESM8）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12354915.1/41467_2025_62864_MOESM8_ESM.xlsx>)
+
+34 个工作表含队列入排及实验结果。院内逐夜 PSG 和人工事件需另行申请，附件不能复跑原始波形模型。
+
+[发布方说明](<https://www.nature.com/articles/s41467-025-62864-x>) · [项目文件清单或核查记录](<PUBLISHER_SUPPLEMENT.json>)
+
 ## 已取得的公开材料（2026-12-14）
 
 华山医院的两批测试数据分别有 350 和 297 人。出版方公开的 34 页工作簿记录回顾组 327 人、前瞻组 265 人进入分析。两组分别有 21 人和 30 人因睡眠时长不足 4 小时排除，各有 2 人因未满 18 岁排除。这个图表把两组因缺通道排除的人数均列为 0。可以复算研究的入组流程；院内逐夜 PSG 和人工事件文件需另行申请。

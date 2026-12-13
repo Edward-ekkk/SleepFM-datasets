@@ -1,5 +1,13 @@
 # ASPEN wearable sleep recordings
 
+## 原件下载
+
+[G-ID001.dat 原始穿戴波形](<https://ndownloader.figshare.com/files/68077837>)
+
+7 个发布编号中 6 组波形与头文件匹配。传感器含衣带形变、心电、加速度、皮温。配套临床 PSG 和人工呼吸事件未随该包公开。
+
+[G-ID001.hea 配套记录头](<https://ndownloader.figshare.com/files/68077798>) · [Figshare 作者发布元数据](<https://api.figshare.com/v2/articles/33399838/versions/1>) · [发布方原始记录（可能需要浏览器打开）](<https://doi.org/10.6084/m9.figshare.33399838>) · [项目文件清单或核查记录](<ORIGINALS.json>)
+
 **可用于穿戴设备信号质控。** 在 Figshare v1 的 7 个编号中，6 对 WFDB 记录头和波形通过完整校验，合计 59.80 小时。作者保留了部分传感器接触不良、调整设备和身体移动造成的干扰，未提供这些干扰的时间标记。正式的呼吸事件监督准入为 0 夜。[作者论文的采集与处理方法](https://doi.org/10.3390/sci8090233) · [公开原件](https://doi.org/10.6084/m9.figshare.33399838.v1)
 
 | 发布编号 | 原头声明时长（小时） | 实际波形（小时） | 配对检查 | 下载 |

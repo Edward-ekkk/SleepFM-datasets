@@ -1,5 +1,13 @@
 # ResSleepNet four public MAT examples
 
+## 原件下载
+
+[苏州演示记录 suzhou-sleep-0001.mat](<https://raw.githubusercontent.com/zhuangzx1127/ResSleepNet/9fcfda7d7d71efbb1c71486c4a3827e69473a703/data/suzhou-sleep-0001.mat>)
+
+作者公开4份单通道演示 MAT，无法支持四通道人工呼吸事件监督。另有图表和分期预测工作簿；完整临床队列需机构及伦理审核并签订协议。
+
+[作者目录中的全部演示 MAT](<https://github.com/zhuangzx1127/ResSleepNet/tree/9fcfda7d7d71efbb1c71486c4a3827e69473a703/data>) · [作者工作簿 ZIP](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12546746.1/41467_2025_64340_MOESM8_ESM.zip>) · [发布方说明](<https://github.com/zhuangzx1127/ResSleepNet>) · [项目文件清单或核查记录](<PUBLISHER_SUPPLEMENT.json>)
+
 ## 已取得的公开材料（2026-12-14）
 
 研究公开包列出四份科学工作簿，涉及研究图表、逐时段分期及预测、实时分期和注意力权重。已核对 ZIP 中央目录，并取回第一份工作簿的完整 6,639,817 字节，核实 CRC、SHA-256 和 9 个工作表。其余三份本次只核对目录。既有四个 MAT 演示文件为单通道，完整临床原件获取受限。

@@ -1,5 +1,13 @@
 # Cardiorespiratory DB v3 — 原呼吸实验子集
 
+## 原件下载
+
+[Cardiorespiratory DB.zip 作者原包](<https://data.mendeley.com/public-files/datasets/y7vs4yby9y/files/e48f9b0b-99db-499a-acfe-6728bd865f03/file_downloaded>)
+
+原包 132 份 MAT，41 人有 RESP。部分标注单位存在冲突，缺完整四通道及人工睡眠呼吸事件。
+
+[发布方说明](<https://data.mendeley.com/datasets/y7vs4yby9y/3>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

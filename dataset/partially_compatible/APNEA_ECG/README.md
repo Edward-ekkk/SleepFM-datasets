@@ -1,5 +1,13 @@
 # Apnea-ECG Database
 
+## 原件下载
+
+[a01r.dat 四通道呼吸伴随波形](<https://physionet.org/files/apnea-ecg/1.0.0/a01r.dat>)
+
+70 条 ECG 记录中 8 条有胸带、腹带、气流和血氧伴随波形，读取 DAT 需要同名记录头。作者另发分钟标签及夜级 AHI，缺精确呼吸事件起止。
+
+[配套记录头](<https://physionet.org/files/apnea-ecg/1.0.0/a01r.hea>) · [配套分钟标注](<https://physionet.org/files/apnea-ecg/1.0.0/a01.apn>) · [发布方说明](<https://physionet.org/content/apnea-ecg/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：已有模型推理：参考、时钟或人群限制需单列。**
 

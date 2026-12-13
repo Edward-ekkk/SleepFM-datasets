@@ -1,5 +1,13 @@
 # VitalDB — 三病例CO2与SpO2部分模态试读
 
+## 原件下载
+
+[下载一条 VitalDB 术中监护轨迹](<https://api.vitaldb.net/c39466fa9b7f231e1f26cdccb8ccf8fbde782459>)
+
+官方接口按轨迹 ID 返回监护时序，可从轨迹索引选择病例和通道。CO₂ 及 SpO₂ 是术中记录，没有整夜睡眠人工呼吸事件真值。
+
+[官方轨迹索引](<https://api.vitaldb.net/trks>) · [发布方说明](<https://vitaldb.net/dataset/>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

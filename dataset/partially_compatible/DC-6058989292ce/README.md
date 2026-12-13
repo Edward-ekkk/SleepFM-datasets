@@ -1,5 +1,13 @@
 # Gdańsk Respiratory Rhythm Phases Classification
 
+## 原件下载
+
+[acc_cough.csv 原始波形样例（项目镜像）](<https://media.githubusercontent.com/media/Edward-ekkk/SleepFM-datasets/dc4f39130812850844a321ed7dcb3de301f90a40/dataset/partially_compatible/DC-6058989292ce/data/inode_acc/raw/acc_cough.csv>)
+
+作者发布了加速度或张力计采集的呼吸运动波形，以及配套的呼吸相位标签。学校的整包下载入口本次返回浏览器验证页。已从项目镜像完整下载全部 46 份原始 CSV 和 46 份标签 TXT，共 13,851,383 字节，逐文件长度和 SHA-256 都与作者 ZIP 的归档记录一致。相位标签对时仍有疑点，且缺少人工睡眠呼吸事件。
+
+[按组下载全部 46 份 CSV 和 46 份标签](<../../catalog/cloud_archive/downloads/gdansk.md>) · [发布方说明](<https://doi.org/10.34808/ray2-4g53>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 
@@ -10,7 +18,7 @@
 
 **部分符合：46 组原始传感器/标签文件均可读；原始波形与相位标签的时间支持仍须核实，不能直接用于 TimeBase 呼吸事件训练。**
 
-[大学原始仓库](https://mostwiedzy.pl/en/open-research-data/respiratory-rythm-phases-classifiction-dataset,40910301641618-0) · DOI 10.34808/ray2-4g53 · [论文](https://doi.org/10.1038/s41597-025-04625-5)。CC0；本轮官方文件可以直接下载，替代此前访问失败状态。
+[大学原始仓库](https://mostwiedzy.pl/en/open-research-data/respiratory-rythm-phases-classifiction-dataset,40910301641618-0) · DOI 10.34808/ray2-4g53 · [论文](https://doi.org/10.1038/s41597-025-04625-5)。CC0；首次归档时已从学校取得整包；本次复核的可用下载入口见页首。
 
 | 项目 | 实际核查 |
 |---|---|

@@ -1,5 +1,13 @@
 # 巴西坎皮纳斯大学 FOSQ-10 与 PSG 汇总
 
+## 原件下载
+
+[下载大学资料库原始临床表（ZIP）](<https://redu.unicamp.br/api/access/dataset/:persistentId/?persistentId=doi:10.25824/REDU/NNUOR6&format=original>)
+
+包内有作者 XLSX，涵盖 182 名接受 PSG 检查的参与者，包括问卷和睡眠临床变量。未附原始 PSG 波形。
+
+[发布方说明](<https://doi.org/10.25824/REDU/NNUOR6>)
+
 **部分符合。** 182 名接受多导睡眠检查的受试者同时完成了睡眠功能与嗜睡问卷。研究按 AASM 评分。大学资料库发布了葡萄牙语变量说明和个体级临床原表。[原数据集](https://doi.org/10.25824/REDU/NNUOR6) · [研究方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC11295562/)
 
 | 原表字段 | 有数值的行 | 用途 |

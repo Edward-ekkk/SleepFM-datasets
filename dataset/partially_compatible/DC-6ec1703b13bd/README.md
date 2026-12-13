@@ -1,5 +1,13 @@
 # BIDMC PPG and Respiration Dataset
 
+## 原件下载
+
+[bidmc01.dat ICU 原始监护信号](<https://physionet.org/files/bidmc/1.0.0/bidmc01.dat>)
+
+53 段 ICU 短记录，提供阻抗呼吸、心电、脉搏波及人工呼吸标记等。缺独立气流、胸腹双带及人工睡眠暂停起止。
+
+[配套记录头](<https://physionet.org/files/bidmc/1.0.0/bidmc01.hea>) · [人工呼吸标记](<https://physionet.org/files/bidmc/1.0.0/bidmc01.breath>) · [发布方说明](<https://physionet.org/content/bidmc/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

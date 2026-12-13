@@ -1,5 +1,13 @@
 # MIT-BIH Polysomnographic Database
 
+## 原件下载
+
+[slp01a.dat 原始多导波形](<https://physionet.org/files/slpdb/1.0.0/slp01a.dat>)
+
+PhysioNet 提供逐记录的 WFDB 波形、配套头文件和人工睡眠/呼吸评分。各记录通道配置有差别；已核原件中未见当前模型所需四路齐备。
+
+[配套头文件 slp01a.hea](<https://physionet.org/files/slpdb/1.0.0/slp01a.hea>) · [配套评分 slp01a.st](<https://physionet.org/files/slpdb/1.0.0/slp01a.st>) · [发布方说明](<https://physionet.org/content/slpdb/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

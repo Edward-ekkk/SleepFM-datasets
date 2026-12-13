@@ -1,5 +1,13 @@
 # 控制呼吸与自主神经调制：仅汇总表
 
+## 原件下载
+
+[baza_nonlinear.csv 参数表](<https://zenodo.org/api/records/12806431/files/baza_nonlinear.csv/content>)
+
+34 行控制呼吸研究汇总，没有原始逐点波形与标注时轴。
+
+[发布方说明](<https://zenodo.org/records/12806431>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：仅参数表、汇总表或派生数据。**
 

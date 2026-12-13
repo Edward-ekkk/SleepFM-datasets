@@ -1,5 +1,13 @@
 # RuudeResearch/ABED
 
+## 原件下载
+
+[论文 Source Data（11 张 CSV 的 ZIP）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12999980.1/41467_2026_69163_MOESM4_ESM.zip>)
+
+公开表含统计、事件区间及预测概率；作者另给经过预处理的测试样例。论文所用临床队列的整夜原始 PSG 不在两者之中。
+
+[作者提供的预处理测试数据目录](<https://github.com/RuudeResearch/ABED/tree/main/test_data>) · [发布方说明](<https://github.com/RuudeResearch/ABED>)
+
 **2026-12-13 已取得论文 Source Data。** 官方 ZIP 共 11 张 CSV。图 2a 的 1,617 行均有正时长，只涉及 MESA 的 4 名受试者。图 2c 的 63,817 行是类别与概率。这批表可用于理解作者的事件与 AHI 分析；其中没有配套 PSG 波形，不能生成新的四通道实验记录。[论文](https://doi.org/10.1038/s41467-026-69163-z) · [官方附件下载](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12999980/supplementaryFiles) · [原件校验与队列分布](../../catalog/two_tier/round052/abed_source_data.json)
 
 用 `python read_paper_figures.py 下载的文件.zip` 可直接读取 Europe PMC 附件整包，或传入解出的 Source Data ZIP。读取器校验原件并汇总计数。下方保留早先对作者 GitHub 示例的检查。[读取器](read_paper_figures.py)

@@ -1,5 +1,13 @@
 # Harespod — continuous and incomplete released records
 
+## 原件下载
+
+[完整组 Data_Cons.7z：呼吸与血氧时序](<https://ndownloader.figshare.com/files/40408430>)
+
+15 组完整记录和 8 组不完整记录。作者发布信号已插值、滤波、归一化；部分高度标签时间有偏差，缺整夜四路事件参照。
+
+[不完整组 Data_Incomp.7z](<https://ndownloader.figshare.com/files/40408454>) · [作者读取说明](<https://ndownloader.figshare.com/files/40408457>) · [发布方原始记录（可能需要浏览器打开）](<https://figshare.com/collections/_/6623344>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

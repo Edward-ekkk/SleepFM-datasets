@@ -1,5 +1,13 @@
 # RRest-MIMIC — impedance pneumography SQI excerpts
 
+## 原件下载
+
+[mimic_imp_sqi_data.mat（100份 ICU 一小时摘录）](<https://zenodo.org/api/records/5211463/files/mimic_imp_sqi_data.mat/content>)
+
+MIMIC-III 衍生的心电、光电容积与阻抗呼吸波形及监护数值。95份具有部分时段的人工逐次呼吸标注，缺鼻气流、独立双带和睡眠暂停/低通气事件。
+
+[作者人工逐次呼吸标注 ZIP](<https://zenodo.org/api/records/5211463/files/2019_annotations.zip/content>) · [发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/5211463>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

@@ -1,5 +1,13 @@
 # WESAD — original RespiBAN respiration and E4 pilot
 
+## 原件下载
+
+[下载 WESAD 作者数据包](<https://uni-siegen.sciebo.de/s/HGdUkoNlW1Ub0Gx/download>)
+
+胸带及腕带采集的实验室压力数据，共发布 15 人。原包保留在作者机构服务器。
+
+[发布方说明](<https://ubi29.informatik.uni-siegen.de/usi/data_wesad.html>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

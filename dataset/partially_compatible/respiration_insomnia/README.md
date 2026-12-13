@@ -1,5 +1,13 @@
 # Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological
 
+## 原件下载
+
+[PressureFlow.rar 原始鼻压导出](<https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/6da8b71f-9f25-443c-bbcb-df26b8f461d4/file_downloaded>)
+
+作者按通道分别发布鼻压、热敏、胸带、腹带和 SpO₂，另有 Flow Events 等评分附件。信号与事件导出时间基准尚未通过严格审核。
+
+[FlowTh.rar 热敏气流](<https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/029f617f-4fa8-4ad9-b0c3-1af68b8a1170/file_downloaded>) · [Flow Events_txt.rar 气流事件](<https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/22623e72-bd7c-496f-a35d-dbf62d65b72c/file_downloaded>) · [发布方说明](<https://data.mendeley.com/datasets/zt4rgyf5yf/2>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/20261210/direct_files.json>)
+
 82 夜已有四通道推理材料。其中 8 夜的血氧波形已与呼吸事件报告的时钟对应，气流和两条呼吸带的导出起点仍待核对。[血氧时钟与逐夜结果](../../catalog/two_tier/round062/README.md)
 
 <!-- verified-originals-wave-3 -->

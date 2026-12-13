@@ -1,5 +1,13 @@
 # 嗅觉任务中的面罩气流记录（Zenodo 18791231）
 
+## 原件下载
+
+[图2A气流分析文件 data_fig2a.mat](<https://zenodo.org/records/18791231/files/data_fig2a.mat?download=1>)
+
+作者针对清醒气味辨别任务发布的图源数据含两条面罩实测气流曲线，可研究吸气起点。缺整夜 PSG、胸腹、血氧和临床事件。
+
+[发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/18791231>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 ## 下载与恢复
 
 本次归档包含含图 2A 两条面罩气流序列的 MAT 分析文件。文件名、字节数、SHA-256 和逐文件下载地址见[恢复清单](ORIGINALS_SOURCE_DOWNLOAD.json)。[GitHub Release](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/originals-20261210-01)

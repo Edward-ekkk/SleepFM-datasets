@@ -1,5 +1,13 @@
 # RespDB 放疗胸壁运动数据库
 
+## 原件下载
+
+[open_access_rpm_signals_master.db 原始 SQLite 库](<https://www.fdr.uni-hamburg.de/api/files/08963015-66ee-428d-aa88-beda0869e74b/open_access_rpm_signals_master.db>)
+
+2,511 条放疗胸壁运动记录，可用于研究单一呼吸运动信号。缺睡眠 PSG 四通道及人工呼吸事件。
+
+[发布方说明](<https://www.fdr.uni-hamburg.de/record/17691>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 ## 下载与恢复
 
 本次归档包含包含全部 2,511 条放疗胸壁运动记录的 SQLite 原件。文件名、字节数、SHA-256 和逐文件下载地址见[恢复清单](ORIGINALS_SOURCE_DOWNLOAD.json)。[GitHub Release](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/originals-20261210-01)

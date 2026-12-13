@@ -1,5 +1,13 @@
 # 布拉格三款手表与参考血氧仪的受控低氧测量
 
+## 原件下载
+
+[Apple.xlsx 手表与参考血氧测量](<https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Apple.xlsx>)
+
+清醒受控低氧实验，作者开放三种手表与参考血氧仪的离散配对值；无连续四路 PSG 或人工夜间呼吸事件。
+
+[Samsung.xlsx](<https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Samsung.xlsx>) · [Withings.xlsx](<https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Withings.xlsx>) · [发布方说明](<https://doi.org/10.3390/s23229164>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 **部分符合。** 可读手表及参考血氧离散测量，缺整夜四通道和事件。 [来源](https://doi.org/10.3390/s23229164)
 
 在清醒受控低氧实验中，18 名参与者使用不同手表，与临床血氧仪对照。大学原站提供 Apple、Samsung、Withings 三份 Excel；每份有 18 列参与者、16 个计划测量时段，共 288 个位置。三个设备文件不能计为三个独立队列。

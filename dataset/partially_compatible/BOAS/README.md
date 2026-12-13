@@ -1,5 +1,13 @@
 # Bitbrain Open Access Sleep (BOAS)
 
+## 原件下载
+
+[sub-103 原始整夜 PSG（EDF）](<https://s3.amazonaws.com/openneuro.org/ds005555/sub-103/eeg/sub-103_task-Sleep_acq-psg_eeg.edf>)
+
+20 夜原生 PSG、19 夜有双气流。另有分期和部分断开标记。项目未找到相配的人工呼吸事件起止。
+
+[sub-103 导联字典](<https://s3.amazonaws.com/openneuro.org/ds005555/sub-103/eeg/sub-103_task-Sleep_acq-psg_channels.tsv>) · [发布方说明](<https://openneuro.org/datasets/ds005555>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- public-historical-migration -->
 补归档已匿名逐件回读，共 192 条原始文件路径、113 份不同内容。其中包括相对时间的睡眠分期与通道说明表。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-boas)
 <!-- /public-historical-migration -->

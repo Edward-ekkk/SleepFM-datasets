@@ -1,5 +1,13 @@
 # Fantasia — native resting respiration and ECG
 
+## 原件下载
+
+[Fantasia 原作者 WFDB 文件目录](<https://physionet.org/files/fantasia/1.0.0/>)
+
+静息 ECG、呼吸和心搏标注，用于心肺耦合研究；无睡眠气流、胸腹双带或人工呼吸事件。
+
+[原始波形示例](<https://physionet.org/files/fantasia/1.0.0/f1o01.dat>) · [对应 WFDB 头](<https://physionet.org/files/fantasia/1.0.0/f1o01.hea>) · [发布方说明](<https://physionet.org/content/fantasia/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

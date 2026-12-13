@@ -1,5 +1,13 @@
 # Sleep-EDF Expanded — 低采样率口鼻呼吸与人工分期
 
+## 原件下载
+
+[睡眠盒实验原始 PSG 示例（EDF）](<https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4001E0-PSG.edf>)
+
+作者将多导记录与人工分期放在不同 EDF 文件中。配套分期和全库文件目录也可下载。
+
+[同次记录的分期 EDF](<https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4001EC-Hypnogram.edf>) · [全库文件目录](<https://physionet.org/files/sleep-edfx/1.0.0/>) · [发布方说明](<https://physionet.org/content/sleep-edfx/1.0.0/>)
+
 <!-- verified-originals-wave-4 -->
 ## 原件逐文件下载 · 第 4 批
 

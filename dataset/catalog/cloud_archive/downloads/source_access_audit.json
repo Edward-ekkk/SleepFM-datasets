@@ -1,0 +1,2958 @@
+{
+  "review_date": "2026-12-14",
+  "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
+  "source_count": 119,
+  "entry_counts": {
+    "original_file": 60,
+    "published_attachment": 40,
+    "processed_file": 14,
+    "file_directory": 5
+  },
+  "preferred_urls_not_previously_in_source_readme": 91,
+  "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
+  "rows": [
+    {
+      "source_id": "AERATION_2024",
+      "readme": "dataset/partially_compatible/AERATION_2024/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "原始压力与气流 CSV（Subject1_FEM_raw）",
+      "url": "https://physionet.org/files/respiratory-heartrate-dataset/1.0.0/PQ_rawData/Subject1_FEM_raw.csv",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 138943
+      },
+      "scope": "发布呼吸操作实验的原始及处理后导出。项目核过 3 人各一项试验。该实验未提供整夜四通道与人工睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://physionet.org/content/respiratory-heartrate-dataset/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/AERATION_2024/PAYLOADS.json"
+    },
+    {
+      "source_id": "APNEA_ECG",
+      "readme": "dataset/partially_compatible/APNEA_ECG/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "a01r.dat 四通道呼吸伴随波形",
+      "url": "https://physionet.org/files/apnea-ecg/1.0.0/a01r.dat",
+      "access_check": {
+        "status": 206,
+        "format": "binary",
+        "bytes": 23654368
+      },
+      "scope": "70 条 ECG 记录中 8 条有胸带、腹带、气流和血氧伴随波形，读取 DAT 需要同名记录头。作者另发分钟标签及夜级 AHI，缺精确呼吸事件起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "配套记录头",
+          "url": "https://physionet.org/files/apnea-ecg/1.0.0/a01r.hea",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 193,
+            "sha256_complete": "9cb44adf30f78742cdc34027e59dd8b316a079938f2b8c0ae2d703582bd18571"
+          }
+        },
+        {
+          "label": "配套分钟标注",
+          "url": "https://physionet.org/files/apnea-ecg/1.0.0/a01.apn",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 3908,
+            "sha256_complete": "b7404271c576572ce8c99af1fe455cae2954dce1c18caf21a61a25bf1c00f803"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/apnea-ecg/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/APNEA_ECG/PAYLOADS.json"
+    },
+    {
+      "source_id": "APNIWAVE",
+      "readme": "dataset/partially_compatible/APNIWAVE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "五档距离的雷达片段 CSV",
+      "url": "https://zenodo.org/records/7703322/files/Multiple%20Distances%20Three%20Events.csv?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "file_bytes",
+        "bytes": 10301828
+      },
+      "scope": "11 名患者贡献 1,011 个经选择的 10 秒雷达片段，另有三类片段标签。文件未提供同夜常规气流、血氧和双呼吸带。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "三类标签 CSV",
+          "url": "https://zenodo.org/api/records/7703322/files/Labels%20Three%20Events.csv/content",
+          "check": {
+            "status": 206,
+            "format": "file_bytes",
+            "bytes": 3041
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/7703322",
+      "project_pointer": "dataset/partially_compatible/APNIWAVE/PAYLOADS.json"
+    },
+    {
+      "source_id": "APSAA",
+      "readme": "dataset/partially_compatible/APSAA/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "作者完整 APSAA.zip",
+      "url": "https://zenodo.org/api/records/14096541/files/APSAA.zip/content",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 3927427834
+      },
+      "scope": "32 夜同步音频与呼吸监测，含鼻压、热敏、血氧、胸腹努力及人工事件文件。缺逐夜人工睡眠时长和发布方临床 AHI。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/14096541",
+      "project_pointer": "dataset/experiment_ready/event2000_apsaa_b001/official_archive_validation.json"
+    },
+    {
+      "source_id": "ASPEN_7",
+      "readme": "dataset/partially_compatible/ASPEN_7/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "G-ID001.dat 原始穿戴波形",
+      "url": "https://ndownloader.figshare.com/files/68077837",
+      "access_check": {
+        "status": 206,
+        "format": "binary",
+        "bytes": 49677432
+      },
+      "scope": "7 个发布编号中 6 组波形与头文件匹配。传感器含衣带形变、心电、加速度、皮温。配套临床 PSG 和人工呼吸事件未随该包公开。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "G-ID001.hea 配套记录头",
+          "url": "https://ndownloader.figshare.com/files/68077798",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 404,
+            "sha256_complete": "793a8054f4c4972201f24af0441a7d81fd49329fc9bff954b77c057b03f718bd"
+          }
+        },
+        {
+          "label": "Figshare 作者发布元数据",
+          "url": "https://api.figshare.com/v2/articles/33399838/versions/1",
+          "check": {
+            "status": 200,
+            "format": "json_or_text",
+            "bytes": 12138,
+            "sha256_complete": "a24eeee447b9c82b42f0d67bc23faf4ed2e1baf52380211fc9062142bb0fbaa8"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.33399838",
+      "project_pointer": "dataset/partially_compatible/ASPEN_7/ORIGINALS.json"
+    },
+    {
+      "source_id": "BEIRUT_ALICE6_CLINICAL",
+      "readme": "dataset/partially_compatible/BEIRUT_ALICE6_CLINICAL/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S5 临床 SPSS 表（ZIP）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7228052.1/pone.0231528.s005.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 38999,
+        "sha256_complete": "b14cbf5847ef4355898bca5d42da7d571e0c54c2ba1b9ac8d2226ad3ea36b958"
+      },
+      "scope": "附件是 663 行患者级变量及 AHI 分类。论文说明同夜采集双气流和双带，但公开附件缺逐时波形与事件起止。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0231528",
+      "project_pointer": "dataset/partially_compatible/BEIRUT_ALICE6_CLINICAL/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "BELUN_RING_PSG_PAIRED",
+      "readme": "dataset/partially_compatible/BELUN_RING_PSG_PAIRED/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 戒指与 PSG 配对结果（XLS）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8504733.1/pone.0258040.s001.xls",
+      "access_check": {
+        "status": 206,
+        "format": "ole_office",
+        "bytes": 35840,
+        "sha256_complete": "6e6075f79d4f7fc57b3bd8f6de481e41ceb6496b4deac533dc6716225295c70b"
+      },
+      "scope": "78 行同时有戒指及 PSG 的 AHI 与睡眠时长，共 77 种非空 ID 标签。未发布可回放的参考波形与事件时标。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0258040",
+      "project_pointer": "dataset/partially_compatible/BELUN_RING_PSG_PAIRED/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "BIRMINGHAM_NAP_THERMISTOR",
+      "readme": "dataset/partially_compatible/BIRMINGHAM_NAP_THERMISTOR/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "P29_obj_dat.mat 午睡处理后信号",
+      "url": "https://osf.io/download/64f9836d989de63445dd14b0/",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 434224343
+      },
+      "scope": "作者开放 20 人、40 次午睡的处理后 MAT 与算法呼吸峰等标记。已核信号样例有脑电和热敏气流，缺胸带、腹带、血氧与人工暂停标注。原始实验数据另有限制。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "同次午睡的算法标记",
+          "url": "https://osf.io/download/gt8z5/",
+          "check": {
+            "status": 206,
+            "format": "matlab",
+            "bytes": 392176
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.17605/OSF.IO/D6YHB",
+      "project_pointer": "dataset/catalog/cloud_archive/downloads/birmingham.md"
+    },
+    {
+      "source_id": "BOAS",
+      "readme": "dataset/partially_compatible/BOAS/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "sub-103 原始整夜 PSG（EDF）",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005555/sub-103/eeg/sub-103_task-Sleep_acq-psg_eeg.edf",
+      "access_check": {
+        "status": 206,
+        "format": "edf_or_bdf",
+        "bytes": 210891008
+      },
+      "scope": "20 夜原生 PSG、19 夜有双气流。另有分期和部分断开标记。项目未找到相配的人工呼吸事件起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "sub-103 导联字典",
+          "url": "https://s3.amazonaws.com/openneuro.org/ds005555/sub-103/eeg/sub-103_task-Sleep_acq-psg_channels.tsv",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 369,
+            "sha256_complete": "1065cae90d316307e13b8a275f14ef2a8c7b56e593bc04371d2c0416e4137327"
+          }
+        }
+      ],
+      "provider_reference": "https://openneuro.org/datasets/ds005555",
+      "project_pointer": "dataset/partially_compatible/BOAS/PAYLOADS.json"
+    },
+    {
+      "source_id": "BREATHMETRICS_SAMPLE",
+      "readme": "dataset/partially_compatible/BREATHMETRICS_SAMPLE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "作者工具箱 sample_data.mat",
+      "url": "https://raw.githubusercontent.com/zelanolab/breathmetrics/master/sample_data.mat",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 811734
+      },
+      "scope": "工具箱公开的演示文件包含 humanAirflow 向量。采集者身份、设备、单位及单独的数据许可未核实。适用于读入示例。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://github.com/zelanolab/breathmetrics",
+      "project_pointer": "dataset/partially_compatible/BREATHMETRICS_SAMPLE/ORIGINALS_LOCAL_ONLY.json"
+    },
+    {
+      "source_id": "BREATHWISE_MILAN",
+      "readme": "dataset/partially_compatible/BREATHWISE_MILAN/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "DBrepository.xlsx 运动呼吸汇总表",
+      "url": "https://zenodo.org/records/14280724/files/DBrepository.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 36758
+      },
+      "scope": "12 人四种清醒运动呼吸条件的参与者级汇总数据，含 255 列。没有连续四通道与睡眠中的人工事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/14280724",
+      "project_pointer": "dataset/partially_compatible/BREATHWISE_MILAN/original.json"
+    },
+    {
+      "source_id": "CAGLIARI_STROKE_HSAT",
+      "readme": "dataset/partially_compatible/CAGLIARI_STROKE_HSAT/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "卒中 HSAT 研究补充 ZIP",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12693645.1/jcm-14-08332-s001.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 343514
+      },
+      "scope": "补充包有 116 位患者的临床最小数据集与配套 PDF。研究曾以双气流与胸腹带人工评分，公开材料不含逐点波形与起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.3390/jcm14238332",
+      "project_pointer": "dataset/partially_compatible/CAGLIARI_STROKE_HSAT/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "CARDIORESPIRATORY_DB_V3",
+      "readme": "dataset/partially_compatible/CARDIORESPIRATORY_DB_V3/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Cardiorespiratory DB.zip 作者原包",
+      "url": "https://data.mendeley.com/public-files/datasets/y7vs4yby9y/files/e48f9b0b-99db-499a-acfe-6728bd865f03/file_downloaded",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 1119740599
+      },
+      "scope": "原包 132 份 MAT，41 人有 RESP。部分标注单位存在冲突，缺完整四通道及人工睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://data.mendeley.com/datasets/y7vs4yby9y/3",
+      "project_pointer": "dataset/partially_compatible/CARDIORESPIRATORY_DB_V3/PAYLOADS.json"
+    },
+    {
+      "source_id": "CASE",
+      "readme": "dataset/partially_compatible/CASE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "CASE_full.zip 作者原始研究包",
+      "url": "https://ndownloader.figshare.com/files/16260497",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 4553720945
+      },
+      "scope": "公开多导生理信号及情绪摇杆评分。已对 3 人的八路生理实测核查，摇杆时间不均匀。未提供 SpO₂ 或睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "Figshare 作者发布元数据",
+          "url": "https://api.figshare.com/v2/collections/4260668/articles",
+          "check": {
+            "status": 200,
+            "format": "json_or_text",
+            "bytes": 1818,
+            "sha256_complete": "648cdd2fa3552bc0df2394f7a903efa4dcf93e9bdcc3086700fd1dedd3ea94d2"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.c.4260668.v1",
+      "project_pointer": "dataset/partially_compatible/CASE/PAYLOADS.json"
+    },
+    {
+      "source_id": "CHIBA_NASAL_PRESSURE_CAPNOGRAPHY",
+      "readme": "dataset/partially_compatible/CHIBA_NASAL_PRESSURE_CAPNOGRAPHY/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "千叶内镜设备对照工作簿（XLSX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9871023.1/41598_2023_28213_MOESM2_ESM.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 47070,
+        "sha256_complete": "ec3a1f7796f55817fc21fe64df2499895ccae1d2a12fe9d74eb8255c7243aa58"
+      },
+      "scope": "43 人完成两设备配对监测。术中及术后表记录事件计数、低氧及误报。不含完整波形、逐个事件时标或整夜 PSG。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1038/s41598-023-28213-y",
+      "project_pointer": "dataset/partially_compatible/CHIBA_NASAL_PRESSURE_CAPNOGRAPHY/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "CLINICAL_RADAR_12186516",
+      "readme": "dataset/partially_compatible/CLINICAL_RADAR_12186516/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "GUARDIAN 01 至 10 号被试原始雷达 ZIP",
+      "url": "https://ndownloader.figshare.com/files/22515785",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 2090795424
+      },
+      "scope": "作者发布清醒雷达与临床监测波形，项目核过 3 份原始 MAT，含胸阻抗等辅助测量，缺目标四通道和睡眠呼吸事件。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "Figshare 作者发布元数据",
+          "url": "https://api.figshare.com/v2/articles/12186516/versions/2",
+          "check": {
+            "status": 200,
+            "format": "json_or_text",
+            "bytes": 7550,
+            "sha256_complete": "40be28edde74e59e2b6284880783b2494585297a6a4ea12da026afc448e5336e"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.12186516.v2",
+      "project_pointer": "dataset/catalog/cloud_archive/20261210/direct_files.json"
+    },
+    {
+      "source_id": "COBRA_EMBLETTA_ASTHMA",
+      "readme": "dataset/partially_compatible/COBRA_EMBLETTA_ASTHMA/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 分组夜级结果表（XLS）",
+      "url": "https://ndownloader.figshare.com/files/4802137",
+      "access_check": {
+        "status": 206,
+        "format": "ole_office",
+        "bytes": 35840,
+        "sha256_complete": "c4a27452f776ba365ad68be11a5226028eeb03601a2e9dc443813f3e81c5891b"
+      },
+      "scope": "患者组 AHI 两列分别含 28 和 27 个数值。研究记录鼻压、口部热敏、血氧和双带，当前附件开放汇总指标。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0150042",
+      "project_pointer": "dataset/partially_compatible/COBRA_EMBLETTA_ASTHMA/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "CONTROLLED_BREATHING_STATS",
+      "readme": "dataset/partially_compatible/CONTROLLED_BREATHING_STATS/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "baza_nonlinear.csv 参数表",
+      "url": "https://zenodo.org/api/records/12806431/files/baza_nonlinear.csv/content",
+      "access_check": {
+        "status": 206,
+        "format": "file_bytes",
+        "bytes": 10239
+      },
+      "scope": "34 行控制呼吸研究汇总，没有原始逐点波形与标注时轴。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/12806431",
+      "project_pointer": "dataset/partially_compatible/CONTROLLED_BREATHING_STATS/PAYLOADS.json"
+    },
+    {
+      "source_id": "CPAP_CIRCUMFERENCE30",
+      "readme": "dataset/partially_compatible/CPAP_CIRCUMFERENCE30/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "第 1 位参与者 0 cmH₂O 正常呼吸 CSV",
+      "url": "https://physionet.org/files/pressure-flow-circum-cpap/1.0.0/raw-data/01/CPAP2022_Subjecct1_0cmH2O_norm.csv",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 641060
+      },
+      "scope": "公开受控 CPAP 下的压力、气流和动态胸腹围度，部分本地试读出现非单调时钟。缺整夜睡眠事件监督。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://physionet.org/content/pressure-flow-circum-cpap/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/CPAP_CIRCUMFERENCE30/PAYLOADS.json"
+    },
+    {
+      "source_id": "CPAP_NECK_CIRCUMFERENCE_CLINICAL",
+      "readme": "dataset/partially_compatible/CPAP_NECK_CIRCUMFERENCE_CLINICAL/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "CPAP 治疗前后临床工作簿（XLSX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7825682.1/diagnostics-11-00086-s001.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 104703
+      },
+      "scope": "D1 表有 145 行完整治疗前后 AHI 配对，其他表含临床字段。公开表没有整夜波形与逐事件时标。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.3390/diagnostics11010086",
+      "project_pointer": "dataset/partially_compatible/CPAP_NECK_CIRCUMFERENCE_CLINICAL/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "DC-2014db51eba6",
+      "readme": "dataset/partially_compatible/DC-2014db51eba6/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "signal_01.csv 原始传感器片段",
+      "url": "https://zenodo.org/records/18451416/files/signal_01.csv?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "file_bytes",
+        "bytes": 62192
+      },
+      "scope": "89 条设备片段中有 88 份不同波形，一组血氧标签冲突。缺可用于四通道整夜睡眠监督的时轴和标签。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/18451416",
+      "project_pointer": "dataset/partially_compatible/DC-2014db51eba6/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-22a47cfe0368",
+      "readme": "dataset/partially_compatible/DC-22a47cfe0368/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "20230714.zip 手摇车训练 HDF 原包",
+      "url": "https://zenodo.org/api/records/23168228/files/20230714.zip/content",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 339297594
+      },
+      "scope": "实测胸腹呼吸与血氧记录，已有 1 人 3 段 HDF 的核查，时间轴有真实间隙。研究未发布与这些时段对应的气流与临床睡眠事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/23168228",
+      "project_pointer": "dataset/partially_compatible/DC-22a47cfe0368/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-2cab17f231dd",
+      "readme": "dataset/partially_compatible/DC-2cab17f231dd/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "open_access_rpm_signals_master.db 原始 SQLite 库",
+      "url": "https://www.fdr.uni-hamburg.de/api/files/08963015-66ee-428d-aa88-beda0869e74b/open_access_rpm_signals_master.db",
+      "access_check": {
+        "status": 206,
+        "format": "sqlite",
+        "bytes": 613515264
+      },
+      "scope": "2,511 条放疗胸壁运动记录，可用于研究单一呼吸运动信号。缺睡眠 PSG 四通道及人工呼吸事件。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://www.fdr.uni-hamburg.de/record/17691",
+      "project_pointer": "dataset/partially_compatible/DC-2cab17f231dd/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "DC-2e72cab440c1",
+      "readme": "dataset/partially_compatible/DC-2e72cab440c1/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 呼吸与吞咽研究参数表（PDF）",
+      "url": "https://ndownloader.figshare.com/files/48294823",
+      "access_check": {
+        "status": 206,
+        "format": "pdf",
+        "bytes": 107586
+      },
+      "scope": "作者附件是两份 PDF 参数表，不含连续波形或睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "Figshare 作者发布元数据",
+          "url": "https://api.figshare.com/v2/articles/26524717/versions/1",
+          "check": {
+            "status": 200,
+            "format": "json_or_text",
+            "bytes": 8555,
+            "sha256_complete": "3219f902d3f34ae0c1a7623ac3d149d70ece91e1a539dc8ce61a2929ed8d525c"
+          }
+        }
+      ],
+      "provider_reference": "https://asha.figshare.com/articles/dataset/Coordination_between_respiration_and_swallowing_Xu_et_al_2024_/26524717/1",
+      "project_pointer": "dataset/partially_compatible/DC-2e72cab440c1/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-54391ebd3e79",
+      "readme": "dataset/partially_compatible/DC-54391ebd3e79/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "1.zip（参与者 1 的原始信号）",
+      "url": "https://ndownloader.figshare.com/files/53570540",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 30429659
+      },
+      "scope": "情绪诱发实验的人体生理信号。已读 3 名参与者 150 段约 60 秒的呼吸数据，问卷标签描述情绪。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "Figshare 作者发布元数据",
+          "url": "https://api.figshare.com/v2/articles/28748696/versions/6",
+          "check": {
+            "status": 200,
+            "format": "json_or_text",
+            "bytes": 34648,
+            "sha256_complete": "7fca69ae0bec02fa43643d4eb39f62ab0819f8914537cab93888a595e66e6bd5"
+          }
+        }
+      ],
+      "provider_reference": "https://figshare.com/articles/dataset/LLaMAC_Low-cost_Biosignal_Sensor_based_Large_Multimodal_Dataset_for_Affective_Computing/28748696/6",
+      "project_pointer": "dataset/catalog/cloud_archive/20261210/direct_files.json"
+    },
+    {
+      "source_id": "DC-6058989292ce",
+      "readme": "dataset/partially_compatible/DC-6058989292ce/README.md",
+      "kind": "original_file",
+      "link_hosting": "project_mirror",
+      "label": "acc_cough.csv 原始波形样例（项目镜像）",
+      "url": "https://media.githubusercontent.com/media/Edward-ekkk/SleepFM-datasets/dc4f39130812850844a321ed7dcb3de301f90a40/dataset/partially_compatible/DC-6058989292ce/data/inode_acc/raw/acc_cough.csv",
+      "access_check": {
+        "status": 200,
+        "format": "file_bytes",
+        "sha256_complete": "316e915a8679bd9169a3ae8307ccffafa4517733888585ee93591cd5867eda02",
+        "bytes": 77132
+      },
+      "scope": "作者发布了加速度或张力计采集的呼吸运动波形，以及配套的呼吸相位标签。学校的整包下载入口本次返回浏览器验证页。已从项目镜像完整下载全部 46 份原始 CSV 和 46 份标签 TXT，共 13,851,383 字节，逐文件长度和 SHA-256 都与作者 ZIP 的归档记录一致。相位标签对时仍有疑点，且缺少人工睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.34808/ray2-4g53",
+      "project_pointer": "dataset/partially_compatible/DC-6058989292ce/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-6de02f22ce1c",
+      "readme": "dataset/partially_compatible/DC-6de02f22ce1c/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "SONATA.zip 音乐诱发生理数据",
+      "url": "https://zenodo.org/records/22641079/files/SONATA.zip?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 2369336482
+      },
+      "scope": "音乐条件下的多模态生理导出，已核 3 个参与者与曲目组合的 33 份 CSV。500 Hz 为作者重采样。没有整夜睡眠事件。 作者完整 ZIP 为 2,369,336,482 字节。官网直链与 API 均实际返回一致 ZIP 文件头。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "作者 API 备用下载",
+          "url": "https://zenodo.org/api/records/22641079/files/SONATA.zip/content?download=1",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 2369336482
+          }
+        },
+        {
+          "label": "已核对的呼吸 CSV 样例（1.25 MB 项目镜像）",
+          "url": "https://media.githubusercontent.com/media/Edward-ekkk/SleepFM-datasets/dc4f39130812850844a321ed7dcb3de301f90a40/dataset/partially_compatible/DC-6de02f22ce1c/data/1/Song1/Medicom/RESP_medicom_1_S1.csv",
+          "check": {
+            "status": 200,
+            "format": "file_bytes",
+            "sha256_complete": "4004265a083acfcc8293030bf4b70cfb7aaa73918b60dd7a9c4e38163ad5d917",
+            "bytes": 1252402
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/22641079",
+      "project_pointer": "dataset/partially_compatible/DC-6de02f22ce1c/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-6ec1703b13bd",
+      "readme": "dataset/partially_compatible/DC-6ec1703b13bd/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "bidmc01.dat ICU 原始监护信号",
+      "url": "https://physionet.org/files/bidmc/1.0.0/bidmc01.dat",
+      "access_check": {
+        "status": 206,
+        "format": "binary",
+        "bytes": 600010
+      },
+      "scope": "53 段 ICU 短记录，提供阻抗呼吸、心电、脉搏波及人工呼吸标记等。缺独立气流、胸腹双带及人工睡眠暂停起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "配套记录头",
+          "url": "https://physionet.org/files/bidmc/1.0.0/bidmc01.hea",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 595,
+            "sha256_complete": "f43b0b139ad8f4d45097403b7179e1e6f8bda17dfd06dba504faf39a115aa27f"
+          }
+        },
+        {
+          "label": "人工呼吸标记",
+          "url": "https://physionet.org/files/bidmc/1.0.0/bidmc01.breath",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 2682,
+            "sha256_complete": "e437761950bec39df92d7a35b3dbff5ec780be950d93c56ff5d8148e62ade6a7"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/bidmc/",
+      "project_pointer": "dataset/partially_compatible/DC-6ec1703b13bd/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-77a9655da58b",
+      "readme": "dataset/partially_compatible/DC-77a9655da58b/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "resp_hrvb.txt 呼吸带处理序列",
+      "url": "https://zenodo.org/api/records/23820925/files/resp_hrvb.txt/content",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 47534597
+      },
+      "scope": "作者 6 个文件中有 184 个呼吸会话和 208 个 RR 会话，另提供 RR 原始工作簿。部分会话缺测，没有睡眠呼吸事件与四通道。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "RR 原始工作簿",
+          "url": "https://zenodo.org/records/23820925/files/raw_data_RSA.xlsx?download=1",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 5275337
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/23820925",
+      "project_pointer": "dataset/partially_compatible/DC-77a9655da58b/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-7a3f51a8413a",
+      "readme": "dataset/partially_compatible/DC-7a3f51a8413a/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "0009_8min.mat 原始 8 分钟病例",
+      "url": "https://borealisdata.ca/api/access/datafile/141719",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 885448
+      },
+      "scope": "42 个 8 分钟病例有二氧化碳、心电、脉搏波及呼吸率参考。部分标注有固定偏移或重复吸气。未提供四通道睡眠事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://borealisdata.ca/citation?persistentId=doi:10.5683/SP2/NLB8IT",
+      "project_pointer": "dataset/catalog/two_tier/round006/CAPNOBASE_download_manifest.json"
+    },
+    {
+      "source_id": "DC-99f0ff27f77f",
+      "readme": "dataset/partially_compatible/DC-99f0ff27f77f/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "静息／屏息原件示例：VS01_Apnea.mat",
+      "url": "https://dataverse.csuc.cat/api/access/datafile/403514",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 421073
+      },
+      "scope": "24 人、48 个静息或屏息条件下的毫米波雷达与监护仪参考导出；有呼吸和脉搏信号，缺整夜 PSG 四通道和人工呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "同次监护仪参考 MAT",
+          "url": "https://dataverse.csuc.cat/api/access/datafile/403463",
+          "check": {
+            "status": 206,
+            "format": "matlab",
+            "bytes": 232688
+          }
+        }
+      ],
+      "provider_reference": "https://dataverse.csuc.cat/dataset.xhtml?persistentId=doi:10.34810/DATA2962",
+      "project_pointer": "dataset/partially_compatible/DC-99f0ff27f77f/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-a8b925363e18",
+      "readme": "dataset/partially_compatible/DC-a8b925363e18/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "RGB 会话配套胸带参考 CSV",
+      "url": "https://agh.rodbuk.pl/api/access/datafile/18590",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 189782
+      },
+      "scope": "12 人、24 个会话，提供胸带以及 RGB 光流和 ToF 相机的数值导出；屏息标签由实验流程派生，缺整夜四通道与人工睡眠事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "对应 ToF 会话胸带 CSV",
+          "url": "https://agh.rodbuk.pl/api/access/datafile/18577",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 230286
+          }
+        }
+      ],
+      "provider_reference": "https://agh.rodbuk.pl/dataset.xhtml?persistentId=doi:10.58032/AGH/EGVPXQ",
+      "project_pointer": "dataset/partially_compatible/DC-a8b925363e18/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-acb04cc12c51",
+      "readme": "dataset/partially_compatible/DC-acb04cc12c51/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "背心呼吸和 ECG 原始 RAR",
+      "url": "https://zenodo.org/records/2671608/files/WWBS%20Metrics%20Datasets.rar?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "rar"
+      },
+      "scope": "原包含 30 个背心数据文件；已有 3 条逐值复核。胸部呼吸 25 Hz、ECG 250 Hz，缺气流、血氧和独立腹带。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/2671608",
+      "project_pointer": "dataset/partially_compatible/DC-acb04cc12c51/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-d9b36b9171bd",
+      "readme": "dataset/partially_compatible/DC-d9b36b9171bd/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "屏息实验原始 MAT 压缩包",
+      "url": "https://ndownloader.figshare.com/files/5309563",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 61160127
+      },
+      "scope": "四个实验包共核对 72 个短片段，含鼻部热敏和胸部运动。自由呼吸、屏息、呼吸不规则与运动后实验分别发布，缺血氧、腹带和睡眠事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "呼吸不规则 ZIP",
+          "url": "https://ndownloader.figshare.com/files/5309557",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 25719023
+          }
+        },
+        {
+          "label": "运动后 ZIP",
+          "url": "https://ndownloader.figshare.com/files/5309560",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 26263478
+          }
+        },
+        {
+          "label": "自由呼吸 ZIP",
+          "url": "https://ndownloader.figshare.com/files/5309566",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 260032378
+          }
+        }
+      ],
+      "provider_reference": "https://springernature.figshare.com/collections/3258022",
+      "project_pointer": "dataset/partially_compatible/DC-d9b36b9171bd/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-f010c851ca7e",
+      "readme": "dataset/partially_compatible/DC-f010c851ca7e/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "MARSH.rar 呼吸信号完整原包",
+      "url": "https://zenodo.org/records/3673924/files/MARSH.rar?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "rar",
+        "bytes": 142835384
+      },
+      "scope": "29 条记录含鼻部热敏气流、阻抗呼吸、PPG、ECG 及配套材料；缺模型的胸腹双带和 SpO₂，峰值标志不是临床呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/3673924",
+      "project_pointer": "dataset/partially_compatible/DC-f010c851ca7e/PAYLOADS.json"
+    },
+    {
+      "source_id": "DC-f6e10cc88fb3",
+      "readme": "dataset/partially_compatible/DC-f6e10cc88fb3/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "人体鼻部呼吸和 ECG 原段 human.zip",
+      "url": "https://zenodo.org/records/8019849/files/human.zip?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 38615654
+      },
+      "scope": "15 条人体记录为作者自较长记录摘取的呼吸和 ECG 原段，另发动物示例。缺其余模型通道和睡眠事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/8019849",
+      "project_pointer": "dataset/partially_compatible/DC-f6e10cc88fb3/PAYLOADS.json"
+    },
+    {
+      "source_id": "DONGYANG_POLIO_SIMULTANEOUS48",
+      "readme": "dataset/partially_compatible/DONGYANG_POLIO_SIMULTANEOUS48/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "作者公开的三设备 AHI/REI/ODI 阈值对照表（全文 XML 中的表 2）",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10203206/fullTextXML",
+      "access_check": {
+        "status": 200,
+        "format": "xml"
+      },
+      "scope": "48 人同夜三设备研究。公开表格为不同 AHI/REI/ODI 阈值的人数；原始四路波形及逐事件文件须向作者索取。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.3389/fneur.2023.1137535",
+      "project_pointer": "dataset/partially_compatible/DONGYANG_POLIO_SIMULTANEOUS48/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "DREAMS",
+      "readme": "dataset/partially_compatible/DREAMS/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "DatabaseApnea.rar：12 夜 EDF 和专家呼吸事件",
+      "url": "https://zenodo.org/records/2650142/files/DatabaseApnea.rar?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "rar",
+        "bytes": 753410643
+      },
+      "scope": "DREAMS 的 Apnea 子库含 12 夜四路实测信号及 4,058 条专家事件，鼻气流传感器类型未证实。作者列出 CC BY-NC-ND 3.0 条款。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "原发布许可",
+          "url": "https://zenodo.org/records/2650142/files/Dreams%20License.txt?download=1",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 16125,
+            "sha256_complete": "e030564aa40b253ae5f3cca57344ea66d81e3a360b70c2a951985498f8cc08e4"
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/2650142",
+      "project_pointer": "dataset/catalog/event2000/evidence/dreams_apnea_archive_inventory.json"
+    },
+    {
+      "source_id": "DREXEL_PSG_PAP_AHI",
+      "readme": "dataset/partially_compatible/DREXEL_PSG_PAP_AHI/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 Dataset.xlsx：临床 PSG 与居家 PAP 的 AHI 对照",
+      "url": "https://ndownloader.figshare.com/files/8000839",
+      "access_check": {
+        "status": 200,
+        "format": "xlsx",
+        "bytes": 28726,
+        "sha256_complete": "c9c4d447c6c7a189cbef692c9e70f438020b4cea36d711b69b6ac581cb9ae792"
+      },
+      "scope": "可下载患者级 AHI 工作簿；没有逐夜波形、同步气流或逐事件时间，不能直接运行波形模型。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "PLOS 期刊的同一附件",
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0174458.s001",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0174458",
+      "project_pointer": "dataset/partially_compatible/DREXEL_PSG_PAP_AHI/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "DRIVEDB",
+      "readme": "dataset/partially_compatible/DRIVEDB/README.md",
+      "kind": "file_directory",
+      "link_hosting": "provider",
+      "label": "18 段驾驶记录的 WFDB 信号与头文件目录",
+      "url": "https://physionet.org/files/drivedb/1.0.0/",
+      "access_check": {
+        "status": 200,
+        "format": "html"
+      },
+      "scope": "驾驶压力实验含呼吸、ECG 等监护信号；18 段中的两条五路信号完全相同。缺整夜 PSG 及临床呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "驾驶记录波形示例",
+          "url": "https://physionet.org/files/drivedb/1.0.0/drive01.dat",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 20417668
+          }
+        },
+        {
+          "label": "同一波形的 WFDB 头",
+          "url": "https://physionet.org/files/drivedb/1.0.0/drive01.hea",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 299,
+            "sha256_complete": "45d856c792e679df21c4d57ac1df7c2f23d287e2636fd8d2b63acdddd6d5a1fd"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/drivedb/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/DRIVEDB/PAYLOADS.json"
+    },
+    {
+      "source_id": "EITPROCESSING_TEST_17423608",
+      "readme": "dataset/partially_compatible/EITPROCESSING_TEST_17423608/README.md",
+      "kind": "file_directory",
+      "link_hosting": "provider",
+      "label": "三种 EIT 设备原生导出文件目录",
+      "url": "https://zenodo.org/records/17423608",
+      "access_check": {
+        "status": 200,
+        "format": "html",
+        "bytes": 112037
+      },
+      "scope": "健康志愿者的 Dräger、Sentec 和 Timpel 三种设备提供 EIT 原生导出，包含实采运动伪迹。作者目录给出文件和 MD5。Sentec 和 Timpel 样例可从 Zenodo 读取。Dräger pressure-pod 文件的 Zenodo 请求返回 403，已从项目 Releases 完整读回 5,784,240 字节，SHA-256 与归档一致。这批记录缺整夜四通道和人工临床呼吸事件。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "Sentec ZRI 示例",
+          "url": "https://zenodo.org/records/17423608/files/sentec_healthy_volunteer_1a.zri?download=1",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 18892250
+          }
+        },
+        {
+          "label": "Timpel TXT 示例",
+          "url": "https://zenodo.org/records/17423608/files/timpel_healthy_volunteer_1.txt?download=1",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 309287002
+          }
+        },
+        {
+          "label": "本库原件镜像：Dräger 20 Hz pressure-pod BIN，匿名整件 SHA-256 已核",
+          "url": "https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/originals-20261210-01/draeger_20Hz_healthy_volunteer_pressure_pod.bin",
+          "check": {
+            "status": 200,
+            "format": "file_bytes",
+            "sha256_complete": "efbfa5b1d8400a141938606a1cd8a55ac21a44945c579db0f7f2f8035ed49089",
+            "bytes": 5784240
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/17423608",
+      "project_pointer": "dataset/partially_compatible/EITPROCESSING_TEST_17423608/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "EMOWEAR",
+      "readme": "dataset/partially_compatible/EMOWEAR/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "EmoWear 胸带与腕带原始数据 raw.zip",
+      "url": "https://zenodo.org/records/10407279/files/raw.zip?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office"
+      },
+      "scope": "作者原包包含胸带呼吸、ECG 和腕带 BVP 等记录；项目对 3 人作过配对读取，缺鼻气流、独立腹带、SpO₂ 及睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/10407279",
+      "project_pointer": "dataset/partially_compatible/EMOWEAR/PAYLOADS.json"
+    },
+    {
+      "source_id": "ENT_NASAL_SYMPTOMS_PSG",
+      "readme": "dataset/partially_compatible/ENT_NASAL_SYMPTOMS_PSG/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "耳鼻喉科研究的 7 张汇总与回归表 XLSX",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13852143.1/405_2026_10753_MOESM1_ESM.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 48722,
+        "sha256_complete": "7575335fde7d9b7355884ae96fd3dec183cbc5c643baf64b5e2ac8980da97f2d"
+      },
+      "scope": "628 人研究的分组 PSG 参数、鼻部症状与回归结果；公开附件没有逐夜气流或呼吸事件边界。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1007/s00405-026-10753-4",
+      "project_pointer": "dataset/partially_compatible/ENT_NASAL_SYMPTOMS_PSG/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "FDU_HSH_TRANSPARENT_AI_62864",
+      "readme": "dataset/partially_compatible/FDU_HSH_TRANSPARENT_AI_62864/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "华山研究图表源数据工作簿（MOESM8）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12354915.1/41467_2025_62864_MOESM8_ESM.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 7505453
+      },
+      "scope": "34 个工作表含队列入排及实验结果。院内逐夜 PSG 和人工事件需另行申请，附件不能复跑原始波形模型。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://www.nature.com/articles/s41467-025-62864-x",
+      "project_pointer": "dataset/partially_compatible/FDU_HSH_TRANSPARENT_AI_62864/PUBLISHER_SUPPLEMENT.json"
+    },
+    {
+      "source_id": "FIGSHARE_BCG32_212NIGHTS",
+      "readme": "dataset/partially_compatible/FIGSHARE_BCG32_212NIGHTS/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "床垫 BCG 夜间数据 dataset.zip",
+      "url": "https://ndownloader.figshare.com/files/46976602",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 1624767747
+      },
+      "scope": "32 人、212 个 BCG 夜，原包有 53 份呼吸带文件；项目逐点读取 3 份呼吸带及同夜 BCG。呼吸参考与人工事件覆盖不足。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.26013157.v1",
+      "project_pointer": "dataset/partially_compatible/FIGSHARE_BCG32_212NIGHTS/PAYLOADS.json"
+    },
+    {
+      "source_id": "FIGSHARE_RADAR_9691544",
+      "readme": "dataset/partially_compatible/FIGSHARE_RADAR_9691544/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "11 人雷达生命体征及参考波形 ZIP",
+      "url": "https://ndownloader.figshare.com/files/17357702",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 583572264
+      },
+      "scope": "265 段雷达与实测热敏气流等参考信号，另有心音及质量分级；缺整夜四通道和人工呼吸暂停时间。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://figshare.com/articles/dataset/9691544",
+      "project_pointer": null
+    },
+    {
+      "source_id": "GH_1112971838",
+      "readme": "dataset/partially_compatible/GH_1112971838/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "作者发布的处理后热敏呼吸 Resp_data.mat",
+      "url": "https://raw.githubusercontent.com/lisa-st19/dataset-bistable-resp/c43468bed11724e97940ed0fbc83f53c9f2a9506/Resp_data.mat",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 67790370
+      },
+      "scope": "20 人行为任务的热敏呼吸片段及感知状态，经作者处理；同一人的任务片段不计为独立临床记录。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://github.com/lisa-st19/dataset-bistable-resp",
+      "project_pointer": "dataset/partially_compatible/GH_1112971838/PAYLOADS.json"
+    },
+    {
+      "source_id": "github:1358907762",
+      "readme": "dataset/partially_compatible/github_1358907762/README.md",
+      "kind": "file_directory",
+      "link_hosting": "provider",
+      "label": "Fantasia 原作者 WFDB 文件目录",
+      "url": "https://physionet.org/files/fantasia/1.0.0/",
+      "access_check": {
+        "status": 200,
+        "format": "html"
+      },
+      "scope": "静息 ECG、呼吸和心搏标注，用于心肺耦合研究；无睡眠气流、胸腹双带或人工呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "原始波形示例",
+          "url": "https://physionet.org/files/fantasia/1.0.0/f1o01.dat",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 7251612
+          }
+        },
+        {
+          "label": "对应 WFDB 头",
+          "url": "https://physionet.org/files/fantasia/1.0.0/f1o01.hea",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 123,
+            "sha256_complete": "c0ad734a39b077e5fe5bb3a0f910aa5128f2655f57247219bf02b734a2f0c2ea"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/fantasia/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/github_1358907762/PAYLOADS.json"
+    },
+    {
+      "source_id": "github:1359042545",
+      "readme": "dataset/partially_compatible/github_1359042545/README.md",
+      "kind": "file_directory",
+      "link_hosting": "provider",
+      "label": "CEBSDB 原作者 WFDB 文件目录",
+      "url": "https://physionet.org/files/cebsdb/1.0.0/",
+      "access_check": {
+        "status": 200,
+        "format": "html"
+      },
+      "scope": "清醒记录的 ECG、呼吸带和心震图及心搏标注；缺鼻气流、胸腹双带和临床睡眠事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "原始波形示例",
+          "url": "https://physionet.org/files/cebsdb/1.0.0/b001.dat",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 10880400
+          }
+        },
+        {
+          "label": "对应 WFDB 头",
+          "url": "https://physionet.org/files/cebsdb/1.0.0/b001.hea",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 253,
+            "sha256_complete": "d3c32b4b83712b954d34319fb25dd81e108a4fa753c20bbfffe652d167353d7f"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/cebsdb/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/github_1359042545/PAYLOADS.json"
+    },
+    {
+      "source_id": "GUANGZHOU_SIMPLE_CPAP127",
+      "readme": "dataset/partially_compatible/GUANGZHOU_SIMPLE_CPAP127/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "广州 CPAP 研究原始补充材料 ZIP（5 份 PDF 表、1 张 JPG）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10656318.1/11325_2023_2823_MOESM1_ESM.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 1323013
+      },
+      "scope": "含 127 人基线 PSG 的 AHI、睡眠时长、血氧和治疗汇总。逐夜原始波形与精确事件需向研究者索取。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1007/s11325-023-02823-2",
+      "project_pointer": "dataset/partially_compatible/GUANGZHOU_SIMPLE_CPAP127/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "HAPP",
+      "readme": "dataset/partially_compatible/HAPP/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "一份原作者监护参数 CSV",
+      "url": "https://ndownloader.figshare.com/files/57303830",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 343539
+      },
+      "scope": "高空飞行监测包中每人一个 CSV，含设备计算的呼吸率等参数，缺气流波形和人工睡眠事件。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "全部 20 个 CSV 的作者文件清单（JSON 内的 download_url）",
+          "url": "https://api.figshare.com/v2/articles/29947679/versions/1",
+          "check": {
+            "status": 200,
+            "format": "json_or_text",
+            "bytes": 9948,
+            "sha256_complete": "c9600b6cae5e8ac0a6f1dbf018e78bae66fe6904bf888d6d8cdd58e3c620c41f"
+          }
+        }
+      ],
+      "provider_reference": "https://figshare.com/articles/dataset/High-Altitude_Pilot_Physiological_Monitoring_Dataset_Respiratory_Performance_and_SpO_Analysis/29947679/1",
+      "project_pointer": null
+    },
+    {
+      "source_id": "HARESPOD_6623344",
+      "readme": "dataset/partially_compatible/HARESPOD_6623344/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "完整组 Data_Cons.7z：呼吸与血氧时序",
+      "url": "https://ndownloader.figshare.com/files/40408430",
+      "access_check": {
+        "status": 206,
+        "format": "7zip",
+        "bytes": 76717313
+      },
+      "scope": "15 组完整记录和 8 组不完整记录。作者发布信号已插值、滤波、归一化；部分高度标签时间有偏差，缺整夜四路事件参照。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "不完整组 Data_Incomp.7z",
+          "url": "https://ndownloader.figshare.com/files/40408454",
+          "check": {
+            "status": 206,
+            "format": "7zip",
+            "bytes": 32676625
+          }
+        },
+        {
+          "label": "作者读取说明",
+          "url": "https://ndownloader.figshare.com/files/40408457",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 1491,
+            "sha256_complete": "1cac8b92c0273065a0e6465cfe624958f1b128b702b1df12c9045cb27ccd4c10"
+          }
+        }
+      ],
+      "provider_reference": "https://figshare.com/collections/_/6623344",
+      "project_pointer": "dataset/partially_compatible/HARESPOD_6623344/PAYLOADS.json"
+    },
+    {
+      "source_id": "HARMONIZED_PSG_SCHEMA_21090107",
+      "readme": "dataset/partially_compatible/HARMONIZED_PSG_SCHEMA_21090107/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "作者仓库 v1.0.0 的八队列通道映射 ZIP",
+      "url": "https://codeload.github.com/DLabAMC/Harmonized-PSG-Schema/zip/refs/tags/v1.0.0",
+      "access_check": {
+        "status": 200,
+        "format": "zip_or_office"
+      },
+      "scope": "6 份通道映射工作簿与示例脚本，可核训练队列的气流、血氧和胸腹带名称。包内没有患者信号或逐事件评分。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/21090107",
+      "project_pointer": "dataset/partially_compatible/HARMONIZED_PSG_SCHEMA_21090107/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "hugcdn2014_oxi",
+      "readme": "dataset/partially_compatible/hugcdn2014_oxi/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "HuGCDN2014-OXI.zip：医院队列的公开血氧与心率资料",
+      "url": "https://data.mendeley.com/public-files/datasets/cdxs63gdzc/files/e6438bb1-d143-483e-b159-e488ca6302af/file_downloaded",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 94008768
+      },
+      "scope": "公开为 83 人的 ECG／血氧资料与按分钟标记，已有样例读取到 RR 间期和血氧序列。医院母库另有气流，此公开子集缺同步四路与逐事件起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://data.mendeley.com/datasets/cdxs63gdzc/1",
+      "project_pointer": "dataset/partially_compatible/hugcdn2014_oxi/PAYLOADS.json"
+    },
+    {
+      "source_id": "HYPNODYNE_NASAL_VIDEO_RESPIRATION",
+      "readme": "dataset/partially_compatible/HYPNODYNE_NASAL_VIDEO_RESPIRATION/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "同段鼻部热敏与视频呼吸原始 EDF 压缩包",
+      "url": "https://hypnodynecorp.com/downloads/nasal-v-test-20251124004903.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 18384883
+      },
+      "scope": "厂商示例含左右鼻孔热敏和视频估计的呼吸，另有约十小时记录及血氧样例包；没有专家逐事件标签，示例之间不视为同夜四路。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "长时鼻部传感器记录",
+          "url": "https://hypnodynecorp.com/downloads/nasalv-10hrs.zip",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 12692442
+          }
+        },
+        {
+          "label": "独立血氧样例",
+          "url": "https://hypnodynecorp.com/downloads/Hypnodyne_sample_files_oximetry.zip",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 26851882
+          }
+        }
+      ],
+      "provider_reference": "https://hypnodynecorp.com/ncrs.php",
+      "project_pointer": "dataset/partially_compatible/HYPNODYNE_NASAL_VIDEO_RESPIRATION/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "INFIVISION_EIT_18363391",
+      "readme": "dataset/partially_compatible/INFIVISION_EIT_18363391/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "含屏息段的 EIT 原始测量 Healthy_Lung_Breate_Hold.mes",
+      "url": "https://zenodo.org/records/18363391/files/Healthy_Lung_Breate_Hold.mes?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "binary",
+        "bytes": 6144000
+      },
+      "scope": "两份原始 MES 各含 6,000 帧电阻抗测量，可测试成像设备读取；缺四路 PSG、临床呼吸事件和独立人数证明。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "作者目录另列的正常呼吸 MES",
+          "url": "https://zenodo.org/records/18363391/files/Healthy_Lung.mes?download=1",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 6144000
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/18363391",
+      "project_pointer": "dataset/partially_compatible/INFIVISION_EIT_18363391/PAYLOADS.json"
+    },
+    {
+      "source_id": "INNSBRUCK_UPGRADE_PSG",
+      "readme": "dataset/partially_compatible/INNSBRUCK_UPGRADE_PSG/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "UPGRADE 起搏研究原始补充工作簿 mmc1.xls",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7689044.1/mmc1.xls",
+      "access_check": {
+        "status": 206,
+        "format": "ole_office",
+        "bytes": 27136,
+        "sha256_complete": "30479545009593feb117cc91212140a41ef58862b44341ad2bd9166818c03eba"
+      },
+      "scope": "公开基线、两种起搏条件的呼吸指数与血氧分布。各列未给可配对的患者 ID，无整夜波形或事件时间。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1016/j.dib.2020.106461",
+      "project_pointer": "dataset/partially_compatible/INNSBRUCK_UPGRADE_PSG/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "INPATIENT_PORTABLE_PSG_FOLLOWUP",
+      "readme": "dataset/partially_compatible/INPATIENT_PORTABLE_PSG_FOLLOWUP/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "住院便携监测与出院后 PSG 的 71 对 AHI 工作簿",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5167272.1/pone.0168073.s001.xls",
+      "access_check": {
+        "status": 206,
+        "format": "ole_office",
+        "bytes": 44032,
+        "sha256_complete": "157533b5f8d6b42447ee0b80eeac64007ab7b65a4dc51761fde352bc7fd199c8"
+      },
+      "scope": "两次检查间隔中位数为 97 天，可看跨场景差异。附件是配对指标，不含同夜原始波形或逐事件标注。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0168073",
+      "project_pointer": "dataset/partially_compatible/INPATIENT_PORTABLE_PSG_FOLLOWUP/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "isleeps_combined",
+      "readme": "dataset/partially_compatible/isleeps_combined/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "iSLEEPS 原作者录制的整夜 EDF 示例",
+      "url": "https://ndownloader.figshare.com/files/55164521",
+      "access_check": {
+        "status": 206,
+        "format": "edf_or_bdf",
+        "bytes": 244803814
+      },
+      "scope": "100 个来源编号对应 100 份 EDF、100 份评分表，另有一份临床表；含鼻压和热敏，模型实验须按同一原夜去除别名。工作簿原件从作者取得。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "与此 EDF 同一编号的人工评分原表",
+          "url": "https://ndownloader.figshare.com/files/55164131",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 293746
+          }
+        },
+        {
+          "label": "v2 全部文件的作者索引（JSON 内的 download_url）",
+          "url": "https://api.figshare.com/v2/articles/29253068/versions/2",
+          "check": {
+            "status": 200,
+            "format": "json_or_text",
+            "bytes": 71455
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.29253068.v2",
+      "project_pointer": null
+    },
+    {
+      "source_id": "ISRUC",
+      "readme": "dataset/partially_compatible/ISRUC/README.md",
+      "kind": "file_directory",
+      "link_hosting": "provider",
+      "label": "ISRUC 作者的三组整夜 PSG 及评分下载目录（页面内选分组）",
+      "url": "https://sleeptight.isr.uc.pt/index.html@page_id=48.html",
+      "access_check": {
+        "status": 206,
+        "format": "html",
+        "bytes": 11516
+      },
+      "scope": "三组归并共 126 夜，成人原始 REC 与评分表可从作者链接取。121 夜有明确阳性 30 秒评分段，缺精确到逐事件的起止。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "作者 Drive：第 III 组一夜的原始 REC（已读回文件头）",
+          "url": "https://drive.usercontent.google.com/download?id=1cJLXgN0ZXJuJyR2wl0tNKgONP-aLddxx&export=download&confirm=t",
+          "check": {
+            "status": 206,
+            "format": "edf_or_bdf",
+            "bytes": 155984120
+          }
+        },
+        {
+          "label": "同一夜的第一位评分者原始 XLSX（已读回文件头）",
+          "url": "https://drive.usercontent.google.com/download?id=1TVwUO_OnNlwpEntGXnwyaLgwGxPHU951&export=download&confirm=t",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 44288
+          }
+        }
+      ],
+      "provider_reference": "https://sleeptight.isr.uc.pt/",
+      "project_pointer": null
+    },
+    {
+      "source_id": "KVSS",
+      "readme": "dataset/partially_compatible/KVSS/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "作者图表源数据 ZIP（含事件时长及四份图例时间轴）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13396759.1/41467_2026_73915_MOESM4_ESM.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 2427462
+      },
+      "scope": "呼吸觉醒及暂停/低通气时长表没有可配对的夜编号和事件起点。四份分期与事件图例不带连续四路波形。整套临床原始记录需通过韩国 NIA 渠道取得。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1038/s41467-026-73915-2",
+      "project_pointer": "dataset/partially_compatible/KVSS/PUBLISHER_SUPPLEMENT.json"
+    },
+    {
+      "source_id": "LEVANGER_SOMNOFY_NOX_T3",
+      "readme": "dataset/partially_compatible/LEVANGER_SOMNOFY_NOX_T3/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 基线 XLSX（47人）",
+      "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0319606.s001",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 18017,
+        "sha256_complete": "1e9c9286c4ae0d97774117fef5bd4f2e88a8504541ae3fb65af664fcb79b645f"
+      },
+      "scope": "作者公开居家 Nox T3 和 Somnofy 研究的47人基线、22人随访和864行雷达会话摘要。附件缺连续呼吸波形及人工事件起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "S2 随访 XLSX",
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0319606.s002",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 12010,
+            "sha256_complete": "ddde007ceccd02d31a11da86642c73dd5947808b5c74c6520fa45d91564638c6"
+          }
+        },
+        {
+          "label": "S3 雷达会话摘要",
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0319606.s003",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 138305
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0319606",
+      "project_pointer": "dataset/partially_compatible/LEVANGER_SOMNOFY_NOX_T3/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "MAD_PAIRED_PSG65",
+      "readme": "dataset/partially_compatible/MAD_PAIRED_PSG65/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "作者数据表 BD Efectividad_DAM_0.xlsx",
+      "url": "https://data.mendeley.com/public-files/datasets/h9fpkk2dgf/files/3d7a10a3-7455-4a78-858b-25e86621c3b0/file_downloaded",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 22165,
+        "sha256_complete": "1d7e5f20bd2b2443157a91521d06ac808e90f127d3e7c33db486feaa7836431d"
+      },
+      "scope": "65名成人使用下颌前移装置治疗前后的配对 PSG 指标，包括 AHI。工作簿没有逐采样波形和呼吸事件时间轴。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://data.mendeley.com/datasets/h9fpkk2dgf/1",
+      "project_pointer": "dataset/partially_compatible/MAD_PAIRED_PSG65/original.json"
+    },
+    {
+      "source_id": "MITBIH_PSG",
+      "readme": "dataset/partially_compatible/MITBIH_PSG/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "slp01a.dat 原始多导波形",
+      "url": "https://physionet.org/files/slpdb/1.0.0/slp01a.dat",
+      "access_check": {
+        "status": 206,
+        "format": "binary",
+        "bytes": 10800000
+      },
+      "scope": "PhysioNet 提供逐记录的 WFDB 波形、配套头文件和人工睡眠/呼吸评分。各记录通道配置有差别；已核原件中未见当前模型所需四路齐备。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "配套头文件 slp01a.hea",
+          "url": "https://physionet.org/files/slpdb/1.0.0/slp01a.hea",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 281,
+            "sha256_complete": "05bfae85818ffd2fd9586daad74c17ec47cc94d47794c11fb9d3e451a9d7c0da"
+          }
+        },
+        {
+          "label": "配套评分 slp01a.st",
+          "url": "https://physionet.org/files/slpdb/1.0.0/slp01a.st",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 3438,
+            "sha256_complete": "86bdb652919e0fe21c551fd39ed6d14fc0d28b665622dc6f0796044d368b6f04"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/slpdb/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/MITBIH_PSG/PAYLOADS.json"
+    },
+    {
+      "source_id": "NASAL_CYCLE_33_PRESSURE",
+      "readme": "dataset/partially_compatible/NASAL_CYCLE_33_PRESSURE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "33人双鼻孔压力原始包 NasalCycleRawData.zip",
+      "url": "https://zenodo.org/api/records/3925780/files/NasalCycleRawData.zip/content",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 79455118
+      },
+      "scope": "长时间可穿戴测量的左右鼻压力及记录说明。无独立胸带、腹带、SpO₂和逐次人工睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/3925780",
+      "project_pointer": "dataset/partially_compatible/NASAL_CYCLE_33_PRESSURE/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "NASAL_HOLTER97",
+      "readme": "dataset/partially_compatible/NASAL_HOLTER97/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "原始全天双鼻孔压力 subj_001/All.mat",
+      "url": "https://raw.githubusercontent.com/TimnaSoroka/identification_paper/123c457b696247e0052fb8bbba3821815270ec6a/subj_001/All.mat",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 3376619
+      },
+      "scope": "作者目录97人，139份全天 MAT 含复测；sleep 文件是原记录中的片段。约24小时连续鼻压，缺血氧、双带和人工呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://github.com/TimnaSoroka/identification_paper",
+      "project_pointer": "dataset/catalog/two_tier/round007/NASAL_HOLTER_download_manifest.json"
+    },
+    {
+      "source_id": "NASAL_HOLTER_PD61",
+      "readme": "dataset/partially_compatible/NASAL_HOLTER_PD61/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "对照记录 snifferdata_C01.csv",
+      "url": "https://raw.githubusercontent.com/michalandelman/PD-classification-data/043a35e604c7fc79724ce91c1288f9084f552434/Control/snifferdata_C01.csv",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 32292883
+      },
+      "scope": "作者开放61人长时佩戴式原始 CSV，含鼻压、温度字段、体动和时间。温度字段未证实为独立口鼻热敏气流；缺胸腹、血氧和人工暂停/低通气起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://github.com/michalandelman/PD-classification-data",
+      "project_pointer": "dataset/partially_compatible/NASAL_HOLTER_PD61/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "neonatal_robin",
+      "readme": "dataset/partially_compatible/neonatal_robin/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "19份原始 EDF 与配套事件 TXT 压缩包",
+      "url": "https://zenodo.org/api/records/7711137/files/neonatal_robin_polysomnography.zip/content",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 961250582
+      },
+      "scope": "Robin 序列新生儿心肺整夜记录，包含气流、血氧及胸腹。EDF 头与作者协议时钟存在差异，新生儿事件规则不适用于成人训练目标。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/7711137",
+      "project_pointer": "dataset/catalog/cloud_archive/20261210/direct_files.json"
+    },
+    {
+      "source_id": "NEURA_VARIABLE_MASK_PRESSURE",
+      "readme": "dataset/partially_compatible/NEURA_VARIABLE_MASK_PRESSURE/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S2 ZIP 内的 Sample_data.mat 与作者代码",
+      "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371%2Fjournal.pone.0179030.s002",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 277925
+      },
+      "scope": "附件有一段约95.7秒的实测气流及面罩压力和呼吸检测代码；缺整夜四通道与人工睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0179030",
+      "project_pointer": "dataset/partially_compatible/NEURA_VARIABLE_MASK_PRESSURE/file.json"
+    },
+    {
+      "source_id": "NIIGATA_NASAL_RESISTANCE_CPAP",
+      "readme": "dataset/partially_compatible/NIIGATA_NASAL_RESISTANCE_CPAP/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S2 临床研究原表 pone.0283070.s002.xlsx",
+      "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0283070.s002",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 56108,
+        "sha256_complete": "14d348fc7542a895ff09ca55466a212cb22482068b6a349f7add6e2bab5fd9b2"
+      },
+      "scope": "260人诊断 AHI、鼻阻力及 CPAP 随访指标。鼻阻力为独立检查结果；公开文件缺夜间连续气流和逐次事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0283070",
+      "project_pointer": "dataset/partially_compatible/NIIGATA_NASAL_RESISTANCE_CPAP/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "OLFACTORY_NASAL_AIRFLOW_18791231",
+      "readme": "dataset/partially_compatible/OLFACTORY_NASAL_AIRFLOW_18791231/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "图2A气流分析文件 data_fig2a.mat",
+      "url": "https://zenodo.org/records/18791231/files/data_fig2a.mat?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 13393712
+      },
+      "scope": "作者针对清醒气味辨别任务发布的图源数据含两条面罩实测气流曲线，可研究吸气起点。缺整夜 PSG、胸腹、血氧和临床事件。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/18791231",
+      "project_pointer": "dataset/partially_compatible/OLFACTORY_NASAL_AIRFLOW_18791231/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "OSASUD",
+      "readme": "dataset/partially_compatible/OSASUD/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "dataset_OSAS.pickle（作者波形及逐秒标签）",
+      "url": "https://ndownloader.figshare.com/files/34135113",
+      "access_check": {
+        "status": 200,
+        "format": "pickle",
+        "bytes": 3280142234
+      },
+      "scope": "30人的呼吸监测、四路信号和逐秒呼吸事件标签。部分夜的血氧有缺失；作者整夜指标采用记录时长，不能直接视为按睡眠时长计算的 AHI。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "作者读取示例",
+          "url": "https://ndownloader.figshare.com/files/34135110",
+          "check": {
+            "status": 206,
+            "format": "json_or_text",
+            "bytes": 326685
+          }
+        }
+      ],
+      "provider_reference": "https://springernature.figshare.com/articles/dataset/Main_dataset_file/19214289",
+      "project_pointer": "dataset/catalog/cloud_archive/downloads/osasud.json"
+    },
+    {
+      "source_id": "OSV",
+      "readme": "dataset/partially_compatible/OSV/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "010217A.dat 发布版血氧序列",
+      "url": "https://physionet.org/files/osv/1.0.0/010217A.dat",
+      "access_check": {
+        "status": 206,
+        "format": "binary",
+        "bytes": 7174,
+        "sha256_complete": "2abb655878768c784eec08cd6c68521056430740c6f26f20a56532be96b7e89c"
+      },
+      "scope": "36条健康成人静坐的1 Hz 血氧，WFDB 和文本为同一记录的两种编码；已降采样并作伪迹处理，缺逐点替换掩码、原始呼吸波形及夜间事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "对应 WFDB 头",
+          "url": "https://physionet.org/files/osv/1.0.0/010217A.hea",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 139,
+            "sha256_complete": "b1d0aa5f8adc49b2cc0c6dc102d90ab842c2e9e2cb836d27584b72cc9cc63b46"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/osv/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/OSV/PAYLOADS.json"
+    },
+    {
+      "source_id": "pediatric_psg9",
+      "readme": "dataset/partially_compatible/pediatric_psg9/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Pediatric_Sleep_Studies.zip（9份 EDF 与9份 XDF）",
+      "url": "https://zenodo.org/api/records/23222498/files/Pediatric_Sleep_Studies.zip/content",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 1436384667
+      },
+      "scope": "儿童整夜 PSG 原包，作者提供相应设备 XDF 评分。两种文件的时钟对齐仍待确认。仓库另有9份去标识 EDF，原包和 XDF 仅指向作者站。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/23222498",
+      "project_pointer": "dataset/catalog/cloud_archive/20261210/chat_files.md"
+    },
+    {
+      "source_id": "PHYSIONET_2018",
+      "readme": "dataset/partially_compatible/PHYSIONET_2018/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "MGH 训练分区示例 tr03-0005.mat",
+      "url": "https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005.mat",
+      "access_check": {
+        "status": 206,
+        "format": "binary",
+        "bytes": 133822024
+      },
+      "scope": "公开训练分区994条 PSG，按夜配套信号头、专家评分和竞赛标签。AIRFLOW 传感器类型未披露，竞赛测试分区不能当成另一个有公开评分的训练集。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "示例信号头",
+          "url": "https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005.hea",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 661,
+            "sha256_complete": "c1f61e772f2bcd53910111bc87f20367df08b0fb701aba64920dace3e0d34b4b"
+          }
+        },
+        {
+          "label": "示例人工评分（WFDB）",
+          "url": "https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005.arousal",
+          "check": {
+            "status": 206,
+            "format": "binary",
+            "bytes": 5400,
+            "sha256_complete": "aba4cc9495098a249eac8339aafc698f328912e2f37206e3e44cfb9f189575fd"
+          }
+        },
+        {
+          "label": "示例竞赛标签 MAT",
+          "url": "https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005-arousal.mat",
+          "check": {
+            "status": 206,
+            "format": "matlab",
+            "bytes": 462157
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/challenge-2018/1.0.0/",
+      "project_pointer": "dataset/catalog/cloud_archive/downloads/mgh/README.md"
+    },
+    {
+      "source_id": "PHYSIONET_PEEP_RESPIRATORY",
+      "readme": "dataset/partially_compatible/PHYSIONET_PEEP_RESPIRATORY/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "作者实测压力、气流原件 Subject1_raw.csv",
+      "url": "https://physionet.org/files/respiratory-dataset/1.0.0/PQ_rawData/Subject1_raw.csv",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 4677716
+      },
+      "scope": "受控清醒实验的原始压力与气流另存于 PQ_rawData，作者另发布包含呼吸带等的处理后数据。干预是正压及呼气阻断，缺夜间临床事件标签。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "原始 CSV 目录",
+          "url": "https://physionet.org/files/respiratory-dataset/1.0.0/PQ_rawData/",
+          "check": {
+            "status": 200,
+            "format": "html"
+          }
+        },
+        {
+          "label": "作者处理后数据目录",
+          "url": "https://physionet.org/files/respiratory-dataset/1.0.0/Processed_Dataset/",
+          "check": {
+            "status": 200,
+            "format": "html"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/respiratory-dataset/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/PHYSIONET_PEEP_RESPIRATORY/PAYLOADS.json"
+    },
+    {
+      "source_id": "PKUFH_NASAL_ORAL_PRESSURE",
+      "readme": "dataset/partially_compatible/PKUFH_NASAL_ORAL_PRESSURE/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 PDF（三种异常呼吸曲线图）",
+      "url": "https://ndownloader.figshare.com/files/63808464",
+      "access_check": {
+        "status": 206,
+        "format": "pdf",
+        "bytes": 92766
+      },
+      "scope": "清醒受试者安静鼻呼吸与用力口呼吸的图例，标出不稳定、中断和低峰；附件没有可读取的数值波形、同夜热敏或人工睡眠事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.3389/falgy.2026.1807126",
+      "project_pointer": "dataset/partially_compatible/PKUFH_NASAL_ORAL_PRESSURE/supplement.json"
+    },
+    {
+      "source_id": "POSA_HSAT_ODI",
+      "readme": "dataset/partially_compatible/POSA_HSAT_ODI/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 Data XLSX（609人配对诊断指标）",
+      "url": "https://ndownloader.figshare.com/files/27914720",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 78702
+      },
+      "scope": "作者开放609人的 AHI、ODI 和基线表。论文所用鼻压与血氧的连续采样、逐次人工评分均未随此表发布。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0250777",
+      "project_pointer": "dataset/partially_compatible/POSA_HSAT_ODI/SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "PRAGUE_SMARTWATCH_HYPOXEMIA",
+      "readme": "dataset/partially_compatible/PRAGUE_SMARTWATCH_HYPOXEMIA/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "Apple.xlsx 手表与参考血氧测量",
+      "url": "https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Apple.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 13051,
+        "sha256_complete": "bbfdd001497bc523600ae4de056ddb1400bff3c4a8190a3f1b294d6e5077cd23"
+      },
+      "scope": "清醒受控低氧实验，作者开放三种手表与参考血氧仪的离散配对值；无连续四路 PSG 或人工夜间呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "Samsung.xlsx",
+          "url": "https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Samsung.xlsx",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 12342,
+            "sha256_complete": "4266ab703400a4a41b949efeaf07d19a77ef49e795ec27146f62336ae920c765"
+          }
+        },
+        {
+          "label": "Withings.xlsx",
+          "url": "https://ventilation.fbmi.cvut.cz/wp-content/uploads/2023/08/Withings.xlsx",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 11924,
+            "sha256_complete": "292275d1e40c218c1e4014ce92f3ac9da3131974d0865b8bb70fdc699fb4adfa"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.3390/s23229164",
+      "project_pointer": "dataset/partially_compatible/PRAGUE_SMARTWATCH_HYPOXEMIA/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "PRAGUE_SMARTWATCH_RESP_RATE",
+      "readme": "dataset/partially_compatible/PRAGUE_SMARTWATCH_RESP_RATE/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "DATA.zip（58份呼吸率 MATLAB 表）",
+      "url": "https://ventilation.fbmi.cvut.cz/wp-content/uploads/2026/06/DATA.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 260105
+      },
+      "scope": "清醒健康志愿者每5秒的手表和参考呼吸频率及部分血氧。有缺值，但 RR_AF 是由气流推导的频率，没有原始气流或夜间事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1177/20552076261501476",
+      "project_pointer": "dataset/partially_compatible/PRAGUE_SMARTWATCH_RESP_RATE/ORIGINALS_SOURCE_DOWNLOAD.json"
+    },
+    {
+      "source_id": "PRIMARY257_HCMC_PSG185_ZSAG247",
+      "readme": "dataset/partially_compatible/PRIMARY257_HCMC_PSG185_ZSAG247/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "作者补充材料 supplementary_zsag247.docx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855187.1/supplementary_zsag247.docx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 8132741
+      },
+      "scope": "公开附件含9张表，汇总血氧质量和呼吸事件相关统计。临床逐夜 PSG 需申请，表格不含连续波形和逐事件时间轴。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1093/sleep/zsag247",
+      "project_pointer": "dataset/partially_compatible/PRIMARY257_HCMC_PSG185_ZSAG247/PUBLISHER_SUPPLEMENT.json"
+    },
+    {
+      "source_id": "PRIMARY277_EUTECTOGEL_SENSOR",
+      "readme": "dataset/partially_compatible/PRIMARY277_EUTECTOGEL_SENSOR/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "实验图源数据 41467_2025_58631_MOESM9_ESM.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11978763.1/41467_2025_58631_MOESM9_ESM.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 10797949
+      },
+      "scope": "原工作簿含实验鼻气流压力与温度传感器的配对数值响应，可用于短时传感器分析。无整夜 PSG、独立胸腹带或人工临床事件。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1038/s41467-025-58631-7",
+      "project_pointer": "dataset/partially_compatible/PRIMARY277_EUTECTOGEL_SENSOR/PUBLISHER_SUPPLEMENT.json"
+    },
+    {
+      "source_id": "PSG_AUDIO",
+      "readme": "dataset/partially_compatible/PSG_AUDIO/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "雅典 V3 第一组记录的第1个原始 EDF 分段",
+      "url": "https://china.scidb.cn/download?fileId=61a0ca3f89f14b48842cf1ef",
+      "access_check": {
+        "status": 206,
+        "format": "edf_or_bdf",
+        "bytes": 710738976
+      },
+      "scope": "同一夜分为多个 EDF，需要同时下载同组其余分段和匹配的人工 RML 评分。V3 文件目录可配出287个记录编号；原件可能有床旁音频和临床字段。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "同组的原始 RML 评分",
+          "url": "https://china.scidb.cn/download?fileId=61a0ca3f89f14b48842cee7f",
+          "check": {
+            "status": 206,
+            "format": "xml",
+            "bytes": 241848
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.11922/sciencedb.00345",
+      "project_pointer": "dataset/catalog/cloud_archive/downloads/athens_isleeps/athens_v3.md"
+    },
+    {
+      "source_id": "PSG_IPA",
+      "readme": "dataset/partially_compatible/PSG_IPA/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "呼吸评分组 SN1_Respiration.edf 原始 PSG",
+      "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/PSG/SN1_Respiration.edf",
+      "access_check": {
+        "status": 206,
+        "format": "edf_or_bdf",
+        "bytes": 122368520
+      },
+      "scope": "呼吸评分组5夜有专家呼吸事件；多位评分者对应同一记录。另设 EEG 觉醒与肢体运动材料。部分通道的可用覆盖限制整夜训练。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "同夜评分者1的人工呼吸事件",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer1.edf",
+          "check": {
+            "status": 206,
+            "format": "edf_or_bdf",
+            "bytes": 61952,
+            "sha256_complete": "81483cdcca9e041d72d695687b45182a32d3efcd4016a0ec4389372ed03fd1f5"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/psg-ipa/1.0.0/",
+      "project_pointer": "dataset/partially_compatible/PSG_IPA/PAYLOADS.json"
+    },
+    {
+      "source_id": "RADAR_PSG60",
+      "readme": "dataset/partially_compatible/RADAR_PSG60/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "作者发布的 PolysomnographyDataset_912_d230426.mat",
+      "url": "https://ndownloader.figshare.com/files/62900329",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 422657743
+      },
+      "scope": "ScienceDB 有60个同步雷达/PSG 参考 MAT；作者 Figshare 的34个已与其中的同名文件匹配。参考结构有腹带、分期和呼吸事件，缺实测气流、胸带、血氧。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "同一文件在 ScienceDB 的地址",
+          "url": "https://china.scidb.cn/download?fileId=fb4c98cd2dd221cf0ba2f1d44ea0c29d",
+          "check": {
+            "status": 206,
+            "format": "matlab",
+            "bytes": 422657743
+          }
+        }
+      ],
+      "provider_reference": "https://www.scidb.cn/detail?dataSetId=4d3cecbb86504334829bd31142a6732f",
+      "project_pointer": "dataset/catalog/two_tier/round080/radar_downloads.json"
+    },
+    {
+      "source_id": "respiration_insomnia",
+      "readme": "dataset/partially_compatible/respiration_insomnia/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "PressureFlow.rar 原始鼻压导出",
+      "url": "https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/6da8b71f-9f25-443c-bbcb-df26b8f461d4/file_downloaded",
+      "access_check": {
+        "status": 206,
+        "format": "rar",
+        "bytes": 3173197322
+      },
+      "scope": "作者按通道分别发布鼻压、热敏、胸带、腹带和 SpO₂，另有 Flow Events 等评分附件。信号与事件导出时间基准尚未通过严格审核。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "FlowTh.rar 热敏气流",
+          "url": "https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/029f617f-4fa8-4ad9-b0c3-1af68b8a1170/file_downloaded",
+          "check": {
+            "status": 206,
+            "format": "rar",
+            "bytes": 379615675
+          }
+        },
+        {
+          "label": "Flow Events_txt.rar 气流事件",
+          "url": "https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/22623e72-bd7c-496f-a35d-dbf62d65b72c/file_downloaded",
+          "check": {
+            "status": 206,
+            "format": "rar",
+            "bytes": 76293
+          }
+        }
+      ],
+      "provider_reference": "https://data.mendeley.com/datasets/zt4rgyf5yf/2",
+      "project_pointer": "dataset/catalog/cloud_archive/20261210/direct_files.json"
+    },
+    {
+      "source_id": "RESPIRATOR_TRAINING",
+      "readme": "dataset/partially_compatible/RESPIRATOR_TRAINING/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "trainingDS.csv 呼吸机训练参数及控制值",
+      "url": "https://zenodo.org/api/records/7324274/files/trainingDS.csv/content",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 19283,
+        "sha256_complete": "a271704b41e6ebcadd92215493a82123b655117f48ad4898b40a273d053308bf"
+      },
+      "scope": "1000行参数及控制配方，另有 patientA 每30秒一次的演示表。没有连续原始呼吸波形、可核实的人数或人工呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "patientA_30secs.csv 演示表",
+          "url": "https://zenodo.org/api/records/7324274/files/patientA_30secs.csv/content",
+          "check": {
+            "status": 200,
+            "format": "file_bytes",
+            "sha256_complete": "d1ce3ad179e8309377fc3604ee50650195449aac49f3a0410465be256968d5ee",
+            "bytes": 257
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/7324274",
+      "project_pointer": "dataset/partially_compatible/RESPIRATOR_TRAINING/PAYLOADS.json"
+    },
+    {
+      "source_id": "RESSLEEPNET_DEMO4",
+      "readme": "dataset/partially_compatible/RESSLEEPNET_DEMO4/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "苏州演示记录 suzhou-sleep-0001.mat",
+      "url": "https://raw.githubusercontent.com/zhuangzx1127/ResSleepNet/9fcfda7d7d71efbb1c71486c4a3827e69473a703/data/suzhou-sleep-0001.mat",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 9027107
+      },
+      "scope": "作者公开4份单通道演示 MAT，无法支持四通道人工呼吸事件监督。另有图表和分期预测工作簿；完整临床队列需机构及伦理审核并签订协议。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "作者目录中的全部演示 MAT",
+          "url": "https://github.com/zhuangzx1127/ResSleepNet/tree/9fcfda7d7d71efbb1c71486c4a3827e69473a703/data",
+          "check": {
+            "status": 206,
+            "format": "html"
+          }
+        },
+        {
+          "label": "作者工作簿 ZIP",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12546746.1/41467_2025_64340_MOESM8_ESM.zip",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 151373180
+          }
+        }
+      ],
+      "provider_reference": "https://github.com/zhuangzx1127/ResSleepNet",
+      "project_pointer": "dataset/partially_compatible/RESSLEEPNET_DEMO4/PUBLISHER_SUPPLEMENT.json"
+    },
+    {
+      "source_id": "RICHSLEEP",
+      "readme": "dataset/partially_compatible/RICHSLEEP/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "作者发布的 RichSleep.zip（PSG 与分期）",
+      "url": "https://data.mendeley.com/public-files/datasets/35dp3db8yj/files/f9656502-1fd2-4b94-b664-f9f1da0009a9/file_downloaded",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 3845322847
+      },
+      "scope": "作者提供 EDF 与睡眠分期文件。整包可能含身份字段，本库仅发布已筛选的分期附件；没有可用于事件监督的原生呼吸事件真值。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://data.mendeley.com/datasets/35dp3db8yj/1",
+      "project_pointer": "dataset/catalog/cloud_archive/20261210/direct_files.json"
+    },
+    {
+      "source_id": "RREST_MIMIC_SQI",
+      "readme": "dataset/partially_compatible/RREST_MIMIC_SQI/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "mimic_imp_sqi_data.mat（100份 ICU 一小时摘录）",
+      "url": "https://zenodo.org/api/records/5211463/files/mimic_imp_sqi_data.mat/content",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 402706272
+      },
+      "scope": "MIMIC-III 衍生的心电、光电容积与阻抗呼吸波形及监护数值。95份具有部分时段的人工逐次呼吸标注，缺鼻气流、独立双带和睡眠暂停/低通气事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "作者人工逐次呼吸标注 ZIP",
+          "url": "https://zenodo.org/api/records/5211463/files/2019_annotations.zip/content",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 204119
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/5211463",
+      "project_pointer": "dataset/partially_compatible/RREST_MIMIC_SQI/PAYLOADS.json"
+    },
+    {
+      "source_id": "SAR20",
+      "readme": "dataset/partially_compatible/SAR20/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "SAR20 作者数据包",
+      "url": "https://uni-siegen.sciebo.de/s/c6mlUI5JDTDapBc/download",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 6625185766
+      },
+      "scope": "机构发布深度相机实验与呼吸带数据；本项目完整核查了 14 人的 42 个呼吸带 CSV。深度视频未逐件核查。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://ubi29.informatik.uni-siegen.de/usi/data_sar20.html",
+      "project_pointer": null
+    },
+    {
+      "source_id": "SEVILLE_ACUPEBBLE_SA100",
+      "readme": "dataset/partially_compatible/SEVILLE_ACUPEBBLE_SA100/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "期刊补充 PDF（ZIP）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10816319.1/jcm-13-00571-s001.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 43881,
+        "sha256_complete": "3640310fdebe54d14dbec7ba1cd96e25878793f55b03d5efc02cecfb8cb1978e"
+      },
+      "scope": "公开附件的表 S1 记录入组人群的合并症计数。临床个体数据的共享同意限于监管机构，附件没有连续呼吸波形或逐事件标注。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.3390/jcm13020571",
+      "project_pointer": null
+    },
+    {
+      "source_id": "SIM_APNOEA",
+      "readme": "dataset/partially_compatible/SIM_APNOEA/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载 1 份实测压力 CSV",
+      "url": "https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Inline_PQ_Data/Subject1/Subject1_0cmH2O_normal.csv",
+      "access_check": {
+        "status": 206,
+        "format": "text",
+        "bytes": 561245
+      },
+      "scope": "作者按试验分别发布压力和 PPG 文件；可从完整文件目录选其他条件。这组模拟呼吸暂停实验没有临床整夜人工评分。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "全部原始文件目录",
+          "url": "https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/",
+          "check": {
+            "status": 200,
+            "format": "html"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/",
+      "project_pointer": null
+    },
+    {
+      "source_id": "SINGAPORE_MFOS_PSG10",
+      "readme": "dataset/partially_compatible/SINGAPORE_MFOS_PSG10/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载包含表 7 的论文全文 XML",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7532465/fullTextXML",
+      "access_check": {
+        "status": 200,
+        "format": "xml"
+      },
+      "scope": "表 7 给出 10 人的 PSG 与床垫比较、AHI 和事件计数。公开全文中没有配套整夜波形或事件起止时间。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.2196/18297",
+      "project_pointer": null
+    },
+    {
+      "source_id": "SLEEP_EDF",
+      "readme": "dataset/partially_compatible/SLEEP_EDF/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "睡眠盒实验原始 PSG 示例（EDF）",
+      "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4001E0-PSG.edf",
+      "access_check": {
+        "status": 206,
+        "format": "edf_or_bdf",
+        "bytes": 48338048
+      },
+      "scope": "作者将多导记录与人工分期放在不同 EDF 文件中。配套分期和全库文件目录也可下载。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "同次记录的分期 EDF",
+          "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4001EC-Hypnogram.edf",
+          "check": {
+            "status": 206,
+            "format": "edf_or_bdf",
+            "bytes": 4620,
+            "sha256_complete": "a4cf67694ade1b52a0ddd06d5817fd45d2d3e8bac5302f640f3e9cfbbf12a996"
+          }
+        },
+        {
+          "label": "全库文件目录",
+          "url": "https://physionet.org/files/sleep-edfx/1.0.0/",
+          "check": {
+            "status": 200,
+            "format": "html"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "project_pointer": null
+    },
+    {
+      "source_id": "SLEEP_PPG43",
+      "readme": "dataset/partially_compatible/SLEEP_PPG43/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载 sleepData.mat",
+      "url": "https://ndownloader.figshare.com/files/12209393",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 12258769
+      },
+      "scope": "作者 MAT 含 43 个儿童片段及伪影标记，适合儿童 PPG 信号质量研究。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://figshare.com/articles/dataset/sleepData_mat/6683807",
+      "project_pointer": null
+    },
+    {
+      "source_id": "SOURCE_RuudeResearch_ABED",
+      "readme": "dataset/partially_compatible/SOURCE_RuudeResearch_ABED/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "论文 Source Data（11 张 CSV 的 ZIP）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12999980.1/41467_2026_69163_MOESM4_ESM.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 2978619
+      },
+      "scope": "公开表含统计、事件区间及预测概率；作者另给经过预处理的测试样例。论文所用临床队列的整夜原始 PSG 不在两者之中。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "作者提供的预处理测试数据目录",
+          "url": "https://github.com/RuudeResearch/ABED/tree/main/test_data",
+          "check": {
+            "status": 206,
+            "format": "html"
+          }
+        }
+      ],
+      "provider_reference": "https://github.com/RuudeResearch/ABED",
+      "project_pointer": null
+    },
+    {
+      "source_id": "STANFORD_SAFIRO_101",
+      "readme": "dataset/partially_compatible/STANFORD_SAFIRO_101/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载 Table 1（DOCX）",
+      "url": "https://ndownloader.figshare.com/files/26009360",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 24863,
+        "sha256_complete": "9a83f7a4c4d3220565d4839579f181edf991384d3284758ef156341cf133862f"
+      },
+      "scope": "作者公布 7 张统计表；逐夜气流波形和人工呼吸事件未随附件公开。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2020.540424/full",
+      "project_pointer": null
+    },
+    {
+      "source_id": "STILLNESS2025",
+      "readme": "dataset/partially_compatible/STILLNESS2025/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载 Stillness2025.zip",
+      "url": "https://zenodo.org/api/records/21964815/files/Stillness2025.zip/content",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 429282843
+      },
+      "scope": "作者原包含长时呼吸测量及设备汇总表，项目核查了 10 人的记录。实验没有整夜睡眠呼吸事件评分。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.5281/zenodo.21964815",
+      "project_pointer": null
+    },
+    {
+      "source_id": "TEXHYPE",
+      "readme": "dataset/partially_compatible/TEXHYPE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "作者 GitLab 数据包（ZIP）",
+      "url": "https://git.silicon-austria.com/api/v4/projects/701/repository/files/TexHype_Dataset_Final.zip/raw?ref=9ae19cc3a2fba6ccd9385b39fb8a1b7a8961eaa3",
+      "access_check": {
+        "status": 200,
+        "format": "zip_or_office",
+        "bytes": 1026576
+      },
+      "scope": "含 5 人的 10 份坐姿及站姿呼吸带记录。保留作者原始设备时钟。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://git.silicon-austria.com/ELS/texhype_respiratory_rate_dataset",
+      "project_pointer": null
+    },
+    {
+      "source_id": "THESSALONIKI_NONLINEAR_PSG",
+      "readme": "dataset/partially_compatible/THESSALONIKI_NONLINEAR_PSG/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载 S2 Table（XLS）",
+      "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0150163.s003",
+      "access_check": {
+        "status": 206,
+        "format": "ole_office",
+        "bytes": 1105408
+      },
+      "scope": "逐人表内有 AHI 和从 PSG 计算出的非线性指标，连续 PSG 与逐事件时间未随表公开。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0150163",
+      "project_pointer": null
+    },
+    {
+      "source_id": "THREE_BELT_RESPIRATION",
+      "readme": "dataset/partially_compatible/THREE_BELT_RESPIRATION/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载作者新版三呼吸带数据包",
+      "url": "https://zenodo.org/api/records/23023871/files/Dataset%20updated%202.zip/content",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 56905224
+      },
+      "scope": "包含 104 份信号工作簿。两个版本的 104 份信号内容相同，新版更新说明和队列描述表。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [
+        {
+          "label": "原登记版本的 ZIP",
+          "url": "https://zenodo.org/api/records/22101287/files/Dataset%20updated.zip/content",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 56902165
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/22101287",
+      "project_pointer": null
+    },
+    {
+      "source_id": "TUCASA_TEEN_STOP_BANG",
+      "readme": "dataset/partially_compatible/TUCASA_TEEN_STOP_BANG/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载期刊发布的 SAV 数据文件",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4651349.1/pone.0142242.s001.sav",
+      "access_check": {
+        "status": 206,
+        "format": "spss",
+        "bytes": 45153,
+        "sha256_complete": "c1b65b73e6b88369a69e04541e68c9aadf09563c64994a98f701f779f8ba3c63"
+      },
+      "scope": "公开的 SPSS 文件含 352 行临床、问卷和派生指标。论文分析其中 312 名儿童，附件没有连续 PSG 波形。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0142242",
+      "project_pointer": null
+    },
+    {
+      "source_id": "UCDDB",
+      "readme": "dataset/partially_compatible/UCDDB/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载一夜多导波形 ucddb002（REC/EDF）",
+      "url": "https://physionet.org/files/ucddb/1.0.0/ucddb002.rec",
+      "access_check": {
+        "status": 206,
+        "format": "edf_or_bdf",
+        "bytes": 28765440
+      },
+      "scope": "完整 PhysioNet 文件目录可逐夜下载多导波形、分期及呼吸事件标注；同一记录号的信号与评分需配套取得。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "该夜呼吸事件文字表",
+          "url": "https://physionet.org/files/ucddb/1.0.0/ucddb002_respevt.txt",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 9960,
+            "sha256_complete": "b09fc54b1af57ba5eff3fc647fd25f6b9c5029b269477a2de877fde3659f82a4"
+          }
+        },
+        {
+          "label": "全部原始文件目录",
+          "url": "https://physionet.org/files/ucddb/1.0.0/",
+          "check": {
+            "status": 200,
+            "format": "html"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/ucddb/1.0.0/",
+      "project_pointer": null
+    },
+    {
+      "source_id": "UCDDB_OXIMETRY_CLOCK_S26237431",
+      "readme": "dataset/partially_compatible/UCDDB_OXIMETRY_CLOCK_S26237431/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载期刊发布的分析附件（ZIP）",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-26-07431/article_deploy/sensors-26-07431-s001.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 263749
+      },
+      "scope": "此项收录研究 UCDDB 血氧对时的分析代码。原始 PSG 另见 UCDDB，同夜不重复计数。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "UCDDB 波形与评分目录",
+          "url": "https://physionet.org/files/ucddb/1.0.0/",
+          "check": {
+            "status": 200,
+            "format": "html"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.3390/s26237431",
+      "project_pointer": null
+    },
+    {
+      "source_id": "ULSAN_INTEGRATED_SENSOR31",
+      "readme": "dataset/partially_compatible/ULSAN_INTEGRATED_SENSOR31/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载临床传感器补充文档（DOCX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12657907.1/41598_2025_26119_MOESM1_ESM.docx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 3045832
+      },
+      "scope": "作者发布了设备、方法、配对波形图和分析说明。31 名患者的原始逐夜数值需按论文所述向作者取得。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://www.nature.com/articles/s41598-025-26119-5",
+      "project_pointer": null
+    },
+    {
+      "source_id": "UNICAMP_FOSQ10_PSG182",
+      "readme": "dataset/partially_compatible/UNICAMP_FOSQ10_PSG182/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载大学资料库原始临床表（ZIP）",
+      "url": "https://redu.unicamp.br/api/access/dataset/:persistentId/?persistentId=doi:10.25824/REDU/NNUOR6&format=original",
+      "access_check": {
+        "status": 200,
+        "format": "zip_or_office"
+      },
+      "scope": "包内有作者 XLSX，涵盖 182 名接受 PSG 检查的参与者，包括问卷和睡眠临床变量。未附原始 PSG 波形。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.25824/REDU/NNUOR6",
+      "project_pointer": null
+    },
+    {
+      "source_id": "VALLADOLID_HOME_PSG_AHI96",
+      "readme": "dataset/partially_compatible/VALLADOLID_HOME_PSG_AHI96/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载补充工作簿 1（XLSX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7093547.1/41598_2020_62223_MOESM1_ESM.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 12743,
+        "sha256_complete": "b930753dba6d24baa8e2a890947c204eb2448f8fbbf2955ef18ba18ed1968e87"
+      },
+      "scope": "三个工作簿提供每人的参考 AHI 和作者估计。整夜双气流波形及逐事件评分未随表公开。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "补充工作簿 2",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7093547.1/41598_2020_62223_MOESM2_ESM.xlsx",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 11788,
+            "sha256_complete": "b4c09657a6e403e68b8fc3412213b7ff352345b180013e89f2b751f62b6c2dd5"
+          }
+        },
+        {
+          "label": "补充工作簿 3",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7093547.1/41598_2020_62223_MOESM3_ESM.xlsx",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 11751,
+            "sha256_complete": "69974bc246c6ac0dc1ba41d59db2a7f4521136807e16d48d8b2cf6499573f145"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.1038/s41598-020-62223-4",
+      "project_pointer": null
+    },
+    {
+      "source_id": "VALLADOLID_PORTABLE_OXIMETRY_COPD",
+      "readme": "dataset/partially_compatible/VALLADOLID_PORTABLE_OXIMETRY_COPD/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载 S1 工作簿（XLSX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5703515.1/pone.0188094.s001.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 43594,
+        "sha256_complete": "896185addc8745603c3e1cf5217ca735d05fa2ac4a051bf6e449a7e37268974e"
+      },
+      "scope": "两个工作簿给出按受试者配对的 PSG/便携血氧设备汇总，未附原始气流波形或呼吸事件起止时间。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "S2 工作簿",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5703515.1/pone.0188094.s002.xlsx",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 40084,
+            "sha256_complete": "cbb0a53e25983448b33d3e9a1eb76f1f44ab102daff7115bd2ab1b2be2b7b4d8"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0188094",
+      "project_pointer": null
+    },
+    {
+      "source_id": "VITALDB",
+      "readme": "dataset/partially_compatible/VITALDB/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载一条 VitalDB 术中监护轨迹",
+      "url": "https://api.vitaldb.net/c39466fa9b7f231e1f26cdccb8ccf8fbde782459",
+      "access_check": {
+        "status": 206,
+        "format": "gzip",
+        "bytes": 445676
+      },
+      "scope": "官方接口按轨迹 ID 返回监护时序，可从轨迹索引选择病例和通道。CO₂ 及 SpO₂ 是术中记录，没有整夜睡眠人工呼吸事件真值。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "官方轨迹索引",
+          "url": "https://api.vitaldb.net/trks",
+          "check": {
+            "status": 206,
+            "format": "text",
+            "bytes": 13857879
+          }
+        }
+      ],
+      "provider_reference": "https://vitaldb.net/dataset/",
+      "project_pointer": null
+    },
+    {
+      "source_id": "VITASTRESS",
+      "readme": "dataset/partially_compatible/VITASTRESS/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载 VitaStress v1.1 原包",
+      "url": "https://zenodo.org/records/22206150/files/paulvincenz/VitaStress-v1.1.zip?download=1",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 187547186
+      },
+      "scope": "实验室压力任务的可穿戴生理记录按受试者分目录，同时含原始导出、活动标记和处理后的参数。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/22206150",
+      "project_pointer": null
+    },
+    {
+      "source_id": "WEIZMANN_ANOSMIA_NASAL52",
+      "readme": "dataset/partially_compatible/WEIZMANN_ANOSMIA_NASAL52/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载一份长时双侧鼻呼吸 MAT",
+      "url": "https://gitlab.com/api/v4/projects/47366628/repository/files/Data%2FAno%2001.mat/raw?ref=23a78c6cedbc2796231f6d4241a6b74011baf84a",
+      "access_check": {
+        "status": 206,
+        "format": "matlab",
+        "bytes": 1643078
+      },
+      "scope": "作者 Data 目录包含两个队列共 52 个长时 MAT。另有短时无气味房间实验，不能作为额外的长时记录计入。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "全部长时原始文件目录",
+          "url": "https://gitlab.com/liorg/anosmics-breathe-differently/-/tree/23a78c6cedbc2796231f6d4241a6b74011baf84a/Data",
+          "check": {
+            "status": 206,
+            "format": "html",
+            "bytes": 45222
+          }
+        }
+      ],
+      "provider_reference": "https://gitlab.com/liorg/anosmics-breathe-differently",
+      "project_pointer": null
+    },
+    {
+      "source_id": "WESAD",
+      "readme": "dataset/partially_compatible/WESAD/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载 WESAD 作者数据包",
+      "url": "https://uni-siegen.sciebo.de/s/HGdUkoNlW1Ub0Gx/download",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 2249444501
+      },
+      "scope": "胸带及腕带采集的实验室压力数据，共发布 15 人。原包保留在作者机构服务器。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://ubi29.informatik.uni-siegen.de/usi/data_wesad.html",
+      "project_pointer": null
+    },
+    {
+      "source_id": "WESTRO_COPD_AUTHOR_SAMPLE",
+      "readme": "dataset/partially_compatible/WESTRO_COPD_AUTHOR_SAMPLE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载作者发布的 1 份 EDF 样例",
+      "url": "https://drive.usercontent.google.com/download?id=1qN3RvNNA2KnmVmZpy_PrY1xjrSz79nNS&export=download&confirm=t",
+      "access_check": {
+        "status": 206,
+        "format": "edf_or_bdf",
+        "bytes": 864291944
+      },
+      "scope": "该样例长 13.5 小时，有四个呼吸相关通道，无配套分期或人工呼吸事件。这一入口只覆盖作者实际发布的样例。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "作者的 EDF 云盘文件夹",
+          "url": "https://drive.google.com/drive/folders/15VuS5EbrmnktFh9dsAX1NRQX-t-eGzV_",
+          "check": {
+            "status": 200,
+            "format": "html"
+          }
+        }
+      ],
+      "provider_reference": "https://github.com/chenzhoy/Fractional-dynamics-foster-deep-learning-of-COPDstage-prediction",
+      "project_pointer": null
+    },
+    {
+      "source_id": "WOW_RESPIRATION",
+      "readme": "dataset/partially_compatible/WOW_RESPIRATION/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "下载作者原包",
+      "url": "https://data.mendeley.com/public-files/datasets/9h2y3z8x5r/files/08c5690a-803b-478d-884a-b9f73b2554f1/file_downloaded",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 21090263
+      },
+      "scope": "包内含 120 份实验 CSV，可读取多传感器呼吸数据。未配套血氧与人工睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://data.mendeley.com/datasets/9h2y3z8x5r/1",
+      "project_pointer": null
+    },
+    {
+      "source_id": "WUHAN_OPTICAL_MATTRESS_PSG",
+      "readme": "dataset/partially_compatible/WUHAN_OPTICAL_MATTRESS_PSG/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载床垫与 PSG 比较工作簿",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11188932.1/peerj-12-17570-s002.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 39989,
+        "sha256_complete": "da7e736564af7d36595ac8171ba9e713f09752e77427eec2f033a3e6fed4aeaf"
+      },
+      "scope": "108 人的同夜指标可用于比较床垫与 PSG 的 AHI 和睡眠时长，附件不含整夜波形或逐事件标注。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.7717/peerj.17570",
+      "project_pointer": null
+    },
+    {
+      "source_id": "YAOUNDE_YCH_OSAHS",
+      "readme": "dataset/partially_compatible/YAOUNDE_YCH_OSAHS/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载临床 S1 工作簿",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6964861.1/pone.0227778.s001.xlsx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 589942
+      },
+      "scope": "359 人总表含 111 人监测子表，临床指标可用。第二份工作簿也可单独下载，均未附完整四路波形及呼吸事件起止时间。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "S2 工作簿",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6964861.1/pone.0227778.s002.xlsx",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 204059
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.1371/journal.pone.0227778",
+      "project_pointer": null
+    },
+    {
+      "source_id": "ZHONGSHAN_PM50B_PAIRED_PSG",
+      "readme": "dataset/partially_compatible/ZHONGSHAN_PM50B_PAIRED_PSG/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载作者补充文档（DOCX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12912879.1/CRJ-20-e70176-s001.docx",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 26122,
+        "sha256_complete": "ea76adf18b73cdc3cb6c2fa6d4e5f79d3a1e286c2cdb58cb8aa5850c326dae5e"
+      },
+      "scope": "两张公开统计表描述配对研究；原始 PSG 与逐夜标注需向作者索取。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1111/crj.70176",
+      "project_pointer": null
+    },
+    {
+      "source_id": "ZURICH_BILATERAL_NASAL_FLOW_CALIBRATION",
+      "readme": "dataset/partially_compatible/ZURICH_BILATERAL_NASAL_FLOW_CALIBRATION/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "下载用于鼻压校准的作者 PDF",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6330336.1/Data_Sheet_1.pdf",
+      "access_check": {
+        "status": 206,
+        "format": "pdf",
+        "bytes": 2308724
+      },
+      "scope": "8 页附件给出两侧鼻压与参考流量的校准方法、对照图和误差汇总。附件没有 5 名参与者的连续原始时序。",
+      "already_had_this_exact_url": true,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.3389/fphys.2018.01814",
+      "project_pointer": null
+    }
+  ]
+}

@@ -1,5 +1,13 @@
 # AGH RGB / ToF respiratory recordings — 全部24会话
 
+## 原件下载
+
+[RGB 会话配套胸带参考 CSV](<https://agh.rodbuk.pl/api/access/datafile/18590>)
+
+12 人、24 个会话，提供胸带以及 RGB 光流和 ToF 相机的数值导出；屏息标签由实验流程派生，缺整夜四通道与人工睡眠事件。
+
+[对应 ToF 会话胸带 CSV](<https://agh.rodbuk.pl/api/access/datafile/18577>) · [发布方说明](<https://agh.rodbuk.pl/dataset.xhtml?persistentId=doi:10.58032/AGH/EGVPXQ>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

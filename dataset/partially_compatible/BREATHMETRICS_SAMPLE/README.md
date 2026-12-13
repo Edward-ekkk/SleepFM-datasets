@@ -1,5 +1,13 @@
 # BreathMetrics — author respiratory waveform example
 
+## 原件下载
+
+[作者工具箱 sample_data.mat](<https://raw.githubusercontent.com/zelanolab/breathmetrics/master/sample_data.mat>)
+
+工具箱公开的演示文件包含 humanAirflow 向量。采集者身份、设备、单位及单独的数据许可未核实。适用于读入示例。
+
+[发布方说明](<https://github.com/zelanolab/breathmetrics>) · [项目文件清单或核查记录](<ORIGINALS_LOCAL_ONLY.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：工具箱示例：采集身份与用途证据不足。**
 

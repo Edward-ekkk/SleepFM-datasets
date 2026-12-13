@@ -1,5 +1,13 @@
 # 先天性嗅觉缺失与对照：日常活动及睡眠中的双鼻孔气流
 
+## 原件下载
+
+[下载一份长时双侧鼻呼吸 MAT](<https://gitlab.com/api/v4/projects/47366628/repository/files/Data%2FAno%2001.mat/raw?ref=23a78c6cedbc2796231f6d4241a6b74011baf84a>)
+
+作者 Data 目录包含两个队列共 52 个长时 MAT。另有短时无气味房间实验，不能作为额外的长时记录计入。
+
+[全部长时原始文件目录](<https://gitlab.com/liorg/anosmics-breathe-differently/-/tree/23a78c6cedbc2796231f6d4241a6b74011baf84a/Data>) · [发布方说明](<https://gitlab.com/liorg/anosmics-breathe-differently>)
+
 **部分符合。** 作者为 21 名先天嗅觉缺失者、31 名嗅觉正常对照各发布一个长时 MAT，包含两路鼻孔呼吸轨迹。参与者佩戴鼻压设备约 24 小时，日记记录就寝和醒来。另有一个无气味房间实验目录，独立列出的 32 个文件不计入 52 个长时记录。[论文](https://doi.org/10.1038/s41467-024-52650-6) · [作者原始数据](https://gitlab.com/liorg/anosmics-breathe-differently/-/tree/23a78c6cedbc2796231f6d4241a6b74011baf84a/Data)
 
 | 项目 | 文件与读取口径 |

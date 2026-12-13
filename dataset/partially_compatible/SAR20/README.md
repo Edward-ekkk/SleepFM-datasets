@@ -1,5 +1,13 @@
 # SAR20 — measured respiratory-belt references
 
+## 原件下载
+
+[SAR20 作者数据包](<https://uni-siegen.sciebo.de/s/c6mlUI5JDTDapBc/download>)
+
+机构发布深度相机实验与呼吸带数据；本项目完整核查了 14 人的 42 个呼吸带 CSV。深度视频未逐件核查。
+
+[发布方说明](<https://ubi29.informatik.uni-siegen.de/usi/data_sar20.html>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

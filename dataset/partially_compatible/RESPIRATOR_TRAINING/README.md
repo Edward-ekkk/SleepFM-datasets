@@ -1,5 +1,13 @@
 # Human Respiration Dataset — ventilator control tables
 
+## 原件下载
+
+[trainingDS.csv 呼吸机训练参数及控制值](<https://zenodo.org/api/records/7324274/files/trainingDS.csv/content>)
+
+1000行参数及控制配方，另有 patientA 每30秒一次的演示表。没有连续原始呼吸波形、可核实的人数或人工呼吸事件。
+
+[patientA_30secs.csv 演示表](<https://zenodo.org/api/records/7324274/files/patientA_30secs.csv/content>) · [发布方说明](<https://zenodo.org/records/7324274>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：仅参数表、汇总表或派生数据。**
 

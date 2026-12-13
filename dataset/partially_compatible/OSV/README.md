@@ -1,5 +1,13 @@
 # OSV — Pattern Analysis of Oxygen Saturation Variability
 
+## 原件下载
+
+[010217A.dat 发布版血氧序列](<https://physionet.org/files/osv/1.0.0/010217A.dat>)
+
+36条健康成人静坐的1 Hz 血氧，WFDB 和文本为同一记录的两种编码；已降采样并作伪迹处理，缺逐点替换掩码、原始呼吸波形及夜间事件。
+
+[对应 WFDB 头](<https://physionet.org/files/osv/1.0.0/010217A.hea>) · [发布方说明](<https://physionet.org/content/osv/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

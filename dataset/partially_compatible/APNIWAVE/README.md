@@ -1,5 +1,13 @@
 # APNIWAVE radar sleep-apnea screening dataset
 
+## 原件下载
+
+[五档距离的雷达片段 CSV](<https://zenodo.org/records/7703322/files/Multiple%20Distances%20Three%20Events.csv?download=1>)
+
+11 名患者贡献 1,011 个经选择的 10 秒雷达片段，另有三类片段标签。文件未提供同夜常规气流、血氧和双呼吸带。
+
+[三类标签 CSV](<https://zenodo.org/api/records/7703322/files/Labels%20Three%20Events.csv/content>) · [发布方说明](<https://zenodo.org/records/7703322>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

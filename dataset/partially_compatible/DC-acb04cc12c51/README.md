@@ -1,5 +1,13 @@
 # WWBS Metrics — older adults smart-vest recordings
 
+## 原件下载
+
+[背心呼吸和 ECG 原始 RAR](<https://zenodo.org/records/2671608/files/WWBS%20Metrics%20Datasets.rar?download=1>)
+
+原包含 30 个背心数据文件；已有 3 条逐值复核。胸部呼吸 25 Hz、ECG 250 Hz，缺气流、血氧和独立腹带。
+
+[发布方说明](<https://zenodo.org/records/2671608>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

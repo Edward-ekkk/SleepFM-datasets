@@ -1,5 +1,13 @@
 # Polysomnography harmonization schemes: A multi-institutional sleep research resource
 
+## 原件下载
+
+[作者仓库 v1.0.0 的八队列通道映射 ZIP](<https://codeload.github.com/DLabAMC/Harmonized-PSG-Schema/zip/refs/tags/v1.0.0>)
+
+6 份通道映射工作簿与示例脚本，可核训练队列的气流、血氧和胸腹带名称。包内没有患者信号或逐事件评分。
+
+[发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/21090107>) · [项目文件清单或核查记录](<SOURCE_DOWNLOAD.json>)
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

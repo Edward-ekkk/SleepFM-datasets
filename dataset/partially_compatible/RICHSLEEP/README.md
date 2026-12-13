@@ -1,5 +1,13 @@
 # RichSleep
 
+## 原件下载
+
+[作者发布的 RichSleep.zip（PSG 与分期）](<https://data.mendeley.com/public-files/datasets/35dp3db8yj/files/f9656502-1fd2-4b94-b664-f9f1da0009a9/file_downloaded>)
+
+作者提供 EDF 与睡眠分期文件。整包可能含身份字段，本库仅发布已筛选的分期附件；没有可用于事件监督的原生呼吸事件真值。
+
+[发布方说明](<https://data.mendeley.com/datasets/35dp3db8yj/1>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/20261210/direct_files.json>)
+
 <!-- verified-originals-wave-4 -->
 ## 原件逐文件下载 · 第 4 批
 

@@ -1,5 +1,13 @@
 # BCG32：自然睡眠中的床垫 BCG 与参考传感器
 
+## 原件下载
+
+[床垫 BCG 夜间数据 dataset.zip](<https://ndownloader.figshare.com/files/46976602>)
+
+32 人、212 个 BCG 夜，原包有 53 份呼吸带文件；项目逐点读取 3 份呼吸带及同夜 BCG。呼吸参考与人工事件覆盖不足。
+
+[发布方原始记录（可能需要浏览器打开）](<https://doi.org/10.6084/m9.figshare.26013157.v1>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

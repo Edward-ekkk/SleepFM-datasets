@@ -1,5 +1,13 @@
 # 三种可穿戴呼吸带：RIP、PZT、Force
 
+## 原件下载
+
+[下载作者新版三呼吸带数据包](<https://zenodo.org/api/records/23023871/files/Dataset%20updated%202.zip/content>)
+
+包含 104 份信号工作簿。两个版本的 104 份信号内容相同，新版更新说明和队列描述表。
+
+[原登记版本的 ZIP](<https://zenodo.org/api/records/22101287/files/Dataset%20updated.zip/content>) · [发布方说明](<https://zenodo.org/records/22101287>)
+
 <!-- public-historical-migration -->
 补归档已匿名逐件回读，共 1 条原始文件路径、1 份不同内容。本次补件是新版作者说明，104 份呼吸带信号此前已归档。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-three_belt_respiration)
 <!-- /public-historical-migration -->

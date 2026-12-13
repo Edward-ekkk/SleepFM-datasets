@@ -1,5 +1,13 @@
 # VitaStress — wearable stress experiment pilot
 
+## 原件下载
+
+[下载 VitaStress v1.1 原包](<https://zenodo.org/records/22206150/files/paulvincenz/VitaStress-v1.1.zip?download=1>)
+
+实验室压力任务的可穿戴生理记录按受试者分目录，同时含原始导出、活动标记和处理后的参数。
+
+[发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/22206150>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

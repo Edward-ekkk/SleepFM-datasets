@@ -1,5 +1,13 @@
 # Multimodal respiratory event detection leveraging signal complementarity under intermittent SpO₂ loss
 
+## 原件下载
+
+[作者补充材料 supplementary_zsag247.docx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13855187.1/supplementary_zsag247.docx>)
+
+公开附件含9张表，汇总血氧质量和呼吸事件相关统计。临床逐夜 PSG 需申请，表格不含连续波形和逐事件时间轴。
+
+[发布方原始记录（可能需要浏览器打开）](<https://doi.org/10.1093/sleep/zsag247>) · [项目文件清单或核查记录](<PUBLISHER_SUPPLEMENT.json>)
+
 ## 已取得的公开材料（2026-12-14）
 
 作者将血氧平线、异常值及突然中断纳入低质量判据，留出集 27,193 个 30 秒时段中有 8,351 个被标记为低质量（30.7%）。作者表中 50,891 个可分析事件里，29,859 个的最低血氧出现在事件结束后的下一个时段（58.7%）。这些汇总说明按照事件结束的时段即时查找血氧最低点会漏掉部分反应。公开附件有 9 张表，逐夜原始 PSG 需申请，暂时无法用这批资料实测 TimeBase 在掉线时的表现。

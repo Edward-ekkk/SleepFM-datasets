@@ -1,5 +1,13 @@
 # GUARDIAN phase 1 — clinical-setting radar and reference sensors
 
+## 原件下载
+
+[GUARDIAN 01 至 10 号被试原始雷达 ZIP](<https://ndownloader.figshare.com/files/22515785>)
+
+作者发布清醒雷达与临床监测波形，项目核过 3 份原始 MAT，含胸阻抗等辅助测量，缺目标四通道和睡眠呼吸事件。
+
+[Figshare 作者发布元数据](<https://api.figshare.com/v2/articles/12186516/versions/2>) · [发布方原始记录（可能需要浏览器打开）](<https://doi.org/10.6084/m9.figshare.12186516.v2>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/20261210/direct_files.json>)
+
 ## 原件归档 · 2026-12-10 第二批
 
 3 份原始 MAT 及 1 份配套工作表，来自清醒实验。本批收录 4 份不同内容，共 132,474,865 字节。此版本在出版方登记的 DOI 元数据中明确采用 CC BY 4.0，补全了早期 Figshare 接口缺失的许可字段。[版本许可记录](https://api.datacite.org/dois/10.6084/m9.figshare.12186516.v2)

@@ -1,5 +1,13 @@
 # Shafiq chest-motion dataset — nasal thermal, strain belt and optical motion
 
+## 原件下载
+
+[屏息实验原始 MAT 压缩包](<https://ndownloader.figshare.com/files/5309563>)
+
+四个实验包共核对 72 个短片段，含鼻部热敏和胸部运动。自由呼吸、屏息、呼吸不规则与运动后实验分别发布，缺血氧、腹带和睡眠事件。
+
+[呼吸不规则 ZIP](<https://ndownloader.figshare.com/files/5309557>) · [运动后 ZIP](<https://ndownloader.figshare.com/files/5309560>) · [自由呼吸 ZIP](<https://ndownloader.figshare.com/files/5309566>) · [发布方原始记录（可能需要浏览器打开）](<https://springernature.figshare.com/collections/3258022>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

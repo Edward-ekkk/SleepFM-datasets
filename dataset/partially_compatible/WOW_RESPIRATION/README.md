@@ -1,5 +1,13 @@
 # WoW — Wearable Respiration Monitoring Dataset
 
+## 原件下载
+
+[下载作者原包](<https://data.mendeley.com/public-files/datasets/9h2y3z8x5r/files/08c5690a-803b-478d-884a-b9f73b2554f1/file_downloaded>)
+
+包内含 120 份实验 CSV，可读取多传感器呼吸数据。未配套血氧与人工睡眠呼吸事件。
+
+[发布方说明](<https://data.mendeley.com/datasets/9h2y3z8x5r/1>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

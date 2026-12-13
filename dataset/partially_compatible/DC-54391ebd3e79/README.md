@@ -1,5 +1,13 @@
 # LLaMAC — emotion-elicitation respiration recordings
 
+## 原件下载
+
+[1.zip（参与者 1 的原始信号）](<https://ndownloader.figshare.com/files/53570540>)
+
+情绪诱发实验的人体生理信号。已读 3 名参与者 150 段约 60 秒的呼吸数据，问卷标签描述情绪。
+
+[Figshare 作者发布元数据](<https://api.figshare.com/v2/articles/28748696/versions/6>) · [发布方原始记录（可能需要浏览器打开）](<https://figshare.com/articles/dataset/LLaMAC_Low-cost_Biosignal_Sensor_based_Large_Multimodal_Dataset_for_Affective_Computing/28748696/6>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/20261210/direct_files.json>)
+
 ## 原件归档 · 2026-12-10 第二批
 
 原发布中编号 1、60、114 的三个参与者 ZIP，研究任务为情绪诱发。本批收录 3 份不同内容，共 89,746,096 字节。此版本在出版方登记的 DOI 元数据中明确采用 CC BY 4.0，补全了早期 Figshare 接口缺失的许可字段。[版本许可记录](https://api.datacite.org/dois/10.6084/m9.figshare.28748696.v6)

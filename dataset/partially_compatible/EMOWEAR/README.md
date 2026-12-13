@@ -1,5 +1,13 @@
 # EmoWear — native chest and wrist sensor pilot
 
+## 原件下载
+
+[EmoWear 胸带与腕带原始数据 raw.zip](<https://zenodo.org/records/10407279/files/raw.zip?download=1>)
+
+作者原包包含胸带呼吸、ECG 和腕带 BVP 等记录；项目对 3 人作过配对读取，缺鼻气流、独立腹带、SpO₂ 及睡眠呼吸事件。
+
+[发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/10407279>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

@@ -1,5 +1,13 @@
 # CEBSDB — ECG、呼吸带与心震图
 
+## 原件下载
+
+[CEBSDB 原作者 WFDB 文件目录](<https://physionet.org/files/cebsdb/1.0.0/>)
+
+清醒记录的 ECG、呼吸带和心震图及心搏标注；缺鼻气流、胸腹双带和临床睡眠事件。
+
+[原始波形示例](<https://physionet.org/files/cebsdb/1.0.0/b001.dat>) · [对应 WFDB 头](<https://physionet.org/files/cebsdb/1.0.0/b001.hea>) · [发布方说明](<https://physionet.org/content/cebsdb/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

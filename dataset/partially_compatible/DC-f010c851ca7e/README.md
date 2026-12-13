@@ -1,5 +1,13 @@
 # MARSH — respiratory signal repository
 
+## 原件下载
+
+[MARSH.rar 呼吸信号完整原包](<https://zenodo.org/records/3673924/files/MARSH.rar?download=1>)
+
+29 条记录含鼻部热敏气流、阻抗呼吸、PPG、ECG 及配套材料；缺模型的胸腹双带和 SpO₂，峰值标志不是临床呼吸事件。
+
+[发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/3673924>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 ## 原件归档 · 2026-12-10 第二批
 
 一个作者发布的 MARSH.rar 原始压缩包，保留原成员结构。本批收录 1 份不同内容，共 142,835,384 字节。

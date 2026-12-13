@@ -1,5 +1,13 @@
 # 伯明翰两次午睡的热敏气流与吸气峰
 
+## 原件下载
+
+[P29_obj_dat.mat 午睡处理后信号](<https://osf.io/download/64f9836d989de63445dd14b0/>)
+
+作者开放 20 人、40 次午睡的处理后 MAT 与算法呼吸峰等标记。已核信号样例有脑电和热敏气流，缺胸带、腹带、血氧与人工暂停标注。原始实验数据另有限制。
+
+[同次午睡的算法标记](<https://osf.io/download/gt8z5/>) · [发布方说明](<https://doi.org/10.17605/OSF.IO/D6YHB>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/downloads/birmingham.md>)
+
 [按午睡实验编号选择信号和配套标记](../../catalog/cloud_archive/downloads/birmingham.md)。
 
 [40 次午睡信号与标记的逐件作者直链和 SHA-256](sessions.json) · [GitHub 已存的 41 份文件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/birmingham-nap-respiration-osf-d6yhb)。公开的是作者处理后的信号与标记，原始实验数据另有伦理限制。

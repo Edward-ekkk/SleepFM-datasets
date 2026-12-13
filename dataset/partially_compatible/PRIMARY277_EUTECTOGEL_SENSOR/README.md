@@ -1,5 +1,13 @@
 # A crosslinked eutectogel for ultrasensitive pressure and temperature monitoring from nostril airflow
 
+## 原件下载
+
+[实验图源数据 41467_2025_58631_MOESM9_ESM.xlsx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC11978763.1/41467_2025_58631_MOESM9_ESM.xlsx>)
+
+原工作簿含实验鼻气流压力与温度传感器的配对数值响应，可用于短时传感器分析。无整夜 PSG、独立胸腹带或人工临床事件。
+
+[发布方说明](<https://doi.org/10.1038/s41467-025-58631-7>) · [项目文件清单或核查记录](<PUBLISHER_SUPPLEMENT.json>)
+
 [从 GitHub 下载出版方原附件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/respiratory-sensor-publisher-originals-20261214/41467_2025_58631_MOESM9_ESM.xlsx) · [出版方下载地址](https://pmc-oa-opendata.s3.amazonaws.com/PMC11978763.1/41467_2025_58631_MOESM9_ESM.xlsx) · [两份附件的校验回执](../../catalog/cloud_archive/downloads/sensor_supplements.json)。
 
 ## 能取得的材料

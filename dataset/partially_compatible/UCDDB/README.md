@@ -1,5 +1,13 @@
 # St Vincent's / University College Dublin Sleep Apnea Database
 
+## 原件下载
+
+[下载一夜多导波形 ucddb002（REC/EDF）](<https://physionet.org/files/ucddb/1.0.0/ucddb002.rec>)
+
+完整 PhysioNet 文件目录可逐夜下载多导波形、分期及呼吸事件标注；同一记录号的信号与评分需配套取得。
+
+[该夜呼吸事件文字表](<https://physionet.org/files/ucddb/1.0.0/ucddb002_respevt.txt>) · [全部原始文件目录](<https://physionet.org/files/ucddb/1.0.0/>) · [发布方说明](<https://physionet.org/content/ucddb/1.0.0/>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：成人四通道及人工事件对照：已有限定条件模型实验。**
 

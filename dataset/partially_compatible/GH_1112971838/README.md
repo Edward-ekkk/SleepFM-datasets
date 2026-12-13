@@ -1,5 +1,13 @@
 # Bistable perception — processed thermistor respiration
 
+## 原件下载
+
+[作者发布的处理后热敏呼吸 Resp_data.mat](<https://raw.githubusercontent.com/lisa-st19/dataset-bistable-resp/c43468bed11724e97940ed0fbc83f53c9f2a9506/Resp_data.mat>)
+
+20 人行为任务的热敏呼吸片段及感知状态，经作者处理；同一人的任务片段不计为独立临床记录。
+
+[发布方说明](<https://github.com/lisa-st19/dataset-bistable-resp>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

@@ -1,5 +1,13 @@
 # CapnoBase IEEE TBME Respiratory Rate Benchmark
 
+## 原件下载
+
+[0009_8min.mat 原始 8 分钟病例](<https://borealisdata.ca/api/access/datafile/141719>)
+
+42 个 8 分钟病例有二氧化碳、心电、脉搏波及呼吸率参考。部分标注有固定偏移或重复吸气。未提供四通道睡眠事件。
+
+[发布方说明](<https://borealisdata.ca/citation?persistentId=doi:10.5683/SP2/NLB8IT>) · [项目文件清单或核查记录](<../../catalog/two_tier/round006/CAPNOBASE_download_manifest.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

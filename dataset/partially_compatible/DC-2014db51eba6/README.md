@@ -1,5 +1,13 @@
 # 石墨烯 LIG 呼吸传感器与标量血氧参考
 
+## 原件下载
+
+[signal_01.csv 原始传感器片段](<https://zenodo.org/records/18451416/files/signal_01.csv?download=1>)
+
+89 条设备片段中有 88 份不同波形，一组血氧标签冲突。缺可用于四通道整夜睡眠监督的时轴和标签。
+
+[发布方说明](<https://zenodo.org/records/18451416>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

@@ -1,5 +1,13 @@
 # Drexel 实验室 PSG 与居家 PAP 设备 AHI 配对表
 
+## 原件下载
+
+[S1 Dataset.xlsx：临床 PSG 与居家 PAP 的 AHI 对照](<https://ndownloader.figshare.com/files/8000839>)
+
+可下载患者级 AHI 工作簿；没有逐夜波形、同步气流或逐事件时间，不能直接运行波形模型。
+
+[PLOS 期刊的同一附件](<https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0174458.s001>) · [发布方说明](<https://doi.org/10.1371/journal.pone.0174458>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 **部分符合。** 已取得患者级 AHI 工作簿，缺原始波形和逐事件时间轴。 [原始论文](https://doi.org/10.1371/journal.pone.0174458)
 
 作者回顾美国费城 Drexel 睡眠中心 280 名成人的滴定或分夜检查。原表有 280 个不同顺序编号，其中 **163 人**同时有最佳压力下的 PSG AHI 和居家 PAP 设备报告的 AHI。前者是滴定夜特定压力下的指标，后者汇总随后多日的设备数据。

@@ -1,5 +1,13 @@
 # Obstructive Sleep Apnea Stroke Unit Dataset
 
+## 原件下载
+
+[dataset_OSAS.pickle（作者波形及逐秒标签）](<https://ndownloader.figshare.com/files/34135113>)
+
+30人的呼吸监测、四路信号和逐秒呼吸事件标签。部分夜的血氧有缺失；作者整夜指标采用记录时长，不能直接视为按睡眠时长计算的 AHI。
+
+[作者读取示例](<https://ndownloader.figshare.com/files/34135110>) · [发布方原始记录（可能需要浏览器打开）](<https://springernature.figshare.com/articles/dataset/Main_dataset_file/19214289>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/downloads/osasud.json>)
+
 [作者原始数据文件，3.28 GB](https://ndownloader.figshare.com/files/34135113) · [作者预处理笔记本](https://ndownloader.figshare.com/files/34135110) · [两件文件的校验值](../../catalog/cloud_archive/downloads/osasud.json)。原始文件保留在作者发布处，仓库另提供模型适配文件。
 
 <!-- task-usability-current -->

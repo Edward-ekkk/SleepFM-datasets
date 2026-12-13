@@ -1,5 +1,13 @@
 # WestRo COPD — author-released native EDF example
 
+## 原件下载
+
+[下载作者发布的 1 份 EDF 样例](<https://drive.usercontent.google.com/download?id=1qN3RvNNA2KnmVmZpy_PrY1xjrSz79nNS&export=download&confirm=t>)
+
+该样例长 13.5 小时，有四个呼吸相关通道，无配套分期或人工呼吸事件。这一入口只覆盖作者实际发布的样例。
+
+[作者的 EDF 云盘文件夹](<https://drive.google.com/drive/folders/15VuS5EbrmnktFh9dsAX1NRQX-t-eGzV_>) · [发布方说明](<https://github.com/chenzhoy/Fractional-dynamics-foster-deep-learning-of-COPDstage-prediction>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：原生四通道已核：尚未完成当前模型适配。**
 

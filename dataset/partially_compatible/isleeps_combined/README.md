@@ -1,5 +1,13 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## 原件下载
+
+[iSLEEPS 原作者录制的整夜 EDF 示例](<https://ndownloader.figshare.com/files/55164521>)
+
+100 个来源编号对应 100 份 EDF、100 份评分表，另有一份临床表；含鼻压和热敏，模型实验须按同一原夜去除别名。工作簿原件从作者取得。
+
+[与此 EDF 同一编号的人工评分原表](<https://ndownloader.figshare.com/files/55164131>) · [v2 全部文件的作者索引（JSON 内的 download_url）](<https://api.figshare.com/v2/articles/29253068/versions/2>) · [发布方原始记录（可能需要浏览器打开）](<https://doi.org/10.6084/m9.figshare.29253068.v2>)
+
 [逐个下载 100 份人工评分和 1 份临床描述工作簿](../../catalog/cloud_archive/downloads/athens_isleeps/isleeps_scores.md)。
 
 [Figshare v2 逐文件入口](https://doi.org/10.6084/m9.figshare.29253068.v2) · [Zenodo 原发布](https://zenodo.org/records/14873844)。100 份 EDF 波形有 GitHub 镜像；评分和临床原表从作者处取得。

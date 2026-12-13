@@ -1,5 +1,13 @@
 # Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea
 
+## 原件下载
+
+[下载 1 份实测压力 CSV](<https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Inline_PQ_Data/Subject1/Subject1_0cmH2O_normal.csv>)
+
+作者按试验分别发布压力和 PPG 文件；可从完整文件目录选其他条件。这组模拟呼吸暂停实验没有临床整夜人工评分。
+
+[全部原始文件目录](<https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/>) · [发布方说明](<https://physionet.org/content/respiratory-oximetry-apnoea/1.0.0/>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

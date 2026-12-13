@@ -1,5 +1,13 @@
 # 葡萄牙 ISRUC-Sleep
 
+## 原件下载
+
+[ISRUC 作者的三组整夜 PSG 及评分下载目录（页面内选分组）](<https://sleeptight.isr.uc.pt/index.html@page_id=48.html>)
+
+三组归并共 126 夜，成人原始 REC 与评分表可从作者链接取。121 夜有明确阳性 30 秒评分段，缺精确到逐事件的起止。
+
+[作者 Drive：第 III 组一夜的原始 REC（已读回文件头）](<https://drive.usercontent.google.com/download?id=1cJLXgN0ZXJuJyR2wl0tNKgONP-aLddxx&export=download&confirm=t>) · [同一夜的第一位评分者原始 XLSX（已读回文件头）](<https://drive.usercontent.google.com/download?id=1TVwUO_OnNlwpEntGXnwyaLgwGxPHU951&export=download&confirm=t>) · [发布方说明](<https://sleeptight.isr.uc.pt/>)
+
 **部分符合。126 夜中有 121 夜可以做 30 秒阳性片段对照。** 现有人工表只标出哪个片段出现过呼吸事件。训练 TimeBase 的 10 秒目标窗、逐事件起止和整夜 AHI 均缺少相应时间分辨率的真值。[作者的标注字典](https://dataset.isr.uc.pt/ISRUC_Sleep/Content.pdf) · [作者下载页](https://sleeptight.isr.uc.pt/index.html@page_id=48.html)
 
 | 原始组别 | 记录夜数 | 含明确阳性的夜数 | 去重后的阳性片段 |

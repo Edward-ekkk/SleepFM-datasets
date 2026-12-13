@@ -1,5 +1,13 @@
 # Respiratory Sinus Arrhythmia toolbox — human and animal examples
 
+## 原件下载
+
+[人体鼻部呼吸和 ECG 原段 human.zip](<https://zenodo.org/records/8019849/files/human.zip?download=1>)
+
+15 条人体记录为作者自较长记录摘取的呼吸和 ECG 原段，另发动物示例。缺其余模型通道和睡眠事件。
+
+[发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/8019849>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

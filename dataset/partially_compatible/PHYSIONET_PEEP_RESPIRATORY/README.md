@@ -1,5 +1,13 @@
 # PEEP expiratory occlusion — pressure, flow and chest/abdomen circumference
 
+## 原件下载
+
+[作者实测压力、气流原件 Subject1_raw.csv](<https://physionet.org/files/respiratory-dataset/1.0.0/PQ_rawData/Subject1_raw.csv>)
+
+受控清醒实验的原始压力与气流另存于 PQ_rawData，作者另发布包含呼吸带等的处理后数据。干预是正压及呼气阻断，缺夜间临床事件标签。
+
+[原始 CSV 目录](<https://physionet.org/files/respiratory-dataset/1.0.0/PQ_rawData/>) · [作者处理后数据目录](<https://physionet.org/files/respiratory-dataset/1.0.0/Processed_Dataset/>) · [发布方说明](<https://physionet.org/content/respiratory-dataset/1.0.0/>) · [项目文件清单或核查记录](<PAYLOADS.json>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

@@ -1,5 +1,13 @@
 # 挪威 Levanger 医院居家睡眠呼吸研究
 
+## 原件下载
+
+[S1 基线 XLSX（47人）](<https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0319606.s001>)
+
+作者公开居家 Nox T3 和 Somnofy 研究的47人基线、22人随访和864行雷达会话摘要。附件缺连续呼吸波形及人工事件起止。
+
+[S2 随访 XLSX](<https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0319606.s002>) · [S3 雷达会话摘要](<https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0319606.s003>) · [发布方说明](<https://doi.org/10.1371/journal.pone.0319606>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 **部分符合，可研究监测条件、睡眠时长和整夜严重度。** Fossland 等人在成人门诊患者家中用 Nox T3 做呼吸监测，并用 Somnofy 雷达连续观察睡眠。公开附件有 47 人的基线表、其中 22 人的 CPAP 随访表和 864 行雷达会话摘要。可用于 TimeBase 的四路原始波形和逐事件人工起止均未公开，本来源贡献严格记录 0 夜。[论文与方法](https://doi.org/10.1371/journal.pone.0319606) · [试验登记](https://clinicaltrials.gov/study/NCT05049135)
 
 | 原附件 | 粒度 | 适合的用途 |

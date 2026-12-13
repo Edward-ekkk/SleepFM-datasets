@@ -1,5 +1,13 @@
 # Cardiorespiratory polysomnography recordings of neonates with Robin sequence
 
+## 原件下载
+
+[19份原始 EDF 与配套事件 TXT 压缩包](<https://zenodo.org/api/records/7711137/files/neonatal_robin_polysomnography.zip/content>)
+
+Robin 序列新生儿心肺整夜记录，包含气流、血氧及胸腹。EDF 头与作者协议时钟存在差异，新生儿事件规则不适用于成人训练目标。
+
+[发布方说明](<https://zenodo.org/records/7711137>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/20261210/direct_files.json>)
+
 ## 原件归档 · 2026-12-10 第二批
 
 作者原始 ZIP，内含 19 份 EDF 与配对的 19 份标注 TXT。使用信号和标注前请核对本页既有的采样率与时间轴说明。本批收录 1 份不同内容，共 961,250,582 字节。

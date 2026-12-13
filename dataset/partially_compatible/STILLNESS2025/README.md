@@ -1,5 +1,13 @@
 # Stillness 2025 — thoracic respiration and device quality
 
+## 原件下载
+
+[下载 Stillness2025.zip](<https://zenodo.org/api/records/21964815/files/Stillness2025.zip/content>)
+
+作者原包含长时呼吸测量及设备汇总表，项目核查了 10 人的记录。实验没有整夜睡眠呼吸事件评分。
+
+[发布方说明](<https://doi.org/10.5281/zenodo.21964815>)
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：其他模态/监护时序：辅助研究或读取诊断。**
 

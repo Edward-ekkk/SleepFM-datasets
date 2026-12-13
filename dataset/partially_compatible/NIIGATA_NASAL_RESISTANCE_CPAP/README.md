@@ -1,5 +1,13 @@
 # 新潟大学医院 OSA 诊断、鼻阻力及 CPAP 随访
 
+## 原件下载
+
+[S2 临床研究原表 pone.0283070.s002.xlsx](<https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0283070.s002>)
+
+260人诊断 AHI、鼻阻力及 CPAP 随访指标。鼻阻力为独立检查结果；公开文件缺夜间连续气流和逐次事件。
+
+[发布方说明](<https://doi.org/10.1371/journal.pone.0283070>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 **部分符合。** 260 人公开匿名临床表含诊断 AHI 和鼻阻力，缺整夜波形与逐次事件。
 
 新潟大学医齿学综合医院回顾性纳入 260 名接受 CPAP 的成人，入组门槛为诊断 AHI ≥20。住院 PSG 使用 Somnostar 或 PSG-1100，论文记载口鼻气流、胸腹运动和血氧，未明确气流由鼻压与热敏分别导出。鼻阻力由另一台 HI-801 在卧位、100 Pa 下测量；表中记录的是吸气与呼气的阻力值。[论文方法](https://doi.org/10.1371/journal.pone.0283070)

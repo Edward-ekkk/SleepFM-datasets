@@ -1,5 +1,13 @@
 # 塞萨洛尼基 PSG 与人工评分汇总表
 
+## 原件下载
+
+[下载 S2 Table（XLS）](<https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0150163.s003>)
+
+逐人表内有 AHI 和从 PSG 计算出的非线性指标，连续 PSG 与逐事件时间未随表公开。
+
+[发布方说明](<https://doi.org/10.1371/journal.pone.0150163>)
+
 **部分符合。** 公开患者级 AHI 和 PSG 派生指标，未公开本表对应的逐事件波形。 [来源](https://doi.org/10.1371/journal.pone.0150163)
 
 希腊 G. Papanikolaou 总医院的疑似 OSA 成人接受整夜 Somnologica PSG，同一位有经验的医生盲法评分。研究用鼻导管气流、胸带和血氧计算特征。试验登记、论文和附件属于同一项研究，院址在塞萨洛尼基。与既有雅典数据的人员关系未经核验。

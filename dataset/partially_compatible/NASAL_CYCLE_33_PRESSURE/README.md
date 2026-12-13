@@ -1,5 +1,13 @@
 # 人体鼻周期研究：33 人的双侧鼻压连续记录
 
+## 原件下载
+
+[33人双鼻孔压力原始包 NasalCycleRawData.zip](<https://zenodo.org/api/records/3925780/files/NasalCycleRawData.zip/content>)
+
+长时间可穿戴测量的左右鼻压力及记录说明。无独立胸带、腹带、SpO₂和逐次人工睡眠呼吸事件。
+
+[发布方原始记录（可能需要浏览器打开）](<https://zenodo.org/records/3925780>) · [项目文件清单或核查记录](<ORIGINALS_SOURCE_DOWNLOAD.json>)
+
 **部分符合。** Kahana-Zweig 等给 33 名健康受试者佩戴两根分开的鼻导管，各接一只压力传感器，从早晨记录至次日，研究睡眠与清醒时左右鼻孔的气流变化。可用于考察左右鼻压差异和传感器放置的影响。两列都是鼻压；没有热敏气流、胸腹努力、血氧或人工呼吸事件时间表。新增严格原始夜 0。[论文方法](https://doi.org/10.1371/journal.pone.0162918) · [作者发布页](https://zenodo.org/records/3925780)
 
 | 归档与读取 | 内容 |

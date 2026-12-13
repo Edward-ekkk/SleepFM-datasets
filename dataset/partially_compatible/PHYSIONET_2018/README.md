@@ -1,5 +1,13 @@
 # PhysioNet Challenge 2018
 
+## 原件下载
+
+[MGH 训练分区示例 tr03-0005.mat](<https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005.mat>)
+
+公开训练分区994条 PSG，按夜配套信号头、专家评分和竞赛标签。AIRFLOW 传感器类型未披露，竞赛测试分区不能当成另一个有公开评分的训练集。
+
+[示例信号头](<https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005.hea>) · [示例人工评分（WFDB）](<https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005.arousal>) · [示例竞赛标签 MAT](<https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005-arousal.mat>) · [发布方说明](<https://physionet.org/content/challenge-2018/1.0.0/>) · [项目文件清单或核查记录](<../../catalog/cloud_archive/downloads/mgh/README.md>)
+
 [逐夜下载全部 994 夜的官方原始波形、信号头和两种评分](../../catalog/cloud_archive/downloads/mgh/README.md)。3,976 件共 143.96 GB，清单附官方双地址、字节数和 SHA-256。
 
 **2026-12-13 官方原件复核。** 官方训练分区 994 条中，978 条既有质量候选均为成年人，每条的 4 个原文件校验值与 PhysioNet 一致。另有 15 条未通过已有质量门槛。剩余 1 条的原波形气流全夜为零，可用于检验真实信号缺失。978 条候选中 73 条已有 MESA/MrOS 完整范围的批次回执，905 条尚缺。AIRFLOW 类型未披露。[完整分区对账、逐条结果与复核代码](../../catalog/two_tier/round051/README.md)
