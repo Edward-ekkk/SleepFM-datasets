@@ -185,3 +185,7 @@
 - [希腊约阿尼纳居家 PSG 与信号缺失](../IOANNINA_HOME_PSG87/README.md) 同夜鼻压、口鼻热敏、胸腹带和血氧，暂无已确认的免申请波形和配对事件。
 
 - [悉尼利物浦医院孕期自装 Somte 与实验室 PSG](../LIVERPOOL_PREGNANCY_SOMTE/README.md) 有双气流和技师评分，居家与实验室为异夜，个体原件需申请。
+
+- [Sleep Number 智能床与同夜人工 PSG](../SLEEP_NUMBER_PSG104/README.md) 同夜鼻压、热敏、胸腹和血氧均有记录，原始波形受知情同意限制，需向作者申请。
+
+- [加拿大唇腭裂婴儿睡眠通气研究方案](../ALBERTA_INFANT_VENT_CONTROL_PROTOCOL/README.md) Borealis 公开 5 个方案与空表，未发布婴儿级呼吸波形或事件。
