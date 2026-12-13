@@ -44,3 +44,5 @@ python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC
 [临床四通道与双气流研究的公开附件](dataset/catalog/two_tier/round073/README.md)包括雅温得、POSA 和法国 COBRA 的原表、读取代码及可用范围。
 
 [开放呼吸数据目录交叉核查](dataset/catalog/two_tier/round074/README.md)列出 8 项已有来源、外部目录漏标的血氧，以及 PAAWS 的两个时间轴修订。
+
+[双气流医院资料、都柏林 25 夜对时与跨库复核](dataset/catalog/two_tier/round075/README.md)列出新取得的两份作者附件、各类实验边界和公开复算结果。

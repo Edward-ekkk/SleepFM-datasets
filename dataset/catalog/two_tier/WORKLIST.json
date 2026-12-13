@@ -58,20 +58,21 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round074/SUMMARY.json",
+  "current_round": "round075/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round074/SUMMARY.json",
+  "latest_completed_round": "round075/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "先查仓库的原生信号格式、逐次评分文件和许可。对雅温得、POSA、COBRA、韩国亚洲大学及格勒诺布尔，仅在出现独立的公开整夜存档时重开。继续在科研数据仓储与项目发布页按鼻压、热敏、胸腹努力、SpO₂ 和人工评分检索。",
+      "action": "继续从双气流论文提取实际数据存档与附件，优先有成套原始信号和人工逐事件评分的入口。上海及赫罗纳只在发布个体数据时复审。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
       "latest_evidence": "round073/README.md",
       "multi_repository_index": "round074/screen.json",
-      "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。"
+      "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
+      "paired_sensor_literature": "round075/literature_search.json"
     },
     {
       "priority": 2,
@@ -85,8 +86,19 @@
       "priority": 3,
       "source": "TRAINING_REFERENCE_DEDUP",
       "status": "DEFERRED_TO_RECORD_ADMISSION",
-      "action": "第二批 7 对已定位到 4 个 MGH 夜，已独立复现旧分段最高相关，荷兰 5 个呼吸评分夜均未涉及。保留定位后的未决比较，后续只追新的独立采集和受试者依据；补查其余批次及完整训练集。",
-      "latest_evidence": "round070/README.md"
+      "action": "优先核实已定位配对的来源身份与剩余参考回执，单独复现字节不同的输入。跨训练库、公开库及受试者身份门槛继续适用。",
+      "latest_evidence": "round075/README.md",
+      "first_batch_query_queries_verified": 62,
+      "first_batch_held_conversion_inputs": [
+        {
+          "key": "20211107B",
+          "reason": "Reconstructed four-channel array for 20211107B differs from archived input"
+        },
+        {
+          "key": "20220211B",
+          "reason": "Reconstructed four-channel array for 20220211B differs from archived input"
+        }
+      ]
     },
     {
       "priority": 4,
@@ -118,7 +130,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round074/SUMMARY.json",
+  "latest_checkpoint": "round075/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

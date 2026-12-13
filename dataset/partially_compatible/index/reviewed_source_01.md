@@ -204,3 +204,5 @@
 - [法国格勒诺布尔 · 重度 OSA 与步态](../GRENOBLE_CPAP_GAIT/README.md) 方案有同期鼻压和口鼻热敏，五份公开附件为方案、核查表、伦理文件和示意图。
 - [澳大利亚悉尼睡眠门诊 · PSG 与血管内膜中层厚度](../SLEEP_CLINIC_ARTERIAL_IMT/README.md) 列出的临床数据、统计数据和代码附件未建立可读的 PSG 与逐事件配对。
 - [泰国春武里医院 · 儿童 PSG 与肝脏指标](../PEDIATRIC_MASLD_PSG/README.md) 儿童研究，公开附件为个体临床、整夜 PSG 指标及字典。
+
+- [西班牙赫罗纳 · 基层 HSAT 与医院双气流 PSG](../GIRONA_PRIMARY_CARE_DUAL_FLOW/README.md) 院内 PSG 有鼻压与口鼻热敏，研究数据须索取；居家和医院测量平均相隔 101 天。

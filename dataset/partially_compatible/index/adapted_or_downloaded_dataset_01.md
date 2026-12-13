@@ -111,3 +111,7 @@
 - [喀麦隆雅温得中央医院 · 便携四通道监测](../YAOUNDE_YCH_OSAHS/README.md) 359 人总表包含 111 人监测子表，公开整夜指标缺少四路波形和人工事件时间。
 - [POSA 围手术期队列 · 同夜鼻压与独立血氧仪](../POSA_HSAT_ODI/README.md) 公开表含 609 人的 AHI 和 ODI，未提供逐时信号或逐事件评分。
 - [法国 COBRA 重症哮喘队列 · 鼻压与口部热敏](../COBRA_EMBLETTA_ASTHMA/README.md) 同夜采集鼻压、口部热敏、胸带、腹带和血氧，原附件只给分组的整夜指标。
+
+- [都柏林 UCDDB 人工事件与血氧对时方法](../UCDDB_OXIMETRY_CLOCK_S26237431/README.md) 同一批 UCDDB 的论文配套代码；可核查时钟和评分，独立新增夜数为 0。
+
+- [上海中山医院 · 同夜血氧、三种参考设备与气流丢失](../ZHONGSHAN_PM50B_PAIRED_PSG/README.md) 三种参考设备中仅 37 人的 I 型组明确同时记录鼻压和热敏；公开附件提供两张统计表，原始数据须索取。

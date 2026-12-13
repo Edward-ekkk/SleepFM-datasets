@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal, ROUND_CEILING
 from hashlib import sha256
 from io import BytesIO, StringIO
+from http.client import IncompleteRead
 import json
 from pathlib import Path
 import struct
@@ -31,18 +32,20 @@ def get(url, interval=None):
     if interval:
         a, b = interval
         headers["Range"] = f"bytes={a}-{b}"
-    for attempt in range(3):
+        url += ("&" if "?" in url else "?") + f"start={a}&end={b}"
+    for attempt in range(4):
         try:
             with urlopen(Request(url, headers=headers), timeout=60) as response:
                 if interval:
                     if response.status != 206 or response.headers.get("Content-Range") != f"bytes {a}-{b}/{ZIP_SIZE}":
                         raise ValueError("Server did not return the requested ZIP byte range")
-                    data = response.read(b-a+2)
-                    assert len(data) == b-a+1
+                    data = response.read()
+                    if len(data) != b-a+1:
+                        raise OSError("Incomplete ZIP byte range")
                     return data
                 return response.read()
-        except (TimeoutError, OSError) as error:
-            if attempt == 2 or (isinstance(error, HTTPError) and error.code not in (429, 500, 502, 503, 504)):
+        except (TimeoutError, OSError, IncompleteRead) as error:
+            if attempt == 3 or (isinstance(error, HTTPError) and error.code not in (429, 500, 502, 503, 504)):
                 raise
             delay = error.headers.get("Retry-After") if isinstance(error, HTTPError) else None
             time.sleep(max(3 * (attempt+1), int(delay) if delay and delay.isdigit() else 0))

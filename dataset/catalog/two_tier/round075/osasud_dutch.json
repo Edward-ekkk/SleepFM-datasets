@@ -1,0 +1,111 @@
+{
+  "queries": 24,
+  "references": 20,
+  "compared_pairs": 480,
+  "key_by_reference_with_insufficient_support": {
+    "SN1_EEGarousals": [],
+    "SN1_LimbMovements": [],
+    "SN1_Respiration": [],
+    "SN1_SleepStages": [
+      "patient_26"
+    ],
+    "SN2_EEGarousals": [],
+    "SN2_LimbMovements": [],
+    "SN2_Respiration": [],
+    "SN2_SleepStages": [],
+    "SN3_EEGarousals": [],
+    "SN3_LimbMovements": [],
+    "SN3_Respiration": [],
+    "SN3_SleepStages": [],
+    "SN4_EEGarousals": [],
+    "SN4_LimbMovements": [
+      "patient_26"
+    ],
+    "SN4_Respiration": [],
+    "SN4_SleepStages": [],
+    "SN5_EEGarousals": [],
+    "SN5_LimbMovements": [],
+    "SN5_Respiration": [],
+    "SN5_SleepStages": []
+  },
+  "queries_without_this_gap": [
+    "patient_1",
+    "patient_10",
+    "patient_12",
+    "patient_13",
+    "patient_14",
+    "patient_15",
+    "patient_16",
+    "patient_19",
+    "patient_2",
+    "patient_20",
+    "patient_21",
+    "patient_23",
+    "patient_24",
+    "patient_25",
+    "patient_27",
+    "patient_29",
+    "patient_3",
+    "patient_30",
+    "patient_4",
+    "patient_5",
+    "patient_7",
+    "patient_8",
+    "patient_9"
+  ],
+  "pairs": [
+    {
+      "query": "patient_26",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "windows": 8,
+      "unresolved_lag_occurrences": 6152,
+      "distinct_shift_positions": 993,
+      "relative_shift_intervals_samples": [
+        [
+          -886016,
+          -885023
+        ]
+      ],
+      "fragmented_class_counts": [
+        0,
+        993,
+        0,
+        0
+      ],
+      "direct_checks": 15,
+      "retries": 0,
+      "peak_fragmented_correlation": 0.05130439403485874
+    },
+    {
+      "query": "patient_26",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "windows": 5,
+      "unresolved_lag_occurrences": 3845,
+      "distinct_shift_positions": 897,
+      "relative_shift_intervals_samples": [
+        [
+          -845216,
+          -844319
+        ]
+      ],
+      "fragmented_class_counts": [
+        0,
+        897,
+        0,
+        0
+      ],
+      "direct_checks": 15,
+      "retries": 0,
+      "peak_fragmented_correlation": 0.022633165536991417
+    }
+  ],
+  "source_scope": "OSASUD quality candidates against 20 Dutch reference files",
+  "full_recovery_batch_completed": false,
+  "strict_admissions_added": 0
+}

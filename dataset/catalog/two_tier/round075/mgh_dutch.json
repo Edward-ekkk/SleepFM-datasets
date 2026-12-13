@@ -1,0 +1,96 @@
+{
+  "queries": 9,
+  "references": 20,
+  "compared_pairs": 180,
+  "key_by_reference_with_insufficient_support": {
+    "SN1_EEGarousals": [],
+    "SN1_LimbMovements": [],
+    "SN1_Respiration": [],
+    "SN1_SleepStages": [
+      "tr03-0086"
+    ],
+    "SN2_EEGarousals": [],
+    "SN2_LimbMovements": [],
+    "SN2_Respiration": [],
+    "SN2_SleepStages": [],
+    "SN3_EEGarousals": [],
+    "SN3_LimbMovements": [],
+    "SN3_Respiration": [],
+    "SN3_SleepStages": [],
+    "SN4_EEGarousals": [],
+    "SN4_LimbMovements": [
+      "tr03-0086"
+    ],
+    "SN4_Respiration": [],
+    "SN4_SleepStages": [],
+    "SN5_EEGarousals": [],
+    "SN5_LimbMovements": [],
+    "SN5_Respiration": [],
+    "SN5_SleepStages": []
+  },
+  "queries_without_this_gap": [
+    "tr03-0005",
+    "tr03-0029",
+    "tr03-0052",
+    "tr03-0061",
+    "tr03-0078",
+    "tr03-0079",
+    "tr03-0083",
+    "tr03-0087"
+  ],
+  "pairs": [
+    {
+      "query": "tr03-0086",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "windows": 4,
+      "unresolved_lag_occurrences": 3076,
+      "distinct_shift_positions": 929,
+      "relative_shift_intervals_samples": [
+        [
+          -838944,
+          -838015
+        ]
+      ],
+      "fragmented_class_counts": [
+        0,
+        929,
+        0,
+        0
+      ],
+      "direct_checks": 15,
+      "retries": 0,
+      "peak_fragmented_correlation": 0.02893334849685056
+    },
+    {
+      "query": "tr03-0086",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "windows": 6,
+      "unresolved_lag_occurrences": 4614,
+      "distinct_shift_positions": 929,
+      "relative_shift_intervals_samples": [
+        [
+          -776064,
+          -775135
+        ]
+      ],
+      "fragmented_class_counts": [
+        0,
+        929,
+        0,
+        0
+      ],
+      "direct_checks": 15,
+      "retries": 0,
+      "peak_fragmented_correlation": 0.03827474706349458
+    }
+  ],
+  "source_scope": "PHYSIONET_2018 quality candidates against 20 Dutch reference files",
+  "full_recovery_batch_completed": false,
+  "strict_admissions_added": 0
+}
