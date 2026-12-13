@@ -165,3 +165,4 @@
 - [科威特 SOMNOtouch 居家呼吸监测](../KUWAIT_SOMNOTOUCH_HSAT/README.md) 1,026 份技术合格检查，技师复评。采集说明只列一条胸带，原始数据需申请。
 - [山东大学齐鲁医院雷达与 PSG 对照研究](../QILU_IR_UWB_PSG/README.md) 79 人中只有 A 组 40 人同步做 PSG 和雷达；公开页面为对应研究结果。
 - [北京大学人民医院眠云 Sara 与人工 PSG 对照研究](../PKUPH_MIANYUN_SARA/README.md) 130 人做手机与 PSG 同夜对照，含未成年人，免申请的原始波形和事件文件未确认。
+- [Mann 等 41 人整夜气流与通气驱动研究](../MANN_FLOW_DRIVE_41/README.md) 17 人有同步鼻压与口鼻气流计，公开附件为方法和图；免申请配对原始波形未确认。
