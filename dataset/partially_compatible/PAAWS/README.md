@@ -1,5 +1,7 @@
 # PAAWS 居家睡眠队列
 
+作者的两个官方集合分别对应第一批 29 夜和第二批新增 253 夜。本次两个入口均返回 HTTP 403。作者解释机构库会限流，并禁止公开镜像原始文件。后续若原入口恢复，优先读取第一批 v1.4、第二批 v1.3 或作者后续修订版本，早期 EDF 的时长和事件对时均有过修正。[版本与许可](https://www.paawsstudy.org/data.html) · [两处入口实测](../../catalog/two_tier/round054/source_checks.json)
+
 **官方发布 156 人、282 夜。** 代码本确认 Nox A1 记录鼻压、胸部 RIP、腹部 RIP 和 SpO₂。“Cannula Flow”由鼻压计算，“RIP Flow”由胸腹带计算。研究这批数据中的气流采集条件时，应将气流归为鼻压来源。作者未列出独立热敏通道。[研究发布](https://www.paawsstudy.org/data.html) · [代码本表 13–15](https://docs.google.com/document/d/1oJIXT5HGtopxDnHx2rU654WnPld_AC2BDyzJ8nILFDs/edit)
 
 每夜 EDF 配同一人同一夜的 scored_events.csv。代码本表 15 将中枢、混合、阻塞性呼吸暂停和中枢、阻塞性低通气五类标为人工评分。表 14 给出事件名、秒数、起止时间和首末 30 秒 epoch。低氧和 SpO₂ 伪差采用软件标注后人工编辑。这些信息来自代码本，逐夜有效时长、标签覆盖和时钟偏移仍需文件验证。
