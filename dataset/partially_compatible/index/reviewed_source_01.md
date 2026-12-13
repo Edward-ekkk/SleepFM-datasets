@@ -169,3 +169,7 @@
 - [巴西圣保罗州立大学 Ribeiro 整夜 PSG 方法研究](../UNESP_RIBEIRO_PSG/README.md) 研究报告确认口鼻气流、血氧及双带；约 30 份记录来自企业，公开数据与人工呼吸事件表未获证实。
 - [墨西哥国家呼吸疾病研究所 70 次居家呼吸监测](../MEXICO_INER_STARDUST70/README.md) 有逐通道人眼判断的信号丢失统计，设备只配胸带。免申请逐夜波形及事件表未确认。
 - [西安交通大学口鼻呼吸监测设备对照研究](../XJTU_ORAL_NASAL_MONITOR/README.md) 受控动作中的鼻压和口部热敏对照，原始数据需向作者获取。
+
+- [土耳其 Trakya 睡眠实验室成人 PSG](../TRAKYA_44E_ADULT_PSG151/README.md) 论文明确有四路和人工标注，未找到免申请的 EDF 和配对事件文件。
+- [南佛罗里达大学居家鼻压与会厌塌陷研究](../USF_APNEALINK_EPIGLOTTIS18/README.md) 鼻压突变有双人判读和内镜参照，个体原件需向作者索取。
+- [波士顿药物诱导睡眠内镜口鼻气流研究](../BOSTON_DISE_ORONASAL_CLOSURE/README.md) 口鼻分别由两台气流计实测，注册记录不共享个体数据。

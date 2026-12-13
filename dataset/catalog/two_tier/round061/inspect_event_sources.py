@@ -26,7 +26,7 @@ def section(url, start, end, size):
     return data
 
 
-def inspect():
+def load_tables():
     with requests.get(API,headers={"Accept":"application/vnd.mendeley-public-dataset.1+json"},timeout=35) as r:
         r.raise_for_status()
         listing=r.json()
@@ -60,6 +60,11 @@ def inspect():
 
     subjects=table("data/subjects.csv")
     events=table("data/events.csv")
+    return subjects, events, source["sha256_hash"], len(index), digests
+
+
+def inspect():
+    subjects, events, archive_hash, index_entries, digests = load_tables()
     identity={s["subject_id"]:s["cohort"] for s in subjects}
     assert len(identity)==len(subjects)==1293 and len(events)==210196
     classes=defaultdict(Counter)
@@ -75,8 +80,8 @@ def inspect():
             respiratory_ids[group].add(sid)
             raw_types[group][e["event_type_raw"]]+=1
             provenance[group].add(e["provenance"])
-    return dict(source="https://doi.org/10.17632/tcsh9j9wgf.2",listed_archive_sha256=source["sha256_hash"],
-        complete_archive_downloaded=False,index_entries=len(index),member_sha256=digests,subjects=len(subjects),events=len(events),
+    return dict(source="https://doi.org/10.17632/tcsh9j9wgf.2",listed_archive_sha256=archive_hash,
+        complete_archive_downloaded=False,index_entries=index_entries,member_sha256=digests,subjects=len(subjects),events=len(events),
         cohorts={g:dict(subjects=n,event_classes=dict(classes[g]),subjects_with_respiratory_events=len(respiratory_ids[g]),
             raw_types_of_respiratory_events=dict(raw_types[g]),distinct_respiratory_provenance_strings=len(provenance[g])) for g,n in sorted(counts.items())})
 
