@@ -158,3 +158,5 @@
 - [脊髓损伤患者呼吸肌训练与夜间呼吸的综述附件](../SCI_RESP_MUSCLE_REVIEW_33071105/README.md) 作者对 6 项既有研究作范围综述。公开的 5 个 DOCX 是该综述的附件，无法从中取得独立受试者的原始整夜记录。
 - [比利时安特卫普 DISEpsg 临床队列](../ANTWERP_DISEPSG_182/README.md) 182 名成人参加研究。研究采集了鼻压、血氧和呼吸努力，论文及注册页未给出可公开下载的原始 PSG 与事件表。
 - [德国 Munich–Passau 三中心鼾声库](../MUNICH_PASSAU_SNORE_CORPUS/README.md) 原库含 219 人的 828 段内镜鼾声。缺同步整夜 PSG 与四路波形，后续声像标注研究复用了同一库。
+- [Somnoval 成人双气流与四名人工评分者](../SOMNOVAL_MANUAL_97/README.md) 研究同时采集鼻压、口鼻热电偶、胸腹带和血氧，97 人含诊断、分夜与治疗滴定。原始波形与评分文件需向权利方申请。
+- [SomnaPatch 与 PSG 同夜配对研究](../SOMNAPATCH_PAIRED_190/README.md) 190 次 PSG 与居家设备同步采集，共用鼻导管。12 次因数据缺失或低质排除，30 次因无法可靠对时排除。原始数据需申请。
