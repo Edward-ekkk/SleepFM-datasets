@@ -98,3 +98,5 @@
 - [ABED 论文图表与预处理示例](../SOURCE_RuudeResearch_ABED/README.md) 新核对 11 张公开 CSV，无配套原始 PSG。
 - [ASPEN 可穿戴整夜记录](../ASPEN_7/README.md) 6 对波形与头文件匹配，可用于真实采集干扰的质控研究，缺配对临床事件。
 - [斯坦福 101 名老年人的整夜 PSG 与记忆研究](../STANFORD_SAFIRO_101/README.md) 采集含双气流、胸腹带和指氧。公开附件可读到 7 张统计表，逐夜波形与事件需另行获取。
+- [澳大利亚 NeuRA 面罩压力与呼吸流量片段](../NEURA_VARIABLE_MASK_PRESSURE/README.md) 出版社原始附件含 95.704 秒流量、会厌压和面罩压，缺血氧、胸腹带及人工暂停和低通气区间。
+- [DREAMS Apnea](../DREAMS/README.md) 已有 12 夜四路及人工事件原件核查，最终准入待核。

@@ -163,3 +163,5 @@
 - [美国 SWAN 女性居家 PSG 子研究](../SWAN_ANCILLARY_HOME_PSG/README.md) 首夜方案同时采集鼻压、口鼻热敏、胸带、腹带和血氧。研究中心要求申请并签署数据使用协议。
 - [宾大 70 夜同夜鼻压与热敏人工评分](../PENN_MIDLIFE_PSG70/README.md) 两篇研究沿用同一批 70 夜，五个中心人工评分，未确认可公开下载的配对波形和事件文件。
 - [科威特 SOMNOtouch 居家呼吸监测](../KUWAIT_SOMNOTOUCH_HSAT/README.md) 1,026 份技术合格检查，技师复评。采集说明只列一条胸带，原始数据需申请。
+- [山东大学齐鲁医院雷达与 PSG 对照研究](../QILU_IR_UWB_PSG/README.md) 79 人中只有 A 组 40 人同步做 PSG 和雷达；公开页面为对应研究结果。
+- [北京大学人民医院眠云 Sara 与人工 PSG 对照研究](../PKUPH_MIANYUN_SARA/README.md) 130 人做手机与 PSG 同夜对照，含未成年人，免申请的原始波形和事件文件未确认。

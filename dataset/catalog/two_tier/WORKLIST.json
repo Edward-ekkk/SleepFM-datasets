@@ -36,8 +36,8 @@
     {
       "id": "close_full_admission_audit",
       "status": "IN_PROGRESS",
-      "action": "两种固定范围的精确比对已覆盖 MESA/MrOS 及 SHHS 补充的 541 种表示。继续核实 SHHS 主库 8,080 份参考的哈希回执和跨时移、局部重复；保持受试者和质量条件。",
-      "latest_evidence": "round057/shhs_exact_views.json"
+      "action": "按 records.jsonl 补齐 SHHS 主库的 212 条和 MESA/MrOS 的 980 条错位模板回执。先找最新完成日志再决定重跑。另核公开库、自身镜像与跨库人员身份。",
+      "latest_evidence": "round058/coverage.json"
     },
     {
       "id": "acquisition_condition_evaluation",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round057/SUMMARY.json",
+  "current_round": "round058/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round057/SUMMARY.json",
+  "latest_completed_round": "round058/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "优先检查公开文件目录实际列有原始 PSG 和逐事件表的机构库或作者附件。遇到已知队列和仅需申请的临床库，记录一次即可。",
+      "action": "继续优先查有整夜四路及人工事件文件的作者仓库和论文附件。已确认为汇总表或需申请的临床研究保留现有来源卡。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round057/README.md"
+      "latest_evidence": "round058/README.md"
     },
     {
       "priority": 2,
@@ -107,7 +107,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round057/SUMMARY.json",
+  "latest_checkpoint": "round058/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
