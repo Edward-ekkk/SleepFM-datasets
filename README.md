@@ -42,3 +42,5 @@ python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC
 [训练参考库的气流名称、设备和原始采样率](dataset/catalog/two_tier/round072/README.md)包括可直接下载复核的八队列适配字典。
 
 [临床四通道与双气流研究的公开附件](dataset/catalog/two_tier/round073/README.md)包括雅温得、POSA 和法国 COBRA 的原表、读取代码及可用范围。
+
+[开放呼吸数据目录交叉核查](dataset/catalog/two_tier/round074/README.md)列出 8 项已有来源、外部目录漏标的血氧，以及 PAAWS 的两个时间轴修订。
