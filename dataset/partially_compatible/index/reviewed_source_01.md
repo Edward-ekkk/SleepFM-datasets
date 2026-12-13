@@ -173,3 +173,5 @@
 - [土耳其 Trakya 睡眠实验室成人 PSG](../TRAKYA_44E_ADULT_PSG151/README.md) 论文明确有四路和人工标注，未找到免申请的 EDF 和配对事件文件。
 - [南佛罗里达大学居家鼻压与会厌塌陷研究](../USF_APNEALINK_EPIGLOTTIS18/README.md) 鼻压突变有双人判读和内镜参照，个体原件需向作者索取。
 - [波士顿药物诱导睡眠内镜口鼻气流研究](../BOSTON_DISE_ORONASAL_CLOSURE/README.md) 口鼻分别由两台气流计实测，注册记录不共享个体数据。
+
+- [西北大学睡眠呼吸与海马振荡](../DC-44149f489ac3/README.md) 6 人中 2 人缺鼻气流；Zenodo 原件限权。
