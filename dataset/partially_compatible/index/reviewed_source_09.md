@@ -93,7 +93,6 @@
 | [Artificial intelligence based platform for the automatic and simultaneous explainable detection of apnoea, oxygen desaturation, and artefacts in paediatric polygraphy exams (REST)](../REST_PEDIATRIC_ARTEFACTS_13630/README.md) | 儿科呼吸监测伪迹与事件，获取数据需联系作者 |
 | [Noncontact respiratory monitoring during sleep: comparison of the touchless flow signal with respiratory inductance plethysmography flow (RIPflow) signal to assess respiratory events](../TOUCHLESS_FLOW_11486/README.md) | 非接触气流与呼吸带比较，公开附件为视频 |
 | [A validation study of an esophageal probe–based polygraph against polysomnography in obstructive sleep apnea](../AKERSHUS_APNEAGRAPH83/README.md) | 同夜鼻压和热敏设备对照，未找到公开原始夜及配套人工事件 |
-| [Clinical study of an integrated sensor system for detection and classification of obstructive sleep apnea (OSA)](../ULSAN_INTEGRATED_SENSOR31/README.md) | 温度及电容传感器与 ApneaLink 同夜比较，原始数据需申请 |
 | [Pediatric Ehlers–Danlos syndrome and obstructive sleep apnea study supplement](../EDS_PEDIATRIC_FIG7392299/README.md) | 儿科 EDS 亚型及诊断条件汇总，公开附件缺逐夜 PSG 和人工事件 |
 
 ## 2026-12-11 新核查来源

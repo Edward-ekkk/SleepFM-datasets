@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,003 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,004 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
 ## 已有数据或适配材料
 
@@ -30,6 +30,9 @@
 | [胡志明市 185 人 PSG 研究](./PRIMARY257_HCMC_PSG185_ZSAG247/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
 | [ResSleepNet](./RESSLEEPNET_DEMO4/README.md) | 0 | 期刊开放附件含汇总或示例，临床原始四通道与逐事件标注未开放取得。 |
 | [韩国同步 PSG 与雷达](./RADAR_PSG60/README.md) | 0 | 60 个文件的作者下载清单，1 个完整 MAT 原件，含腹带及事件。 |
+| [鼻端压力和温度响应的配对实验](./PRIMARY277_EUTECTOGEL_SENSOR/README.md) | 0 | 同一个贴在鼻孔下方的传感器以电容变化表示压力、以电阻变化表示温度。图 8a 有 6,024 个压力点和 6,048 个温度点，共有时间范围约 75.1 秒。作者实验有主动模仿的暂停和快慢呼吸。它适合比较传感器的响应，缺少睡眠中的人工呼吸暂停／低通气真值、血氧和双带。 |
+| [蔚山鼻温、努力传感器与 ApneaLink 的同夜对照](./ULSAN_INTEGRATED_SENSOR31/README.md) | 0 | 31 人临床对照的补充文档有设备图和呼吸波形示例。图 S4 列明参照设备为鼻导管、胸带及血氧，试验设备测鼻部温度和电容式努力。图 S5 用同一名重度 OSA 受试者展示两套系统的呼吸波形。 |
+| [苏黎世双侧鼻压与流量校准研究](./ZURICH_BILATERAL_NASAL_FLOW_CALIBRATION/README.md) | 0 | 5 名 30–41 岁健康志愿者在睡眠中接受双侧鼻压和流量测量。作者重用之前研究的原始文件，以参考流量计评估鼻压换算。公开 8 页 PDF 含左右鼻压校准流程、参考流量对照和误差汇总。 |
 | [八队列 PSG 通道字典](./HARMONIZED_PSG_SCHEMA_21090107/README.md) | 0 | 适配字典；无患者波形或事件 |
 | [65 人配对治疗 AHI](./MAD_PAIRED_PSG65/README.md) | 0 | 仅治疗前后临床指标，无逐事件波形 |
 | [米兰 BreathWISE](./BREATHWISE_MILAN/README.md) | 0 | 12 人四种呼吸条件的清醒运动统计表 |

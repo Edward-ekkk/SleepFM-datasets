@@ -25,7 +25,6 @@
 | [A clinical evaluation of a low-cost strain gauge respiration belt and machine learning to detect sleep apnea](../HINT247_STRAIN_BELT_210102595/README.md) | 来源或模型适配证据未完成核查 |
 | [A Comprehensive Multimodal Dataset for Investigating Cognitive Impairment in Obstructive Sleep Apnea](../OPENNEURO_DS008108/README.md) | 通道不齐或没有四通道发布证据；没有合适的精确人工呼吸事件标签 |
 | [A Cross-Sectional Dataset of Sleep Disorder Indicators Among Bangladeshi University Students](../BANGLADESH_UNIVERSITY_SLEEP_SURVEY/README.md) | 来源或模型适配证据未完成核查 |
-| [A crosslinked eutectogel for ultrasensitive pressure and temperature monitoring from nostril airflow](../PRIMARY277_EUTECTOGEL_SENSOR/README.md) | 来源或模型适配证据未完成核查 |
 | [A daytime nap with REM sleep is linked to enhanced generalization of emotional stimuli](../OSF_EUHB5/README.md) | 来源或模型适配证据未完成核查 |
 | [A Double-Blind, Dose-Response, Cross-Over Study of TAK-375 With Chronic Insomnia (Phase II Study) -- Polysomnographic Evaluation](../VIVLI_PSG_TRIAL_00002511/README.md) | 访问或资质条件未满足 |
 | [A Low-Cost, Interpretable Machine-Learning System for Sleep Apnea Detection Using ECG and SpO2 Signals](../ZENODO_21343610_HUGCDN_PAPER/README.md) | 包含别名/重复发布，不能计新增记录 |

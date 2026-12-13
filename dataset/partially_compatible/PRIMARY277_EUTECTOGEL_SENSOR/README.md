@@ -1,11 +1,19 @@
 # A crosslinked eutectogel for ultrasensitive pressure and temperature monitoring from nostril airflow
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 能取得的材料
+
+同一个贴在鼻孔下方的传感器以电容变化表示压力、以电阻变化表示温度。图 8a 有 6,024 个压力点和 6,048 个温度点，共有时间范围约 75.1 秒。作者实验有主动模仿的暂停和快慢呼吸。它适合比较传感器的响应，缺少睡眠中的人工呼吸暂停／低通气真值、血氧和双带。
+
+论文补充图 S16 还提供 18 ℃、室温和 40 ℃ 下的数值，两路各有独立的时间列。图 8a 两路首时间相差约 28.9 毫秒且长度不同。读取器保留原始时间和顺序。S16 中有相等或回退的时间戳，不能当作连续均匀时钟。图 8b 是水滴台架试验。[读取代码](../../catalog/two_tier/round081/read_bimodal.py) · [逐条件点数与时间范围](../../catalog/two_tier/round081/bimodal_trace_summary.json)
+
+[论文](https://doi.org/10.1038/s41467-025-58631-7) · [出版方原附件](https://pmc-oa-opendata.s3.amazonaws.com/PMC11978763.1/41467_2025_58631_MOESM9_ESM.xlsx) · [文件身份和署名](PUBLISHER_SUPPLEMENT.json)
+
+归档：**部分符合／待核查**。本次已取得公开附件，原始临床记录的准入情况见上。
 
 | 项目 | 当前记录 |
 |---|---|
 | 来源标识 | `PRIMARY277_EUTECTOGEL_SENSOR` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
 | 尚缺条件 | 来源或模型适配证据未完成核查 |
 | 历史质量候选 | 0 条；不等于最终准入数量 |
 | 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
