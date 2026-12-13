@@ -3,17 +3,17 @@
   "folder_id": "ISRUC",
   "title": "ISRUC-Sleep",
   "tier": "partially_compatible",
-  "entry_kind": "reviewed_source",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/ISRUC/README.md",
   "source_urls": [
     "https://sleeptight.isr.uc.pt/",
     "https://nemar.org/dataset/nm000111"
   ],
   "reason_labels": [
-    "没有合适的精确人工呼吸事件标签"
+    "121 夜有可定位至 30 秒片段的人工呼吸事件，缺逐次事件起止。"
   ],
   "historical_quality_candidates": 0,
-  "current_final_verified_records": null,
+  "current_final_verified_records": 0,
   "is_independent_cohort_count": false,
   "member_refs": [
     {
@@ -65,5 +65,15 @@
       "license": null,
       "checked_date": "2026-11-29"
     }
-  ]
+  ],
+  "latest_review": {
+    "date": "2026-12-13",
+    "round": "catalog/two_tier/round056",
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false,
+    "evidence": [
+      "catalog/two_tier/round056/isruc_epoch_support.json",
+      "catalog/two_tier/round056/isruc_by_record.jsonl"
+    ]
+  }
 }

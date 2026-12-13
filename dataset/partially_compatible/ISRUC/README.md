@@ -1,37 +1,18 @@
-# ISRUC-Sleep
+# 葡萄牙 ISRUC-Sleep
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+**部分符合。126 夜中有 121 夜可以做 30 秒阳性片段对照。** 现有人工表只标出哪个片段出现过呼吸事件。训练 TimeBase 的 10 秒目标窗、逐事件起止和整夜 AHI 均缺少相应时间分辨率的真值。[作者的标注字典](https://dataset.isr.uc.pt/ISRUC_Sleep/Content.pdf) · [作者下载页](https://sleeptight.isr.uc.pt/index.html@page_id=48.html)
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `ISRUC` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 没有合适的精确人工呼吸事件标签 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+| 原始组别 | 记录夜数 | 含明确阳性的夜数 | 去重后的阳性片段 |
+|---|---:|---:|---:|
+| I | 100 | 98 | 7,774 |
+| II（8 人各两夜） | 16 | 14 | 936 |
+| III | 10 | 9 | 342 |
+| 合计 | 126 | 121 | 9,052 |
 
-## 来源与访问
+按作者字典识别 OA（阻塞性暂停）、OH（阻塞性低通气）、CA（中枢性暂停）、CH（中枢性低通气）及 MH（混合性低通气）。复核 254 个原始 XLSX；按 126 夜配对两份评分表，另两份替代表未重复计数。两份评分表的 30 秒网格均与所在记录的头部时长相符。总计 113,283 个同夜去重片段。9,052 个阳性片段中，有 8,523 个同时获得两名评分者的睡眠分期，另有 927 个阳性片段仅能从与心率同格的事件文本找回。两项统计有交集。[逐夜统计](../../catalog/two_tier/round056/isruc_by_record.jsonl)
 
-- [来源入口 1](https://sleeptight.isr.uc.pt/)
-- [来源入口 2](https://nemar.org/dataset/nm000111)
+仅第一份评分表就覆盖 120 个阳性夜，第二份覆盖 5 个。空白或未列出的代码保持呼吸状态未知。跨两个片段的同一事件可能在两行出现，一个片段也可能包含多次事件。此处没有从片段数推算 AHI、事件总数或阴性窗口。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+使用 Python 和 openpyxl 运行 `python read_positive_epochs.py 原始评分表.xlsx`。输出的 `epoch_start_s` 和 `epoch_end_s` 是相对原始评分起点的 30 秒片段边界。可通过 `--expected-epochs` 检查该夜原始 REC 头时长除以 30 的结果。官网另有经过裁剪的 MATLAB 版本，作者说明末尾省去 30 个片段，使用前需另行核实时轴。[读取代码](read_positive_epochs.py) · [MATLAB 导出说明](https://sleeptight.isr.uc.pt/index.html@page_id=76.html)
 
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **HOLD_ALL126_EPOCH_ONLY_RESPIRATORY_REFERENCE**：All126 official record folders audited:508 annotation files fully downloaded/parsed and127 complete REC headers checked.254 epoch tables span their respective header durations, but provide no precise respiratory-event intervals; all127 headers lack an EDF annotation channel. Extra container in one folder has identical complete native sample bytes despite different headers.15 stage TXT files have1163 blank lines retained as unknown. No new training admission; source identity fields withheld from publication.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+此前读过 127 个 REC 头，一个目录内两个头不同的容器具有相同原始采样内容，已合并为一夜。四路有效时长和精准事件起止均未通过模型终审。再分发原始评分表的许可未确认，此处提供读取代码与无姓名汇总。[历史原件核查](../../catalog/event2000/evidence/round171_isruc_complete_annotation_scope.json) · [完整来源记录](metadata.json)

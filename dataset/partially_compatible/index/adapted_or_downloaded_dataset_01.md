@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [ISRUC-Sleep](../ISRUC/README.md) | 121 夜有人工阳性片段，可定位到 30 秒，缺逐事件起止 |
 | ['MARSH' - respiratory signal repository](../DC-f010c851ca7e/README.md) | 29 条热敏/阻抗等原件已核；缺模型四路和临床事件，标注时基 HOLD |
 | [43 pediatric PPG and airflow segments](../SLEEP_PPG43/README.md) | 43 个已持有儿童原始片段恢复；混合 artifact 不能作为暂停事件或纯采集故障真值 |
 | [A ballistocardiogram dataset with reference sensor signals in long-term natural sleep environments](../FIGSHARE_BCG32_212NIGHTS/README.md) | 3 个完整呼吸带原始成员已读；212 夜仅为作者总规模，缺模型四通道与事件真值 |

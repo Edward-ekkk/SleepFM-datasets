@@ -54,7 +54,6 @@
 | [IshanaB1/Apnea-AHI-Estimator](../SOURCE_IshanaB1_Apnea-AHI-Estimator/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [iSLEEPS release paper, NIMHANS stroke sleep studies](../HINT252_SCIDATA_06747/README.md) | 来源或模型适配证据未完成核查 |
 | [ISRUC windowed EEG conversion](../braindecode_isruc-sleep/README.md) | 来源或模型适配证据未完成核查 |
-| [ISRUC-Sleep](../ISRUC/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [ItzKadr/sleepfm-biosignal-classifier](../GITHUB-ItzKadr_sleepfm-biosignal-classifier/README.md) | 来源或模型适配证据未完成核查 |
 | [iwan2712/cnt-sleep-apnea](../GH142-CNT_APNEA/README.md) | 来源或模型适配证据未完成核查 |
 | [ja33man/apnea](../GITHUB_ja33man_apnea/README.md) | 包含别名/重复发布，不能计新增记录 |

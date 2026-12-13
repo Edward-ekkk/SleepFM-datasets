@@ -35,8 +35,9 @@
     },
     {
       "id": "close_full_admission_audit",
-      "status": "QUEUED",
-      "action": "完成历史质量候选的修复后完整去重与剩余质量审查；只有最终准入和逐夜证据齐全才晋升 fully_compatible。"
+      "status": "IN_PROGRESS",
+      "action": "MESA/MrOS 两种固定范围的精确重复核查已完成；继续任意时移、部分波形与 SHHS 等其余训练队列复核，保留受试者独立性与质量条件。",
+      "latest_evidence": "round056/exact_views.json"
     },
     {
       "id": "acquisition_condition_evaluation",
@@ -57,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round055/SUMMARY.json",
+  "current_round": "round056/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round055/SUMMARY.json",
+  "latest_completed_round": "round056/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "继续查独立医院的公开整夜呼吸记录和人工评分附件，优先定位文件目录，再核对传感器；对需要厂商申请的 Somnoval 与 SomnaPatch 仅在作者公开配对文件时重开。",
+      "action": "按来源介绍和文件目录搜免申请四路配时标的成人研究，优先独立机构附件；SWAN 仅在开放原件时重开。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round055/README.md"
+      "latest_evidence": "round056/README.md"
     },
     {
       "priority": 2,
@@ -106,7 +107,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round055/SUMMARY.json",
+  "latest_checkpoint": "round056/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
