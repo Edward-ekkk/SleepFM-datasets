@@ -38,3 +38,7 @@
 ## 同夜配对及 T3s 双气流的适用范围
 
 厂商明确说明常规 PSG 与 Nox SAS 两个演示包是在同一人、同一晚同步采集，由同一位具有 RPSGT 资格的技师人工评分，同时提供软件自动评分。两包应视作一份配对记录；原件目录均列鼻压、胸腹带、SpO₂ 与评分数据库。此说明仅适用于这对示例，不能移用于 A1s Mild 或 T3s。单列的 T3s 包明确同时含 raw pressure、thermistor、胸部、腹部及血氧；目录未证明其呼吸事件由谁、按何规则评分。本次均未做逐记录实验准入。[厂商评分说明](https://noxmedical.com/wp-content/uploads/2023/08/Nox-SAS-Comparison-Notes.docx.pdf) · [三个原包目录与文件名](../../catalog/two_tier/round041/nox_directories.json)
+
+## 采集和发布范围复核
+
+厂家列出的 9 个公开演示包均可匿名读取。逐包读取通道目录和评分数据库，区分 Nox 明确标记的 manual 与 automatic 评分键。A1s Mild、Severe 同一包内均找到鼻压、热敏、胸带、腹带和血氧，人工键下分别有 152、245 行正时长暂停或低通气标记。T3s Flow+Thermistor+Bruxism 同样有双气流和另外三路，34 条呼吸事件全部由自动键产生。同步 PSG/SAS 两包内的鼻压、胸带、腹带和血氧四份原始成员 SHA-256 全部相同。这些材料可以定位双气流设备和标注来源。评分者、最终评分版本、研究用途和训练集重叠仍待确认。现阶段归入部分符合，官方允许非商业下载，再分发和修改需书面许可。[厂商入口](https://noxmedical.com/resources/) · [使用说明](https://noxmedical.com/legal-disclaimer/) · [逐包计数与代码](../../catalog/two_tier/round071/README.md)

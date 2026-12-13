@@ -197,3 +197,5 @@
 - [悉尼下颌前移器研究 · PhysMAS](../SYDNEY_PHYSMAS_MAS/README.md) 24 人，鼻压采样为 250 Hz；大学仓库仅列论文。
 
 - [牛津 VitalCSI 坐位鼻压与无线呼吸测量](../OXFORD_VITALCSI/README.md) 15 名健康成人清醒坐位记录，鼻压 32 Hz，个体数据因隐私需向作者索取。
+
+- [佐治亚理工与忠南大学 · 鼻部形变贴片和鼻导管对照](../GATECH_NASAL_DEFORMATION_PATCH/README.md) 1 名健康成人男性自然睡眠超过 5 小时，贴片与鼻导管同步。公开附录和演示视频未提供整夜四路 PSG 和人工事件表。

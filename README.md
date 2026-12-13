@@ -36,3 +36,5 @@ python dataset/scripts/fetch_source_originals.py dataset/partially_compatible/DC
 执行规则是搜索、原件核查、下载、分类、更新 README 和发布后继续下一项，不因完成一轮而停下。新增来源、既有原件恢复、已有数据修复和严格训练准入分开统计。原件再分发遵循作者许可；受限原件保留取得方式与具体缺项。
 
 [64 个 MGH 夜的去重复核](dataset/catalog/two_tier/round070/README.md)定位了 7 对未决比较，附独立复算代码与记录键。
+
+[Nox 公开双气流演示及评分来源](dataset/catalog/two_tier/round071/README.md)列出可从厂家获取的 9 个包、人工与自动事件行数和同步包的重复证据。
