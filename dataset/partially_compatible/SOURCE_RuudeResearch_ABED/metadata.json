@@ -3,12 +3,15 @@
   "folder_id": "SOURCE_RuudeResearch_ABED",
   "title": "RuudeResearch/ABED",
   "tier": "partially_compatible",
-  "entry_kind": "reviewed_source",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/SOURCE_RuudeResearch_ABED/README.md",
   "source_urls": [
-    "https://github.com/RuudeResearch/ABED"
+    "https://github.com/RuudeResearch/ABED",
+    "https://doi.org/10.1038/s41467-026-69163-z",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12999980/supplementaryFiles"
   ],
   "reason_labels": [
+    "作者示例经过预处理。另已取得论文图表原件并核对 11 张 CSV，其中 4 名 MESA 受试者有带时间点的派生结果，附件未提供这些夜的四路原波形。",
     "来源或模型适配证据未完成核查"
   ],
   "historical_quality_candidates": 0,
@@ -27,7 +30,7 @@
     }
   ],
   "schema": "dataset_source_card_v1",
-  "catalog_updated_date": "2026-12-06",
+  "catalog_updated_date": "2026-12-13",
   "review_date_is_not_reverification": true,
   "prior_evidence": [
     {
@@ -73,5 +76,14 @@
         }
       ]
     }
-  ]
+  ],
+  "latest_review": {
+    "date": "2026-12-13",
+    "round": "catalog/two_tier/round052",
+    "evidence": [
+      "catalog/two_tier/round052/abed_source_data.json"
+    ],
+    "strict_training_nights_added": 0,
+    "full_training_dedup_completed": false
+  }
 }

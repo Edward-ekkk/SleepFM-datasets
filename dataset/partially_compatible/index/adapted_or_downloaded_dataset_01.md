@@ -94,3 +94,4 @@
 - [千叶大学内镜镇静下鼻压和呼气末二氧化碳监测](../CHIBA_NASAL_PRESSURE_CAPNOGRAPHY/README.md) 43 人有两种设备的配对监测汇总；1 人开机故障，无整夜 PSG。
 - [因斯布鲁克 UPGRADE 起搏治疗与睡眠呼吸指标](../INNSBRUCK_UPGRADE_PSG/README.md) 旧版 XLS 含呼吸指标及血氧分布，缺原始波形和事件时间。
 - [巴西坎皮纳斯大学 FOSQ-10 与 PSG 汇总](../UNICAMP_FOSQ10_PSG182/README.md) 182 行有 AHI、暂停及低通气指数；公开材料只有临床原表和变量字典。
+- [ABED 论文图表与预处理示例](../SOURCE_RuudeResearch_ABED/README.md) 新核对 11 张公开 CSV，无配套原始 PSG。

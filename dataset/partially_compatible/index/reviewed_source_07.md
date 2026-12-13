@@ -30,7 +30,6 @@
 | [rossicecilia/Bachelor_Thesis](../SOURCE_rossicecilia_Bachelor_Thesis/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [RQA sleep apnea paper linked Mendeley data](../RQA_SLEEP_APNEA_MENDELEY_SOURCE_UNRESOLVED/README.md) | 来源或模型适配证据未完成核查 |
 | [RRest-vent impedance pneumography quality cohort — access restricted](../RREST_VENT_PRIVATE/README.md) | 主文数据可用性已确认不公开/需申请；不下载、不计原始记录 |
-| [RuudeResearch/ABED](../SOURCE_RuudeResearch_ABED/README.md) | 来源或模型适配证据未完成核查 |
 | [Ruvee-2008/BreatheSync_](../SOURCE_Ruvee-2008_BreatheSync_/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [rxb123/sleepdata](../SOURCE_HF_rxb123_sleepdata/README.md) | 来源或模型适配证据未完成核查 |
 | [Ryan-RE-Wang/BCI_project](../SOURCE_Ryan-RE-Wang_BCI_project/README.md) | 包含别名/重复发布，不能计新增记录 |

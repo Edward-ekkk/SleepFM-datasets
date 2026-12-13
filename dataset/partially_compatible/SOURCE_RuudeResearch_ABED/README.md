@@ -1,11 +1,15 @@
 # RuudeResearch/ABED
 
+**2026-12-13 已取得论文 Source Data。** 官方 ZIP 共 11 张 CSV。图 2a 的 1,617 行均有正时长，只涉及 MESA 的 4 名受试者。图 2c 的 63,817 行是类别与概率。这批表可用于理解作者的事件与 AHI 分析；其中没有配套 PSG 波形，不能生成新的四通道实验记录。[论文](https://doi.org/10.1038/s41467-026-69163-z) · [官方附件下载](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12999980/supplementaryFiles) · [原件校验与队列分布](../../catalog/two_tier/round052/abed_source_data.json)
+
+用 `python read_paper_figures.py 下载的文件.zip` 可直接读取 Europe PMC 附件整包，或传入解出的 Source Data ZIP。读取器校验原件并汇总计数。下方保留早先对作者 GitHub 示例的检查。[读取器](read_paper_figures.py)
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |
 |---|---|
 | 来源标识 | `SOURCE_RuudeResearch_ABED` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
 | 尚缺条件 | 来源或模型适配证据未完成核查 |
 | 历史质量候选 | 0 条；不等于最终准入数量 |
 | 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
