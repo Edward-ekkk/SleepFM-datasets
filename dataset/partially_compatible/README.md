@@ -63,7 +63,7 @@
 | [Nonlinear method to assess autonomic modulation during controlled breathing: summary table only](CONTROLLED_BREATHING_STATS/README.md) | 0 | 原始发布汇总表已取得；无波形/时间轴，不能作为原始训练样本 |
 | [Obstructive Sleep Apnea Stroke Unit Dataset](OSASUD/README.md) | 24 | 实测血氧缺失与质量问题须逐夜记录；历史 24 条质量候选未获得当前最终准入。 |
 | [Pattern Analysis of Oxygen Saturation Variability](OSV/README.md) | 0 | 36条发布版SpO2全点已核；8条原始文本含230个>100%点，无呼吸波形及临床事件 |
-| [PhysioNet Challenge 2018](PHYSIONET_2018/README.md) | 978 | AIRFLOW 的实际传感器及治疗段需继续区分；全体记录的训练集独立性尚未终审。8 夜的专项去重不能代表整个来源。 |
+| [PhysioNet Challenge 2018](PHYSIONET_2018/README.md) | 978 | [978 条候选的成人身份与官方原件已核对](../catalog/two_tier/round051/README.md)。73 条有 MESA/MrOS 批次回执，另有 1 条候选清单以外的真实整夜气流缺失记录。 |
 | [PolySomnoGraphic Inter-scorer Performance Assessment](PSG_IPA/README.md) | 0 | 评分者不增加原始夜数。呼吸评分 5 夜的有效覆盖不满足历史训练门槛；它们的专项训练集去重不能推广到另一组 5 夜。 |
 | [Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients](isleeps_combined/README.md) | 31 | 跨平台镜像不重复计；SN28 是 SN15 的别名。来源内各记录的时长和信号质量不同，历史 31 条质量候选仍待终审。 |
 | [PSG-Audio](PSG_AUDIO/README.md) | 19 | 原始信号存在与通过质控是两回事；部分气流覆盖不足，短暂触顶放宽仅为敏感性实验。质量候选仍待终审。 |
