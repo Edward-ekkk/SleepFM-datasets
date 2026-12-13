@@ -181,3 +181,7 @@
 - [冰岛 EuroPrevall-iFAAM 儿童居家口鼻气流](../ICELAND_EUROPREVALL_ORONASAL111/README.md) 111 名儿童的居家 PSG 有口鼻分路压力，原始数据受伦理约束。
 
 - [弗里堡清醒口鼻呼吸与脑电实验](../FRIBOURG_ORAL_NASAL_EEG/README.md) 成人口鼻呼吸分两次清醒任务采集；公开代码，个体信号需索取。
+
+- [希腊约阿尼纳居家 PSG 与信号缺失](../IOANNINA_HOME_PSG87/README.md) 同夜鼻压、口鼻热敏、胸腹带和血氧，暂无已确认的免申请波形和配对事件。
+
+- [悉尼利物浦医院孕期自装 Somte 与实验室 PSG](../LIVERPOOL_PREGNANCY_SOMTE/README.md) 有双气流和技师评分，居家与实验室为异夜，个体原件需申请。

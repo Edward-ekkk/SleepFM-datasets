@@ -63,3 +63,9 @@ r = load_boa_native('dataset/partially_compatible/BOAS/data', 'sub-103', airflow
 读取器保留原生波形和分期，尚不执行 TimeBase 的重采样、监督窗口或 AHI 计算。当前用途是配对气流波形、分期和人工断开条件研究。
 
 [新增 17 夜逐夜结果](../../catalog/two_tier/round002/BOAS_expansion.json) · [20 夜去重与人员分组](../../catalog/two_tier/round002/BOAS_selected20_dedup.json) · [首批原件核验](../../catalog/two_tier/round001/BOAS_pilot.json) · [返回目录](../README.md)
+
+## 可直接定位的真实 PSG 断开时段
+
+19 个已核实双气流且血氧定标有效的夜来自 12 人。6 夜、5 人有技师标记的整机断开，共 10 段、20 分钟。读取同一时钟下的鼻压、热敏、两条努力带和血氧，在 1,200 秒中有 751 秒，五路各自的 256 个原始读数整秒保持不变。附近有分期的 570 秒中，五路同时出现这种现象的时长为 0 秒。10 段中有些仍能读到变化信号，不能将整段一律当作全零或单个探头故障。这部分可直接用于采集质量研究；没有人工暂停／低通气真值。
+
+[10 段的原始 EDF 地址、起止秒、同人分组和相邻参照](disconnection_intervals.jsonl) · [逐段结果与复核代码](../../catalog/two_tier/round067/README.md)
