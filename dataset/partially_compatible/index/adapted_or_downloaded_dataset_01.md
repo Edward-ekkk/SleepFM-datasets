@@ -97,3 +97,4 @@
 - [巴西坎皮纳斯大学 FOSQ-10 与 PSG 汇总](../UNICAMP_FOSQ10_PSG182/README.md) 182 行有 AHI、暂停及低通气指数；公开材料只有临床原表和变量字典。
 - [ABED 论文图表与预处理示例](../SOURCE_RuudeResearch_ABED/README.md) 新核对 11 张公开 CSV，无配套原始 PSG。
 - [ASPEN 可穿戴整夜记录](../ASPEN_7/README.md) 6 对波形与头文件匹配，可用于真实采集干扰的质控研究，缺配对临床事件。
+- [斯坦福 101 名老年人的整夜 PSG 与记忆研究](../STANFORD_SAFIRO_101/README.md) 采集含双气流、胸腹带和指氧。公开附件可读到 7 张统计表，逐夜波形与事件需另行获取。

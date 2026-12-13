@@ -161,3 +161,5 @@
 - [Somnoval 成人双气流与四名人工评分者](../SOMNOVAL_MANUAL_97/README.md) 研究同时采集鼻压、口鼻热电偶、胸腹带和血氧，97 人含诊断、分夜与治疗滴定。原始波形与评分文件需向权利方申请。
 - [SomnaPatch 与 PSG 同夜配对研究](../SOMNAPATCH_PAIRED_190/README.md) 190 次 PSG 与居家设备同步采集，共用鼻导管。12 次因数据缺失或低质排除，30 次因无法可靠对时排除。原始数据需申请。
 - [美国 SWAN 女性居家 PSG 子研究](../SWAN_ANCILLARY_HOME_PSG/README.md) 首夜方案同时采集鼻压、口鼻热敏、胸带、腹带和血氧。研究中心要求申请并签署数据使用协议。
+- [宾大 70 夜同夜鼻压与热敏人工评分](../PENN_MIDLIFE_PSG70/README.md) 两篇研究沿用同一批 70 夜，五个中心人工评分，未确认可公开下载的配对波形和事件文件。
+- [科威特 SOMNOtouch 居家呼吸监测](../KUWAIT_SOMNOTOUCH_HSAT/README.md) 1,026 份技术合格检查，技师复评。采集说明只列一条胸带，原始数据需申请。

@@ -58,13 +58,17 @@ def legacy_digests(query, registry_row):
 
 def compare(plan_path, dataset_dir):
     plan = json.loads(checked_bytes(plan_path.read_bytes(), PLAN_SHA))
+    return compare_plan(plan, dataset_dir, {"mesa": 1874, "mros1": 2738, "mros2": 930}, PLAN_SHA)
+
+
+def compare_plan(plan, dataset_dir, expected_counts, input_sha):
     frozen = (dataset_dir/"experiment_ready/training_ready_v2/registry.jsonl").read_bytes()
     registry = {r["record_key"]: r for r in json_lines(checked_bytes(frozen, plan["registry_sha256"]))}
     assert len(plan["targets"]) == len(registry) == 1108
     assert {q["record_key"] for q in plan["targets"]} == set(registry)
     reference_counts = Counter(b["cohort"] for b in plan["baselines"])
-    assert reference_counts == {"mesa": 1874, "mros1": 2738, "mros2": 930}
-    assert len({b["record_key"] for b in plan["baselines"]}) == 5542
+    assert reference_counts == expected_counts
+    assert len({b["record_key"] for b in plan["baselines"]}) == sum(expected_counts.values())
     by_length = defaultdict(Counter)
     for b in plan["baselines"]:
         assert b["fs"] == 32 and b["dtype"] == "float32" and b["trim_seconds"] == 900
@@ -107,7 +111,7 @@ def compare(plan_path, dataset_dir):
         return dict(candidates=len(rows),methods=dict(Counter(r["method"] for r in rows)),
                     **{f:sum(r[f] for r in rows) for f in fields})
     return report, dict(scope="Two extents of the stored target at 32 Hz compared with the as-stored reference. Historical reference hashes; no fresh HDF reread or shifted/scale-invariant matching.",
-                        plan_sha256=PLAN_SHA,registry_sha256=plan["registry_sha256"],references=dict(reference_counts),
+                        plan_sha256=input_sha,registry_sha256=plan["registry_sha256"],references=dict(reference_counts),
                         distinct_reference_digest_tuples=sum(map(len,by_length.values())),
                         candidate_reference_pairs_per_extent=len(report)*sum(reference_counts.values()),
                         overall=totals(report),by_dataset={d:totals([r for r in report if r["dataset_id"]==d])
