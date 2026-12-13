@@ -1,5 +1,9 @@
 # PSG-Audio
 
+[逐组点击下载 EDF 与 RML：V3](../../catalog/cloud_archive/downloads/athens_isleeps/athens_v3.md) · [旧版已核子集](../../catalog/cloud_archive/downloads/athens_isleeps/athens_legacy.md)。
+
+[作者 ScienceDB 数据门户](https://doi.org/10.11922/sciencedb.00345) · [下载一个原始 EDF 分段](https://china.scidb.cn/download?fileId=60704c3beec2af7e8d0033e1)。同一夜需要取齐该次采集的各 EDF 分段及匹配的 RML 人工评分。
+
 <!-- public-historical-migration -->
 补归档已匿名逐件回读，共 1 条原始文件路径、1 份不同内容。本次补件是出版方的研究说明 CSV。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-psg_audio)
 <!-- /public-historical-migration -->

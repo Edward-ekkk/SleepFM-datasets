@@ -1,5 +1,7 @@
 # A crosslinked eutectogel for ultrasensitive pressure and temperature monitoring from nostril airflow
 
+[从 GitHub 下载出版方原附件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/respiratory-sensor-publisher-originals-20261214/41467_2025_58631_MOESM9_ESM.xlsx) · [出版方下载地址](https://pmc-oa-opendata.s3.amazonaws.com/PMC11978763.1/41467_2025_58631_MOESM9_ESM.xlsx) · [两份附件的校验回执](../../catalog/cloud_archive/downloads/sensor_supplements.json)。
+
 ## 能取得的材料
 
 同一个贴在鼻孔下方的传感器以电容变化表示压力、以电阻变化表示温度。图 8a 有 6,024 个压力点和 6,048 个温度点，共有时间范围约 75.1 秒。作者实验有主动模仿的暂停和快慢呼吸。它适合比较传感器的响应，缺少睡眠中的人工呼吸暂停／低通气真值、血氧和双带。

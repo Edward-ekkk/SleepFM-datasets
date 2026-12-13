@@ -1,5 +1,7 @@
 # Audio-Polygraphy Dataset for Sleep Apnea Analysis
 
+[作者完整 ZIP，3.93 GB](https://zenodo.org/records/14096541/files/APSAA.zip?download=1) · [原件校验](../../experiment_ready/event2000_apsaa_b001/official_archive_validation.json) · [二次分析代码与汇总表的 GitHub 镜像](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/apsaa-temporal-compaction-software-v1.0.0)。公开转发整套临床数据须取得[作者书面同意](https://zenodo.org/records/14096541)。
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：成人四通道及人工事件对照：已有限定条件模型实验。**
 

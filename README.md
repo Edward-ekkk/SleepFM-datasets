@@ -1,5 +1,7 @@
 # SleepFM 数据来源与模型适配目录
 
+公开数据从[原件下载总入口](dataset/catalog/cloud_archive/downloads/README.md)进入。按来源查看作者下载地址、GitHub 已镜像的文件和可用校验值。
+
 <!-- chat-archive-summary -->
 **截至本次补迁，公开可恢复 8,508 份不同文件内容，合计 67.12 GB。** [本次逐来源对账、直接下载与保留原因](dataset/catalog/cloud_archive/20261210/chat_review.md)
 <!-- /chat-archive-summary -->

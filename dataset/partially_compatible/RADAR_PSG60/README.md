@@ -1,5 +1,9 @@
 # Synchronized overnight PSG-radar dataset for 60 participants
 
+[逐文件选择 ScienceDB、Figshare 或已有 GitHub 镜像](../../catalog/cloud_archive/downloads/radar.md)。
+
+[60 个 MAT 的作者下载地址、大小与 MD5](../../catalog/two_tier/round080/radar_downloads.json) · [GitHub 已镜像的一份 MAT](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/psg-radar-reference-20261214)。两版 60 个原件的名称、大小及发布方 MD5 逐个相同，一版共 38.59 GB。
+
 **部分符合。** 韩国的接触式 PSG 与非接触雷达同步采集。ScienceDB 的 V1 清单有 60 个原始 MAT，共 38.59 GB。Figshare 的 V1 当前逐文件清单有 34 个 MAT，34 个均能按文件名、字节数、发布方 MD5 对上 ScienceDB。仓储简介提到 35 人；这里按实际文件清单登记，两处合计仍为 60 个 MAT。 [ScienceDB](https://www.scidb.cn/detail?dataSetId=4d3cecbb86504334829bd31142a6732f) · [Figshare](https://doi.org/10.6084/m9.figshare.31771096.v1) · [60 个原件逐文件下载](../../catalog/two_tier/round080/radar_downloads.json)
 
 作者发布的参考数据结构提供腹带、心率、呼吸率、睡眠分期、呼吸事件和校正时间。取回一份完整 MAT 后，读到同一时间轴上 182,900 个点，约 5.08 小时，时间严格递增，中位间隔约 0.1 秒。简化事件码 0、1、2 分别表示正常、低通气、暂停。这个参考结构里缺少实测气流、胸带和血氧，雷达运动不能代替这些输入。原始事件名使用 MATLAB 特有对象，所附 Python 读取代码只解码作者简化标签，样点数不能当作事件数。 [抽查原件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/psg-radar-reference-20261214/PolysomnographyDataset_912_d230426.mat) · [可复用读取代码](../../catalog/two_tier/round080/read_radar_reference.py) · [读出字段](../../catalog/two_tier/round080/reference_schema.json)

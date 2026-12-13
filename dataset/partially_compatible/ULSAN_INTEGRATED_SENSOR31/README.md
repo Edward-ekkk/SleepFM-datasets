@@ -1,5 +1,7 @@
 # Clinical study of an integrated sensor system for detection and classification of obstructive sleep apnea (OSA)
 
+[从 GitHub 下载出版方原附件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/download/respiratory-sensor-publisher-originals-20261214/41598_2025_26119_MOESM1_ESM.docx) · [出版方下载地址](https://pmc-oa-opendata.s3.amazonaws.com/PMC12657907.1/41598_2025_26119_MOESM1_ESM.docx) · [两份附件的校验回执](../../catalog/cloud_archive/downloads/sensor_supplements.json)。
+
 ## 能取得的材料
 
 31 人临床对照的补充文档有设备图和呼吸波形示例。图 S4 列明参照设备为鼻导管、胸带及血氧，试验设备测鼻部温度和电容式努力。图 S5 用同一名重度 OSA 受试者展示两套系统的呼吸波形。

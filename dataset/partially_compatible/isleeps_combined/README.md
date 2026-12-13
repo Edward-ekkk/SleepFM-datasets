@@ -1,5 +1,9 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+[逐个下载 100 份人工评分和 1 份临床描述工作簿](../../catalog/cloud_archive/downloads/athens_isleeps/isleeps_scores.md)。
+
+[Figshare v2 逐文件入口](https://doi.org/10.6084/m9.figshare.29253068.v2) · [Zenodo 原发布](https://zenodo.org/records/14873844)。100 份 EDF 波形有 GitHub 镜像；评分和临床原表从作者处取得。
+
 <!-- verified-originals-wave-3 -->
 ## 原件逐文件下载 · 第 3 批
 

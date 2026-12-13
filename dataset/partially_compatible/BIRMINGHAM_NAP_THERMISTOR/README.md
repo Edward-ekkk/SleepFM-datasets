@@ -1,5 +1,9 @@
 # 伯明翰两次午睡的热敏气流与吸气峰
 
+[按午睡实验编号选择信号和配套标记](../../catalog/cloud_archive/downloads/birmingham.md)。
+
+[40 次午睡信号与标记的逐件作者直链和 SHA-256](sessions.json) · [GitHub 已存的 41 份文件](https://github.com/Edward-ekkk/SleepFM-datasets/releases/tag/birmingham-nap-respiration-osf-d6yhb)。公开的是作者处理后的信号与标记，原始实验数据另有伦理限制。
+
 **部分符合。** 20 名参与者各做两次白天的午睡实验，两次间隔至少一周，一次学习物体，一次学习场景。研究使用 Embla 热敏气流传感器记录呼吸，另采脑电、肌电和心电，两名评分者离线判读睡眠分期。40 次实验来自同一组 20 人。文章没有专门筛查睡眠呼吸障碍，无法把没有暂停标记的时间当作可靠阴性。[论文与采集说明](https://doi.org/10.1038/s41467-023-43450-5)
 
 | 可取得的材料 | 已核查的内容 |

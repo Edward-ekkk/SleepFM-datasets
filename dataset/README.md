@@ -1,6 +1,8 @@
 <!-- continuous-collection-current -->
 # 当前入口：完全符合与部分符合
 
+从[额外数据原件下载总入口](catalog/cloud_archive/downloads/README.md)选择数据源或查找 GitHub 镜像。
+
 [完全符合](fully_compatible/README.md) · [部分符合及历史排除来源](partially_compatible/README.md) · [连续工作清单](catalog/two_tier/WORKLIST.md)
 
 目前 68 个来源已有原件或适配材料，每源单独 README；允许公开的原件放在来源目录的 `data/`，大文件使用 Git LFS。[最新完成的核查批次](catalog/two_tier/round034/README.md)；队列继续下一批。

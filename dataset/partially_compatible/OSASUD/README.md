@@ -1,5 +1,7 @@
 # Obstructive Sleep Apnea Stroke Unit Dataset
 
+[作者原始数据文件，3.28 GB](https://ndownloader.figshare.com/files/34135113) · [作者预处理笔记本](https://ndownloader.figshare.com/files/34135110) · [两件文件的校验值](../../catalog/cloud_archive/downloads/osasud.json)。原始文件保留在作者发布处，仓库另提供模型适配文件。
+
 <!-- task-usability-current -->
 **用途排查（2026-12-07）：成人四通道及人工事件对照：已有限定条件模型实验。**
 

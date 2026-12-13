@@ -1,5 +1,7 @@
 # PhysioNet Challenge 2018
 
+[逐夜下载全部 994 夜的官方原始波形、信号头和两种评分](../../catalog/cloud_archive/downloads/mgh/README.md)。3,976 件共 143.96 GB，清单附官方双地址、字节数和 SHA-256。
+
 **2026-12-13 官方原件复核。** 官方训练分区 994 条中，978 条既有质量候选均为成年人，每条的 4 个原文件校验值与 PhysioNet 一致。另有 15 条未通过已有质量门槛。剩余 1 条的原波形气流全夜为零，可用于检验真实信号缺失。978 条候选中 73 条已有 MESA/MrOS 完整范围的批次回执，905 条尚缺。AIRFLOW 类型未披露。[完整分区对账、逐条结果与复核代码](../../catalog/two_tier/round051/README.md)
 
 <!-- public-historical-migration -->
