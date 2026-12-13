@@ -2,7 +2,7 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 3,996 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,000 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
 ## 已有数据或适配材料
 
@@ -21,6 +21,10 @@
 | [Belun 戒指与实验室 PSG 的同夜 AHI 和睡眠时长](./BELUN_RING_PSG_PAIRED/README.md) | 0 | 同夜有戒指及双气流 PSG，公开表提供 AHI 和睡眠时长。 |
 | [巴利亚多利德院内与居家血氧的 COPD 对照](./VALLADOLID_PORTABLE_OXIMETRY_COPD/README.md) | 0 | 有两份按人配对的设备汇总，缺少气流波形与事件时间。 |
 | [住院便携监测与出院后 PSG 的 AHI 配对](./INPATIENT_PORTABLE_PSG_FOLLOWUP/README.md) | 0 | 有住院和出院后两次检查的配对结果，两次采集日期不同。 |
+| [贝鲁特 Alice 6 同夜双气流 PSG 临床资料](./BEIRUT_ALICE6_CLINICAL/README.md) | 0 | 原研究同夜采集鼻压与热电偶，公开附件为 663 行、131 列的患者级统计文件。 |
+| [TuCASA 青少年 STOP-Bang 与 PSG 资料](./TUCASA_TEEN_STOP_BANG/README.md) | 0 | 附件 352 行，论文分析 312 名 9–17 岁儿童，开放资料为临床和问卷变量。 |
+| [颈围与 CPAP 治疗反应的三份临床表](./CPAP_NECK_CIRCUMFERENCE_CLINICAL/README.md) | 0 | 有可复算的治疗前后 AHI，缺少原始波形与逐事件标注。 |
+| [耳鼻喉科鼻部症状与 PSG 参数研究](./ENT_NASAL_SYMPTOMS_PSG/README.md) | 0 | 628 人研究公开 7 张分组与回归表，未发布逐夜气流或事件时间。 |
 | [八队列 PSG 通道字典](./HARMONIZED_PSG_SCHEMA_21090107/README.md) | 0 | 适配字典；无患者波形或事件 |
 | [65 人配对治疗 AHI](./MAD_PAIRED_PSG65/README.md) | 0 | 仅治疗前后临床指标，无逐事件波形 |
 | [米兰 BreathWISE](./BREATHWISE_MILAN/README.md) | 0 | 12 人四种呼吸条件的清醒运动统计表 |

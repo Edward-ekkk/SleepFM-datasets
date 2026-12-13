@@ -131,3 +131,11 @@
 - [巴利亚多利德院内与居家血氧的 COPD 对照](../VALLADOLID_PORTABLE_OXIMETRY_COPD/README.md) 有两份按人配对的设备汇总，缺少气流波形与事件时间。
 
 - [住院便携监测与出院后 PSG 的 AHI 配对](../INPATIENT_PORTABLE_PSG_FOLLOWUP/README.md) 有住院和出院后两次检查的配对结果，两次采集日期不同。
+
+- [贝鲁特 Alice 6 同夜双气流 PSG 临床资料](../BEIRUT_ALICE6_CLINICAL/README.md) 原研究同夜采集鼻压与热电偶，公开附件为 663 行、131 列的患者级统计文件。
+
+- [TuCASA 青少年 STOP-Bang 与 PSG 资料](../TUCASA_TEEN_STOP_BANG/README.md) 附件 352 行，论文分析 312 名 9–17 岁儿童，开放资料为临床和问卷变量。
+
+- [颈围与 CPAP 治疗反应的三份临床表](../CPAP_NECK_CIRCUMFERENCE_CLINICAL/README.md) 有可复算的治疗前后 AHI，缺少原始波形与逐事件标注。
+
+- [耳鼻喉科鼻部症状与 PSG 参数研究](../ENT_NASAL_SYMPTOMS_PSG/README.md) 628 人研究公开 7 张分组与回归表，未发布逐夜气流或事件时间。
