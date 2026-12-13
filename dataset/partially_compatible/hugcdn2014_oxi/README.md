@@ -48,3 +48,7 @@
 ## 仓库中的实际文件
 
 历史已发布文件现已按来源归入本目录的 `data/previous_publication/`，由 Git LFS 保存。原始文件与处理后的信号在路径和 [PAYLOADS.json](PAYLOADS.json) 中分别标明；同一内容继续复用原 LFS SHA256，不重复增加 sample。此次是归档位置整理，不代表重新通过波形质控或训练准入。旧路径保留以兼容历史读取器。
+
+## 医院采集与公开子集
+
+拉斯帕尔马斯大学的研究论文第 4 章描述了 Dr. Negrín 医院的 88 人 HuGCDN2014 临床库，包含 ECG、血氧及气流。作者向 Mendeley 发布的 HuGCDN2014-OXI 为同名医院队列的 83 人版本，文档列出 ECG、血氧以及专家按分钟给出的二元呼吸暂停标签。尚未找到该子集公开的双带、逐次事件起止和气流文件。上游人数与公开人数应分别报告，不能相加。[大学存档第 4 章](https://accedacris.ulpgc.es/bitstream/10553/21058/2/0728012_00000_0000.pdf#page=56) · [作者的开放发布](https://data.mendeley.com/datasets/cdxs63gdzc/1)
