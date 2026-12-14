@@ -1,0 +1,255 @@
+[
+  {
+    "label": "Adult PLM + Flow Limitation",
+    "scoring_db_sha256": "0005af9fb6cf980bfe63ef65dcb25b2fbc9553d122d72492dcaaff82e8954ee5",
+    "recording_clock_span_h": 7.140555277777778,
+    "positive_manual_rows": 4,
+    "unique_manual_intervals": 4,
+    "manual_event_types": {
+      "apnea-mixed": 4
+    },
+    "all_manual_intervals_inside_db_bounds": true,
+    "duration_s_min": 20.192,
+    "duration_s_max": 25.452,
+    "revision_metadata": {
+      "scoring_revision": {
+        "columns": [
+          "id",
+          "name",
+          "is_deleted",
+          "tags",
+          "version",
+          "owner",
+          "date_created"
+        ],
+        "rows": 4
+      },
+      "scoring_revision_to_key": {
+        "columns": [
+          "revision_id",
+          "key_id"
+        ],
+        "rows": 43,
+        "links_to_positive_manual_event_keys": 4
+      }
+    },
+    "native_channels": {
+      "nasal pressure.ndf": {
+        "file_sha256": "dcb93c26861430ecd8d823cd0e94a7221150006b870e06c7a94964a94c1d15d1",
+        "samples": 5141120,
+        "unit": "cmH20",
+        "calibration_scale": 0.0003814697265625,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.101,
+        "last_block_exclusive_end_offset_from_db_stop_s": -0.29800000000250293
+      },
+      "thorax.ndf": {
+        "file_sha256": "c8d003c8ea75d693f54fc89fd9d61f7625930d12eb7b1e0105ce22a462edaa04",
+        "samples": 514115,
+        "unit": "V",
+        "calibration_scale": 2.44141e-07,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.0,
+        "last_block_exclusive_end_offset_from_db_stop_s": -0.24899999999979627
+      },
+      "abdomen.ndf": {
+        "file_sha256": "d4842a0378e9a19083f1d16ce44b2168370b8d4c0cdcee96e468070e22feb9a4",
+        "samples": 514115,
+        "unit": "V",
+        "calibration_scale": 2.44141e-07,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.0,
+        "last_block_exclusive_end_offset_from_db_stop_s": -0.24899999999979627
+      },
+      "spo2.ndf": {
+        "file_sha256": "46f1a7d5d65fee7fc9a59a20b378b1edb4e7b8bf84d46c3cc34f126c10ea2ee8",
+        "samples": 77075,
+        "unit": "%",
+        "calibration_scale": 1.0,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 16.241,
+        "last_block_exclusive_end_offset_from_db_stop_s": -1.0153733598017425
+      }
+    },
+    "event_coverage_counts": {
+      "nasal pressure.ndf": 4,
+      "thorax.ndf": 4,
+      "abdomen.ndf": 4,
+      "spo2.ndf": 4,
+      "all_four": 4,
+      "all_four_finite": 4,
+      "all_spo2_above_0_and_at_most_100_percent": 4,
+      "all_three_respiratory_series_nonconstant": 4
+    }
+  },
+  {
+    "label": "Adult Bruxism 1",
+    "scoring_db_sha256": "e853a5b3c10ea427a1958d3a83a6046508f071f54b7ccd9ed57fa678110a3b64",
+    "recording_clock_span_h": 16.359646944444446,
+    "positive_manual_rows": 87,
+    "unique_manual_intervals": 87,
+    "manual_event_types": {
+      "apnea-central": 7,
+      "apnea-mixed": 8,
+      "apnea-obstructive": 42,
+      "hypopnea": 30
+    },
+    "all_manual_intervals_inside_db_bounds": true,
+    "duration_s_min": 10.037,
+    "duration_s_max": 31.883,
+    "revision_metadata": {
+      "scoring_revision": {
+        "columns": [
+          "id",
+          "name",
+          "is_deleted",
+          "tags",
+          "version",
+          "owner",
+          "date_created"
+        ],
+        "rows": 11
+      },
+      "scoring_revision_to_key": {
+        "columns": [
+          "revision_id",
+          "key_id"
+        ],
+        "rows": 103,
+        "links_to_positive_manual_event_keys": 15
+      }
+    },
+    "native_channels": {
+      "nasal pressure.ndf": {
+        "file_sha256": "0d4a4e35545aa8a1fe169dd5b4c6b8931b1d7c5c3c8d094b947ce42a20db95b2",
+        "samples": 5215939,
+        "unit": "cmH20",
+        "calibration_scale": 0.0003814697265625,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.18,
+        "last_block_exclusive_end_offset_from_db_stop_s": -0.44900000000052387
+      },
+      "thorax.ndf": {
+        "file_sha256": "c510091cf84a03f9b6a264dd6fd13fab193cd57161c0fc2cb476171837eba97b",
+        "samples": 521594,
+        "unit": "V",
+        "calibration_scale": 2.44141e-07,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.229,
+        "last_block_exclusive_end_offset_from_db_stop_s": -0.4000000000014552
+      },
+      "abdomen.ndf": {
+        "file_sha256": "3e6e8eaafa18882c5bedff4cf4e3f9ef3a4bc7d0e77ac8837d28303b5c9c8d68",
+        "samples": 521594,
+        "unit": "V",
+        "calibration_scale": 2.44141e-07,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.229,
+        "last_block_exclusive_end_offset_from_db_stop_s": -0.4000000000014552
+      },
+      "spo2.ndf": {
+        "file_sha256": "261ec160544be5471e4e85c5853c02814a2fed74b96a0ad02bdfd2a778cf2cf1",
+        "samples": 78215,
+        "unit": "%",
+        "calibration_scale": 1.0,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.0,
+        "last_block_exclusive_end_offset_from_db_stop_s": -3.7238479757215828
+      }
+    },
+    "event_coverage_counts": {
+      "nasal pressure.ndf": 87,
+      "thorax.ndf": 87,
+      "abdomen.ndf": 87,
+      "spo2.ndf": 87,
+      "all_four": 87,
+      "all_four_finite": 87,
+      "all_spo2_above_0_and_at_most_100_percent": 87,
+      "all_three_respiratory_series_nonconstant": 87
+    }
+  },
+  {
+    "label": "Adult Apneic + Flow Limitation",
+    "scoring_db_sha256": "ecd7e8c4ce6e1410a406ebb258747f9bda893e19dd381329619da02d5694a192",
+    "recording_clock_span_h": 33.219544722222224,
+    "positive_manual_rows": 3,
+    "unique_manual_intervals": 3,
+    "manual_event_types": {
+      "apnea": 2,
+      "hypopnea": 1
+    },
+    "all_manual_intervals_inside_db_bounds": true,
+    "duration_s_min": 39.858,
+    "duration_s_max": 157.441,
+    "revision_metadata": {
+      "scoring_revision": {
+        "columns": [
+          "id",
+          "name",
+          "is_deleted",
+          "tags",
+          "version",
+          "owner",
+          "date_created"
+        ],
+        "rows": 2
+      },
+      "scoring_revision_to_key": {
+        "columns": [
+          "revision_id",
+          "key_id"
+        ],
+        "rows": 13,
+        "links_to_positive_manual_event_keys": 2
+      }
+    },
+    "native_channels": {
+      "nasal pressure.ndf": {
+        "file_sha256": "f8a1053cf4df9682baaee1246d06de799292b1b8ec92f9ba842b8cb7ff6cf9cc",
+        "samples": 10388239,
+        "unit": "cmH20",
+        "calibration_scale": 0.0003814697265625,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.217,
+        "last_block_exclusive_end_offset_from_db_stop_s": -0.6490000000012515
+      },
+      "thorax.ndf": {
+        "file_sha256": "796b2db871c836a8339b519e79ac6dc5eca3b303dbc81dbbd5a9f268b657f21b",
+        "samples": 1038814,
+        "unit": "V",
+        "calibration_scale": 2.44141e-07,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.261,
+        "last_block_exclusive_end_offset_from_db_stop_s": -1.0
+      },
+      "abdomen.ndf": {
+        "file_sha256": "42964755e6de89dda56c69ee6ad8eca52fc23abead9f5294e347d9cb4c4afdd2",
+        "samples": 1038814,
+        "unit": "V",
+        "calibration_scale": 2.44141e-07,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.261,
+        "last_block_exclusive_end_offset_from_db_stop_s": -1.0
+      },
+      "spo2.ndf": {
+        "file_sha256": "77d20db93f4cf5b48f314e5a96654c2b8e5f793cf57e8d31240b2db6c15b3a97",
+        "samples": 153894,
+        "unit": "%",
+        "calibration_scale": 1.0,
+        "calibration_offset": 0.0,
+        "first_block_offset_from_db_start_s": 0.0,
+        "last_block_exclusive_end_offset_from_db_stop_s": -2.2252201041483204
+      }
+    },
+    "event_coverage_counts": {
+      "nasal pressure.ndf": 3,
+      "thorax.ndf": 3,
+      "abdomen.ndf": 3,
+      "spo2.ndf": 3,
+      "all_four": 3,
+      "all_four_finite": 3,
+      "all_spo2_above_0_and_at_most_100_percent": 3,
+      "all_three_respiratory_series_nonconstant": 3
+    }
+  }
+]

@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 119,
+  "source_count": 125,
   "entry_counts": {
-    "original_file": 60,
-    "published_attachment": 40,
+    "original_file": 65,
+    "published_attachment": 41,
     "processed_file": 14,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 91,
+  "preferred_urls_not_previously_in_source_readme": 97,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -2953,6 +2953,210 @@
       "other_checked_links": [],
       "provider_reference": "https://doi.org/10.3389/fphys.2018.01814",
       "project_pointer": null
+    },
+    {
+      "source_id": "NOX_PG_SUPPORT_EXAMPLES",
+      "readme": "dataset/partially_compatible/NOX_PG_SUPPORT_EXAMPLES/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Nox 支持站鼻压 NDF 样例",
+      "url": "https://drive.usercontent.google.com/download?id=1B5ofAZJFjZ8gMf1_wRScjDOj0_Gs_y26&export=download&confirm=t",
+      "access_check": {
+        "status": 200,
+        "format": "ndf",
+        "bytes": 10284680,
+        "sha256_complete": "dcb93c26861430ecd8d823cd0e94a7221150006b870e06c7a94964a94c1d15d1"
+      },
+      "scope": "6 个成人目录含 5 组不同四路文件，其中 3 组有可对齐的人工键标记。完整目录列在来源页。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://support.noxmedical.com/hc/en-us/sections/201822583-PG-Demonstration-Recordings",
+      "project_pointer": "dataset/catalog/two_tier/round084/nox_positive_windows.json"
+    },
+    {
+      "source_id": "PRIMARY278_NOX_RESOURCE_DEMO",
+      "readme": "dataset/partially_compatible/PRIMARY278_NOX_RESOURCE_DEMO/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Nox A1s Mild 双气流演示 ZIP",
+      "url": "https://noxmedical.com/wp-content/uploads/2023/05/Nox-PSG-1-Diagnostic-Nox-A1s-PSG-Mild_AHI-20230523T105730Z-001.zip",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 291014986,
+        "scope": "ZIP directory and six complete members verified by CRC32. Per-member SHA-256 in nox_dual.json."
+      },
+      "scope": "两个 A1s 演示包内，分别有 152 和 245 个标记区间同时覆盖鼻压、热敏、胸带、腹带和血氧。Severe 的标记来自临时表，最终评分版本未核准。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "A1s Severe 双气流演示 ZIP",
+          "url": "https://noxmedical.com/wp-content/uploads/2023/05/Nox-PSG-2-Diagnostic-Nox-A1s-PSG-Severe_AHI-20230523T105726Z-001.zip",
+          "check": {
+            "status": 206,
+            "format": "zip_or_office",
+            "bytes": 308401202,
+            "scope": "ZIP directory and six complete members verified by CRC32. Per-member SHA-256 in nox_dual.json."
+          }
+        }
+      ],
+      "provider_reference": "https://noxmedical.com/resources/",
+      "project_pointer": "dataset/catalog/two_tier/round084/nox_dual.json"
+    },
+    {
+      "source_id": "GRENOBLE_HP2_OBESITY_PSG",
+      "readme": "dataset/partially_compatible/GRENOBLE_HP2_OBESITY_PSG/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "嗜睡分析表（XLSX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7329112.1/pone.0235463.s001.xlsx",
+      "access_check": {
+        "status": 200,
+        "format": "xlsx",
+        "bytes": 36949,
+        "sha256_complete": "bea32215a8c8d6c9001596458535a6a688851813ca6360fd2b015822209700d5"
+      },
+      "scope": "格勒诺布尔阿尔卑斯大学医院从 HP2 数据库选取 107 名肥胖成人，整夜采集鼻压、口鼻热敏、胸带、腹带和血氧，按 AASM 2007 人工评分睡眠与呼吸事件。期刊只提供两份分析表，分别覆盖嗜睡配对的 82 行与重度呼吸暂停配对的 52 行。每行均有可解析的 AHI 和总睡眠时长。未提供四路波形和呼吸事件起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "呼吸暂停分析表（XLSX）",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7329112.1/pone.0235463.s002.xlsx",
+          "check": {
+            "status": 200,
+            "format": "xlsx",
+            "bytes": 27778,
+            "sha256_complete": "ea9e3d2cd40ab2077ab371f274c1122891843d5e7a66386022b7874d87bd28ef"
+          }
+        }
+      ],
+      "provider_reference": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235463",
+      "project_pointer": "dataset/catalog/two_tier/round084/clinical_attachments.json"
+    },
+    {
+      "source_id": "AIRSENSE10_VIEWER_EXAMPLE",
+      "readme": "dataset/partially_compatible/AIRSENSE10_VIEWER_EXAMPLE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "气流与压力 BRP（EDF）",
+      "url": "https://raw.githubusercontent.com/Antondimitrov9605/Resmed-Viewer-Airsens-10/a812fdd06d4b3bd9c929fa8354c20dbc09622efe/sample_data/DATALOG/20260107/20260108_030608_BRP.edf",
+      "access_check": {
+        "status": 200,
+        "format": "edf_or_bdf",
+        "bytes": 2827966,
+        "sha256_complete": "012eaf7395bb7a96820b06f18d4e203ace4c26f432e3199390ec5798cb255b38"
+      },
+      "scope": "GitHub 阅读器附带一组 AirSense 10 治疗导出。5 个 EDF 和 5 个校验侧文件属于同一次示例。气流与压力标称 25 Hz，时长 7 小时 51 分。SAD 文件标称有血氧，但 28,260 个样点全为同一个无效值。缺胸带和腹带。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "配套标记",
+          "url": "https://raw.githubusercontent.com/Antondimitrov9605/Resmed-Viewer-Airsens-10/a812fdd06d4b3bd9c929fa8354c20dbc09622efe/sample_data/DATALOG/20260107/20260108_030604_CSL.edf",
+          "check": {
+            "status": 200,
+            "format": "edf_or_bdf",
+            "bytes": 800,
+            "sha256_complete": "cf3c75f89b676a8fbbffc5587702471a231e6ca55740ce3fe4593b4ef12d7afc"
+          }
+        },
+        {
+          "label": "设备事件",
+          "url": "https://raw.githubusercontent.com/Antondimitrov9605/Resmed-Viewer-Airsens-10/a812fdd06d4b3bd9c929fa8354c20dbc09622efe/sample_data/DATALOG/20260107/20260108_030604_EVE.edf",
+          "check": {
+            "status": 200,
+            "format": "edf_or_bdf",
+            "bytes": 888,
+            "sha256_complete": "5d25c3dbdf8cc02dad6b5aeca078ddcd688fd10a2e796eb69f6555abeb9b9df0"
+          }
+        },
+        {
+          "label": "漏气等设备参数",
+          "url": "https://raw.githubusercontent.com/Antondimitrov9605/Resmed-Viewer-Airsens-10/a812fdd06d4b3bd9c929fa8354c20dbc09622efe/sample_data/DATALOG/20260107/20260108_030609_PLD.edf",
+          "check": {
+            "status": 200,
+            "format": "edf_or_bdf",
+            "bytes": 258098,
+            "sha256_complete": "722d47a501866569149609b23060a82c7a27cf909f69c79568ad381216156458"
+          }
+        },
+        {
+          "label": "血氧和脉搏",
+          "url": "https://raw.githubusercontent.com/Antondimitrov9605/Resmed-Viewer-Airsens-10/a812fdd06d4b3bd9c929fa8354c20dbc09622efe/sample_data/DATALOG/20260107/20260108_030609_SAD.edf",
+          "check": {
+            "status": 200,
+            "format": "edf_or_bdf",
+            "bytes": 115006,
+            "sha256_complete": "f54c199923b36f88d31c9d5f2c3237a5f4dcb582c2e4b86726dabf1964c2805f"
+          }
+        }
+      ],
+      "provider_reference": "https://github.com/Antondimitrov9605/Resmed-Viewer-Airsens-10/tree/a812fdd06d4b3bd9c929fa8354c20dbc09622efe/sample_data/DATALOG/20260107",
+      "project_pointer": "dataset/catalog/two_tier/round084/airsense.json"
+    },
+    {
+      "source_id": "SHANGHAI_NIR_THERMAL_BREATHING",
+      "readme": "dataset/partially_compatible/SHANGHAI_NIR_THERMAL_BREATHING/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "近红外和热成像视频 ZIP",
+      "url": "https://ndownloader.figshare.com/files/9558223",
+      "access_check": {
+        "status": 206,
+        "format": "zip_or_office",
+        "bytes": 1636753196,
+        "scope": "Central directory only, 56 AVI files."
+      },
+      "scope": "上海交通大学实验室采集 12 名成年志愿者的模拟睡眠视频，部分人重复采集，共 28 对近红外与热成像视频。作者用人工观察和心电监护作呼吸率与心率参照。已核实 ZIP 目录中的 56 份 AVI，配套工作簿有 28 行数据，整件 MD5 与作者清单一致。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "参考工作簿",
+          "url": "https://ndownloader.figshare.com/files/14356895",
+          "check": {
+            "status": 206,
+            "format": "xlsx",
+            "bytes": 9499,
+            "sha256_complete": "b6cf0a8cdd8c434d4426b058d5e82e67668696d28a12eef21fc688e671bc0abb"
+          }
+        }
+      ],
+      "provider_reference": "https://figshare.com/articles/dataset/sleep_dataset_zip/5518996",
+      "project_pointer": "dataset/catalog/two_tier/round084/shanghai.json"
+    },
+    {
+      "source_id": "PULSEOX_LPOW_A340B_SAMPLE",
+      "readme": "dataset/partially_compatible/PULSEOX_LPOW_A340B_SAMPLE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "60 秒设备读数 CSV",
+      "url": "https://raw.githubusercontent.com/strikerdlm/PulseOx/a3e226155ee2d51f66bef568ef4b6da0cf5e6cf3/validated_60s.csv",
+      "access_check": {
+        "status": 200,
+        "format": "text",
+        "bytes": 1328,
+        "sha256_complete": "6a3dffe3fa11a8b58af5e4ee2dc6af9c434014870287d5a778467c45c5b2241f"
+      },
+      "scope": "LPOW A340B-LK 蓝牙血氧仪工具的 60 秒采集示例，含 12 行血氧、脉搏和灌注指数等，血氧有 4 个不同数值。原始通知帧由作者仓库提供。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://github.com/strikerdlm/PulseOx",
+      "project_pointer": "dataset/catalog/two_tier/round084/pulseox.json"
     }
-  ]
+  ],
+  "incremental_review": {
+    "rounds": [
+      83,
+      84
+    ],
+    "new_source_access_entries": [
+      "NOX_PG_SUPPORT_EXAMPLES",
+      "PRIMARY278_NOX_RESOURCE_DEMO",
+      "GRENOBLE_HP2_OBESITY_PSG",
+      "AIRSENSE10_VIEWER_EXAMPLE",
+      "SHANGHAI_NIR_THERMAL_BREATHING",
+      "PULSEOX_LPOW_A340B_SAMPLE"
+    ],
+    "prior_index_commit": "d0096f122a66d879d9d4efbf784f3b7884ac6eb5",
+    "scope": "The first 119 rows preserve the previous review. Follow-up checks include complete files and bounded reads of large archives. SHA-256 values describe complete files only."
+  }
 }

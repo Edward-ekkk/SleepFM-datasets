@@ -1,15 +1,16 @@
-# 119 个来源的原件下载与逐项核对
+# 125 个来源的原件下载与逐项核对
 
-2026 年 12 月 14 日逐一核对了以下 119 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+2026 年 12 月 14 日逐一核对了以下 125 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，60 项指向原始文件或原始样例，14 项指向处理后文件，40 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，65 项指向原始文件或原始样例，14 项指向处理后文件，41 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
-每项至少验证一个可读取的文件，核对内容从文件头、响应范围和格式到已有的作者清单或完整文件哈希。大文件只读开头或使用当次完整读回的核验结果。本次选定的主地址中，有 91 个此前未直接出现在相应 README 正文。外部链接未计入 GitHub 存储或新增实验夜数。[机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
 
 ## A
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [AirSense 10 治疗导出与无效血氧通道](<../../../partially_compatible/AIRSENSE10_VIEWER_EXAMPLE/README.md>) | 作者发布的原始文件或原始样例 | [气流与压力 BRP（EDF）](<https://raw.githubusercontent.com/Antondimitrov9605/Resmed-Viewer-Airsens-10/a812fdd06d4b3bd9c929fa8354c20dbc09622efe/sample_data/DATALOG/20260107/20260108_030608_BRP.edf>) |
 | [Respiratory and heart rate monitoring dataset from aeration study](<../../../partially_compatible/AERATION_2024/README.md>) | 作者发布的原始文件或原始样例 | [原始压力与气流 CSV（Subject1_FEM_raw）](<https://physionet.org/files/respiratory-heartrate-dataset/1.0.0/PQ_rawData/Subject1_FEM_raw.csv>) |
 | [Apnea-ECG Database](<../../../partially_compatible/APNEA_ECG/README.md>) | 作者发布的原始文件或原始样例 | [a01r.dat 四通道呼吸伴随波形](<https://physionet.org/files/apnea-ecg/1.0.0/a01r.dat>) |
 | [APNIWAVE radar sleep-apnea screening dataset](<../../../partially_compatible/APNIWAVE/README.md>) | 作者发布的原始文件或原始样例 | [五档距离的雷达片段 CSV](<https://zenodo.org/records/7703322/files/Multiple%20Distances%20Three%20Events.csv?download=1>) |
@@ -86,6 +87,7 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [法国格勒诺布尔 HP2 肥胖成人双气流 PSG 临床表](<../../../partially_compatible/GRENOBLE_HP2_OBESITY_PSG/README.md>) | 论文附件、发表数据表或方法材料 | [嗜睡分析表（XLSX）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7329112.1/pone.0235463.s001.xlsx>) |
 | [lisa-st19/dataset-bistable-resp](<../../../partially_compatible/GH_1112971838/README.md>) | 处理后数据或派生参数 | [作者发布的处理后热敏呼吸 Resp_data.mat](<https://raw.githubusercontent.com/lisa-st19/dataset-bistable-resp/c43468bed11724e97940ed0fbc83f53c9f2a9506/Resp_data.mat>) |
 | [Fantasia Database](<../../../partially_compatible/github_1358907762/README.md>) | 作者文件目录 | [Fantasia 原作者 WFDB 文件目录](<https://physionet.org/files/fantasia/1.0.0/>) |
 | [Combined measurement of ECG, Breathing and Seismocardiograms (CEBSDB)](<../../../partially_compatible/github_1359042545/README.md>) | 作者文件目录 | [CEBSDB 原作者 WFDB 文件目录](<https://physionet.org/files/cebsdb/1.0.0/>) |
@@ -134,6 +136,7 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [Nox 厂商支持站的成人呼吸监测示例](<../../../partially_compatible/NOX_PG_SUPPORT_EXAMPLES/README.md>) | 作者发布的原始文件或原始样例 | [Nox 支持站鼻压 NDF 样例](<https://drive.usercontent.google.com/download?id=1B5ofAZJFjZ8gMf1_wRScjDOj0_Gs_y26&export=download&confirm=t>) |
 | [Measuring and Characterizing the Human Nasal Cycle: 33 bilateral nasal pressure recordings](<../../../partially_compatible/NASAL_CYCLE_33_PRESSURE/README.md>) | 作者发布的原始文件或原始样例 | [33人双鼻孔压力原始包 NasalCycleRawData.zip](<https://zenodo.org/api/records/3925780/files/NasalCycleRawData.zip/content>) |
 | [Nasal Holter97: Humans have nasal respiratory fingerprints](<../../../partially_compatible/NASAL_HOLTER97/README.md>) | 作者发布的原始文件或原始样例 | [原始全天双鼻孔压力 subj_001/All.mat](<https://raw.githubusercontent.com/TimnaSoroka/identification_paper/123c457b696247e0052fb8bbba3821815270ec6a/subj_001/All.mat>) |
 | [Nasal Holter in Parkinson’s disease and matched controls (61)](<../../../partially_compatible/NASAL_HOLTER_PD61/README.md>) | 作者发布的原始文件或原始样例 | [对照记录 snifferdata_C01.csv](<https://raw.githubusercontent.com/michalandelman/PD-classification-data/043a35e604c7fc79724ce91c1288f9084f552434/Control/snifferdata_C01.csv>) |
@@ -153,6 +156,8 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [PulseOx 低频血氧仪读数样例](<../../../partially_compatible/PULSEOX_LPOW_A340B_SAMPLE/README.md>) | 作者发布的原始文件或原始样例 | [60 秒设备读数 CSV](<https://raw.githubusercontent.com/strikerdlm/PulseOx/a3e226155ee2d51f66bef568ef4b6da0cf5e6cf3/validated_60s.csv>) |
+| [Nox Medical A1s and T3s example studies](<../../../partially_compatible/PRIMARY278_NOX_RESOURCE_DEMO/README.md>) | 作者发布的原始文件或原始样例 | [Nox A1s Mild 双气流演示 ZIP](<https://noxmedical.com/wp-content/uploads/2023/05/Nox-PSG-1-Diagnostic-Nox-A1s-PSG-Mild_AHI-20230523T105730Z-001.zip>) |
 | [Development of a Python Based Diagnostic Pipeline for Analyzing Polysomnographic Data in Neonates and Young Children](<../../../partially_compatible/pediatric_psg9/README.md>) | 作者发布的原始文件或原始样例 | [Pediatric_Sleep_Studies.zip（9份 EDF 与9份 XDF）](<https://zenodo.org/api/records/23222498/files/Pediatric_Sleep_Studies.zip/content>) |
 | [PhysioNet Challenge 2018](<../../../partially_compatible/PHYSIONET_2018/README.md>) | 作者发布的原始文件或原始样例 | [MGH 训练分区示例 tr03-0005.mat](<https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005.mat>) |
 | [Respiratory dataset from PEEP study with expiratory occlusion](<../../../partially_compatible/PHYSIONET_PEEP_RESPIRATORY/README.md>) | 作者发布的原始文件或原始样例 | [作者实测压力、气流原件 Subject1_raw.csv](<https://physionet.org/files/respiratory-dataset/1.0.0/PQ_rawData/Subject1_raw.csv>) |
@@ -180,6 +185,7 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [上海交大近红外与热成像呼吸监测](<../../../partially_compatible/SHANGHAI_NIR_THERMAL_BREATHING/README.md>) | 作者发布的原始文件或原始样例 | [近红外和热成像视频 ZIP](<https://ndownloader.figshare.com/files/9558223>) |
 | [SAR20 depth-camera study: measured respiration-belt references](<../../../partially_compatible/SAR20/README.md>) | 作者发布的原始文件或原始样例 | [SAR20 作者数据包](<https://uni-siegen.sciebo.de/s/c6mlUI5JDTDapBc/download>) |
 | [西班牙塞维利亚 · 声学监测与双气流 PSG](<../../../partially_compatible/SEVILLE_ACUPEBBLE_SA100/README.md>) | 论文附件、发表数据表或方法材料 | [期刊补充 PDF（ZIP）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC10816319.1/jcm-13-00571-s001.zip>) |
 | [Respiratory and Pulse Oximetry Waveforms During Simulated Apnoea](<../../../partially_compatible/SIM_APNOEA/README.md>) | 作者发布的原始文件或原始样例 | [下载 1 份实测压力 CSV](<https://physionet.org/files/respiratory-oximetry-apnoea/1.0.0/Inline_PQ_Data/Subject1/Subject1_0cmH2O_normal.csv>) |

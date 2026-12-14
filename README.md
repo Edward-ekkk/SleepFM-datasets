@@ -1,5 +1,7 @@
 # SleepFM 数据来源与模型适配目录
 
+[第 83–84 批外部资料核查](dataset/catalog/two_tier/round084/README.md)新增 7 个来源，更新了 Nox 双气流和 DREAMS 专家标注核查。可从[125 个来源下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)按名称取件。
+
 公开数据从[原件下载总入口](dataset/catalog/cloud_archive/downloads/README.md)进入。按来源查看作者下载地址、GitHub 已镜像的文件和可用校验值。
 
 <!-- chat-archive-summary -->
@@ -19,7 +21,7 @@
 
 该次排查覆盖 67 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
-截至 2026-12-14 第 82 批，4,004 张来源卡中有 119 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的传感器材料](dataset/catalog/two_tier/round081/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
+截至 2026-12-14 第 84 批，4,011 张来源卡中有 125 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
 
 旧版 LFS 原件与附件清单覆盖 56 个来源目录，当时登记 6,754 个文件条目、6,670 个不同文件哈希。[旧版清单与统计范围](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)
 

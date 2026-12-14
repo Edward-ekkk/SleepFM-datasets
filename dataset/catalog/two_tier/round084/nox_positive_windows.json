@@ -1,0 +1,109 @@
+{
+  "scope": "positive-only window counts in three deduplicated recording groups, with separate scoring revisions",
+  "reference_modules_sha256_lf": {
+    "experiment_ready/common.py": "c1e455001e530b3150d2fe094ecf2b483537e9a4345843125a7f70279869fb89",
+    "experiment_ready/additional_v1/build_sources.py": "f71f78de6b31c48360b992ddb8c5d07a9ab94586cc18cfd1128a2782e3623a13",
+    "experiment_ready/remaining_v1/build_sources.py": "05f2c1cbf8fa2fb9f64dfd60a40bb8ba9d748107fb71c8cbb1bf55b8cd44873e"
+  },
+  "target_geometry": {
+    "channels": [
+      "Flow",
+      "SpO2",
+      "Thor",
+      "Abdo"
+    ],
+    "sampling_hz": 32,
+    "input_seconds": 80,
+    "target_seconds": [
+      40,
+      50
+    ],
+    "stride_seconds": 10,
+    "trim_each_end_seconds": 900,
+    "dtype": "float32"
+  },
+  "grid_origin": "scoring database RecordingStart for each recording group, including multi-session files; no per-night reset or gap filling",
+  "signal_qc": "four finite channels; oxygen in (0,100] zero-order held; respiratory Int16 endpoints excluded, pinned polyphase FIR mask with two-second edge guard per block; fractional block start aligned to DB grid with both bracketing samples valid; no independent Nox artifact annotations applied",
+  "source_normalization": "pinned record_robust95_v1 over jointly valid, retained samples; oxygen fraction; pinned strict_starts",
+  "label_scope": "manual apnea/hypopnea from the same non-deleted revision; positive only when all 320 central sample times are known positive; every other center remains unknown",
+  "cross_revision_union_scope": "union of target positions that independently pass at least one revision; never sum revisions or join events across them to create a new label",
+  "excluded_uses": [
+    "whole-night negatives",
+    "AHI",
+    "specificity",
+    "independent record admission"
+  ],
+  "recording_groups": [
+    {
+      "source_group": "Adult PLM + Flow Limitation",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201727407-Adult-PLM-Flow-Limitation",
+      "database_sha256": "0005af9fb6cf980bfe63ef65dcb25b2fbc9553d122d72492dcaaff82e8954ee5",
+      "manual_intervals_across_revisions": 4,
+      "signal_valid_contexts_before_label_filter": 2375,
+      "revisions": [
+        {
+          "unique_manual_intervals": 4,
+          "positive_10s_targets": 6,
+          "number_of_revisions": 3
+        }
+      ],
+      "positive_target_positions_in_any_single_revision_deduplicated": 6,
+      "positive_target_positions_in_every_non_deleted_revision": 6,
+      "whole_night_eligible": false
+    },
+    {
+      "source_group": "Adult Bruxism 1",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201554656-Adult-Bruxism-1",
+      "database_sha256": "e853a5b3c10ea427a1958d3a83a6046508f071f54b7ccd9ed57fa678110a3b64",
+      "manual_intervals_across_revisions": 87,
+      "signal_valid_contexts_before_label_filter": 2411,
+      "revisions": [
+        {
+          "unique_manual_intervals": 0,
+          "positive_10s_targets": 0,
+          "number_of_revisions": 1
+        },
+        {
+          "unique_manual_intervals": 42,
+          "positive_10s_targets": 32,
+          "number_of_revisions": 4
+        },
+        {
+          "unique_manual_intervals": 51,
+          "positive_10s_targets": 38,
+          "number_of_revisions": 2
+        },
+        {
+          "unique_manual_intervals": 78,
+          "positive_10s_targets": 38,
+          "number_of_revisions": 1
+        }
+      ],
+      "positive_target_positions_in_any_single_revision_deduplicated": 42,
+      "positive_target_positions_in_every_non_deleted_revision": 0,
+      "whole_night_eligible": false
+    },
+    {
+      "source_group": "Adult Apneic + Flow Limitation",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201554646-Adult-Apneic-Flow-Limitation",
+      "database_sha256": "ecd7e8c4ce6e1410a406ebb258747f9bda893e19dd381329619da02d5694a192",
+      "manual_intervals_across_revisions": 3,
+      "signal_valid_contexts_before_label_filter": 4814,
+      "revisions": [
+        {
+          "unique_manual_intervals": 1,
+          "positive_10s_targets": 14,
+          "number_of_revisions": 1
+        },
+        {
+          "unique_manual_intervals": 2,
+          "positive_10s_targets": 8,
+          "number_of_revisions": 1
+        }
+      ],
+      "positive_target_positions_in_any_single_revision_deduplicated": 22,
+      "positive_target_positions_in_every_non_deleted_revision": 0,
+      "whole_night_eligible": false
+    }
+  ]
+}

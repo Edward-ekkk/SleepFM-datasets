@@ -2,12 +2,18 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,004 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,011 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[最新外部资料和双气流核查](../catalog/two_tier/round084/README.md)包含原始文件、可用附件和未开放波形的临床研究。
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [法国格勒诺布尔 HP2 肥胖成人双气流 PSG 临床表](./GRENOBLE_HP2_OBESITY_PSG/README.md) | 0 | 可核对 AHI 和总睡眠时长分布。公开表缺四路原始波形和逐次人工标注。 |
+| [AirSense 10 治疗导出与无效血氧通道](./AIRSENSE10_VIEWER_EXAMPLE/README.md) | 0 | 可用于测试无效血氧通道的识别。设备事件文件未证明经人工评分。 |
+| [上海交大近红外与热成像呼吸监测](./SHANGHAI_NIR_THERMAL_BREATHING/README.md) | 0 | 热成像观测口鼻区域，可作采集方法对照。未提供同夜鼻压、热敏气流导联、两条努力带、血氧和逐事件评分。 |
+| [PulseOx 低频血氧仪读数样例](./PULSEOX_LPOW_A340B_SAMPLE/README.md) | 0 | 可测试低采样率血氧解析。缺少气流、两条努力带和人工呼吸事件。 |
 | [喀麦隆雅温得中央医院 · 便携四通道监测](./YAOUNDE_YCH_OSAHS/README.md) | 0 | 359 人总表包含 111 人监测子表，公开整夜指标缺少四路波形和人工事件时间。 |
 | [POSA 围手术期队列 · 同夜鼻压与独立血氧仪](./POSA_HSAT_ODI/README.md) | 0 | 公开表含 609 人的 AHI 和 ODI，未提供逐时信号或逐事件评分。 |
 | [法国 COBRA 重症哮喘队列 · 鼻压与口部热敏](./COBRA_EMBLETTA_ASTHMA/README.md) | 0 | 同夜采集鼻压、口部热敏、胸带、腹带和血氧，原附件只给分组的整夜指标。 |
@@ -33,6 +39,8 @@
 | [鼻端压力和温度响应的配对实验](./PRIMARY277_EUTECTOGEL_SENSOR/README.md) | 0 | 同一个贴在鼻孔下方的传感器以电容变化表示压力、以电阻变化表示温度。图 8a 有 6,024 个压力点和 6,048 个温度点，共有时间范围约 75.1 秒。作者实验有主动模仿的暂停和快慢呼吸。它适合比较传感器的响应，缺少睡眠中的人工呼吸暂停／低通气真值、血氧和双带。 |
 | [蔚山鼻温、努力传感器与 ApneaLink 的同夜对照](./ULSAN_INTEGRATED_SENSOR31/README.md) | 0 | 31 人临床对照的补充文档有设备图和呼吸波形示例。图 S4 列明参照设备为鼻导管、胸带及血氧，试验设备测鼻部温度和电容式努力。图 S5 用同一名重度 OSA 受试者展示两套系统的呼吸波形。 |
 | [苏黎世双侧鼻压与流量校准研究](./ZURICH_BILATERAL_NASAL_FLOW_CALIBRATION/README.md) | 0 | 5 名 30–41 岁健康志愿者在睡眠中接受双侧鼻压和流量测量。作者重用之前研究的原始文件，以参考流量计评估鼻压换算。公开 8 页 PDF 含左右鼻压校准流程、参考流量对照和误差汇总。 |
+| [Nox 厂商支持站的成人呼吸监测示例](./NOX_PG_SUPPORT_EXAMPLES/README.md) | 0 | 六个成人目录含五组不同的四通道波形；三组有可对齐的人工呼吸标记，评分版本和阴性覆盖未确定。 |
+| [Nox 设备演示资源页](./PRIMARY278_NOX_RESOURCE_DEMO/README.md) | 0 | 既有型号演示包已在第 71 批实际读取，包括鼻压及热敏演示；本次更正材料登记类型。 |
 | [八队列 PSG 通道字典](./HARMONIZED_PSG_SCHEMA_21090107/README.md) | 0 | 适配字典；无患者波形或事件 |
 | [65 人配对治疗 AHI](./MAD_PAIRED_PSG65/README.md) | 0 | 仅治疗前后临床指标，无逐事件波形 |
 | [米兰 BreathWISE](./BREATHWISE_MILAN/README.md) | 0 | 12 人四种呼吸条件的清醒运动统计表 |

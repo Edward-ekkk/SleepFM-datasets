@@ -23,19 +23,19 @@
     },
     {
       "id": "recover_useful_partial_datasets",
-      "status": "RUNNING_CONTINUOUS",
+      "status": "CHECKPOINT_SAVED",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
       "evidence": "round001/README.md"
     },
     {
       "id": "broader_source_search",
-      "status": "RUNNING_CONTINUOUS",
+      "status": "CHECKPOINT_SAVED",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
       "evidence": "round001/README.md"
     },
     {
       "id": "close_full_admission_audit",
-      "status": "IN_PROGRESS",
+      "status": "DEFERRED_TO_RECORD_ADMISSION",
       "action": "55 条成人质量候选完成研究内编号和监督窗口复核。追查公开参考 122 个待恢复表示中尚缺的 4 份回执及跨来源未决的比较对，同时继续追 SHHS 主库 212 条、MESA/MrOS 980 条尚缺的时间移位筛查回执。",
       "latest_evidence": "round060/README.md"
     },
@@ -49,27 +49,27 @@
   "all_source_cards": "catalog.jsonl",
   "source_mapping": "worklist_mapping.json",
   "policy": "POLICY.md",
-  "application_goal_state_at_edit": "active",
-  "application_goal_objective_edited": true,
-  "engine_note": "The application goal was observed active on 2026-12-11. Dataset descriptions govern this search phase.",
+  "application_goal_state_at_edit": "paused",
+  "application_goal_objective_edited": false,
+  "engine_note": "The worklist records reviewed evidence. The application goal was observed paused on 2026-12-14.",
   "secondary_target_original_nights": 2000,
   "current_final_count": null,
   "partial_records_count_towards_strict_target": false,
   "user_resume_requested": true,
   "user_resume_date": "2026-12-11",
   "execution_status": "DESCRIPTIVE_SCREENING_CHECKPOINT_SAVED",
-  "current_round": "round082/SUMMARY.json",
-  "application_goal_status_observed": "active",
+  "current_round": "round084/SUMMARY.json",
+  "application_goal_status_observed": "paused",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round082/SUMMARY.json",
+  "latest_completed_round": "round084/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "优先查新的独立采集和作者公开的多通道导出格式。继续查同夜双气流和实测伪迹；巴西、日本受限原件及韩国雷达的两个相同发布只有出现新版本或新通道才复核。",
+      "action": "按医院、厂商和论文数据附件检索外部成人整夜 PSG。优先已公开四路波形、人工事件起止和同夜鼻压与热敏的独立来源。仅有统计表、需申请或仅有视频的来源出现新文件时再核查。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round080/README.md",
+      "latest_evidence": "round084/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -84,8 +84,8 @@
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "优先查自然睡眠下同期鼻压、热敏和人工呼吸事件数值。用于观察环境温度影响的鼻端双模原始表已归档；实验模拟暂停、图像和水滴台架不计为临床事件。",
-      "latest_evidence": "round081/README.md",
+      "action": "优先找能确认正式评分版本、同时提供双气流原件或逐段实测故障的来源。Nox 两组演示、支持站和 DREAMS 已有核查结果。新版本先核对既有文件身份。",
+      "latest_evidence": "round084/README.md",
       "source_sensor_reference": "round072/README.md"
     },
     {
@@ -135,7 +135,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round082/SUMMARY.json",
+  "latest_checkpoint": "round084/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
@@ -181,5 +181,6 @@
       "pmc": "PMC6603515",
       "task": "两项纺织 ECG 研究对照，区分验证阶段、波形与统计表。"
     }
-  ]
+  ],
+  "active_search_scope": "Independent external datasets only. Exclude MESA, MrOS and SHHS as search targets and from collection counts."
 }

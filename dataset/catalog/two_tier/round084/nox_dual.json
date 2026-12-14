@@ -1,0 +1,144 @@
+{
+  "scope": "Nox A1s demo data. Check that each marker fits within one native block per lead. Require finite samples, varying respiratory signals and 0 < SpO2 <= 100. No interpolation across gaps.",
+  "interpretation": "Manual-key rows remain separate by archive and table. No final scorer selection, negative timeline, age, whole-night eligibility or AHI inferred.",
+  "demos": [
+    {
+      "label": "Demo recording - Mild AHI",
+      "url": "https://noxmedical.com/wp-content/uploads/2023/05/Nox-PSG-1-Diagnostic-Nox-A1s-PSG-Mild_AHI-20230523T105730Z-001.zip",
+      "archive_bytes": 291014986,
+      "score_sha256": "8c61335f27be350fae8223cab00929139c07b24a2696e9275c6462ca01989ea9",
+      "score_table": "scoring_marker",
+      "manual_rows": 152,
+      "distinct_type_start_end": 152,
+      "nasal_four_channel_intervals": 152,
+      "thermal_four_channel_intervals": 152,
+      "same_intervals_both_options": 152,
+      "channels": {
+        "nasal pressure.ndf": {
+          "bytes": 29364948,
+          "sha256": "e168781bbb861d2dc3e18576d11d4f811ec1830dcf5c9082561dbc2589ea7cf4",
+          "crc32": "eff2814b",
+          "sample_rates_hz": [
+            200.000000475366
+          ],
+          "n_blocks": 1,
+          "samples": 7340843,
+          "intervals_with_usable_native_samples": 152
+        },
+        "thermistor.ndf": {
+          "bytes": 29363500,
+          "sha256": "ffce66205e37fea34790c42167f7ca540d1d7b61fdf6b7d6f822845aeda4d63e",
+          "crc32": "cbd8f316",
+          "sample_rates_hz": [
+            200.0
+          ],
+          "n_blocks": 1,
+          "samples": 7340560,
+          "intervals_with_usable_native_samples": 152
+        },
+        "thorax.ndf": {
+          "bytes": 3671918,
+          "sha256": "3cc4fa24f6c4c20f87ffc13f7e012f6f32874954db8dbd72cd652915024baec5",
+          "crc32": "a3db3ad8",
+          "sample_rates_hz": [
+            25.0
+          ],
+          "n_blocks": 1,
+          "samples": 917589,
+          "intervals_with_usable_native_samples": 152
+        },
+        "abdomen.ndf": {
+          "bytes": 3671922,
+          "sha256": "a2aa4c2400a3fe2626bed319a2607619b064c13c8b0b265e0d722a8cb03fc124",
+          "crc32": "6ebd29ec",
+          "sample_rates_hz": [
+            25.0
+          ],
+          "n_blocks": 1,
+          "samples": 917589,
+          "intervals_with_usable_native_samples": 152
+        },
+        "spo2.ndf": {
+          "bytes": 148144,
+          "sha256": "69405ff2406f7611d766dee208aa722b1b6e96397fa26d0b7706124c2ab54998",
+          "crc32": "09afecac",
+          "sample_rates_hz": [
+            0.9999766691046489
+          ],
+          "n_blocks": 3,
+          "samples": 36672,
+          "intervals_with_usable_native_samples": 152
+        }
+      }
+    },
+    {
+      "label": "Demo recording - Severe AHI",
+      "url": "https://noxmedical.com/wp-content/uploads/2023/05/Nox-PSG-2-Diagnostic-Nox-A1s-PSG-Severe_AHI-20230523T105726Z-001.zip",
+      "archive_bytes": 308401202,
+      "score_sha256": "a9c7f39ab96263fe3211971f8ebc7f9795e5b8a11cfe43dd4df2b88fd6fc0844",
+      "score_table": "temporary_scoring_marker",
+      "manual_rows": 245,
+      "distinct_type_start_end": 245,
+      "nasal_four_channel_intervals": 245,
+      "thermal_four_channel_intervals": 245,
+      "same_intervals_both_options": 245,
+      "channels": {
+        "nasal pressure.ndf": {
+          "bytes": 29567286,
+          "sha256": "697fef0a78be262728cfec8f2a56bef259907d1bc7db24ebc749d579cf456566",
+          "crc32": "d9d66063",
+          "sample_rates_hz": [
+            199.99999265851
+          ],
+          "n_blocks": 1,
+          "samples": 7391428,
+          "intervals_with_usable_native_samples": 245
+        },
+        "thermistor.ndf": {
+          "bytes": 29565580,
+          "sha256": "896188fbd69b57da5116ab74b0b87368db786a4086d512432270057e5ac8fe71",
+          "crc32": "767fc880",
+          "sample_rates_hz": [
+            200.0
+          ],
+          "n_blocks": 1,
+          "samples": 7391080,
+          "intervals_with_usable_native_samples": 245
+        },
+        "thorax.ndf": {
+          "bytes": 3697190,
+          "sha256": "7abb3bf63ef59f37e4a6a62a12ec4b5e7a1fc09d4529d4762325072852200ed2",
+          "crc32": "046895d6",
+          "sample_rates_hz": [
+            25.0
+          ],
+          "n_blocks": 1,
+          "samples": 923907,
+          "intervals_with_usable_native_samples": 245
+        },
+        "abdomen.ndf": {
+          "bytes": 3697182,
+          "sha256": "a95d07d6fb44d0bbd0ef5a47a98566cc2425c2dcb926ec9c4eff02a78ae9f583",
+          "crc32": "8b02c7fe",
+          "sample_rates_hz": [
+            25.0
+          ],
+          "n_blocks": 1,
+          "samples": 923904,
+          "intervals_with_usable_native_samples": 245
+        },
+        "spo2.ndf": {
+          "bytes": 149136,
+          "sha256": "46700cd89d096b35fbba0237191d39d7025086b121af7f41da84b38a24650816",
+          "crc32": "51055bd9",
+          "sample_rates_hz": [
+            0.9999765511919684
+          ],
+          "n_blocks": 1,
+          "samples": 36955,
+          "intervals_with_usable_native_samples": 245
+        }
+      }
+    }
+  ]
+}

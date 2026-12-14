@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [深圳市人民医院 UMS 额贴与 Alice 6 同步 PSG](../SHENZHEN_UMS_ALICE6/README.md) | 原始 UMS 数据需要申请。公开图表不能定位整夜波形与人工呼吸事件。 |
+| [悉尼 Westmead 妇科肿瘤与乳腺肿瘤成人双气流 PSG](../WESTMEAD_ONCOLOGY_PSG/README.md) | 作者明确记录同夜双气流，公开附件只说明治疗方案。 |
 | [MANIKANDAN-17K/SleepApneaModel](../SOURCE_MANIKANDAN-17K_SleepApneaModel/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [manthansharma6767/Sleep-Disorder](../SOURCE_manthansharma6767_Sleep-Disorder/README.md) | 来源或模型适配证据未完成核查 |
 | [Manvitha-2527/Project](../SOURCE_Manvitha-2527_Project/README.md) | 包含别名/重复发布，不能计新增记录 |
@@ -121,7 +123,6 @@
 | [Normative infant longitudinal sleep EEG](../OPENNEURO_DS004577/README.md) | 通道不齐或没有四通道发布证据 |
 | [NoseMic](../NOSEMIC_18670626/README.md) | Zenodo API 显示文件受限，公开文件清单为空。 |
 | [Novel respiratory phenotyping to determine the effects of zopiclone on obstructive sleep apnoea](../HINT247_UNSW_3778/README.md) | 来源或模型适配证据未完成核查 |
-| [Nox Medical A1s and T3s example studies](../PRIMARY278_NOX_RESOURCE_DEMO/README.md) | 来源或模型适配证据未完成核查 |
 | [NR2/UFPR PPG](../GH_217317673/README.md) | 来源或模型适配证据未完成核查 |
 | [NSRR teaching data](../NSRR_LEARN/README.md) | 来源或模型适配证据未完成核查 |
 | [nsrr/nsrr-cloud](../SOURCE_nsrr_nsrr-cloud/README.md) | 来源或模型适配证据未完成核查 |

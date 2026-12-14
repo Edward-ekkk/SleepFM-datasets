@@ -1,11 +1,17 @@
 # Nox Medical A1s and T3s example studies
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
+
+[A1s Mild 原始 ZIP](<https://noxmedical.com/wp-content/uploads/2023/05/Nox-PSG-1-Diagnostic-Nox-A1s-PSG-Mild_AHI-20230523T105730Z-001.zip>) · [A1s Severe 原始 ZIP](<https://noxmedical.com/wp-content/uploads/2023/05/Nox-PSG-2-Diagnostic-Nox-A1s-PSG-Severe_AHI-20230523T105726Z-001.zip>) · [设备资源页](<https://noxmedical.com/resources/>)
+
+两个 A1s 演示包内，分别有 152 和 245 个标记区间同时覆盖鼻压、热敏、胸带、腹带和血氧。Severe 的标记来自临时表，最终评分版本未核准。按官方压缩包目录分段读取，逐件检查了 10 份通道文件及两个评分库。双气流比较时固定胸带、腹带及血氧，每次选一种气流。[逐通道校验和标记覆盖](../../catalog/two_tier/round084/nox_dual.json) · [复算方法](../../catalog/two_tier/round084/README.md)
+
+归档：**部分符合／待核查**。本页已登记过往实际取得的读取材料。
 
 | 项目 | 当前记录 |
 |---|---|
 | 来源标识 | `PRIMARY278_NOX_RESOURCE_DEMO` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
+| 条目类型 | `adapted_or_downloaded_dataset`；不是独立队列数量证明 |
 | 尚缺条件 | 来源或模型适配证据未完成核查 |
 | 历史质量候选 | 0 条；不等于最终准入数量 |
 | 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
@@ -42,3 +48,5 @@
 ## 采集和发布范围复核
 
 厂家列出的 9 个公开演示包均可匿名读取。逐包读取通道目录和评分数据库，区分 Nox 明确标记的 manual 与 automatic 评分键。A1s Mild、Severe 同一包内均找到鼻压、热敏、胸带、腹带和血氧，人工键下分别有 152、245 行正时长暂停或低通气标记。T3s Flow+Thermistor+Bruxism 同样有双气流和另外三路，34 条呼吸事件全部由自动键产生。同步 PSG/SAS 两包内的鼻压、胸带、腹带和血氧四份原始成员 SHA-256 全部相同。这些材料可以定位双气流设备和标注来源。评分者、最终评分版本、研究用途和训练集重叠仍待确认。现阶段归入部分符合，官方允许非商业下载，再分发和修改需书面许可。[厂商入口](https://noxmedical.com/resources/) · [使用说明](https://noxmedical.com/legal-disclaimer/) · [逐包计数与代码](../../catalog/two_tier/round071/README.md)
+
+支持站另有成人呼吸监测教学集。相同厂商有不同发布入口，两批均无经终审核定的独立新夜。[支持站文件与去重结果](../NOX_PG_SUPPORT_EXAMPLES/README.md)

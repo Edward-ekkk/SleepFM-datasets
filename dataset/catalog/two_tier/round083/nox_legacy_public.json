@@ -1,0 +1,787 @@
+{
+  "public_index": "https://support.noxmedical.com/hc/en-us/sections/201822583-PG-Demonstration-Recordings",
+  "publisher_terms": "https://noxmedical.com/legal-disclaimer/",
+  "format_reference": "https://github.com/jussivirkkala/Noxturnal-NDF/blob/master/ndf.m",
+  "records": [
+    {
+      "label": "Child incl. EtCO2",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201727437-Child-incl-EtCO2",
+      "official_folder": "https://drive.google.com/drive/folders/19965FhVcQDp3D2_xkxdSGGLruBtUXITJ?usp=sharing",
+      "provider_folder_title": "Child on EtCO2",
+      "four_lead_filenames_present": {
+        "nasal pressure.ndf": false,
+        "thorax.ndf": true,
+        "abdomen.ndf": true,
+        "spo2.ndf": true
+      },
+      "thermal_filename": false
+    },
+    {
+      "label": "Child Healthy",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201727427-Child-Healthy",
+      "official_folder": "https://drive.google.com/drive/folders/1a6s7DwukL2ZfpIzMW6HLn3u44EMNYeMj?usp=sharing",
+      "provider_folder_title": "Healthy Child",
+      "four_lead_filenames_present": {
+        "nasal pressure.ndf": false,
+        "thorax.ndf": true,
+        "abdomen.ndf": true,
+        "spo2.ndf": true
+      },
+      "thermal_filename": false
+    },
+    {
+      "label": "Adult PLM + Flow Limitation",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201727407-Adult-PLM-Flow-Limitation",
+      "official_folder": "https://drive.google.com/drive/folders/1BBxkRFOf4IMCsggKBQeOA0b3cWG-IWf9?usp=sharing",
+      "provider_folder_title": "Adult PLM + Flow limitation",
+      "four_lead_filenames_present": {
+        "nasal pressure.ndf": true,
+        "thorax.ndf": true,
+        "abdomen.ndf": true,
+        "spo2.ndf": true
+      },
+      "thermal_filename": false,
+      "scoring_db": {
+        "bytes": 2481152,
+        "sha256": "0005af9fb6cf980bfe63ef65dcb25b2fbc9553d122d72492dcaaff82e8954ee5",
+        "crc32": "7a14a19f",
+        "tables": {
+          "scoring_marker": {
+            "schema": {
+              "scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {
+              "automatic": 4,
+              "manual": 4
+            },
+            "distinct_positive_manual_type_start_end": 4,
+            "manual_interval_multiset_sha256": "2d3f813812140eda8c5ace3d23119c3730fcb8d5a523edb3f6c2befcc836b673"
+          },
+          "temporary_scoring_marker": {
+            "schema": {
+              "temporary_scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "temporary_scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {},
+            "distinct_positive_manual_type_start_end": 0,
+            "manual_interval_multiset_sha256": null
+          }
+        },
+        "other_scoring_related_possible_signoff_columns": []
+      },
+      "native_leads": {
+        "nasal pressure.ndf": {
+          "bytes": 10284680,
+          "sha256": "dcb93c26861430ecd8d823cd0e94a7221150006b870e06c7a94964a94c1d15d1",
+          "crc32": "904249b4",
+          "format": "Int16",
+          "unit": "cmH20",
+          "header_hz": 200.0,
+          "sample_rate_min_hz": 200.0,
+          "sample_rate_max_hz": 200.0,
+          "payload_samples": 5141120,
+          "data_blocks": 1,
+          "sample_support_seconds": 25705.6,
+          "elapsed_first_to_latest_block_end_seconds": 25705.6,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.101
+        },
+        "thorax.ndf": {
+          "bytes": 1030636,
+          "sha256": "c8d003c8ea75d693f54fc89fd9d61f7625930d12eb7b1e0105ce22a462edaa04",
+          "crc32": "f53d9b22",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 514115,
+          "data_blocks": 1,
+          "sample_support_seconds": 25705.75,
+          "elapsed_first_to_latest_block_end_seconds": 25705.75,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.0
+        },
+        "abdomen.ndf": {
+          "bytes": 1030640,
+          "sha256": "d4842a0378e9a19083f1d16ce44b2168370b8d4c0cdcee96e468070e22feb9a4",
+          "crc32": "bd404559",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 514115,
+          "data_blocks": 1,
+          "sample_support_seconds": 25705.75,
+          "elapsed_first_to_latest_block_end_seconds": 25705.75,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.0
+        },
+        "spo2.ndf": {
+          "bytes": 156508,
+          "sha256": "46f1a7d5d65fee7fc9a59a20b378b1edb4e7b8bf84d46c3cc34f126c10ea2ee8",
+          "crc32": "1dfff473",
+          "format": "Int16",
+          "unit": "%",
+          "header_hz": 3.00034147720684,
+          "sample_rate_min_hz": 3.000341477206841,
+          "sample_rate_max_hz": 3.000341477206841,
+          "payload_samples": 77075,
+          "data_blocks": 1,
+          "sample_support_seconds": 25688.7426266402,
+          "elapsed_first_to_latest_block_end_seconds": 25688.7426266402,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 16.241
+        }
+      }
+    },
+    {
+      "label": "Adult PLM 1",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201554676-Adult-PLM-1",
+      "official_folder": "https://drive.google.com/drive/folders/1F9HpY4ft9veGxKHM53CHRM2jwDw_PlmO?usp=sharing",
+      "provider_folder_title": "Adult PLM",
+      "four_lead_filenames_present": {
+        "nasal pressure.ndf": true,
+        "thorax.ndf": true,
+        "abdomen.ndf": true,
+        "spo2.ndf": true
+      },
+      "thermal_filename": false,
+      "scoring_db": {
+        "bytes": 1859584,
+        "sha256": "6c957d983134ac6114e246fe9bd4aac7b1523d33f0d7beb1797faa5fcc89311c",
+        "crc32": "69c92b68",
+        "tables": {
+          "temporary_scoring_marker": {
+            "schema": {
+              "temporary_scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "temporary_scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {
+              "automatic": 7
+            },
+            "distinct_positive_manual_type_start_end": 0,
+            "manual_interval_multiset_sha256": null
+          }
+        },
+        "other_scoring_related_possible_signoff_columns": []
+      },
+      "native_leads": {
+        "nasal pressure.ndf": {
+          "bytes": 8842360,
+          "sha256": "d909bfaabf2e67d16972a024d80e832666a3542c2bb3cde051035ad30b27fd2d",
+          "crc32": "7a3608b8",
+          "format": "Int16",
+          "unit": "cmH20",
+          "header_hz": 200.0,
+          "sample_rate_min_hz": 200.0,
+          "sample_rate_max_hz": 200.0,
+          "payload_samples": 4419960,
+          "data_blocks": 1,
+          "sample_support_seconds": 22099.8,
+          "elapsed_first_to_latest_block_end_seconds": 22099.8,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.218
+        },
+        "thorax.ndf": {
+          "bytes": 886398,
+          "sha256": "7fc94bf6b2064c941e8ecb72a221aa8776c26b5df5f569966bec13ca552e4ee7",
+          "crc32": "72bda9d4",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 441996,
+          "data_blocks": 1,
+          "sample_support_seconds": 22099.8,
+          "elapsed_first_to_latest_block_end_seconds": 22099.8,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.267
+        },
+        "abdomen.ndf": {
+          "bytes": 886402,
+          "sha256": "3b40e1ef79d00cfcbd9f072d23e292d74d217aac8f6230a8b70998b2e36bf792",
+          "crc32": "5f8c926e",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 441996,
+          "data_blocks": 1,
+          "sample_support_seconds": 22099.8,
+          "elapsed_first_to_latest_block_end_seconds": 22099.8,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.267
+        },
+        "spo2.ndf": {
+          "bytes": 134966,
+          "sha256": "6a1929b76fa35cf43d6b0bb6f2a3f71d6d01c629f38160464c454d2be92a9617",
+          "crc32": "93ed2b99",
+          "format": "Int16",
+          "unit": "%",
+          "header_hz": 3.00035207210972,
+          "sample_rate_min_hz": 3.0003520721097208,
+          "sample_rate_max_hz": 3.0003520721097208,
+          "payload_samples": 66304,
+          "data_blocks": 1,
+          "sample_support_seconds": 22098.73988334237,
+          "elapsed_first_to_latest_block_end_seconds": 22098.73988334237,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.0
+        }
+      }
+    },
+    {
+      "label": "Adult PLM 0",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/202051558-Adult-PLM-0",
+      "official_folder": "https://drive.google.com/drive/folders/1AAY9b3Sd2veAV9cSq4AKfGC9T8DCqdOU?usp=sharing",
+      "provider_folder_title": "PLM + PTT + EKG + FLI",
+      "four_lead_filenames_present": {
+        "nasal pressure.ndf": true,
+        "thorax.ndf": true,
+        "abdomen.ndf": true,
+        "spo2.ndf": true
+      },
+      "thermal_filename": false,
+      "scoring_db": {
+        "bytes": 7286784,
+        "sha256": "642e1660699ad84975e15f634d67a7fac7cbbf607b1267aaef0d9c400cba53b0",
+        "crc32": "89ccf3eb",
+        "tables": {
+          "scoring_marker": {
+            "schema": {
+              "scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {
+              "automatic": 23,
+              "manual": 4
+            },
+            "distinct_positive_manual_type_start_end": 4,
+            "manual_interval_multiset_sha256": "2d3f813812140eda8c5ace3d23119c3730fcb8d5a523edb3f6c2befcc836b673"
+          },
+          "temporary_scoring_marker": {
+            "schema": {
+              "temporary_scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "temporary_scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {},
+            "distinct_positive_manual_type_start_end": 0,
+            "manual_interval_multiset_sha256": null
+          }
+        },
+        "other_scoring_related_possible_signoff_columns": []
+      },
+      "native_leads": {
+        "nasal pressure.ndf": {
+          "bytes": 10284680,
+          "sha256": "dcb93c26861430ecd8d823cd0e94a7221150006b870e06c7a94964a94c1d15d1",
+          "crc32": "904249b4",
+          "format": "Int16",
+          "unit": "cmH20",
+          "header_hz": 200.0,
+          "sample_rate_min_hz": 200.0,
+          "sample_rate_max_hz": 200.0,
+          "payload_samples": 5141120,
+          "data_blocks": 1,
+          "sample_support_seconds": 25705.6,
+          "elapsed_first_to_latest_block_end_seconds": 25705.6,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.101
+        },
+        "thorax.ndf": {
+          "bytes": 1030636,
+          "sha256": "c8d003c8ea75d693f54fc89fd9d61f7625930d12eb7b1e0105ce22a462edaa04",
+          "crc32": "f53d9b22",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 514115,
+          "data_blocks": 1,
+          "sample_support_seconds": 25705.75,
+          "elapsed_first_to_latest_block_end_seconds": 25705.75,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.0
+        },
+        "abdomen.ndf": {
+          "bytes": 1030640,
+          "sha256": "d4842a0378e9a19083f1d16ce44b2168370b8d4c0cdcee96e468070e22feb9a4",
+          "crc32": "bd404559",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 514115,
+          "data_blocks": 1,
+          "sample_support_seconds": 25705.75,
+          "elapsed_first_to_latest_block_end_seconds": 25705.75,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.0
+        },
+        "spo2.ndf": {
+          "bytes": 156508,
+          "sha256": "46f1a7d5d65fee7fc9a59a20b378b1edb4e7b8bf84d46c3cc34f126c10ea2ee8",
+          "crc32": "1dfff473",
+          "format": "Int16",
+          "unit": "%",
+          "header_hz": 3.00034147720684,
+          "sample_rate_min_hz": 3.000341477206841,
+          "sample_rate_max_hz": 3.000341477206841,
+          "payload_samples": 77075,
+          "data_blocks": 1,
+          "sample_support_seconds": 25688.7426266402,
+          "elapsed_first_to_latest_block_end_seconds": 25688.7426266402,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 16.241
+        }
+      }
+    },
+    {
+      "label": "Adult Bruxism 2",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/202051548-Adult-Bruxism-2",
+      "official_folder": "https://drive.google.com/drive/folders/17SX4K_JjH3kt9ui4c75OvyboHdYJjmZC?usp=sharing",
+      "provider_folder_title": "Bruxism T3",
+      "four_lead_filenames_present": {
+        "nasal pressure.ndf": true,
+        "thorax.ndf": true,
+        "abdomen.ndf": true,
+        "spo2.ndf": true
+      },
+      "thermal_filename": false,
+      "scoring_db": {
+        "bytes": 1438720,
+        "sha256": "9f75e57c1c375eeaf7283cda2cb450b57d2ffd0c9c63da529e7709787ee593c2",
+        "crc32": "033dcb50",
+        "tables": {
+          "temporary_scoring_marker": {
+            "schema": {
+              "temporary_scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "temporary_scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {
+              "automatic": 21
+            },
+            "distinct_positive_manual_type_start_end": 0,
+            "manual_interval_multiset_sha256": null
+          }
+        },
+        "other_scoring_related_possible_signoff_columns": []
+      },
+      "native_leads": {
+        "nasal pressure.ndf": {
+          "bytes": 17281680,
+          "sha256": "3fab9b901af82be7cecf6c58b6ee00467b3045c343d32ce4f4729e83c7f25c3d",
+          "crc32": "ec7066ce",
+          "format": "Int16",
+          "unit": "cmH20",
+          "header_hz": 200.0,
+          "sample_rate_min_hz": 200.0,
+          "sample_rate_max_hz": 200.0,
+          "payload_samples": 8639440,
+          "data_blocks": 1,
+          "sample_support_seconds": 43197.2,
+          "elapsed_first_to_latest_block_end_seconds": 43197.2,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.0
+        },
+        "thorax.ndf": {
+          "bytes": 1730650,
+          "sha256": "06786fd87446cdea71c5de7522ed486d73161f9b7573a6f008be3fe84025860c",
+          "crc32": "2a8bb237",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 863942,
+          "data_blocks": 1,
+          "sample_support_seconds": 43197.1,
+          "elapsed_first_to_latest_block_end_seconds": 43197.1,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.049
+        },
+        "abdomen.ndf": {
+          "bytes": 1730654,
+          "sha256": "df30b2854679341a6fc5ea88228863a59219dd2fe0d98d2aeb3142677c24030c",
+          "crc32": "a90acaa9",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 863942,
+          "data_blocks": 1,
+          "sample_support_seconds": 43197.1,
+          "elapsed_first_to_latest_block_end_seconds": 43197.1,
+          "max_interblock_gap_seconds": null,
+          "first_block_start_offset_s": 0.049
+        },
+        "spo2.ndf": {
+          "bytes": 190274,
+          "sha256": "7508893e23bba60783d99b5e6d0026750584f621238d5a5a622168ec7dfd2c1d",
+          "crc32": "86082312",
+          "format": "Int16",
+          "unit": "%",
+          "header_hz": 3.00017067578576,
+          "sample_rate_min_hz": 3.0001706757857565,
+          "sample_rate_max_hz": 3.0001706757857565,
+          "payload_samples": 93743,
+          "data_blocks": 2,
+          "sample_support_seconds": 31245.889027779507,
+          "elapsed_first_to_latest_block_end_seconds": 31299.299014431082,
+          "max_interblock_gap_seconds": 53.409986651573035,
+          "first_block_start_offset_s": 2676.621
+        }
+      }
+    },
+    {
+      "label": "Adult Bruxism 1",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201554656-Adult-Bruxism-1",
+      "official_folder": "https://drive.google.com/drive/folders/1F9R9AknGx3J4VXmVjmxuccTP-C_kl0Ly?usp=sharing",
+      "provider_folder_title": "Adult Bruxism 1",
+      "four_lead_filenames_present": {
+        "nasal pressure.ndf": true,
+        "thorax.ndf": true,
+        "abdomen.ndf": true,
+        "spo2.ndf": true
+      },
+      "thermal_filename": false,
+      "scoring_db": {
+        "bytes": 3602432,
+        "sha256": "e853a5b3c10ea427a1958d3a83a6046508f071f54b7ccd9ed57fa678110a3b64",
+        "crc32": "5672411b",
+        "tables": {
+          "scoring_marker": {
+            "schema": {
+              "scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {
+              "automatic": 14,
+              "manual": 87
+            },
+            "distinct_positive_manual_type_start_end": 87,
+            "manual_interval_multiset_sha256": "da0f093b3671e39c7991284f4e799d5ca8f0bd6933974c501916ced35d76004c"
+          },
+          "temporary_scoring_marker": {
+            "schema": {
+              "temporary_scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "temporary_scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {},
+            "distinct_positive_manual_type_start_end": 0,
+            "manual_interval_multiset_sha256": null
+          }
+        },
+        "other_scoring_related_possible_signoff_columns": []
+      },
+      "native_leads": {
+        "nasal pressure.ndf": {
+          "bytes": 10434818,
+          "sha256": "0d4a4e35545aa8a1fe169dd5b4c6b8931b1d7c5c3c8d094b947ce42a20db95b2",
+          "crc32": "2e4391ab",
+          "format": "Int16",
+          "unit": "cmH20",
+          "header_hz": 200.0,
+          "sample_rate_min_hz": 200.0,
+          "sample_rate_max_hz": 200.0,
+          "payload_samples": 5215939,
+          "data_blocks": 3,
+          "sample_support_seconds": 26079.695,
+          "elapsed_first_to_latest_block_end_seconds": 58894.1,
+          "max_interblock_gap_seconds": 32801.2,
+          "first_block_start_offset_s": 0.18
+        },
+        "thorax.ndf": {
+          "bytes": 1046094,
+          "sha256": "c510091cf84a03f9b6a264dd6fd13fab193cd57161c0fc2cb476171837eba97b",
+          "crc32": "b334ec61",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 521594,
+          "data_blocks": 3,
+          "sample_support_seconds": 26079.699999999997,
+          "elapsed_first_to_latest_block_end_seconds": 58894.1,
+          "max_interblock_gap_seconds": 32801.2,
+          "first_block_start_offset_s": 0.229
+        },
+        "abdomen.ndf": {
+          "bytes": 1046098,
+          "sha256": "3e6e8eaafa18882c5bedff4cf4e3f9ef3a4bc7d0e77ac8837d28303b5c9c8d68",
+          "crc32": "3c205ea8",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 521594,
+          "data_blocks": 3,
+          "sample_support_seconds": 26079.699999999997,
+          "elapsed_first_to_latest_block_end_seconds": 58894.1,
+          "max_interblock_gap_seconds": 32801.2,
+          "first_block_start_offset_s": 0.229
+        },
+        "spo2.ndf": {
+          "bytes": 159288,
+          "sha256": "261ec160544be5471e4e85c5853c02814a2fed74b96a0ad02bdfd2a778cf2cf1",
+          "crc32": "9128ce7b",
+          "format": "Int16",
+          "unit": "%",
+          "header_hz": 3.00016444920261,
+          "sample_rate_min_hz": 3.0001644492026114,
+          "sample_rate_max_hz": 3.0001644492026114,
+          "payload_samples": 78215,
+          "data_blocks": 3,
+          "sample_support_seconds": 26070.23759007214,
+          "elapsed_first_to_latest_block_end_seconds": 58891.00515202428,
+          "max_interblock_gap_seconds": 32804.23364394258,
+          "first_block_start_offset_s": 0.0
+        }
+      }
+    },
+    {
+      "label": "Adult Apneic + Flow Limitation",
+      "provider_url": "https://support.noxmedical.com/hc/en-us/articles/201554646-Adult-Apneic-Flow-Limitation",
+      "official_folder": "https://drive.google.com/drive/folders/1qhPkYbLRTinp64uQVGGMNjYDCqjlOwVf?usp=sharing",
+      "provider_folder_title": "T3_Apneic + Flow Limitation (2 nights)",
+      "four_lead_filenames_present": {
+        "nasal pressure.ndf": true,
+        "thorax.ndf": true,
+        "abdomen.ndf": true,
+        "spo2.ndf": true
+      },
+      "thermal_filename": false,
+      "scoring_db": {
+        "bytes": 2893824,
+        "sha256": "ecd7e8c4ce6e1410a406ebb258747f9bda893e19dd381329619da02d5694a192",
+        "crc32": "c4c84afb",
+        "tables": {
+          "scoring_marker": {
+            "schema": {
+              "scoring_marker": [
+                "id",
+                "starts_at",
+                "ends_at",
+                "notes",
+                "type",
+                "location",
+                "is_deleted",
+                "key_id"
+              ],
+              "scoring_key": [
+                "id",
+                "date_created",
+                "name",
+                "owner",
+                "type"
+              ]
+            },
+            "positive_respiratory_rows": {
+              "automatic": 451,
+              "manual": 3
+            },
+            "distinct_positive_manual_type_start_end": 3,
+            "manual_interval_multiset_sha256": "1281f8422deae47d250c27a146efbd6c0342b98d6d5b7c4fadd71011f0d5a1f5"
+          }
+        },
+        "other_scoring_related_possible_signoff_columns": []
+      },
+      "native_leads": {
+        "nasal pressure.ndf": {
+          "bytes": 20779348,
+          "sha256": "f8a1053cf4df9682baaee1246d06de799292b1b8ec92f9ba842b8cb7ff6cf9cc",
+          "crc32": "248c38ee",
+          "format": "Int16",
+          "unit": "cmH20",
+          "header_hz": 200.0,
+          "sample_rate_min_hz": 200.0,
+          "sample_rate_max_hz": 200.0,
+          "payload_samples": 10388239,
+          "data_blocks": 2,
+          "sample_support_seconds": 51941.195,
+          "elapsed_first_to_latest_block_end_seconds": 119589.495,
+          "max_interblock_gap_seconds": 67648.29999999999,
+          "first_block_start_offset_s": 0.217
+        },
+        "thorax.ndf": {
+          "bytes": 2080464,
+          "sha256": "796b2db871c836a8339b519e79ac6dc5eca3b303dbc81dbbd5a9f268b657f21b",
+          "crc32": "d5546206",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 1038814,
+          "data_blocks": 2,
+          "sample_support_seconds": 51940.7,
+          "elapsed_first_to_latest_block_end_seconds": 119589.1,
+          "max_interblock_gap_seconds": 67648.4,
+          "first_block_start_offset_s": 0.261
+        },
+        "abdomen.ndf": {
+          "bytes": 2080468,
+          "sha256": "42964755e6de89dda56c69ee6ad8eca52fc23abead9f5294e347d9cb4c4afdd2",
+          "crc32": "162dcf42",
+          "format": "Int16",
+          "unit": "V",
+          "header_hz": 20.0,
+          "sample_rate_min_hz": 20.0,
+          "sample_rate_max_hz": 20.0,
+          "payload_samples": 1038814,
+          "data_blocks": 2,
+          "sample_support_seconds": 51940.7,
+          "elapsed_first_to_latest_block_end_seconds": 119589.1,
+          "max_interblock_gap_seconds": 67648.4,
+          "first_block_start_offset_s": 0.261
+        },
+        "spo2.ndf": {
+          "bytes": 310786,
+          "sha256": "77d20db93f4cf5b48f314e5a96654c2b8e5f793cf57e8d31240b2db6c15b3a97",
+          "crc32": "95941337",
+          "format": "Int16",
+          "unit": "%",
+          "header_hz": 3.00017202120022,
+          "sample_rate_min_hz": 3.0001720212002203,
+          "sample_rate_max_hz": 3.0001720212002203,
+          "payload_samples": 153894,
+          "data_blocks": 5,
+          "sample_support_seconds": 51295.05872081116,
+          "elapsed_first_to_latest_block_end_seconds": 119588.13577989585,
+          "max_interblock_gap_seconds": 67651.19223367466,
+          "first_block_start_offset_s": 0.0
+        }
+      }
+    }
+  ]
+}
