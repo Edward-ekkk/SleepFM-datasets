@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 125,
+  "source_count": 130,
   "entry_counts": {
     "original_file": 65,
-    "published_attachment": 41,
+    "published_attachment": 46,
     "processed_file": 14,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 97,
+  "preferred_urls_not_previously_in_source_readme": 102,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -3141,6 +3141,144 @@
       "other_checked_links": [],
       "provider_reference": "https://github.com/strikerdlm/PulseOx",
       "project_pointer": "dataset/catalog/two_tier/round084/pulseox.json"
+    },
+    {
+      "source_id": "TEIKYO_SNORING_ALICE6",
+      "readme": "dataset/partially_compatible/TEIKYO_SNORING_ALICE6/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 研究数据（XLS）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10830031.1/pone.0295232.s001.xls",
+      "access_check": {
+        "status": 200,
+        "format": "xls",
+        "bytes": 413184,
+        "sha256_complete": "111ccecfcd6510848a3694ec1dcd4f77ea63b6eab27a2d4a57567a5eea84c35c"
+      },
+      "scope": "工作簿中有口腔矫治器、成人和儿童三张表。成人和儿童表有 AHI、鼾声比例和分期汇总。不同表可能涉及同一受试者，儿童不纳入成人目标。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295232",
+      "project_pointer": "dataset/catalog/two_tier/round085/clinical.json"
+    },
+    {
+      "source_id": "BRAZIL_ERA_EMBLA",
+      "readme": "dataset/partially_compatible/BRAZIL_ERA_EMBLA/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S2 基线数据（XLS）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5501615.1/pone.0180901.s004.xls",
+      "access_check": {
+        "status": 200,
+        "format": "xls",
+        "bytes": 271360,
+        "sha256_complete": "7dfccf561e621c6e2b2c9df7fb94fc8e7bcdf4ee84e2d0fb06458440cdcb8f93"
+      },
+      "scope": "基线表共 30 列，含 AHI、呼吸事件汇总、总睡眠时间、最低及平均血氧。论文中的项目人数不能折算成可下载的整夜记录。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0180901",
+      "project_pointer": "dataset/catalog/two_tier/round085/clinical.json"
+    },
+    {
+      "source_id": "BRNO_ICRC_MICROCIRCULATION",
+      "readme": "dataset/partially_compatible/BRNO_ICRC_MICROCIRCULATION/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "S1 最小数据表（XLSX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5581006.1/pone.0184291.s001.xlsx",
+      "access_check": {
+        "status": 200,
+        "format": "xlsx",
+        "bytes": 25787,
+        "sha256_complete": "8da18ac0cdf8c9f209d078d110d5f6fe10f2015637f3fda778f0212c4f4f0330"
+      },
+      "scope": "首个工作表包含 REM、NREM 和整夜的 AHI、血氧及微循环指标。已比对 PLOS 和 PMC 两个下载入口的完整文件哈希。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "期刊下载 1",
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0184291.s001",
+          "check": {
+            "status": 200,
+            "format": "xlsx",
+            "bytes": 25787,
+            "sha256_complete": "8da18ac0cdf8c9f209d078d110d5f6fe10f2015637f3fda778f0212c4f4f0330"
+          }
+        }
+      ],
+      "provider_reference": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0184291",
+      "project_pointer": "dataset/catalog/two_tier/round085/clinical.json"
+    },
+    {
+      "source_id": "TIMISOARA_PORTI7_IPF",
+      "readme": "dataset/partially_compatible/TIMISOARA_PORTI7_IPF/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "肺纤维化研究组（XLSX）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6358087.1/pone.0211455.s001.xlsx",
+      "access_check": {
+        "status": 200,
+        "format": "xlsx",
+        "bytes": 5186954,
+        "sha256_complete": "303df818bc5bc4091982b27861fe56bcb861bac03350c20f2c730bf40618aef1"
+      },
+      "scope": "第一份含肺纤维化研究组的 AHI、呼吸事件计数、时长和血氧汇总。第二份为对照组与慢阻肺组的临床及认知指标。两个附件作为一个来源。工作表的格式化空行不计为样本。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "对照及慢阻肺组（XLSX）",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6358087.1/pone.0211455.s002.xlsx",
+          "check": {
+            "status": 200,
+            "format": "xlsx",
+            "bytes": 19507,
+            "sha256_complete": "3e1dce9c6b4b2f416077ef8d054ef77bd1adb2dfe51d435528269b54617ed80f"
+          }
+        },
+        {
+          "label": "期刊下载 2",
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0211455.s002",
+          "check": {
+            "status": 200,
+            "format": "xlsx",
+            "bytes": 19507,
+            "sha256_complete": "3e1dce9c6b4b2f416077ef8d054ef77bd1adb2dfe51d435528269b54617ed80f"
+          }
+        }
+      ],
+      "provider_reference": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211455",
+      "project_pointer": "dataset/catalog/two_tier/round085/clinical.json"
+    },
+    {
+      "source_id": "STANFORD_ARC_SLEEP_WAKE",
+      "readme": "dataset/partially_compatible/STANFORD_ARC_SLEEP_WAKE/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "分期与活动量原包（RAR）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7498244.1/pone.0238464.s001.rar",
+      "access_check": {
+        "status": 200,
+        "format": "rar",
+        "bytes": 1391082,
+        "sha256_complete": "c3c4b451a53a7c67a5f13f6a3553d2d636d641c96fb8fc72b75aa7ce07034eb8"
+      },
+      "scope": "原包中读取到 41 份睡眠分期、41 份用户标记、41 份分钟活动量和 21 份 Actiware 导出。用户标记不能作为呼吸暂停评分。论文附件与 Figshare 版本的 SHA-256 一致，按同一来源处理。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "Figshare 原包",
+          "url": "https://ndownloader.figshare.com/files/23891342",
+          "check": {
+            "status": 200,
+            "format": "rar",
+            "bytes": 1391082,
+            "sha256_complete": "c3c4b451a53a7c67a5f13f6a3553d2d636d641c96fb8fc72b75aa7ce07034eb8"
+          }
+        }
+      ],
+      "provider_reference": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0238464",
+      "project_pointer": "dataset/catalog/two_tier/round085/clinical.json"
     }
   ],
   "incremental_review": {
@@ -3158,5 +3296,16 @@
     ],
     "prior_index_commit": "d0096f122a66d879d9d4efbf784f3b7884ac6eb5",
     "scope": "The first 119 rows preserve the previous review. Follow-up checks include complete files and bounded reads of large archives. SHA-256 values describe complete files only."
+  },
+  "round085": {
+    "new_source_access_entries": [
+      "TEIKYO_SNORING_ALICE6",
+      "BRAZIL_ERA_EMBLA",
+      "BRNO_ICRC_MICROCIRCULATION",
+      "TIMISOARA_PORTI7_IPF",
+      "STANFORD_ARC_SLEEP_WAKE"
+    ],
+    "prior_index_commit": "8107030b9b248071de305ccb1678996a6a5f5d64",
+    "scope": "Six distinct published attachments from five research articles, including a byte-identical Figshare copy checked separately. Prior 125 rows preserved."
   }
 }

@@ -4,6 +4,11 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [日本睡眠中心 Alice 6 鼾声与睡眠分期研究](../TEIKYO_SNORING_ALICE6/README.md) | 可查分期与鼾声汇总。缺少双气流原波形和逐事件起止，无法重做同夜传感器比较。 |
+| [巴西圣保罗 ERA 睡眠与维生素 D 基线研究](../BRAZIL_ERA_EMBLA/README.md) | 可比较 AHI、时长和血氧分布。没有逐事件时间表和连续四路原波形。 |
+| [布尔诺 ICRC 睡眠呼吸与微循环研究](../BRNO_ICRC_MICROCIRCULATION/README.md) | 只可比较分期呼吸指数与血氧。无连续呼吸信号或人工事件起止。 |
+| [蒂米什瓦拉 Porti 7 肺纤维化与睡眠呼吸研究](../TIMISOARA_PORTI7_IPF/README.md) | 可核查热敏采集条件与汇总指标。未见腹带数据及可对齐的逐次标注。 |
+| [斯坦福 Arc 腕部活动与 PSG 睡眠判别研究](../STANFORD_ARC_SLEEP_WAKE/README.md) | 可核查腕部活动与睡眠分期。公开包中未找到四路呼吸原波形和配套的呼吸事件表。 |
 | [法国格勒诺布尔 HP2 肥胖成人双气流 PSG 临床表](../GRENOBLE_HP2_OBESITY_PSG/README.md) | 可核对 AHI 和总睡眠时长分布。公开表缺四路原始波形和逐次人工标注。 |
 | [AirSense 10 治疗导出与无效血氧通道](../AIRSENSE10_VIEWER_EXAMPLE/README.md) | 可用于测试无效血氧通道的识别。设备事件文件未证明经人工评分。 |
 | [上海交大近红外与热成像呼吸监测](../SHANGHAI_NIR_THERMAL_BREATHING/README.md) | 热成像观测口鼻区域，可作采集方法对照。未提供同夜鼻压、热敏气流导联、两条努力带、血氧和逐事件评分。 |

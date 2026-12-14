@@ -2,14 +2,21 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,011 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,016 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[最新外部资料和双气流核查](../catalog/two_tier/round084/README.md)包含原始文件、可用附件和未开放波形的临床研究。
+[第 85 批研究附件](../catalog/two_tier/round085/README.md)新增五个来源，均未开放可对齐的四通道与人工呼吸事件组合。
+
+[第 84 批外部资料和双气流核查](../catalog/two_tier/round084/README.md)包含原始文件、可用附件和未开放波形的临床研究。
 
 ## 已有数据或适配材料
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [日本睡眠中心 Alice 6 鼾声与睡眠分期研究](./TEIKYO_SNORING_ALICE6/README.md) | 0 | 可查分期与鼾声汇总。缺少双气流原波形和逐事件起止，无法重做同夜传感器比较。 |
+| [巴西圣保罗 ERA 睡眠与维生素 D 基线研究](./BRAZIL_ERA_EMBLA/README.md) | 0 | 可比较 AHI、时长和血氧分布。没有逐事件时间表和连续四路原波形。 |
+| [布尔诺 ICRC 睡眠呼吸与微循环研究](./BRNO_ICRC_MICROCIRCULATION/README.md) | 0 | 只可比较分期呼吸指数与血氧。无连续呼吸信号或人工事件起止。 |
+| [蒂米什瓦拉 Porti 7 肺纤维化与睡眠呼吸研究](./TIMISOARA_PORTI7_IPF/README.md) | 0 | 可核查热敏采集条件与汇总指标。未见腹带数据及可对齐的逐次标注。 |
+| [斯坦福 Arc 腕部活动与 PSG 睡眠判别研究](./STANFORD_ARC_SLEEP_WAKE/README.md) | 0 | 可核查腕部活动与睡眠分期。公开包中未找到四路呼吸原波形和配套的呼吸事件表。 |
 | [法国格勒诺布尔 HP2 肥胖成人双气流 PSG 临床表](./GRENOBLE_HP2_OBESITY_PSG/README.md) | 0 | 可核对 AHI 和总睡眠时长分布。公开表缺四路原始波形和逐次人工标注。 |
 | [AirSense 10 治疗导出与无效血氧通道](./AIRSENSE10_VIEWER_EXAMPLE/README.md) | 0 | 可用于测试无效血氧通道的识别。设备事件文件未证明经人工评分。 |
 | [上海交大近红外与热成像呼吸监测](./SHANGHAI_NIR_THERMAL_BREATHING/README.md) | 0 | 热成像观测口鼻区域，可作采集方法对照。未提供同夜鼻压、热敏气流导联、两条努力带、血氧和逐事件评分。 |

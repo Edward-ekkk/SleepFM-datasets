@@ -1,10 +1,10 @@
-# 125 个来源的原件下载与逐项核对
+# 130 个来源的原件下载与逐项核对
 
-2026 年 12 月 14 日逐一核对了以下 125 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+2026 年 12 月 14 日逐一核对了以下 130 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，65 项指向原始文件或原始样例，14 项指向处理后文件，41 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，65 项指向原始文件或原始样例，14 项指向处理后文件，46 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
-最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
 
 ## A
 
@@ -21,6 +21,8 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [布尔诺 ICRC 睡眠呼吸与微循环研究](<../../../partially_compatible/BRNO_ICRC_MICROCIRCULATION/README.md>) | 论文附件、发表数据表或方法材料 | [S1 最小数据表（XLSX）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC5581006.1/pone.0184291.s001.xlsx>) |
+| [巴西圣保罗 ERA 睡眠与维生素 D 基线研究](<../../../partially_compatible/BRAZIL_ERA_EMBLA/README.md>) | 论文附件、发表数据表或方法材料 | [S2 基线数据（XLS）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC5501615.1/pone.0180901.s004.xls>) |
 | [贝鲁特 Alice 6 同夜双气流 PSG 临床资料](<../../../partially_compatible/BEIRUT_ALICE6_CLINICAL/README.md>) | 论文附件、发表数据表或方法材料 | [S5 临床 SPSS 表（ZIP）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7228052.1/pone.0231528.s005.zip>) |
 | [Belun 戒指与实验室 PSG 的同夜 AHI 和睡眠时长](<../../../partially_compatible/BELUN_RING_PSG_PAIRED/README.md>) | 论文附件、发表数据表或方法材料 | [S1 戒指与 PSG 配对结果（XLS）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC8504733.1/pone.0258040.s001.xls>) |
 | [伯明翰两次午睡的热敏气流与吸气峰](<../../../partially_compatible/BIRMINGHAM_NAP_THERMISTOR/README.md>) | 处理后数据或派生参数 | [P29_obj_dat.mat 午睡处理后信号](<https://osf.io/download/64f9836d989de63445dd14b0/>) |
@@ -185,6 +187,7 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [斯坦福 Arc 腕部活动与 PSG 睡眠判别研究](<../../../partially_compatible/STANFORD_ARC_SLEEP_WAKE/README.md>) | 论文附件、发表数据表或方法材料 | [分期与活动量原包（RAR）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7498244.1/pone.0238464.s001.rar>) |
 | [上海交大近红外与热成像呼吸监测](<../../../partially_compatible/SHANGHAI_NIR_THERMAL_BREATHING/README.md>) | 作者发布的原始文件或原始样例 | [近红外和热成像视频 ZIP](<https://ndownloader.figshare.com/files/9558223>) |
 | [SAR20 depth-camera study: measured respiration-belt references](<../../../partially_compatible/SAR20/README.md>) | 作者发布的原始文件或原始样例 | [SAR20 作者数据包](<https://uni-siegen.sciebo.de/s/c6mlUI5JDTDapBc/download>) |
 | [西班牙塞维利亚 · 声学监测与双气流 PSG](<../../../partially_compatible/SEVILLE_ACUPEBBLE_SA100/README.md>) | 论文附件、发表数据表或方法材料 | [期刊补充 PDF（ZIP）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC10816319.1/jcm-13-00571-s001.zip>) |
@@ -200,6 +203,8 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [蒂米什瓦拉 Porti 7 肺纤维化与睡眠呼吸研究](<../../../partially_compatible/TIMISOARA_PORTI7_IPF/README.md>) | 论文附件、发表数据表或方法材料 | [肺纤维化研究组（XLSX）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC6358087.1/pone.0211455.s001.xlsx>) |
+| [日本睡眠中心 Alice 6 鼾声与睡眠分期研究](<../../../partially_compatible/TEIKYO_SNORING_ALICE6/README.md>) | 论文附件、发表数据表或方法材料 | [S1 研究数据（XLS）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC10830031.1/pone.0295232.s001.xls>) |
 | [TexHype textile-integrated respiration recordings](<../../../partially_compatible/TEXHYPE/README.md>) | 作者发布的原始文件或原始样例 | [作者 GitLab 数据包（ZIP）](<https://git.silicon-austria.com/api/v4/projects/701/repository/files/TexHype_Dataset_Final.zip/raw?ref=9ae19cc3a2fba6ccd9385b39fb8a1b7a8961eaa3>) |
 | [塞萨洛尼基 PSG 与人工评分汇总表](<../../../partially_compatible/THESSALONIKI_NONLINEAR_PSG/README.md>) | 论文附件、发表数据表或方法材料 | [下载 S2 Table（XLS）](<https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0150163.s003>) |
 | [Respiratory Dataset from Three Different Wearable Belt Sensors Across Five Breathing Activities](<../../../partially_compatible/THREE_BELT_RESPIRATION/README.md>) | 作者发布的原始文件或原始样例 | [下载作者新版三呼吸带数据包](<https://zenodo.org/api/records/23023871/files/Dataset%20updated%202.zip/content>) |
