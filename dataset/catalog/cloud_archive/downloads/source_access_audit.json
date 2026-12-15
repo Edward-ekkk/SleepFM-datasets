@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 207,
+  "source_count": 208,
   "entry_counts": {
-    "original_file": 84,
+    "original_file": 85,
     "published_attachment": 90,
     "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 179,
+  "preferred_urls_not_previously_in_source_readme": 180,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -5787,6 +5787,25 @@
       "other_checked_links": [],
       "provider_reference": "https://www.edfplus.info/downloads/",
       "project_pointer": "dataset/catalog/two_tier/round103/downloads.json"
+    },
+    {
+      "source_id": "EDFPLUS_POLYMAN_SCORED_PSG",
+      "readme": "dataset/partially_compatible/EDFPLUS_POLYMAN_SCORED_PSG/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Polyman 官方鼻压四通道与配套评分片段",
+      "url": "https://www.edfplus.info/downloads/software/Polyman.zip",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 29360295,
+        "sha256_complete": "15d8512d7d6300e20d682e8b8bd23723f6e49fcc38a29f1bdc46732a52168838"
+      },
+      "scope": "两个 15 分钟四通道示例各有对应的阻塞性暂停标注。长度不足，人工评分来源未证实。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://www.edfplus.info/downloads/",
+      "project_pointer": "dataset/catalog/two_tier/round104/downloads.json"
     }
   ],
   "incremental_review": {
@@ -5997,5 +6016,13 @@
       "EDFPLUS_DOS_POLYMAN_SAMPLE"
     ],
     "scope": "Two provider ZIPs, signal members only. The two OSAS files share identical signal samples."
+  },
+  "round104": {
+    "date": "2026-12-15",
+    "prior_index_commit": "ffbb8af578f7c6eb387547ab72b1ec32b7022cdb",
+    "new_source_access_entries": [
+      "EDFPLUS_POLYMAN_SCORED_PSG"
+    ],
+    "scope": "Two matched four-channel EDF examples with separate scoring files. Both are shorter than the model trim."
   }
 }

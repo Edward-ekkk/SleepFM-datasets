@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Polyman 官方鼻压四通道与配套评分片段](../EDFPLUS_POLYMAN_SCORED_PSG/README.md) | 两个 15 分钟四通道示例各有对应的阻塞性暂停标注。长度不足，人工评分来源未证实。 |
 | [OSAS 口鼻热敏与胸腹带四路片段](../EDFPLUS_OSAS_20MIN/README.md) | 20 分钟实测四通道，同一片段的两个版本。没有逐事件暂停或低通气评分。 |
 | [DOS Polyman 附带的口鼻热敏短记录](../EDFPLUS_DOS_POLYMAN_SAMPLE/README.md) | 只有 1 Hz 口鼻热敏，缺两路努力带、血氧与可验证的呼吸事件。 |
 | [Mobile Sleep Lab 移动与固定睡眠实验室](../DC-fea49ab2edd4/README.md) | 移动与固定实验室各抽读一份 EDF，均缺当前呼吸模型的四路信号。60 份记录对应分期表。 |

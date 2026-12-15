@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,087 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,088 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 104 批](../catalog/two_tier/round104/README.md)补入官方演示的两对鼻压四通道和暂停评分，均长 15 分钟，保留量程端点信息。严格新增 0 条。
 
 [第 103 批](../catalog/two_tier/round103/README.md)核验土耳其 33 对整夜文件及双气流窗口，补入 2 个短记录示例来源。历史去重回执补齐，替换气流另行复查。严格新增 0 条。
 
@@ -52,6 +54,7 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [Polyman 官方鼻压四通道与配套评分片段](./EDFPLUS_POLYMAN_SCORED_PSG/README.md) | 0 | 两个 15 分钟四通道示例各有对应的阻塞性暂停标注。长度不足，人工评分来源未证实。 |
 | [OSAS 口鼻热敏与胸腹带四路片段](./EDFPLUS_OSAS_20MIN/README.md) | 0 | 20 分钟实测四通道，同一片段的两个版本。没有逐事件暂停或低通气评分。 |
 | [DOS Polyman 附带的口鼻热敏短记录](./EDFPLUS_DOS_POLYMAN_SAMPLE/README.md) | 0 | 只有 1 Hz 口鼻热敏，缺两路努力带、血氧与可验证的呼吸事件。 |
 | [Mobile Sleep Lab 移动与固定睡眠实验室](./DC-fea49ab2edd4/README.md) | 0 | 移动与固定实验室各抽读一份 EDF，均缺当前呼吸模型的四路信号。60 份记录对应分期表。 |
