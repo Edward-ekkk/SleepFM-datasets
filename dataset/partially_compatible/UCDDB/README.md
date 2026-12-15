@@ -1,5 +1,9 @@
 # St Vincent's / University College Dublin Sleep Apnea Database
 
+## [第 110 批核对](../../catalog/two_tier/round110/README.md)
+
+[mrpheus v0.3.0 发布包](https://zenodo.org/records/25017674)内有本库来源的 90 分钟 EDF 节选。Flow、ribcage、abdo、SpO2 均为 8 Hz。节选不作为新记录，也不能代替原夜评分。[头部检查](../../catalog/two_tier/round110/read_examples.py) 本批未新增严格准入记录。
+
 ## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
 
 原有技术清单登记 25 条，其中 25 条进入历史质量候选。按每窗中央 10 秒计，共 57,093 个已知监督窗口，含 6,196 个阳性窗口，合计 158.6 小时。最短一条有 19,430 秒有效监督。沿用人工事件读取规则，保留不确定标记的原意，未将其强行改成阳性。

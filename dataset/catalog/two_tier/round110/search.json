@@ -1,0 +1,1284 @@
+{
+  "date": "2026-12-16",
+  "query_pages": 153,
+  "counts_by_service": {
+    "OpenAIRE": 3185,
+    "Zenodo": 1788,
+    "DataCite": 1628
+  },
+  "total_results_including_overlap": 6601,
+  "distinct_metadata_keys": 5162,
+  "routing_only": {
+    "seen": 422,
+    "unmatched": 3940,
+    "title_overlap": 759,
+    "ignored": 33,
+    "pmid": 8
+  },
+  "scope": "Queries include trials, tools, papers, mirrors and existing sources. Identifiers are matched as provided by the index. Titles and keywords aid prioritization only. None of these counts estimates cohorts or nights.",
+  "recovered": "Use Zenodo pages of 20 records with no resource-type filter. Use OpenAIRE Graph v2 researchProducts. Skip failed API requests in the totals.",
+  "queries": {
+    "d0": {
+      "query_url": "https://api.datacite.org/dois?query=%28titles.title%3A%28apnea+OR+apnoea+OR+polysomnographic+OR+polysomnography+OR+hypopnea+OR+hypopnoea+OR+OSA+OR+%22sleep+disordered+breathing%22%29+AND+%28descriptions.description%3A%28airflow+OR+thermistor+OR+%22nasal+pressure%22+OR+%22respiratory+effort%22+OR+%22edf+files%22+OR+%22EDF+format%22+OR+%22scored+events%22+OR+%22respiratory+event%22+OR+%22respiratory+events%22+OR+%22effort+belt%22%29%29%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=200&sort=-created",
+      "total": 209,
+      "returned": 209,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 200,
+          "sha256": "7b7e72db282c02212a6aa6ce264e1fa442703c14d0cd8ada6c4111ccdb116c0f",
+          "checked_utc": "2026-12-15T16:33:50.384592+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 9,
+          "sha256": "8ade5038f69f65f4928e0fced95c2ae4e31b52f70f9478962c6a02f11978dc30",
+          "checked_utc": "2026-12-15T16:36:28.666364+00:00"
+        }
+      ]
+    },
+    "d1": {
+      "query_url": "https://api.datacite.org/dois?query=%28titles.title%3A%28polysomnography+OR+polysomnographic+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22respiratory+polygraphy%22+OR+%22home+sleep%22+OR+%22central+apnea%22+OR+%22central+apnoea%22%29+AND+%28publisher%3AZenodo+OR+client.id%3Aczitools.zenodo+OR+prefix%3A10.5281%29%29+AND+NOT+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=200&sort=-created",
+      "total": 679,
+      "returned": 679,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 200,
+          "sha256": "b102616938010c23d8da0837d472ee57d306f2284850cdadb97ead9e7541b020",
+          "checked_utc": "2026-12-15T16:33:50.679916+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 200,
+          "sha256": "c21da58c25d1180927eb9e7ce8e3d2528894a1489a3e93eb781934c02999858c",
+          "checked_utc": "2026-12-15T16:36:31.964372+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 200,
+          "sha256": "fc30861f02ccfb6f3bf11996e4c15d9eeb9687ff958fdc9968e369e3f963c571",
+          "checked_utc": "2026-12-15T16:36:36.767680+00:00"
+        },
+        {
+          "page": 4,
+          "rows": 79,
+          "sha256": "776473ed5f638092f73d9ca0be55993183fc7be3f30420deaf3f59b57282ef30",
+          "checked_utc": "2026-12-15T16:36:41.807184+00:00"
+        }
+      ]
+    },
+    "d2": {
+      "query_url": "https://api.datacite.org/dois?query=%28titles.title%3A%28apneia+OR+apn%C3%A9e+OR+apnees+OR+polysomnographie+OR+polisonnografia+OR+polisomnografia+OR+polisonografia+OR+polissonografia+OR+apnoe+OR+apneu+OR+%22%E5%91%BC%E5%90%B8%E6%9A%82%E5%81%9C%22+OR+%22%E5%91%BC%E5%90%B8%E4%BA%8B%E4%BB%B6%22+OR+%22%E5%A4%9A%E5%AF%BC%E7%9D%A1%E7%9C%A0%22+OR+%22%E7%9D%A1%E7%9C%A0%E5%91%BC%E5%90%B8%22+OR+%22uyku+apne%22+OR+%22%E7%84%A1%E5%91%BC%E5%90%B8%22+OR+%22%EC%88%98%EB%A9%B4%EB%AC%B4%ED%98%B8%ED%9D%A1%EC%A6%9D%22%29+AND+%28types.resourceTypeGeneral%3ADataset+OR+types.resourceTypeGeneral%3ACollection+OR+types.resourceTypeGeneral%3AOther+OR+types.resourceTypeGeneral%3ASoftware%29%29&page%5Bsize%5D=200&sort=-created",
+      "total": 6,
+      "returned": 6,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 6,
+          "sha256": "7697a10451690a242c24fcc1c423e83808dea51b03ad450393d4951944d30dd6",
+          "checked_utc": "2026-12-15T16:33:54.695533+00:00"
+        }
+      ]
+    },
+    "d3": {
+      "query_url": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28%22nasal+airflow%22+OR+%22nasal+pressure%22+OR+%22nasal+flow%22+OR+%22thermistor%22+OR+%22thoracic+belt%22+OR+%22abdominal+belt%22+OR+%22respiratory+inductance%22+OR+%22thoracoabdominal%22+OR+%22chest+belt%22+OR+%22nasal+cannula%22%29+AND+descriptions.description%3A%28%22sleep%22+OR+%22hypopneas%22+OR+%22apneas%22+OR+%22hypopnoeas%22+OR+%22apnoeas%22%29%29&page%5Bsize%5D=200&sort=-created",
+      "total": 166,
+      "returned": 166,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 166,
+          "sha256": "a10c2eda7d7107e38b8d6769ba0b16e85cd5926beadb7f40e0e8ac46caa937ad",
+          "checked_utc": "2026-12-15T16:36:28.661747+00:00"
+        }
+      ]
+    },
+    "d4": {
+      "query_url": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28%22polysomnogram%22+OR+%22sleep+study%22+OR+%22sleep+recording%22+OR+%22polysomnography%22+OR+PSG%29+AND+descriptions.description%3A%28%22edf%2B%22+OR+%22European+Data+Format%22+OR+%22signal+files%22+OR+%22scored+events%22+OR+%22sleep+lab%22+OR+%22respiratory+annotations%22+OR+%22event+labels%22+OR+%22hypopnea+events%22+OR+%22hypopnoea+events%22+OR+%22respiratory+signals%22+OR+%22respiratory+event%22%29%29&page%5Bsize%5D=200&sort=-created",
+      "total": 226,
+      "returned": 226,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 200,
+          "sha256": "369747aecc708fc2605d0d43fbfc311b3bca3eff64577e8eb13b9df8f57ebd24",
+          "checked_utc": "2026-12-15T16:36:28.662070+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 26,
+          "sha256": "37f368d1cf320a001a72f63babfd5915c66aa79c0884bcb899db103759226080",
+          "checked_utc": "2026-12-15T16:36:34.152695+00:00"
+        }
+      ]
+    },
+    "d5": {
+      "query_url": "https://api.datacite.org/dois?query=%28titles.title%3A%28Noxturnal+OR+Profusion+OR+ApneaLink+OR+%22Embletta%22+OR+%22WatchPAT%22+OR+%22Somnoscreen%22+OR+%22Respironics%22+OR+%22Sleepware%22+OR+%22Alice+6%22+OR+%22Embla+PSG%22+OR+%22Alice+PDx%22+OR+%22SOMNOtouch%22+OR+%22respiratory+polygraphy%22%29+AND+%28descriptions.description%3A%28sleep+OR+apnoea+OR+apnea%29+OR+titles.title%3A%28PSG+OR+sleep%29%29%29&page%5Bsize%5D=200&sort=-created",
+      "total": 14,
+      "returned": 14,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 14,
+          "sha256": "63a35d806e20b80fe36d105cca55e6676c4a7a0e7a09b3f8047648f124ac49dc",
+          "checked_utc": "2026-12-15T16:34:02.816918+00:00"
+        }
+      ]
+    },
+    "d6": {
+      "query_url": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28airflow+OR+breathing+OR+oximetry+OR+respiratory%29+AND+descriptions.description%3A%28%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+polysomnography%29+AND+%28types.resourceTypeGeneral%3ASoftware+OR+types.resourceTypeGeneral%3ACollection+OR+types.resourceTypeGeneral%3AOther+OR+types.resourceTypeGeneral%3AModel+OR+types.resourceTypeGeneral%3AInteractiveResource%29%29&page%5Bsize%5D=200&sort=-created",
+      "total": 328,
+      "returned": 328,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 200,
+          "sha256": "51fdb2ed3997894ea0c5280a84aa56019d57cdc4d72e11655e2d9ccbe8bce523",
+          "checked_utc": "2026-12-15T16:34:06.701923+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 128,
+          "sha256": "dda198eedf95e36f3e2ab31737ecef232e530e480987d8a493f1105b0bf815e7",
+          "checked_utc": "2026-12-15T16:36:35.667571+00:00"
+        }
+      ]
+    },
+    "d7": {
+      "query_url": "https://api.datacite.org/dois?query=%28titles.title%3A%28sleep+OR+apnea+OR+apnoea+OR+PSG+OR+hypopnoea+OR+hypopnea+OR+polysomnogram%29+AND+%28formats%3Aedf+OR+formats%3A%22application%2Fedf%22+OR+formats%3A%22application%2Fx-edf%22+OR+formats%3A%22edf%2B%22+OR+formats%3A%22EDF%22+OR+formats%3A%22application%2Fx-edf%2B%22+OR+formats%3Andf+OR+formats%3A%22application%2Fx-edfplus%22%29%29&page%5Bsize%5D=200&sort=-created",
+      "total": 0,
+      "returned": 0,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 0,
+          "sha256": "1ac678767dc03efb6f5922ed1f8a6548e8fdaee9cc9854172efa33c0815e5d9a",
+          "checked_utc": "2026-12-15T16:34:11.654946+00:00"
+        }
+      ]
+    },
+    "g0": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=polysomnography&type=dataset&page=1&pageSize=100",
+      "total": 787,
+      "returned": 787,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 100,
+          "sha256": "e05ef84a4152ffb86760f527bc0b8cfd5c54d53e9a95a48029296a5a1a714180",
+          "checked_utc": "2026-12-15T16:37:46.419654+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 100,
+          "sha256": "d87b5e1e6e9eb50123b0f426e0c7404cbd9616883b9d563ac05f3a8cde118d9f",
+          "checked_utc": "2026-12-15T16:37:50.442974+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 100,
+          "sha256": "47a3a7e7e66ac14ea1f143f5c9905a172eb4df9fe690d0755eaec3eb161ef0a3",
+          "checked_utc": "2026-12-15T16:37:54.528525+00:00"
+        },
+        {
+          "page": 4,
+          "rows": 100,
+          "sha256": "64fe648324a7c7b9cdfe67b9f8d01298f0b9dedb88c0c9eab644da99817b11bd",
+          "checked_utc": "2026-12-15T16:37:58.516104+00:00"
+        },
+        {
+          "page": 5,
+          "rows": 100,
+          "sha256": "cf21c2cd3075918acc8d602070dd2d9b18e46edc2a127887e239113f68a20a35",
+          "checked_utc": "2026-12-15T16:38:02.654961+00:00"
+        },
+        {
+          "page": 6,
+          "rows": 100,
+          "sha256": "5a1d7b5ba4f2af7b37a78276cf9b4d8068dfe7c8bd259c3d2e0aeed2204682af",
+          "checked_utc": "2026-12-15T16:38:06.636705+00:00"
+        },
+        {
+          "page": 7,
+          "rows": 100,
+          "sha256": "8e658d461a85ce39abce3b0520c64743a03b5504e4d69099c6e6154e26eb3809",
+          "checked_utc": "2026-12-15T16:38:10.983272+00:00"
+        },
+        {
+          "page": 8,
+          "rows": 87,
+          "sha256": "afbb2dc25152477c02cc1bee2e9d6b40ef08aae6d9205551fa6ea8a88c440baf",
+          "checked_utc": "2026-12-15T16:38:15.116863+00:00"
+        }
+      ]
+    },
+    "g10": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22sleep+study%22+AND+%22EDF%22&type=dataset&page=1&pageSize=100",
+      "total": 2,
+      "returned": 2,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 2,
+          "sha256": "7197d7cb17b481d61cfe8bc6e49f6a6d4dca2993a31de0ef01ad815f2a1a1772",
+          "checked_utc": "2026-12-15T16:40:51.490944+00:00"
+        }
+      ]
+    },
+    "g11": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22polysomnogram%22+AND+%22recordings%22&type=dataset&page=1&pageSize=100",
+      "total": 4,
+      "returned": 4,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 4,
+          "sha256": "7c15fbc3610f74409b5cb7f287c86e1c7b49bac11f6d1bb5576e233a024a37ee",
+          "checked_utc": "2026-12-15T16:40:54.921538+00:00"
+        }
+      ]
+    },
+    "g12": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22sleep%22+AND+%22airflow+signal%22&type=dataset&page=1&pageSize=100",
+      "total": 1,
+      "returned": 1,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 1,
+          "sha256": "b90da8fed2a0b8f1f9ee85e2d3beb6ef0a8b29c23c86adcdc328997ed806fc21",
+          "checked_utc": "2026-12-15T16:40:58.137951+00:00"
+        }
+      ]
+    },
+    "g13": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22sleep-disordered+breathing%22+AND+%22dataset%22&type=dataset&page=1&pageSize=100",
+      "total": 21,
+      "returned": 21,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 21,
+          "sha256": "68454684b5ecf3d1ac704b730b13cbcecd4a02211bf75add1d35effa575e2905",
+          "checked_utc": "2026-12-15T16:41:05.649395+00:00"
+        }
+      ]
+    },
+    "g14": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22sleep+apnea%22+AND+%22nasal+flow%22&type=dataset&page=1&pageSize=100",
+      "total": 5,
+      "returned": 5,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 5,
+          "sha256": "e57e2ea3c0ea11f5503c5898f5d69fe1c433487cd125fa5fb11c98c7af395ad0",
+          "checked_utc": "2026-12-15T16:41:09.127349+00:00"
+        }
+      ]
+    },
+    "g1": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22sleep+apnea%22&type=dataset&page=1&pageSize=100",
+      "total": 2002,
+      "returned": 2002,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 100,
+          "sha256": "13b95a6396fc171a7cc50cf630184859d21af96f375ae4c1c63ce8ffd494d5aa",
+          "checked_utc": "2026-12-15T16:38:19.418645+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 100,
+          "sha256": "04a4c5cc9557d8fe1c900ae371ea833b2497a2364ad03cf6343a5fbe7f699210",
+          "checked_utc": "2026-12-15T16:38:23.838210+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 100,
+          "sha256": "7b7e81e58889ff17744ef7d7ae988fef8c571e786c050638c081ecccd849faa1",
+          "checked_utc": "2026-12-15T16:38:28.076104+00:00"
+        },
+        {
+          "page": 4,
+          "rows": 100,
+          "sha256": "c89e06116e2140a4df156e2fef88a899ff5e624bf6943acf9714144410792017",
+          "checked_utc": "2026-12-15T16:38:32.062787+00:00"
+        },
+        {
+          "page": 5,
+          "rows": 100,
+          "sha256": "6bd9515af971551b9468885242ace783646128d376e268184ada37bef0478058",
+          "checked_utc": "2026-12-15T16:38:36.146022+00:00"
+        },
+        {
+          "page": 6,
+          "rows": 100,
+          "sha256": "214feb431dd671febd221e3352dc13955f782382a8c65e078e7ec151cacc2379",
+          "checked_utc": "2026-12-15T16:38:40.244149+00:00"
+        },
+        {
+          "page": 7,
+          "rows": 100,
+          "sha256": "54cf476ab3855a033156f4fa7d1c89b545befb86e43df114091e08f134b0a719",
+          "checked_utc": "2026-12-15T16:38:44.277762+00:00"
+        },
+        {
+          "page": 8,
+          "rows": 100,
+          "sha256": "1110d7586731a1dc2abc98bc314063698c6bffeae245839cca42b2aa5cc1a86c",
+          "checked_utc": "2026-12-15T16:38:48.221419+00:00"
+        },
+        {
+          "page": 9,
+          "rows": 100,
+          "sha256": "f7b3fe09d874cca094d9f47dc7feff0118fbcf3e3ace8f9f6fc0e1b6661854ab",
+          "checked_utc": "2026-12-15T16:38:52.141314+00:00"
+        },
+        {
+          "page": 10,
+          "rows": 100,
+          "sha256": "80d6032f120e27fe0056bc52fa17318902f3d1dc6065c46dd7f6e24f48275d30",
+          "checked_utc": "2026-12-15T16:38:56.068267+00:00"
+        },
+        {
+          "page": 11,
+          "rows": 100,
+          "sha256": "ee3f2c7b3b050532bdd331cec0b8c4e5cdc9794248b0beecaa2c7eb03605ea19",
+          "checked_utc": "2026-12-15T16:38:59.863700+00:00"
+        },
+        {
+          "page": 12,
+          "rows": 100,
+          "sha256": "3e3e7f9a3440735453266efa50ba1d1a80ba624ccaba592d5a3e97760965b4f6",
+          "checked_utc": "2026-12-15T16:39:03.977555+00:00"
+        },
+        {
+          "page": 13,
+          "rows": 100,
+          "sha256": "1879e0a7885f54c3319b04909dfbd6c57a71ab9539b79d9148dd66d2479d7100",
+          "checked_utc": "2026-12-15T16:39:07.886464+00:00"
+        },
+        {
+          "page": 14,
+          "rows": 100,
+          "sha256": "7af833f5eb18a1ddaa6cc440a1ae26892db317514ae8e057fe404a7f37b11340",
+          "checked_utc": "2026-12-15T16:39:11.961810+00:00"
+        },
+        {
+          "page": 15,
+          "rows": 100,
+          "sha256": "9110ca4f84559ae65f5bf91145d76ea9ff2a1c8f894c1b9f7f805296efcf20cc",
+          "checked_utc": "2026-12-15T16:39:15.794463+00:00"
+        },
+        {
+          "page": 16,
+          "rows": 100,
+          "sha256": "191f203e25a01a95a5d056bf502d8d998af5ded32e5a1e08282639f4859afb98",
+          "checked_utc": "2026-12-15T16:40:10.685384+00:00"
+        },
+        {
+          "page": 17,
+          "rows": 100,
+          "sha256": "59007a5eb642487aaa1efacd7856bc43e0400511879b751c2815f428daccd895",
+          "checked_utc": "2026-12-15T16:40:14.882575+00:00"
+        },
+        {
+          "page": 18,
+          "rows": 100,
+          "sha256": "33291b927f04754341199eec48a5bca63bc79245556fa37b4745334c9302724d",
+          "checked_utc": "2026-12-15T16:40:19.221964+00:00"
+        },
+        {
+          "page": 19,
+          "rows": 100,
+          "sha256": "69a7ddbc21c434ce698e5f1406123d8e47375f63a7d29771ec9e5f366f8c7807",
+          "checked_utc": "2026-12-15T16:40:23.060754+00:00"
+        },
+        {
+          "page": 20,
+          "rows": 100,
+          "sha256": "2d6157f45f3df316967c2ca9aa93b79c488fe72ba7a40014c3ff8ba2e4f2db21",
+          "checked_utc": "2026-12-15T16:40:28.628670+00:00"
+        },
+        {
+          "page": 21,
+          "rows": 2,
+          "sha256": "d47bf5e732463802cb465e9b0a3ba8653996009f4547d6d69b32ea1a0cbf4eb9",
+          "checked_utc": "2026-12-15T16:40:32.838198+00:00"
+        }
+      ]
+    },
+    "g2": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22respiratory+polygraphy%22&type=dataset&page=1&pageSize=100",
+      "total": 22,
+      "returned": 22,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 22,
+          "sha256": "60bc6974c09d9d6e8a1324329d23002b3ee3e2d698f68865e1b7f9c50e2d967f",
+          "checked_utc": "2026-12-15T16:39:19.438327+00:00"
+        }
+      ]
+    },
+    "g3": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22sleep+apnoea%22&type=dataset&page=1&pageSize=100",
+      "total": 244,
+      "returned": 244,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 100,
+          "sha256": "ce460b081f3826984eebb94d58f0d23124ca335e1c5d7f7e31bd9bc350507ca5",
+          "checked_utc": "2026-12-15T16:39:23.300946+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 100,
+          "sha256": "a7cb8d441a56156c716e6fe43150e62bad06fd9f28d536fa3770ad91fe9fe6ca",
+          "checked_utc": "2026-12-15T16:39:27.332756+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 44,
+          "sha256": "62e0a252aee08772034a521d988bd56935e82449373183b3683cc885981880b9",
+          "checked_utc": "2026-12-15T16:39:31.049644+00:00"
+        }
+      ]
+    },
+    "g4": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22nasal+pressure%22+AND+sleep&type=dataset&page=1&pageSize=100",
+      "total": 11,
+      "returned": 11,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 11,
+          "sha256": "47dd94dab921dbb411da84e5e31a1d719a0275304de2d966f94bb088cf504a18",
+          "checked_utc": "2026-12-15T16:39:34.663741+00:00"
+        }
+      ]
+    },
+    "g5": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22respiratory+effort%22+AND+sleep&type=dataset&page=1&pageSize=100",
+      "total": 25,
+      "returned": 25,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 25,
+          "sha256": "041a3c7dc3a3e7a278ffea994bafdb8ad18846e6d6f3c7b030e01f4b8581946c",
+          "checked_utc": "2026-12-15T16:39:38.497947+00:00"
+        }
+      ]
+    },
+    "g6": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22hypopnea%22+AND+%22airflow%22&type=dataset&page=1&pageSize=100",
+      "total": 24,
+      "returned": 24,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 24,
+          "sha256": "9990f78ac18e513ca2e25742545a25bd89e0ccd6d822cd4b1b6b0f4f998121a6",
+          "checked_utc": "2026-12-15T16:40:36.580396+00:00"
+        }
+      ]
+    },
+    "g7": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22respiratory+events%22+AND+%22PSG%22&type=dataset&page=1&pageSize=100",
+      "total": 15,
+      "returned": 15,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 15,
+          "sha256": "fa575dc05bdd99be99a1e06069815f6dcf16f69f1f9f0023ca608cb6fbcab096",
+          "checked_utc": "2026-12-15T16:40:40.431954+00:00"
+        }
+      ]
+    },
+    "g8": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22sleep%22+AND+%22thermistor%22&type=dataset&page=1&pageSize=100",
+      "total": 4,
+      "returned": 4,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 4,
+          "sha256": "5a07ce44ef2735132c9d2ae726ce79c58f73fdbce2cbf510ef037114cf101579",
+          "checked_utc": "2026-12-15T16:40:43.947029+00:00"
+        }
+      ]
+    },
+    "g9": {
+      "query_url": "https://api.openaire.eu/graph/v2/researchProducts?search=%22abdominal%22+AND+%22nasal%22+AND+%22sleep%22&type=dataset&page=1&pageSize=100",
+      "total": 18,
+      "returned": 18,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 18,
+          "sha256": "c09683962d2bf8b94a04a598fc832c4c066b02e1a004e0a8d56f770075d09daf",
+          "checked_utc": "2026-12-15T16:40:47.871052+00:00"
+        }
+      ]
+    },
+    "zb0": {
+      "query_url": "https://zenodo.org/api/records?q=polysomnography&size=20",
+      "total": 341,
+      "returned": 341,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 20,
+          "sha256": "a223ed700a2aade7f1b477871ea72dc74b3d41688e7e7cc19bfcec3a6b5540e9",
+          "checked_utc": "2026-12-15T16:37:03.248732+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 20,
+          "sha256": "3d7eaa7286b2d475c2f1f36d763481082c44fe776b88a52de75747612c42af2a",
+          "checked_utc": "2026-12-15T16:37:10.310218+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 20,
+          "sha256": "d6c9c02f05b177efd4c5c5b2ffbcbd68ca07bac81d32459b666b47ff1703bf59",
+          "checked_utc": "2026-12-15T16:37:14.248388+00:00"
+        },
+        {
+          "page": 4,
+          "rows": 20,
+          "sha256": "968a79917c0e292f046e5908925cf18119c220feec9cc72695c6299497731631",
+          "checked_utc": "2026-12-15T16:37:26.140845+00:00"
+        },
+        {
+          "page": 5,
+          "rows": 20,
+          "sha256": "dd128d77b8d9f41bf7bf0a32ae0100a1f705e1735891216a0d00a5af54bcfb90",
+          "checked_utc": "2026-12-15T16:37:38.903097+00:00"
+        },
+        {
+          "page": 6,
+          "rows": 20,
+          "sha256": "9a16d3f645155f30eaf869cc78377bcfa4d7d1c840aa010299b104494bf9fde2",
+          "checked_utc": "2026-12-15T16:37:41.826087+00:00"
+        },
+        {
+          "page": 7,
+          "rows": 20,
+          "sha256": "7b6b50f70854ac057f39f886725462f254f2f5c8254a2c0c21ecdee4621ce260",
+          "checked_utc": "2026-12-15T16:37:46.527529+00:00"
+        },
+        {
+          "page": 8,
+          "rows": 20,
+          "sha256": "97db38fc037cedc915216986097db5913bacf85a238de3ad9a83d32e2a0d4e49",
+          "checked_utc": "2026-12-15T16:37:49.864788+00:00"
+        },
+        {
+          "page": 9,
+          "rows": 20,
+          "sha256": "67808f4344e48cd051d373fccd4a31913236083cf84169ccfba6e446d25d3c08",
+          "checked_utc": "2026-12-15T16:37:52.740719+00:00"
+        },
+        {
+          "page": 10,
+          "rows": 20,
+          "sha256": "a7d452f99f630243a31106a09114b4279f5f0f04884ae9e499d8ba8ce4f89e4c",
+          "checked_utc": "2026-12-15T16:38:12.579738+00:00"
+        },
+        {
+          "page": 11,
+          "rows": 20,
+          "sha256": "e82ce65784bfcf50d075021838bdc77fd5f847cf5f623ebd13697ecf55eefea8",
+          "checked_utc": "2026-12-15T16:38:18.205913+00:00"
+        },
+        {
+          "page": 12,
+          "rows": 20,
+          "sha256": "49f6e7d9d39db0f6af9519646d78a8cf8ff11b0c5911614fce06e8efa8df7f50",
+          "checked_utc": "2026-12-15T16:38:23.666951+00:00"
+        },
+        {
+          "page": 13,
+          "rows": 20,
+          "sha256": "667dd81e7ee61eab3b63e9c3d49b582358eb2fc5be79f4af0faacfdf729e88bb",
+          "checked_utc": "2026-12-15T16:38:29.913660+00:00"
+        },
+        {
+          "page": 14,
+          "rows": 20,
+          "sha256": "4c771f42d8d97b02d00bfe635538bf29a881430f36f9629d892c48201c9117b8",
+          "checked_utc": "2026-12-15T16:38:32.640621+00:00"
+        },
+        {
+          "page": 15,
+          "rows": 20,
+          "sha256": "1acc6b7f97176130cff7488feb08289cb9178815fae3e5558e5a323e9001ebe2",
+          "checked_utc": "2026-12-15T16:39:03.272394+00:00"
+        },
+        {
+          "page": 16,
+          "rows": 20,
+          "sha256": "d79e7c712a550fb6772ebc46b0937da40feb53066851b8169bff0793ee1db7fa",
+          "checked_utc": "2026-12-15T16:39:27.379064+00:00"
+        },
+        {
+          "page": 17,
+          "rows": 20,
+          "sha256": "8afcc42a5f645ffe2c7919dcca814c0fcae475733d5dbd6ee9ee6372e951e5b3",
+          "checked_utc": "2026-12-15T16:39:58.422912+00:00"
+        },
+        {
+          "page": 18,
+          "rows": 1,
+          "sha256": "b596b69307dae16a4e090da64a575c0ab57c28c4f6a8cee4ec80ff83be84b668",
+          "checked_utc": "2026-12-15T16:40:01.501274+00:00"
+        }
+      ]
+    },
+    "zb1": {
+      "query_url": "https://zenodo.org/api/records?q=%22polysomnographic%22&size=20",
+      "total": 768,
+      "returned": 768,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 20,
+          "sha256": "b6f55d7d11e5b26a0fe5b1c4d43e4c0bd10aa4ce6e170856bd6580bfed76d374",
+          "checked_utc": "2026-12-15T16:37:03.249094+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 20,
+          "sha256": "4eb02bb12ced52b348c4876278472a01d563b0623035e1366f8178db9d1a72f4",
+          "checked_utc": "2026-12-15T16:37:09.316606+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 20,
+          "sha256": "61c24418a4f7d0d9d2bc0418d4ed8b9688570296875d8377317d7a6871f148c1",
+          "checked_utc": "2026-12-15T16:37:13.413527+00:00"
+        },
+        {
+          "page": 4,
+          "rows": 20,
+          "sha256": "eaf4dd0ab7f731e127bf6bc794618efb8c2a8b480b04088db4951810950c89c0",
+          "checked_utc": "2026-12-15T16:37:17.869832+00:00"
+        },
+        {
+          "page": 5,
+          "rows": 20,
+          "sha256": "dd4495677928494968ac819cc517594b9c7554b66e2572fd19eecc1be4db81d4",
+          "checked_utc": "2026-12-15T16:37:32.600026+00:00"
+        },
+        {
+          "page": 6,
+          "rows": 20,
+          "sha256": "e10d1bb59824d182ca5d0f620529b09e81bc5fffdb186fdf4f8dc0b79d993190",
+          "checked_utc": "2026-12-15T16:37:35.661612+00:00"
+        },
+        {
+          "page": 7,
+          "rows": 20,
+          "sha256": "41ee04541d99bebd2d9b7399119344fc134e44a081932a2b2eb6a6d6ad18765e",
+          "checked_utc": "2026-12-15T16:37:40.236552+00:00"
+        },
+        {
+          "page": 8,
+          "rows": 20,
+          "sha256": "05b05d4576a6ae595e85c66d757be576ed8b671940707aa13c0b8dbe61605536",
+          "checked_utc": "2026-12-15T16:37:43.992622+00:00"
+        },
+        {
+          "page": 9,
+          "rows": 20,
+          "sha256": "f2d56978373a64111aa55a352b6a8bec201d32c6aac87ddad8b4b278e6434d82",
+          "checked_utc": "2026-12-15T16:37:49.872185+00:00"
+        },
+        {
+          "page": 10,
+          "rows": 20,
+          "sha256": "d0dfc128ae90a0fb50ab08b54ec6feb156c6a0959be54a00d936d4f38c43574e",
+          "checked_utc": "2026-12-15T16:37:52.689931+00:00"
+        },
+        {
+          "page": 11,
+          "rows": 20,
+          "sha256": "6a0fa3afec4c4cbd06d09b88fa4c5031a230954415c588a56f1f4e361396ca3c",
+          "checked_utc": "2026-12-15T16:37:58.929242+00:00"
+        },
+        {
+          "page": 12,
+          "rows": 20,
+          "sha256": "d8570c7c4c693ddaaa16a2b0431bca4b611b184fd8ef23f7064d2ce248accc38",
+          "checked_utc": "2026-12-15T16:38:02.913251+00:00"
+        },
+        {
+          "page": 13,
+          "rows": 20,
+          "sha256": "85e2a1976a44a2789cea6ef41183624cf6219dbc04cf161db658a72b601d6be2",
+          "checked_utc": "2026-12-15T16:38:06.374968+00:00"
+        },
+        {
+          "page": 14,
+          "rows": 20,
+          "sha256": "e3a117560c180b63c025edfea7937e3b5994028091d0a29f6c92888030c53ce5",
+          "checked_utc": "2026-12-15T16:38:29.193053+00:00"
+        },
+        {
+          "page": 15,
+          "rows": 20,
+          "sha256": "43839a508da9366ba0d9b44ef50d734bc8a0cf26313f15c1a9514ae833216ff4",
+          "checked_utc": "2026-12-15T16:38:33.857611+00:00"
+        },
+        {
+          "page": 16,
+          "rows": 20,
+          "sha256": "9bb98ed73da78edc0257b676a82124c861e28313783a4ce92d936a2ff8a4a1ea",
+          "checked_utc": "2026-12-15T16:38:58.678499+00:00"
+        },
+        {
+          "page": 17,
+          "rows": 20,
+          "sha256": "8467553918caccb22f303f3f2b0a67dae06fdf587517ba276c30d5fa2fe7bff4",
+          "checked_utc": "2026-12-15T16:39:05.798928+00:00"
+        },
+        {
+          "page": 18,
+          "rows": 20,
+          "sha256": "66bd3f0506c1e404ca67ad5e30f2503dfcfd3a6006b322c6ae8ee13864aa665f",
+          "checked_utc": "2026-12-15T16:39:11.426038+00:00"
+        },
+        {
+          "page": 19,
+          "rows": 20,
+          "sha256": "2778b15e13c1904e2d72739cd27e4ea273ff286d0b8612c243b6b3946336ace4",
+          "checked_utc": "2026-12-15T16:39:16.381869+00:00"
+        },
+        {
+          "page": 20,
+          "rows": 20,
+          "sha256": "30fd63527d72651071a368af1d2ba229e0409670cf1de70b556f04cb19ca3f6b",
+          "checked_utc": "2026-12-15T16:39:32.877132+00:00"
+        },
+        {
+          "page": 21,
+          "rows": 20,
+          "sha256": "daa5000089a6c4c37195bb5ae55ae90041bb179289306a035adf3fe3e2dc49f8",
+          "checked_utc": "2026-12-15T16:42:19.332529+00:00"
+        },
+        {
+          "page": 22,
+          "rows": 20,
+          "sha256": "fbf32ee30f3dc02f849160da71b3a6b1acf8bab9ec167f1609fceae435a2b7eb",
+          "checked_utc": "2026-12-15T16:42:22.383622+00:00"
+        },
+        {
+          "page": 23,
+          "rows": 20,
+          "sha256": "68c34767907b0130ab512ae80b38ead5fc210aa0fc37fb31f634f172dbcb0128",
+          "checked_utc": "2026-12-15T16:42:27.542619+00:00"
+        },
+        {
+          "page": 24,
+          "rows": 20,
+          "sha256": "d765c1bcbe492d1ac7b33831d8d8b01c034147710bb21500a02654d0a8da8dcf",
+          "checked_utc": "2026-12-15T16:42:37.910119+00:00"
+        },
+        {
+          "page": 25,
+          "rows": 20,
+          "sha256": "e484ff59fb50c60dab6f4a8daaf70ff9dd9046b4442286f16b7bb9894b2a0565",
+          "checked_utc": "2026-12-15T16:42:43.116495+00:00"
+        },
+        {
+          "page": 26,
+          "rows": 20,
+          "sha256": "1ac40ad0c8fe1d69b343c1c289b76e74f7a44cecb61879d224cd464b6c193e0e",
+          "checked_utc": "2026-12-15T16:42:47.200728+00:00"
+        },
+        {
+          "page": 27,
+          "rows": 20,
+          "sha256": "27955ce882588d0207aa2ac1e5e6eba5427fa5a509702c9b91b07441a138869d",
+          "checked_utc": "2026-12-15T16:42:52.977623+00:00"
+        },
+        {
+          "page": 28,
+          "rows": 20,
+          "sha256": "df2ec740dc78ecf7040638ed9b4f67f810f84391ba7e818c49ab9536bb467335",
+          "checked_utc": "2026-12-15T16:43:01.077758+00:00"
+        },
+        {
+          "page": 29,
+          "rows": 20,
+          "sha256": "ec33d83e998d28c8d2e20e9975e82d53a35183a7911f6ca95275a8412568cf53",
+          "checked_utc": "2026-12-15T16:43:05.234649+00:00"
+        },
+        {
+          "page": 30,
+          "rows": 20,
+          "sha256": "b3b07289807fb8870241145cea25b31a87f1eb6301537115f0c40aad91d8c91c",
+          "checked_utc": "2026-12-15T16:43:09.000891+00:00"
+        },
+        {
+          "page": 31,
+          "rows": 20,
+          "sha256": "de03f468e0a09a402acadcbc235ea2143aa28344ad8c51ce24dfc3c0d803107f",
+          "checked_utc": "2026-12-15T16:43:13.642909+00:00"
+        },
+        {
+          "page": 32,
+          "rows": 20,
+          "sha256": "a34e90c944dec7079a553c4b304faf14beb38298e82bb5829dfd6e737e15d57f",
+          "checked_utc": "2026-12-15T16:43:31.679314+00:00"
+        },
+        {
+          "page": 33,
+          "rows": 20,
+          "sha256": "6ad05cd6bced97e38a5a5c456e7a4363a219a6c3ea78a6e2d14722084ed060f7",
+          "checked_utc": "2026-12-15T16:43:35.349224+00:00"
+        },
+        {
+          "page": 34,
+          "rows": 20,
+          "sha256": "6f12970fda4d2665f6d97e3d5051865faecb76181c28fca027cb97080b9c6553",
+          "checked_utc": "2026-12-15T16:43:38.868352+00:00"
+        },
+        {
+          "page": 35,
+          "rows": 20,
+          "sha256": "e651183862dae4930cd75c09849ecae3382baeffc729ee6093b5ec79b52cb6b6",
+          "checked_utc": "2026-12-15T16:43:53.297949+00:00"
+        },
+        {
+          "page": 36,
+          "rows": 20,
+          "sha256": "8e3756f7db115fb72ad3be07b666d37330bb293344c3580f069cdc6ec647820a",
+          "checked_utc": "2026-12-15T16:43:56.855896+00:00"
+        },
+        {
+          "page": 37,
+          "rows": 20,
+          "sha256": "0355f15741544ece454e23a4b39f646a48f97f5b34790b87092aa4c6f2b38bd3",
+          "checked_utc": "2026-12-15T16:44:00.811463+00:00"
+        },
+        {
+          "page": 38,
+          "rows": 20,
+          "sha256": "68586991685b512f781e9f2768fb394d8cf864fc64b5f945a334b2fb7cdf8f48",
+          "checked_utc": "2026-12-15T16:44:05.722487+00:00"
+        },
+        {
+          "page": 39,
+          "rows": 8,
+          "sha256": "77f94f40263be155608e7c6e8d0e4876f87da9f8b6c04d7708497d64e6854150",
+          "checked_utc": "2026-12-15T16:44:26.595851+00:00"
+        }
+      ]
+    },
+    "zb2": {
+      "query_url": "https://zenodo.org/api/records?q=%22sleep+apnea%22+AND+%28signal+OR+monitoring+OR+dataset+OR+respiratory+OR+hypopnea%29&size=20",
+      "total": 414,
+      "returned": 414,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 20,
+          "sha256": "274afc027a0cf53a579ab4798db522c957780c1614751d7dd413038afdaa7ebc",
+          "checked_utc": "2026-12-15T16:39:48.300936+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 20,
+          "sha256": "242715aa87ed4dbe5d05ba0aa1d2be6fbe4103d53640b80f54b3b9d687915a20",
+          "checked_utc": "2026-12-15T16:39:59.771206+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 20,
+          "sha256": "ae0a5379378a6c8bb4acf4715f283a7c89d830f5aa539f66900d0a32cb019a3b",
+          "checked_utc": "2026-12-15T16:40:03.870215+00:00"
+        },
+        {
+          "page": 4,
+          "rows": 20,
+          "sha256": "9575902bf3f14f1b89da04303ab890000841d537eb9ab43637520b62c4072b88",
+          "checked_utc": "2026-12-15T16:40:08.118798+00:00"
+        },
+        {
+          "page": 5,
+          "rows": 20,
+          "sha256": "d4e0e6bdd816eac3d09195b14302eaaef8a7975a03f5238151dc32e626fe5882",
+          "checked_utc": "2026-12-15T16:40:12.203860+00:00"
+        },
+        {
+          "page": 6,
+          "rows": 20,
+          "sha256": "c64d1a9497b1bccb9e812cc761b56eb1b07a513f2560f4b0c4e498fbbe14cad2",
+          "checked_utc": "2026-12-15T16:40:15.119427+00:00"
+        },
+        {
+          "page": 7,
+          "rows": 20,
+          "sha256": "72b8988ef82072596c9fc1b8ec776f5124a5766fd9e866b19f87bbb64dc0da8c",
+          "checked_utc": "2026-12-15T16:40:45.333429+00:00"
+        },
+        {
+          "page": 8,
+          "rows": 20,
+          "sha256": "fe05c212700ffbf72286dc354c0aec3b4675c2b40fd89bc56d10932359b2a00d",
+          "checked_utc": "2026-12-15T16:40:50.249250+00:00"
+        },
+        {
+          "page": 9,
+          "rows": 20,
+          "sha256": "6b2f515e95f869cd9f1fb486d13d5cbea9e3a474730a03ebaef21870e7faf596",
+          "checked_utc": "2026-12-15T16:40:53.746831+00:00"
+        },
+        {
+          "page": 10,
+          "rows": 20,
+          "sha256": "4fb8e36ed35d308763dc031b38a31734271d641ba38295985052bff85ccee997",
+          "checked_utc": "2026-12-15T16:40:57.620018+00:00"
+        },
+        {
+          "page": 11,
+          "rows": 20,
+          "sha256": "b9ef8dfd5f67a3a69f36a06b8af5e414090558cea8fc0b0508110e39959c5ce2",
+          "checked_utc": "2026-12-15T16:41:01.366336+00:00"
+        },
+        {
+          "page": 12,
+          "rows": 20,
+          "sha256": "220434359bfda1d5a8c318d45c5a21618eeaf3b5e4f919766bd5bd21d4522e5b",
+          "checked_utc": "2026-12-15T16:41:05.638726+00:00"
+        },
+        {
+          "page": 13,
+          "rows": 20,
+          "sha256": "cbd1dffb5365ab96104da02b972653f51b2c0a99cd113b56014da51e3418c6b3",
+          "checked_utc": "2026-12-15T16:41:10.456525+00:00"
+        },
+        {
+          "page": 14,
+          "rows": 20,
+          "sha256": "4d3a235caed712b419522b831afd93b0fd10d1ff7f7f5e88cb44905dd8cf811b",
+          "checked_utc": "2026-12-15T16:41:14.819395+00:00"
+        },
+        {
+          "page": 15,
+          "rows": 20,
+          "sha256": "a969d852f6393fd5f6f365a867d1c548816538f0b4e47b84887635c856f25976",
+          "checked_utc": "2026-12-15T16:41:31.423598+00:00"
+        },
+        {
+          "page": 16,
+          "rows": 20,
+          "sha256": "63209731405e05e2ad4e5256fdf3459b88d902070f3818d13723567c230d259e",
+          "checked_utc": "2026-12-15T16:41:35.054310+00:00"
+        },
+        {
+          "page": 17,
+          "rows": 20,
+          "sha256": "2dac642bbff4f5d7dc12b8d9a78f00e960ab672fa1d6b5b55fecb7ca00709af9",
+          "checked_utc": "2026-12-15T16:41:51.445514+00:00"
+        },
+        {
+          "page": 18,
+          "rows": 20,
+          "sha256": "a7c7b84d822af5ce26bac8b7b4f4ebef82059ba782c45ffe087801ad0100b067",
+          "checked_utc": "2026-12-15T16:41:55.102432+00:00"
+        },
+        {
+          "page": 19,
+          "rows": 20,
+          "sha256": "722dc6bd93f7d9c32ef73f93cde97f11fef1153a496cff76206dbb2bd9f26457",
+          "checked_utc": "2026-12-15T16:41:59.207865+00:00"
+        },
+        {
+          "page": 20,
+          "rows": 20,
+          "sha256": "8e792a21b76bbdb664d943d92213fce12a669b971827874f1ff6752314905123",
+          "checked_utc": "2026-12-15T16:42:13.025512+00:00"
+        },
+        {
+          "page": 21,
+          "rows": 14,
+          "sha256": "8eea31812c965e1333e074ef95c3f9bd425ea887590f886cf8e790c1e4872fb3",
+          "checked_utc": "2026-12-15T16:42:16.187198+00:00"
+        }
+      ]
+    },
+    "zb3": {
+      "query_url": "https://zenodo.org/api/records?q=%22sleep+apnoea%22+AND+%28airflow+OR+respiratory+OR+polygraphy+OR+polysomnography+OR+dataset%29&size=20",
+      "total": 80,
+      "returned": 80,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 20,
+          "sha256": "37c1637f7a7d9fd0dcbbb7ee8f18d546b706d9f8699907ea789a59e31c841b14",
+          "checked_utc": "2026-12-15T16:40:05.049011+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 20,
+          "sha256": "9438f645daaff088d3be11db99d2a371418167661af4f5ac6d7b1f046f90c08f",
+          "checked_utc": "2026-12-15T16:40:08.786610+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 20,
+          "sha256": "d0e57652a90e93583a9aa4ed7da95002cc97b699c4bb3573e5b58c9ba796f935",
+          "checked_utc": "2026-12-15T16:41:36.385475+00:00"
+        },
+        {
+          "page": 4,
+          "rows": 20,
+          "sha256": "7863e91ac5c2c805f974c2523eded8d6c0c27000e1ed1e1146c7af5a9682b022",
+          "checked_utc": "2026-12-15T16:41:41.492909+00:00"
+        }
+      ]
+    },
+    "zb4": {
+      "query_url": "https://zenodo.org/api/records?q=%28%22respiratory+polygraphy%22+OR+%22respiratory+events%22+OR+%22respiratory+belts%22+OR+%22nasal+pressure%22%29+AND+%28sleep+OR+apnea+OR+apnoea%29&size=20",
+      "total": 25,
+      "returned": 25,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 20,
+          "sha256": "684018295a1dd48fd7e29e55e0cffc66eb3155f8e4673247699403be7e27e1dc",
+          "checked_utc": "2026-12-15T16:40:46.174109+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 5,
+          "sha256": "53af12634af754247582c6433368cda5d54febb2bf1d84437a90cfc1d5441ff5",
+          "checked_utc": "2026-12-15T16:40:50.278541+00:00"
+        }
+      ]
+    },
+    "zb5": {
+      "query_url": "https://zenodo.org/api/records?q=%28%22apnea%22+OR+%22apnoea%22%29+AND+%28%22edf%22+OR+%22edf%2B%22+OR+%22hypopnea+events%22+OR+%22hypopnoea+events%22%29&size=20",
+      "total": 12,
+      "returned": 12,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 12,
+          "sha256": "3d595a4ae4092aab255d93b231dbfb50dda9851190b2df8af7238065182580a5",
+          "checked_utc": "2026-12-15T16:40:53.442585+00:00"
+        }
+      ]
+    },
+    "zb6": {
+      "query_url": "https://zenodo.org/api/records?q=%22Noxturnal%22+OR+%22Embletta%22+OR+%22ApneaLink%22+OR+%22Somnoscreen%22+OR+%28%22Profusion%22+AND+sleep%29&size=20",
+      "total": 7,
+      "returned": 7,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 7,
+          "sha256": "cf4dc2298d3fdc9384583ab753714559bf365e3d3fd50198f0d30a897ffa904b",
+          "checked_utc": "2026-12-15T16:40:57.795576+00:00"
+        }
+      ]
+    },
+    "zb7": {
+      "query_url": "https://zenodo.org/api/records?q=%22PSG%22+AND+%28%22respiratory%22+OR+%22breathing%22+OR+%22annotation%22+OR+%22scoring%22%29&size=20",
+      "total": 53,
+      "returned": 53,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 20,
+          "sha256": "acd111035f1dde7855c8795cf96d9ddad8e1491e828192761a6076327f1868e1",
+          "checked_utc": "2026-12-15T16:41:01.967523+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 20,
+          "sha256": "6763ca4c2c0b34b74115fd085a13477a2cefd8071d5f6b9259ff19a6fda78045",
+          "checked_utc": "2026-12-15T16:41:07.114981+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 13,
+          "sha256": "4e1626d4c72ab8b2ce14e4b09b97a2509cb5dfe8d16e4ab3e4943ae0586d5b17",
+          "checked_utc": "2026-12-15T16:41:12.450281+00:00"
+        }
+      ]
+    },
+    "zb8": {
+      "query_url": "https://zenodo.org/api/records?q=%22thermistor%22+AND+%28%22airflow%22+OR+%22inspiration%22+OR+%22breathing%22+OR+%22nasal%22%29&size=20",
+      "total": 7,
+      "returned": 7,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 7,
+          "sha256": "a46fce0dea5128802427e7c5d1935c17c6594cc3b78163800fa36cdd6183fdc1",
+          "checked_utc": "2026-12-15T16:41:27.743854+00:00"
+        }
+      ]
+    },
+    "zb9": {
+      "query_url": "https://zenodo.org/api/records?q=%22sleep%22+AND+%28%22respiratory+effort%22+OR+%22abdominal+belt%22+OR+%22hypopnea%22+OR+%22hypopnoea%22+OR+%22airflow+signals%22%29&size=20",
+      "total": 81,
+      "returned": 81,
+      "pages": [
+        {
+          "page": 1,
+          "rows": 20,
+          "sha256": "d02eaa17961fe6fe0885ba62bd8d2159c8e5dc7185491e033e39d6130e09f51c",
+          "checked_utc": "2026-12-15T16:41:31.586624+00:00"
+        },
+        {
+          "page": 2,
+          "rows": 20,
+          "sha256": "ce9d001eb634588ea21001c1ce9e84d738445aa66be5011706bd7db5d7ddc8ce",
+          "checked_utc": "2026-12-15T16:41:35.477900+00:00"
+        },
+        {
+          "page": 3,
+          "rows": 20,
+          "sha256": "73dfdcd975b4428afacf09503048a53196dab26e73deb79cae3511f5a8a77803",
+          "checked_utc": "2026-12-15T16:41:39.302724+00:00"
+        },
+        {
+          "page": 4,
+          "rows": 20,
+          "sha256": "396df1e91c83f9258cb0be11d873783d81ab0256b9eec4573ceab68df743131b",
+          "checked_utc": "2026-12-15T16:41:46.369899+00:00"
+        },
+        {
+          "page": 5,
+          "rows": 1,
+          "sha256": "176a8c70034006e521d2ed4725bf81be436164c70428f65c169a00056a03e0cc",
+          "checked_utc": "2026-12-15T16:41:49.628071+00:00"
+        }
+      ]
+    }
+  },
+  "europe_pmc": {
+    "queries": [
+      {
+        "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28%22oronasal+flow%22+OR+%22oronasal+airflow%22+OR+%22thermal+airflow%22+OR+%22thermocouples%22+OR+%22nasal+thermistor%22+OR+%22thermocouple%22%29+AND+%28%22nasal+pressure%22+OR+%22pressure+flow%22+OR+%22pressure+transducer%22+OR+%22nasal+flow%22%29+AND+%28%22airflow+signal%22+OR+%22flow+signal%22+OR+%22respiratory+sensors%22+OR+%22airflow+sensors%22%29+AND+%28hypopnea+OR+hypopnoea%29&format=json&pageSize=400",
+        "hits": 63,
+        "returned": 63
+      },
+      {
+        "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+HAS_SUPPL%3AY+AND+%28%22nasal+pressure%22+OR+%22nasal+prong%22+OR+%22pressure+cannula%22%29+AND+%28%22nasal%2Foral%22+OR+%22thermocouple%22+OR+%22oronasal%22+OR+%22thermistor%22%29+AND+%28%22abdomen%22+OR+%22abdominal%22+OR+%22RIP+belts%22%29+AND+%28%22technical%22+OR+%22discrepancies%22+OR+%22loss%22+OR+%22artefact%22+OR+%22malfunction%22%29+AND+%28TITLE_ABS%3Adiagnosis+OR+TITLE_ABS%3Amonitoring+OR+TITLE_ABS%3Avalidation+OR+TITLE_ABS%3Ahome%29&format=json&pageSize=400",
+        "hits": 51,
+        "returned": 51
+      },
+      {
+        "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28%22flow+clipping%22+OR+%22clipped+signal%22+OR+%22sensor+outage%22+OR+%22displaced+sensor%22+OR+%22signal+degradation%22+OR+%22cannula+dislodgement%22+OR+%22cannula+removal%22+OR+%22disconnection%22+OR+%22signal+dropout%22+OR+%22signal+artefacts%22+OR+%22signal+artifact%22+OR+%22loss+of+airflow+signal%22%29+AND+%28%22nasal+flow%22+OR+%22nasal+pressure%22+OR+%22thermistor%22%29+AND+%28PSG+OR+polysomnography+OR+HSAT%29+AND+%28apnea+OR+apnoea%29&format=json&pageSize=400",
+        "hits": 44,
+        "returned": 44
+      },
+      {
+        "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28%22physiological+waveforms%22+OR+%22synchronized+signals%22+OR+%22PSG+recordings%22+OR+%22home+polygraphy%22+OR+%22native+signals%22+OR+%22recording+files%22%29+AND+%28%22airflow%22+OR+%22thermistor%22+OR+%22nasal+pressure%22%29+AND+%28hypopnea+OR+hypopnoea%29+AND+%28%22figshare.com%22+OR+%22data.mendeley.com%22+OR+%22zenodo.org%22+OR+%22datadryad.org%22+OR+%22osf.io%22+OR+%22data+are+attached%22+OR+%22dataverse%22+OR+%22supplementary+files%22+OR+%22available+as+supplementary%22+OR+%22kaggle.com%22+OR+%22doi.org%2F10.6084%22+OR+%22data+uploaded%22%29&format=json&pageSize=400",
+        "hits": 20,
+        "returned": 20
+      },
+      {
+        "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28%22hypopnea+annotations%22+OR+%22respiratory+annotations%22+OR+%22annotations+of+respiratory+events%22+OR+%22manually+annotated%22+OR+%22event-level+labels%22+OR+%22manual+annotations%22+OR+%22expert+annotations%22%29+AND+%28%22Nox%22+OR+%22nasal+cannula%22+OR+%22oronasal%22+OR+%22flow+signal%22+OR+%22abdominal+belt%22+OR+%22effort+belts%22+OR+%22nasal+pressure%22%29+AND+%28%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22sleep-disordered+breathing%22%29+AND+%28download+OR+%22publicly+available%22+OR+repository+OR+database+OR+%22supplementary+data%22%29&format=json&pageSize=400",
+        "hits": 43,
+        "returned": 43
+      },
+      {
+        "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+HAS_SUPPL%3AY+AND+%28TITLE_ABS%3A%22sleep+disordered+breathing%22+OR+TITLE_ABS%3A%22sleep-disordered+breathing%22+OR+TITLE_ABS%3A%22sleep+apnea%22+OR+TITLE_ABS%3A%22sleep+apnoea%22%29+AND+%28%22supplemental+dataset%22+OR+%22S1+Dataset%22+OR+%22S1+Data%22+OR+%22raw+dataset%22+OR+%22supplementary+dataset%22+OR+%22individual+data%22+OR+%22raw+signal%22+OR+%22raw+signals%22%29+AND+%28%22nasal+flow%22+OR+%22airflow+sensor%22+OR+%22respiratory+movements%22+OR+%22thoracoabdominal+bands%22+OR+%22nasal+pressure+sensor%22+OR+%22thermistor%22%29&format=json&pageSize=400",
+        "hits": 28,
+        "returned": 28
+      }
+    ],
+    "total_including_overlap": 249,
+    "unique_pmcid_with_doi": 219,
+    "selected_count": 100,
+    "matched_full_text": 99,
+    "unresolved": [
+      "10.1007/s43032-019-00138-w"
+    ],
+    "selected_supplements": [
+      {
+        "i": 26,
+        "pmcid": "PMC12660814",
+        "doi": "10.1038/s41598-025-26591-z",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12660814.1/PMC12660814.1.xml",
+        "xml_hash": "74ed8fd0ed218bff8ec6dd76bc7eff1ae2bc3b62566d50fbfb8e0cdb02fa504d"
+      },
+      {
+        "i": 31,
+        "pmcid": "PMC8692625",
+        "doi": "10.1038/s41598-021-03105-1",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8692625.1/PMC8692625.1.xml",
+        "xml_hash": "3887c70ef16b6d743c81145b706422b603cb590cca870731985546866ef65306"
+      },
+      {
+        "i": 34,
+        "pmcid": "PMC5889179",
+        "doi": "10.1371/journal.pone.0195573",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5889179.1/PMC5889179.1.xml",
+        "xml_hash": "043e525b5841f0f3d5ee96ec8e1b6847c58cdbe8eb675663f989523c07ee0d59"
+      },
+      {
+        "i": 35,
+        "pmcid": "PMC7093464",
+        "doi": "10.1038/s41598-020-62061-4",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7093464.1/PMC7093464.1.xml",
+        "xml_hash": "6bb33d6445d586028677c1a79f36fe3193263cdca36495276ed0c4ae91d28920"
+      },
+      {
+        "i": 39,
+        "pmcid": "PMC13346879",
+        "doi": "10.1038/s41531-026-01360-5",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13346879.1/PMC13346879.1.xml",
+        "xml_hash": "98530b0e6d7bcfd10794501f9cfe9987d6d21cb7ec845086b0a3a5bca2508055"
+      },
+      {
+        "i": 62,
+        "pmcid": "PMC13609348",
+        "doi": "10.3390/medicina62091798",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13609348.1/PMC13609348.1.xml",
+        "xml_hash": "f9fcace0436f20c198aef063198487547d9cbe9ab56ef6bef9816f59808a85a4"
+      },
+      {
+        "i": 67,
+        "pmcid": "PMC12349529",
+        "doi": "10.3390/s25154813",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12349529.1/PMC12349529.1.xml",
+        "xml_hash": "9f728c9f7f9f436890d620065951e4d81ae98ac52ea840a84033c4bbdd9bcc10"
+      },
+      {
+        "i": 93,
+        "pmcid": "PMC13764190",
+        "doi": "10.3390/jcm15218296",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13764190.1/PMC13764190.1.xml",
+        "xml_hash": "467f08074e69dc3b29f6c38b1871b6dfc72f093fd2b7a2fccbb8629305ebb0a2"
+      },
+      {
+        "i": 95,
+        "pmcid": "PMC13349795",
+        "doi": "10.3389/fcvm.2026.1873057",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13349795.1/PMC13349795.1.xml",
+        "xml_hash": "6dd53213ebd6927d4eab07dad4f93314809b0beeff5eff0ccc90df4512f2c1b8"
+      },
+      {
+        "i": 99,
+        "pmcid": "PMC5519525",
+        "doi": "10.3389/fneur.2017.00353",
+        "xml_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5519525.1/PMC5519525.1.xml",
+        "xml_hash": "86901385b0f9bbf85ea1f09dcb087514c2c99a8359763485aca05e87d4a8e96a"
+      }
+    ]
+  }
+}

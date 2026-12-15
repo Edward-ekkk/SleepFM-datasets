@@ -2,11 +2,13 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,104 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,115 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[第 109 批逐条去重进度](../catalog/two_tier/round109/README.md) · 1,108 条历史候选中已核对 768 条首轮回执。729 条在当前范围内未见告警或不可比时移，39 条有待核项，另有 340 条等待核对。严格准入 0/2,000。[最新逐条清单](../catalog/two_tier/round109/progress.csv)
+[第 110 批双气流、采集失败及去重进度](../catalog/two_tier/round110/README.md) · 新增 11 项部分符合的来源说明，其中 10 项附有已复核的公开文件。首轮累计核对 832/1,108 条候选，790 条暂未见异常，42 条待复核，276 条尚待核对。严格通过 0/2,000 条。[最新逐条清单](../catalog/two_tier/round110/progress.csv) · [223 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
-[第 108 批双气流论文与反向信号复核](../catalog/two_tier/round108/README.md) · 新增 8 项来源说明，取得 3 份研究附件，其中 1 份补入旧条目。没有新增可做事件监督的整夜原件。合并反向核查后，5 对告警涉及 3 条候选，仍待核对。[第 108 批逐条清单](../catalog/two_tier/round108/progress.csv) · [213 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+[第 109 批逐条去重进度](../catalog/two_tier/round109/README.md) · 1,108 条历史候选中已核对 768 条首轮回执。729 条在当前范围内未见告警或不可比时移，39 条有待核项，另有 340 条等待核对。严格准入 0/2,000。[第 109 批逐条清单](../catalog/two_tier/round109/progress.csv)
+
+[第 108 批双气流论文与反向信号复核](../catalog/two_tier/round108/README.md) · 新增 8 项来源说明，取得 3 份研究附件，其中 1 份补入旧条目。没有新增可做事件监督的整夜原件。合并反向核查后，5 对告警涉及 3 条候选，仍待核对。[第 108 批逐条清单](../catalog/two_tier/round108/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
 [第 107 批公开来源去重进度](../catalog/two_tier/round107/README.md) · 1,108 条历史候选中，640 条已核对原比对回执。其中 604 条既未触发告警，也未发现不可比时移，36 条仍有待核项。另有 468 条等待核对。严格准入仍为 0/2,000 条。[逐条清单](../catalog/two_tier/round107/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
@@ -64,6 +66,16 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [安特卫普房颤研究的 NOX-T3s 与实验室 PSG](./ANTWERP_NOXFIB_AF_T3S/README.md) | 0 | 四路传感器有明确依据。实际失败原因可作采集质量参考，未取得与事件配对的原始波形。 |
+| [膝骨关节炎伴失眠的居家 PSG 与手表](./KNEE_OA_INSOMNIA_HOME_PSG/README.md) | 0 | 可参考居家检查失败标准。未见逐通道掉线区间、原始四路及人工呼吸事件配对。 |
+| [BedScales 床脚载荷监测与实验室双气流 PSG](./BEDSCALES_DUAL_AIRFLOW/README.md) | 0 | 同时具备不同传感器和技师判读的研究设计，未找到免申请的配对整夜文件。 |
+| [夜间缺氧与认知研究的 Siesta 居家双气流 PSG](./SIESTA_HOME_BREAST_HYPOXIA/README.md) | 0 | 居家双气流和双带已确认，附件不含整夜输入与监督。 |
+| [心脏再同步治疗设备的胸阻抗与双气流 PSG 对照](./CRT_APSCAN_DUAL_AIRFLOW/README.md) | 0 | 可核对设备与标准 PSG 的测量差异，不能据此还原患者波形和缺损时间。 |
+| [韩国 IR-UWB 雷达与 Alice 5 双气流 PSG](./ALICE5_IR_UWB_RADAR_94/README.md) | 0 | 包含两种气流在判读中的不同用途，未找到可独立复算的逐夜配对。 |
+| [Somnoscreen Plus 下颌运动与膈肌肌电对照](./SOMNOSCREEN_MM_EMGD_2017/README.md) | 0 | 可用于呼吸努力测量方法比较，未找到整夜四通道与逐事件评分文件。 |
+| [帕金森病研究的 RemLogic 视频 PSG 与影像分析](./REMLOGIC_PARKINSON_VIDEO_PSG/README.md) | 0 | 临床监测与分析附表可查，无法从附件获得原始通道和事件起止。 |
+| [单纯鼾症的 Embla N7000 与鼻腔、咽腔测量表](./EMBLA_N7000_CT_SNORING83/README.md) | 0 | 公开个体测量表可用于解剖特征分析，不能生成逐窗呼吸事件标签。 |
+| [从 CPAP 处方到随访的 Nox T3s 呼吸监测](./NOX_T3S_CPAP_LONGITUDINAL/README.md) | 0 | 提供了人工复核与随访流程，未确认实测气流文件或可下载的事件起止。 |
 | [瑞士巴塞尔 PAT 筛查与后续 PSG 对照表](./FIGSHARE_SOURCE_26605960/README.md) | 0 | 已取得 3 张诊断和分组统计表。两次检查可相隔三个月，不能当作同夜验证。 |
 | [北京解放军总医院 GT2 与 PSG、居家监测的对照研究](./BEIJING_PLA_GT2_PSG/README.md) | 0 | 有同夜双气流和人工判读的研究说明，公开附件是混淆矩阵和计算公式。 |
 | [挪威 HUNT4 的单夜 PSG 与两套低通气判读规则](./NORWAY_HUNT4_TASC/README.md) | 0 | 84 人有完整 PSG 分析。逐夜文件需要向作者申请，附件是问卷和汇总。 |

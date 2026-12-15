@@ -1,10 +1,27 @@
-# 213 个来源的原件下载与逐项核对
+# 223 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 16 日，已分批核对以下 213 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 16 日，已分批核对以下 223 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，87 项指向原始文件或原始样例，28 项指向处理后文件，93 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，87 项指向原始文件或原始样例，28 项指向处理后文件，103 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 110 批
+
+[双气流、真实信号失效及临床附件](../../two_tier/round110/README.md)
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [安特卫普房颤研究的 NOX-T3s 与实验室 PSG](<../../../partially_compatible/ANTWERP_NOXFIB_AF_T3S/README.md>) | 四路传感器有明确依据。实际失败原因可作采集质量参考，未取得与事件配对的原始波形。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13349795.1/Datasheet1.pdf>) |
+| [膝骨关节炎伴失眠的居家 PSG 与手表](<../../../partially_compatible/KNEE_OA_INSOMNIA_HOME_PSG/README.md>) | 可参考居家检查失败标准。未见逐通道掉线区间、原始四路及人工呼吸事件配对。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12349529.1/sensors-25-04813-s001.zip>) |
+| [BedScales 床脚载荷监测与实验室双气流 PSG](<../../../partially_compatible/BEDSCALES_DUAL_AIRFLOW/README.md>) | 同时具备不同传感器和技师判读的研究设计，未找到免申请的配对整夜文件。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC8692625.1/41598_2021_3105_MOESM1_ESM.docx>) |
+| [夜间缺氧与认知研究的 Siesta 居家双气流 PSG](<../../../partially_compatible/SIESTA_HOME_BREAST_HYPOXIA/README.md>) | 居家双气流和双带已确认，附件不含整夜输入与监督。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12660814.1/41598_2025_26591_MOESM1_ESM.docx>) |
+| [心脏再同步治疗设备的胸阻抗与双气流 PSG 对照](<../../../partially_compatible/CRT_APSCAN_DUAL_AIRFLOW/README.md>) | 可核对设备与标准 PSG 的测量差异，不能据此还原患者波形和缺损时间。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC5889179.1/pone.0195573.s001.pdf>) |
+| [韩国 IR-UWB 雷达与 Alice 5 双气流 PSG](<../../../partially_compatible/ALICE5_IR_UWB_RADAR_94/README.md>) | 包含两种气流在判读中的不同用途，未找到可独立复算的逐夜配对。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7093464.1/41598_2020_62061_MOESM1_ESM.docx>) |
+| [Somnoscreen Plus 下颌运动与膈肌肌电对照](<../../../partially_compatible/SOMNOSCREEN_MM_EMGD_2017/README.md>) | 可用于呼吸努力测量方法比较，未找到整夜四通道与逐事件评分文件。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC5519525.1/data_sheet_1.docx>) |
+| [帕金森病研究的 RemLogic 视频 PSG 与影像分析](<../../../partially_compatible/REMLOGIC_PARKINSON_VIDEO_PSG/README.md>) | 临床监测与分析附表可查，无法从附件获得原始通道和事件起止。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13346879.1/41531_2026_1360_MOESM1_ESM.docx>) |
+| [单纯鼾症的 Embla N7000 与鼻腔、咽腔测量表](<../../../partially_compatible/EMBLA_N7000_CT_SNORING83/README.md>) | 公开个体测量表可用于解剖特征分析，不能生成逐窗呼吸事件标签。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13609348.1/medicina-62-01798-s001.zip>) |
+| [从 CPAP 处方到随访的 Nox T3s 呼吸监测](<../../../partially_compatible/NOX_T3S_CPAP_LONGITUDINAL/README.md>) | 提供了人工复核与随访流程，未确认实测气流文件或可下载的事件起止。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13764190.1/jcm-15-08296-s001.zip>) |
 
 ## 第 108 批
 

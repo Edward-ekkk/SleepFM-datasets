@@ -1,5 +1,9 @@
 # CAP Sleep Database
 
+## [第 110 批核对](../../catalog/two_tier/round110/README.md)
+
+[mrpheus v0.3.0 发布包](https://zenodo.org/records/25017674)内另有本库 40 分钟 EDF 节选。TORACE 和 ADDOME 都是 64 Hz，SAO2 是 1 Hz，通道表没有独立气流。节选未另计。[头部检查](../../catalog/two_tier/round110/read_examples.py) 本批未新增严格准入记录。
+
 <!-- verified-originals-wave-4 -->
 ## 原件逐文件下载 · 第 4 批
 

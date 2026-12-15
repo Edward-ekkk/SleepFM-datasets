@@ -1,5 +1,9 @@
 # Automatic blood oxygen saturation analysis software release
 
+## [第 110 批核对](../../catalog/two_tier/round110/README.md)
+
+[ABOSA v1.3](https://zenodo.org/records/24675370)列出两个安装包、用户指南及变更说明。只核查了两份文本说明，没有运行安装程序。血氧下降事件检测工具不能提供四路人工呼吸事件监督。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

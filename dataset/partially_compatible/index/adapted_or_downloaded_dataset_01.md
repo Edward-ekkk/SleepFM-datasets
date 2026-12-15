@@ -4,6 +4,16 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [安特卫普房颤研究的 NOX-T3s 与实验室 PSG](../ANTWERP_NOXFIB_AF_T3S/README.md) | 四路传感器有明确依据。实际失败原因可作采集质量参考，未取得与事件配对的原始波形。 |
+| [膝骨关节炎伴失眠的居家 PSG 与手表](../KNEE_OA_INSOMNIA_HOME_PSG/README.md) | 可参考居家检查失败标准。未见逐通道掉线区间、原始四路及人工呼吸事件配对。 |
+| [BedScales 床脚载荷监测与实验室双气流 PSG](../BEDSCALES_DUAL_AIRFLOW/README.md) | 同时具备不同传感器和技师判读的研究设计，未找到免申请的配对整夜文件。 |
+| [夜间缺氧与认知研究的 Siesta 居家双气流 PSG](../SIESTA_HOME_BREAST_HYPOXIA/README.md) | 居家双气流和双带已确认，附件不含整夜输入与监督。 |
+| [心脏再同步治疗设备的胸阻抗与双气流 PSG 对照](../CRT_APSCAN_DUAL_AIRFLOW/README.md) | 可核对设备与标准 PSG 的测量差异，不能据此还原患者波形和缺损时间。 |
+| [韩国 IR-UWB 雷达与 Alice 5 双气流 PSG](../ALICE5_IR_UWB_RADAR_94/README.md) | 包含两种气流在判读中的不同用途，未找到可独立复算的逐夜配对。 |
+| [Somnoscreen Plus 下颌运动与膈肌肌电对照](../SOMNOSCREEN_MM_EMGD_2017/README.md) | 可用于呼吸努力测量方法比较，未找到整夜四通道与逐事件评分文件。 |
+| [帕金森病研究的 RemLogic 视频 PSG 与影像分析](../REMLOGIC_PARKINSON_VIDEO_PSG/README.md) | 临床监测与分析附表可查，无法从附件获得原始通道和事件起止。 |
+| [单纯鼾症的 Embla N7000 与鼻腔、咽腔测量表](../EMBLA_N7000_CT_SNORING83/README.md) | 公开个体测量表可用于解剖特征分析，不能生成逐窗呼吸事件标签。 |
+| [从 CPAP 处方到随访的 Nox T3s 呼吸监测](../NOX_T3S_CPAP_LONGITUDINAL/README.md) | 提供了人工复核与随访流程，未确认实测气流文件或可下载的事件起止。 |
 | [瑞士巴塞尔 PAT 筛查与后续 PSG 对照表](../FIGSHARE_SOURCE_26605960/README.md) | 已取得 3 张诊断和分组统计表。两次检查可相隔三个月，不能当作同夜验证。 |
 | [北京解放军总医院 GT2 与 PSG、居家监测的对照研究](../BEIJING_PLA_GT2_PSG/README.md) | 有同夜双气流和人工判读的研究说明，公开附件是混淆矩阵和计算公式。 |
 | [挪威 HUNT4 的单夜 PSG 与两套低通气判读规则](../NORWAY_HUNT4_TASC/README.md) | 84 人有完整 PSG 分析。逐夜文件需要向作者申请，附件是问卷和汇总。 |
