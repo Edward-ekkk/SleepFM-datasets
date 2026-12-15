@@ -1,36 +1,19 @@
-# Translation and cross-cultural adaptation of the pediatric sleep questionnaire (PSQ*) into Brazilian Portuguese
+# 儿童睡眠问卷的翻译与验证
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件与访问条件
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-e8743535a2e1` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[原始发布入口](<https://scielo.figshare.com/articles/dataset/Translation_and_cross-cultural_adaptation_of_the_pediatric_sleep_questionnaire_PSQ_into_Brazilian_Portuguese/21900209/1>) · [数据 DOI](<https://doi.org/10.6084/m9.figshare.21900209.v1>)
 
-## 来源与访问
+[发布者文件目录](<https://api.figshare.com/v2/articles/21900209>) · [本批附件清单](../../catalog/two_tier/round093/figshare.json)。目录列出 6 个文件。本次只依据目录判定发布范围。
 
-- [来源入口 1](https://scielo.figshare.com/articles/dataset/Translation_and_cross-cultural_adaptation_of_the_pediatric_sleep_questionnaire_PSQ_into_Brazilian_Portuguese/21900209/1)
+## 可用内容与限制
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+儿童问卷研究。发布目录为图件，未核到可用于成人模型的原始信号。
 
-## 通道、标签、时间轴和可用性
+## 记录级状态
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+部分符合目录保留本条来源及限制。现有证据不足以配对四路实测输入和逐次人工事件。未核定可用时长、窗口数和完整训练去重。本批严格准入 0 夜。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+[逐源复核结论](../../catalog/two_tier/round093/review.json) · [说明与主题词核查](../../catalog/two_tier/round093/metadata_screen.json)
 
-## 已有逐项结论
-
-- **other_files_listed**：有文件目录证据，尚无可确认的原始生理波形格式
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round093/README.md) · [返回部分符合目录](../README.md)

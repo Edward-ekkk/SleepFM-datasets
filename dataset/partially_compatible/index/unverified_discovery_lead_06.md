@@ -25,7 +25,6 @@
 | [NeuralFuse](../github_268834426/README.md) | 来源或模型适配证据未完成核查 |
 | [NEURON - Matlab codes 201706](../DC-5854c61edf64/README.md) | 来源或模型适配证据未完成核查 |
 | [Neuronal-Model](../DC-90a5b45910e0/README.md) | 来源或模型适配证据未完成核查 |
-| [New Data Analysis Methods for Actigraphy in Sleep Medicine](../DC-098c11080bb1/README.md) | 来源或模型适配证据未完成核查 |
 | [NHANES 2011-2014 Sleep Data](../DC-23ee2817ab99/README.md) | 来源或模型适配证据未完成核查 |
 | [NIMH Simultaneous EEG-FMRI Dataset Supporting the Manuscript 'Autonomic physiological coupling of the global fMRI signal<b>'</b>](../DC-1b25e552d2f4/README.md) | 来源或模型适配证据未完成核查 |
 | [NInFEA: Non-Invasive Multimodal Foetal ECG-Doppler Dataset for Antenatal Cardiology Research](../DC-c053f5e94a7a/README.md) | 来源或模型适配证据未完成核查 |
@@ -40,16 +39,13 @@
 | [NR_bloodlosssvm.zip](../DC-2997cc0e6b0e/README.md) | 来源或模型适配证据未完成核查 |
 | [NREM sleep EEG and wake ERP summary: The first wave of the Global Research Initiative on the neurophysiology of schizophrenia (GRINS)](../DC-3e8c9b5752f6/README.md) | 来源或模型适配证据未完成核查 |
 | [Objective and Subjective Measures of Sleep in men with Muscular Dystrophy](../DC-bf2c5fb6e8a2/README.md) | 来源或模型适配证据未完成核查 |
-| [Obstructive sleep apnea and oral language disorders](../DC-edfa80a98b4a/README.md) | 来源或模型适配证据未完成核查 |
 | [Obstructive Sleep Apnea Detection from ECG using VGG19 + LSTM](../github_992136782/README.md) | 来源或模型适配证据未完成核查 |
-| [Obstructive sleep apnea syndrome: complaints and housing characteristics in a population in the United States](../DC-ef6aa6987c23/README.md) | 来源或模型适配证据未完成核查 |
 | [Open iEEG Dataset (Pediatric iEEG, Wayne State University and UCLA)](../DC-1031adc292b7/README.md) | 来源或模型适配证据未完成核查 |
 | [Open-Source-Event-Driven-ECG-Dataset](../github_336571460/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenIce Medical Device Network Normal Operation, Data Set 2 (2019-07-24 to 2019-07-24)](../DC-20e1c469d540/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenNeuroDatasets/ds003838](../github_426701375/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenNeuroDatasets/ds005185](../github_924106095/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenNeuroDatasets/ds008302](../github_1302066374/README.md) | 来源或模型适配证据未完成核查 |
-| [OpenOximetry Repository](../DC-4b9bffd13b15/README.md) | 来源或模型适配证据未完成核查 |
 | [Outcome data and script for the study <i>"Music listening for improvement of sleep in post-acute rehabilitation of adults with acquired brain injury: A feasibility study"</i> <i>by Palmquist et al.</i>](../DC-ff21dff21528/README.md) | 来源或模型适配证据未完成核查 |
 | [Output Dataset: Processed Blink Detection Models, Evaluation Results, and Experimental Outputs Derived from Sleep-EDF and GazeBase Datasets](../DC-ec15b93be681/README.md) | 来源或模型适配证据未完成核查 |
 | [Pahwa-2015-optimizing-10.1371/journal.pone.0142947](../DC-67a94b698005/README.md) | 来源或模型适配证据未完成核查 |
@@ -133,7 +129,6 @@
 | [Radar revelations: Insect availability influences parental provisioning in breeding Tree Swallows (Tachycineta bicolor)](../DC-dd6f1e66b135/README.md) | 来源或模型适配证据未完成核查 |
 | [Raising Active Children: How Family and School Shape Health-Promoting Physical Activity -Findings from the FAMIPASS Study](../DC-164f05936919/README.md) | 来源或模型适配证据未完成核查 |
 | [Random auditory stimulation during sleep disturbs traveling slow waves and declarative memory](../DC-616440569319/README.md) | 来源或模型适配证据未完成核查 |
-| [Raw data - Respiratory events in patients undergoing laparoscopic gastric bypass surgery](../DC-2903d1bd458c/README.md) | 来源或模型适配证据未完成核查 |
 | [Raw data of the article entitled: Non-Invasive Monitoring of Transcatheter Heart Valve Using Photoplethysmography and Machine Learning](../DC-579ea523d1a9/README.md) | 访问或资质条件未满足 |
 | [Raw diffraction images of human orexin 2 receptor bound to the subtype-selective antagonist EMPA](../DC-9c75ad04b226/README.md) | 来源或模型适配证据未完成核查 |
 | [Raw EEG data for phoneme morphing experiment supporting: Effects of alertness on perceptual detection and discrimination](../DC-769d4b763693/README.md) | 来源或模型适配证据未完成核查 |

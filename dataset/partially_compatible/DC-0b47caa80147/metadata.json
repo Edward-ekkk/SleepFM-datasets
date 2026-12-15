@@ -1,18 +1,25 @@
 {
   "source_id": "DC-0b47caa80147",
   "folder_id": "DC-0b47caa80147",
-  "title": "Simultaneous physiological measurements with five devices at different cognitive and physical loads",
+  "title": "五设备同步记录的胸腹带与血氧",
   "tier": "partially_compatible",
-  "entry_kind": "unverified_discovery_lead",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/DC-0b47caa80147/README.md",
   "source_urls": [
-    "https://physionet.org/content/simultaneous-measurements/1.0.1/"
+    "https://physionet.org/content/simultaneous-measurements/1.0.1/",
+    "https://physionet.org/content/simultaneous-measurements/1.0.2/",
+    "https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x001_SOT.edf",
+    "https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x001_HX.edf",
+    "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.hea",
+    "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.dat",
+    "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.atr",
+    "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.aux"
   ],
   "reason_labels": [
-    "来源或模型适配证据未完成核查"
+    "13 组清醒实验，实测双带和血氧，可定位血氧零值段。缺少实测气流和睡眠呼吸事件。"
   ],
   "historical_quality_candidates": 0,
-  "current_final_verified_records": null,
+  "current_final_verified_records": 0,
   "is_independent_cohort_count": false,
   "member_refs": [
     {
@@ -22,7 +29,7 @@
     }
   ],
   "schema": "dataset_source_card_v1",
-  "catalog_updated_date": "2026-12-06",
+  "catalog_updated_date": "2026-12-15",
   "review_date_is_not_reverification": true,
   "prior_evidence": [
     {
@@ -36,5 +43,21 @@
       "license": "license. License Creative Commons Attribution 4.0 International Public License Discovery DOI (v1.0.1) 10.13026/zhns-t386 DOI (latest) 10.13026/ddzr-dw82 Topics multiparameter holter photoplethysmogram noise accelerometer heart ",
       "checked_date": "2026-11-29"
     }
-  ]
+  ],
+  "previous_titles": [
+    "Simultaneous physiological measurements with five devices at different cognitive and physical loads"
+  ],
+  "latest_review": {
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round093",
+    "strict_training_nights_added": 0
+  },
+  "review_evidence": "catalog/two_tier/round093/README.md",
+  "public_scope": "original_file",
+  "access_check": {
+    "status": 200,
+    "format": "EDF+C",
+    "bytes": 28722798,
+    "sha256": "383185c55bef1ff0b62efa1e1826d79cffe32595700e10802462fcf8ae188383"
+  }
 }

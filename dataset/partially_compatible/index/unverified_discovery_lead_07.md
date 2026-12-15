@@ -44,7 +44,6 @@
 | [Sample Raw (PPG, Accel, and Gyro) and Processed (steps, calories, sleep, HR, HRV, SPO2, Respiratory Rate, R-R) data over 24 hours](../DC-d3296ce1ac3b/README.md) | 来源或模型适配证据未完成核查 |
 | [SC&PPG modalities](../DC-c76447646a46/README.md) | 来源或模型适配证据未完成核查 |
 | [Schoolgirls in Bamum with Miss Wuhrmann. Schülerinnen aus Bamum mit Fräul. Wuhrmann.](../DC-5a910a46d8c5/README.md) | 来源或模型适配证据未完成核查 |
-| [Science](../DC-fa65d5f145c9/README.md) | 来源或模型适配证据未完成核查 |
 | [SciFair](../github_159985309/README.md) | 来源或模型适配证据未完成核查 |
 | [Scream's roughness grants privileged access to the brain during sleep.](../DC-b5c66487cd6d/README.md) | 来源或模型适配证据未完成核查 |
 | [Scream's roughness grants privileged access to the brain during sleep. - audio files](../DC-884cdad85416/README.md) | 来源或模型适配证据未完成核查 |
@@ -70,7 +69,6 @@
 | [Simulated electrocardiogram and photoplethysmogram signals modulated by respiration](../DC-6f04706f51cb/README.md) | 来源或模型适配证据未完成核查 |
 | [Simulated Patient Monitoring and Ventilation Dataset for Sensor Failure Detection](../DC-8a052938ddf4/README.md) | 来源或模型适配证据未完成核查 |
 | [Simultaneous EEG data with passive motor stimulus from preterm infants](../DC-8beaa3ec9b51/README.md) | 来源或模型适配证据未完成核查 |
-| [Simultaneous physiological measurements with five devices at different cognitive and physical loads](../DC-0b47caa80147/README.md) | 来源或模型适配证据未完成核查 |
 | [Single and combined effect of acute sleep restriction and mental fatigue on basketball free-throw performance](../DC-54ddb0d6bac2/README.md) | 来源或模型适配证据未完成核查 |
 | [Single pixel s*t Landsat time series training data for CNN](../DC-43ae47cd94d6/README.md) | 来源或模型适配证据未完成核查 |
 | [Single-Lead ECG Arrhythmia Classification](../github_1137074410/README.md) | 来源或模型适配证据未完成核查 |
@@ -82,7 +80,6 @@
 | [Sleep](../DC-0ee9202107be/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Actigraph Dataset](../DC-a427f586185b/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep and Awake](../DC-c9dc0febc32d/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep and glycemic control in type 1 diabetes](../DC-cb14878fe7f8/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep and seizures in epilepsy](../DC-7707bed71e9b/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Apnea Classification using Deep Learning on ECG Signals](../github_1000813554/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Apnea Detection](../github_175683576/README.md) | 来源或模型适配证据未完成核查 |
@@ -101,7 +98,6 @@
 | [Sleep EEG from CLIS patients](../DC-b250b6c8263e/README.md) | 访问或资质条件未满足 |
 | [Sleep EEG Lakehouse: Topological Memory Consolidation Analysis](../github_1258853324/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep EEG-fMRI Project Sleep EEG-fMRI Project](../DC-ae6016ac4a1d/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep endoscopy as a complementary diagnostic method for snoring and sleep apnea](../DC-abacb8607d8d/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Inadequacy and the Relationship with Mucosal Immunity and Upper Respiratory Symptoms in Elite Swimmers: A Longitudinal Study Leading into the Commonwealth Games](../DC-9a6c1b63bb20/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep microstructure in Parkinson's disease: cycling alternating pattern (CAP) as a sensitive marker of early NREM sleep instability.](../DC-198b4186fab9/README.md) | 访问或资质条件未满足 |
 | [Sleep patterns - Actigraph](../DC-9dc57a8da95d/README.md) | 来源或模型适配证据未完成核查 |

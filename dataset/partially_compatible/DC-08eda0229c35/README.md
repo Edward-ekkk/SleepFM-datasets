@@ -1,36 +1,19 @@
-# Mandibular protrusion device ? users AHI, sleep efficiency, REM sleep and oxigenation
+# 下颌前移装置候选者的 PSG 指标
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件与访问条件
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-08eda0229c35` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[原始发布入口](<https://scielo.figshare.com/articles/dataset/Mandibular_protrusion_device_users_AHI_sleep_efficiency_REM_sleep_and_oxigenation/20021244/1>) · [数据 DOI](<https://doi.org/10.6084/m9.figshare.20021244.v1>)
 
-## 来源与访问
+[发布者文件目录](<https://api.figshare.com/v2/articles/20021244>) · [本批附件清单](../../catalog/two_tier/round093/figshare.json)。目录列出 10 个文件。本次尝试下载的 10 张表格均返回 404。
 
-- [来源入口 1](https://scielo.figshare.com/articles/dataset/Mandibular_protrusion_device_users_AHI_sleep_efficiency_REM_sleep_and_oxigenation/20021244/1)
+## 可用内容与限制
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+研究回顾 124 人的 PSG 指标。Figshare 列出 10 张 XLS 表，本次官方文件入口均返回 404。仅保留发布页和失败回执，未取得逐夜文件。
 
-## 通道、标签、时间轴和可用性
+## 记录级状态
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+部分符合目录保留本条来源及限制。现有证据不足以配对四路实测输入和逐次人工事件。未核定可用时长、窗口数和完整训练去重。本批严格准入 0 夜。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+[逐源复核结论](../../catalog/two_tier/round093/review.json) · [说明与主题词核查](../../catalog/two_tier/round093/metadata_screen.json)
 
-## 已有逐项结论
-
-- **tabular_files_listed**：原站列出表格；不等同整夜波形，需要区分时序、标签与汇总指标
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round093/README.md) · [返回部分符合目录](../README.md)

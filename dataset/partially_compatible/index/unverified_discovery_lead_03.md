@@ -5,7 +5,6 @@
 | 来源 | 当前限制 |
 |---|---|
 | [Daridorexant for adults with attention deficit hyperactivity disorder (ADHD) and insomnia disorder: an exploratory study.](../DC-e84b40321696/README.md) | 来源或模型适配证据未完成核查 |
-| [Data (The glymphatic system clears amyloid beta and tau from brain to plasma in humans)](../DC-7cc24da3e15d/README.md) | 访问或资质条件未满足 |
 | [DATA - IMPACT OF SLEEP RESTRICTION AND TRAINING INTENSIFICATION ON MUCOSAL IMMUNITY AND PSYCHOLOGICAL RESPONSES IN YOUNG SOCCER PLAYERS](../DC-cf551a56a7ff/README.md) | 来源或模型适配证据未完成核查 |
 | [Data analyzed for the article of <b>Evaluating photoplethysmography-based pulsewave parameters and composite scores for assessment of cardiac function: A comparison with echocardiography</b>](../DC-82a4f48c9b12/README.md) | 来源或模型适配证据未完成核查 |
 | [Data and Analysis Files for the Study "Effects of 30- and 90-Minute Afternoon Nap Opportunities on Field-Test Performance in Female Collegiate Basketball Players"](../DC-861747bede2b/README.md) | 来源或模型适配证据未完成核查 |
@@ -36,9 +35,7 @@
 | [Data from: Diel rhythmicity of activity and corticosterone metabolites in Arctic barnacle geese during breeding](../DC-1c6afe3da975/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Differential locus coeruleus–hippocampus interactions during offline states](../DC-837d8601026d/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Ecological and social pressures interfere with homeostatic sleep regulation in the wild](../DC-60dc0175012c/README.md) | 来源或模型适配证据未完成核查 |
-| [Data from: EEG sonification improves sleep staging performance in novice stagers](../DC-c2a2cbc7558a/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Generalized polyspike train: an EEG biomarker of drug-resistant idiopathic generalized epilepsy](../DC-b4d802058b20/README.md) | 来源或模型适配证据未完成核查 |
-| [Data from: Gut microbiota composition and functionality are associated with REM sleep duration and continuous glucose levels](../DC-a561dc6abce0/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Human brain-wide activation of sleep rhythms](../DC-4da5dc8bcb67/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Latent profile analysis of objectively measured sleep, physical activity, and sedentary time and associations with health in adult women](../DC-468efe68b75a/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Locus coeruleus neuromelanin predicts ease of attaining and maintaining neural states of arousal](../DC-29b3e77f1790/README.md) | 来源或模型适配证据未完成核查 |
@@ -59,7 +56,6 @@
 | [Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves](../DC-0af8d7635918/README.md) | 来源或模型适配证据未完成核查 |
 | [Data sets](../DC-04e420737780/README.md) | 来源或模型适配证据未完成核查 |
 | [Data supporting the publication: Exploring the correlation between continuous wearable sensor data, emotional arousal and lifestyle: an observational study](../DC-43afce8fb8f5/README.md) | 来源或模型适配证据未完成核查 |
-| [Data used in paper 'Extraction of respiratory signals from the electrocardiogram and photoplethysmogram - technical and physiological determinants'](../DC-aa0c21c7e415/README.md) | 来源或模型适配证据未完成核查 |
 | [Data Visualization of Sleep Disorder Dataset](../github_848078257/README.md) | 来源或模型适配证据未完成核查 |
 | [Data-Collecion-and-Preprocessing-Sleep-Patterns-Dataset](../github_1350204916/README.md) | 来源或模型适配证据未完成核查 |
 | [Data-PPG-BVP-refined -  source signals + refined ones](../DC-1209d461e738/README.md) | 来源或模型适配证据未完成核查 |
@@ -91,7 +87,6 @@
 | [Dataset PPG, ECG y CPVs tipo 1 y 2](../DC-206d6c610733/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset related to Lower limb movement in 10 Meter Walk Test](../DC-39efe00603d5/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset related to the article: Exercise Intolerance and Oxygen Desaturation in Patients with Parkinson's Disease: Triggers for Respiratory Rehabilitation?](../DC-7aa604a3089b/README.md) | 访问或资质条件未满足 |
-| [Dataset related to: Non-Functional Jaw Muscular Activity in Patients with Disorders of Consciousness Revealed by A Long-Lasting Polygraphy](../DC-7f4698950b11/README.md) | 访问或资质条件未满足 |
 | [Dataset supporting paper ‘Acute effects of an anthocyanin-rich blackcurrant beverage on markers of cardiovascular disease risk in healthy adults: a randomized, double-blind, placebo-controlled, crossover trial’](../DC-4b7ab633ceb7/README.md) | 来源或模型适配证据未完成核查 |
 | [dataset-ecg](../github_455137345/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset: Behavioral Hypnograms](../DC-e1393af6038e/README.md) | 来源或模型适配证据未完成核查 |
@@ -117,8 +112,6 @@
 | [Deidentified data comparing esophageal and model computed catheter data.](../DC-1410f457e264/README.md) | 来源或模型适配证据未完成核查 |
 | [Demographic, lifestyle, medical history and clinical laboratory data collected through electronic case report forms (eCRF) from healthy donors of the Milieu Intérieur cohort (France, 2012–2013)](../DC-6519c9a0976a/README.md) | 来源或模型适配证据未完成核查 |
 | [Dengue Dataset](../DC-159cf7074086/README.md) | 来源或模型适配证据未完成核查 |
-| [Derila ERGO Memory Foam Pillow – Neck Support & Pain Relief Sleep Solution](../DC-1b4fcf93658d/README.md) | 来源或模型适配证据未完成核查 |
-| [Derila Ergo – Ergonomic Memory Foam Pillow for Better Sleep & Spinal Health](../DC-701762e39d7d/README.md) | 来源或模型适配证据未完成核查 |
 | [Derila Ergo: The Ultimate Pillow for Neck Support and Comfort](../DC-ae8be3793e8e/README.md) | 来源或模型适配证据未完成核查 |
 | [Desafios e facilitadores da implantação de políticas de ações afirmativas dentro de programas de pós-graduação de Enfermagem](../DC-98e8595b15d7/README.md) | 来源或模型适配证据未完成核查 |
 | [Developing, Implementing, and Evaluating a Police Fatigue Risk-Management Strategy for the Seattle Police Department, Washington, 2020-2023 Version 1](../DC-080c5ad21517/README.md) | 来源或模型适配证据未完成核查 |

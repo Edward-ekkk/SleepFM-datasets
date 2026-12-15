@@ -1,18 +1,20 @@
 {
   "source_id": "DC-c01ee2cf8324",
   "folder_id": "DC-c01ee2cf8324",
-  "title": "Withings real world wearables aggregated dataset (2023-2024)",
+  "title": "Withings 穿戴设备的分组睡眠与夜间心率统计",
   "tier": "partially_compatible",
-  "entry_kind": "unverified_discovery_lead",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/DC-c01ee2cf8324/README.md",
   "source_urls": [
-    "https://zenodo.org/doi/10.5281/zenodo.18254262"
+    "https://zenodo.org/doi/10.5281/zenodo.18254262",
+    "https://zenodo.org/records/18254262",
+    "https://zenodo.org/api/records/18254262/files/Table_1_summary_measure_V002.xlsx/content"
   ],
   "reason_labels": [
-    "来源或模型适配证据未完成核查"
+    "公开工作簿提供分组统计，缺少按人和时间排列的连续 PSG、气流及人工事件。"
   ],
   "historical_quality_candidates": 0,
-  "current_final_verified_records": null,
+  "current_final_verified_records": 0,
   "is_independent_cohort_count": false,
   "member_refs": [
     {
@@ -22,7 +24,7 @@
     }
   ],
   "schema": "dataset_source_card_v1",
-  "catalog_updated_date": "2026-12-06",
+  "catalog_updated_date": "2026-12-15",
   "review_date_is_not_reverification": true,
   "prior_evidence": [
     {
@@ -38,5 +40,21 @@
       },
       "checked_date": "2026-11-29"
     }
-  ]
+  ],
+  "previous_titles": [
+    "Withings real world wearables aggregated dataset (2023-2024)"
+  ],
+  "latest_review": {
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round093",
+    "strict_training_nights_added": 0
+  },
+  "review_evidence": "catalog/two_tier/round093/README.md",
+  "public_scope": "processed_file",
+  "access_check": {
+    "status": 200,
+    "format": "XLSX",
+    "bytes": 229532,
+    "sha256": "3c34d6736cf45edf218de091a11950b7cfc578eb6cc4a3831f08606c90d39cb8"
+  }
 }

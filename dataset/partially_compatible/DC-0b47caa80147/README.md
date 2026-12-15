@@ -1,36 +1,45 @@
-# Simultaneous physiological measurements with five devices at different cognitive and physical loads
+# 五设备同步记录的胸腹带与血氧
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-0b47caa80147` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[PhysioNet v1.0.2](<https://physionet.org/content/simultaneous-measurements/1.0.2/>) · [全部官方 SHA-256](<https://physionet.org/files/simultaneous-measurements/1.0.2/SHA256SUMS.txt>) · [逐文件验证范围](../../catalog/two_tier/round093/verified_files.json)
 
-## 来源与访问
+Vollmer 等，2023，[数据 DOI](https://doi.org/10.13026/wce5-fj54)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。作者的 1.0.1 与 1.0.2 两份清单内 122 项路径及散列完全一致。保留一组 13 人。大文件保留官方原件入口。
 
-- [来源入口 1](https://physionet.org/content/simultaneous-measurements/1.0.1/)
+| 对应记录 | 原始胸腹带 | 原始血氧 | 信号头 | 对齐数据 | 心拍 | 活动阶段 |
+|---|---|---|---|---|---|---|
+| x001 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x001_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x001_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.aux>) |
+| x002 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x002_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x002_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x002.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x002.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x002.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x002.aux>) |
+| x003 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x003_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x003_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x003.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x003.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x003.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x003.aux>) |
+| x004 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x004_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x004_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x004.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x004.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x004.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x004.aux>) |
+| x005 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x005_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x005_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x005.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x005.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x005.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x005.aux>) |
+| x006 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x006_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x006_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x006.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x006.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x006.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x006.aux>) |
+| x007 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x007_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x007_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x007.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x007.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x007.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x007.aux>) |
+| x008 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x008_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x008_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x008.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x008.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x008.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x008.aux>) |
+| x009 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x009_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x009_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x009.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x009.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x009.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x009.aux>) |
+| x010 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x010_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x010_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x010.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x010.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x010.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x010.aux>) |
+| x011 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x011_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x011_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x011.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x011.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x011.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x011.aux>) |
+| x012 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x012_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x012_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x012.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x012.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x012.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x012.aux>) |
+| x013 | [HX](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x013_HX.edf>) | [SOT](<https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x013_SOT.edf>) | [HEA](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x013.hea>) | [DAT](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x013.dat>) | [ATR](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x013.atr>) | [AUX](<https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x013.aux>) |
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+完整下载校验了 26 份 HX 与 SOT 原始 EDF、13 组头文件和两类标注、1 份对齐 DAT，共 66 件。其余 DAT 及其他设备只登记发布方清单。不同设备和处理版本不能各算一个样本。
 
-## 通道、标签、时间轴和可用性
+## 信号与标签
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+13 位健康成人进行站立、步行、听觉认知任务和上坡行走。每个任务计划 5 分钟，原文件含准备时间。Hexoskin Hx1 的胸带、腹带各为 128 Hz，SOMNOtouch NIBP 的血氧为 4 Hz。设备本地时钟不同，不能直接按原始样点拼接。作者用心拍对齐并校正漂移，生成 256 Hz 的 46 路数据。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+13 份头文件都列出这三路。累计对齐时长 25,667.75 秒。人工心拍标记 42,413 个，活动阶段相关标记 73 个，含设备标记与人工调整。均在对应记录范围内。缺少独立气流，不能用呼吸率或分钟通气量补作第四路。没有人工暂停和低通气时间表。
 
-## 已有逐项结论
+## 实际观察到的血氧缺损
 
-- **waveform_files_listed**：原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证
+在 13 份原始血氧的内部，剔除接触文件首尾的连续零值段后，仍有 181 段，共 9,947 秒。全部 13 份都出现至少 60 秒的内部零值，最长 361 秒。原始 SOT 合计 33,430 秒，含任务前后。零值段只反映设备输出，未证实探头脱落。另有 11 份出现约 100.0244 的数值，均对应同一个原始数字码 3200，保留原单位和精度。
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+按同一 SOT 时钟的 0.25 秒段核对，39,788 个内部零值位置中 39,476 个仍有心电变化，7,112 个有脉搏波变化。变化不能证明波形质量合格。不得将该比例外推至睡眠或临床低氧。
 
-## 后续处理
+## 读取与使用
 
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
+[读取器](../../catalog/two_tier/round093/read_devices.py)提供按名称读取 EDF 和同一时间轴三路信号的函数。首份 HX 文件未能用 pyEDFlib 打开，按 EDF+C 数据块读取后，通过 [MNE 独立核对](../../catalog/two_tier/round093/edf_check.json)。[13 组原始记录检查](../../catalog/two_tier/round093/raw_devices.json) · [同机对照](../../catalog/two_tier/round093/coincident.json)
 
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+**部分符合。** 13 组清醒实验，实测双带和血氧，可定位血氧零值段。缺少实测气流和睡眠呼吸事件。 仅供跨设备时钟和无效值处理测试。未进入训练集去重和冻结推理。新增严格原始记录为 0。
+
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round093/README.md) · [返回部分符合目录](../README.md)

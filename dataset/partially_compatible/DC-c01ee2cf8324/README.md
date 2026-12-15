@@ -1,36 +1,19 @@
-# Withings real world wearables aggregated dataset (2023-2024)
+# Withings 穿戴设备的分组睡眠与夜间心率统计
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-c01ee2cf8324` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[作者原始 XLSX](<https://zenodo.org/api/records/18254262/files/Table_1_summary_measure_V002.xlsx/content>) · [Zenodo 发布页](<https://zenodo.org/records/18254262>) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
-## 来源与访问
+已从作者仓库完整读取 229,532 字节并核对发布者 MD5。SHA-256 为 3c34d6736cf45edf218de091a11950b7cfc578eb6cc4a3831f08606c90d39cb8。
 
-- [来源入口 1](https://zenodo.org/doi/10.5281/zenodo.18254262)
+## 统计口径
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+2023 至 2024 年的可穿戴设备资料按人口特征和地区等因素汇总。唯一工作表有 2,491 条分组统计，覆盖 9 类指标，包括 281 行睡眠时长和 281 行夜间平均心率。无逐夜原始信号，表格行数不能换算为受试者数或检查夜数。
 
-## 通道、标签、时间轴和可用性
+Age 列有 234 个单元格被读取库解析为日期，年龄分层应对照原文件格式复核，本批没有把日期值转换为年龄或推算成人比例。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+[字段核对](../../catalog/two_tier/round093/withings.json) · [读取程序](../../catalog/two_tier/round093/read_withings.py)
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+**部分符合。** 公开工作簿提供分组统计，缺少按人和时间排列的连续 PSG、气流及人工事件。 未运行模型，无法建立事件时钟或做训练波形去重，严格新增 0 夜。
 
-## 已有逐项结论
-
-- **tabular_files_listed_needs_content_review**：Manifest lists tables; these may contain summaries, labels, features or time series. Raw waveform presence is not established.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round093/README.md) · [返回部分符合目录](../README.md)

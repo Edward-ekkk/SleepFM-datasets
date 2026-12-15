@@ -129,7 +129,6 @@
 | [Album 87 — The Narrow Way / பொன்னான நூல்  (7Z)](../DC-47dda2e33895/README.md) | 来源或模型适配证据未完成核查 |
 | [Alleles of <i>Leishmania braziliensis</i> Proteophosphoglycan 3 and 4 functional domains' coding regions obtained from parasites isolated of human patients in Northeast Brazil.](../DC-cc10ca3c5251/README.md) | 来源或模型适配证据未完成核查 |
 | [AlphaDirection1: EEG, ECG, PPG in the resting state and working memory for sequentially and simultaneously presented digits](../DC-1197ff085084/README.md) | 来源或模型适配证据未完成核查 |
-| [Alternative class III distributed polysomnography system](../DC-7a2385a7f400/README.md) | 来源或模型适配证据未完成核查 |
 | [Amplitude-integrated EEG use in neonatal abstinence syndrome: a pilot study](../DC-0b40b05f2cbb/README.md) | 来源或模型适配证据未完成核查 |
 | [AMRI 16-N-0031 sleep1](../DC-2fd54a352f93/README.md) | 来源或模型适配证据未完成核查 |
 | [AMUSED: Affective Metrics & Usability Smell Evaluation Dataset](../DC-362c6f2dcbe8/README.md) | 访问或资质条件未满足 |
@@ -139,7 +138,6 @@
 | [An electrophysiological marker of arousal level in humans](../DC-b13ecf400a85/README.md) | 来源或模型适配证据未完成核查 |
 | [An Emotion Recognition Dataset Using Millimeter Wave Radar and Physiological Reference Signals](../DC-a3442f4d6081/README.md) | 访问或资质条件未满足 |
 | [An Open-label, Randomized Two-arm Parallel Group Study to Compare the Effects of 4-week QD Treatment With Lixisenatide or Liraglutide on the Postprandial Plasma Glucose in Patients With Type 2 Diabetes Not Adequately Controlled With Metformin](../DC-1f396f5aa715/README.md) | 来源或模型适配证据未完成核查 |
-| [An Open-Source Computing Framework for Secondary Analysis of Heterogeneous Continuous Sleep-Depth Trajectories](../DC-70f7f9dd81f2/README.md) | 来源或模型适配证据未完成核查 |
 | [AnaAbdalaSheikh/Unrestrained-whole-body-plethysmography-](../github_478062758/README.md) | 来源或模型适配证据未完成核查 |
 | [Analysis code and example data for "DC-coupled electrophysiological imaging reveals infra-slow potentials linked to brain states"](../DC-6235dda9a8a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Analysis of EEG Patterns in Vigil and Fatigue States during the Execution of Laparoscopic Tasks](../DC-4c9af4e66158/README.md) | 来源或模型适配证据未完成核查 |

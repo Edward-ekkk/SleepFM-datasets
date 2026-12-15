@@ -49,8 +49,6 @@
 | [Supporting data for the thesis "Updating Evaluations through Memory Editing Approaches During Wakefulneess and Sleep"](../DC-2d03825b83e4/README.md) | 来源或模型适配证据未完成核查 |
 | [Supporting data for “Insomnia with Objective Short Sleep Duration: Is It a Unique Phenotype in Adolescents?”](../DC-2b8f9cce145f/README.md) | 来源或模型适配证据未完成核查 |
 | [Supporting data for “Sleep Variability in Youths – From Clinical Correlates to Treatment Implications”](../DC-a321494f7263/README.md) | 来源或模型适配证据未完成核查 |
-| [Supporting data for: "Insomnia and Depression in Adolescents: Mechanism of Comorbidity and Intervention"](../DC-53083901f625/README.md) | 来源或模型适配证据未完成核查 |
-| [Supporting Data for: Physiological and cardiac rhythm responses during a maximal breath-hold in a world champion freediver](../DC-cde9b99c5615/README.md) | 来源或模型适配证据未完成核查 |
 | [Swallowing safety across the lifespan: Reference FEES Data in Healthy Adults](../DC-4f0591da392a/README.md) | 来源或模型适配证据未完成核查 |
 | [SWEC iEEG Dataset](../DC-f7fa8c4dffd7/README.md) | 来源或模型适配证据未完成核查 |
 | [SWEC-ETHZ iEEG Seizure Detection Dataset for Bangalore Neuromorphic BNEW Workshop 2025](../DC-38308c0a45c7/README.md) | 来源或模型适配证据未完成核查 |
@@ -87,7 +85,6 @@
 | [The Effects of endogenous and exogenous risk factors in patients with Alzheimer's and Parkinson's diseases using clinical indexes and endophenotypes (biomarkers) as inputs to artificial intelligence](../DC-cf74bf0d6b24/README.md) | 来源或模型适配证据未完成核查 |
 | [The Future of Families and Child Wellbeing Study (FFCWS), Public Use, United States, 1998-2024 Version 6](../DC-db95e1e0b177/README.md) | 来源或模型适配证据未完成核查 |
 | [The impact of innovative integrated recreational physical activity intervention on the cognitive abilities, sleep quality and self-efficacy of sport educators](../DC-a193227b3e9c/README.md) | 来源或模型适配证据未完成核查 |
-| [The impact of laronidase treatment in otolaryngological manifestations of patients with mucopolysaccharidosis](../DC-7b89c10db497/README.md) | 来源或模型适配证据未完成核查 |
 | [THE IMPORTANCE OF MENTAL RELAXATION IN THE PRODUCTIVITY OF STUDENTS](../DC-7edf2214eeba/README.md) | 来源或模型适配证据未完成核查 |
 | [The locus coeruleus maintains core body temperature and protects against hypothermia during dexmedetomidine induced sedation.](../DC-cb7fc9245f23/README.md) | 来源或模型适配证据未完成核查 |
 | [The MCMC inference results for the model parameters of sleep EEG](../DC-83143fbfcd95/README.md) | 来源或模型适配证据未完成核查 |
@@ -100,7 +97,6 @@
 | [The RESILIENT Dataset: Multimodal Monitoring of Ageing-Related Comorbidities and Cognitive Decline](../DC-32c53ccbbbd3/README.md) | 来源或模型适配证据未完成核查 |
 | [The role of REM sleep in neural differentiation of memories in the hippocampus](../DC-b95fadb0c5b1/README.md) | 来源或模型适配证据未完成核查 |
 | [The Self-Determination and Mental Health of Youth in Residential Placement, United States, 2003 Version 1](../DC-26029fa999aa/README.md) | 来源或模型适配证据未完成核查 |
-| [The SERNA Conceptual Standard for Sleep and Memory Consolidation: Definitions, Relationships, and Theoretical Integration (SCS-SMC)](../DC-1c8777d32d75/README.md) | 来源或模型适配证据未完成核查 |
 | [The Sleep-EDF Database](../DC-745c091ccf24/README.md) | 来源或模型适配证据未完成核查 |
 | [The SPLENDID chewing detection challenge](../DC-5e9efb683374/README.md) | 来源或模型适配证据未完成核查 |
 | [The Study for Mother-Infant Sleep (The SMILE Project): Reducing postpartum insomnia in first-time mothers.](../DC-51dd62db18b6/README.md) | 来源或模型适配证据未完成核查 |
@@ -115,7 +111,6 @@
 | [Transcallosal inhibition does not influence motor recovery in subacute stroke](../DC-c06e71aaecb8/README.md) | 来源或模型适配证据未完成核查 |
 | [Transcutaneous Pacing in the Prehospital Setting: A Retrospective Cohort Study of Electrical Capture](../DC-9bcdf83a87eb/README.md) | 来源或模型适配证据未完成核查 |
 | [Transition from NREM to REM sleep](../DC-91fe9e254cda/README.md) | 来源或模型适配证据未完成核查 |
-| [Translation and cross-cultural adaptation of the pediatric sleep questionnaire (PSQ*) into Brazilian Portuguese](../DC-e8743535a2e1/README.md) | 来源或模型适配证据未完成核查 |
 | [UBFC-rPPG Dataset UBFC-rPPG Dataset](../DC-06c14d38c9c8/README.md) | 来源或模型适配证据未完成核查 |
 | [UCI dataset](../DC-291c66828099/README.md) | 来源或模型适配证据未完成核查 |
 | [UCSD Forehead Patch Sleep Validation Dataset](../github_1060507290/README.md) | 来源或模型适配证据未完成核查 |
@@ -128,7 +123,6 @@
 | [Universal Controlled Harmonics - Hyperbolic String Theory Redox (UCH-HSTR) Integrated with VAMDC Quantum Spectral Collapse Records](../DC-7bbc0a766c07/README.md) | 来源或模型适配证据未完成核查 |
 | [Unravelling the physiological and psychosocial signatures of pain by machine learning](../DC-23e588577d09/README.md) | 来源或模型适配证据未完成核查 |
 | [Untitled<b>Sleep Efficiency and Physical Capacity in Adults with Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Cross-Sectional Study</b> Item](../DC-a775036b12b0/README.md) | 来源或模型适配证据未完成核查 |
-| [Use of CPAP as an alternative to the apnea test during the determination of brain death in hypoxemic patients. Report of two cases](../DC-2693be194982/README.md) | 来源或模型适配证据未完成核查 |
 | [Using Heartfulness Meditation and Brain Entrainment to Improve Teenage Mental Wellbeing](../DC-04f936659d62/README.md) | 来源或模型适配证据未完成核查 |
 | [Validación de procesos con análisis inicial de criticidad aplicado a la obtención del principio activo policosanol (PPG)](../DC-d3c1e45653df/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation Group -- Wrist](../DC-53ab0a428a83/README.md) | 来源或模型适配证据未完成核查 |
@@ -153,4 +147,3 @@
 | [Wearable PPG Sleep Dataset and Analysis Resources](../github_1192794757/README.md) | 来源或模型适配证据未完成核查 |
 | [Weekly actigraphic recordings](../DC-7aaa5f9e3721/README.md) | 来源或模型适配证据未完成核查 |
 | [WF-PPG: A Wrist-finger Dual-Channel Dataset for Studying the Impact of Contact Pressure on PPG Morphology](../DC-92d430b3bc57/README.md) | 来源或模型适配证据未完成核查 |
-| [Wi-Fi CSI Sensing for Sleep Disturbances in the Care of Older People](../DC-9ca8e899d83a/README.md) | 来源或模型适配证据未完成核查 |

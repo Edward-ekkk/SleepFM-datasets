@@ -4,7 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [Withings real world wearables aggregated dataset (2023-2024)](../DC-c01ee2cf8324/README.md) | 来源或模型适配证据未完成核查 |
 | [wmwv/sleep_eeg](../github_72667405/README.md) | 来源或模型适配证据未完成核查 |
 | [Wrist PPG During Exercise](../DC-e3716e69d1f3/README.md) | 来源或模型适配证据未完成核查 |
 | [Wrist PPG Motion-Artifact Cleaning](../github_1381925011/README.md) | 来源或模型适配证据未完成核查 |

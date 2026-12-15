@@ -4,6 +4,13 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [巴西分布式 III 类睡眠监测系统](../DC-7a2385a7f400/README.md) | 作者报告两人合计三夜测试。呼吸信号来自心电推算，讨论部分提出另加血氧或气流。公开附件为 6 张图和 1 张表，未核到实测四路及人工事件。 |
+| [Derila Ergo 枕头介绍](../DC-701762e39d7d/README.md) | 描述为产品介绍，气流与睡眠关键词来自宣传内容，未提供临床采集方案和原始记录依据。 |
+| [Science 条目的非研究外链](../DC-fa65d5f145c9/README.md) | 描述为一般性文字及推广链接，未找到可追溯的生理信号采集或事件标注。 |
+| [黏多糖贮积症与气道文献检索](../DC-5f0fe5e591c6/README.md) | 发布的是检索策略，未提供个人 PSG 和事件标注。 |
+| [睡眠深度轨迹的二次分析软件](../DC-70f7f9dd81f2/README.md) | 开放说明以分析框架和算法代码为主，未见新采集的连续四路和配对呼吸事件。 |
+| [胃旁路术后血氧与呼吸事件汇总](../DC-2903d1bd458c/README.md) | 标题使用 Raw data，登记的 CSV 为患者级临床、用药和血氧汇总。与本库原有 97066 附件指向同一版本。 |
+| [Derila ERGO 枕头产品说明](../DC-1b4fcf93658d/README.md) | 气流关键词出现在产品说明中，未核到临床受试者信号和人工事件数据。 |
 | [A comparison of new cardiovascular endurance test using the 2-minute marching test vs. 6-minute walk test in healthy volunteers: A crossover randomized controlled trial](../DC-c9440151a46d/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | ["ICDUWB-26" Dataset for In-Car Infant Detection Using Ultra-Wideband Radar](../DC-8356b5bf4cab/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | ["MÖBIUS REM-gating analysis code (COMMSBIO-25-8788A)"](../ZENODO_MOBIUS18620608/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

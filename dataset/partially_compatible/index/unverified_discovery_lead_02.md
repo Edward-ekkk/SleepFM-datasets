@@ -69,7 +69,6 @@
 | [Bioética Contemporânea 2018](../DC-fd19b25bf93d/README.md) | 来源或模型适配证据未完成核查 |
 | [Bioética: origens e complexidade](../DC-f072c663c440/README.md) | 来源或模型适配证据未完成核查 |
 | [Blindness affects the developmental trajectory of the sleeping brain](../DC-62a0af0e1102/README.md) | 来源或模型适配证据未完成核查 |
-| [Blocker data](../DC-b684667d0b16/README.md) | 来源或模型适配证据未完成核查 |
 | [Blood pressure pattern following a combined exercise session in hypertensive older women](../DC-ae0ca92bd62d/README.md) | 来源或模型适配证据未完成核查 |
 | [bnelair/best-toolbox](../github_485506226/README.md) | 来源或模型适配证据未完成核查 |
 | [BOLD timeseries, Wake + NREM, AAL90 + BF + LC](../DC-3ce0e2ccbdcf/README.md) | 来源或模型适配证据未完成核查 |
@@ -97,7 +96,6 @@
 | [CardioWave-Portable: a portable ECG and PPG dataset for cuffless blood pressure estimation](../DC-e924fcf70174/README.md) | 来源或模型适配证据未完成核查 |
 | [Cervical Pessary Plus Progesterone for Twin Pregnancy with Short Cervix Compared to Unselected and Non-Treated Twin Pregnancy: A Historical Equivalence Cohort Study (EPM Twin Pessary Study)](../DC-ce486c85548a/README.md) | 来源或模型适配证据未完成核查 |
 | [Charting infant sleep cycle development using actigraphy: Longitudinal evidence for cycle lengthening within the first year of life from 35,000 hours of sleep](../DC-d979caeab684/README.md) | 来源或模型适配证据未完成核查 |
-| [Children's Sleep Habits Questionnaire (CSHQ) - Abbreviated/Short version](../DC-9c9a67d5aded/README.md) | 来源或模型适配证据未完成核查 |
 | [CHILL - Challenging Heartrate and Illumination rPPG](../DC-988a47df0034/README.md) | 访问或资质条件未满足 |
 | [Chir171/Eda-on-health-and-sleep-dataset](../github_1086546144/README.md) | 来源或模型适配证据未完成核查 |
 | [Chronic insomnia and bed partner actigraphy data](../DC-e0e8e5f82e3c/README.md) | 来源或模型适配证据未完成核查 |
@@ -138,7 +136,6 @@
 | [Continuous Cuffless Monitoring of Arterial Blood Pressure via Graphene Bioimpedance Tattoos](../DC-406084856d8e/README.md) | 来源或模型适配证据未完成核查 |
 | [Coregistration of simultaneous HD-EEG and intracranial EEG during single pulse intracerebral stimulation in wakefulness and sleep](../DC-9ad75123b1b0/README.md) | 来源或模型适配证据未完成核查 |
 | [CoRonavIruS health Impact Survey (CRISIS)](../DC-6d123c526ef6/README.md) | 来源或模型适配证据未完成核查 |
-| [Correlates of Health Behaviors and Outcomes among U.S. Latinx Adults](../DC-1ff34eb26173/README.md) | 来源或模型适配证据未完成核查 |
 | [Correlation of sleep quality with fatigue and disease activity among patients with primary Sjögren’s syndrome: a cross-sectional study](../DC-d146ce4fc9ae/README.md) | 来源或模型适配证据未完成核查 |
 | [Correlational analysis of ECG & CGM](../DC-3af24a7c6a7c/README.md) | 来源或模型适配证据未完成核查 |
 | [Cortical astrocytes independently regulate sleep depth and duration via separate GPCR pathways](../DC-e150f9d24fcf/README.md) | 来源或模型适配证据未完成核查 |
@@ -148,7 +145,6 @@
 | [CRAVE_motivation states_physical activity_circadian analysis](../DC-bfb2223a3fe7/README.md) | 来源或模型适配证据未完成核查 |
 | [Cross-subject Cognitive State Evaluation in Aviation Multi-Task Scenarios](../DC-6ea638a959d3/README.md) | 来源或模型适配证据未完成核查 |
 | [cse6250-sleep-study](../github_161674694/README.md) | 来源或模型适配证据未完成核查 |
-| [CSL Pulse Oximetry Artifact Labels](../DC-1f2127897597/README.md) | 来源或模型适配证据未完成核查 |
 | [CST-CReST longitudinal dataset](../DC-9b2d19c12fa1/README.md) | 来源或模型适配证据未完成核查 |
 | [Cuff-less Blood Pressure Measurement based on Four-wavelength PPG Signals](../DC-5bb74e473814/README.md) | 来源或模型适配证据未完成核查 |
 | [Customer Purchase Prediction](../github_984841379/README.md) | 来源或模型适配证据未完成核查 |

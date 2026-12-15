@@ -62,7 +62,6 @@
 | [Effects of photobiostimulation in the treatment of post-herpetic neuralgia: a case report](../DC-5583b85cae0b/README.md) | 来源或模型适配证据未完成核查 |
 | [Effects of rescue analgesia with transversus abdominis plane block on pain and oxygenantion after abdominal surgery: a randomized controlled trial](../DC-7165bed840a8/README.md) | 来源或模型适配证据未完成核查 |
 | [Effects of targeted memory reactivation on cortical networks](../DC-c1045161483f/README.md) | 访问或资质条件未满足 |
-| [Efficacy and safety of fluticasone propionate nasal spray in treatment ofadenoidal hypertrophic snoring in children](../DC-00410538d448/README.md) | 来源或模型适配证据未完成核查 |
 | [Electrocardiogram Procedures](../DC-a74d5f690187/README.md) | 来源或模型适配证据未完成核查 |
 | [Electrophysiological signatures underlying variability in human memory consolidation: raw intracranial EEG (learning and sleep TMR)](../DC-b3e51fb9fb14/README.md) | 来源或模型适配证据未完成核查 |
 | [EmoEEG-MC: A Multi-Context Emotional EEG Dataset for Cross-Context Emotion Decoding](../DC-0dc6588631fd/README.md) | 来源或模型适配证据未完成核查 |
@@ -78,7 +77,6 @@
 | [Equivalent Low Altitude Building Improves Physiological Adaptation at High Altitude](../DC-8d2eccc2da93/README.md) | 来源或模型适配证据未完成核查 |
 | [Erratum: The Effect of <b><i>IGF2BP2</i></b> Gene Polymorphisms on Pioglitazone Response in Chinese Type 2 Diabetes Patients](../DC-a011b1ba53f4/README.md) | 来源或模型适配证据未完成核查 |
 | [ESCORT Synthetic FHIR R4 Dataset: 500 European Chronic-Care Patients with Risk Tiers and Wearable Time-Series](../DC-d62b999be01f/README.md) | 来源或模型适配证据未完成核查 |
-| [Evaluation of a biochemical process to minimize snoring with ambroxol & bromhexine in comparison with their performance in non OSA Bangladeshi patients](../DC-879d7395645a/README.md) | 来源或模型适配证据未完成核查 |
 | [Evaluation of cardiovascular and cerebrovascular control mechanisms in postural orthostatic tachycardia syndrome via conditional transfer entropy the impact of the respiratory signal type](../DC-03ab15584149/README.md) | 访问或资质条件未满足 |
 | [Evaluation of independent component analysis algorithms for artifact removal in photoplethysmographic signals](../DC-8288bd85e8cf/README.md) | 来源或模型适配证据未完成核查 |
 | [Evaluation of the effect of melatonin in patients with Burning mouth syndrome: a double-blind, placebo-controlled randomized clinical trial](../DC-1aa3815b299a/README.md) | 来源或模型适配证据未完成核查 |
@@ -95,9 +93,7 @@
 | [Eye Movement](../DC-1ed555eb0d73/README.md) | 来源或模型适配证据未完成核查 |
 | [Factors associated with overweight and abdominal obesity in Brazilian school-aged children: a comprehensive approach](../DC-ad9a2fa6dd84/README.md) | 来源或模型适配证据未完成核查 |
 | [Falach-2024-annotated-10.1038/s41597-024-04187-y](../DC-522b2917fa81/README.md) | 来源或模型适配证据未完成核查 |
-| [Feasibility and preliminary efficacy for morning bright light therapy to improve sleep and plasma biomarkers in US Veterans with TBI. A prospective, open-label, single-arm trial](../DC-f71c75ed9df0/README.md) | 来源或模型适配证据未完成核查 |
 | [FechL/ApneaECG-filtering](../github_1193613775/README.md) | 来源或模型适配证据未完成核查 |
-| [FETAL DISTRESS AND NEONATAL ASPHYXIA: DIAGNOSTIC METHODS, TREATMENT PRINCIPLES, COMPLICATIONS, AND NEONATAL RESUSCITATION PRINCIPLES](../DC-e3cac8d71ec3/README.md) | 来源或模型适配证据未完成核查 |
 | [Few-qubit quantum encoding of voice, ECG, PPG and EEG: supporting synthetic datasets and analysis results](../DC-6004c7d52c38/README.md) | 访问或资质条件未满足 |
 | [Fig 2 – figure supplement 1: Discrimination of active and quiet wake](../DC-e1756f43e969/README.md) | 来源或模型适配证据未完成核查 |
 | [Fig 2: Real time behavioral classification](../DC-cfa1d1b42f8a/README.md) | 来源或模型适配证据未完成核查 |

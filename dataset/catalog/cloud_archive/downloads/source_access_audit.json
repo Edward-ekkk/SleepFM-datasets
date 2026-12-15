@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 138,
+  "source_count": 140,
   "entry_counts": {
-    "original_file": 67,
+    "original_file": 68,
     "published_attachment": 50,
-    "processed_file": 16,
+    "processed_file": 17,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 110,
+  "preferred_urls_not_previously_in_source_readme": 112,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -3503,6 +3503,95 @@
       "other_checked_links": [],
       "provider_reference": "https://data.mendeley.com/datasets/smfczbwgwj/2",
       "project_pointer": "dataset/catalog/two_tier/round091/attachments.json"
+    },
+    {
+      "source_id": "DC-0b47caa80147",
+      "readme": "dataset/partially_compatible/DC-0b47caa80147/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "五设备同步记录的胸腹带与血氧",
+      "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x001_SOT.edf",
+      "access_check": {
+        "status": 200,
+        "format": "EDF+C",
+        "bytes": 28722798,
+        "sha256": "383185c55bef1ff0b62efa1e1826d79cffe32595700e10802462fcf8ae188383"
+      },
+      "scope": "13 组清醒实验，实测双带和血氧，可定位血氧零值段。缺少实测气流和睡眠呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "raw_data/x001_HX.edf",
+          "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/raw_data/x001_HX.edf",
+          "check": {
+            "status": 200,
+            "format": "edf",
+            "bytes": 5375652,
+            "sha256": "a2beb34bbcc4931add11c9880d80a14f9ad8c6a9575bdae368f72a70fc3bdbf1"
+          }
+        },
+        {
+          "label": "generated_data/x001.hea",
+          "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.hea",
+          "check": {
+            "status": 200,
+            "format": "hea",
+            "bytes": 3167,
+            "sha256": "2f416e6e144996403dd303bb5e2f7852dd2bc72cd1b7dfa1c6fe58254ad62a44"
+          }
+        },
+        {
+          "label": "generated_data/x001.dat",
+          "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.dat",
+          "check": {
+            "status": 200,
+            "format": "dat",
+            "bytes": 52909568,
+            "sha256": "d3ed9a0857d5e73bb9e15fc49f7ccc1f3b764e8a4bf6d6e5b2bf1d813c983d92"
+          }
+        },
+        {
+          "label": "generated_data/x001.atr",
+          "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.atr",
+          "check": {
+            "status": 200,
+            "format": "atr",
+            "bytes": 7918,
+            "sha256": "faaf5721c4ffa3dd80964c4db289014ba32ebf1fcbfbab2600b8126e399aef49"
+          }
+        },
+        {
+          "label": "generated_data/x001.aux",
+          "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/generated_data/x001.aux",
+          "check": {
+            "status": 200,
+            "format": "aux",
+            "bytes": 174,
+            "sha256": "82e183ddd5557c53b133951b44980a8610c7f73836a4a459997560b7b46b9e52"
+          }
+        }
+      ],
+      "provider_reference": "https://physionet.org/content/simultaneous-measurements/1.0.2/",
+      "project_pointer": "dataset/catalog/two_tier/round093/verified_files.json"
+    },
+    {
+      "source_id": "DC-c01ee2cf8324",
+      "readme": "dataset/partially_compatible/DC-c01ee2cf8324/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "Withings 穿戴设备的分组睡眠与夜间心率统计",
+      "url": "https://zenodo.org/api/records/18254262/files/Table_1_summary_measure_V002.xlsx/content",
+      "access_check": {
+        "status": 200,
+        "format": "XLSX",
+        "bytes": 229532,
+        "sha256": "3c34d6736cf45edf218de091a11950b7cfc578eb6cc4a3831f08606c90d39cb8"
+      },
+      "scope": "公开工作簿提供分组统计，缺少按人和时间排列的连续 PSG、气流及人工事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/18254262",
+      "project_pointer": "dataset/catalog/two_tier/round093/withings.json"
     }
   ],
   "incremental_review": {
@@ -3574,5 +3663,14 @@
       "SPECTRAL_ENTROPY_RESP_STATS"
     ],
     "scope": "Three existing Mendeley study entries with checked tables. No additional clinical record claimed."
+  },
+  "round093": {
+    "date": "2026-12-15",
+    "prior_index_commit": "8952b99eb0d47905af31f2b8be1bf488ca11a8b0",
+    "new_source_access_entries": [
+      "DC-0b47caa80147",
+      "DC-c01ee2cf8324"
+    ],
+    "scope": "Previously registered leads. One simultaneous multi-device study and one grouped table. No new supervised night."
   }
 }

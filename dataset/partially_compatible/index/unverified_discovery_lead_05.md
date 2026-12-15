@@ -33,10 +33,8 @@
 | [IMVIA-NIR IMVIA-NIR](../DC-0e1d61eb43b1/README.md) | 来源或模型适配证据未完成核查 |
 | [Incidence and associated factors for hypotension after spinal anesthesia during cesarean section at Gandhi Memorial Hospital Addis Ababa, Ethiopia](../DC-02aee7d31a39/README.md) | 来源或模型适配证据未完成核查 |
 | [Individual, family, school and neighborhood predictors related to different levels of physical activity in adolescents: a cross-sectional study.](../DC-523bbb99eb3c/README.md) | 来源或模型适配证据未完成核查 |
-| [Inflammatory markers in palatine tonsils of children with obstructive sleep apnea syndrome](../DC-bd2a5c6aa88a/README.md) | 来源或模型适配证据未完成核查 |
 | [Influence of antihypertensive pharmacological treatment on the acute cardiovascular responses to the resistance exercise in hypertensive middle-aged women](../DC-898113798a3a/README.md) | 来源或模型适配证据未完成核查 |
 | [Information and questionnaire associated with GENEActiv accelerometer files collected in Vanuatu during FALAH project (non-anonymized information)](../DC-b37e18dec8d5/README.md) | 访问或资质条件未满足 |
-| [Insulin resistance is associated with Sfrp5 in obstructive sleep apnea,](../DC-39aa6d30ea9d/README.md) | 来源或模型适配证据未完成核查 |
 | [Integration of Vector and Human Behavior in Residual Malaria in Rural Communities in the Peruvian Amazon (2022)](../DC-ab51f53aaf65/README.md) | 来源或模型适配证据未完成核查 |
 | [Interactions with voice assistants](../DC-bd7bd5215e4d/README.md) | 来源或模型适配证据未完成核查 |
 | [interictal iEEG during slow-wave sleep with HFO markings](../DC-2d3627009019/README.md) | 来源或模型适配证据未完成核查 |
@@ -45,9 +43,7 @@
 | [Interstitial cortisol measurements aligned by wake time, healthy volunteers](../DC-4a399d9dfa59/README.md) | 来源或模型适配证据未完成核查 |
 | [Investigating the Effects of Long-term Isolation and Confinement on Sleep Quality,...](../DC-a8549f74bb9b/README.md) | 来源或模型适配证据未完成核查 |
 | [IoBT-VISTEC/MetaSleepLearner](../github_311717091/README.md) | 来源或模型适配证据未完成核查 |
-| [Is ankyloglossia associated with obstructive sleep apnea?](../DC-83abbe62e67c/README.md) | 来源或模型适配证据未完成核查 |
 | [Is disruption of sleep quality a consequence of severe Covid-19 infection? A case-series examination](../DC-50acf6014ad6/README.md) | 来源或模型适配证据未完成核查 |
-| [Is there a relationship between tonsil volume and the success of pharyngeal surgery among adult patients with obstructive sleep apnea?](../DC-11872f5f3703/README.md) | 来源或模型适配证据未完成核查 |
 | [ISABELA Sleep Analysis with federated learning](../github_696490318/README.md) | 来源或模型适配证据未完成核查 |
 | [Kulturbedürfnisse 1990 Culture Needs 1990](../DC-cde5ac642960/README.md) | 来源或模型适配证据未完成核查 |
 | [Kumral et al., 2023](../DC-791a28776dba/README.md) | 来源或模型适配证据未完成核查 |
@@ -55,7 +51,6 @@
 | [Labeled Raw PPG Signals Measured Using Wearable Sensor-kit](../DC-eb49a7f1d371/README.md) | 来源或模型适配证据未完成核查 |
 | [Late-onset focal epilepsy: electroclinical features and prognostic role of leukoaraiosis](../DC-ff5b6627f6ad/README.md) | 访问或资质条件未满足 |
 | [Learning with Incomplete Labels of Multisource Datasets for ECG Classification](../github_695717148/README.md) | 来源或模型适配证据未完成核查 |
-| [LEIGH SYNDROME: A CASE REPORT WITH A MITOCHONDRIAL DNA MUTATION](../DC-78962633a97d/README.md) | 来源或模型适配证据未完成核查 |
 | [LENS: Lifespan and Sleep-Stage-Resolved Normative EEG Background Slowing - Data and Code](../DC-3b8487498f38/README.md) | 来源或模型适配证据未完成核查 |
 | [Leveraging Natural Language Processing for mHealth Development - A Component-Based Approach Using Nursing Taxonomies](../DC-51d61a93b65e/README.md) | 来源或模型适配证据未完成核查 |
 | [LG-MIAR](../DC-f59e781f82b0/README.md) | 访问或资质条件未满足 |
@@ -70,7 +65,6 @@
 | [Loneliness and well-being in Finnish immigrants: A multimodal dataset from wearables and passive data collection](../DC-818ecff4349f/README.md) | 来源或模型适配证据未完成核查 |
 | [Long-Term Follow-Up Data of 3,060 COVID-19 Recovered Patients in Kurdistan, Iraq: A One-Year Post-Recovery Study](../DC-0ea2acf87c00/README.md) | 来源或模型适配证据未完成核查 |
 | [Long-term stability and blood pressure change tracking with a cuffless wearable device in hypertensive patients](../DC-231df3cbec89/README.md) | 来源或模型适配证据未完成核查 |
-| [Long-term stability of physiological signals within fluctuations of brain state under urethane anesthesia](../DC-b055fad174f0/README.md) | 来源或模型适配证据未完成核查 |
 | [Longitudinal Digital Phenotypes of Wearable Sleep-Tracking: Prospective Negative Discordance Exposure, Repeat-Viewing Patterns, and Sleep-Related Worry](../DC-ed6193993e8f/README.md) | 来源或模型适配证据未完成核查 |
 | [Longitudinal study of light exposure, sleep, rest-activity rhythms, alertness and cognitive function among adults with stable heart failure](../DC-f8488081e07c/README.md) | 来源或模型适配证据未完成核查 |
 | [Longitudinal Wearable Physiological Dataset of Elderly Individuals](../DC-80afc9f59f57/README.md) | 来源或模型适配证据未完成核查 |
@@ -79,7 +73,6 @@
 | [M-Pilot: Personalised Health Biomedical dataset](../DC-debe29b72890/README.md) | 来源或模型适配证据未完成核查 |
 | [mah533/Augmentation-of-ECG-Training-Dataset-with-CGAN](../github_451655647/README.md) | 来源或模型适配证据未完成核查 |
 | [manD 1.0](../DC-dc272a58342d/README.md) | 来源或模型适配证据未完成核查 |
-| [Mandibular protrusion device ? users AHI, sleep efficiency, REM sleep and oxigenation](../DC-08eda0229c35/README.md) | 来源或模型适配证据未完成核查 |
 | [manhph2211/PulseLM](../github_1154623054/README.md) | 来源或模型适配证据未完成核查 |
 | [Manifold Learning Approaches for Characterizing Photoplethysmographic Signals](../github_826391536/README.md) | 来源或模型适配证据未完成核查 |
 | [Mapping Sleep-Promoting Volatiles in Aromatic Plants with Machine Learning: A Comprehensive Survey of 2,300 Molecules](../DC-579ba120ea2a/README.md) | 来源或模型适配证据未完成核查 |
@@ -95,9 +88,7 @@
 | [Meijer et al Layer 6b mediates state-dependent changes in brain activity and effects of orexin on waking and sleep - ANALYSIS FILES](../DC-ef16e6299d24/README.md) | 来源或模型适配证据未完成核查 |
 | [Meijer et al Layer 6b mediates state-dependent changes in brain activity and effects of orexin on waking and sleep - EEG SPECTRA](../DC-a3be307e6330/README.md) | 来源或模型适配证据未完成核查 |
 | [Meijer et al Layer 6b mediates state-dependent changes in brain activity and effects of orexin on waking and sleep - VIGILANCE STATE ANNOTATION](../DC-ad90c98d9cee/README.md) | 来源或模型适配证据未完成核查 |
-| [Melanin-concentrating hormone regulates the hypercapnic chemoreflex by acting in the lateral hypothalamic area](../DC-144b05b1be38/README.md) | 来源或模型适配证据未完成核查 |
 | [MELATONIN AND SLEEP: HORMONAL REGULATION OF THE SLEEP-WAKE CYCLE AND ITS IMPORTANCE FOR HUMAN HEALTH](../DC-f133f3bfad5a/README.md) | 来源或模型适配证据未完成核查 |
-| [Memory Consolidation in Typical and Atypical Development, 2016-2021](../DC-797e610c2e1e/README.md) | 来源或模型适配证据未完成核查 |
 | [Mensen/swa-matlab](../github_18222948/README.md) | 来源或模型适配证据未完成核查 |
 | [Menstrual variations of sleep-wake rhythms in healthy women](../DC-539d992966a0/README.md) | 来源或模型适配证据未完成核查 |
 | [Mental health and digital games: A comprehensive qualitative review](../DC-782831e90a8b/README.md) | 来源或模型适配证据未完成核查 |
@@ -132,7 +123,6 @@
 | [MPCNN-Sleep-Apnea](../github_716410738/README.md) | 来源或模型适配证据未完成核查 |
 | [MPU-rPPG Sample Dataset](../DC-85512bc2da1d/README.md) | 来源或模型适配证据未完成核查 |
 | [MSSV EEG Analysis Pipeline with M365 Copilot Integration](../github_1293528016/README.md) | 来源或模型适配证据未完成核查 |
-| [Mucopolysaccharidoses and airways (Search strategies) Mucopolysaccharidoses et voies respiratoires (Stratégies de recherches)](../DC-5f0fe5e591c6/README.md) | 来源或模型适配证据未完成核查 |
 | [multi-resolution_fusion_sleep-apnea](../github_401317456/README.md) | 来源或模型适配证据未完成核查 |
 | [Multi-Sensor Medical IoT](../DC-b53c1c8e72de/README.md) | 来源或模型适配证据未完成核查 |
 | [Multi-site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-site Wearables](../github_1228496715/README.md) | 来源或模型适配证据未完成核查 |
