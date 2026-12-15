@@ -9,7 +9,6 @@
 | [日本实验室志愿者 PSG 与腕式设备队列](../JAPAN_VOLUNTEER_PSG_WEARABLE_318/README.md) | 318 夜有人工分期和觉醒评分，作者明确这组没有评分呼吸事件；原件获取受限。 |
 | ["Demographic Profile of surgical approaches to Obstructive Sleep Apnea in the United States from 2004 to 2020: a descriptive study"](../OSF_H235F/README.md) | 来源或模型适配证据未完成核查 |
 | [06-aakash-06/sudosleep](../GITHUB-06-aakash-06_sudosleep/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [1000-case adult PSG respiratory-scoring study](../SAGE_PARK1000_REQUEST_ONLY/README.md) | 来源或模型适配证据未完成核查 |
 | [101-nights longitudinal sleep and dream study](../NATHALIE_101_NIGHTS/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [16S rRNA-based gut microbiome data of children with obstructive sleep apnea from Taiwan](../FIGSHARE_SOURCE_22775159/README.md) | 来源或模型适配证据未完成核查 |
 | [17jnares/eeg-sleep-stage-classification](../SOURCE_17jnares_eeg-sleep-stage-classification/README.md) | 包含别名/重复发布，不能计新增记录 |

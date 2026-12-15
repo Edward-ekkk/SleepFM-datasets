@@ -57,7 +57,6 @@
 | [Polysomnographic titration of non-invasive ventilation in motor neurone disease (3TLA) - A Multi-centre Randomised Controlled Tr](../PRIMARY-3TLA_31856797/README.md) | 来源或模型适配证据未完成核查 |
 | [Polysomnography data with slow-wave sleep suppression during night sleep](../SWS_SUPPRESSION/README.md) | 来源或模型适配证据未完成核查 |
 | [Polysomnography harmonization schemes: A multi-institutional sleep research resource](../PLOS_HARMONIZED_PSG_0361116/README.md) | 来源或模型适配证据未完成核查 |
-| [Polysomnography validation of SANSA to detect obstructive sleep apnea](../PRIMARY262_SANSA_NCT06070389/README.md) | 来源或模型适配证据未完成核查 |
 | [Polysonographic changes in obese patients with indication of bariatric surgery](../FIGSHARE-19961991/README.md) | 来源或模型适配证据未完成核查 |
 | [PoorvaTi/MDSS](../GITHUB-PoorvaTi_MDSS/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Positive Airway Pressure and Mask Factors Affecting Adherence in Patients with Obstructive Sleep Apnea](../DATAVERSE_6T6MLB/README.md) | 访问或资质条件未满足 |

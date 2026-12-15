@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 131,
+  "source_count": 133,
   "entry_counts": {
     "original_file": 66,
-    "published_attachment": 46,
+    "published_attachment": 48,
     "processed_file": 14,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 103,
+  "preferred_urls_not_previously_in_source_readme": 105,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -3339,6 +3339,44 @@
       ],
       "provider_reference": "https://github.com/nicholasohjj/cpap/tree/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/",
       "project_pointer": "dataset/catalog/two_tier/round086/cpap.json"
+    },
+    {
+      "source_id": "PRIMARY262_SANSA_NCT06070389",
+      "readme": "dataset/partially_compatible/PRIMARY262_SANSA_NCT06070389/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "SANSA 的 AHI 和总睡眠时间汇总表",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12206633.1/Table_1.docx",
+      "access_check": {
+        "status": 200,
+        "format": "docx",
+        "bytes": 58659,
+        "sha256_complete": "1708494a41bc64f467f451f85990e71bde792b641666dbbab0b8c4803f7e3812"
+      },
+      "scope": "只有不同入排条件下的汇总结果，待原始 PSG 和人工事件表。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1592690/full",
+      "project_pointer": "dataset/catalog/two_tier/round088/discovery.json"
+    },
+    {
+      "source_id": "SAGE_PARK1000_REQUEST_ONLY",
+      "readme": "dataset/partially_compatible/SAGE_PARK1000_REQUEST_ONLY/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "Park 研究的三名人工评分者对照表",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11489947.1/sj-docx-1-dhj-10.1177_20552076241291707.docx",
+      "access_check": {
+        "status": 200,
+        "format": "docx",
+        "bytes": 20505,
+        "sha256_complete": "c81bee257870766426e3957c32fac254d3c7d54eff49cf3e445cc5ddd7e96769"
+      },
+      "scope": "只有评分者与算法的 AHI 及总睡眠时间汇总。原始记录需联系作者。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://journals.sagepub.com/doi/full/10.1177/20552076241291707",
+      "project_pointer": "dataset/catalog/two_tier/round088/discovery.json"
     }
   ],
   "incremental_review": {
@@ -3375,5 +3413,14 @@
     ],
     "prior_index_commit": "7eaf3a11ee6bfce3e74654a80de97182af9e5ec2",
     "scope": "One additional device example only. The four publication-only sources have no matching waveform/score release. The first 130 entries were preserved."
+  },
+  "round088": {
+    "date": "2026-12-15",
+    "prior_index_commit": "98d8b8188ccf728626b018f68f90b0ef8dc77b2c",
+    "new_source_access_entries": [
+      "PRIMARY262_SANSA_NCT06070389",
+      "SAGE_PARK1000_REQUEST_ONLY"
+    ],
+    "scope": "Two newly linked DOCX attachments of existing studies. No new raw recordings."
   }
 }

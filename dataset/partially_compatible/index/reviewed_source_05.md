@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [慢性心衰成人家庭监测与同夜 Nox-T3 和 PSG 对照](../CHF_HSAT_PENN_PKU_NOX_T3/README.md) | 实验室 PSG 明确同夜双气流。未找到免申请的原波形和逐次技师评分文件。 |
 | [鼻内氟替卡松研究的鼻压与热敏评分](../FLUTICASONE_DUAL_AIRFLOW_PSG/README.md) | 可用于核对两种气流传感器在评分中的分工。未见可下载的原始波形和逐次事件表。 |
 | [儿童鼻腔通畅度与口面特征研究](../NASAL_PATENCY_CHILDREN_123/README.md) | 儿童鼻腔通畅度资料，仅作测量方法参考，排除出成人整夜任务。 |
 | [儿童过敏性鼻炎与睡眠习惯问卷](../RHINITIS_SLEEP_QUESTIONNAIRE_167/README.md) | 问卷与鼻通气测量，排除出成人整夜任务。 |

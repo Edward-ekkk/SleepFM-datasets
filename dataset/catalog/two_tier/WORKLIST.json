@@ -25,19 +25,19 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round087/README.md"
+      "evidence": "round088/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round087/README.md"
+      "evidence": "round088/README.md"
     },
     {
       "id": "close_full_admission_audit",
       "status": "DEFERRED_TO_RECORD_ADMISSION",
-      "action": "第 2 批 7 对的所有既有未决时移补充核查无相似候选，主判据仍未通过。接续首批 5 对公开比较与剩余参考回执。训练资料只用于核对已用参考，已有 472 夜气流替换和缺失批次的复核保持独立。",
-      "latest_evidence": "round087/README.md"
+      "action": "首批五对和第二批七对原连续性条件均未通过。首批 573 个时移存在共同缺失，保留未决。核对其余批次与实际使用的训练输入差异，472 夜的气流替换另核。",
+      "latest_evidence": "round088/README.md"
     },
     {
       "id": "acquisition_condition_evaluation",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round087/SUMMARY.json",
+  "current_round": "round088/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round087/SUMMARY.json",
+  "latest_completed_round": "round088/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "从多语言学位论文、大学临床数据仓储和厂商开放样例检查原件目录。优先成人同夜双气流和真实掉线或削顶的四通道与人工评分配套文件。版本、图件和只含问卷的来源已登记，等新增文件再查。",
+      "action": "优先检查新的设备样例、学位论文及医院开放文件清单，定向找可直接取得的带技师评分的整夜原件。核实是否有鼻压和热敏共录或可定位故障区间。已核实为汇总表或需索取的条目等新增材料再查。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round087/README.md",
+      "latest_evidence": "round088/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -79,16 +79,17 @@
       "institution_file_index_checkpoint": "round078/repositories.json",
       "unmapped_parent_results": "round078/unmatched_parent_review.json",
       "lower_priority_partial_only_doi": "10.7910/DVN/RWM03Y",
-      "screening_queries": "round087/discovery.json"
+      "screening_queries": "round088/discovery.json"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "优先找分列暂停与低通气评分传感器的开放配对数据，核实原始事件起止。已登记鼻压与热敏研究的论文依据。",
-      "latest_evidence": "round087/README.md",
+      "action": "优先检查新的设备样例、学位论文及医院开放文件清单，定向找可直接取得的带技师评分的整夜原件。核实是否有鼻压和热敏共录或可定位故障区间。已核实为汇总表或需索取的条目等新增材料再查。",
+      "latest_evidence": "round088/README.md",
       "source_sensor_reference": "round072/README.md",
-      "latest_attachment_check": "round086/evidence.json"
+      "latest_attachment_check": "round086/evidence.json",
+      "screening_queries": "round088/discovery.json"
     },
     {
       "priority": 3,
@@ -106,8 +107,8 @@
         "flow_replacement": 472
       },
       "pending_thermal_source_comparison": "round082/check_fit_reference_join.py",
-      "supplemental_public_comparison": "round087/README.md",
-      "next_public_comparison": "核查首批 5 对记录在 19,225 次时移中的不同位置。只在输入散列一致且查询端有限的范围使用缺失上界。未达到主判据的保留。"
+      "supplemental_public_comparison": "round088/README.md",
+      "next_public_comparison": "核查其余参考结果是否有原始时移与归档散列。首批 573 个时移需新增上游观测或身份依据，避免对相同数据反复补值。"
     },
     {
       "priority": 4,
@@ -139,7 +140,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round087/SUMMARY.json",
+  "latest_checkpoint": "round088/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

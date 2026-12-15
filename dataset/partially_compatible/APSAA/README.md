@@ -100,3 +100,7 @@
 ## 2026-12-15 版本身份核对
 
 [DataCite 关联记录](https://api.datacite.org/dois/10.5281/zenodo.14096541)将所登记的版本 10.5281/zenodo.14096541 标为 10.5281/zenodo.14096540 的一个版本。父 DOI 不单独计入新数据集或原始夜。[核查记录](../../catalog/two_tier/round087/discovery.json)
+
+## 2026-12-15 首批五对参考比较
+
+20211005C 与 SN1_SleepStages 的 801 个不同时移均未达到单路 0.95 上界。严格准入仍需连续有效片段与完整训练集去重。[补充计算和未决范围](../../catalog/two_tier/round088/README.md)
