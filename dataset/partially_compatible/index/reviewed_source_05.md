@@ -4,6 +4,12 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Johns Hopkins 同步 WatchPAT 与 Embla 双气流 PSG](../JHU_EMBLA_WATCHPAT_SYNC/README.md) | 采集配置与人工事件方向匹配，未找到免申请逐夜材料。 |
+| [中国成人问卷筛查模型与 4,036 人 PSG 研究](../CN_GBM_SCREEN_PSG4036/README.md) | 论文研究规模大，尚未核实公开下载地址及开放文件范围。 |
+| [深圳市人民医院 OPPO Watch 与 Alice 6 同夜监测](../SHENZHEN_OPPO_ALICE6/README.md) | 可用于比较采集方案，不能用招募人数推算可用原始夜。 |
+| [COPD 患者 Alice 6 与 ApneaLink Plus 同夜对照](../COPD_ALICE6_APNEALINK_PLUS/README.md) | 同夜设备差异明确，未确认开放整夜标注和波形。 |
+| [居家 Embletta MPR 与 AcuPebble 呼吸努力对照](../EMBLETTA_ACUPEBBLE_HOME150/README.md) | 有真实信号无效的统计证据，未取得故障原始波形或事件。 |
+| [明尼阿波利斯智能床与 SomnoStar 双气流对照](../LAKELAND_SOMNOSTAR_BED/README.md) | 采集设备明确，未见免申请整夜原件和人工事件。 |
 | [bigsasi 读取示例中的四通道与 XML 呼吸事件](../BIGSASI_READ_PSG_EXAMPLE/README.md) | 来源和研究再使用许可未明确。单列为待溯源示例，不作独立原始夜。 |
 | [中日友好医院慢性血栓栓塞性肺病双气流 PSG](../CJFH_CTEPD_DUAL_AIRFLOW/README.md) | 采集方案符合四路和双气流的检索条件，未开放直接下载。 |
 | [苏州市第五人民医院尘肺患者 Nox-T3 整夜监测](../SUZHOU_NOX_T3_PNEUMOCONIOSIS/README.md) | 有便携四路与人工核验说明，缺公开原件。 |

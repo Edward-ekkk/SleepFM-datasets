@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 210,
+  "source_count": 213,
   "entry_counts": {
     "original_file": 87,
-    "published_attachment": 90,
+    "published_attachment": 93,
     "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 182,
+  "preferred_urls_not_previously_in_source_readme": 185,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -5875,6 +5875,63 @@
       "other_checked_links": [],
       "provider_reference": "https://github.com/bigsasi/arousals-detection/tree/7034ef739e0d34e5a8b1e0bed0f6ec8d2ab7624b/DemoFiles",
       "project_pointer": "dataset/catalog/two_tier/round107/downloads.json"
+    },
+    {
+      "source_id": "BEIJING_PLA_GT2_PSG",
+      "readme": "dataset/partially_compatible/BEIJING_PLA_GT2_PSG/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "北京解放军总医院 GT2 与 PSG、居家监测的对照研究",
+      "url": "https://www.dovepress.com/get_supplementary_file.php?f=323286.docx",
+      "access_check": {
+        "status": 200,
+        "format": "DOCX",
+        "bytes": 16261,
+        "sha256_complete": "c562a9dc56b1722c8f1e64e66a197dfe0afc7943b3853a1b33dcfedbf07f3e89"
+      },
+      "scope": "有同夜双气流和人工判读的研究说明，公开附件是混淆矩阵和计算公式。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.2147/NSS.S323286",
+      "project_pointer": "dataset/catalog/two_tier/round108/downloads.json"
+    },
+    {
+      "source_id": "NORWAY_HUNT4_TASC",
+      "readme": "dataset/partially_compatible/NORWAY_HUNT4_TASC/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "挪威 HUNT4 的单夜 PSG 与两套低通气判读规则",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11222008.1/1242505.f1.docx",
+      "access_check": {
+        "status": 200,
+        "format": "DOCX",
+        "bytes": 53256,
+        "sha256_complete": "9c0372151015fcc24c9b44f04370cf1d25ed76811866819dcf380f5f502af34b"
+      },
+      "scope": "84 人有完整 PSG 分析。逐夜文件需要向作者申请，附件是问卷和汇总。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1155/2024/1242505",
+      "project_pointer": "dataset/catalog/two_tier/round108/downloads.json"
+    },
+    {
+      "source_id": "FIGSHARE_SOURCE_26605960",
+      "readme": "dataset/partially_compatible/FIGSHARE_SOURCE_26605960/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "瑞士巴塞尔 PAT 筛查与后续 PSG 对照表",
+      "url": "https://ndownloader.figshare.com/files/48433891",
+      "access_check": {
+        "status": 200,
+        "format": "DOCX",
+        "bytes": 21236,
+        "sha256_complete": "2312a1ec5e56c3ead28989c13f9c446700823d15a626448741df6eca7affb24b"
+      },
+      "scope": "已取得 3 张诊断和分组统计表。两次检查可相隔三个月，不能当作同夜验证。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.26605960.v1",
+      "project_pointer": "dataset/catalog/two_tier/round108/downloads.json"
     }
   ],
   "incremental_review": {
@@ -6109,5 +6166,15 @@
       "BIGSASI_AROUSAL_STAGING"
     ],
     "scope": "One timing fixture with three non-respiratory channels and accompanying stage annotations."
+  },
+  "round108": {
+    "date": "2026-12-16",
+    "prior_index_commit": "641ae8eb70b7c0b3d683d3240b3b6177fcd99c13",
+    "new_source_access_entries": [
+      "BEIJING_PLA_GT2_PSG",
+      "NORWAY_HUNT4_TASC",
+      "FIGSHARE_SOURCE_26605960"
+    ],
+    "scope": "Two newly identified studies and a previously registered supplement. Three DOCX files with aggregate tables only."
   }
 }

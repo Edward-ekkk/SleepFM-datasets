@@ -2,9 +2,11 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,096 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,104 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[第 107 批公开来源去重进度](../catalog/two_tier/round107/README.md) · 1,108 条历史候选中，640 条已核对原比对回执。其中 604 条既未触发告警，也未发现不可比时移，36 条仍有待核项。另有 468 条等待核对。严格准入仍为 0/2,000 条。[逐条清单](../catalog/two_tier/round107/progress.csv) · [210 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+[第 108 批双气流论文与反向信号复核](../catalog/two_tier/round108/README.md) · 新增 8 项来源说明，取得 3 份研究附件，其中 1 份补入旧条目。没有新增可做事件监督的整夜原件。合并反向核查后，5 对告警涉及 3 条候选，仍待核对。[最新逐条清单](../catalog/two_tier/round108/progress.csv) · [213 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+
+[第 107 批公开来源去重进度](../catalog/two_tier/round107/README.md) · 1,108 条历史候选中，640 条已核对原比对回执。其中 604 条既未触发告警，也未发现不可比时移，36 条仍有待核项。另有 468 条等待核对。严格准入仍为 0/2,000 条。[逐条清单](../catalog/two_tier/round107/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
 [第 106 批训练气流和公开来源复核](../catalog/two_tier/round106/README.md)已完成 472 条实际热敏替换记录对 1,108 条历史候选的筛查，未检出重复告警。当时有 3 对腹带单路告警待核。新增不连续血氧读取示例，严格新增 0 条。[下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
@@ -60,6 +62,9 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [瑞士巴塞尔 PAT 筛查与后续 PSG 对照表](./FIGSHARE_SOURCE_26605960/README.md) | 0 | 已取得 3 张诊断和分组统计表。两次检查可相隔三个月，不能当作同夜验证。 |
+| [北京解放军总医院 GT2 与 PSG、居家监测的对照研究](./BEIJING_PLA_GT2_PSG/README.md) | 0 | 有同夜双气流和人工判读的研究说明，公开附件是混淆矩阵和计算公式。 |
+| [挪威 HUNT4 的单夜 PSG 与两套低通气判读规则](./NORWAY_HUNT4_TASC/README.md) | 0 | 84 人有完整 PSG 分析。逐夜文件需要向作者申请，附件是问卷和汇总。 |
 | [bigsasi 觉醒检测示例中的睡眠分期和记录边界](./BIGSASI_AROUSAL_STAGING/README.md) | 0 | 儿童演示记录只有脑电、颏肌电和心电。可测试分期越界处理。没有可供成人呼吸模型使用的四通道或事件。 |
 | [StagPoint 不连续血氧记录与三个连续分段](./STAGPOINT_EDFD_OXIMETRY/README.md) | 0 | 不连续 EDF 与分段逐点相同。可测读取器是否误把时间缺口拼接。没有四通道和人工呼吸事件配对。 |
 | [Polyman 官方鼻压四通道与配套评分片段](./EDFPLUS_POLYMAN_SCORED_PSG/README.md) | 0 | 两个 15 分钟四通道示例各有对应的阻塞性暂停标注。长度不足，人工评分来源未证实。 |

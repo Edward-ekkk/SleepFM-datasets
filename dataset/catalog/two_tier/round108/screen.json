@@ -1,0 +1,639 @@
+{
+  "queries": {
+    "companion": {
+      "name": "companion",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28TITLE_ABS%3A%22sleep+apnea%22+OR+TITLE_ABS%3A%22sleep+apnoea%22+OR+TITLE_ABS%3Apolysomnography%29+AND+%28%22event+files%22+OR+%22scoring+files%22+OR+%22signal+files%22+OR+%22respiratory+annotations%22+OR+%22raw+channels%22+OR+%22event+labels%22+OR+%22raw+signals%22+OR+%22scored+annotations%22%29+AND+%28%22research+repository%22+OR+%22Zenodo%22+OR+%22dryad%22+OR+%22figshare%22+OR+%22publicly+accessible%22+OR+%22available+for+download%22+OR+%22data+sharing+platform%22+OR+%22Mendeley%22+OR+%22available+online%22%29+AND+%28airflow+OR+respiratory%29&format=json&pageSize=400",
+      "hit_count": 12,
+      "returned": 12
+    },
+    "displaced": {
+      "name": "displaced",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28polysomnography+OR+polysomnographic+OR+%22respiratory+polygraphy%22%29+AND+%28thermistor+OR+%22oronasal+thermal%22+OR+thermocouple%29+AND+%28%22nasal+pressure%22+OR+%22pressure+cannula%22%29+AND+%28%22sensor+displacement%22+OR+%22loss+of+signal%22+OR+%22sensors+were+lost%22+OR+%22signal+dropout%22+OR+%22cannula+displacement%22+OR+%22sensor+dislodgement%22+OR+%22misplacement%22+OR+%22signal+dropout%22+OR+%22sensor+failure%22+OR+%22signal+artefacts%22+OR+%22poor+signal+quality%22+OR+%22failure+rate%22%29&format=json&pageSize=400",
+      "hit_count": 36,
+      "returned": 36
+    },
+    "dualportable": {
+      "name": "dualportable",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28TITLE_ABS%3AWatchPAT+OR+TITLE_ABS%3Aportable+OR+TITLE_ABS%3Awearable+OR+TITLE_ABS%3AHSAT+OR+TITLE_ABS%3Avalidation%29+AND+%28%22airflow+thermistor%22+OR+%22airflow+thermocouple%22+OR+%22oronasal+thermistor%22+OR+%22airflow+%28thermistor%22+OR+%22oral+thermistor%22+OR+%22oral+thermocouple%22%29+AND+%28%22nasal+pressure%22+OR+%22nasal+flow%22%29+AND+%28abdominal+OR+%22thoracoabdominal%22%29+AND+%28hypopnea+OR+hypopnoea+OR+apneas%29&format=json&pageSize=400",
+      "hit_count": 28,
+      "returned": 28
+    },
+    "rawair": {
+      "name": "rawair",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28TITLE_ABS%3A%22sleep+apnoea%22+OR+TITLE_ABS%3A%22sleep+apnea%22%29+AND+%28%22.edf%22+OR+%22RML+files%22+OR+%22PSG+files%22+OR+%22XML+files%22+OR+%22European+Data+Format%22+OR+%22annotations+file%22%29+AND+%28events+OR+apnea%29+AND+%28%22download%22+OR+%22public%22+OR+%22Github%22%29+AND+%28%22nasal%22+OR+%22airflow%22+OR+%22respiratory+effort%22%29&format=json&pageSize=400",
+      "hit_count": 28,
+      "returned": 28
+    },
+    "dualrepo": {
+      "name": "dualrepo",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28%22pressure+cannula%22+OR+%22nasal+prongs%22+OR+%22pressure+transducer%22+OR+%22nasal+cannula%22+OR+%22nasal+sensor%22+OR+%22differential+pressure%22%29+AND+%28thermistor+OR+thermocouple+OR+thermistry+OR+%22thermal+airflow%22%29+AND+%28hypopneas+OR+hypopnoeas+OR+%22respiratory+events%22%29+AND+%28Zenodo+OR+dryad+OR+figshare+OR+%22data+repository%22+OR+%22osf.io%22+OR+%22data.mendeley%22+OR+%22provided+with+this+article%22+OR+%22included+in+the+supplementary%22%29&format=json&pageSize=400",
+      "hit_count": 9,
+      "returned": 9
+    }
+  },
+  "summary": {
+    "hits": 113,
+    "distinct_pmc_with_doi": 105,
+    "prescreened_out": 53,
+    "metadata_checked": 52,
+    "both_terms": 30,
+    "availability_sections": 25,
+    "tagged_supplement_docs": 4
+  },
+  "source": "Europe PMC full text index and public article XML",
+  "prescreened_out": [
+    "PMC10013048",
+    "PMC10203206",
+    "PMC10473138",
+    "PMC10773501",
+    "PMC10816319",
+    "PMC11144223",
+    "PMC11345460",
+    "PMC11632191",
+    "PMC11651843",
+    "PMC12048320",
+    "PMC12083785",
+    "PMC12209879",
+    "PMC12306116",
+    "PMC12352195",
+    "PMC12354915",
+    "PMC12394614",
+    "PMC12432412",
+    "PMC12474685",
+    "PMC12766639",
+    "PMC12894201",
+    "PMC12900160",
+    "PMC12912879",
+    "PMC13004959",
+    "PMC13023542",
+    "PMC13197807",
+    "PMC13230229",
+    "PMC13250675",
+    "PMC13396759",
+    "PMC13427076",
+    "PMC13443621",
+    "PMC13448822",
+    "PMC13608027",
+    "PMC13701435",
+    "PMC13717065",
+    "PMC13791171",
+    "PMC13855187",
+    "PMC3815404",
+    "PMC4260847",
+    "PMC4486950",
+    "PMC4523666",
+    "PMC4777493",
+    "PMC5167272",
+    "PMC5667754",
+    "PMC6891618",
+    "PMC6930135",
+    "PMC7093547",
+    "PMC7665156",
+    "PMC8333307",
+    "PMC8504733",
+    "PMC8947481",
+    "PMC8965001",
+    "PMC9653035",
+    "PMC9708544"
+  ],
+  "articles": [
+    {
+      "pmcid": "PMC13805663",
+      "doi": "10.3390/medicina62112149",
+      "query": "companion",
+      "sha256": "c4da6a140772e4b117e957794c50d73450d1f45af0f299d5751d10280a7813ca",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [
+        "medicina-62-02149-s001.zip"
+      ],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC13819758",
+      "doi": "10.1111/jsr.70398",
+      "query": "companion",
+      "sha256": "1649a2191e73183d907f77ac0c1eb05dffca33555b8435b9bce8715f4ce3af78",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [
+        "JSR-35-e70398-s001.pdf"
+      ],
+      "external_repository_links": [
+        "https://github.com/qcri/sleep_awake_benchmark",
+        "https://sleepdata.org/datasets/mesa"
+      ]
+    },
+    {
+      "pmcid": "PMC10536445",
+      "doi": "10.3390/s23187924",
+      "query": "companion",
+      "sha256": "9055d135f9ce4fbaa1f5b0f8193e63aeed8ab38ad058477f3a2eda35ced46d1d",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": [
+        "https://github.com/malakalmarshad/Transformer_SpO2"
+      ]
+    },
+    {
+      "pmcid": "PMC12837272",
+      "doi": "10.3390/bioengineering13010084",
+      "query": "companion",
+      "sha256": "8600691a7881b1d61520c4b9bfa973c834eb8a55ef33bb9f82f1666045470f24",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC8503836",
+      "doi": "10.1093/sleep/zsab142",
+      "query": "companion",
+      "sha256": "ccab0fef746a05c356fcb2ef331ff165500d214aa6d99da7422d20cdc0f8216a",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC11550607",
+      "doi": "10.1016/j.heliyon.2024.e39840",
+      "query": "displaced",
+      "sha256": "b4df46727ad1f28de0254c87dd558983f68900aa24f13cc787ad14fb85ef0dfe",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC11204436",
+      "doi": "10.3390/jcm13123628",
+      "query": "displaced",
+      "sha256": "d1d9594b7e7e4365323b8f0b38df3acbbfce4de5a298ee136dc41bd467650e7c",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC9941521",
+      "doi": "10.3389/fneur.2023.1123227",
+      "query": "displaced",
+      "sha256": "002b1aade36831aee7f30f89b11d07deaf0014f99b4beef449914c1f7ce6f07d",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC13296462",
+      "doi": "10.3390/bios16060306",
+      "query": "displaced",
+      "sha256": "3bb6fcd05b64cee2c85870c2fb5e89a02bdb659263f7343316bd0f68a20c0599",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC10860396",
+      "doi": "10.2147/nss.s438065",
+      "query": "displaced",
+      "sha256": "dda4b59c74b4b6160e9574b4be65925621728b9c95f9f11f425b75b21c0ab047",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC7540172",
+      "doi": "10.1111/jsr.12986",
+      "query": "displaced",
+      "sha256": "444713114a8f87c1aa101b6adcd9a00d5bee78ede554b04037f59fb431139f62",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC11431496",
+      "doi": "10.3390/diagnostics14182077",
+      "query": "displaced",
+      "sha256": "8f0dbdcedbfa5b07712987c10064b94cdb34fc07f590472aaf342e8920d021de",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": [
+        "https://sleepdata.org/datasets/mesa/files/m/browser/documentation/MESA_Sleep_Polysomnography_Scoring_Manual.pdf"
+      ]
+    },
+    {
+      "pmcid": "PMC11679429",
+      "doi": "10.3390/s24248118",
+      "query": "displaced",
+      "sha256": "4e878b285688b0703dda0336e58039c9a19b1ddafbc193ae4aa7d4d20b3c2bb7",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC7683038",
+      "doi": "10.1007/s40675-020-00197-5",
+      "query": "displaced",
+      "sha256": "fcc355419cd5e74af17116100a23e0bb2a78ed0532722217f5b60b079109992e",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC10026305",
+      "doi": "10.1002/cnr2.1740",
+      "query": "displaced",
+      "sha256": "3cfac9e4b53f9a35b7daef7ceaef7dbb088799af22c3faee82476da005e6b02e",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC9651565",
+      "doi": "10.1371/journal.pone.0277494",
+      "query": "displaced",
+      "sha256": "ba55a2e80d48c2dd9e6857ac3e1d7f772f515d7b283856efff5fcb0ca342f182",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC10046225",
+      "doi": "10.3390/bios13030395",
+      "query": "displaced",
+      "sha256": "493826233c1b4e0ea03a16fab38e5f696f713b656a5f7e2bd46b2e80e0996012",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC9002520",
+      "doi": "10.3390/s22072605",
+      "query": "displaced",
+      "sha256": "f8b403ae5b8222990c97afffa30b7dc6999d2582231f1f36ce90fc631f229e88",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC5399309",
+      "doi": "10.1186/s12931-017-0551-8",
+      "query": "displaced",
+      "sha256": "2fc0af56cb5093ececf2b3bb05edcee111ec010df805d1d7d925640e6d58a87d",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC5747002",
+      "doi": "10.1002/ehf2.12086",
+      "query": "displaced",
+      "sha256": "e3395dadf6b9bf2b3d4c422b13fe0de8faf8de8c2ace636a3bcd17b394bd45c3",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC10886711",
+      "doi": "10.3390/bios14020090",
+      "query": "displaced",
+      "sha256": "7608795af21c0fc0d69e300c23abe96415360f42a2d7f53972c9b1704e1e189c",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC4943369",
+      "doi": "10.4103/0022-3859.166509",
+      "query": "displaced",
+      "sha256": "7d061d5c9f15c699ff18949ffc6e849120377db663b175549b55bc075ef1e57b",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC2681024",
+      "doi": "10.2337/dc08-1776",
+      "query": "displaced",
+      "sha256": "6d681af8f02bc1ce134255a0eb700550c425dfaee8429a9f70762b378a97a969",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC7586200",
+      "doi": "10.1007/s00508-020-01745-3",
+      "query": "displaced",
+      "sha256": "aca1bdc94094df3a317fd36c36e03f13e96039c984b2d17fa9a0de3c452f72fa",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC13722451",
+      "doi": "10.5826/mrm.2026.1088",
+      "query": "dualportable",
+      "sha256": "db46419a10bf3096df2fc1c294eb28b1dedfeb7719f230a994c439ad884a85ad",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC12508631",
+      "doi": "10.2169/internalmedicine.5012-24",
+      "query": "dualportable",
+      "sha256": "a2822e109dba9a6d0367c0500be7acb37ea91a1b31e636cdf978e475ab58b90f",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC11490485",
+      "doi": "10.1038/s41598-024-75935-8",
+      "query": "dualportable",
+      "sha256": "6a0494e8b525eab3ef06910390305002fa4651169886664d4a189fb3db780f30",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC11390165",
+      "doi": "10.1055/s-0044-1782530",
+      "query": "dualportable",
+      "sha256": "8893d3579917b3969d4da6b5e1922b921ddf93b6ee00ded8632c5b719cd8ef1c",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC13106432",
+      "doi": "10.3389/fmed.2026.1775766",
+      "query": "dualportable",
+      "sha256": "f1f6562ec0417b518f31dc1aa7455d2e1d7177f9682dcb78cc676784c8c4cc8d",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC12493080",
+      "doi": "10.5664/jcsm.11750",
+      "query": "dualportable",
+      "sha256": "07fb3b8658b2bdd20b8e060e2eff0e9b19faa0323a400afcca415d7707a16285",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [
+        "jcsm.11750.sm001.pdf"
+      ],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC8453177",
+      "doi": "10.2147/nss.s323286",
+      "query": "dualportable",
+      "sha256": "e117962e1a48c88ffea55fc151ea5c4df877b3eb39af554d0fe31b2206e6a4d6",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC11222008",
+      "doi": "10.1155/2024/1242505",
+      "query": "dualportable",
+      "sha256": "761b591bf7a685771375875411aa0b6c0cb56e1e47cb6ef2845733cba5cf23ed",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [
+        "1242505.f1.docx"
+      ],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC7654954",
+      "doi": "10.6061/clinics/2020/e2414",
+      "query": "dualportable",
+      "sha256": "dc9c412027d37705f222555527b0401e8367d188d92266ee00e8577bb49a948f",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC9758033",
+      "doi": "10.1007/s11325-022-02757-1",
+      "query": "dualportable",
+      "sha256": "db4709eb77fbe273ab77e5d955804acdcb0dd0cce743f189efb37c35c06f4be7",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC9411005",
+      "doi": "10.1155/2022/3861905",
+      "query": "dualportable",
+      "sha256": "0d35d88bcda5cda652c6cbb3677c80343c38ab29b8c6ab2c5b713fbaf8dae9eb",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC9982809",
+      "doi": "10.3892/mi.2023.74",
+      "query": "dualportable",
+      "sha256": "8b0995c4529c1cdfa4891930f523a20b6668fa42e75c9f13ee1869066fb1a259",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC7991876",
+      "doi": "10.3906/sag-2002-54",
+      "query": "dualportable",
+      "sha256": "de5e8a8ff8fc07c0804909bc590a3e5e0df69b33ac73974fdff752c37ad89b9d",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC7572269",
+      "doi": "10.36416/1806-3756/e20190230",
+      "query": "dualportable",
+      "sha256": "61302818d92a698d3fec8382166d39f722e7dceb06133260a8620eb6a256a061",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC11853583",
+      "doi": "10.3390/bios15020117",
+      "query": "dualrepo",
+      "sha256": "691d426ba4f00ebe7840c4a37adbc0ca38bf3acd01b8b2dec825ff802040eab9",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": [
+        "https://physionet.org/content/sleep-edfx/1.0.0/",
+        "https://physionet.org/content/slpdb/1.0.0/"
+      ]
+    },
+    {
+      "pmcid": "PMC5850153",
+      "doi": "10.1161/jaha.117.007221",
+      "query": "dualrepo",
+      "sha256": "17d9c1017f21e0e3a71931543fdbdc314deb72077065378875a2734ce342c7fa",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC4025171",
+      "doi": "10.7150/ijms.7487",
+      "query": "dualrepo",
+      "sha256": "fb52b64f7d3d94dc031fcacea18776afc68536bbe9594ce8119ef47e2e96258e",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC3119379",
+      "doi": "10.7150/ijms.8.369",
+      "query": "dualrepo",
+      "sha256": "292255ad4a9dd2dde6a748191f4bf819133a28f32b2fa119ddb1bb4d51845da2",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC12377481",
+      "doi": "10.2147/nss.s543091",
+      "query": "rawair",
+      "sha256": "79dae9f4789a4bd1118a0de275552377039424e8a90ec44c2f1bbf669e623447",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC13214672",
+      "doi": "10.3390/clockssleep8020023",
+      "query": "rawair",
+      "sha256": "9b1d301b1aab44161fd3fafd61397f422da345ad650afaa09a12417ff3d96ebd",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC13133206",
+      "doi": "10.1007/s11325-026-03674-3",
+      "query": "rawair",
+      "sha256": "366139703f789c10841b6fe3117d76c6765ac6a03e71108a87e11b038b42fa2f",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC13193423",
+      "doi": "10.1111/jsr.70248",
+      "query": "rawair",
+      "sha256": "ba110e8c19b3fe80cddb1cb23efb934c678212d7dd09f803681956e122461175",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC13840659",
+      "doi": "10.1016/j.smrv.2026.102295",
+      "query": "rawair",
+      "sha256": "4b5cc4c43cd6982e409a9ba45a5577868dfc2bdf9176a60b3feb3871e8eda29f",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC9906594",
+      "doi": "10.1007/s10489-022-04432-0",
+      "query": "rawair",
+      "sha256": "774f570f5fe76c7e90b1635c4ec88696a9e161b154d04e3d7bc46e473e0d9dad",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC8407675",
+      "doi": "10.2147/nss.s322426",
+      "query": "rawair",
+      "sha256": "0515e003969be2a04d1ecdd30b091f629b03384f6cfd60a29b869a0d900e8c3b",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC10858857",
+      "doi": "10.1186/s40708-024-00219-w",
+      "query": "rawair",
+      "sha256": "5ba6182257c76ff6935d7a5c2c68a5e72a591b5b8027c356f5335e7e22528579",
+      "availability_section_located": true,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC5027356",
+      "doi": "10.14814/phy2.12949",
+      "query": "rawair",
+      "sha256": "6b9b607aa84015c1d8fc5934f5fc2332a975dec45ba97e4d7a0f1677e515b186",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": true,
+      "supplement_links": [],
+      "external_repository_links": []
+    },
+    {
+      "pmcid": "PMC10225127",
+      "doi": "10.2147/nss.s401655",
+      "query": "rawair",
+      "sha256": "dd8c71c93d4da92ae87ec72852c3c26cc311655ceb4fa35da91ace6e53399df5",
+      "availability_section_located": false,
+      "pressure_and_thermal_terms": false,
+      "supplement_links": [],
+      "external_repository_links": []
+    }
+  ]
+}

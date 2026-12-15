@@ -1,5 +1,9 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## [第 108 批复核](../../catalog/two_tier/round108/README.md)
+
+作为参考时与 MGH 的单路告警累计 2 对，包括 1 对新发现的反向相关。该片段双方腹带几乎全平。未按重复剔除。31 条 iSLEEPS 候选作为查询时仍待核对。本批没有新增严格准入记录。
+
 ## [第 107 批复核](../../catalog/two_tier/round107/README.md)
 
 31 条候选作为查询时仍待核对。作为参考时，1 对与 MGH 比较出现腹带单路告警。对应片段几乎全平，避开原片段后未复现。保留复核标记。本次未新增严格准入记录。

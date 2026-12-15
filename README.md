@@ -1,6 +1,8 @@
 # SleepFM 数据来源与模型适配目录
 
-[第 107 批公开来源去重进度](dataset/catalog/two_tier/round107/README.md) · 1,108 条历史候选中，640 条已核对原比对回执。其中 604 条既未触发告警，也未发现不可比时移，36 条仍有待核项。另有 468 条等待核对。严格准入仍为 0/2,000 条。[逐条清单](dataset/catalog/two_tier/round107/progress.csv) · [210 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+[第 108 批双气流论文与反向信号复核](dataset/catalog/two_tier/round108/README.md) · 新增 8 项来源说明，取得 3 份研究附件，其中 1 份补入旧条目。没有新增可做事件监督的整夜原件。合并反向核查后，5 对告警涉及 3 条候选，仍待核对。[最新逐条清单](dataset/catalog/two_tier/round108/progress.csv) · [213 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+
+[第 107 批公开来源去重进度](dataset/catalog/two_tier/round107/README.md) · 1,108 条历史候选中，640 条已核对原比对回执。其中 604 条既未触发告警，也未发现不可比时移，36 条仍有待核项。另有 468 条等待核对。严格准入仍为 0/2,000 条。[逐条清单](dataset/catalog/two_tier/round107/progress.csv) · [下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
 [第 106 批训练气流和公开来源复核](dataset/catalog/two_tier/round106/README.md)已完成 472 条实际热敏替换记录对 1,108 条历史候选的筛查，未检出重复告警。当时有 3 对腹带单路告警待核。新增不连续血氧读取示例，严格新增 0 条。[下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
@@ -67,7 +69,7 @@
 
 该次排查覆盖 67 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
-截至 2026-12-15 第 107 批，4,096 张来源卡中有 210 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
+截至 2026-12-16 第 108 批，4,104 张来源卡中有 213 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
 
 旧版 LFS 原件与附件清单覆盖 56 个来源目录，当时登记 6,754 个文件条目、6,670 个不同文件哈希。[旧版清单与统计范围](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)
 

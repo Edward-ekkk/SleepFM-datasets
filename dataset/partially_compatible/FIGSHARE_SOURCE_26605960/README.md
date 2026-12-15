@@ -1,38 +1,23 @@
-# Additional file 1 of Peripheral arterial tonometry versus polysomnography in suspected obstructive sleep apnoea
+# 瑞士巴塞尔 PAT 筛查与后续 PSG 对照表
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `FIGSHARE_SOURCE_26605960` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[40001_2023_1164_MOESM1_ESM.docx](<https://ndownloader.figshare.com/files/48433891>)
 
-## 来源与访问
+[发布页](<https://doi.org/10.6084/m9.figshare.26605960.v1>) · [文件核验](<../../catalog/two_tier/round108/downloads.json>) · [读取程序](<../../catalog/two_tier/round108/read_tables.py>) · [统计结果](<../../catalog/two_tier/round108/checked.json>)
 
-- [来源入口 1](https://api.figshare.com/v2/articles/26605960)
-- [来源入口 2](https://link.springer.com/article/10.1186/s40001-023-01164-w)
+## 人群和采集条件
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+巴塞尔大学医院回顾性研究纳入 940 名 PAT 筛查 AHI 达到 5 且三个月内有后续 PSG 的患者。个体原始数据需按[研究正文与开放声明](https://link.springer.com/article/10.1186/s40001-023-01164-w)向作者申请。未核实逐夜传感器组合、时钟及评分文件。
 
-## 通道、标签、时间轴和可用性
+Figshare 文件 21,236 字节，经发布方 MD5 和本地 SHA-256 校验，DOCX 内 3 张表分别有 8、22、11 行。含 AHI、爱泼沃斯嗜睡量表及匹配后诊断一致与不一致的比较。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+DataCite 将 Johns Hopkins 的论文列作被引用文献。本附件所属研究是巴塞尔队列，未算作 [Johns Hopkins 同夜研究](../JHU_EMBLA_WATCHPAT_SYNC/README.md)的数据，也未按 Figshare 版本号再次登记。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+## 实验范围
 
-## 已有逐项结论
+没有同时满足当前四通道和人工事件要求的可验证配对。有效监督时长和窗口数未成立，未进行训练集去重，未计入独立原始夜。
 
-- **EXCLUDED_PAT_PSG_AGGREGATE_SUPPLEMENT**：Complete DOCX/CRC/XML checked. TablesS1-S3 compare PAT/PSG summary parameters and diagnostic concordance; no original quartet or respiratory-event intervals.
-- **EXCLUDED_PRIMARY_STUDY_REQUIRES_AUTHOR_REQUEST**：Complete official articleXML127880B inspected after one transient503, plus full one-article Figshare collection including terminal empty page. One21236B DOCX passes providerMD5, ZIPCRC and memberSHA checks; it contains three aggregate tables,8/22/11rows, no embedded signal/object payload. Study is retrospective Basel2016-2019,940analyzed patients with PAT and subsequent hospitalPSG;7295 are PAT examinations including follow-ups, not unique publicPSG records. Availability explicitly requires corresponding-author request. Neither paper totals nor AHI/SpO2 summary columns are native four-channel interval supervision.
+**部分符合。** 已取得 3 张诊断和分组统计表。两次检查可相隔三个月，不能当作同夜验证。
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round108/README.md) · [返回部分符合目录](../README.md)

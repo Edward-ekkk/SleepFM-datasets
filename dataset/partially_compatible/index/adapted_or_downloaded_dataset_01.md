@@ -4,6 +4,9 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [瑞士巴塞尔 PAT 筛查与后续 PSG 对照表](../FIGSHARE_SOURCE_26605960/README.md) | 已取得 3 张诊断和分组统计表。两次检查可相隔三个月，不能当作同夜验证。 |
+| [北京解放军总医院 GT2 与 PSG、居家监测的对照研究](../BEIJING_PLA_GT2_PSG/README.md) | 有同夜双气流和人工判读的研究说明，公开附件是混淆矩阵和计算公式。 |
+| [挪威 HUNT4 的单夜 PSG 与两套低通气判读规则](../NORWAY_HUNT4_TASC/README.md) | 84 人有完整 PSG 分析。逐夜文件需要向作者申请，附件是问卷和汇总。 |
 | [bigsasi 觉醒检测示例中的睡眠分期和记录边界](../BIGSASI_AROUSAL_STAGING/README.md) | 儿童演示记录只有脑电、颏肌电和心电。可测试分期越界处理。没有可供成人呼吸模型使用的四通道或事件。 |
 | [StagPoint 不连续血氧记录与三个连续分段](../STAGPOINT_EDFD_OXIMETRY/README.md) | 不连续 EDF 与分段逐点相同。可测读取器是否误把时间缺口拼接。没有四通道和人工呼吸事件配对。 |
 | [Polyman 官方鼻压四通道与配套评分片段](../EDFPLUS_POLYMAN_SCORED_PSG/README.md) | 两个 15 分钟四通道示例各有对应的阻塞性暂停标注。长度不足，人工评分来源未证实。 |
