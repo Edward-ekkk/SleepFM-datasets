@@ -1,5 +1,11 @@
 # swostikpati/Bioengineering-Case-Study
 
+## 第 94 批复核
+
+[github_444540870](../github_444540870/README.md) 指向同一仓库。心电教学案例仅找到 a03.dat 及头文件等，未证实四路呼吸信号与人工事件。 只按同一来源登记。[核查范围](../../catalog/two_tier/round094/README.md)
+
+## 早期登记
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

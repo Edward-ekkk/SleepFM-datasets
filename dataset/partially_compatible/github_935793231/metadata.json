@@ -1,18 +1,23 @@
 {
   "source_id": "github:935793231",
   "folder_id": "github_935793231",
-  "title": "CPAP Exporter",
+  "title": "CPAP Exporter 三种设备的血氧占位与事件",
   "tier": "partially_compatible",
-  "entry_kind": "unverified_discovery_lead",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/github_935793231/README.md",
   "source_urls": [
-    "https://github.com/CascadePass/CPAP-Exporter"
+    "https://github.com/CascadePass/CPAP-Exporter",
+    "https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/HEAD/README.md",
+    "https://api.github.com/repos/CascadePass/CPAP-Exporter/git/trees/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c?recursive=1",
+    "https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223724_BRP.edf",
+    "https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223725_SAD.edf",
+    "https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223717_EVE.edf"
   ],
   "reason_labels": [
-    "来源或模型适配证据未完成核查"
+    "三类治疗设备测试数据可检查气流时间轴。13 份血氧全程为 −1，缺胸腹带，设备标记不能用作人工监督。"
   ],
   "historical_quality_candidates": 0,
-  "current_final_verified_records": null,
+  "current_final_verified_records": 0,
   "is_independent_cohort_count": false,
   "member_refs": [
     {
@@ -22,7 +27,7 @@
     }
   ],
   "schema": "dataset_source_card_v1",
-  "catalog_updated_date": "2026-12-06",
+  "catalog_updated_date": "2026-12-15",
   "review_date_is_not_reverification": true,
   "prior_evidence": [
     {
@@ -39,5 +44,21 @@
         "node_id": "MDc6TGljZW5zZTEz"
       }
     }
-  ]
+  ],
+  "previous_titles": [
+    "CPAP Exporter"
+  ],
+  "latest_review": {
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round094",
+    "strict_training_nights_added": 0
+  },
+  "review_evidence": "catalog/two_tier/round094/README.md",
+  "public_scope": "original_file",
+  "access_check": {
+    "status": 200,
+    "format": "EDF",
+    "bytes": 856470,
+    "sha256": "3df94653bd8e835862f202359632ffee097b61597cd3010cded9c49fe6c80325"
+  }
 }

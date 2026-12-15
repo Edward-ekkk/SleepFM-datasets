@@ -22,7 +22,6 @@
 | [Research data for the thesis "<b>The impact of sleep on lab-analogue trauma memory</b>"](../DC-90ca83238835/README.md) | 来源或模型适配证据未完成核查 |
 | [Research data supporting "Transient Topographical Dynamics of the Electroencephalogram Predict Brain Connectivity and Behavioural Responsiveness During Drowsiness"](../DC-944243c2e1fa/README.md) | 来源或模型适配证据未完成核查 |
 | [Resolving phlegm and snoring through Chinese Wellness before sleep](../DC-cb8bd142f66b/README.md) | 来源或模型适配证据未完成核查 |
-| [Respiratory Apnea Detection Data Platform](../github_1228286346/README.md) | 来源或模型适配证据未完成核查 |
 | [Respiratory_signals](../DC-9f45c8a0fef4/README.md) | 来源或模型适配证据未完成核查 |
 | [Rest EEG recordings in healthy subjects during wakefulness, sleep and anesthesia with ketamine, propofol, and xenon](../DC-5fbea4acde2f/README.md) | 访问或资质条件未满足 |
 | [Rest-activity patterns and saliva cortisol rhythms during gestational weeks 22 and 32 and postpartum week 1](../DC-418b5796d6c6/README.md) | 来源或模型适配证据未完成核查 |
@@ -44,11 +43,9 @@
 | [Sample Raw (PPG, Accel, and Gyro) and Processed (steps, calories, sleep, HR, HRV, SPO2, Respiratory Rate, R-R) data over 24 hours](../DC-d3296ce1ac3b/README.md) | 来源或模型适配证据未完成核查 |
 | [SC&PPG modalities](../DC-c76447646a46/README.md) | 来源或模型适配证据未完成核查 |
 | [Schoolgirls in Bamum with Miss Wuhrmann. Schülerinnen aus Bamum mit Fräul. Wuhrmann.](../DC-5a910a46d8c5/README.md) | 来源或模型适配证据未完成核查 |
-| [SciFair](../github_159985309/README.md) | 来源或模型适配证据未完成核查 |
 | [Scream's roughness grants privileged access to the brain during sleep.](../DC-b5c66487cd6d/README.md) | 来源或模型适配证据未完成核查 |
 | [Scream's roughness grants privileged access to the brain during sleep. - audio files](../DC-884cdad85416/README.md) | 来源或模型适配证据未完成核查 |
 | [Search for Mental Wellness and Burnout in Health Care Professionals including Health Educators and Students](../DC-af9ad64d74ce/README.md) | 来源或模型适配证据未完成核查 |
-| [SeaWolf2](../github_49172764/README.md) | 来源或模型适配证据未完成核查 |
 | [Sedation in EEG](../DC-22169eb5de41/README.md) | 来源或模型适配证据未完成核查 |
 | [Segmental Inner Macular Layer Analysis with Spectral-domain Optical Coherence Tomography for Early Detection of Normal Tension Glaucoma.xlsx](../DC-42cc8b6a7bbc/README.md) | 来源或模型适配证据未完成核查 |
 | [Self-Reported and Accelerometer-Derived Sleep Measures Are Not Interchangeable: Agreement and Associations With Mortality in NHANES 2011–2014](../DC-2e869fa91372/README.md) | 来源或模型适配证据未完成核查 |
@@ -61,7 +58,6 @@
 | [SensSmartTech database of cardiovascular signals synchronously recorded by an electrocardiograph, phonocardiograph, photoplethysmograph and accelerometer](../DC-e54464b896e3/README.md) | 来源或模型适配证据未完成核查 |
 | [Separating Fractal and Oscillatory Components in the Power Spectrum of Neurophysiological Signal](../DC-e04478b577ac/README.md) | 来源或模型适配证据未完成核查 |
 | [SeqSleepNet Matlab data](../DC-b6a4c8f04c5c/README.md) | 来源或模型适配证据未完成核查 |
-| [SHHS Sleep Apnea Detection](../github_1042462134/README.md) | 来源或模型适配证据未完成核查 |
 | [Short naps improve subsequent learning in a high school setting](../DC-10276d9caabe/README.md) | 来源或模型适配证据未完成核查 |
 | [Shortened PST Prediction - Laboratory Data](../DC-ea0e5b07dcc1/README.md) | 来源或模型适配证据未完成核查 |
 | [Siefert2024](../DC-617ef4a1cb16/README.md) | 来源或模型适配证据未完成核查 |
@@ -81,13 +77,6 @@
 | [Sleep Actigraph Dataset](../DC-a427f586185b/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep and Awake](../DC-c9dc0febc32d/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep and seizures in epilepsy](../DC-7707bed71e9b/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Apnea Classification using Deep Learning on ECG Signals](../github_1000813554/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Apnea Detection](../github_175683576/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Apnea Detection](../github_819748587/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Apnea Detection from Single-Lead ECG: A Comprehensive Analysis of Machine Learning and Deep Learning Algorithms](../github_436020651/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Apnea Detection on FPGA using Hybrid 1D-CNN](../github_1282131520/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Apnea Detection using 1D CNN-BiLSTM with Attention](../github_1032115263/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Apnea Detection Using EEG](../github_603093288/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep characteristics, MRI- and DXA-based morphological parameters, muscle strength and risk of falls in sedentary older subjects: a cross sectional study](../DC-835d390df2d1/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep dairy](../DC-b431952ee9a6/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Disturbance Predicts Depression Symptoms in Early Adolescence: Initial Findings From the Adolescent Brain Cognitive Development Study](../DC-85bac72fd613/README.md) | 来源或模型适配证据未完成核查 |
@@ -96,7 +85,6 @@
 | [Sleep EEG](../github_1159342911/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep EEG and Dream Recall (DREAM Database)](../DC-d633ae9ce3a5/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep EEG from CLIS patients](../DC-b250b6c8263e/README.md) | 访问或资质条件未满足 |
-| [Sleep EEG Lakehouse: Topological Memory Consolidation Analysis](../github_1258853324/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep EEG-fMRI Project Sleep EEG-fMRI Project](../DC-ae6016ac4a1d/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Inadequacy and the Relationship with Mucosal Immunity and Upper Respiratory Symptoms in Elite Swimmers: A Longitudinal Study Leading into the Commonwealth Games](../DC-9a6c1b63bb20/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep microstructure in Parkinson's disease: cycling alternating pattern (CAP) as a sensitive marker of early NREM sleep instability.](../DC-198b4186fab9/README.md) | 访问或资质条件未满足 |
@@ -112,25 +100,18 @@
 | [Sleep Scoring App: example EEG/EMG/NE recording and behavior video](../DC-539d9195e45c/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep self report (SSR)](../DC-6d268bc9dd21/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Stage Classification Project / Proyecto de Clasificación de Etapas del Sueño](../github_1077918042/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Stage Classification using EEG and Machine Learning](../github_1272375533/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Stage Classification using EEG Signals: A Comparative Study](../github_722392541/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Stage Classification using Temporal Convolutional Networks](../github_1257505573/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Staging on the Sleep Physionet Dataset](../github_899986882/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep, Circadian Rhythms, and Lifestyle Change Among Indigenous Communities in Malaysia](../DC-6e37ac484885/README.md) | 访问或资质条件未满足 |
 | [Sleep, hopelessness, and suicidal ideation: An ecological momentary assessment and actigraphy study](../DC-42f6662abd76/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep, myoclonic twitching, and EEG activity in human infants](../DC-ef6d7602d8a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Analysis-EEG-Fpz-Cz-and-Pz-Oz](../DC-b59bc5f85794/README.md) | 来源或模型适配证据未完成核查 |
-| [sleep-apnea](../github_194755664/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-Apnea-Detection](../github_890116329/README.md) | 来源或模型适配证据未完成核查 |
 | [sleep-diary-sleepmeter-v2](../DC-27e9105128e9/README.md) | 来源或模型适配证据未完成核查 |
 | [sleep-edf-database-1.0.0](../DC-9bc872962675/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Efficiency-Dataset](../github_732733473/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Efficiency-Dataset-Analysis](../github_1038505324/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Health-and-Lifestyle](../github_687391237/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-Health-and-Lifestyle-Dataset-Analysis](../github_1072953123/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-health-and-lifestyle-Datasets](../github_875606661/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-like changes in neural processing emerge during sleep deprivation in early auditory cortex - Dataset](../DC-ce4a6f73927d/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-Quality-Analysis](../github_462618335/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-related traits and attention-deficit/hyperactivity disorder comorbidity: Shared genetic risk factors, molecular mechanisms, and causal effects](../DC-9436becbac12/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Stages-Classification-sleep-edf](../github_789388697/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-wake imaging ROI timeseries](../DC-f9f20690e64f/README.md) | 来源或模型适配证据未完成核查 |

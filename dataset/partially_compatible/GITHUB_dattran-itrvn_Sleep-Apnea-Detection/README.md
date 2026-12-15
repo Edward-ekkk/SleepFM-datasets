@@ -1,5 +1,11 @@
 # dattran-itrvn/Sleep-Apnea-Detection
 
+## 第 94 批复核
+
+[github_890116329](../github_890116329/README.md) 指向同一仓库。下载说明指向 SHHS，输入为血氧与脉率，属于排除的训练数据。 只按同一来源登记。[核查范围](../../catalog/two_tier/round094/README.md)
+
+## 早期登记
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

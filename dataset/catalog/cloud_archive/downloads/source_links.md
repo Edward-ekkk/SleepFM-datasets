@@ -1,15 +1,16 @@
-# 140 个来源的原件下载与逐项核对
+# 142 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 140 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 142 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，68 项指向原始文件或原始样例，17 项指向处理后文件，50 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，70 项指向原始文件或原始样例，17 项指向处理后文件，50 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
-最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
 
 ## A
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [APNEA_Project 的四通道 EDF 样例](<../../../partially_compatible/github_506021574/README.md>) | 项目示例中的完整四通道 EDF，无可配对呼吸事件 | [下载](<https://raw.githubusercontent.com/ZachLoschin/APNEA_Project/7fceb4b75623917a14cc527610d0f7c102b6aade/PythonCode/data/20180529_121901_0000204000027_Export.edf>) |
 | [Apnea 声音降噪研究](<../../../partially_compatible/NDR_APNEA_AUDIO_FEATURES/README.md>) | 派生声学特征表 | [ZIP 下载](<https://raw.githubusercontent.com/Solomon-Nderit/Evaluating-Noise-Reduction-Techniques/74be30cf90cd8ff261b0f164623ca009ba800601/data/datasets/poc_dataset_2.zip>) |
 | [AirSense 10 治疗导出与无效血氧通道](<../../../partially_compatible/AIRSENSE10_VIEWER_EXAMPLE/README.md>) | 作者发布的原始文件或原始样例 | [气流与压力 BRP（EDF）](<https://raw.githubusercontent.com/Antondimitrov9605/Resmed-Viewer-Airsens-10/a812fdd06d4b3bd9c929fa8354c20dbc09622efe/sample_data/DATALOG/20260107/20260108_030608_BRP.edf>) |
 | [Respiratory and heart rate monitoring dataset from aeration study](<../../../partially_compatible/AERATION_2024/README.md>) | 作者发布的原始文件或原始样例 | [原始压力与气流 CSV（Subject1_FEM_raw）](<https://physionet.org/files/respiratory-heartrate-dataset/1.0.0/PQ_rawData/Subject1_FEM_raw.csv>) |
@@ -35,6 +36,7 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [CPAP Exporter 三种设备的血氧占位与事件](<../../../partially_compatible/github_935793231/README.md>) | 治疗设备气流，另附无效血氧与设备事件 | [下载](<https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223724_BRP.edf>) |
 | [CPAP 治疗导出与无效血氧样例](<../../../partially_compatible/CPAP_EXPORT_INVALID_OXIMETRY/README.md>) | 作者发布的原始文件或原始样例 | [气流和压力 EDF](<https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005316_BRP.edf>) |
 | [卡利亚里卒中住院队列的同夜鼻压与口部热敏](<../../../partially_compatible/CAGLIARI_STROKE_HSAT/README.md>) | 论文附件、发表数据表或方法材料 | [卒中 HSAT 研究补充 ZIP](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12693645.1/jcm-14-08332-s001.zip>) |
 | [Cardiorespiratory DB v3](<../../../partially_compatible/CARDIORESPIRATORY_DB_V3/README.md>) | 作者发布的原始文件或原始样例 | [Cardiorespiratory DB.zip 作者原包](<https://data.mendeley.com/public-files/datasets/y7vs4yby9y/files/e48f9b0b-99db-499a-acfe-6728bd865f03/file_downloaded>) |

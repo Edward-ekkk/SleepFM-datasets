@@ -12,7 +12,6 @@
 | [Data and code from: Personalized closed-loop deep brain stimulation for chronic pain: A randomized, double-blind crossover pilot trial](../DC-c03128a716b6/README.md) | 来源或模型适配证据未完成核查 |
 | [Data and code from: Preserved temporal hierarchy but frequency-specific alterations in dynamical regimes of EEG microstate multimers during reversible unconsciousness](../DC-360b2b982a21/README.md) | 来源或模型适配证据未完成核查 |
 | [Data associated with "Up and Down states during slow oscillations in slow wave sleep and different levels of anesthesia"](../DC-8eb174dc0a41/README.md) | 来源或模型适配证据未完成核查 |
-| [Data Directory](../github_1201068985/README.md) | 来源或模型适配证据未完成核查 |
 | [Data for "An RFID Reader with a Vibration-sensing Capability for Long-term Indoor Monitoring using RFID sensor tags"](../DC-c1fd69015e78/README.md) | 来源或模型适配证据未完成核查 |
 | [Data for "Bright light exposure reduces negative affect and modulates EEG activity in sleep-deprived and well-rested adolescents"](../DC-20f3a37f13d8/README.md) | 访问或资质条件未满足 |
 | [Data for "Validating the use of multi-sensor devices to estimate physical activity energy expenditure in UK military amputees"](../DC-19b5a72ca4ee/README.md) | 来源或模型适配证据未完成核查 |
@@ -78,7 +77,6 @@
 | [Dataset for: Adherence to dietary and movement behaviour recommendations in preschool age and later BMI: a 7-year longitudinal study accounting for socially patterned attrition](../DC-a77bb3decef2/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset for: Blindfolding during wakefulness causes decrease in sleep slow wave activity](../DC-76c2989a5ca6/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset from:    Post resuscitation oxygen therapy in out-of-hospital cardiac arrest. Pulse oxymeter versus pulse oximeter associated with oxygen reserve index measurement guided care: a randomized controlled trial.](../DC-be6fea7d4184/README.md) | 来源或模型适配证据未完成核查 |
-| [Dataset of  electrophysiological signals (EEG, ECG, EMG) during Music therapy with adult burn patients in the Intensive Care Unit - README](../github_717888268/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset of Concurrent EEG, ECG, and Behavior with Multiple Doses of transcranial Electrical Stimulation](../github_264049655/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset of EEG recordings of pediatric patients with epilepsy based on the 10-20 system](../DC-356b8c237f6f/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset of Intensity-specific and Posture-specific behaviour and health outcomes.](../DC-5725d9887615/README.md) | 来源或模型适配证据未完成核查 |
@@ -95,15 +93,12 @@
 | [Dataset: Vast amounts of encoded items nullify but do not reverse the effect of sleep on declarative memory](../DC-ba46defa1f71/README.md) | 来源或模型适配证据未完成核查 |
 | [Datasets](../DC-4e94b8bdcef6/README.md) | 来源或模型适配证据未完成核查 |
 | [Datasets for "Graph Analysis of Single-Channel Sleep Stage EEG with Different Electrode Placements"](../DC-98d064c961af/README.md) | 来源或模型适配证据未完成核查 |
-| [davidezhang/DreamArtifactVR](../github_483458893/README.md) | 来源或模型适配证据未完成核查 |
 | [Day and night shift schedules are associated with lower sleep quality in Evening-types](../DC-f7e78b074aca/README.md) | 来源或模型适配证据未完成核查 |
 | [Daytime experiences shape neural activity and dream content](../DC-2b3048dc5230/README.md) | 来源或模型适配证据未完成核查 |
 | [dcdb209f-61ca-44f6-ab83-9ccf7cc425e9](../DC-8bd44aa209b5/README.md) | 来源或模型适配证据未完成核查 |
 | [DCIEM/HCRC](../DC-f78099b80266/README.md) | 来源或模型适配证据未完成核查 |
 | [Decoupling Sleep and Brain Size in Childhood: An Investigation of Genetic Covariation in the Adolescent Brain Cognitive Development Study](../DC-8c78a6edb445/README.md) | 来源或模型适配证据未完成核查 |
-| [Deep Learning EEG Sleep Stage Classification Ablation Study](../github_1221443048/README.md) | 来源或模型适配证据未完成核查 |
 | [Deep Learning for EEG Signal Analysis](../github_1067402206/README.md) | 来源或模型适配证据未完成核查 |
-| [Deep Learning Forecasts Sleep Apnea from Single-lead ECG](../github_462067059/README.md) | 来源或模型适配证据未完成核查 |
 | [Deep Learning Pipeline for Automatic Sleep Stage Classification](../github_1129827400/README.md) | 来源或模型适配证据未完成核查 |
 | [Deep Representation Learning of Physical Activity and Sleep Patterns During Pregnancy Identifies post-hoc Inferences Associated with Prematurity](../DC-9daa16921618/README.md) | 来源或模型适配证据未完成核查 |
 | [Deep Residual 2D Convolutional Neural Network for Cardiovascular Disease Classification](../github_851267763/README.md) | 来源或模型适配证据未完成核查 |
@@ -120,7 +115,6 @@
 | [DIAPASON Project- Datasets of the three AIMS](../DC-6e6265283970/README.md) | 访问或资质条件未满足 |
 | [Differences in nutritional profile by chronotype among 12-h day shift and night shift nurses](../DC-5bba421f1ff7/README.md) | 来源或模型适配证据未完成核查 |
 | [Differential Engagement of Thalamic Nuclei Orchestrates Consciousness States Across Anesthesia, Sleep, and Disorders of Consciousness](../DC-1e49b156ead3/README.md) | 访问或资质条件未满足 |
-| [DIL-RR](../github_1202169458/README.md) | 来源或模型适配证据未完成核查 |
 | [Discovery of natural orexin 2 receptor antagonists from Valeriana species: A potential approach for insomnia treatment](../DC-c3af44e8421e/README.md) | 来源或模型适配证据未完成核查 |
 | [Disparities in Sleep Duration Among American Children: Effects of Race and Ethnicity, Income, Age, and Sex](../DC-fb76acb86c8f/README.md) | 来源或模型适配证据未完成核查 |
 | [Diurnal oscillations of MRI metrics in human brains](../DC-3c52b68e44d7/README.md) | 访问或资质条件未满足 |
@@ -128,13 +122,10 @@
 | [Does childhood experience of attention-deficit hyperactivity disorder symptoms increase sleep/wake cycle disturbances as measured with actigraphy in adult patients with bipolar disorder?](../DC-cc2e2395c1cc/README.md) | 来源或模型适配证据未完成核查 |
 | [Does exposure to radiofrequency radiation (RFR) affect the circadian rhythm of rest-activity patterns and behavioral sleep variables in humans?](../DC-4b868d968498/README.md) | 来源或模型适配证据未完成核查 |
 | [Does twitch-spindle coupling differ between N2 and N3 in 6-month-olds?](../DC-d1840e970f6d/README.md) | 来源或模型适配证据未完成核查 |
-| [Donders 2022 Sleep Dataset](../github_1251100353/README.md) | 来源或模型适配证据未完成核查 |
 | [Données de l'expérimentation THEATReMOTION](../DC-d352e13f16b9/README.md) | 来源或模型适配证据未完成核查 |
 | [DPP6 Loss Causes Age-Dependent Sleep Dysregulation and Depression-like Phenotypes Linked to Neurodegeneration](../DC-db3f119aaec2/README.md) | 来源或模型适配证据未完成核查 |
 | [Dream Database from Donders](../DC-2abb8d7928ef/README.md) | 来源或模型适配证据未完成核查 |
 | [DreamCatcher](../github_880037300/README.md) | 来源或模型适配证据未完成核查 |
-| [DREAMT 条件 IBI 生成（CUDA 工作流）](../github_1468108544/README.md) | 来源或模型适配证据未完成核查 |
-| [DreemLearning: Sleep Staging made easy](../github_219795103/README.md) | 来源或模型适配证据未完成核查 |
 | [Drivers of individual differences in the sleep behaviour of fallow deer neonates](../DC-89f06822a816/README.md) | 来源或模型适配证据未完成核查 |
 | [eareegssclassification](../github_699898508/README.md) | 来源或模型适配证据未完成核查 |
 | [Earsembly](../DC-890403c84f2a/README.md) | 访问或资质条件未满足 |

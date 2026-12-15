@@ -1,18 +1,21 @@
 {
   "source_id": "github:506021574",
   "folder_id": "github_506021574",
-  "title": "APNEA_Project",
+  "title": "APNEA_Project 的四通道 EDF 样例",
   "tier": "partially_compatible",
-  "entry_kind": "unverified_discovery_lead",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/github_506021574/README.md",
   "source_urls": [
-    "https://github.com/ZachLoschin/APNEA_Project"
+    "https://github.com/ZachLoschin/APNEA_Project",
+    "https://raw.githubusercontent.com/ZachLoschin/APNEA_Project/HEAD/README.md",
+    "https://api.github.com/repos/ZachLoschin/APNEA_Project/git/trees/7fceb4b75623917a14cc527610d0f7c102b6aade?recursive=1",
+    "https://raw.githubusercontent.com/ZachLoschin/APNEA_Project/7fceb4b75623917a14cc527610d0f7c102b6aade/PythonCode/data/20180529_121901_0000204000027_Export.edf"
   ],
   "reason_labels": [
-    "来源或模型适配证据未完成核查"
+    "实际取得一份四通道 EDF，缺少与原件对应的逐次人工呼吸事件。可测试读取和真实量程触顶。"
   ],
   "historical_quality_candidates": 0,
-  "current_final_verified_records": null,
+  "current_final_verified_records": 0,
   "is_independent_cohort_count": false,
   "member_refs": [
     {
@@ -22,7 +25,7 @@
     }
   ],
   "schema": "dataset_source_card_v1",
-  "catalog_updated_date": "2026-12-06",
+  "catalog_updated_date": "2026-12-15",
   "review_date_is_not_reverification": true,
   "prior_evidence": [
     {
@@ -33,5 +36,21 @@
       "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 已有队列提及仅是归属线索，未确认所有文件来源。",
       "license": null
     }
-  ]
+  ],
+  "previous_titles": [
+    "APNEA_Project"
+  ],
+  "latest_review": {
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round094",
+    "strict_training_nights_added": 0
+  },
+  "review_evidence": "catalog/two_tier/round094/README.md",
+  "public_scope": "original_file",
+  "access_check": {
+    "status": 200,
+    "format": "EDF",
+    "bytes": 99475904,
+    "sha256": "d28567907f39fa76fba00dd30226445661679a42469c0330b4b07c95f3db97d4"
+  }
 }

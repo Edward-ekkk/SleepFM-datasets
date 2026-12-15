@@ -1,0 +1,109 @@
+{
+  "file_sha256": "d28567907f39fa76fba00dd30226445661679a42469c0330b4b07c95f3db97d4",
+  "data_seconds": 53595,
+  "channels": {
+    "Flow": {
+      "label": "Airflow",
+      "hz": 16,
+      "source_samples": 857520,
+      "source_min": -4044.0,
+      "source_max": 4323.0,
+      "source_invalid": 0,
+      "invalid_runs": 0,
+      "longest_bad_run_native_samples": 0,
+      "zero_seconds": 95,
+      "constant_seconds": 120,
+      "invalid_bins_32hz": 40,
+      "native_int32_sha256": "8ed874deb7b7a1ffb5748c43fa271edb99ce13132028a821e4372526dcd72013",
+      "at_32hz_sha256": "52f9545938a9a1da0651d8d7439ddb44e771c28d94b3b48cb051002e19c9e6bf"
+    },
+    "SpO2": {
+      "label": "SpO2",
+      "hz": 1,
+      "source_samples": 53595,
+      "source_min": 0.0,
+      "source_max": 100.0,
+      "source_invalid": 116,
+      "invalid_runs": 4,
+      "longest_bad_run_native_samples": 100,
+      "zero_seconds": 116,
+      "constant_seconds": null,
+      "invalid_bins_32hz": 3712,
+      "native_int32_sha256": "448aad79a88161d77bcb31478f62b229546cb64711cb966bd9e32c35afc92d97",
+      "at_32hz_sha256": "91722637faf712f2af9b3027638c88b0a95b1b540178f2ec230b4239c029d585"
+    },
+    "Thor": {
+      "label": "Thorax",
+      "hz": 64,
+      "source_samples": 3430080,
+      "source_min": -5000.0,
+      "source_max": 5000.0,
+      "source_invalid": 141,
+      "invalid_runs": 21,
+      "longest_bad_run_native_samples": 12,
+      "zero_seconds": 0,
+      "constant_seconds": 0,
+      "invalid_bins_32hz": 460,
+      "native_int32_sha256": "fc4231b185d1adef1889401a92404fe86023dac7a02b7db20e2a2243f7c7e65a",
+      "at_32hz_sha256": "70753439a569cc4706c182bbdad58cec70274f1f86ceab2ce86ad812af711582"
+    },
+    "Abdo": {
+      "label": "Abdom",
+      "hz": 64,
+      "source_samples": 3430080,
+      "source_min": -5000.0,
+      "source_max": 5000.0,
+      "source_invalid": 49,
+      "invalid_runs": 8,
+      "longest_bad_run_native_samples": 13,
+      "zero_seconds": 0,
+      "constant_seconds": 0,
+      "invalid_bins_32hz": 208,
+      "native_int32_sha256": "6bd5488da5edbd1a2ec5a396437d85fd30a10b3e65cc7c8e3f7a8da7c25322c0",
+      "at_32hz_sha256": "f00da68af362a401608295ad7e58f7a86682ea7d8b1ba8b5d8e5f6723f960949"
+    }
+  },
+  "normalization": {
+    "method": "record_robust95_v1",
+    "fraction": 0.95,
+    "ddof": 1,
+    "epsilon": 1e-06,
+    "mean": [
+      0.6975366771968401,
+      0.0,
+      10.418504256529173,
+      0.5622826134766554
+    ],
+    "std": [
+      34.00588105418404,
+      1.0,
+      370.31330584929987,
+      118.13314185141769
+    ],
+    "statistics_valid_samples": 1653775,
+    "statistics_interval_seconds": [
+      900,
+      52695.0
+    ],
+    "statistics_mask": "four-channel jointly signal-valid retained samples, no labels",
+    "SpO2": "physical percent divided100, clip0..1, native samples zero-order-held",
+    "respiratory_output_clipping": false
+  },
+  "retained_seconds": 51795,
+  "joint_seconds": 51665,
+  "max_possible_windows": 5172,
+  "input_contexts": 5069,
+  "contexts_joint_coverage_seconds": 51460,
+  "input_centers_seconds": 50690,
+  "share_of_possible_contexts": 0.9800850734725445,
+  "window_sha256": "3715a44c21cae03f03cfd647c88e24c56df6836df769e41a355f7a125cf11eef",
+  "constant_flow_seconds_in_contexts": 109,
+  "constant_flow_longest_run_seconds": 18,
+  "manual_event_supervised_windows": 0,
+  "authenticated_label_clock": false,
+  "adult_confirmed": false,
+  "sensor_subtype_confirmed": false,
+  "full_training_check": false,
+  "inference": false,
+  "strict_admitted": 0
+}

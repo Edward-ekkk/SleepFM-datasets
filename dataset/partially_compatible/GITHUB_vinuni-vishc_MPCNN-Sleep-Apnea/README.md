@@ -1,5 +1,11 @@
 # vinuni-vishc/MPCNN-Sleep-Apnea
 
+## 第 94 批复核
+
+[github_716410738](../github_716410738/README.md) 指向同一仓库。MPCNN 使用单导联心电分类，无完整四路发布依据。 只按同一来源登记。[核查范围](../../catalog/two_tier/round094/README.md)
+
+## 早期登记
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

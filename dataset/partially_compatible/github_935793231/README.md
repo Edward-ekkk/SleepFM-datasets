@@ -1,36 +1,31 @@
-# CPAP Exporter
+# CPAP Exporter 三种设备的血氧占位与事件
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `github:935793231` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[项目主页](<https://github.com/CascadePass/CPAP-Exporter>) · [项目说明](<https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/HEAD/README.md>) · [文件目录快照](<https://api.github.com/repos/CascadePass/CPAP-Exporter/git/trees/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c?recursive=1>)
 
-## 来源与访问
+[气流 EDF](<https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223724_BRP.edf>) · [血氧 EDF](<https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223725_SAD.edf>) · [事件 EDF](<https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223717_EVE.edf>) · [全部 49 个固定版本链接与散列](../../catalog/two_tier/round094/samples.json)
 
-- [来源入口 1](https://github.com/CascadePass/CPAP-Exporter)
+作者的集成测试目录共有 52 个 EDF，跳过 3 个 STR 统计文件，检查其余 49 个文件，按 SHA-256 对应 46 份不同内容。每份均比对 Git blob。未确认临床来源、受试者身份或独立分发授权，只保留原站链接。设备名称取自目录。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+## 按文件头时间配对
 
-## 通道、标签、时间轴和可用性
+| 目录 | 气流与血氧文件对 | 气流秒数 | 血氧为 −1 的秒数 | 呼吸设备标记 |
+|---|---|---|---|---|
+| AirBreak AS10 | 4 | 32,700 | 32,700 | 0 |
+| AirCurve 10 | 5 | 33,000 | 33,000 | 12 |
+| AirSense 11 | 4 | 32,100 | 32,100 | 3 |
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+治疗气流为 25 Hz，血氧为 1 Hz。按 EDF 内部起点对照，血氧起点比气流晚 0 至 2 秒。13 对片段的血氧值全部为 −1，不能作为生理测量。没有完整胸腹带或合格的四路窗口。组间不能推算独立夜数。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+EVE 文件中的 15 个设备标记均完整落在相应气流区间。包含中枢 11 个、阻塞 1 个、低通气 3 个。未确认人工评分。保留用于检查占位值识别、时差处理与设备事件读取。未做整夜 AHI 或训练去重。
 
-## 已有逐项结论
+[读取器](../../catalog/two_tier/round094/read_samples.py) · [分设备核查](../../catalog/two_tier/round094/device_checks.json)
 
-- **数据文件可见**：目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 定向复核：连接器拒绝二进制内容；这不代表文件不可访问，也不能推断其为有效波形。
+## 准入判断
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+三类治疗设备测试数据可检查气流时间轴。13 份血氧全程为 −1，缺胸腹带，设备标记不能用作人工监督。
 
-## 后续处理
+部分符合，严格准入新增 0 条。[仓库级依据](../../catalog/two_tier/round094/repository_checks.json) · [目录类型统计](../../catalog/two_tier/round094/trees.json)
 
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round094/README.md) · [返回部分符合目录](../README.md)

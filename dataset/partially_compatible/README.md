@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,035 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,036 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 94 批](../catalog/two_tier/round094/README.md)补入[四路 EDF](./github_506021574/README.md)和[三设备治疗文件](./github_935793231/README.md)。[132 个片段](./github_1173553117/README.md)可能与训练来源重叠，未计入。另新增[波士顿临床研究](./BOSTON_HODGKIN_SLEEP_42/README.md)说明。严格新增 0 夜。
 
 [第 93 批](../catalog/two_tier/round093/README.md)补入[五设备胸腹带与血氧](./DC-0b47caa80147/README.md)、[Withings 分组表](./DC-c01ee2cf8324/README.md)，新增[巴塞罗那两夜监测](./VALL_HEBRON_SIBEL_HOME_300/README.md)和[泰国卒中后供氧](./CHULA_HFNC_ODI_2016/README.md)研究说明。严格新增 0 夜。
 
@@ -32,6 +34,8 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [APNEA_Project 的四通道 EDF 样例](./github_506021574/README.md) | 0 | 实际取得一份四通道 EDF，缺少与原件对应的逐次人工呼吸事件。可测试读取和真实量程触顶。 |
+| [CPAP Exporter 三种设备的血氧占位与事件](./github_935793231/README.md) | 0 | 三类治疗设备测试数据可检查气流时间轴。13 份血氧全程为 −1，缺胸腹带，设备标记不能用作人工监督。 |
 | [五设备同步记录的胸腹带与血氧](./DC-0b47caa80147/README.md) | 0 | 13 组清醒实验，实测双带和血氧，可定位血氧零值段。缺少实测气流和睡眠呼吸事件。 |
 | [Withings 穿戴设备的分组睡眠与夜间心率统计](./DC-c01ee2cf8324/README.md) | 0 | 公开工作簿提供分组统计，缺少按人和时间排列的连续 PSG、气流及人工事件。 |
 | [MMSAC 睡眠呼吸与代谢特征表](./MENDELEY_DMS8VYW4J9/README.md) | 0 | 只有汇总特征，缺少四通道原波形和带起止时间的人工事件。 |

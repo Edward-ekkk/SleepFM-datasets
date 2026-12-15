@@ -4,6 +4,68 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [afshaankhan/AI_Sleep_Apnea_Detector](../github_935074472/README.md) | 调用 Apnea-ECG 的检测应用，模型界面不构成另一组受试者。 |
+| [dslab-uniud/OSAS](../github_301330199/README.md) | AIOSA 指向 Figshare 的 OSASUD。项目代码与脑卒中单元的同一批记录合并追踪。 |
+| [AnaAbdalaSheikh/Unrestrained-whole-body-plethysmography-](../github_478062758/README.md) | 研究对象为小鼠，使用全身体积描记，无成人睡眠记录。 |
+| [edge121212/Apnea](../github_1019408413/README.md) | 说明要求调用者在配置中指定原始数据，未列出可配对的波形与人工事件。 |
+| [omijack/APNEA2](../github_1251517842/README.md) | 主页只给出项目名，未给出采集来源、信号和标注对应关系。保留文件树待查。 |
+| [omijack/apnea](../github_985403231/README.md) | 主页仅列 apnea 项目名，无法确认独立临床资料。保留文件树待查。 |
+| [robvoe/apnea-detection](../github_391882670/README.md) | 面向 PhysioNet 2018 的呼吸事件检测程序，原始记录按原队列核算。 |
+| [XPushilova/ApneaDetection](../github_958749588/README.md) | 气流和胸腹运动的例子来自 MESA，按研究范围排除。 |
+| [ja33man/apnea](../github_178746704/README.md) | 教学案例，列出的数组是预测输出。未确认另有原始四通道和人工事件。 |
+| [kurotaky-sandbox/Apnea-ECG](../github_337675073/README.md) | 下载脚本指向 Apnea-ECG，未确认新的原始队列。 |
+| [Srividhya200598/apnea360](../github_1135153641/README.md) | 说明只称为检测系统，目录只有 3,122 字节的小压缩包及项目文件，未确认整夜信号。 |
+| [preraulab/Apnea_dynamics_toolbox](../github_522020032/README.md) | 工具箱的示例来自 MESA，不计入额外队列。 |
+| [240548/ApneaDetection](../github_1173553117/README.md) | 双路心电与脉搏波片段有呼吸事件掩码，报告提及 MESA。来源无法排除训练重叠，不加入原件索引。 |
+| [jessePfammatter/apneaDetector](../github_197018989/README.md) | 程序解析啮齿动物体积描记信号，排除动物实验。 |
+| [28ishaan/apneaECG](../github_240412511/README.md) | 说明以 ECG 检测 OSA，未确认气流、胸腹带和血氧配对。 |
+| [UmmayMaimonaChaman/ApneaSense-EnsembleXAI-for-Explainable-Sleep-Apnea-Risk-Detection](../github_1181680016/README.md) | 提供健康特征和风险分类说明，1,374 行特征不能换算为独立睡眠原始夜。 |
+| [vvogt/ApneaTables](../github_260714191/README.md) | 训练主动屏气的应用。未确认自然睡眠或人工呼吸事件。 |
+| [swostikpati/Bioengineering-Case-Study](../github_444540870/README.md) | 心电教学案例仅找到 a03.dat 及头文件等，未证实四路呼吸信号与人工事件。 |
+| [ducthien512/Sleep-apnea-detection](../github_763952926/README.md) | 基于 Apnea-ECG 的神经网络，按被引用的母库去重。 |
+| [zzklove3344/ApneaECGAnalysis](../github_160779517/README.md) | Apnea-ECG 信号分段与分类，未确认独立采集。 |
+| [JackAndCole/Sleep-apnea-detection-through-a-modified-LeNet-5-convolutional-neural-network](../github_229860979/README.md) | 改进 LeNet-5 的单导联心电分类，未证实公开四通道配对。 |
+| [davidezhang/DreamArtifactVR](../github_483458893/README.md) | 项目目录主要是虚拟现实程序和素材，所见 .mat 为 Unity 材质名。未据扩展名认定是生理信号。 |
+| [mahsaabahrami/Forecasting-Sleep-Apnea](../github_462067059/README.md) | 使用已有 PhysioNet 单导联心电的呼吸暂停预测项目。 |
+| [pss1207/sleep_apnea](../github_135988553/README.md) | TensorFlow 心电检测项目引用已有心电数据库，未找到独立成人四路依据。 |
+| [aramis00/ECGPPG_FM_dataset](../github_1125382994/README.md) | 心电与 PPG 模型资源汇编，外部链接需回原项目判断。 |
+| [MahmoudNayel1/Emotion-Recognition-via-Physiological-Signals](../github_832700497/README.md) | DEAP 生理信号情绪识别，呼吸测量未用于睡眠事件评分。 |
+| [FechL/ApneaECG-filtering](../github_1193613775/README.md) | 说明直接引用 PhysioNet 的 Apnea-ECG，用来测试滤波，未新增临床采集。 |
+| [hasanzan/ModelS4Apnea](../github_949600739/README.md) | 标准说明路径和仓库目录接口均返回 404。保留历史同仓入口，无法确认当前发布状态。 |
+| [OpenNeuroDatasets/ds006366](../github_1007019718/README.md) | OpenNeuro ds006366 为小鼠 EEG 分期研究，排除动物记录。 |
+| [nemarDatasets/on006366](../github_1283360053/README.md) | NEMAR on006366 对应同名小鼠分期研究。两处按一个项目复查。 |
+| [vinuni-vishc/MPCNN-Sleep-Apnea](../github_716410738/README.md) | MPCNN 使用单导联心电分类，无完整四路发布依据。 |
+| [arlenejohn/multi-resolution_fusion_sleep-apnea](../github_401317456/README.md) | 作者说明转换后的信号及处理结果保存在私有网盘，需联系作者。未申请。 |
+| [Santiago23florido/Neonatal-incubator-with-response-to-apnea-episodes](../github_1088013913/README.md) | 新生儿培养箱呼吸暂停响应项目，目标人群不属于成人睡眠队列。 |
+| [Western-Artificial-Intelligence/ecg-classifier-vrllm](../github_1029379353/README.md) | ECG 分析和可解释性界面，未见独立采集的四通道 PSG。 |
+| [NoraJinxy/Memory-consolidation-by-auditory-stimulus-during-sleep](../github_632748693/README.md) | 目录含听觉刺激音频和程序文件，未见配套呼吸信号与评分文件。 |
+| [suhanib20/Ensemble-Learning-of-VGG19-and-LSTM-for-Enhanced-Sleep-Apnea-Detection-via-Single-Lead-ECG](../github_992136782/README.md) | 项目指定 PhysioNet Apnea-ECG，方法为单导联心电分类。 |
+| [joaocarvalhoopen/Partial_implementation_of_the_ApneaAPP_paper___FMCW_sonar](../github_248963362/README.md) | ApneaApp 的声呐实现和演示，未核实公开临床四路与人工事件。 |
+| [huangshunliang/ApneaAPP-ultrasonic](../github_436465086/README.md) | ApneaApp 超声实现，与另一实现的说明高度相近。未确认独立睡眠队列。 |
+| [NasTul/PPG_DataSets](../github_483233907/README.md) | PPG 数据链接汇编，含 CapnoBase 等。按原始发布单位核查，未把汇编计成一套采集。 |
+| [fwolling/PPGraw](../github_309406774/README.md) | 汇编 PPG 数据集和相关方法，未发现额外独立的四通道事件队列。 |
+| [seanf-abd/STAGES_sleeptiming](../github_899584733/README.md) | 研究引用 STAGES 睡眠时序资料，未证实无需申请可取得的新四路信号及事件。 |
+| [AzzouzAimen/Anomaly-detection](../github_1228286346/README.md) | Apnea-ECG 的数据处理与数据库性能测试，未产生新的临床记录。 |
+| [alexwolfson/SeaWolf2](../github_49172764/README.md) | 主动屏气训练应用，不能作为自然睡眠中的呼吸暂停标注。 |
+| [aurelia0029/sleep_apnea_shhs](../github_1042462134/README.md) | 分析直接基于 SHHS，按用户指定范围排除。 |
+| [MinaMoazami/SleepApnea-Classification-ECG](../github_1000813554/README.md) | 仅用心电或心电衍生的呼吸特征分类，不能替代实测气流和双带。 |
+| [lakshmanmallidi/SleepApneaDetection](../github_175683576/README.md) | 代码说明要求另外下载并生成训练用文件，未核实独立临床四路原件。 |
+| [Aaryandhage/Sleepapena](../github_819748587/README.md) | 发现 45 个 CSV 表及数组文件，命名接近 Apnea-ECG。未确认来源身份及四路配对，暂不计入。 |
+| [mahsaabahrami/Sleep-Apnea](../github_436020651/README.md) | 单导联 ECG 的暂停检测和预测分析，未证实另有四通道临床发布。 |
+| [umeshkannakb/Sleep-Apnea-Detection-FPGA-CNN](../github_1282131520/README.md) | EEG 模型和 FPGA 实现，所列目录为代码说明及展示材料。未见可用的四路 PSG。 |
+| [debojyoti10CC/ApneaPoster](../github_1032115263/README.md) | 输入来自 Apnea-ECG 的单导联 ECG，未发现新采集。 |
+| [sadafsf/Sleep-Apnea-Detection-Using-EEG](../github_603093288/README.md) | 课程项目注明使用 MIT-BIH 多导睡眠库并分析脑电。只追踪原库。 |
+| [luciaquirke/sleep-apnea](../github_194755664/README.md) | 30 秒单通道脑电的分期和暂停检测，目录中 H5 为训练模型，未作为原始信号计数。 |
+| [dattran-itrvn/Sleep-Apnea-Detection](../github_890116329/README.md) | 下载说明指向 SHHS，输入为血氧与脉率，属于排除的训练数据。 |
+| [Mariam-aseyakhe/Sleep-Health-and-Lifestyle-Dataset-Analysis](../github_1072953123/README.md) | 睡眠健康与生活方式表格，缺少整夜信号和逐次人工事件。 |
+| [Farouk-Muda/Sleep-health-and-lifestyle-Datasets](../github_875606661/README.md) | 统计失眠与暂停等诊断类别，诊断标签无法恢复事件时间轴。 |
+| [sunny074421/apnea](../github_232303812/README.md) | 分析鼾声的项目明确表示不能公开训练和验证数据。 |
+| [chaigner/tailored-RRob](../github_394962412/README.md) | 深呼吸条件下的 7 T 磁共振脉冲设计，不属于自然睡眠呼吸事件数据。 |
+| [TrondVQ/UncertaintyQuantification-SleepApnea-1DCNN](../github_983399294/README.md) | 不确定性研究的说明含 SHHS2 预处理，未确认独立开放的新队列。 |
+| [chihab-gheraibia/sleep-stage-apnea-ml](../github_1316552291/README.md) | Sleep-EDF 分期和 Apnea-ECG 检测分开执行，不能把不同母库的输入与标签拼成同一夜。 |
+| [AhmedZ41/cnn-sleep-apnea-xai](../github_980572615/README.md) | 模型使用 SHHS2、MESA 等既有数据，排除这些来源，未确认新发布的独立资料。 |
+| [aaekay/ecg-datasets](../github_1037840605/README.md) | 公开心电库清单涉及 Apnea-ECG 和 MIT-BIH PSG。条目和文件数不能换算为新增独立夜。 |
+| [priyanshu026922/Sleep-Apnea-Detection](../github_1301720576/README.md) | 使用公开心电信号预测暂停前状态，未见独立原始睡眠四路资料。 |
 | [巴西分布式 III 类睡眠监测系统](../DC-7a2385a7f400/README.md) | 作者报告两人合计三夜测试。呼吸信号来自心电推算，讨论部分提出另加血氧或气流。公开附件为 6 张图和 1 张表，未核到实测四路及人工事件。 |
 | [Derila Ergo 枕头介绍](../DC-701762e39d7d/README.md) | 描述为产品介绍，气流与睡眠关键词来自宣传内容，未提供临床采集方案和原始记录依据。 |
 | [Science 条目的非研究外链](../DC-fa65d5f145c9/README.md) | 描述为一般性文字及推广链接，未找到可追溯的生理信号采集或事件标注。 |

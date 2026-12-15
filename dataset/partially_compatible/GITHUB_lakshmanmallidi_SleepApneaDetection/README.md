@@ -1,5 +1,11 @@
 # lakshmanmallidi/SleepApneaDetection
 
+## 第 94 批复核
+
+[github_175683576](../github_175683576/README.md) 指向同一仓库。代码说明要求另外下载并生成训练用文件，未核实独立临床四路原件。 只按同一来源登记。[核查范围](../../catalog/two_tier/round094/README.md)
+
+## 早期登记
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

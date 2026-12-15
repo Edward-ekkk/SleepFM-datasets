@@ -25,13 +25,13 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round093/README.md"
+      "evidence": "round094/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round093/README.md"
+      "evidence": "round094/README.md"
     },
     {
       "id": "close_full_admission_audit",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round093/SUMMARY.json",
+  "current_round": "round094/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round093/SUMMARY.json",
+  "latest_completed_round": "round094/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "下一批先按仓库和原始项目合并 214 项 GitHub 线索，同时查论文附件、厂商示例及大学仓库。对剩余 965 项 DOI 先找文件名、版本或关联数据补充。优先人工逐次呼吸事件及成人四实测通道，单列同夜鼻压与热敏、真实故障和设备对齐证据。已核附件仅在链接、版本或权限变化时重查。",
+      "action": "对余下 113 个 GitHub 项目优先核对历史目录中的波形、压缩包和嵌套数据文件。只凭说明未命中关键词不能排除，先查 EDF、MAT、HDF、注释文件和作者发布页。并行核对期刊、大学仓储和设备商样例。优先独立成人四路实测及逐次人工呼吸事件，保留同夜双气流和可证实的故障。训练来源、既有版本及无变化的失效链接不重复获取。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round093/README.md",
+      "latest_evidence": "round094/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -80,18 +80,22 @@
       "unmapped_parent_results": "round078/unmatched_parent_review.json",
       "lower_priority_partial_only_doi": "10.7910/DVN/RWM03Y",
       "screening_queries": "round093/new_search.json",
-      "metadata_screen": "round093/metadata_screen.json"
+      "metadata_screen": "round093/metadata_screen.json",
+      "github_screen": "round094/repository_checks.json",
+      "next_github": "round094/next_github.json"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "下一批先按仓库和原始项目合并 214 项 GitHub 线索，同时查论文附件、厂商示例及大学仓库。对剩余 965 项 DOI 先找文件名、版本或关联数据补充。优先人工逐次呼吸事件及成人四实测通道，单列同夜鼻压与热敏、真实故障和设备对齐证据。已核附件仅在链接、版本或权限变化时重查。",
-      "latest_evidence": "round093/README.md",
+      "action": "对余下 113 个 GitHub 项目优先核对历史目录中的波形、压缩包和嵌套数据文件。只凭说明未命中关键词不能排除，先查 EDF、MAT、HDF、注释文件和作者发布页。并行核对期刊、大学仓储和设备商样例。优先独立成人四路实测及逐次人工呼吸事件，保留同夜双气流和可证实的故障。训练来源、既有版本及无变化的失效链接不重复获取。",
+      "latest_evidence": "round094/README.md",
       "source_sensor_reference": "round072/README.md",
       "latest_attachment_check": "round086/evidence.json",
       "screening_queries": "round093/new_search.json",
-      "metadata_screen": "round093/metadata_screen.json"
+      "metadata_screen": "round093/metadata_screen.json",
+      "github_screen": "round094/repository_checks.json",
+      "next_github": "round094/next_github.json"
     },
     {
       "priority": 3,
@@ -151,7 +155,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round093/SUMMARY.json",
+  "latest_checkpoint": "round094/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

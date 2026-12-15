@@ -4,20 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [apnea](../github_1251517842/README.md) | 来源或模型适配证据未完成核查 |
-| [apnea](../github_985403231/README.md) | 来源或模型适配证据未完成核查 |
-| [Apnea detection](../github_391882670/README.md) | 来源或模型适配证据未完成核查 |
-| [Apnea Detection Algorithm](../github_958749588/README.md) | 来源或模型适配证据未完成核查 |
-| [Apnea mock-up project](../github_178746704/README.md) | 来源或模型适配证据未完成核查 |
-| [Apnea-ECG](../github_337675073/README.md) | 来源或模型适配证据未完成核查 |
-| [apnea360](../github_1135153641/README.md) | 来源或模型适配证据未完成核查 |
-| [Apnea_dynamics_toolbox](../github_522020032/README.md) | 来源或模型适配证据未完成核查 |
-| [APNEA_Project](../github_506021574/README.md) | 来源或模型适配证据未完成核查 |
-| [ApneaDetection](../github_1173553117/README.md) | 来源或模型适配证据未完成核查 |
-| [apneaDetector](../github_197018989/README.md) | 来源或模型适配证据未完成核查 |
-| [apneaECG](../github_240412511/README.md) | 来源或模型适配证据未完成核查 |
-| [ApneaSense: EnsembleXAI for Explainable Sleep-Apnea Risk Detection](../github_1181680016/README.md) | 来源或模型适配证据未完成核查 |
-| [ApneaTables](../github_260714191/README.md) | 来源或模型适配证据未完成核查 |
 | [Assessing Nocturnal Sleep/Wake Effects on Risk of Suicide Phase I Study (ANSWERS)](../DC-16ea50a21f20/README.md) | 来源或模型适配证据未完成核查 |
 | [Assessing Risk of Health Outcomes From Brain Activity in Sleep](../DC-0c7afb34e289/README.md) | 来源或模型适配证据未完成核查 |
 | [Associated data for "The experience and management of sleep inertia in Australian volunteer firefighters"](../DC-ca5323b0de61/README.md) | 来源或模型适配证据未完成核查 |
@@ -28,10 +14,8 @@
 | [Attentional Bias Patterns Toward Social Threat Under Emotional Body Odor Exposure 情绪体味（恐惧和中性）对社会威胁注意模式的影响](../DC-6a634a1d7ab6/README.md) | 来源或模型适配证据未完成核查 |
 | [Atypical Work Hours and Adaptation in Law Enforcement: Targets for Disease Prevention, Buffalo, New York, 2019-2024 Version 1](../DC-b97c35e5e756/README.md) | 来源或模型适配证据未完成核查 |
 | [Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment](../DC-d2c5c48ea986/README.md) | 来源或模型适配证据未完成核查 |
-| [Automated Sleep Spindles and K-complexes Detection in FAME](../github_1411850676/README.md) | 来源或模型适配证据未完成核查 |
 | [Automated Sleep Stage Classification using CNN–LSTM on EEG (Sleep-EDF)](../github_1113523690/README.md) | 来源或模型适配证据未完成核查 |
 | [Automatic respiratory phase detection for functional electrical stimulation synchronization](../DC-3af5eb7d1d20/README.md) | 来源或模型适配证据未完成核查 |
-| [Automatic-Sleep-Stage-Classification-using-EEG-Data](../github_305537112/README.md) | 来源或模型适配证据未完成核查 |
 | [AUTONOMIC DYSFUNCTION IN CHILDREN AND ADOLESCENTS: NEUROCARDIAC MECHANISMS, CLINICAL MANIFESTATIONS, AND MODERN APPROACHES TO DIAGNOSIS AND MANAGEMENT](../DC-0d4c5579c01c/README.md) | 来源或模型适配证据未完成核查 |
 | [Available IPD datapackage for study 'A Randomized, Double-blind, Placebo-controlled, 2-arm Parallel-group, Multicenter 24-week Study Followed by an Extension Assessing the Efficacy and Safety of AVE0010 on Top of a Sulfonylurea in Patients With Type 2 Diabetes Not Adequately Controlled With Sulfonylurea'](../DC-013091f57d3e/README.md) | 来源或模型适配证据未完成核查 |
 | [Available IPD datapackage for study 'A Randomized, Double-blind, Placebo-controlled, 2-arm Parallel-group, Multicenter Study With a 24-week Main Treatment Period and an Extension Assessing the Efficacy and Safety of AVE0010 in Patients With Type 2 Diabetes Insufficiently Controlled With Basal Insulin'](../DC-f85ef95de532/README.md) | 来源或模型适配证据未完成核查 |
@@ -63,14 +47,12 @@
 | [Bidirectional links between food intake and sleep: a naturalistic mobile EEG study](../DC-b0bb1b15f9ac/README.md) | 来源或模型适配证据未完成核查 |
 | [BindingDB Entry 50009922: (+)-4-phosphonophenylglycine (PPG) a new group III selective metabotropic glutamate receptor agonist.](../DC-5ff62238b21c/README.md) | 来源或模型适配证据未完成核查 |
 | [BindingDB Entry 50043536: Discovery of a potent, selective, and orally bioavailable histamine H3 receptor antagonist SAR110068 for the treatment of sleep-wake disorders.](../DC-e1e723c13c85/README.md) | 来源或模型适配证据未完成核查 |
-| [Bioengineering Case Study Apnea Detection using Electrocardiography (ECG) - Signal Processing](../github_444540870/README.md) | 来源或模型适配证据未完成核查 |
 | [Biologging data of captive red deer, Prague, Czechia, June-November 2023 v2](../DC-5e1f054e82f6/README.md) | 来源或模型适配证据未完成核查 |
 | [Biometric Datasets for Federated Learning with Privacy and Integrity Constraints (SigD, BIDMC, TBME)](../DC-f9cafee7a75e/README.md) | 来源或模型适配证据未完成核查 |
 | [Bioética Contemporânea 2018](../DC-fd19b25bf93d/README.md) | 来源或模型适配证据未完成核查 |
 | [Bioética: origens e complexidade](../DC-f072c663c440/README.md) | 来源或模型适配证据未完成核查 |
 | [Blindness affects the developmental trajectory of the sleeping brain](../DC-62a0af0e1102/README.md) | 来源或模型适配证据未完成核查 |
 | [Blood pressure pattern following a combined exercise session in hypertensive older women](../DC-ae0ca92bd62d/README.md) | 来源或模型适配证据未完成核查 |
-| [bnelair/best-toolbox](../github_485506226/README.md) | 来源或模型适配证据未完成核查 |
 | [BOLD timeseries, Wake + NREM, AAL90 + BF + LC](../DC-3ce0e2ccbdcf/README.md) | 来源或模型适配证据未完成核查 |
 | [Bootstrap-based corrections in the Dirichlet regression model with mean vector parametrization](../DC-203f15e33b12/README.md) | 来源或模型适配证据未完成核查 |
 | [Brain and Physiololgic Signal Analylsis: Theory and Hands-On Applications: EEG analysis](../DC-8aa994643035/README.md) | 来源或模型适配证据未完成核查 |
@@ -115,14 +97,10 @@
 | [cm2013_sleep_staging](../github_629887193/README.md) | 来源或模型适配证据未完成核查 |
 | [CNN + LSTM model source program for continuous monitoring of exercise heart rate based on PPG signals with motion artifacts CNN + LSTM model source program for continuous monitoring of exercise heart rate based on PPG signals with motion artifacts](../DC-aedf97879ace/README.md) | 来源或模型适配证据未完成核查 |
 | [CNN Models for Multiclass Classification Problem with Subset of the CIFAR-10 Dataset](../github_1013432504/README.md) | 来源或模型适配证据未完成核查 |
-| [CNN-Transformer-LSTM-for-sleep-apnea-detection](../github_763952926/README.md) | 来源或模型适配证据未完成核查 |
 | [Co-sleep: Designing workplace-based wellness through awareness of sleep deprivation (Actigraphy Data)](../DC-d697a6f368b0/README.md) | 来源或模型适配证据未完成核查 |
 | [Code and data for: Re-identification predicts inflated accuracy and light transport bounds the signal: machine learning of blood hemoglobin and glucose from photoplethysmography](../DC-489771e864aa/README.md) | 访问或资质条件未满足 |
-| [Code for OSA Detection Based on Apnea-ECG](../github_160779517/README.md) | 来源或模型适配证据未完成核查 |
-| [Code for: Sleep apnea detection from a single-lead ECG signal with automatic feature-extraction through a modified LeNet-5 convolutional neural network](../github_229860979/README.md) | 来源或模型适配证据未完成核查 |
 | [CODEX: Oscillatory brain activity during acute exercise: Tonic and transient neural response to an Oddball task.](../DC-92542e2b7c62/README.md) | 来源或模型适配证据未完成核查 |
 | [Cognitive deficit is associated with phase advance of sleep-wake rhythm, daily napping and prolonged sleep duration - a cross-sectional study in 2947 community-dwelling older adults](../DC-235158155c30/README.md) | 来源或模型适配证据未完成核查 |
-| [Cognitive overload and rest dataset. Simultaneous EEG + PPG + ECG + eye-tracking](../DC-0299af104871/README.md) | 来源或模型适配证据未完成核查 |
 | [Cognitive, psychological, and neurophysiological effects of a web-based mindfulness intervention in older adults](../DC-fed83c95a9ab/README.md) | 来源或模型适配证据未完成核查 |
 | [Combined measurements acquired using Finapres, Recapilarizator and remote photoplethysmography](../DC-6af38434841a/README.md) | 来源或模型适配证据未完成核查 |
 | [Communicative and strategic planning-action approach: social technology for the planning of postgraduate programs](../DC-5d90f176a81a/README.md) | 来源或模型适配证据未完成核查 |
@@ -141,7 +119,6 @@
 | [Cortical astrocytes independently regulate sleep depth and duration via separate GPCR pathways](../DC-e150f9d24fcf/README.md) | 来源或模型适配证据未完成核查 |
 | [COSMOS: a dataset for Classification Of Stress and workload using multiMOdal wearable Sensors](../DC-708c311b18dd/README.md) | 访问或资质条件未满足 |
 | [CP-PPG: A Novel Dual-Channel PPG Dataset for Studying the Impact of Contact Pressure on Blood Pressure Biomedical Sensing](../DC-275cc6705c6a/README.md) | 来源或模型适配证据未完成核查 |
-| [CPAP Exporter](../github_935793231/README.md) | 来源或模型适配证据未完成核查 |
 | [CRAVE_motivation states_physical activity_circadian analysis](../DC-bfb2223a3fe7/README.md) | 来源或模型适配证据未完成核查 |
 | [Cross-subject Cognitive State Evaluation in Aviation Multi-Task Scenarios](../DC-6ea638a959d3/README.md) | 来源或模型适配证据未完成核查 |
 | [cse6250-sleep-study](../github_161674694/README.md) | 来源或模型适配证据未完成核查 |

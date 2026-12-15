@@ -1,5 +1,11 @@
 # mahsaabahrami/Forecasting-Sleep-Apnea
 
+## 第 94 批复核
+
+[github_462067059](../github_462067059/README.md) 指向同一仓库。使用已有 PhysioNet 单导联心电的呼吸暂停预测项目。 只按同一来源登记。[核查范围](../../catalog/two_tier/round094/README.md)
+
+## 早期登记
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

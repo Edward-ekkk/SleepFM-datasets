@@ -4,6 +4,46 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Shubham-S-Bhatt/DreamSense](../github_1002750649/README.md) | 以 DREAMT 的腕部脉搏波、运动和睡眠分期为主，未见新增四通道原件。 |
+| [gyzhang666/FAME_dataset](../github_1411850676/README.md) | FAME 的检测目标为纺锤波和 K 复合波。Figshare 和 DataCite 的编号接口本次均返回 404，保留待重查。 |
+| [Newber0/Automatic-Sleep-Stage-Classification-using-EEG-Data](../github_305537112/README.md) | Sleep-EDF 分期分析使用公开的既有 PSG 和睡眠分期，未发现独立事件资料。 |
+| [bnelair/best-toolbox](../github_485506226/README.md) | 脑电分析工具集，方法介绍提及 PSG，未核实新发布的配对呼吸信号。 |
+| [Nafisa-0/EEG-Sleep-GNN](../github_1201068985/README.md) | 子目录明确说明受体积及许可限制未收录数据，来源指向 Sleep-EDF。 |
+| [OpenNeuroDatasets/ds004840](../github_717888268/README.md) | 音乐治疗的 EEG、ECG、EMG 数据，未提供整夜四路呼吸测量依据。 |
+| [rossheat/eeg-sleep-stage-classification](../github_1221443048/README.md) | Sleep-EDF 的脑电分期消融实验。所述口鼻呼吸信号无法单独提供四路模型输入。 |
+| [TrishnaSaikia/DIL-RR](../github_1202169458/README.md) | DIL-RR 为短时人脸视频、PPG 和呼吸研究，119 人各 90 秒。需要签署协议联系作者，未申请。 |
+| [Niloy333/Donders-2022](../github_1251100353/README.md) | Donders 2022 说明称有 37 人、400 多夜 PSG 或 ZMax。当前目录只有介绍与许可类文件，未确认公开配对的四通道和呼吸评分。 |
+| [TUTUisAbigCAT/dataset-generation-ppg50](../github_1468108544/README.md) | 由 DREAMT 的 E4 脉搏波生成 50 Hz 片段，睡眠分期和派生片段不计新夜。 |
+| [Dreem-Organization/dreem-learning-open](../github_219795103/README.md) | 作者指向 Dreem DOD-H、DOD-O 两个压缩包与索引。同一版本已有结构核查，未重复取得。 |
+| [PatNS/ECG_IOT](../github_144270386/README.md) | 树莓派与云端心电分类演示，缺独立四路原始信号和人工评分。 |
+| [Niiku21/EEG-Sleep-Edf-Analysis](../github_1030424940/README.md) | 示例使用 SC4001E0-PSG.edf，和 Sleep-EDF 同一记录，不计新夜。 |
+| [nemarDatasets/on004902](../github_1280725482/README.md) | NEMAR on004902 为睡眠剥夺和正常睡眠条件下的静息 EEG，未见整夜人工呼吸事件。 |
+| [manhph2211/PulseLM](../github_1154623054/README.md) | PulseLM 为 PPG 与文本任务，呼吸分类问答未提供四路同步原始夜。 |
+| [CS-433/ml-project-2-ECG_apnea](../github_440237618/README.md) | 项目明确使用 PhysioNet Apnea-ECG，未发现另行采集的四路睡眠数据。 |
+| [Vinay-711/NEONPULSE](../github_1221499673/README.md) | 摄像头信号与非接触脉搏的演示项目，未确认同步四路临床信号。 |
+| [OpenNeuroDatasets/ds003838](../github_426701375/README.md) | 86 人的短时静息和数字记忆任务，含 EEG、ECG、PPG 和瞳孔记录。未采集可确认的整夜 PSG。 |
+| [OpenNeuroDatasets/ds005185](../github_924106095/README.md) | 耳脑电监测项目对应 EESM19。按相同的 OpenNeuro 编号核算。 |
+| [OpenNeuroDatasets/ds008302](../github_1302066374/README.md) | 静息与工作记忆任务，包含 EEG、ECG、PPG 等。NEMAR 同号入口合并追踪。 |
+| [phish-tech/mmWave-Heartbeat-Dataset-Preprocessing-Toolbox-](../github_1113465394/README.md) | 77 GHz 毫米波雷达与生命体征实验，未确认可配对的 PSG 人工呼吸事件。 |
+| [davidtro/physiology-viewer](../github_44338992/README.md) | 生理信号显示程序和脑电、心电及呼吸示例。未确认完整睡眠评分，不转存个人会话表。 |
+| [cepdnaclk/Pulse_Oxymetry_and_Sleep_Apnoea](../github_1017237883/README.md) | 血氧分类依靠已有 NSRR 队列，属于本轮排除的训练来源或受限资料。 |
+| [mhmmdmostafavi/ppg-heart-rate](../github_1300738940/README.md) | 使用 BIDMC PPG 数据估计心率，未见新增睡眠事件监督原件。 |
+| [berkott/SciFair](../github_159985309/README.md) | 简化测试项目展示了提取 Muse 和 PPG 表格的命令，未见完整睡眠呼吸事件配对。 |
+| [wang-yuhao/sleep-eeg-lakehouse-databricks](../github_1258853324/README.md) | 以 Sleep-EDF 构建数据处理平台，分期文件未提供逐次呼吸事件。 |
+| [shinjini9/sleep-eeg-classification](../github_1272375533/README.md) | 现有睡眠脑电资料用于分期，未确认独立呼吸事件数据。 |
+| [mohamedalisadek/Sleep-Stage-Classification-using-Temporal-Convolutional-Networks](../github_1257505573/README.md) | 时间卷积网络用于五分类分期，未发现新增可配对的四路呼吸标注。 |
+| [abhisheksahu-iitk/Sleep-Quality-Analysis](../github_462618335/README.md) | 项目介绍提及 197 条 PSG，用于睡眠分期分类，未确认新采集的人工呼吸事件。 |
+| [synaptech-uw/sleep-eeg-workshop](../github_314620867/README.md) | 教学 EDF 头对应 Sleep-EDF 的 SC4001E0。口鼻呼吸可见，缺胸带、腹带与血氧，另有分期文件。 |
+| [tkhan11/ECG-dataset](../github_484962398/README.md) | 文件目录只有 ECGData.mat，未从发布说明确认四通道和人工呼吸评分。 |
+| [OpenNeuroDatasets/ds006695](../github_1060507290/README.md) | UCSD 作者明确说明只发布三电极前额贴的数据，未发布对照用的 33 通道 PSG。 |
+| [ngahoangvn02/wearable-ppg-sleep-dataset](../github_1192794757/README.md) | 可穿戴 PPG 研究给出 PSG 对照的目录结构，说明明确未完整发布实验材料。保留待查线索。 |
+| [LCQIANN/yasa-sleep-staging](../github_1332999680/README.md) | 以 Sleep-EDF 的 EEG、眼电与肌电作自动分期演示。 |
+| [shimakazexkaki/ApneaECG-transformer](../github_1231090297/README.md) | 主要资料为 Apnea-ECG，另列 UCDDB 及 MESA。已有队列和训练来源均不计新增。 |
+| [TahaUser5/sleep-stage-classification-eeg](../github_1257497709/README.md) | 使用 Sleep-EDF Expanded 的 153 个文件作分期，未新增呼吸记录。 |
+| [AI4HealthUOL/MIMIC-III-Ext-PPG_dataset](../github_1175888270/README.md) | 派生自 MIMIC-III 的脉搏波资料，缺少成人整夜四路和呼吸事件配对依据。 |
+| [A Resting-state EEG Dataset for Sleep Deprivation](../DC-8fb8e51647ba/README.md) | NEMAR on004902 为睡眠剥夺和正常睡眠条件下的静息 EEG，未见整夜人工呼吸事件。 |
+| [Cognitive overload and rest dataset. Simultaneous EEG + PPG + ECG + eye-tracking](../DC-0299af104871/README.md) | 静息与工作记忆任务，包含 EEG、ECG、PPG 等。NEMAR 同号入口合并追踪。 |
+| [波士顿霍奇金淋巴瘤幸存者睡眠检查](../BOSTON_HODGKIN_SLEEP_42/README.md) | 临床资料受控，向作者申请才可进一步获取，未申请。 |
 | [淋巴清除与睡眠分期](../DC-7cc24da3e15d/README.md) | 公开范围说明提到图 3 数据和 PSG 分期时长，其余研究材料需协议。未确认开放呼吸波形和事件起止。 |
 | [脑电声音化与睡眠分期表现](../DC-c2a2cbc7558a/README.md) | 研究比较分期人员的行为表现。已登记的评分结果不能还原成人四路呼吸信号及呼吸事件时间。 |
 | [Lancaster 心血管自主调节实验](../DC-b684667d0b16/README.md) | 实验在 7 人中比较对照及药理条件。登记说明未确认为整夜睡眠呼吸事件研究。 |

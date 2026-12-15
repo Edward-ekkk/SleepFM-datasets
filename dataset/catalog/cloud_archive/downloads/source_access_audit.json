@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 140,
+  "source_count": 142,
   "entry_counts": {
-    "original_file": 68,
+    "original_file": 70,
     "published_attachment": 50,
     "processed_file": 17,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 112,
+  "preferred_urls_not_previously_in_source_readme": 114,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -3592,6 +3592,65 @@
       "other_checked_links": [],
       "provider_reference": "https://zenodo.org/records/18254262",
       "project_pointer": "dataset/catalog/two_tier/round093/withings.json"
+    },
+    {
+      "source_id": "github_506021574",
+      "readme": "dataset/partially_compatible/github_506021574/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "APNEA_Project 的四通道 EDF 样例",
+      "url": "https://raw.githubusercontent.com/ZachLoschin/APNEA_Project/7fceb4b75623917a14cc527610d0f7c102b6aade/PythonCode/data/20180529_121901_0000204000027_Export.edf",
+      "access_check": {
+        "status": 200,
+        "format": "EDF",
+        "bytes": 99475904,
+        "sha256": "d28567907f39fa76fba00dd30226445661679a42469c0330b4b07c95f3db97d4"
+      },
+      "scope": "实际取得一份四通道 EDF，缺少与原件对应的逐次人工呼吸事件。可测试读取和真实量程触顶。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://github.com/ZachLoschin/APNEA_Project",
+      "project_pointer": "dataset/catalog/two_tier/round094/samples.json"
+    },
+    {
+      "source_id": "github_935793231",
+      "readme": "dataset/partially_compatible/github_935793231/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "CPAP Exporter 三种设备的血氧占位与事件",
+      "url": "https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223724_BRP.edf",
+      "access_check": {
+        "status": 200,
+        "format": "EDF",
+        "bytes": 856470,
+        "sha256": "3df94653bd8e835862f202359632ffee097b61597cd3010cded9c49fe6c80325"
+      },
+      "scope": "三类治疗设备测试数据可检查气流时间轴。13 份血氧全程为 −1，缺胸腹带，设备标记不能用作人工监督。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "血氧测试",
+          "url": "https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223725_SAD.edf",
+          "check": {
+            "status": 200,
+            "format": "EDF",
+            "bytes": 24014,
+            "sha256": "cabdef0a0f25ba4ac44fa7cff9b885203abbc049cca21457e800ba39ca8b6a26"
+          }
+        },
+        {
+          "label": "事件文件",
+          "url": "https://raw.githubusercontent.com/CascadePass/CPAP-Exporter/9d6fc359f4ad5d08e89ce42f2eb9c668d8ebcc0c/CPAP-Exporter.Integration.Tests/MachineData/ResMed/AirCurve/10/VAuto/DATALOG/20250202/20250202_223717_EVE.edf",
+          "check": {
+            "status": 200,
+            "format": "EDF",
+            "bytes": 1288,
+            "sha256": "29d2fa9b15ba46a9cb3f752a8c201faa9a44f35d50bd76a2e0f9fa1abd771a20"
+          }
+        }
+      ],
+      "provider_reference": "https://github.com/CascadePass/CPAP-Exporter",
+      "project_pointer": "dataset/catalog/two_tier/round094/samples.json"
     }
   ],
   "incremental_review": {
@@ -3672,5 +3731,14 @@
       "DC-c01ee2cf8324"
     ],
     "scope": "Previously registered leads. One simultaneous multi-device study and one grouped table. No new supervised night."
+  },
+  "round094": {
+    "date": "2026-12-15",
+    "prior_index_commit": "b1a66445856aee091c724e6e1f71e1b4ff9af443",
+    "new_source_access_entries": [
+      "github_506021574",
+      "github_935793231"
+    ],
+    "scope": "Prior leads. One signal-only EDF and therapy test files. Possible MESA derivative excluded."
   }
 }

@@ -73,7 +73,6 @@
 | [M-Pilot: Personalised Health Biomedical dataset](../DC-debe29b72890/README.md) | 来源或模型适配证据未完成核查 |
 | [mah533/Augmentation-of-ECG-Training-Dataset-with-CGAN](../github_451655647/README.md) | 来源或模型适配证据未完成核查 |
 | [manD 1.0](../DC-dc272a58342d/README.md) | 来源或模型适配证据未完成核查 |
-| [manhph2211/PulseLM](../github_1154623054/README.md) | 来源或模型适配证据未完成核查 |
 | [Manifold Learning Approaches for Characterizing Photoplethysmographic Signals](../github_826391536/README.md) | 来源或模型适配证据未完成核查 |
 | [Mapping Sleep-Promoting Volatiles in Aromatic Plants with Machine Learning: A Comprehensive Survey of 2,300 Molecules](../DC-579ba120ea2a/README.md) | 来源或模型适配证据未完成核查 |
 | [Markers of Autism Spectrum Disorders in At-Risk Toddlers: A Pilot Study](../DC-eb41601c7b1a/README.md) | 来源或模型适配证据未完成核查 |
@@ -107,23 +106,17 @@
 | [Mingzheng — Reproducibility Data Package](../DC-3c0673e70c1e/README.md) | 来源或模型适配证据未完成核查 |
 | [Minute level step counts and physical activity data from the National Health and Nutrition Examination Survey (NHANES) 2011-2014](../DC-cf04cbc9c3ec/README.md) | 来源或模型适配证据未完成核查 |
 | [MIT-BIH Atrial Fibrillation Database (AFDB)](../github_1359034979/README.md) | 来源或模型适配证据未完成核查 |
-| [ML Project 2](../github_440237618/README.md) | 来源或模型适配证据未完成核查 |
 | [MNI Open iEEG Atlas: high-sampling-rate NREM sleep sEEG (normal high-frequency oscillations)](../DC-7dece42a1cff/README.md) | 来源或模型适配证据未完成核查 |
 | [MNI Open iEEG Atlas: normal intracranial EEG in wakefulness and sleep (processed 200 Hz atlas clips)](../DC-cf2741efcaa9/README.md) | 来源或模型适配证据未完成核查 |
 | [MOBILE: Multimodal Whole Brain Imaging in Epilepsy (v1.1)](../DC-af23d5bd3192/README.md) | 来源或模型适配证据未完成核查 |
 | [Modalities and algorithms for generalized motor seizure detection and prediction: a scoping review](../DC-146bf30ace6e/README.md) | 来源或模型适配证据未完成核查 |
 | [Modelling host-Trypanosoma brucei gambiense interactions in vitro using human induced pluripotent stem cell-derived cortical brain organoids](../DC-3979e80d602a/README.md) | 来源或模型适配证据未完成核查 |
-| [ModelS4Apnea: Leveraging Structured State Space Models for Efficient Sleep Apnea Detection from ECG Signals](../github_949600739/README.md) | 来源或模型适配证据未完成核查 |
 | [Modern Times: Toba/Qom longitudinal sleep dataset (2012-2024)](../DC-a9f94a53f9ad/README.md) | 访问或资质条件未满足 |
 | [MOESM1 of Circadian sleep/wake-associated cells show dipeptide repeat protein aggregates in C9orf72-related ALS and FTLD cases](../DC-9e7de315a5a0/README.md) | 来源或模型适配证据未完成核查 |
 | [Monitoring Sleep Architecture Changes in Antidepressant-Triggered Hypomania Associated with Bipolar Disorder: A Case Study Using Wearable Actigraphy During Transition from Venlafaxine ER to Lamotrigine](../DC-7f4a40615869/README.md) | 来源或模型适配证据未完成核查 |
-| [Mouse Sleep Staging Validation dataset (MSSV)](../github_1007019718/README.md) | 来源或模型适配证据未完成核查 |
-| [Mouse Sleep Staging Validation dataset (MSSV)](../github_1283360053/README.md) | 来源或模型适配证据未完成核查 |
 | [MoveAtlas harmonized release: CAP Sleep Database](../DC-2fda5690a4e5/README.md) | 来源或模型适配证据未完成核查 |
-| [MPCNN-Sleep-Apnea](../github_716410738/README.md) | 来源或模型适配证据未完成核查 |
 | [MPU-rPPG Sample Dataset](../DC-85512bc2da1d/README.md) | 来源或模型适配证据未完成核查 |
 | [MSSV EEG Analysis Pipeline with M365 Copilot Integration](../github_1293528016/README.md) | 来源或模型适配证据未完成核查 |
-| [multi-resolution_fusion_sleep-apnea](../github_401317456/README.md) | 来源或模型适配证据未完成核查 |
 | [Multi-Sensor Medical IoT](../DC-b53c1c8e72de/README.md) | 来源或模型适配证据未完成核查 |
 | [Multi-site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-site Wearables](../github_1228496715/README.md) | 来源或模型适配证据未完成核查 |
 | [Multi-site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-site Wearables](../github_1236978210/README.md) | 来源或模型适配证据未完成核查 |

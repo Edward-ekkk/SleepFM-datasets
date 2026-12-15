@@ -37,7 +37,6 @@
 | [Substance Use Among Violently Injured Youth in an Urban Emergency Department: Services and Outcomes in Flint, Michigan, 2009-2013 Version 1](../DC-79c25d2fed76/README.md) | 来源或模型适配证据未完成核查 |
 | [Summary fMRI and physiology data from hand grip in female and male healthy subjects](../DC-96291f278897/README.md) | 来源或模型适配证据未完成核查 |
 | [Summary fMRI and physiology data from Valsalva maneuver in female and male healthy subjects Data for "Sex Differences in Insular Cortex Gyri Responses to the Valsalva Maneuver" by Macey et al., Frontiers in Neurology 7:87, 2016.](../DC-d6c01d3fee75/README.md) | 来源或模型适配证据未完成核查 |
-| [sunny074421/apnea](../github_232303812/README.md) | 来源或模型适配证据未完成核查 |
 | [Supplementary Data 1.zip](../DC-3b2032870f50/README.md) | 来源或模型适配证据未完成核查 |
 | [Supplementary Data for: Bridging the Cognitive Gap in Task Mining: Identifying Physiological Metrics for Cognitive Load Estimation in Office Work Environments](../DC-a6249880d82e/README.md) | 访问或资质条件未满足 |
 | [Supplementary dataset related to the paper "Joint effect of systolic blood pressure variability and sleep patterns on stroke" 论文《收缩压变异性和睡眠模式对卒中的联合作用》相关补充数据集](../DC-e9cecbe93d7b/README.md) | 来源或模型适配证据未完成核查 |
@@ -54,7 +53,6 @@
 | [SWEC-ETHZ iEEG Seizure Detection Dataset for Bangalore Neuromorphic BNEW Workshop 2025](../DC-38308c0a45c7/README.md) | 来源或模型适配证据未完成核查 |
 | [SYNAPSE: cognitive performance, EEG, wrist physiology, facial thermography and indoor environment under warm and cool LED lighting and urban soundscapes](../DC-d4ec6d99b633/README.md) | 访问或资质条件未满足 |
 | [SynapseSet: A Synthetic EEG-to-Text Dataset for Neural Language Model Training](../DC-d6189c9c6eb6/README.md) | 来源或模型适配证据未完成核查 |
-| [synaptech-uw/sleep-eeg-workshop](../github_314620867/README.md) | 来源或模型适配证据未完成核查 |
 | [SynthADAs: A Synthetic Multimodal Electrophysiological Dataset Associated with Anxious-Depressive Attacks](../DC-e33b5674213c/README.md) | 访问或资质条件未满足 |
 | [System and Method for Measuring and Utilizing Personal Neural Carrier Frequency (FANM)-Version 2](../DC-ba793eff3eaa/README.md) | 来源或模型适配证据未完成核查 |
 | [Sächsische Längsschnittstudie - Welle 29, 2016 Saxonian longitudinal study - wave 29, 2016](../DC-32ea66ee1520/README.md) | 来源或模型适配证据未完成核查 |
@@ -62,7 +60,6 @@
 | [Sächsische Längsschnittstudie - Welle 31, 2019 Saxonian longitudinal study - wave 31, 2019](../DC-257ffaf5da75/README.md) | 来源或模型适配证据未完成核查 |
 | [T3N5OR: Robust Sleep Stage Detection from Scarce & Imbalanced EEG Data](../github_1183502507/README.md) | 来源或模型适配证据未完成核查 |
 | [Tailored light intervention for sleep and cognition in World Trade Center (WTC) cohort](../DC-64cc7dbf4455/README.md) | 来源或模型适配证据未完成核查 |
-| [tailored-RRob](../github_394962412/README.md) | 来源或模型适配证据未完成核查 |
 | [Talking Brains - crowdsourcing EEG](../DC-ffd03c2b3344/README.md) | 访问或资质条件未满足 |
 | [TARGET-MAP: Transcranial doppler AutoReGulation assessment of brain perfusion in nEurocritical patients for MAP optimization](../DC-3c019a3208c7/README.md) | 来源或模型适配证据未完成核查 |
 | [Task-Related EEG Spectral Power (Theta and Beta Bands) During Visual Memory Performance Under Different Levels of Perceived Stress](../DC-0803a62ef933/README.md) | 来源或模型适配证据未完成核查 |
@@ -105,7 +102,6 @@
 | [Thermodynamic properties and morphology of 2D NBR/ PEG-PPG-PEG networks](../DC-32aab937adae/README.md) | 来源或模型适配证据未完成核查 |
 | [Thirty-Four Truck](../DC-083694b606fc/README.md) | 来源或模型适配证据未完成核查 |
 | [Time Series Dataset for AI-driven Identification of Early Warning Patterns of Pressure Ulcers](../DC-4cbc6da79bb9/README.md) | 来源或模型适配证据未完成核查 |
-| [tkhan11/ECG-dataset](../github_484962398/README.md) | 来源或模型适配证据未完成核查 |
 | [Token-as-a-Utility: Hardware Measurements, Calibrated-Model Outputs and Scripts](../DC-af5c6d6a53a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Toward real-time sleep monitoring using combined wearable-ambient sensors](../DC-2e3c21c38232/README.md) | 来源或模型适配证据未完成核查 |
 | [Transcallosal inhibition does not influence motor recovery in subacute stroke](../DC-c06e71aaecb8/README.md) | 来源或模型适配证据未完成核查 |
@@ -113,11 +109,9 @@
 | [Transition from NREM to REM sleep](../DC-91fe9e254cda/README.md) | 来源或模型适配证据未完成核查 |
 | [UBFC-rPPG Dataset UBFC-rPPG Dataset](../DC-06c14d38c9c8/README.md) | 来源或模型适配证据未完成核查 |
 | [UCI dataset](../DC-291c66828099/README.md) | 来源或模型适配证据未完成核查 |
-| [UCSD Forehead Patch Sleep Validation Dataset](../github_1060507290/README.md) | 来源或模型适配证据未完成核查 |
 | [UL-DD: A multimodal drowsiness dataset using video, biometric, and behavioral data](../DC-330953c61002/README.md) | 访问或资质条件未满足 |
 | [Ultra-lightweight sleep stage classification on a microcontroller: results, measurement logs and checkpoints](../DC-b763c8bf8f78/README.md) | 来源或模型适配证据未完成核查 |
 | [UnB \| Registros de mastofauna do PPG-Ciências Ambientais](../DC-01e7f5c1f1e3/README.md) | 来源或模型适配证据未完成核查 |
-| [Uncertainty Quantification for Deep Learning in Sleep Apnea Detection](../github_983399294/README.md) | 来源或模型适配证据未完成核查 |
 | [Underwater ambient sound in tropical cyclones](../DC-c5b4885125f5/README.md) | 来源或模型适配证据未完成核查 |
 | [Unexpectedly prolonged fasting and its consequences on elderly patients undergoing spinal anesthetics. A prospective observational study](../DC-6620cf74ae5c/README.md) | 来源或模型适配证据未完成核查 |
 | [Universal Controlled Harmonics - Hyperbolic String Theory Redox (UCH-HSTR) Integrated with VAMDC Quantum Spectral Collapse Records](../DC-7bbc0a766c07/README.md) | 来源或模型适配证据未完成核查 |
@@ -144,6 +138,5 @@
 | [VTaC: A Benchmark Dataset of Ventricular Tachycardia Alarms from ICU Monitors](../DC-b30a077ef440/README.md) | 来源或模型适配证据未完成核查 |
 | [Wearable heart rate, RR-interval and skin-conductance recordings with Borg CR10 ratings during a treadmill ramp to exhaustion and progressive load walking](../DC-59072270f560/README.md) | 访问或资质条件未满足 |
 | [Wearable Physiological and Blood Pressure Measurements During Activities of Daily Living](../DC-4ef2d3b069c1/README.md) | 来源或模型适配证据未完成核查 |
-| [Wearable PPG Sleep Dataset and Analysis Resources](../github_1192794757/README.md) | 来源或模型适配证据未完成核查 |
 | [Weekly actigraphic recordings](../DC-7aaa5f9e3721/README.md) | 来源或模型适配证据未完成核查 |
 | [WF-PPG: A Wrist-finger Dual-Channel Dataset for Studying the Impact of Contact Pressure on PPG Morphology](../DC-92d430b3bc57/README.md) | 来源或模型适配证据未完成核查 |

@@ -1,5 +1,11 @@
 # joaocarvalhoopen/Partial_implementation_of_the_ApneaAPP_paper___FMCW_sonar
 
+## 第 94 批复核
+
+[github_248963362](../github_248963362/README.md) 指向同一仓库。ApneaApp 的声呐实现和演示，未核实公开临床四路与人工事件。 只按同一来源登记。[核查范围](../../catalog/two_tier/round094/README.md)
+
+## 早期登记
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

@@ -43,7 +43,6 @@
 | [-Sleep-stage-detection-](../github_136811569/README.md) | 来源或模型适配证据未完成核查 |
 | [1319f584-6196-4081-afd6-f810ec392804](../DC-16c3ff7967ba/README.md) | 来源或模型适配证据未完成核查 |
 | [16 Seconds Index Finger PPG Video](../DC-faba8bb0675e/README.md) | 来源或模型适配证据未完成核查 |
-| [1️⃣ Clone repo](../github_1002750649/README.md) | 来源或模型适配证据未完成核查 |
 | [20200618 sleep](../DC-43af0b6a2cc4/README.md) | 访问或资质条件未满足 |
 | [24-hour movement behaviors regarding different accelerometer metrics and cardiometabolic variables of Belgian adults](../DC-988877f890ef/README.md) | 来源或模型适配证据未完成核查 |
 | [24-hour physiological monitoring: Electrocardiogram, interstitial glucose, and ambulatory blood pressure](../DC-72d379828cb4/README.md) | 来源或模型适配证据未完成核查 |
@@ -99,7 +98,6 @@
 | [A novel loss-of-function KCNB1 gene variant in a twin with global developmental delay and seizures](../DC-2880d1f23ebe/README.md) | 来源或模型适配证据未完成核查 |
 | [A Personalized and Adaptive Distribution Classification of Actigraphy Segments into Sleep-Wake States](../DC-f6aa549deba9/README.md) | 来源或模型适配证据未完成核查 |
 | [A randomised trial of the pro-phylactic use of melatonin in critically ill patients to evaluate if this leads to a reduction in incidence of delirium (Pro-MEDIC study) Pro-MEDIC](../DC-07d17c7b757f/README.md) | 来源或模型适配证据未完成核查 |
-| [A Resting-state EEG Dataset for Sleep Deprivation](../DC-8fb8e51647ba/README.md) | 来源或模型适配证据未完成核查 |
 | [A review on recent driver safety systems and its emerging solutions](../DC-06852854fb15/README.md) | 来源或模型适配证据未完成核查 |
 | [A Study on the Factors That Affect the Occurrence of Crashes and Near-Crashes](../DC-c5d8eb666145/README.md) | 来源或模型适配证据未完成核查 |
 | [A test-retest resting and cognitive state EEG dataset](../DC-69cc500ffd81/README.md) | 来源或模型适配证据未完成核查 |
@@ -124,8 +122,6 @@
 | [aero-del/PPG_Signal_Analysis](../github_1335198576/README.md) | 来源或模型适配证据未完成核查 |
 | [Aggregated Data from Czech WHO COSI Surveys (2008–2023) and an Additional Protocol-Based Survey (2024–2025)](../DC-92f920c94633/README.md) | 来源或模型适配证据未完成核查 |
 | [Ahead of the Game: Balancing the Gaming Industry and Public Interest](../DC-fa09301e57b0/README.md) | 来源或模型适配证据未完成核查 |
-| [AI Sleep Apnea Detector](../github_935074472/README.md) | 来源或模型适配证据未完成核查 |
-| [AIOSA: An Approach to the Automatic Identification of Obstructive Sleep Apnea Events based on Deep Learning](../github_301330199/README.md) | 来源或模型适配证据未完成核查 |
 | [Album 87 — The Narrow Way / பொன்னான நூல்  (7Z)](../DC-47dda2e33895/README.md) | 来源或模型适配证据未完成核查 |
 | [Alleles of <i>Leishmania braziliensis</i> Proteophosphoglycan 3 and 4 functional domains' coding regions obtained from parasites isolated of human patients in Northeast Brazil.](../DC-cc10ca3c5251/README.md) | 来源或模型适配证据未完成核查 |
 | [AlphaDirection1: EEG, ECG, PPG in the resting state and working memory for sequentially and simultaneously presented digits](../DC-1197ff085084/README.md) | 来源或模型适配证据未完成核查 |
@@ -138,7 +134,6 @@
 | [An electrophysiological marker of arousal level in humans](../DC-b13ecf400a85/README.md) | 来源或模型适配证据未完成核查 |
 | [An Emotion Recognition Dataset Using Millimeter Wave Radar and Physiological Reference Signals](../DC-a3442f4d6081/README.md) | 访问或资质条件未满足 |
 | [An Open-label, Randomized Two-arm Parallel Group Study to Compare the Effects of 4-week QD Treatment With Lixisenatide or Liraglutide on the Postprandial Plasma Glucose in Patients With Type 2 Diabetes Not Adequately Controlled With Metformin](../DC-1f396f5aa715/README.md) | 来源或模型适配证据未完成核查 |
-| [AnaAbdalaSheikh/Unrestrained-whole-body-plethysmography-](../github_478062758/README.md) | 来源或模型适配证据未完成核查 |
 | [Analysis code and example data for "DC-coupled electrophysiological imaging reveals infra-slow potentials linked to brain states"](../DC-6235dda9a8a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Analysis of EEG Patterns in Vigil and Fatigue States during the Execution of Laparoscopic Tasks](../DC-4c9af4e66158/README.md) | 来源或模型适配证据未完成核查 |
 | [Analysis of time statistics of extreme variations of heart beat fluctuations](../DC-9cf038d45f02/README.md) | 来源或模型适配证据未完成核查 |
@@ -151,4 +146,3 @@
 | [Anthropometric measurements and questionnaire responses collected from adolescents living in Vanuatu during FALAH project (non-anonymized information)](../DC-3e334ab96b26/README.md) | 访问或资质条件未满足 |
 | [Anthropometric measurements, questionnaire responses and fitness data collected during the scientific project: "Eating cultures and behaviors of young people in French-speaking Pacific countries in the 21st century: the example of New Caledonia" (non-anonymized version)](../DC-a787679a9591/README.md) | 访问或资质条件未满足 |
 | [AnxiECG-PPG Database: Synchronized ECG and mobile PPG Signals during Baseline, Physical Activated, and Psychological Activated Conditions](../DC-8abb7eed46fd/README.md) | 来源或模型适配证据未完成核查 |
-| [Apnea](../github_1019408413/README.md) | 来源或模型适配证据未完成核查 |

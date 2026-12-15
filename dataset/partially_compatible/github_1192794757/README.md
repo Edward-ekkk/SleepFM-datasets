@@ -1,36 +1,15 @@
-# 可穿戴 PPG 睡眠研究与同步多导睡眠监测
+# ngahoangvn02/wearable-ppg-sleep-dataset
 
-<!-- public-historical-migration -->
-补归档已匿名逐件回读，共 2 条原始文件路径、2 份不同内容。补件为作者说明与许可文本。[逐件直接下载及校验值](../../catalog/cloud_archive/20261210/chat_files.md#src-github_1192794757)
-<!-- /public-historical-migration -->
+## 原件与访问条件
 
-本来源对应论文配套仓库 `ngahoangvn02/wearable-ppg-sleep-dataset`。本项目下载并校验过作者版本中的 32 个文件，其中有 2 次整夜 PSG 和 2 次生理条件测试。16 个主要 PSG 波形文件按通道拆分，属于同一批两夜。两个条件测试与整夜记录的参与者是否重叠尚未确认。[作者仓库与所核版本](https://github.com/ngahoangvn02/wearable-ppg-sleep-dataset/tree/8d19279a8f6f13af052a2578c670f6195c019ab0)
+[项目主页](<https://github.com/ngahoangvn02/wearable-ppg-sleep-dataset>) · [项目说明](<https://raw.githubusercontent.com/ngahoangvn02/wearable-ppg-sleep-dataset/HEAD/README.md>)
 
-**模型用途**　两夜有睡眠分期，合计 1,882 个完整的 30 秒分期时段。所核文件缺少呼吸暂停和低通气事件标注，PPG 与 PSG 的硬件同步尚未证实。目前仅列为部分符合来源。
+## 准入判断
 
-**原件访问**　作者的 MIT 许可涵盖软件及附属说明，原版 README 和 LICENSE 可随许可一并归档。临床原件含可识别字段，数据再分发与同意范围也未获证实。原件由作者入口提供。历史工作名为 `github_wearable_ppg_sleep_2p`。[许可](https://github.com/ngahoangvn02/wearable-ppg-sleep-dataset/blob/8d19279a8f6f13af052a2578c670f6195c019ab0/LICENSE)
+可穿戴 PPG 研究给出 PSG 对照的目录结构，说明明确未完整发布实验材料。保留待查线索。
 
-## 历史来源与核查依据
+本批未核实可做事件监督的四路整夜时长及窗口数，未完成训练集去重。没有将程序、目录或引用的队列计作新数据。访问与许可按发布方说明执行。
 
+部分符合，严格准入新增 0 条。[仓库级依据](../../catalog/two_tier/round094/repository_checks.json)
 
-- [来源入口 1](https://github.com/ngahoangvn02/wearable-ppg-sleep-dataset)
-
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
-
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **数据文件可见**：目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round094/README.md) · [返回部分符合目录](../README.md)

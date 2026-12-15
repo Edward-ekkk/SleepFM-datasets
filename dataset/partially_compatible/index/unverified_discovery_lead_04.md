@@ -8,7 +8,6 @@
 | [ECG Heartbeat Categorization Prediction Project](../github_255984719/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG Image and Signal Dataset Generator](../github_982017273/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG Multi-Label Classification](../github_1147855877/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG Sleep Apnea Detection](../github_135988553/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG-ML-DL-Algorithm-Matlab](../github_616737801/README.md) | 来源或模型适配证据未完成核查 |
 | [ecg-polar-h10-set1](../DC-c7d5ca65dd23/README.md) | 来源或模型适配证据未完成核查 |
 | [ecg-polar-h10-set2](../DC-56723993a82e/README.md) | 来源或模型适配证据未完成核查 |
@@ -19,8 +18,6 @@
 | [ecg-polar-h10-set7](../DC-dc53fcaa673b/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG-PPG 多模态分析课程项目](../github_1269274462/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation](../github_1096204944/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG/PPG Open Foundation Models and Datasets](../github_1125382994/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG_IOT](../github_144270386/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG_PLATFORM](../github_333594759/README.md) | 来源或模型适配证据未完成核查 |
 | [ECSMP: A Dataset on Emotion, Cognition, Sleep, and Multi-model Physiological Signals](../DC-f08dcdab8228/README.md) | 来源或模型适配证据未完成核查 |
 | [EduGage Dataset](../DC-84279b10ad06/README.md) | 来源或模型适配证据未完成核查 |
@@ -45,7 +42,6 @@
 | [EEG-ECG Dataset for Sternberg Working Memory Task under Low and High Cognitive Load](../DC-8a64423b8822/README.md) | 来源或模型适配证据未完成核查 |
 | [eeg-idun-sleep 🧠💤](../github_1112538537/README.md) | 来源或模型适配证据未完成核查 |
 | [eeg-mental-state](../github_1286595277/README.md) | 来源或模型适配证据未完成核查 |
-| [EEG-Sleep-Edf-Analysis](../github_1030424940/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG_Photometry](../github_162335316/README.md) | 来源或模型适配证据未完成核查 |
 | [Effect of 24-hour sleep deprivation on cerebral hemodynamics and cognitive performance](../DC-915dfbc28d1c/README.md) | 来源或模型适配证据未完成核查 |
 | [Effect of COVID-19 restrictions on the sleep of adolescents with and without ADHD](../DC-e03605ccce5c/README.md) | 来源或模型适配证据未完成核查 |
@@ -65,7 +61,6 @@
 | [Electrocardiogram Procedures](../DC-a74d5f690187/README.md) | 来源或模型适配证据未完成核查 |
 | [Electrophysiological signatures underlying variability in human memory consolidation: raw intracranial EEG (learning and sleep TMR)](../DC-b3e51fb9fb14/README.md) | 来源或模型适配证据未完成核查 |
 | [EmoEEG-MC: A Multi-Context Emotional EEG Dataset for Cross-Context Emotion Decoding](../DC-0dc6588631fd/README.md) | 来源或模型适配证据未完成核查 |
-| [Emotion-Recognition-via-Physiological-Signals](../github_832700497/README.md) | 来源或模型适配证据未完成核查 |
 | [Empirical Frequency Band Analysis of Nonstationary Time Series](../DC-a356fdcddf03/README.md) | 来源或模型适配证据未完成核查 |
 | [Endothelial function in relation to low-level chronic residential air pollution in a general population: a cohort study](../DC-de81040bfd24/README.md) | 来源或模型适配证据未完成核查 |
 | [English Longitudinal Study of Ageing: Waves 0-11, 1998-2024 English Longitudinal Study of Ageing ELSA](../DC-fcc236bab019/README.md) | 来源或模型适配证据未完成核查 |
@@ -93,7 +88,6 @@
 | [Eye Movement](../DC-1ed555eb0d73/README.md) | 来源或模型适配证据未完成核查 |
 | [Factors associated with overweight and abdominal obesity in Brazilian school-aged children: a comprehensive approach](../DC-ad9a2fa6dd84/README.md) | 来源或模型适配证据未完成核查 |
 | [Falach-2024-annotated-10.1038/s41597-024-04187-y](../DC-522b2917fa81/README.md) | 来源或模型适配证据未完成核查 |
-| [FechL/ApneaECG-filtering](../github_1193613775/README.md) | 来源或模型适配证据未完成核查 |
 | [Few-qubit quantum encoding of voice, ECG, PPG and EEG: supporting synthetic datasets and analysis results](../DC-6004c7d52c38/README.md) | 访问或资质条件未满足 |
 | [Fig 2 – figure supplement 1: Discrimination of active and quiet wake](../DC-e1756f43e969/README.md) | 来源或模型适配证据未完成核查 |
 | [Fig 2: Real time behavioral classification](../DC-cfa1d1b42f8a/README.md) | 来源或模型适配证据未完成核查 |
@@ -118,7 +112,6 @@
 | [Fysiske arbejdskravs betydning for udviklingen af muskelsmerter, 2012 New method for objective measurements of physical activity in daily living (NOMAD)](../DC-caa8307e282e/README.md) | 来源或模型适配证据未完成核查 |
 | [G-REx: A Real-World Dataset of Group Emotion Experiences based on Physiological Data](../DC-69d3a470d10e/README.md) | 访问或资质条件未满足 |
 | [Gamers Wave 1–3: questionnaire and Fitbit dataset, rebuilt from the raw survey exports (de-identified, adults)](../DC-47a7adadf251/README.md) | 访问或资质条件未满足 |
-| [General information](../github_1280725482/README.md) | 来源或模型适配证据未完成核查 |
 | [General information](../github_781870591/README.md) | 来源或模型适配证据未完成核查 |
 | [GESIS Panel.pop Population Sample – Extended Edition GESIS Panel.pop Population Sample – Extended Edition](../DC-adf24283af15/README.md) | 来源或模型适配证据未完成核查 |
 | [GESIS Panel.pop Population Sample – Standard Edition GESIS Panel.pop Population Sample – Standard Edition](../DC-0e3fac9827b5/README.md) | 来源或模型适配证据未完成核查 |
