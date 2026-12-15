@@ -4,11 +4,6 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [ECG GAN Project](../github_913095706/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG Heartbeat Categorization Prediction Project](../github_255984719/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG Image and Signal Dataset Generator](../github_982017273/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG Multi-Label Classification](../github_1147855877/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG-ML-DL-Algorithm-Matlab](../github_616737801/README.md) | 来源或模型适配证据未完成核查 |
 | [ecg-polar-h10-set1](../DC-c7d5ca65dd23/README.md) | 来源或模型适配证据未完成核查 |
 | [ecg-polar-h10-set2](../DC-56723993a82e/README.md) | 来源或模型适配证据未完成核查 |
 | [ecg-polar-h10-set3](../DC-5372ab801cee/README.md) | 来源或模型适配证据未完成核查 |
@@ -16,9 +11,6 @@
 | [ecg-polar-h10-set5](../DC-baa3048d5cad/README.md) | 来源或模型适配证据未完成核查 |
 | [ecg-polar-h10-set6](../DC-da051298b79b/README.md) | 来源或模型适配证据未完成核查 |
 | [ecg-polar-h10-set7](../DC-dc53fcaa673b/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG-PPG 多模态分析课程项目](../github_1269274462/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation](../github_1096204944/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG_PLATFORM](../github_333594759/README.md) | 来源或模型适配证据未完成核查 |
 | [ECSMP: A Dataset on Emotion, Cognition, Sleep, and Multi-model Physiological Signals](../DC-f08dcdab8228/README.md) | 来源或模型适配证据未完成核查 |
 | [EduGage Dataset](../DC-84279b10ad06/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG and actigraphy recordings in the sleep deprived experiment](../DC-8c05c9af0fb4/README.md) | 来源或模型适配证据未完成核查 |
@@ -30,19 +22,14 @@
 | [EEG power spectra of BXD lines](../DC-b9616adef495/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG resting state before sleep](../DC-0bb9e57fb4fe/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG signals of KMI levels of the right and left hands](../DC-5a19eabf104b/README.md) | 来源或模型适配证据未完成核查 |
-| [EEG Sinyalleri ile Uyku Evrelerinin 1D CNN Tabanlı Sınıflandırılması](../github_1259150114/README.md) | 来源或模型适配证据未完成核查 |
 | [eeg sleep](../DC-a8756b129579/README.md) | 访问或资质条件未满足 |
 | [EEG sleep and BCI K01 from May 2019 to June 2020](../DC-372fb6028f2c/README.md) | 访问或资质条件未满足 |
 | [EEG Sleep Closed-loop TMR](../DC-b1ee6c5d1071/README.md) | 来源或模型适配证据未完成核查 |
-| [EEG Sleep Stage Classification](../github_1268922630/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG waves and fMRI Signals during REM Sleep](../DC-b2a70542e454/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG, PPG, GSR Multimodal Physiological Signals for Rehabilitation Fatigue Detection (2025)](../DC-2ca42fdaaed4/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG, pupillometry, ECG and photoplethysmography, and behavioral data in the digit span task and rest](../DC-aa1b6ea66f87/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG-Activity-Recognition](../DC-6d8027f66221/README.md) | 来源或模型适配证据未完成核查 |
 | [EEG-ECG Dataset for Sternberg Working Memory Task under Low and High Cognitive Load](../DC-8a64423b8822/README.md) | 来源或模型适配证据未完成核查 |
-| [eeg-idun-sleep 🧠💤](../github_1112538537/README.md) | 来源或模型适配证据未完成核查 |
-| [eeg-mental-state](../github_1286595277/README.md) | 来源或模型适配证据未完成核查 |
-| [EEG_Photometry](../github_162335316/README.md) | 来源或模型适配证据未完成核查 |
 | [Effect of 24-hour sleep deprivation on cerebral hemodynamics and cognitive performance](../DC-915dfbc28d1c/README.md) | 来源或模型适配证据未完成核查 |
 | [Effect of COVID-19 restrictions on the sleep of adolescents with and without ADHD](../DC-e03605ccce5c/README.md) | 来源或模型适配证据未完成核查 |
 | [Effect of digital detoxification on sleep quality and reaction time among young adults](../DC-8449ea42f895/README.md) | 来源或模型适配证据未完成核查 |
@@ -75,7 +62,6 @@
 | [Evaluation of cardiovascular and cerebrovascular control mechanisms in postural orthostatic tachycardia syndrome via conditional transfer entropy the impact of the respiratory signal type](../DC-03ab15584149/README.md) | 访问或资质条件未满足 |
 | [Evaluation of independent component analysis algorithms for artifact removal in photoplethysmographic signals](../DC-8288bd85e8cf/README.md) | 来源或模型适配证据未完成核查 |
 | [Evaluation of the effect of melatonin in patients with Burning mouth syndrome: a double-blind, placebo-controlled randomized clinical trial](../DC-1aa3815b299a/README.md) | 来源或模型适配证据未完成核查 |
-| [evertonalex/utfpr-ppgi-pilotcontamination](../github_358966548/README.md) | 来源或模型适配证据未完成核查 |
 | [Evidence-Driven AI Reveals Time-Resolved Sleep–Wake Pathology for Disorder Identification and Prognosis in Disorders of Consciousness](../DC-e33aa7b216cc/README.md) | 访问或资质条件未满足 |
 | [Examining the ability of two Actigraph models to detect and discriminate between low frequency movements](../DC-64cff9a443ba/README.md) | 来源或模型适配证据未完成核查 |
 | [Exercise, circadian rhythms & night work](../DC-443b41a1bcea/README.md) | 来源或模型适配证据未完成核查 |
@@ -99,12 +85,9 @@
 | [Fig 7: Thalamocortical fEPSP amplitude measured before and after prolonged periods of sleep or wake](../DC-84dbc3d0db33/README.md) | 来源或模型适配证据未完成核查 |
 | [Fig 8: Characterization of thalamocortical evoked spiking in visual cortex between behavioral states and its stability across sleep and wake](../DC-7590f782d74f/README.md) | 来源或模型适配证据未完成核查 |
 | [Findings of multiprofessional evaluation of mouth breathing children](../DC-1c7f5f624985/README.md) | 来源或模型适配证据未完成核查 |
-| [Fine Tuning LLM for Sleep Stage Classification](../github_912140889/README.md) | 来源或模型适配证据未完成核查 |
 | [Finger - PIP Database: Signals from Novel Biomedical FSR](../DC-874ac0e7a884/README.md) | 来源或模型适配证据未完成核查 |
 | [Fingertip Videos for Heart Rate estimation](../DC-5685130b2073/README.md) | 来源或模型适配证据未完成核查 |
 | [Five guitar dataset](../DC-e3af94b658b7/README.md) | 来源或模型适配证据未完成核查 |
-| [Fortune678/Allison-Cicchetti-Sleep-Model-](../github_1159418866/README.md) | 来源或模型适配证据未完成核查 |
-| [Frankgu3528/bioelectricity-Datasets](../github_702794898/README.md) | 来源或模型适配证据未完成核查 |
 | [Frequency Detection and Change Point Estimation for Time Series of Complex Oscillation](../DC-cc63f3399f71/README.md) | 来源或模型适配证据未完成核查 |
 | [From focal stroke to cortical islands: the impact of lesions on brain complexity and consciousness](../DC-353413aa6ea9/README.md) | 来源或模型适配证据未完成核查 |
 | [From Physical Activity to Online Engagement](../DC-ac8a96a6ef02/README.md) | 来源或模型适配证据未完成核查 |
@@ -112,7 +95,6 @@
 | [Fysiske arbejdskravs betydning for udviklingen af muskelsmerter, 2012 New method for objective measurements of physical activity in daily living (NOMAD)](../DC-caa8307e282e/README.md) | 来源或模型适配证据未完成核查 |
 | [G-REx: A Real-World Dataset of Group Emotion Experiences based on Physiological Data](../DC-69d3a470d10e/README.md) | 访问或资质条件未满足 |
 | [Gamers Wave 1–3: questionnaire and Fitbit dataset, rebuilt from the raw survey exports (de-identified, adults)](../DC-47a7adadf251/README.md) | 访问或资质条件未满足 |
-| [General information](../github_781870591/README.md) | 来源或模型适配证据未完成核查 |
 | [GESIS Panel.pop Population Sample – Extended Edition GESIS Panel.pop Population Sample – Extended Edition](../DC-adf24283af15/README.md) | 来源或模型适配证据未完成核查 |
 | [GESIS Panel.pop Population Sample – Standard Edition GESIS Panel.pop Population Sample – Standard Edition](../DC-0e3fac9827b5/README.md) | 来源或模型适配证据未完成核查 |
 | [GMS 15 yr](../DC-fc3ca350a86e/README.md) | 来源或模型适配证据未完成核查 |
@@ -129,7 +111,6 @@
 | [Harvard-Emory ECG Database](../DC-635b91014b28/README.md) | 来源或模型适配证据未完成核查 |
 | [HCI-SENSE-42: Cleaned and downsampled EEG files for 42 participants](../DC-6416746a5329/README.md) | 来源或模型适配证据未完成核查 |
 | [Health Indices Dataset from Clinical Study A - TOLIFE Project](../DC-9b13631b14a8/README.md) | 来源或模型适配证据未完成核查 |
-| [HEART DISEASE AI DATATHON 2021](../github_437531964/README.md) | 来源或模型适配证据未完成核查 |
 | [Heart rate and insula activity increase in response to music in individuals with high interoceptive sensitivity](../DC-67dc0bf2bf07/README.md) | 来源或模型适配证据未完成核查 |
 | [Heart rate changes during relived happiness and anger measured with a smartphone app relying on photoplethysmography](../DC-ad135ddd810e/README.md) | 来源或模型适配证据未完成核查 |
 | [Heart rate data (Oximeter PPG vs Kalman PPGI) for eighteen patient used for statistical analysis](../DC-1f4d64bbe48a/README.md) | 来源或模型适配证据未完成核查 |

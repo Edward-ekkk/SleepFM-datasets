@@ -28,7 +28,6 @@
 | [Statistics of each sleep stage in the Sleep-EDFx data set](../DC-6029b03c66b6/README.md) | 来源或模型适配证据未完成核查 |
 | [Stephan_2025_CurrBiol](../DC-f622aabab529/README.md) | 来源或模型适配证据未完成核查 |
 | [StMary-PPGRR.zip](../DC-5fd71256f484/README.md) | 来源或模型适配证据未完成核查 |
-| [Stress Detection Using Physiological Signals (WESAD Dataset) 📊🧠](../github_978477038/README.md) | 来源或模型适配证据未完成核查 |
 | [STUDY OF THE EFFECT OF GSR TECHNIQUE ON HUMANELECTROPHYSIOLOGICAL PARAMETERS](../DC-a15ec611420a/README.md) | 来源或模型适配证据未完成核查 |
 | [Sub-Cohorts of MIMIC-III Waveform Database Matched Subset for Generalizability Benchmarking under Varying Distribution Shift in Clinical Time-Series Forecasting](../DC-28fbadea9ac2/README.md) | 来源或模型适配证据未完成核查 |
 | [Subject-wise Sleep Stage Data](../DC-5a3ffef52520/README.md) | 来源或模型适配证据未完成核查 |
@@ -58,7 +57,6 @@
 | [Sächsische Längsschnittstudie - Welle 29, 2016 Saxonian longitudinal study - wave 29, 2016](../DC-32ea66ee1520/README.md) | 来源或模型适配证据未完成核查 |
 | [Sächsische Längsschnittstudie - Welle 30, 2017 Saxonian longitudinal study - wave 30, 2017](../DC-85e69b9b7971/README.md) | 来源或模型适配证据未完成核查 |
 | [Sächsische Längsschnittstudie - Welle 31, 2019 Saxonian longitudinal study - wave 31, 2019](../DC-257ffaf5da75/README.md) | 来源或模型适配证据未完成核查 |
-| [T3N5OR: Robust Sleep Stage Detection from Scarce & Imbalanced EEG Data](../github_1183502507/README.md) | 来源或模型适配证据未完成核查 |
 | [Tailored light intervention for sleep and cognition in World Trade Center (WTC) cohort](../DC-64cc7dbf4455/README.md) | 来源或模型适配证据未完成核查 |
 | [Talking Brains - crowdsourcing EEG](../DC-ffd03c2b3344/README.md) | 访问或资质条件未满足 |
 | [TARGET-MAP: Transcranial doppler AutoReGulation assessment of brain perfusion in nEurocritical patients for MAP optimization](../DC-3c019a3208c7/README.md) | 来源或模型适配证据未完成核查 |
@@ -121,9 +119,7 @@
 | [Validación de procesos con análisis inicial de criticidad aplicado a la obtención del principio activo policosanol (PPG)](../DC-d3c1e45653df/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation Group -- Wrist](../DC-53ab0a428a83/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation of fitness tracker for sleep measures in women with asthma](../DC-bf0d65d6e1dc/README.md) | 来源或模型适配证据未完成核查 |
-| [Variational_AutoEncoder_ECG_HeartBeat](../github_100590079/README.md) | 来源或模型适配证据未完成核查 |
 | [Variations of autonomic arousal mediate the reportability of mind-blanking occurrences](../DC-1a9a283366d2/README.md) | 来源或模型适配证据未完成核查 |
-| [Variations of Convolutional Neural Networks in Sleep EEG Signal Analysis](../github_965257596/README.md) | 来源或模型适配证据未完成核查 |
 | [VARIAÇÃO DIURNA ENTRE MATUTINOS E VESPERTINOS NOS TEMPOS DE REAÇÃO SIMPLES E DE MOVIMENTO](../DC-6e3f930281e4/README.md) | 来源或模型适配证据未完成核查 |
 | [Various PubChem lists for Parkinson's Disease and related disorders](../DC-17977fa525d5/README.md) | 来源或模型适配证据未完成核查 |
 | [Venous flow dynamics in post-stroke hemiparetic lower extremity motor dysfunctions](../DC-779daa5ef444/README.md) | 来源或模型适配证据未完成核查 |
@@ -134,7 +130,6 @@
 | [Visual and automatic classification of the cyclic alternating pattern in electroencephalography during sleep](../DC-8a1a36578fa8/README.md) | 来源或模型适配证据未完成核查 |
 | [Vital Signs Dataset Acquired with a 5.8 GHz Continuous Wave Radar with Different Human Body Structure](../DC-0b23e95c202b/README.md) | 来源或模型适配证据未完成核查 |
 | [Viva Bem Light-to-vigorous physical activities dataset](../DC-dfe5ade6c287/README.md) | 来源或模型适配证据未完成核查 |
-| [vkatsageorgiou/mouseSleepAnalysis](../github_135936504/README.md) | 来源或模型适配证据未完成核查 |
 | [VTaC: A Benchmark Dataset of Ventricular Tachycardia Alarms from ICU Monitors](../DC-b30a077ef440/README.md) | 来源或模型适配证据未完成核查 |
 | [Wearable heart rate, RR-interval and skin-conductance recordings with Borg CR10 ratings during a treadmill ramp to exhaustion and progressive load walking](../DC-59072270f560/README.md) | 访问或资质条件未满足 |
 | [Wearable Physiological and Blood Pressure Measurements During Activities of Daily Living](../DC-4ef2d3b069c1/README.md) | 来源或模型适配证据未完成核查 |

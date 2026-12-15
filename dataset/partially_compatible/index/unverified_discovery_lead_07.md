@@ -34,8 +34,6 @@
 | [REXCO Project :Physical exercise increases overall brain oscillatory activity but does not influence inhibitory control in young adults](../DC-cb0bcaf2b681/README.md) | 来源或模型适配证据未完成核查 |
 | [Risk factors associated with structural postural changes in the spinal column of children and adolescents](../DC-40f28a8e380b/README.md) | 来源或模型适配证据未完成核查 |
 | [Risk of Death in the Elderly with Excessive Daytime Sleepiness, Insomnia and Depression: Prospective Cohort Study in an Urban Population in Northeast Brazil](../DC-74ee1fd513e8/README.md) | 来源或模型适配证据未完成核查 |
-| [Robust 1D ResNet-34 for Multi-Label ECG Classification (PTB-XL)](../github_1139566394/README.md) | 来源或模型适配证据未完成核查 |
-| [RSWAi_eeg_analysis](../github_1039574288/README.md) | 来源或模型适配证据未完成核查 |
 | [rTMS Combined With Motor Training for the Treatment of Upper Limb Motor Dysfunction in Stroke Patients](../DC-d31b69b86b9b/README.md) | 来源或模型适配证据未完成核查 |
 | [s500-literature-201: Whole-night hippocampal depth and scalp Cz sleep EEG with spindle and ripple detections, 14 epilepsy patients (Ngo, Fell & Staresina, 2020) (derivative)](../DC-c377e4031c3f/README.md) | 来源或模型适配证据未完成核查 |
 | [Sample Data MFC Paper](../DC-25690641ecfd/README.md) | 来源或模型适配证据未完成核查 |
@@ -53,7 +51,6 @@
 | [Self-reported sleep duration is not a surrogate for accelerometry: divergent mortality associations in NHANES 2011–2014](../DC-ba51b2099d5a/README.md) | 来源或模型适配证据未完成核查 |
 | [Self-Reported versus Accelerometer-Derived Sleep Duration in Relation to All-Cause Mortality in NHANES 2011–2014: Limited Individual-Level Agreement and Sensitivity to the Main Sleep-Episode Definition](../DC-d773c1419be7/README.md) | 来源或模型适配证据未完成核查 |
 | [Seltorexant for major depressive disorder](../DC-a2ecbd974750/README.md) | 来源或模型适配证据未完成核查 |
-| [SemiSegECG: A Multi-Dataset Benchmark for Semi-Supervised Semantic Segmentation in ECG Delineation](../github_997838593/README.md) | 来源或模型适配证据未完成核查 |
 | [Sensory Dataset Collected For Human Position Traceability](../DC-e1904bf40ced/README.md) | 来源或模型适配证据未完成核查 |
 | [SensSmartTech database of cardiovascular signals synchronously recorded by an electrocardiograph, phonocardiograph, photoplethysmograph and accelerometer](../DC-e54464b896e3/README.md) | 来源或模型适配证据未完成核查 |
 | [Separating Fractal and Oscillatory Components in the Power Spectrum of Neurophysiological Signal](../DC-e04478b577ac/README.md) | 来源或模型适配证据未完成核查 |
@@ -61,13 +58,11 @@
 | [Short naps improve subsequent learning in a high school setting](../DC-10276d9caabe/README.md) | 来源或模型适配证据未完成核查 |
 | [Shortened PST Prediction - Laboratory Data](../DC-ea0e5b07dcc1/README.md) | 来源或模型适配证据未完成核查 |
 | [Siefert2024](../DC-617ef4a1cb16/README.md) | 来源或模型适配证据未完成核查 |
-| [SigD: A Cross-Session Dataset for PPG-Based User Authentication in Different Demographic Groups](../github_556694935/README.md) | 来源或模型适配证据未完成核查 |
 | [Simulated electrocardiogram and photoplethysmogram signals modulated by respiration](../DC-6f04706f51cb/README.md) | 来源或模型适配证据未完成核查 |
 | [Simulated Patient Monitoring and Ventilation Dataset for Sensor Failure Detection](../DC-8a052938ddf4/README.md) | 来源或模型适配证据未完成核查 |
 | [Simultaneous EEG data with passive motor stimulus from preterm infants](../DC-8beaa3ec9b51/README.md) | 来源或模型适配证据未完成核查 |
 | [Single and combined effect of acute sleep restriction and mental fatigue on basketball free-throw performance](../DC-54ddb0d6bac2/README.md) | 来源或模型适配证据未完成核查 |
 | [Single pixel s*t Landsat time series training data for CNN](../DC-43ae47cd94d6/README.md) | 来源或模型适配证据未完成核查 |
-| [Single-Lead ECG Arrhythmia Classification](../github_1137074410/README.md) | 来源或模型适配证据未完成核查 |
 | [Skew Scale Mixture Model](../DC-d053cdebea75/README.md) | 来源或模型适配证据未完成核查 |
 | [Skolebørnsundersøgelsen (HBSC), 1991 Health Behaviour in School Children (HBSC), 1991](../DC-c2d64b690c12/README.md) | 来源或模型适配证据未完成核查 |
 | [Skolebørnsundersøgelsen (HBSC), 1994 Health Behaviour in School Children (HBSC), 1994](../DC-71abd5b8ada2/README.md) | 来源或模型适配证据未完成核查 |
@@ -82,7 +77,6 @@
 | [Sleep Disturbance Predicts Depression Symptoms in Early Adolescence: Initial Findings From the Adolescent Brain Cognitive Development Study](../DC-85bac72fd613/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Disturbance, Diagnosed](../DC-f860519a8276/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep disturbances in hospitalized patients as a risk factor for delirium: Sleep Data](../DC-d1798f789c1a/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep EEG](../github_1159342911/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep EEG and Dream Recall (DREAM Database)](../DC-d633ae9ce3a5/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep EEG from CLIS patients](../DC-b250b6c8263e/README.md) | 访问或资质条件未满足 |
 | [Sleep EEG-fMRI Project Sleep EEG-fMRI Project](../DC-ae6016ac4a1d/README.md) | 来源或模型适配证据未完成核查 |
@@ -99,34 +93,17 @@
 | [Sleep Restriction and Reinforcement Learning - Data Analysis](../DC-b72f839fbd46/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Scoring App: example EEG/EMG/NE recording and behavior video](../DC-539d9195e45c/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep self report (SSR)](../DC-6d268bc9dd21/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Stage Classification Project / Proyecto de Clasificación de Etapas del Sueño](../github_1077918042/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Stage Classification using EEG Signals: A Comparative Study](../github_722392541/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Staging on the Sleep Physionet Dataset](../github_899986882/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep, Circadian Rhythms, and Lifestyle Change Among Indigenous Communities in Malaysia](../DC-6e37ac484885/README.md) | 访问或资质条件未满足 |
 | [Sleep, hopelessness, and suicidal ideation: An ecological momentary assessment and actigraphy study](../DC-42f6662abd76/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep, myoclonic twitching, and EEG activity in human infants](../DC-ef6d7602d8a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Analysis-EEG-Fpz-Cz-and-Pz-Oz](../DC-b59bc5f85794/README.md) | 来源或模型适配证据未完成核查 |
 | [sleep-diary-sleepmeter-v2](../DC-27e9105128e9/README.md) | 来源或模型适配证据未完成核查 |
 | [sleep-edf-database-1.0.0](../DC-9bc872962675/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-Efficiency-Dataset](../github_732733473/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-Efficiency-Dataset-Analysis](../github_1038505324/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-Health-and-Lifestyle](../github_687391237/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-like changes in neural processing emerge during sleep deprivation in early auditory cortex - Dataset](../DC-ce4a6f73927d/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-related traits and attention-deficit/hyperactivity disorder comorbidity: Shared genetic risk factors, molecular mechanisms, and causal effects](../DC-9436becbac12/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep-Stages-Classification-sleep-edf](../github_789388697/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-wake imaging ROI timeseries](../DC-f9f20690e64f/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-wake, aspects of memory and melatonin in Williams-Beuren syndrome: a review of literature](../DC-ea996cef0b08/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep_Analysis_Raw_and_Result_Data](../DC-7814b27c9325/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep_EEG_data_denoising_Dreem](../github_656933738/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepEEGpy: a Python-based software integration package to organize preprocessing, analysis, and visualization of sleep EEG data](../DC-72f7926e430e/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepHealthProject](../github_671271968/README.md) | 来源或模型适配证据未完成核查 |
-| [sleepingcat4/datasets](../github_722561337/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepPilot #](../github_46714925/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepPoseNet: Multi-View Learning for Sleep Postural Transition Recognition Using UWB](../github_259283818/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepQA: Dataset on Sleep for Extractive Question Answering](../github_549303084/README.md) | 来源或模型适配证据未完成核查 |
-| [sleepsimR-collect](../github_263326591/README.md) | 来源或模型适配证据未完成核查 |
-| [sleepsimR-preprocess](../github_263327686/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepSuiteEEG](../github_1208184253/README.md) | 来源或模型适配证据未完成核查 |
-| [SleepTalking_DREAMEEG_HCTSA_Test](../github_1271884417/README.md) | 来源或模型适配证据未完成核查 |
 | [SleepTools Demo for IEEE CBMS 2017 - paper 113](../DC-c675c98aae59/README.md) | 来源或模型适配证据未完成核查 |
 | [Slow Intrinsic Oscillations in the Ventrolateral Preoptic Nucleus](../DC-1fde94da4dcc/README.md) | 来源或模型适配证据未完成核查 |

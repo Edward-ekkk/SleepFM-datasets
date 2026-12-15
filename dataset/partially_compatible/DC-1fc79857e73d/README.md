@@ -1,36 +1,21 @@
-# Pulse Transit Time PPG Dataset
+# PhysioNet 脉搏传导时间 PPG 1.1.0
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-1fc79857e73d` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[发布入口与许可](<https://physionet.org/content/pulse-transit-time-ppg/1.1.0/>)
 
-## 来源与访问
+[s10_run.atr](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_run.atr>) · [s10_run.dat](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_run.dat>) · [s10_run.hea](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_run.hea>) · [s10_sit.atr](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_sit.atr>) · [s10_sit.dat](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_sit.dat>) · [s10_sit.hea](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_sit.hea>) · [s10_walk.atr](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_walk.atr>) · [s10_walk.dat](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_walk.dat>) · [s10_walk.hea](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_walk.hea>)
 
-- [来源入口 1](https://physionet.org/content/pulse-transit-time-ppg/1.1.0/)
+[s1_run.atr](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_run.atr>) · [s1_run.dat](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_run.dat>) · [s1_run.hea](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_run.hea>) · [s1_sit.atr](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_sit.atr>) · [s1_sit.dat](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_sit.dat>) · [s1_sit.hea](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_sit.hea>) · [s1_walk.atr](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_walk.atr>) · [s1_walk.dat](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_walk.dat>) · [s1_walk.hea](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s1_walk.hea>)
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+## 通道、标签和去重
 
-## 通道、标签、时间轴和可用性
+两名参与者各取坐、走、跑三次，共 2,947.438 秒。每次为 500 Hz、18 路，含六路 PPG 和一路 ECG。4,180 个 N 标记用于心拍。边界血氧数值不能替代连续血氧。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+活动期间的心电和 PPG，有心拍标记，缺连续血氧和人工呼吸事件。未生成监督窗口，未完成训练集比对，严格新增 0 条。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+与 [来源 github_1335198576](<../github_1335198576/README.md>) 和 [来源 github_1269274462](<../github_1269274462/README.md>) 的六份波形 Git 对象逐字节一致。三份头文件只差换行。项目副本与发布方按同源处理。
 
-## 已有逐项结论
+[检查结果](<../../catalog/two_tier/round095/ptt_checks.json>) · [校验清单](<../../catalog/two_tier/round095/receipts.json>) · [读取程序](<../../catalog/two_tier/round095/check_devices.py>)
 
-- **waveform_files_listed**：原站目录中可见波形格式文件；通道、标签完整性和样本内容仍须验证
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round095/README.md) · [返回部分符合目录](../README.md)

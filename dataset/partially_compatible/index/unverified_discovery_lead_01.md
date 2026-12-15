@@ -38,16 +38,12 @@
 | ["Wearable-Compatible Respiratory Measurements for Tidal Volume and Minute Ventilation Estimation during Dynamic Activities"](../DC-0e5ecc4203f7/README.md) | 来源或模型适配证据未完成核查 |
 | ["Wrist-worn PPG segments"](../DC-9e4dacffcb73/README.md) | 来源或模型适配证据未完成核查 |
 | ["Zayed University Physiological Wellness Dataset 2025/u201d (ZU-PWD /u201925)"](../DC-371dc31cbee4/README.md) | 来源或模型适配证据未完成核查 |
-| [**EEG in Sleep**](../github_885386637/README.md) | 来源或模型适配证据未完成核查 |
-| [**SleepSpindleAnalyse**](../github_1062212466/README.md) | 来源或模型适配证据未完成核查 |
-| [-Sleep-stage-detection-](../github_136811569/README.md) | 来源或模型适配证据未完成核查 |
 | [1319f584-6196-4081-afd6-f810ec392804](../DC-16c3ff7967ba/README.md) | 来源或模型适配证据未完成核查 |
 | [16 Seconds Index Finger PPG Video](../DC-faba8bb0675e/README.md) | 来源或模型适配证据未完成核查 |
 | [20200618 sleep](../DC-43af0b6a2cc4/README.md) | 访问或资质条件未满足 |
 | [24-hour movement behaviors regarding different accelerometer metrics and cardiometabolic variables of Belgian adults](../DC-988877f890ef/README.md) | 来源或模型适配证据未完成核查 |
 | [24-hour physiological monitoring: Electrocardiogram, interstitial glucose, and ambulatory blood pressure](../DC-72d379828cb4/README.md) | 来源或模型适配证据未完成核查 |
 | [2D Data for Training Artificial Neural Networks in Measuring Depression Levels](../DC-f26059e75938/README.md) | 来源或模型适配证据未完成核查 |
-| [4-Heartbeat-Categorization-from-ECG-Signal](../github_181637833/README.md) | 来源或模型适配证据未完成核查 |
 | [45cb579e-7b4f-4aa5-9c9a-a8bdc467c47b](../DC-f833ea9e544d/README.md) | 来源或模型适配证据未完成核查 |
 | [5a9126db-baf2-4de7-8dd8-0a995985c125](../DC-7e315591cca4/README.md) | 来源或模型适配证据未完成核查 |
 | [81fa2fa8-8d56-4733-8f30-f23bfb4614dc](../DC-54c0d44d786a/README.md) | 来源或模型适配证据未完成核查 |
@@ -119,7 +115,6 @@
 | [Adolescent Sleep Need Waking EEG, Years 1-3](../DC-6de1ee559eee/README.md) | 来源或模型适配证据未完成核查 |
 | [Adolescent's movement behaviors and built environment: a latent class analysis](../DC-9715a12f5bd1/README.md) | 来源或模型适配证据未完成核查 |
 | [Advancing sleep stage classification: an electrocardiography-driven approach](../DC-9eb382b90ab8/README.md) | 来源或模型适配证据未完成核查 |
-| [aero-del/PPG_Signal_Analysis](../github_1335198576/README.md) | 来源或模型适配证据未完成核查 |
 | [Aggregated Data from Czech WHO COSI Surveys (2008–2023) and an Additional Protocol-Based Survey (2024–2025)](../DC-92f920c94633/README.md) | 来源或模型适配证据未完成核查 |
 | [Ahead of the Game: Balancing the Gaming Industry and Public Interest](../DC-fa09301e57b0/README.md) | 来源或模型适配证据未完成核查 |
 | [Album 87 — The Narrow Way / பொன்னான நூல்  (7Z)](../DC-47dda2e33895/README.md) | 来源或模型适配证据未完成核查 |
@@ -137,11 +132,9 @@
 | [Analysis code and example data for "DC-coupled electrophysiological imaging reveals infra-slow potentials linked to brain states"](../DC-6235dda9a8a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Analysis of EEG Patterns in Vigil and Fatigue States during the Execution of Laparoscopic Tasks](../DC-4c9af4e66158/README.md) | 来源或模型适配证据未完成核查 |
 | [Analysis of time statistics of extreme variations of heart beat fluctuations](../DC-9cf038d45f02/README.md) | 来源或模型适配证据未完成核查 |
-| [ananyac9/osa-dh307](../github_852183962/README.md) | 来源或模型适配证据未完成核查 |
 | [Anonymised sleep-staging dataset: consumer smartwatches versus a forehead EEG reference in 39 adults recorded at home](../DC-44ee65720a42/README.md) | 来源或模型适配证据未完成核查 |
 | [Anonymized Photoplethysmography (PPG) Dataset for Sickle Cell and Non-Sickle Cell Analysis](../DC-68658a947243/README.md) | 访问或资质条件未满足 |
 | [Anonymized Wearable Sensor Health and Activity Dataset](../DC-4fe7bb3de32e/README.md) | 来源或模型适配证据未完成核查 |
-| [ANT_PPG](../github_846538386/README.md) | 来源或模型适配证据未完成核查 |
 | [Anthropometric measurements and questionnaire responses collected from adolescents living in Vanuatu during FALAH project (anonymized information)](../DC-f9e4f85da988/README.md) | 访问或资质条件未满足 |
 | [Anthropometric measurements and questionnaire responses collected from adolescents living in Vanuatu during FALAH project (non-anonymized information)](../DC-3e334ab96b26/README.md) | 访问或资质条件未满足 |
 | [Anthropometric measurements, questionnaire responses and fitness data collected during the scientific project: "Eating cultures and behaviors of young people in French-speaking Pacific countries in the 21st century: the example of New Caledonia" (non-anonymized version)](../DC-a787679a9591/README.md) | 访问或资质条件未满足 |

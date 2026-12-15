@@ -19,7 +19,6 @@
 | [Neonatal EEG Graded for Severity of Background Abnormalities](../DC-5f93886d6758/README.md) | 来源或模型适配证据未完成核查 |
 | [Nesting chinstrap penguins accrue large quantities of sleep through seconds-long microsleeps](../DC-833ba30554c0/README.md) | 来源或模型适配证据未完成核查 |
 | [Neural correlates of unusual bodily hallucinations during sleep: an electrophysiological study](../DC-73f2175c4464/README.md) | 来源或模型适配证据未完成核查 |
-| [NeuralFuse](../github_268834426/README.md) | 来源或模型适配证据未完成核查 |
 | [NEURON - Matlab codes 201706](../DC-5854c61edf64/README.md) | 来源或模型适配证据未完成核查 |
 | [Neuronal-Model](../DC-90a5b45910e0/README.md) | 来源或模型适配证据未完成核查 |
 | [NHANES 2011-2014 Sleep Data](../DC-23ee2817ab99/README.md) | 来源或模型适配证据未完成核查 |
@@ -27,7 +26,6 @@
 | [NInFEA: Non-Invasive Multimodal Foetal ECG-Doppler Dataset for Antenatal Cardiology Research](../DC-c053f5e94a7a/README.md) | 来源或模型适配证据未完成核查 |
 | [NMT-Events: A Scalp EEG Dataset with Fine-Grained Temporal and Channel-Level Annotations of Abnormal Events](../DC-8ae7cbc8cb19/README.md) | 来源或模型适配证据未完成核查 |
 | [Noise impact on NREM sleep: differences in Up and Down state transitions](../DC-ca85f9485cbe/README.md) | 来源或模型适配证据未完成核查 |
-| [Non-Invasive Glucose Estimation Project](../github_943587634/README.md) | 来源或模型适配证据未完成核查 |
 | [Non-invasive Hemoglobin Detection based on Four-wavelength PPG Signal](../DC-09e68626c009/README.md) | 来源或模型适配证据未完成核查 |
 | [Non-z-scored EEG summary data from 22q11.2DS sleep study](../DC-3097a8b9cfea/README.md) | 来源或模型适配证据未完成核查 |
 | [Nonalcoholic fatty liver disease, sleep behaviors, and incident type 2 diabetes](../DC-dc8d188b4fe3/README.md) | 来源或模型适配证据未完成核查 |
@@ -36,7 +34,6 @@
 | [NREM sleep EEG and wake ERP summary: The first wave of the Global Research Initiative on the neurophysiology of schizophrenia (GRINS)](../DC-3e8c9b5752f6/README.md) | 来源或模型适配证据未完成核查 |
 | [Objective and Subjective Measures of Sleep in men with Muscular Dystrophy](../DC-bf2c5fb6e8a2/README.md) | 来源或模型适配证据未完成核查 |
 | [Open iEEG Dataset (Pediatric iEEG, Wayne State University and UCLA)](../DC-1031adc292b7/README.md) | 来源或模型适配证据未完成核查 |
-| [Open-Source-Event-Driven-ECG-Dataset](../github_336571460/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenIce Medical Device Network Normal Operation, Data Set 2 (2019-07-24 to 2019-07-24)](../DC-20e1c469d540/README.md) | 来源或模型适配证据未完成核查 |
 | [Outcome data and script for the study <i>"Music listening for improvement of sleep in post-acute rehabilitation of adults with acquired brain injury: A feasibility study"</i> <i>by Palmquist et al.</i>](../DC-ff21dff21528/README.md) | 来源或模型适配证据未完成核查 |
 | [Output Dataset: Processed Blink Detection Models, Evaluation Results, and Experimental Outputs Derived from Sleep-EDF and GazeBase Datasets](../DC-ec15b93be681/README.md) | 来源或模型适配证据未完成核查 |
@@ -63,9 +60,7 @@
 | [PPG Blood Pressure](../DC-1c3ee820d5c1/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG Dataset](../DC-d0400f1d08e2/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG Dataset (Subset from Liang et al.)](../DC-264d0519a585/README.md) | 来源或模型适配证据未完成核查 |
-| [PPG Dataset for COPD Detection Using Deep Learning](../github_1125852973/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG Diary Pilot Study 1 Data](../DC-ad9ed8437f10/README.md) | 来源或模型适配证据未完成核查 |
-| [PPG Heart Rate Estimation](../github_1175887525/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG Heart Rate Estimation Dataset](../DC-d95070df5210/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG Quality Segmentation - Signals and Labels](../DC-e13d30911b7f/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG signals and cholesterol data.](../DC-ccd97b21e670/README.md) | 来源或模型适配证据未完成核查 |
@@ -73,14 +68,10 @@
 | [PPG signals in .MAT files](../DC-fa8ac453947c/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG signals in .TXT files](../DC-e75520d44534/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG, ECG y CPVs tipo 1 y tipo 2](../DC-cdd26142b6a7/README.md) | 来源或模型适配证据未完成核查 |
-| [PPG-based-BP-assessment-dataset](../github_776968097/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG-Bioseñales](../DC-a858482e6eab/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG-BP Database](../DC-145950c3dda9/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG-BP Database PPG-BP Database](../DC-ded1bc940cf6/README.md) | 来源或模型适配证据未完成核查 |
-| [PPG-BP-Estimation-using-CNN-BiLSTM](../github_1074712870/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG-DaLiA](../DC-2844884a9546/README.md) | 来源或模型适配证据未完成核查 |
-| [PPG-Dataset](../github_493067372/README.md) | 来源或模型适配证据未完成核查 |
-| [PPG-Signal-Dataset](../github_779839889/README.md) | 来源或模型适配证据未完成核查 |
 | [Predicting Positive Psychological States using Machine Learning and Digital Biomarkers from Everyday Wearable Data](../DC-dc6e57d889a5/README.md) | 来源或模型适配证据未完成核查 |
 | [Pregnancy 24/7 Cohort Study](../DC-7b4969687fec/README.md) | 来源或模型适配证据未完成核查 |
 | [Premature birth and circadian preference in young adulthood: evidence from two birth cohorts](../DC-f71fb1c8d772/README.md) | 来源或模型适配证据未完成核查 |
@@ -100,12 +91,9 @@
 | [PT - Aplicativos dos PPG brasileiros](../DC-432b9734dd6b/README.md) | 来源或模型适配证据未完成核查 |
 | [PT - Patentes dos PPG brasileiros.csv](../DC-81e6543daa8e/README.md) | 来源或模型适配证据未完成核查 |
 | [PT - Produtos PPG brasileiros](../DC-084ba5f32609/README.md) | 来源或模型适配证据未完成核查 |
-| [PTB Diagnostic ECG Database](../github_1358076461/README.md) | 来源或模型适配证据未完成核查 |
 | [Public database containing micro and macro electroencephalographic recordings from epilepsy patients](../DC-e532728af6d8/README.md) | 来源或模型适配证据未完成核查 |
 | [Pulse transit time as a proxy for vasoconstriction in younger and older adults](../DC-d94a86dc7fd7/README.md) | 来源或模型适配证据未完成核查 |
-| [Pulse Transit Time PPG Dataset](../DC-1fc79857e73d/README.md) | 来源或模型适配证据未完成核查 |
 | [Pulse_emo Pulse_emo](../DC-7e4372ac42f9/README.md) | 来源或模型适配证据未完成核查 |
-| [Purpose](../github_562535152/README.md) | 来源或模型适配证据未完成核查 |
 | [PÓS-GRADUAÇÃO EAD FAF - PPG FUTURO TECH Repositório Institucional do Acervo Acadêmico da Pós-Graduação EAD da Faculdade do Futuro PPG Futuro TECH](../DC-baba5ce9fe47/README.md) | 来源或模型适配证据未完成核查 |
 | [Quality of sleep among students at a medical school in Minas Gerais](../DC-1bab3ddc879d/README.md) | 来源或模型适配证据未完成核查 |
 | [QUALITY OF SLEEP, CHRONOTYPE AND PERFORMANCE IN STREET RUNNERS](../DC-b593f41802ce/README.md) | 来源或模型适配证据未完成核查 |
@@ -117,9 +105,7 @@
 | [Raw diffraction images of human orexin 2 receptor bound to the subtype-selective antagonist EMPA](../DC-9c75ad04b226/README.md) | 来源或模型适配证据未完成核查 |
 | [Raw EEG data for phoneme morphing experiment supporting: Effects of alertness on perceptual detection and discrimination](../DC-769d4b763693/README.md) | 来源或模型适配证据未完成核查 |
 | [Raw PPG Signal Measured Using Wearable Sensor-kit in Varying Levels of Activity](../DC-f5a8c94a280d/README.md) | 来源或模型适配证据未完成核查 |
-| [Reading Files](../github_258850156/README.md) | 来源或模型适配证据未完成核查 |
 | [Real-time sleep spindle detection using adaptive Kalman filtering and innovation variance](../DC-c6282aa54d6a/README.md) | 来源或模型适配证据未完成核查 |
-| [Real-World Smartphone PPG Dataset and Machine Learning code](../github_1056462046/README.md) | 来源或模型适配证据未完成核查 |
 | [RECENT ADVANCEMENTS IN THE DIAGNOSIS AND TREATMENT OF EPILEPSY](../DC-390640c1b0e1/README.md) | 来源或模型适配证据未完成核查 |
 | [Recursive Harmonic Codex of the Ultraverse: Integration of UCH-HSTR Dynamics with Relational Spacetime Geometry and Quantum Cognitive Collapse](../DC-2675f292db97/README.md) | 来源或模型适配证据未完成核查 |
 | [Recursive Sentience: The ΞNet Codex. PARADOX](../DC-b37def9dfad8/README.md) | 来源或模型适配证据未完成核查 |

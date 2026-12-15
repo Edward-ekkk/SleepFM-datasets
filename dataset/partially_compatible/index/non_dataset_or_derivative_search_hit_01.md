@@ -4,6 +4,77 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [AFordable/SleepSuiteEEG](../github_1208184253/README.md) | 睡眠脑电处理项目，脑电输出无法替代气流和呼吸努力。 |
+| [ak5hay19/sleep-stage-detection-imbalanced-eeg](../github_1183502507/README.md) | 睡眠分期检测实现，验证目标为分期类别。 |
+| [Andrea-Coa/data-visualization-project](../github_1354244771/README.md) | BATIMIX 围绕睡眠剥夺后的个体易感性进行可视化。 |
+| [anishapant21/ECG-Arrhythmia](../github_389492793/README.md) | 心律失常分类数据，部分数据文件与另一心电项目完全相同。 |
+| [atifmmahmud/eeg-mental-state](../github_1286595277/README.md) | 脑电精神状态分类，标签含义不同于呼吸暂停。 |
+| [fano2458/Sleep-Stages-Classification-sleep-edf](../github_789388697/README.md) | Sleep-EDF 睡眠分期示例，未证明独立的新增来源。 |
+| [Gruschwick/ECG_PLATFORM](../github_333594759/README.md) | 心电处理平台，部分文件与其他心电项目重复。 |
+| [HaneenElyamani/ECG-classification](../github_851267763/README.md) | 心电类别识别，未见对应的呼吸事件原件。 |
+| [ho0-kim/hdai21_ecg_arrhythmia](../github_437531964/README.md) | 心律失常识别项目，未见同一时钟的呼吸记录。 |
+| [IvaBojic/SleepQA](../github_549303084/README.md) | SleepQA 用于文本问答，数据单位是文本。 |
+| [karmdesai/NeuralFuse](../github_268834426/README.md) | NeuralFuse 睡眠分类项目，未给出可配对的人工呼吸起止。 |
+| [KhangZa/1D-CNN-Accelerator-for-PPG](../github_1303449776/README.md) | PPG 模型的硬件加速实现，未见独立的整夜信号发布。 |
+| [Mensen/swa-matlab](../github_18222948/README.md) | 慢波分析工具，部分文件与另一个头带项目相同，不能据此认定参与者重复。 |
+| [nguptaHQ/Variational_AutoEncoder_ECG_HeartBeat](../github_100590079/README.md) | 心电变分自编码项目，发现与另两项心电工程共享文件。 |
+| [NirLab-TAU/RSWAi_eeg_analysis](../github_1039574288/README.md) | RSWA 分析代码，REM 肌张力与人工呼吸事件为不同标注。 |
+| [SP992/PPG-BP-Estimation-using-CNN-BiLSTM](../github_1074712870/README.md) | PPG 推算血压的网络实现，标签不能用于呼吸事件监督。 |
+| [vijay28101305/EEG-Classification](../github_1113523690/README.md) | Sleep-EDF 的 EEG 分期实现，同一队列的其他实现不重复计入。 |
+| [vishaalnair0/SleepTalking_DREAMEEG_HCTSA_test](../github_1271884417/README.md) | 梦话与睡眠脑电分析脚本，未确认同步呼吸评分。 |
+| [wmwv/sleep_eeg](../github_72667405/README.md) | 已处理睡眠 EEG 的分析项目，未确认原始呼吸通道。 |
+| [Youssefraffat/-Sleep-stage-detection-](../github_136811569/README.md) | 根据真实 EEG 检测分期的教学实现，未见所需呼吸标签。 |
+| [Zavieton/ECG-ML-DL-Algorithm-Matlab](../github_616737801/README.md) | 心电机器学习和深度学习实现，未确认睡眠信号配套。 |
+| [ZENLabCode/CalciumImaging](../github_450059696/README.md) | 钙成像分析，与成人整夜呼吸采集不符。 |
+| [AIMedLab/ecg-diagnosis](../github_305897888/README.md) | 心电诊断任务，未见对应的人工呼吸标注。 |
+| [akshaya-senthilkumar/Data-Visualization-of-Sleep-Disorder-Dataset](../github_848078257/README.md) | 睡眠障碍数据可视化，未发现逐事件评分入口。 |
+| [alinauman-lab/Arrhythmia_Classification_ECG_Dataset](../github_1137074410/README.md) | 心律失常分类，心拍标签不符合监督要求。 |
+| [anvillasoto/ecg-heartbeat-categorization-project](../github_255984719/README.md) | 心拍分型，逐拍标签不能替代呼吸事件。 |
+| [ashine92/Sleep-Stage-Classification-from-Single-Channel-EEG](../github_983028640/README.md) | 单通道 EEG 分期，缺少目标传感器。 |
+| [Chir171/Eda-on-health-and-sleep-dataset](../github_1086546144/README.md) | 睡眠健康数据探索性分析，未给出同夜连续波形。 |
+| [evertonalex/utfpr-ppgi-pilotcontamination](../github_358966548/README.md) | PPGEEC 导频污染项目的说明只提供外部存储地址，未证实与睡眠呼吸相关。 |
+| [faezeh-gholamrezaie/Fine-Tuning-Large-Language-Models-for-Sleep-Stage-Classification](../github_912140889/README.md) | 使用大语言模型完成睡眠分期，监督类别不符。 |
+| [fdettori/SleepStageNet](../github_1129827400/README.md) | 自动睡眠分期流程，分期标注不能用于定位呼吸事件。 |
+| [filippobarbadoro/Sleep-EEG](../github_1159342911/README.md) | FieldTrip 睡眠 EEG 预处理与频谱示例。 |
+| [Frankgu3528/bioelectricity-Datasets](../github_702794898/README.md) | 生物电数据链接汇编，按上游发布分别判断，汇编不另算。 |
+| [ghodkeadityarao/Sleep-Stage-Classification-of-EEG-Signals](../github_722392541/README.md) | EEG 分期方法比较，未确认人工呼吸事件原件。 |
+| [HugoSandbox14/SleepSpindleAnalyse](../github_1062212466/README.md) | 睡眠纺锤波分析，纺锤波时间标记不适用于本任务。 |
+| [IoBT-VISTEC/MetaSleepLearner](../github_311717091/README.md) | 元学习睡眠分期模型，未确认独立新增队列。 |
+| [JasperHG90/sleepsimR-collect](../github_263326591/README.md) | sleepsimR 采集工具，未确认发布可用的成人记录。 |
+| [JasperHG90/sleepsimR-preprocess](../github_263327686/README.md) | sleepsimR 预处理工具，同一工具链不重复视为人群。 |
+| [jeonghwaimnida/Delineation_dataset](../github_1017077461/README.md) | ECG 波形界定和预处理，未形成呼吸任务配对。 |
+| [Jwoo5/ecg-reasoning-benchmark](../github_1096204944/README.md) | ECG 推理基准，诊断任务不匹配。 |
+| [KevinyWu/ecg-neural-ode](../github_684174637/README.md) | 神经常微分方程在 ECG 上的研究，未明确发布同步呼吸通道。 |
+| [kparth9835/EEG-SLEEP-STAGE-CLASSIFICATION](../github_1268922630/README.md) | EEG 睡眠分期分类，缺少目标监督。 |
+| [Layanyy7-uo/Data-Collecion-and-Preprocessing-Sleep-Patterns-Dataset](../github_1350204916/README.md) | 睡眠习惯与生活方式分析，未提供逐事件时钟。 |
+| [leandrofarias13/PPGEEC2318_FinalProject](../github_1013432504/README.md) | CIFAR-10 图像分类课程项目，名称关键词误命中。 |
+| [leandrofarias13/PPGEEC2318_Project01](../github_984841379/README.md) | 消费者购买预测课程项目，名称关键词误命中。 |
+| [LikhithNG/Deep-Learning-for-EEG-Signal-Analysis-](../github_1067402206/README.md) | 脑电深度学习分析脚本，未见同步呼吸标注。 |
+| [ljleeworking/4-Heartbeat-Categorization-from-ECG-Signal](../github_181637833/README.md) | 心拍类别研究，标签与人工呼吸事件不一致。 |
+| [mah533/Augmentation-of-ECG-Training-Dataset-with-CGAN](../github_451655647/README.md) | 心电训练数据增强，不将合成样本当作新原始记录。 |
+| [MahsaShahbaz/Sleep-Staging-on-the-Sleep-Physionet-Dataset](../github_899986882/README.md) | PhysioNet 睡眠分期数据的应用，未确认独立新增采集。 |
+| [MartinAburto/SleepStageClassification](../github_1077918042/README.md) | 课程睡眠分期项目，未见呼吸起止和所需通道。 |
+| [mikebenavides29/SleepHealthProject](../github_671271968/README.md) | 睡眠健康研究，说明未证实整夜波形和标签。 |
+| [mikeyling18/SleepStageClassifier](../github_161674694/README.md) | 基于 EEG 的卷积网络睡眠分期项目。 |
+| [NajElaoud/ECG-Arrhythmia-Classifier](../github_1114174409/README.md) | 心电心律失常识别，未发现对应人工呼吸标注。 |
+| [pgalko/athlete_data_warehouse](../github_334536223/README.md) | 运动员数据仓库工具，未确认开放的逐夜评分文件。 |
+| [popxoq/on-duty-sleep-detection-dataset](../github_1256936835/README.md) | 睡岗图像检测，样本单位为图像。 |
+| [rezakarbasi/ecg-image-and-signal-dataset](../github_982017273/README.md) | 心电图像和信号研究，未发现配对的睡眠呼吸事件。 |
+| [sdnjly/multisource-ecg-classification](../github_695717148/README.md) | 多源 ECG 分类项目，多个心电库不能拼接为同一夜。 |
+| [silasayhan/sleep-staging](../github_1259150114/README.md) | EEG 一维卷积睡眠分期实现。 |
+| [sleepingcat4/datasets](../github_722561337/README.md) | 自然语言处理数据，与睡眠传感器不符。 |
+| [snsamia/Sleeping-Stage-Classification-of-EEG-Data](../github_1019419014/README.md) | 使用脑电做睡眠分期，目标标签不匹配。 |
+| [superchordate/sleep-disorders-predict-eeg](../github_258850156/README.md) | 睡眠障碍预测，类别预测未提供逐次呼吸标注。 |
+| [timnd08/convNet-dream-eeg-classification](../github_965257596/README.md) | 睡眠 EEG 卷积网络分期研究，未确认独立的呼吸队列。 |
+| [triarts/ECG-Classification-Gateway](../github_275731613/README.md) | 心电分类工具，未见同夜呼吸标注。 |
+| [truongnmt/DeepECG](../github_131585924/README.md) | 心电深度学习，未见配套睡眠呼吸标注。 |
+| [tyrsu836/EEG_Photometry](../github_162335316/README.md) | 脑电与光度信号分析，未证明为成人 PSG。 |
+| [user7217/ecg-cnn](../github_1139566394/README.md) | 心电卷积分类项目，标签不匹配。 |
+| [VanshGupta18/ECG-Multi-Label-Classification](../github_1147855877/README.md) | 心电多标签分类，标签未定位呼吸事件。 |
+| [vuno/semi-seg-ecg](../github_997838593/README.md) | 心电半监督分割，任务与逐次呼吸事件监督不同。 |
+| [xuser/SleepPilot](../github_46714925/README.md) | SleepPilot 是睡眠分期软件，使用过的训练人群未证实以原件公开。 |
+| [YorkXingZeyu/ECG-VAEGAN-Project](../github_913095706/README.md) | 心电生成模型，合成数据不纳入原始记录数。 |
+| [Youmn97Hussien/Using-Deep-Learning-Classifier-on-Motor-Imagery-EEG-Dataset](../github_938951792/README.md) | 运动想象 EEG 分类，实验条件不符合。 |
 | [afshaankhan/AI_Sleep_Apnea_Detector](../github_935074472/README.md) | 调用 Apnea-ECG 的检测应用，模型界面不构成另一组受试者。 |
 | [dslab-uniud/OSAS](../github_301330199/README.md) | AIOSA 指向 Figshare 的 OSASUD。项目代码与脑卒中单元的同一批记录合并追踪。 |
 | [AnaAbdalaSheikh/Unrestrained-whole-body-plethysmography-](../github_478062758/README.md) | 研究对象为小鼠，使用全身体积描记，无成人睡眠记录。 |

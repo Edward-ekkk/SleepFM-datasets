@@ -4,11 +4,9 @@
 
 | 来源 | 当前限制 |
 |---|---|
-| [HREADAI](../github_730173594/README.md) | 来源或模型适配证据未完成核查 |
 | [HRT-SA Dataset](../DC-3eab1d4ee121/README.md) | 来源或模型适配证据未完成核查 |
 | [HRV parameters extracted from the MESA dataset for "Coupling analysis of heart rate variability and cortical arousal using a deep learning algorithm"](../DC-c61ee101d97b/README.md) | 来源或模型适配证据未完成核查 |
 | [Human Experience in Regulated Offices (HERO) dataset](../DC-b281d75096e3/README.md) | 访问或资质条件未满足 |
-| [huran-li/Sleep-Posture-Transformation-Dataset](../github_902350078/README.md) | 来源或模型适配证据未完成核查 |
 | [I+ Lab Emotion](../DC-4c3fb5492874/README.md) | 来源或模型适配证据未完成核查 |
 | [ICZMP - 12-lead, resting ECG, part 1 - 48 patients](../DC-394b9944631d/README.md) | 来源或模型适配证据未完成核查 |
 | [ICZMP - 12-lead, resting ECG, part 2 - 22 patients](../DC-abf58c09ede0/README.md) | 来源或模型适配证据未完成核查 |
@@ -39,18 +37,14 @@
 | [Interactions with voice assistants](../DC-bd7bd5215e4d/README.md) | 来源或模型适配证据未完成核查 |
 | [interictal iEEG during slow-wave sleep with HFO markings](../DC-2d3627009019/README.md) | 来源或模型适配证据未完成核查 |
 | [Interleaved Replay of Novel and Familiar Memory Traces During Slow-Wave Sleep Prevents Catastrophic Forgetting](../DC-6f996f575080/README.md) | 来源或模型适配证据未完成核查 |
-| [Interpretable Deep Learning for Automatic Diagnosis of 12-lead Electrocardiogram](../github_305897888/README.md) | 来源或模型适配证据未完成核查 |
 | [Interstitial cortisol measurements aligned by wake time, healthy volunteers](../DC-4a399d9dfa59/README.md) | 来源或模型适配证据未完成核查 |
 | [Investigating the Effects of Long-term Isolation and Confinement on Sleep Quality,...](../DC-a8549f74bb9b/README.md) | 来源或模型适配证据未完成核查 |
-| [IoBT-VISTEC/MetaSleepLearner](../github_311717091/README.md) | 来源或模型适配证据未完成核查 |
 | [Is disruption of sleep quality a consequence of severe Covid-19 infection? A case-series examination](../DC-50acf6014ad6/README.md) | 来源或模型适配证据未完成核查 |
-| [ISABELA Sleep Analysis with federated learning](../github_696490318/README.md) | 来源或模型适配证据未完成核查 |
 | [Kulturbedürfnisse 1990 Culture Needs 1990](../DC-cde5ac642960/README.md) | 来源或模型适配证据未完成核查 |
 | [Kumral et al., 2023](../DC-791a28776dba/README.md) | 来源或模型适配证据未完成核查 |
 | [Lab Cycling EDA Dataset: Wearable physiological recordings from controlled cycling experiments](../DC-c8493cfbb8cb/README.md) | 访问或资质条件未满足 |
 | [Labeled Raw PPG Signals Measured Using Wearable Sensor-kit](../DC-eb49a7f1d371/README.md) | 来源或模型适配证据未完成核查 |
 | [Late-onset focal epilepsy: electroclinical features and prognostic role of leukoaraiosis](../DC-ff5b6627f6ad/README.md) | 访问或资质条件未满足 |
-| [Learning with Incomplete Labels of Multisource Datasets for ECG Classification](../github_695717148/README.md) | 来源或模型适配证据未完成核查 |
 | [LENS: Lifespan and Sleep-Stage-Resolved Normative EEG Background Slowing - Data and Code](../DC-3b8487498f38/README.md) | 来源或模型适配证据未完成核查 |
 | [Leveraging Natural Language Processing for mHealth Development - A Component-Based Approach Using Nursing Taxonomies](../DC-51d61a93b65e/README.md) | 来源或模型适配证据未完成核查 |
 | [LG-MIAR](../DC-f59e781f82b0/README.md) | 访问或资质条件未满足 |
@@ -71,9 +65,7 @@
 | [Low-Cost Flexible PPG-Based Heart Rate Monitoring System Using PIC Microcontroller with ML Fusion](../DC-df03e92905e8/README.md) | 来源或模型适配证据未完成核查 |
 | [Luxation and fracture of spine](../DC-5f7bc4cc68b9/README.md) | 来源或模型适配证据未完成核查 |
 | [M-Pilot: Personalised Health Biomedical dataset](../DC-debe29b72890/README.md) | 来源或模型适配证据未完成核查 |
-| [mah533/Augmentation-of-ECG-Training-Dataset-with-CGAN](../github_451655647/README.md) | 来源或模型适配证据未完成核查 |
 | [manD 1.0](../DC-dc272a58342d/README.md) | 来源或模型适配证据未完成核查 |
-| [Manifold Learning Approaches for Characterizing Photoplethysmographic Signals](../github_826391536/README.md) | 来源或模型适配证据未完成核查 |
 | [Mapping Sleep-Promoting Volatiles in Aromatic Plants with Machine Learning: A Comprehensive Survey of 2,300 Molecules](../DC-579ba120ea2a/README.md) | 来源或模型适配证据未完成核查 |
 | [Markers of Autism Spectrum Disorders in At-Risk Toddlers: A Pilot Study](../DC-eb41601c7b1a/README.md) | 来源或模型适配证据未完成核查 |
 | [Material Suplementar - Influência PPG na carreira de Oficiais Fuzileiros Navais](../DC-a04f28389e69/README.md) | 来源或模型适配证据未完成核查 |
@@ -88,7 +80,6 @@
 | [Meijer et al Layer 6b mediates state-dependent changes in brain activity and effects of orexin on waking and sleep - EEG SPECTRA](../DC-a3be307e6330/README.md) | 来源或模型适配证据未完成核查 |
 | [Meijer et al Layer 6b mediates state-dependent changes in brain activity and effects of orexin on waking and sleep - VIGILANCE STATE ANNOTATION](../DC-ad90c98d9cee/README.md) | 来源或模型适配证据未完成核查 |
 | [MELATONIN AND SLEEP: HORMONAL REGULATION OF THE SLEEP-WAKE CYCLE AND ITS IMPORTANCE FOR HUMAN HEALTH](../DC-f133f3bfad5a/README.md) | 来源或模型适配证据未完成核查 |
-| [Mensen/swa-matlab](../github_18222948/README.md) | 来源或模型适配证据未完成核查 |
 | [Menstrual variations of sleep-wake rhythms in healthy women](../DC-539d992966a0/README.md) | 来源或模型适配证据未完成核查 |
 | [Mental health and digital games: A comprehensive qualitative review](../DC-782831e90a8b/README.md) | 来源或模型适配证据未完成核查 |
 | [MetS_factors_and_lifestyle_factors_Nagasaki_University_students_2023_4grades.csv](../DC-1f18d3aaa696/README.md) | 来源或模型适配证据未完成核查 |
@@ -105,7 +96,6 @@
 | [Minecraft WoZ Study Dataset](../DC-a0f348eebaf0/README.md) | 来源或模型适配证据未完成核查 |
 | [Mingzheng — Reproducibility Data Package](../DC-3c0673e70c1e/README.md) | 来源或模型适配证据未完成核查 |
 | [Minute level step counts and physical activity data from the National Health and Nutrition Examination Survey (NHANES) 2011-2014](../DC-cf04cbc9c3ec/README.md) | 来源或模型适配证据未完成核查 |
-| [MIT-BIH Atrial Fibrillation Database (AFDB)](../github_1359034979/README.md) | 来源或模型适配证据未完成核查 |
 | [MNI Open iEEG Atlas: high-sampling-rate NREM sleep sEEG (normal high-frequency oscillations)](../DC-7dece42a1cff/README.md) | 来源或模型适配证据未完成核查 |
 | [MNI Open iEEG Atlas: normal intracranial EEG in wakefulness and sleep (processed 200 Hz atlas clips)](../DC-cf2741efcaa9/README.md) | 来源或模型适配证据未完成核查 |
 | [MOBILE: Multimodal Whole Brain Imaging in Epilepsy (v1.1)](../DC-af23d5bd3192/README.md) | 来源或模型适配证据未完成核查 |
@@ -116,11 +106,7 @@
 | [Monitoring Sleep Architecture Changes in Antidepressant-Triggered Hypomania Associated with Bipolar Disorder: A Case Study Using Wearable Actigraphy During Transition from Venlafaxine ER to Lamotrigine](../DC-7f4a40615869/README.md) | 来源或模型适配证据未完成核查 |
 | [MoveAtlas harmonized release: CAP Sleep Database](../DC-2fda5690a4e5/README.md) | 来源或模型适配证据未完成核查 |
 | [MPU-rPPG Sample Dataset](../DC-85512bc2da1d/README.md) | 来源或模型适配证据未完成核查 |
-| [MSSV EEG Analysis Pipeline with M365 Copilot Integration](../github_1293528016/README.md) | 来源或模型适配证据未完成核查 |
 | [Multi-Sensor Medical IoT](../DC-b53c1c8e72de/README.md) | 来源或模型适配证据未完成核查 |
-| [Multi-site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-site Wearables](../github_1228496715/README.md) | 来源或模型适配证据未完成核查 |
-| [Multi-site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-site Wearables](../github_1236978210/README.md) | 来源或模型适配证据未完成核查 |
-| [Multi-site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-site Wearables](../github_1240260705/README.md) | 来源或模型适配证据未完成核查 |
 | [Multi-year observations reveal a larger than expected autumn respiration signal across northeast Eurasia](../DC-6d2fdb954809/README.md) | 来源或模型适配证据未完成核查 |
 | [Multidimensional EEG Dataset of Early Adolescents during Naturalistic Emotional Video Viewing — EMOCREA Project](../DC-240aaa2df729/README.md) | 来源或模型适配证据未完成核查 |
 | [Multidomain Comfort and Physiological Monitoring Dataset](../DC-a94c8e4ebb8f/README.md) | 访问或资质条件未满足 |

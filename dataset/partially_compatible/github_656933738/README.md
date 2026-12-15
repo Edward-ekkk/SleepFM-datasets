@@ -1,36 +1,23 @@
-# Sleep_EEG_data_denoising_Dreem
+# Dreem 头带的两次睡眠记录
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `github:656933738` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[项目主页](<https://github.com/meiyor/Sleep_EEG_data_denoising_Dreem>) · [作者说明](<https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/HEAD/README.md>) · [已查目录](<https://api.github.com/repos/meiyor/Sleep_EEG_data_denoising_Dreem/git/trees/9a042b4978ddb9337e3e132053f1ee4a24a4c920?recursive=1>)
 
-## 来源与访问
+[文件 1 · zip](<https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-18T02-21-19%5B05-00%5D.zip>) · [文件 2 · zip](<https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-19T00-09-10%5B05-00%5D.zip>) · [文件 3 · txt](<https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-18T02-21-19%5B05-00%5D_hypnogram.txt>) · [文件 4 · mat](<https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-19T00-09-10%5B05-00%5D_hypnogram.mat>) · [文件 5 · txt](<https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-19T00-09-10%5B05-00%5D_hypnogram.txt>) · [文件 6 · m](<https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/mfiles/preprocessing/hypnogram_read.m>)
 
-- [来源入口 1](https://github.com/meiyor/Sleep_EEG_data_denoising_Dreem)
+两个 ZIP 解出的 EDF 均为 10 路。脑电 5 路为 250 Hz，三轴 Respiration 与加速度模长均为 50 Hz，体位为 10 Hz。两个文件共有 59,309 秒，导出编号相同，不能推断为两名受试者。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+按采集日期排序，EDF 各有 17,102 和 42,207 秒，文本为 570 和 1,406 个 30 秒分期。MAT 的第 1,407 行重复了最后的标签，不能补入额外 30 秒。EDF 与文本钟点按最近一日计算的绝对差分别为 29,876 和 18,347 秒。未假设时区，也未用固定差强制对齐。
 
-## 通道、标签、时间轴和可用性
+[时长与分期核查](<../../catalog/two_tier/round095/headband_checks.json>) · [读取代码](<../../catalog/two_tier/round095/signals.py>)
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 判定与范围
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+Dreem 头带提供多轴传感和睡眠分期，缺独立气流、胸腹带及血氧。
 
-## 已有逐项结论
+目前未建立同夜实测气流、胸带、腹带、血氧与人工呼吸事件的完整配对。未生成监督窗口，未通过完整训练集去重，严格新增 0 条。请按上游许可使用。
 
-- **数据文件可见**：目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 已有队列提及仅是归属线索，未确认所有文件来源。
+[来源核查](<../../catalog/two_tier/round095/repository_checks.json>) · [文件摘要](<../../catalog/two_tier/round095/receipts.json>)
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round095/README.md) · [返回部分符合目录](../README.md)

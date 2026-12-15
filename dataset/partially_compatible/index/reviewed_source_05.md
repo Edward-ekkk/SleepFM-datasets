@@ -4,6 +4,44 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Abhinand-and-Roshni/PCG-ECG-UI](../github_562535152/README.md) | 心音与心电展示项目，给出 PCG 和 ECG 的分析入口。 |
+| [aero-del/PPG_Signal_Analysis](../github_1335198576/README.md) | 指向 PhysioNet 脉搏传导时间数据，三种活动的波形与发布方逐字节比对，见同源卡。 |
+| [Bakel-Bakel/PPG-Based-Glucose-Estimation-Project](../github_943587634/README.md) | PPG 血糖估计项目，生化指标不能提供呼吸事件时钟。 |
+| [biometric-community/MIT-BIH-Atrial-Fibrillation-Database](../github_1359034979/README.md) | MIT-BIH 房颤资料的分析项目，房颤标记不符合任务。 |
+| [biometric-community/PhysioNet-PTB-Diagnostic-ECG-Database](../github_1358076461/README.md) | PTB 诊断心电项目，临床诊断与逐次呼吸事件粒度不同。 |
+| [EinKnopfzu/Sleep-Efficiency-Dataset](../github_732733473/README.md) | 睡眠效率指标表，未见成套的连续信号。 |
+| [ithinkiminthewronghub/PPG-and-heart-rate](../github_1175887525/README.md) | 光电容积脉搏和心率项目，不能从心率直接恢复气流。 |
+| [jedaiproject/Open-Source-Event-Driven-ECG-Dataset](../github_336571460/README.md) | 模拟事件驱动心电，事件指采样方式。 |
+| [maelebedel/EEG-in-sleep](../github_885386637/README.md) | 单项脑电分析练习，采集资料未覆盖呼吸任务。 |
+| [ngebodh/GX_tES_EEG_Physio_Behavior](../github_264049655/README.md) | GX 电刺激和脑电生理行为数据配套项目，实验目标不匹配。 |
+| [PKNU-PR-ML-Lab/PPG-Dataset](../github_493067372/README.md) | PPG 情绪分析数据，监督目标为情绪状态。 |
+| [Santiagoat21/PPG-signal-dataset](../github_779839889/README.md) | PPG 数据，抽查三个同编号文件与血压估计项目数值相同。 |
+| [sanvsquezsz/PPG-based-BP-assessment](../github_776968097/README.md) | PPG 血压估计，抽查三个同编号文件与 PPG 数据项目数值相同。 |
+| [scipy/dataset-ecg](../github_455137345/README.md) | 心电数据发布，未确认呼吸和血氧的同步记录。 |
+| [stevanjokic/rws-ppg-datasets-vascular](../github_1056462046/README.md) | 手机 PPG 血管研究，可作设备线索。 |
+| [tigerkrittaphas/eareegssclassification](../github_699898508/README.md) | 耳部脑电睡眠分期，通道组合不符合。 |
+| [vkatsageorgiou/mouseSleepAnalysis](../github_135936504/README.md) | 小鼠睡眠分析，不符合人群要求。 |
+| [y15566124481-dotcom/ecg-ppg-biosignal-analysis](../github_1269274462/README.md) | 心电和 PPG 分析，抽样与 PhysioNet 活动数据对照，归到同一来源。 |
+| [yanhuanhuanyy/cm2013_sleep_staging](../github_629887193/README.md) | 睡眠分期的 MATLAB 工作区，检查的两个数据矩阵各有 41 列，未证明为四路连续原始信号。 |
+| [zenokrates/A-Resting-state-EEG-Dataset-for-Sleep-Deprivation](../github_781870591/README.md) | 睡眠剥夺的静息态脑电，不能作为整夜呼吸记录。 |
+| [Aman-Tripathi27/ppg-motion-artifact-cleaning](../github_1381925011/README.md) | 腕部 PPG 运动伪迹清理，适合作为噪声处理线索。 |
+| [anonymous-ppg/wearable-ppg-dataset](../github_1228496715/README.md) | 多部位 PPG 的早期版本，已对照现行发布清单，避免重复收录。 |
+| [by3nrique/PPGfold](../github_826391536/README.md) | PPG 形态学习，Zenodo 16736997 的软件条目未证明有配套 PSG。 |
+| [dinnin-wq/copilot-mssv-analysis](../github_1293528016/README.md) | MSSV 小鼠睡眠研究，人群不符。 |
+| [Fortune678/Allison-Cicchetti-Sleep-Model-](../github_1159418866/README.md) | 跨哺乳动物物种的睡眠时长预测，单位与人群均不符。 |
+| [gaborges/SleepDetectionExperiments-paper](../github_696490318/README.md) | ISABELA 联邦学习睡眠分析，未明确发布四路原始信号。 |
+| [huran-li/Sleep-Posture-Transformation-Dataset](../github_902350078/README.md) | 睡姿项目说明只有网盘地址，缺少通道与评分说明，未验证网盘内容。 |
+| [IoBT-VISTEC/SleepPoseNet](../github_259283818/README.md) | 睡姿估计项目，体位标签不能代替人工呼吸事件。 |
+| [jiayimaggieshao/wearable-ppg-dataset1](../github_1236978210/README.md) | 与多部位 PPG 项目指向相同数据，不单独累计样本。 |
+| [Maniacravi/eeg-idun-sleep](../github_1112538537/README.md) | IDUN 脑电睡眠状态分析，适合参考设备形式。 |
+| [mohamedasem318/WESAD-Stress-Detection](../github_978477038/README.md) | WESAD 压力状态分析，监督目标不同。 |
+| [NasTul/SigD](../github_556694935/README.md) | SigD 使用跨时段 PPG 进行身份认证，缺目标呼吸信号。 |
+| [NiloufarAsghari/Sleep-Health-and-Lifestyle](../github_687391237/README.md) | 睡眠健康与生活方式表格，受试者属性不能还原波形。 |
+| [OsmanTeklies/Sleep-Efficiency-Dataset-Analysis](../github_1038505324/README.md) | 睡眠效率研究，未确认同步四通道原件。 |
+| [thuhci/ANT_PPG](../github_846538386/README.md) | ANT_PPG 身份认证数据，缺睡眠呼吸任务配套。 |
+| [thuhci/DreamCatcher](../github_880037300/README.md) | DreamCatcher 睡眠音频，发布端有访问条件，匿名读取受限。 |
+| [TrishnaSaikia/DILrPPG-Dataset-and-HREADAI-Baseline-](../github_730173594/README.md) | 远程 PPG 与心率估计，不能替代直接测量的呼吸通道。 |
+| [WillionXU/CIME-PPG-dataset-2018](../github_159104366/README.md) | CIME 腕部 PPG 运动伪迹研究，可作传感干扰线索。 |
 | [Shubham-S-Bhatt/DreamSense](../github_1002750649/README.md) | 以 DREAMT 的腕部脉搏波、运动和睡眠分期为主，未见新增四通道原件。 |
 | [gyzhang666/FAME_dataset](../github_1411850676/README.md) | FAME 的检测目标为纺锤波和 K 复合波。Figshare 和 DataCite 的编号接口本次均返回 404，保留待重查。 |
 | [Newber0/Automatic-Sleep-Stage-Classification-using-EEG-Data](../github_305537112/README.md) | Sleep-EDF 分期分析使用公开的既有 PSG 和睡眠分期，未发现独立事件资料。 |

@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,036 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,049 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 95 批](../catalog/two_tier/round095/README.md)核对[北京双中心双气流研究](./SUPP_PMC13791171/README.md)等 13 份公开附件，补入 5 项旧线索的文件入口。[四部位光学设备](./github_1240260705/README.md)有可复核的时间戳缺口。严格新增 0 条。
 
 [第 94 批](../catalog/two_tier/round094/README.md)补入[四路 EDF](./github_506021574/README.md)和[三设备治疗文件](./github_935793231/README.md)。[132 个片段](./github_1173553117/README.md)可能与训练来源重叠，未计入。另新增[波士顿临床研究](./BOSTON_HODGKIN_SLEEP_42/README.md)说明。严格新增 0 夜。
 
@@ -34,6 +36,24 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [RML 睡眠分期与仅含头部的 EDF](./github_852183962/README.md) | 0 | EDF 仅有文件头，两份 RML 的睡眠阶段不能提供人工呼吸事件。 |
+| [Dreem 头带的两次睡眠记录](./github_656933738/README.md) | 0 | Dreem 头带提供多轴传感和睡眠分期，缺独立气流、胸腹带及血氧。 |
+| [四部位可穿戴 PPG 与参考心电](./github_1240260705/README.md) | 0 | 多部位 PPG 与心电可以分析采样缺口，缺少目标呼吸传感器与评分。 |
+| [COPD 分类 PPG 片段](./github_1125852973/README.md) | 0 | COPD 的 PPG 片段以疾病状态为标签，无法还原逐夜呼吸事件。 |
+| [PhysioNet 脉搏传导时间 PPG 1.1.0](./DC-1fc79857e73d/README.md) | 0 | 活动期间的心电和 PPG，有心拍标记，缺连续血氧和人工呼吸事件。 |
+| [未治疗睡眠呼吸暂停与心脏结构](./SUPP_PMC13805643/README.md) | 0 | 压缩包内仅一份 PDF，未提供实测气流与逐事件标注。 |
+| [内耳功能障碍患者的睡眠检查](./SUPP_PMC12286230/README.md) | 0 | 压缩包内一份统计 PDF，原始数据需联系作者。 |
+| [智能手机惯性传感器与 PSG 对照](./SUPP_PMC12037849/README.md) | 0 | DOCX 含三张表，个体原始数据需申请。 |
+| [睡眠呼吸障碍与脑电节律](./SUPP_PMC13284422/README.md) | 0 | DOCX 有五张表，原始数据需申请。 |
+| [RBDtector 外部验证](./SUPP_PMC12592818/README.md) | 0 | DOCX 含三张表，原始记录需申请。 |
+| [梅奥诊所慢波与淀粉样蛋白研究](./SUPP_PMC11487750/README.md) | 0 | DOCX 含八张统计表，原始数据限合资格研究者申请。 |
+| [RBDtector 软件与移动睡眠监测](./SUPP_PMC9719467/README.md) | 0 | ZIP 中有 20 个 Python 文件、一份配置与一份文档，未运行代码。PSG 受同意及审批条件限制。 |
+| [阻塞性睡眠呼吸暂停与步态影像](./SUPP_PMC12034934/README.md) | 0 | DOCX 为三张步态表，原始资料需申请。 |
+| [特发性肺纤维化与睡眠呼吸障碍](./SUPP_PMC12745840/README.md) | 0 | 公开 DOCX 没有 PSG 或逐事件文件，原始资料需申请。 |
+| [加拿大慢性疼痛患者阿片用药与 PSG](./SUPP_PMC6936992/README.md) | 0 | 公开 PDF 共 13 页方法及表格，原始资料需申请。 |
+| [心律规则性与嗜睡](./SUPP_PMC4393025/README.md) | 0 | 核对的五页 PDF 说明时频方法，未确认公开时序原件。 |
+| [北京双中心常氧与低氧配对 PSG](./SUPP_PMC13791171/README.md) | 0 | 公开 DOCX 含 11 张表及图，原始资料需申请，不能累计为 108 条实验记录。 |
+| [口腔矫治前后气道模拟](./SUPP_PMC6853319/README.md) | 0 | 公开工作簿有八张工作表，汇总 AHI 和模拟值不能恢复实测气流和人工事件。 |
 | [APNEA_Project 的四通道 EDF 样例](./github_506021574/README.md) | 0 | 实际取得一份四通道 EDF，缺少与原件对应的逐次人工呼吸事件。可测试读取和真实量程触顶。 |
 | [CPAP Exporter 三种设备的血氧占位与事件](./github_935793231/README.md) | 0 | 三类治疗设备测试数据可检查气流时间轴。13 份血氧全程为 −1，缺胸腹带，设备标记不能用作人工监督。 |
 | [五设备同步记录的胸腹带与血氧](./DC-0b47caa80147/README.md) | 0 | 13 组清醒实验，实测双带和血氧，可定位血氧零值段。缺少实测气流和睡眠呼吸事件。 |

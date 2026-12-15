@@ -1,18 +1,26 @@
 {
   "source_id": "github:656933738",
   "folder_id": "github_656933738",
-  "title": "Sleep_EEG_data_denoising_Dreem",
+  "title": "Dreem 头带的两次睡眠记录",
   "tier": "partially_compatible",
-  "entry_kind": "unverified_discovery_lead",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/github_656933738/README.md",
   "source_urls": [
-    "https://github.com/meiyor/Sleep_EEG_data_denoising_Dreem"
+    "https://github.com/meiyor/Sleep_EEG_data_denoising_Dreem",
+    "https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/HEAD/README.md",
+    "https://api.github.com/repos/meiyor/Sleep_EEG_data_denoising_Dreem/git/trees/9a042b4978ddb9337e3e132053f1ee4a24a4c920?recursive=1",
+    "https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-18T02-21-19%5B05-00%5D.zip",
+    "https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-19T00-09-10%5B05-00%5D.zip",
+    "https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-18T02-21-19%5B05-00%5D_hypnogram.txt",
+    "https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-19T00-09-10%5B05-00%5D_hypnogram.mat",
+    "https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-19T00-09-10%5B05-00%5D_hypnogram.txt",
+    "https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/mfiles/preprocessing/hypnogram_read.m"
   ],
   "reason_labels": [
-    "来源或模型适配证据未完成核查"
+    "Dreem 头带提供多轴传感和睡眠分期，缺独立气流、胸腹带及血氧。"
   ],
   "historical_quality_candidates": 0,
-  "current_final_verified_records": null,
+  "current_final_verified_records": 0,
   "is_independent_cohort_count": false,
   "member_refs": [
     {
@@ -22,7 +30,7 @@
     }
   ],
   "schema": "dataset_source_card_v1",
-  "catalog_updated_date": "2026-12-06",
+  "catalog_updated_date": "2026-12-15",
   "review_date_is_not_reverification": true,
   "prior_evidence": [
     {
@@ -33,5 +41,14 @@
       "reason": "目录可见候选波形或数组文件；未下载验证内容、LFS/annex可取性或标签配对，不能确认可训练。 已有队列提及仅是归属线索，未确认所有文件来源。",
       "license": null
     }
-  ]
+  ],
+  "previous_titles": [
+    "Sleep_EEG_data_denoising_Dreem"
+  ],
+  "latest_review": {
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round095",
+    "strict_training_nights_added": 0
+  },
+  "review_evidence": "catalog/two_tier/round095/README.md"
 }

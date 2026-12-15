@@ -55,8 +55,6 @@
 | [Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves](../DC-0af8d7635918/README.md) | 来源或模型适配证据未完成核查 |
 | [Data sets](../DC-04e420737780/README.md) | 来源或模型适配证据未完成核查 |
 | [Data supporting the publication: Exploring the correlation between continuous wearable sensor data, emotional arousal and lifestyle: an observational study](../DC-43afce8fb8f5/README.md) | 来源或模型适配证据未完成核查 |
-| [Data Visualization of Sleep Disorder Dataset](../github_848078257/README.md) | 来源或模型适配证据未完成核查 |
-| [Data-Collecion-and-Preprocessing-Sleep-Patterns-Dataset](../github_1350204916/README.md) | 来源或模型适配证据未完成核查 |
 | [Data-PPG-BVP-refined -  source signals + refined ones](../DC-1209d461e738/README.md) | 来源或模型适配证据未完成核查 |
 | [Data: High Rebound Mattress Toppers Facilitate Core Body Temperature Drop and  Enhance Deep Sleep in the Initial Phase of Nocturnal Sleep](../DC-51c06bac18ba/README.md) | 来源或模型适配证据未完成核查 |
 | [Data: Pharmacological enhancement of glymphatic function in humans increases the clearance of Alzheimer's disease-related proteins](../DC-efd67f70d662/README.md) | 访问或资质条件未满足 |
@@ -77,7 +75,6 @@
 | [Dataset for: Adherence to dietary and movement behaviour recommendations in preschool age and later BMI: a 7-year longitudinal study accounting for socially patterned attrition](../DC-a77bb3decef2/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset for: Blindfolding during wakefulness causes decrease in sleep slow wave activity](../DC-76c2989a5ca6/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset from:    Post resuscitation oxygen therapy in out-of-hospital cardiac arrest. Pulse oxymeter versus pulse oximeter associated with oxygen reserve index measurement guided care: a randomized controlled trial.](../DC-be6fea7d4184/README.md) | 来源或模型适配证据未完成核查 |
-| [Dataset of Concurrent EEG, ECG, and Behavior with Multiple Doses of transcranial Electrical Stimulation](../github_264049655/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset of EEG recordings of pediatric patients with epilepsy based on the 10-20 system](../DC-356b8c237f6f/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset of Intensity-specific and Posture-specific behaviour and health outcomes.](../DC-5725d9887615/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset of Multisensory Stimulation Responses for Neuroadaptive Interfaces and Connectographic Modeling](../DC-9b68eb830b85/README.md) | 来源或模型适配证据未完成核查 |
@@ -86,7 +83,6 @@
 | [Dataset related to Lower limb movement in 10 Meter Walk Test](../DC-39efe00603d5/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset related to the article: Exercise Intolerance and Oxygen Desaturation in Patients with Parkinson's Disease: Triggers for Respiratory Rehabilitation?](../DC-7aa604a3089b/README.md) | 访问或资质条件未满足 |
 | [Dataset supporting paper ‘Acute effects of an anthocyanin-rich blackcurrant beverage on markers of cardiovascular disease risk in healthy adults: a randomized, double-blind, placebo-controlled, crossover trial’](../DC-4b7ab633ceb7/README.md) | 来源或模型适配证据未完成核查 |
-| [dataset-ecg](../github_455137345/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset: Behavioral Hypnograms](../DC-e1393af6038e/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset: Breakthroughs is bulbar palsy found in PubMed Literature, July 2026. - PathMap Experiment #000072](../DC-54b56f2b28bb/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset: Sedentary Accumulation and Mental Health in University Teachers (Two-Wave Cohort, China)](../DC-c5bd9a014e2e/README.md) | 来源或模型适配证据未完成核查 |
@@ -98,11 +94,7 @@
 | [dcdb209f-61ca-44f6-ab83-9ccf7cc425e9](../DC-8bd44aa209b5/README.md) | 来源或模型适配证据未完成核查 |
 | [DCIEM/HCRC](../DC-f78099b80266/README.md) | 来源或模型适配证据未完成核查 |
 | [Decoupling Sleep and Brain Size in Childhood: An Investigation of Genetic Covariation in the Adolescent Brain Cognitive Development Study](../DC-8c78a6edb445/README.md) | 来源或模型适配证据未完成核查 |
-| [Deep Learning for EEG Signal Analysis](../github_1067402206/README.md) | 来源或模型适配证据未完成核查 |
-| [Deep Learning Pipeline for Automatic Sleep Stage Classification](../github_1129827400/README.md) | 来源或模型适配证据未完成核查 |
 | [Deep Representation Learning of Physical Activity and Sleep Patterns During Pregnancy Identifies post-hoc Inferences Associated with Prematurity](../DC-9daa16921618/README.md) | 来源或模型适配证据未完成核查 |
-| [Deep Residual 2D Convolutional Neural Network for Cardiovascular Disease Classification](../github_851267763/README.md) | 来源或模型适配证据未完成核查 |
-| [DeepECG](../github_131585924/README.md) | 来源或模型适配证据未完成核查 |
 | [Defining Relationships of Early Mediators and Moderators of Sleep (DREAMS)](../DC-bcc38f827718/README.md) | 来源或模型适配证据未完成核查 |
 | [Deidentified data comparing esophageal and model computed catheter data.](../DC-1410f457e264/README.md) | 来源或模型适配证据未完成核查 |
 | [Demographic, lifestyle, medical history and clinical laboratory data collected through electronic case report forms (eCRF) from healthy donors of the Milieu Intérieur cohort (France, 2012–2013)](../DC-6519c9a0976a/README.md) | 来源或模型适配证据未完成核查 |
@@ -125,16 +117,10 @@
 | [Données de l'expérimentation THEATReMOTION](../DC-d352e13f16b9/README.md) | 来源或模型适配证据未完成核查 |
 | [DPP6 Loss Causes Age-Dependent Sleep Dysregulation and Depression-like Phenotypes Linked to Neurodegeneration](../DC-db3f119aaec2/README.md) | 来源或模型适配证据未完成核查 |
 | [Dream Database from Donders](../DC-2abb8d7928ef/README.md) | 来源或模型适配证据未完成核查 |
-| [DreamCatcher](../github_880037300/README.md) | 来源或模型适配证据未完成核查 |
 | [Drivers of individual differences in the sleep behaviour of fallow deer neonates](../DC-89f06822a816/README.md) | 来源或模型适配证据未完成核查 |
-| [eareegssclassification](../github_699898508/README.md) | 来源或模型适配证据未完成核查 |
 | [Earsembly](../DC-890403c84f2a/README.md) | 访问或资质条件未满足 |
 | [EC-CEG01 25A: A dataset of Neurological and Physiological Data from Physical and Digital Twin Laboratories in Control Systems Education](../DC-b729e7fb72d5/README.md) | 来源或模型适配证据未完成核查 |
 | [EC-CEI01 25A: Neurological and Physiological Data from Simulated and Authentic Presentation Scenarios in Innovation and Entrepreneurship Education](../DC-36222d1a2b95/README.md) | 来源或模型适配证据未完成核查 |
 | [EC-CEI02 25A: Neurophysiological and Physiological Dataset from MBA Business Pitch Presentations](../DC-ead33a1f24e8/README.md) | 来源或模型适配证据未完成核查 |
 | [EC-PAG01-03 25A: EEG and Biometric Dataset from Anticipatory Thinking Sessions in Architecture Students](../DC-47cef64b3c1b/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG Arrythmia Detection](../github_389492793/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG Classification Gateway](../github_275731613/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG Classification with Deep Implicit Layers](../github_684174637/README.md) | 来源或模型适配证据未完成核查 |
 | [ECG dataset UET Lahore](../DC-64e12614a5ca/README.md) | 来源或模型适配证据未完成核查 |
-| [ECG Delineation Preprocessing](../github_1017077461/README.md) | 来源或模型适配证据未完成核查 |

@@ -10,11 +10,9 @@
 | [Association Between Habitual Snoring and Cognitive Performance in a Large Sample of Preadolescent Children](../DC-cf49bbea1dd4/README.md) | 来源或模型适配证据未完成核查 |
 | [Associations between Structured and Unstructured Activities in the Kindergarten on Children's Physical Fitness: A Compositional and Isotemporal Substitution Analysis Version 1](../DC-8c23079bf554/README.md) | 来源或模型适配证据未完成核查 |
 | [Atherosclerosis Risk in Communities Study (ARIC-BioLINCC)](../DC-58351b95b3a7/README.md) | 来源或模型适配证据未完成核查 |
-| [athlete_data_warehouse](../github_334536223/README.md) | 来源或模型适配证据未完成核查 |
 | [Attentional Bias Patterns Toward Social Threat Under Emotional Body Odor Exposure 情绪体味（恐惧和中性）对社会威胁注意模式的影响](../DC-6a634a1d7ab6/README.md) | 来源或模型适配证据未完成核查 |
 | [Atypical Work Hours and Adaptation in Law Enforcement: Targets for Disease Prevention, Buffalo, New York, 2019-2024 Version 1](../DC-b97c35e5e756/README.md) | 来源或模型适配证据未完成核查 |
 | [Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment](../DC-d2c5c48ea986/README.md) | 来源或模型适配证据未完成核查 |
-| [Automated Sleep Stage Classification using CNN–LSTM on EEG (Sleep-EDF)](../github_1113523690/README.md) | 来源或模型适配证据未完成核查 |
 | [Automatic respiratory phase detection for functional electrical stimulation synchronization](../DC-3af5eb7d1d20/README.md) | 来源或模型适配证据未完成核查 |
 | [AUTONOMIC DYSFUNCTION IN CHILDREN AND ADOLESCENTS: NEUROCARDIAC MECHANISMS, CLINICAL MANIFESTATIONS, AND MODERN APPROACHES TO DIAGNOSIS AND MANAGEMENT](../DC-0d4c5579c01c/README.md) | 来源或模型适配证据未完成核查 |
 | [Available IPD datapackage for study 'A Randomized, Double-blind, Placebo-controlled, 2-arm Parallel-group, Multicenter 24-week Study Followed by an Extension Assessing the Efficacy and Safety of AVE0010 on Top of a Sulfonylurea in Patients With Type 2 Diabetes Not Adequately Controlled With Sulfonylurea'](../DC-013091f57d3e/README.md) | 来源或模型适配证据未完成核查 |
@@ -34,7 +32,6 @@
 | [BarKA-MS: Fitbit and Fatigue Data of People with Multiple Sclerosis during and after Rehabilitation](../DC-47df5e9960b0/README.md) | 来源或模型适配证据未完成核查 |
 | [Barocontrol in healthy subjects](../DC-c02cfff9f5a2/README.md) | 来源或模型适配证据未完成核查 |
 | [BAT015 - Batta - Written pronominal and verbal subject-marking paradigms](../DC-90c926330720/README.md) | 来源或模型适配证据未完成核查 |
-| [BATIMIX: A Visual Analytics System for Individual Vulnerability to Sleep Deprivation](../github_1354244771/README.md) | 来源或模型适配证据未完成核查 |
 | [Batista2022: Motor-imagery EEG during NeuRow VR/haptics BCI training](../DC-43027697e2b8/README.md) | 来源或模型适配证据未完成核查 |
 | [Bayes task data from NSF 2008 Project (Sleep and Decisions) Version 1](../DC-b7c23c9e1974/README.md) | 来源或模型适配证据未完成核查 |
 | [Bayesian Function-on-Scalars Regression for High-Dimensional Data](../DC-b20df37d00ee/README.md) | 来源或模型适配证据未完成核查 |
@@ -68,7 +65,6 @@
 | [Børn og unge i dansk kiropraktorpraksis (2-5 årige), 2007-2008 Children and adolescents in Danish chiropractic practice (2-5 year old) 2007-2008](../DC-3b4c5c95f867/README.md) | 来源或模型适配证据未完成核查 |
 | [Børn og unge i dansk kiropraktorpraksis (6-17 årige), 2007-2008 Children and adolescents in Danish chiropractic practice (6-17 year old), 2007-2008](../DC-0e38032a5832/README.md) | 来源或模型适配证据未完成核查 |
 | [CACHET-CADB](../DC-6025c4e054c7/README.md) | 来源或模型适配证据未完成核查 |
-| [CalciumImaging](../github_450059696/README.md) | 来源或模型适配证据未完成核查 |
 | [Caloric Intake in Adolescents using a Forced Desynchrony Design Version 1](../DC-16ded5d644a8/README.md) | 来源或模型适配证据未完成核查 |
 | [CAN-STEESS](../DC-c80c3271ff2d/README.md) | 来源或模型适配证据未完成核查 |
 | [Capturing sleep–wake cycles by using day-to-day smartphone touchscreen interactions](../DC-1cc6c2bf5f43/README.md) | 来源或模型适配证据未完成核查 |
@@ -79,11 +75,9 @@
 | [Cervical Pessary Plus Progesterone for Twin Pregnancy with Short Cervix Compared to Unselected and Non-Treated Twin Pregnancy: A Historical Equivalence Cohort Study (EPM Twin Pessary Study)](../DC-ce486c85548a/README.md) | 来源或模型适配证据未完成核查 |
 | [Charting infant sleep cycle development using actigraphy: Longitudinal evidence for cycle lengthening within the first year of life from 35,000 hours of sleep](../DC-d979caeab684/README.md) | 来源或模型适配证据未完成核查 |
 | [CHILL - Challenging Heartrate and Illumination rPPG](../DC-988a47df0034/README.md) | 访问或资质条件未满足 |
-| [Chir171/Eda-on-health-and-sleep-dataset](../github_1086546144/README.md) | 来源或模型适配证据未完成核查 |
 | [Chronic insomnia and bed partner actigraphy data](../DC-e0e8e5f82e3c/README.md) | 来源或模型适配证据未完成核查 |
 | [Chronotype in very low birth weight adults – a sibling study](../DC-35295813734e/README.md) | 来源或模型适配证据未完成核查 |
 | [Chrono‑Light Thermophysiology Response (CLTR) Dataset](../DC-27e3b58231a1/README.md) | 来源或模型适配证据未完成核查 |
-| [CIME-PPG-dataset-2018](../github_159104366/README.md) | 来源或模型适配证据未完成核查 |
 | [Circadian and brain state modulation of network hyperexcitability in Alzheimer's disease - rodent datasets](../DC-4b5c52acb0fe/README.md) | 来源或模型适配证据未完成核查 |
 | [Circadian Genes in Major Depressive Disorder](../DC-e36fec46f1a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Circadian multimodal physiological, ocular and behavioural data from a 40-hour forced-desynchrony protocol](../DC-d89e38a1eeaf/README.md) | 来源或模型适配证据未完成核查 |
@@ -94,9 +88,7 @@
 | [Clinical testing of software and medical devices based on photople-thysmography (PPG) sensors: a scoping review](../DC-94e8555d9537/README.md) | 来源或模型适配证据未完成核查 |
 | [Closed-loop auditory stimulation targeting alpha and theta oscillations during REM sleep induces phase-dependent power and frequency changes](../DC-458bc9144c92/README.md) | 来源或模型适配证据未完成核查 |
 | [Clínica Alemana - Epicrisis No. 69212114 (19.10.21)](../DC-ff75c34e2824/README.md) | 来源或模型适配证据未完成核查 |
-| [cm2013_sleep_staging](../github_629887193/README.md) | 来源或模型适配证据未完成核查 |
 | [CNN + LSTM model source program for continuous monitoring of exercise heart rate based on PPG signals with motion artifacts CNN + LSTM model source program for continuous monitoring of exercise heart rate based on PPG signals with motion artifacts](../DC-aedf97879ace/README.md) | 来源或模型适配证据未完成核查 |
-| [CNN Models for Multiclass Classification Problem with Subset of the CIFAR-10 Dataset](../github_1013432504/README.md) | 来源或模型适配证据未完成核查 |
 | [Co-sleep: Designing workplace-based wellness through awareness of sleep deprivation (Actigraphy Data)](../DC-d697a6f368b0/README.md) | 来源或模型适配证据未完成核查 |
 | [Code and data for: Re-identification predicts inflated accuracy and light transport bounds the signal: machine learning of blood hemoglobin and glucose from photoplethysmography](../DC-489771e864aa/README.md) | 访问或资质条件未满足 |
 | [CODEX: Oscillatory brain activity during acute exercise: Tonic and transient neural response to an Oddball task.](../DC-92542e2b7c62/README.md) | 来源或模型适配证据未完成核查 |
@@ -121,9 +113,7 @@
 | [CP-PPG: A Novel Dual-Channel PPG Dataset for Studying the Impact of Contact Pressure on Blood Pressure Biomedical Sensing](../DC-275cc6705c6a/README.md) | 来源或模型适配证据未完成核查 |
 | [CRAVE_motivation states_physical activity_circadian analysis](../DC-bfb2223a3fe7/README.md) | 来源或模型适配证据未完成核查 |
 | [Cross-subject Cognitive State Evaluation in Aviation Multi-Task Scenarios](../DC-6ea638a959d3/README.md) | 来源或模型适配证据未完成核查 |
-| [cse6250-sleep-study](../github_161674694/README.md) | 来源或模型适配证据未完成核查 |
 | [CST-CReST longitudinal dataset](../DC-9b2d19c12fa1/README.md) | 来源或模型适配证据未完成核查 |
 | [Cuff-less Blood Pressure Measurement based on Four-wavelength PPG Signals](../DC-5bb74e473814/README.md) | 来源或模型适配证据未完成核查 |
-| [Customer Purchase Prediction](../github_984841379/README.md) | 来源或模型适配证据未完成核查 |
 | [Daily adolescent sleep, Mexico 2019 [dataset]](../DC-3e6a0049f681/README.md) | 来源或模型适配证据未完成核查 |
 | [DailySense: a Daily Self-reports and Physiological Signals Sensing Dataset for Subjective Health Research in the Wild](../DC-7c7aa6a02759/README.md) | 来源或模型适配证据未完成核查 |

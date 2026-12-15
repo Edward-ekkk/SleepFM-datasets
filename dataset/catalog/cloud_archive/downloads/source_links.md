@@ -1,10 +1,35 @@
-# 142 个来源的原件下载与逐项核对
+# 160 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 142 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 160 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，70 项指向原始文件或原始样例，17 项指向处理后文件，50 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，73 项指向原始文件或原始样例，19 项指向处理后文件，63 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 95 批
+
+[来源和实测范围](../../two_tier/round095/README.md) · 5 项从旧线索查到文件，13 项为论文附件。
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [未治疗睡眠呼吸暂停与心脏结构](<../../../partially_compatible/SUPP_PMC13805643/README.md>) | 压缩包内仅一份 PDF，未提供实测气流与逐事件标注。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13805643.1/medicina-62-02195-s001.zip>) |
+| [内耳功能障碍患者的睡眠检查](<../../../partially_compatible/SUPP_PMC12286230/README.md>) | 压缩包内一份统计 PDF，原始数据需联系作者。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12286230.1/audiolres-15-00076-s001.zip>) |
+| [智能手机惯性传感器与 PSG 对照](<../../../partially_compatible/SUPP_PMC12037849/README.md>) | DOCX 含三张表，个体原始数据需申请。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12037849.1/41598_2025_99801_MOESM1_ESM.docx>) |
+| [睡眠呼吸障碍与脑电节律](<../../../partially_compatible/SUPP_PMC13284422/README.md>) | DOCX 有五张表，原始数据需申请。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13284422.1/fcag204_supplementary_data.docx>) |
+| [RBDtector 外部验证](<../../../partially_compatible/SUPP_PMC12592818/README.md>) | DOCX 含三张表，原始记录需申请。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12592818.1/JSR-34-e70037-s001.docx>) |
+| [梅奥诊所慢波与淀粉样蛋白研究](<../../../partially_compatible/SUPP_PMC11487750/README.md>) | DOCX 含八张统计表，原始数据限合资格研究者申请。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC11487750.1/fcae354_supplementary_data.docx>) |
+| [RBDtector 软件与移动睡眠监测](<../../../partially_compatible/SUPP_PMC9719467/README.md>) | ZIP 中有 20 个 Python 文件、一份配置与一份文档，未运行代码。PSG 受同意及审批条件限制。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC9719467.1/41598_2022_25163_MOESM1_ESM.zip>) |
+| [阻塞性睡眠呼吸暂停与步态影像](<../../../partially_compatible/SUPP_PMC12034934/README.md>) | DOCX 为三张步态表，原始资料需申请。 | [下载](<https://www.dovepress.com/article/supplementary_file/502204/502204-Supplementary-Material.docx>) |
+| [特发性肺纤维化与睡眠呼吸障碍](<../../../partially_compatible/SUPP_PMC12745840/README.md>) | 公开 DOCX 没有 PSG 或逐事件文件，原始资料需申请。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12745840.1/CARJ-2025-4228567-s001.docx>) |
+| [加拿大慢性疼痛患者阿片用药与 PSG](<../../../partially_compatible/SUPP_PMC6936992/README.md>) | 公开 PDF 共 13 页方法及表格，原始资料需申请。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC6936992.1/bmjresp-2019-000523supp001.pdf>) |
+| [心律规则性与嗜睡](<../../../partially_compatible/SUPP_PMC4393025/README.md>) | 核对的五页 PDF 说明时频方法，未确认公开时序原件。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC4393025.1/pone.0122645.s001.pdf>) |
+| [北京双中心常氧与低氧配对 PSG](<../../../partially_compatible/SUPP_PMC13791171/README.md>) | 公开 DOCX 含 11 张表及图，原始资料需申请，不能累计为 108 条实验记录。 | [下载](<https://www.dovepress.com/article/supplementary_file/635876/Supporting%252520Information_1.docx>) |
+| [口腔矫治前后气道模拟](<../../../partially_compatible/SUPP_PMC6853319/README.md>) | 公开工作簿有八张工作表，汇总 AHI 和模拟值不能恢复实测气流和人工事件。 | [下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC6853319.1/pone.0219642.s001.xlsx>) |
+| [RML 睡眠分期与仅含头部的 EDF](<../../../partially_compatible/github_852183962/README.md>) | EDF 仅有文件头，两份 RML 的睡眠阶段不能提供人工呼吸事件。 | [下载](<https://raw.githubusercontent.com/ananyac9/osa-dh307/8b5453a0ebc80f450230892a7b0c3849b0e9bf16/user.rml>) |
+| [Dreem 头带的两次睡眠记录](<../../../partially_compatible/github_656933738/README.md>) | Dreem 头带提供多轴传感和睡眠分期，缺独立气流、胸腹带及血氧。 | [下载](<https://raw.githubusercontent.com/meiyor/Sleep_EEG_data_denoising_Dreem/9a042b4978ddb9337e3e132053f1ee4a24a4c920/data/Sleepproject_c038_2023-03-18T02-21-19%5B05-00%5D.zip>) |
+| [四部位可穿戴 PPG 与参考心电](<../../../partially_compatible/github_1240260705/README.md>) | 多部位 PPG 与心电可以分析采样缺口，缺少目标呼吸传感器与评分。 | [下载](<https://huggingface.co/datasets/snowballlab/Multisite-PPG/resolve/126068a2b550a935d3503d15169f79c3dd02c368/raw_data/P16/P16_Earring_raw.npz>) |
+| [COPD 分类 PPG 片段](<../../../partially_compatible/github_1125852973/README.md>) | COPD 的 PPG 片段以疾病状态为标签，无法还原逐夜呼吸事件。 | [下载](<https://zenodo.org/records/18109876/files/256s_db.zip?download=1>) |
+| [PhysioNet 脉搏传导时间 PPG 1.1.0](<../../../partially_compatible/DC-1fc79857e73d/README.md>) | 活动期间的心电和 PPG，有心拍标记，缺连续血氧和人工呼吸事件。 | [下载](<https://physionet.org/files/pulse-transit-time-ppg/1.1.0/s10_run.atr>) |
 
 ## A
 
