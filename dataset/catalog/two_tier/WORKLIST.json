@@ -25,20 +25,20 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round105/README.md"
+      "evidence": "round106/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round105/README.md"
+      "evidence": "round106/README.md"
     },
     {
       "id": "close_full_admission_audit",
       "status": "RUNNING",
-      "action": "先读已有任务状态，避免重复启动。逐批比对摘要，区分同夜对照、不同记录命中、缺信号待核和实际计入。完成 472 条实际训练气流核查后更新结论。 保留第 92 批以及此前未解决的公开参考对，逐一对照后再更新。",
-      "latest_evidence": "round105/README.md",
-      "thermal_progress": "round105/comparison_status.json"
+      "action": "按分组读回执，继续第 7–17 组公开参考比对和极性复核。第 0 组单独追溯补查的极性规则。逐一核对不同记录间的单路告警及缺两路信号的时移，先与既有证据交叉定位。33 条土耳其记录另对 1,630 份参考查重，继续核实发布人数和事件评分时钟。",
+      "latest_evidence": "round106/README.md",
+      "thermal_progress": "round106/thermal_full.json"
     },
     {
       "id": "acquisition_condition_evaluation",
@@ -59,18 +59,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round105/SUMMARY.json",
+  "current_round": "round106/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round105/SUMMARY.json",
+  "latest_completed_round": "round106/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "继续优先搜索独立成人整夜四通道和人工事件，重点核对厂商研究样例、实验室公开教学文件和论文数据附件。短片段仅做采集条件记录。跟进 33 对土耳其信号的裁剪和错时排重。",
+      "action": "按介绍优先检索免申请成人整夜四通道与人工呼吸事件，优先查同夜鼻压和热敏、实测缺损、设备原生格式与独立标注。先查公开原件范围和来源重叠。已收录材料不重复登记。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round105/README.md",
+      "latest_evidence": "round106/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -86,11 +86,11 @@
       "github_remaining": 0,
       "datacite_queue": "round098/datacite_queue.json",
       "clinical_publications": "round101/publication.json",
-      "latest_attachment_check": "round104/downloads.json",
+      "latest_attachment_check": "round106/downloads.json",
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round105/next.json",
+      "clinical_next": "round106/next.json",
       "publication_file_queue": "round101/queue.json",
       "publication_file_check": "round102/attachment_inventory.json",
       "publication_primary_unanswered": 0,
@@ -100,10 +100,10 @@
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "继续优先搜索独立成人整夜四通道和人工事件，重点核对厂商研究样例、实验室公开教学文件和论文数据附件。短片段仅做采集条件记录。跟进 33 对土耳其信号的裁剪和错时排重。",
-      "latest_evidence": "round105/README.md",
+      "action": "按介绍优先检索免申请成人整夜四通道与人工呼吸事件，优先查同夜鼻压和热敏、实测缺损、设备原生格式与独立标注。先查公开原件范围和来源重叠。已收录材料不重复登记。",
+      "latest_evidence": "round106/README.md",
       "source_sensor_reference": "round072/README.md",
-      "latest_attachment_check": "round104/downloads.json",
+      "latest_attachment_check": "round106/downloads.json",
       "screening_queries": "round102/osf.json",
       "metadata_screen": "round093/metadata_screen.json",
       "github_screen": "round095/repository_checks.json",
@@ -113,7 +113,7 @@
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round105/next.json",
+      "clinical_next": "round106/next.json",
       "publication_file_queue": "round101/queue.json",
       "publication_file_check": "round102/attachment_inventory.json",
       "publication_primary_unanswered": 0,
@@ -123,8 +123,8 @@
       "priority": 3,
       "source": "TRAINING_REFERENCE_DEDUP",
       "status": "RUNNING",
-      "action": "截至 14:17 UTC，训练时实际换过气流的 472 条中已核验 348 条，每条均与 1,108 个模板重新比较。已核对的 385,584 对没有整段精确匹配或达到复核阈值的峰。先读已有任务状态，避免重复启动。逐批比对摘要，区分同夜对照、不同记录命中、缺信号待核和实际计入。完成 472 条实际训练气流核查后更新结论。",
-      "latest_evidence": "round105/README.md",
+      "action": "训练实际换用热敏气流的 472 条均已复查，对 1,108 条历史候选共 522,976 对，未检出整段相同或达到复核阈值的峰。按分组读回执，继续第 7–17 组公开参考比对和极性复核。第 0 组单独追溯补查的极性规则。逐一核对不同记录间的单路告警及缺两路信号的时移，先与既有证据交叉定位。33 条土耳其记录另对 1,630 份参考查重，继续核实发布人数和事件评分时钟。",
+      "latest_evidence": "round106/README.md",
       "first_batch_query_queries_verified": 64,
       "first_batch_held_conversion_inputs": [],
       "first_batch_two_apsaa_peak_pairs_still_held": 0,
@@ -157,8 +157,11 @@
       "thermal_replay": "round103/thermal_rescreen.py",
       "thermal_probe": "round103/thermal_probe.json",
       "training_dedup_completed": false,
-      "thermal_progress": "round105/comparison_status.json",
-      "public_progress": "round105/comparison_status.json"
+      "thermal_progress": "round106/thermal_full.json",
+      "public_progress": "round106/comparison_status.json",
+      "thermal_replay_completed": true,
+      "polarity_recheck": "round106/alternate_polarity.py",
+      "distinct_key_alerts": "round106/alerts.json"
     },
     {
       "priority": 4,
@@ -190,7 +193,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round105/SUMMARY.json",
+  "latest_checkpoint": "round106/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

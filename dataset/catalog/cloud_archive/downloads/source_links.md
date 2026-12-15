@@ -1,10 +1,18 @@
-# 208 个来源的原件下载与逐项核对
+# 209 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 208 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 209 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，85 项指向原始文件或原始样例，28 项指向处理后文件，90 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，86 项指向原始文件或原始样例，28 项指向处理后文件，90 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 106 批
+
+[不连续血氧记录和分段原件](../../two_tier/round106/README.md)
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [StagPoint 不连续血氧记录与三个连续分段](<../../../partially_compatible/STAGPOINT_EDFD_OXIMETRY/README.md>) | 不连续 EDF 与分段逐点相同。可测读取器是否误把时间缺口拼接。没有四通道和人工呼吸事件配对。 | [访问](<https://raw.githubusercontent.com/EEGKit/StagPoint.EuropeanDataFormat.Net/ef55beeddceae45fc529fc1e508b7102f343fbfa/StagPoint.Edf.Tests/Test%20Files/Discontinuous2.edf>) |
 
 ## 第 104 批
 

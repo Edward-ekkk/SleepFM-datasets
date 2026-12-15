@@ -50,3 +50,7 @@ CSA 包有 16 对，四个子组各 4 对。OSA 包有 17 对，四个子组为 
 [发布方说明](<https://zenodo.org/records/7822289>) · [核查证据与开放范围](<../../catalog/two_tier/round100/paired.json>) · [本批汇总](../../catalog/two_tier/round100/README.md) · [返回来源目录](../README.md)
 
 [第 104 批复核](../../catalog/two_tier/round104/README.md) 与公开参考的 53,790 对整段长度中只有 O10 一对等长，鼻导管和热敏两种配置下均无相同波形。尚未排除移位、裁剪或跨库同人。
+
+## [第 106 批复核](../../catalog/two_tier/round106/README.md)
+
+主气流 19,087 个未通过窗口中有 16,705 个仅因胸带或腹带失效。9 条记录出现总计 2,763 秒的气流与努力带同时平直、血氧为零现象。组内 528 对未发现高相关匹配，部分时移缺少两路有效信号。跨库复查仍在进行。[每条记录的窗口和中断](<../../catalog/two_tier/round106/signal_gaps.json>)

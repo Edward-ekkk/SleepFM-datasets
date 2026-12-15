@@ -30,3 +30,7 @@
 **部分符合。** 两个 15 分钟四通道示例各有对应的阻塞性暂停标注。长度不足，人工评分来源未证实。 本次新增严格准入 0 夜。
 
 [发布方说明](<https://www.edfplus.info/downloads/>) · [核查证据与开放范围](<../../catalog/two_tier/round104/checked.json>) · [本批汇总](../../catalog/two_tier/round104/README.md) · [返回来源目录](../README.md)
+
+## [第 106 批复核](../../catalog/two_tier/round106/README.md)
+
+另一软件仓库有两份文件与第一例完整信号字节相同，另一份保留第一例 3,600 个血氧点和相同的 8 次阻塞性暂停。仅登记复用关系，不再计数。

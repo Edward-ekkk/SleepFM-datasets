@@ -28,3 +28,7 @@
 [发布方说明](<https://zenodo.org/records/3903097>) · [核查证据与开放范围](<../../catalog/two_tier/round102/checked.json>) · [本批汇总](../../catalog/two_tier/round102/README.md) · [返回来源目录](../README.md)
 
 [第 104 批复核](../../catalog/two_tier/round104/README.md) 已查到官方软件中另两对四通道和评分短例，起始时钟与受试者组合均不匹配。保留这 412 个事件的纯评分用途，未拼接波形。
+
+## [第 106 批复核](../../catalog/two_tier/round106/README.md)
+
+另一软件仓库的一个 EDF 与第二份报告示例逐字节相同。仅登记复用关系，未新增事件或原始记录。

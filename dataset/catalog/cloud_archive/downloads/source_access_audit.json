@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 208,
+  "source_count": 209,
   "entry_counts": {
-    "original_file": 85,
+    "original_file": 86,
     "published_attachment": 90,
     "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 180,
+  "preferred_urls_not_previously_in_source_readme": 181,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -5806,6 +5806,56 @@
       "other_checked_links": [],
       "provider_reference": "https://www.edfplus.info/downloads/",
       "project_pointer": "dataset/catalog/two_tier/round104/downloads.json"
+    },
+    {
+      "source_id": "STAGPOINT_EDFD_OXIMETRY",
+      "readme": "dataset/partially_compatible/STAGPOINT_EDFD_OXIMETRY/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "StagPoint 不连续血氧记录与三个连续分段",
+      "url": "https://raw.githubusercontent.com/EEGKit/StagPoint.EuropeanDataFormat.Net/ef55beeddceae45fc529fc1e508b7102f343fbfa/StagPoint.Edf.Tests/Test%20Files/Discontinuous2.edf",
+      "access_check": {
+        "status": 200,
+        "format": "EDF",
+        "bytes": 721256,
+        "sha256_complete": "64223580b6f5a2ffddf3c40056ec23b1bf4044f2d973947dabf25d90c59252cf"
+      },
+      "scope": "不连续 EDF 与分段逐点相同。可测读取器是否误把时间缺口拼接。没有四通道和人工呼吸事件配对。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "PulseOximetry1.EDF",
+          "url": "https://raw.githubusercontent.com/EEGKit/StagPoint.EuropeanDataFormat.Net/ef55beeddceae45fc529fc1e508b7102f343fbfa/StagPoint.Edf.Tests/Test%20Files/PulseOximetry1.EDF",
+          "check": {
+            "status": 200,
+            "format": "EDF",
+            "bytes": 179702,
+            "sha256_complete": "ebc2080f38b8e9a26dcfd01e0073f44189713f28052d46a8d416fe8eec272910"
+          }
+        },
+        {
+          "label": "PulseOximetry2.EDF",
+          "url": "https://raw.githubusercontent.com/EEGKit/StagPoint.EuropeanDataFormat.Net/ef55beeddceae45fc529fc1e508b7102f343fbfa/StagPoint.Edf.Tests/Test%20Files/PulseOximetry2.EDF",
+          "check": {
+            "status": 200,
+            "format": "EDF",
+            "bytes": 399782,
+            "sha256_complete": "c5cd5e533e716660ca18f03cf414ae7d412c7be0815c85f60a92352cfa113b94"
+          }
+        },
+        {
+          "label": "PulseOximetry3.EDF",
+          "url": "https://raw.githubusercontent.com/EEGKit/StagPoint.EuropeanDataFormat.Net/ef55beeddceae45fc529fc1e508b7102f343fbfa/StagPoint.Edf.Tests/Test%20Files/PulseOximetry3.EDF",
+          "check": {
+            "status": 200,
+            "format": "EDF",
+            "bytes": 144332,
+            "sha256_complete": "724e5ff0c56a2d38ac241909f5a19cd8fe1bfc158d1386f6a9e410965642d0b9"
+          }
+        }
+      ],
+      "provider_reference": "https://github.com/EEGKit/StagPoint.EuropeanDataFormat.Net/tree/ef55beeddceae45fc529fc1e508b7102f343fbfa/StagPoint.Edf.Tests/Test%20Files",
+      "project_pointer": "dataset/catalog/two_tier/round106/downloads.json"
     }
   ],
   "incremental_review": {
@@ -6024,5 +6074,13 @@
       "EDFPLUS_POLYMAN_SCORED_PSG"
     ],
     "scope": "Two matched four-channel EDF examples with separate scoring files. Both are shorter than the model trim."
+  },
+  "round106": {
+    "date": "2026-12-15",
+    "prior_index_commit": "0418f432df9e770330209c353164e827f636c65d",
+    "new_source_access_entries": [
+      "STAGPOINT_EDFD_OXIMETRY"
+    ],
+    "scope": "One discontinuous oximetry fixture, three matched segments. Four additional known examples checked as mirrors."
   }
 }

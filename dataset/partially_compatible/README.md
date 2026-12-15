@@ -2,9 +2,11 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,088 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,089 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[第 105 批逐来源候选与监督时长](../catalog/two_tier/round105/README.md)核对 1,475 条登记，1,093 条原输入达标，15 条热敏版本达标。合计 1,108 条候选，严格准入 0 条。训练实际气流与公开来源的比对仍在运行。
+[第 106 批训练气流和公开来源复核](../catalog/two_tier/round106/README.md)已完成 472 条实际热敏替换记录对 1,108 条历史候选的筛查，未检出重复告警。公开来源之间仍有 3 对腹带单路告警待核。新增不连续血氧读取示例，严格新增 0 条。[209 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+
+[第 105 批逐来源候选与监督时长](../catalog/two_tier/round105/README.md)核对 1,475 条登记，1,093 条原输入达标，15 条热敏版本达标。合计 1,108 条候选，严格准入 0 条。
 
 [第 104 批](../catalog/two_tier/round104/README.md)补入官方演示的两对鼻压四通道和暂停评分，均长 15 分钟，保留量程端点信息。严格新增 0 条。
 
@@ -56,6 +58,7 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [StagPoint 不连续血氧记录与三个连续分段](./STAGPOINT_EDFD_OXIMETRY/README.md) | 0 | 不连续 EDF 与分段逐点相同。可测读取器是否误把时间缺口拼接。没有四通道和人工呼吸事件配对。 |
 | [Polyman 官方鼻压四通道与配套评分片段](./EDFPLUS_POLYMAN_SCORED_PSG/README.md) | 0 | 两个 15 分钟四通道示例各有对应的阻塞性暂停标注。长度不足，人工评分来源未证实。 |
 | [OSAS 口鼻热敏与胸腹带四路片段](./EDFPLUS_OSAS_20MIN/README.md) | 0 | 20 分钟实测四通道，同一片段的两个版本。没有逐事件暂停或低通气评分。 |
 | [DOS Polyman 附带的口鼻热敏短记录](./EDFPLUS_DOS_POLYMAN_SAMPLE/README.md) | 0 | 只有 1 Hz 口鼻热敏，缺两路努力带、血氧与可验证的呼吸事件。 |
