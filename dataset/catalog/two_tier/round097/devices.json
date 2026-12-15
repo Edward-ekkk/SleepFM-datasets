@@ -1,0 +1,237 @@
+{
+  "watch": {
+    "sheet_blocks": 128,
+    "distinct_study_codes": 39,
+    "dates_with_multiple_blocks": 1,
+    "nightly_device_combinations": {
+      "优梦思+小米+苹果": 10,
+      "三星+优梦思+苹果": 13,
+      "优梦思+华为+小米": 13,
+      "三星+优梦思+华为": 10,
+      "三星+优梦思+小米": 7,
+      "优梦思+华为+苹果": 7
+    },
+    "codes_with_each_watch_once_and_eeg_twice": 30,
+    "two_date_cells": 1,
+    "classification": {
+      "included": {
+        "rows": 60,
+        "unique_date_link": 60,
+        "ambiguous": 0,
+        "unlinked": 0
+      },
+      "device_off": {
+        "rows": 8,
+        "unique_date_link": 8,
+        "ambiguous": 0,
+        "unlinked": 0
+      },
+      "eeg_quality": {
+        "rows": 11,
+        "unique_date_link": 11,
+        "ambiguous": 0,
+        "unlinked": 0
+      },
+      "short": {
+        "rows": 2,
+        "unique_date_link": 2,
+        "ambiguous": 0,
+        "unlinked": 0
+      },
+      "reference_stopped": {
+        "rows": 6,
+        "unique_date_link": 6,
+        "ambiguous": 0,
+        "unlinked": 0
+      },
+      "samsung_data_loss": {
+        "rows": 5,
+        "unique_date_link": 5,
+        "ambiguous": 0,
+        "unlinked": 0
+      },
+      "other": {
+        "rows": 17,
+        "unique_date_link": 17,
+        "ambiguous": 0,
+        "unlinked": 0
+      },
+      "withdrawn": {
+        "rows": 19,
+        "unique_date_link": 17,
+        "ambiguous": 1,
+        "unlinked": 1
+      }
+    },
+    "disposition_rows": 128,
+    "matched_included": 60,
+    "matched_included_codes": 30,
+    "included_study_code_frequency": {
+      "2": 30
+    },
+    "devices_having_interval_and_stage": {
+      "优梦思": 60,
+      "三星": 30,
+      "苹果": 30,
+      "华为": 30,
+      "小米": 30
+    },
+    "all_five": 0,
+    "interpretation": "A row with a time and a stage is not evidence of continuous coverage. Only unique date joins are used. No template-derived imputation."
+  },
+  "bad_eeg": [
+    {
+      "group": "nap",
+      "bad_channel_names": 7,
+      "mark_types": {
+        "bad": 7,
+        "BAD_ACQ_SKIP": 1
+      },
+      "negative_starts": 0,
+      "merged_runs_after_zero": 7,
+      "seconds_after_zero": 357.3918908484219,
+      "stage_vector": {
+        "0": 2520,
+        "1": 1140,
+        "2": 1650,
+        "3": 510,
+        "-1": 240,
+        "4": 1500
+      }
+    },
+    {
+      "group": "young_adult",
+      "bad_channel_names": 23,
+      "mark_types": {
+        "BAD_EPOCH": 122
+      },
+      "negative_starts": 1,
+      "merged_runs_after_zero": 122,
+      "seconds_after_zero": 1158.410066453161,
+      "stage_vector": {
+        "0": 1412,
+        "1": 360,
+        "2": 6570,
+        "3": 11460,
+        "4": 4140
+      }
+    },
+    {
+      "group": "older_adult",
+      "bad_channel_names": 36,
+      "mark_types": {
+        "BAD_peak": 6761
+      },
+      "negative_starts": 0,
+      "merged_runs_after_zero": 6761,
+      "seconds_after_zero": 119.115,
+      "stage_vector": {
+        "0": 7030,
+        "1": 2160,
+        "2": 8940,
+        "3": 7920,
+        "4": 3030,
+        "-1": 210
+      }
+    }
+  ],
+  "two_clocks": [
+    {
+      "stages": {
+        "dreamento": {
+          "epochs": 893,
+          "codes": {
+            "0": 83,
+            "3": 409,
+            "1": 3,
+            "2": 293,
+            "4": 105
+          }
+        },
+        "ez6": {
+          "epochs": 893,
+          "codes": {
+            "3": 309,
+            "5": 100,
+            "2": 326,
+            "4": 158
+          }
+        },
+        "ez6moe": {
+          "epochs": 893,
+          "codes": {
+            "3": 265,
+            "2": 391,
+            "5": 41,
+            "4": 196
+          }
+        }
+      },
+      "header_seconds": 26794,
+      "channels": {
+        "AFz": 500,
+        "Fp2": 500,
+        "ImpAFz": 500,
+        "ImpFp2": 500,
+        "ACCX": 500,
+        "ACCY": 500,
+        "ACCZ": 500
+      },
+      "block_seconds": 1,
+      "trailing_seconds": {
+        "dreamento": 4,
+        "ez6": 4,
+        "ez6moe": 4
+      }
+    },
+    {
+      "stages": {
+        "dreamento": {
+          "epochs": 859,
+          "codes": {
+            "0": 94,
+            "2": 345,
+            "3": 346,
+            "4": 74
+          }
+        },
+        "ez6": {
+          "epochs": 859,
+          "codes": {
+            "5": 93,
+            "3": 367,
+            "2": 348,
+            "4": 49,
+            "1": 2
+          }
+        },
+        "ez6moe": {
+          "epochs": 859,
+          "codes": {
+            "5": 58,
+            "2": 423,
+            "3": 283,
+            "4": 92,
+            "1": 3
+          }
+        }
+      },
+      "header_seconds": 25786,
+      "channels": {
+        "AFz": 500,
+        "Fp2": 500,
+        "ImpAFz": 500,
+        "ImpFp2": 500,
+        "ACCX": 500,
+        "ACCY": 500,
+        "ACCZ": 500
+      },
+      "block_seconds": 1,
+      "trailing_seconds": {
+        "dreamento": 16,
+        "ez6": 16,
+        "ez6moe": 16
+      }
+    }
+  ]
+}

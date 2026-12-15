@@ -15,3 +15,7 @@
 [逐源复核结论](../../catalog/two_tier/round093/review.json) · [说明与主题词核查](../../catalog/two_tier/round093/metadata_screen.json)
 
 [历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round093/README.md) · [返回部分符合目录](../README.md)
+
+## [第 97 批核查](../../catalog/two_tier/round097/README.md)
+
+[分析框架旧版](https://doi.org/10.17632/58w3v582k4.4)与已登记版本同一发布系列，未计作独立采集。

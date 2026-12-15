@@ -1,36 +1,23 @@
-# Anonymised sleep-staging dataset: consumer smartwatches versus a forehead EEG reference in 39 adults recorded at home
+# 居家手表与额贴脑电的分期和采集故障日志
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-44ee65720a42` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[发布页](<https://doi.org/10.5281/zenodo.24334058>) · [登记信息](<https://api.datacite.org/dois/10.5281/zenodo.24334058>) · [文件目录响应](<https://zenodo.org/api/records/24334058/files>)
 
-## 来源与访问
+[data of sleep.xlsx](<https://zenodo.org/api/records/24334058/files/data%20of%20sleep.xlsx/content>) · [README_dataset.txt](<https://zenodo.org/records/24334058/files/README_dataset.txt?download=1>)
 
-- [来源入口 1](https://zenodo.org/doi/10.5281/zenodo.24334058)
+工作簿有 128 个日期块，39 个受试编号。纳入列 60 个日期与主表一一对应，30 人每人两夜，均有 UMindSleep 和两款手表的时间与分期行。四款手表每人各出现一次。分期行存在不能保证整夜连续。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+同夜配对数为苹果和三星 13、华为和小米 13、苹果和小米 10、三星和华为 10、三星和小米 7、苹果和华为 7。没有四款手表同时记录的一夜。
 
-## 通道、标签、时间轴和可用性
+未纳入列包括额贴或手表脱落 8 条、脑电质量差 11 条、时长不足 2 条、额贴停录 6 条、三星数据丢失 5 条、其他原因 17 条、退出 19 条。退出列中一个日期有歧义，一个没有唯一对应记录。未强配，也没有将日志换算成逐点掉线。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+发布页标示 CC BY 4.0。请遵守原许可，引用原作者。[读取代码](<../../catalog/two_tier/round097/read_devices.py>) · [核查结果](<../../catalog/two_tier/round097/devices.json>) · [校验清单](<../../catalog/two_tier/round097/receipts.json>)
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+## 适用范围
 
-## 已有逐项结论
+额贴 EEG 与手表同夜分期，附真实脱落和数据丢失原因。只提供分期与采集日志。
 
-- **tabular_files_listed_needs_content_review**：Manifest lists tables; these may contain summaries, labels, features or time series. Raw waveform presence is not established.
+未确认同一成人睡眠记录提供气流、胸腹双带、血氧和人工呼吸事件。未计算模型监督时长、窗口或完整训练集重叠，严格新增 0 条。[核查记录](<../../catalog/two_tier/round097/sources.json>)
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round097/README.md) · [返回部分符合目录](../README.md)

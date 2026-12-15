@@ -4,6 +4,60 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Multilevel Monitoring of Activity and Sleep in Healthy people](../DC-ab922b97149f/README.md) | MMASH 的活动与睡眠多层监测，按原 PhysioNet 来源合并。 |
+| [Data for: Modelling changes in sleep timing and duration across the lifespan: changes in sleep homeostasis or circadian rhythmicity?](../DC-82d2d857c446/README.md) | MATLAB 求解微分方程的睡眠时间模型，缺原始实测数据。 |
+| [SleepTools Demo for IEEE CBMS 2017 - paper 113](../DC-c675c98aae59/README.md) | SleepTools 的软件演示，根目录列一份 PDF。 |
+| [Dataset on electrocardiograph, sleep and metabolic function of male type 2 diabetes mellitus](../DC-b658030af8db/README.md) | 心电、R 峰、睡眠和代谢资料，已按 Mendeley 版本归档，未另计独立采集。 |
+| [Sleep Actigraph Dataset](../DC-a427f586185b/README.md) | 来源信息指向已用训练队列的活动计派生资料，按范围跳过，不再下载。 |
+| [Sleep Disturbance, Diagnosed](../DC-f860519a8276/README.md) | SNOMED 诊断概念集合，不能恢复连续睡眠波形。 |
+| [Materials associated with Rao A.A., et al. (2026), entitled “Dynamic stomach-brain electrical coupling during human sleep.](../DC-4c789e88d338/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Sleep EEG and Dream Recall (DREAM Database)](../DC-d633ae9ce3a5/README.md) | DREAM 脑电与梦境回忆资料，注册页无可用摘要，未证明新采集。 |
+| [NHANES 2011-2014 Sleep Data](../DC-23ee2817ab99/README.md) | NHANES 睡眠健康资料，未提供所需的逐事件监督。 |
+| [Nesting chinstrap penguins accrue large quantities of sleep through seconds-long microsleeps](../DC-833ba30554c0/README.md) | 企鹅睡眠研究，物种不符。 |
+| [Data from: Microhabitat use across the sleep-wake cycle in predominantly arboreal lizards](../DC-598fc449686b/README.md) | 树栖动物的睡眠与微生境使用，物种不符。 |
+| [Drivers of individual differences in the sleep behaviour of fallow deer neonates](../DC-89f06822a816/README.md) | 黇鹿幼崽的睡眠行为，物种不符。 |
+| [NREM sleep EEG and wake ERP summary: The first wave of the Global Research Initiative on the neurophysiology of schizophrenia (GRINS)](../DC-3e8c9b5752f6/README.md) | 脑电和事件相关电位摘要，未给出同夜呼吸事件。 |
+| [Data from: The bear circadian clock doesn't 'sleep' during winter dormancy](../DC-582c80961f5a/README.md) | 熊的冬季生物钟研究，物种不符。 |
+| [Data from: Ecological and social pressures interfere with homeostatic sleep regulation in the wild](../DC-60dc0175012c/README.md) | 狒狒睡眠调节的生态和社会因素研究。 |
+| [Sleep Problems In Dementia: Interviews with Care Home Staff, 2019](../DC-4202be72642a/README.md) | 照护人员访谈，不含可用的生理时间序列。 |
+| [Scream's roughness grants privileged access to the brain during sleep. - audio files](../DC-884cdad85416/README.md) | 播放给参与者的声音刺激文件，不能当成参与者的呼吸声。 |
+| [Linkage files for overnight sleep Functional Brain Age work (Res-NN)](../DC-2d55424187c2/README.md) | 功能性脑龄研究的一份脑电示例及推理关联文件。 |
+| [The MCMC inference results for the model parameters of sleep EEG](../DC-83143fbfcd95/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Mapping Sleep-Promoting Volatiles in Aromatic Plants with Machine Learning: A Comprehensive Survey of 2,300 Molecules](../DC-579ba120ea2a/README.md) | 芳香植物挥发物研究，目标与人体睡眠信号不同。 |
+| [Small sample dataset for Learning Generalizable Multimodal Representations for Sleep Stage Classification Under Treatment and Subject Variability](../DC-11cac3683c53/README.md) | 作者只给出原数据的若干带标签片段，未确认连续整夜或呼吸评分定义。 |
+| [Small sample dataset for Global Context Integration for Pharmacology-Robust Preclinical Sleep Stage Classification](../DC-7941c357bbe7/README.md) | 原始 EEG 与 EMG 仅有一分钟示例，不满足整夜要求。 |
+| [Preprocessed Single-Channel EEG Data for Sleep Stage Classification Using CNN-Transformer Model](../DC-0c233f19318a/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Sleep-Analysis-EEG-Fpz-Cz-and-Pz-Oz](../DC-b59bc5f85794/README.md) | Fpz-Cz 和 Pz-Oz 两路脑电分析，缺呼吸任务配对。 |
+| [Microbial sleep modulation reshapes metabolic networks and cortical dynamics distinct from pharmacological intervention](../DC-fe99aeaac3d2/README.md) | 小鼠脑电特征与代谢谱，物种不符。 |
+| [MoveAtlas harmonized release: CAP Sleep Database](../DC-2fda5690a4e5/README.md) | MoveAtlas 对 CAP 数据的再处理，需按 CAP 上游去重。 |
+| [Data for: A Conserved Locus Coeruleus fMRI Signature of Brain-State Transitions across Sleep, Anesthesia, and Wakefulness](../DC-ba6c36a9b004/README.md) | 脑干光度、影像与麻醉研究，未证明成人整夜呼吸记录。 |
+| [Sleep_Analysis_Raw_and_Result_Data](../DC-7814b27c9325/README.md) | 睡眠阶段转移特征研究的配套代码和结果，名称中的 Raw 不足以确定原始信号。 |
+| [Context-aware wearable sleep staging from acceleration and heart-rate features: subject-wise benchmarking and matched cross-device transfer (research data, code and models)](../DC-239c124176aa/README.md) | Sleep-Accel 的上下文特征及跨设备实验，25,016 个时段来自 31 名参与者，不能作为新增原始夜。 |
+| [SeqSleepNet Matlab data](../DC-b6a4c8f04c5c/README.md) | SeqSleepNet 的 MATLAB 数据包属于分期任务，未核实新增独立原件。 |
+| [Thalamo-cortical spiking model of incremental learning combining perception, context and NREM-sleep-mediated noise-resilience - Data](../DC-3fc94acd2f71/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Deep Representation Learning of Physical Activity and Sleep Patterns During Pregnancy Identifies post-hoc Inferences Associated with Prematurity](../DC-9daa16921618/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Preprocessed data for sleep staging experiment 睡眠分期实验预处理数据集](../DC-4dca77e77ca3/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Sound files for the measurements of physiological effects of wind turbine noise on sleep Ljudfiler för att mäta fysiologiska effekter av buller från vindkraftverk på sömnen](../DC-b6b5ad624bd4/README.md) | 实验声音刺激，刺激文件无法用作实测呼吸。 |
+| [Assessing Risk of Health Outcomes From Brain Activity in Sleep](../DC-0c7afb34e289/README.md) | 脑电风险研究涉及已用训练来源，排除队列派生贡献。 |
+| [Fig 3: Stability of mEPSC amplitude after prolonged periods of sleep or wake](../DC-c39f4f25d23f/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Fig 3 – figure supplement 2: Sleep/wake histories for additional ex vivo slice recordings](../DC-a1c3e80de0f6/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Fig 4: Impact of prolonged sleep/wake on mEPSC frequency](../DC-2ee5eb96ca25/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Fig 6: Stability of thalamocortical fEPSP amplitude during prolonged periods of sleep or wake](../DC-a4e03e076702/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Fig 6 – figure supplement 1: Stability of fEPSP slope during prolonged periods of sleep or wake](../DC-ddd85324eb45/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Fig 7: Thalamocortical fEPSP amplitude measured before and after prolonged periods of sleep or wake](../DC-84dbc3d0db33/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Fig 8: Characterization of thalamocortical evoked spiking in visual cortex between behavioral states and its stability across sleep and wake](../DC-7590f782d74f/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [TF-C Pretrain SleepEEG](../DC-45174ae21651/README.md) | TF-C 的预训练脑电资料，不作为独立新增采集。 |
+| [Non-z-scored EEG summary data from 22q11.2DS sleep study](../DC-3097a8b9cfea/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Accuracy and recall after putting individual emotions and emotion combinations into a sleep staging model](../DC-e559ad15e1d3/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [The top eight emotions with the highest recall growth rate among the five sleep stages](../DC-aa736c9a86ca/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Dataset for IVF and Thermal Manipulation at the First Cleavage Stage Alter Offspring Circadian Phenotype, Sleep, and Brain Epigenetics](../DC-be293e602db2/README.md) | 其他实验或分析资料，未核实成人睡眠呼吸配对。 |
+| [Effectiveness of Sleep Stage Transition Probability Features to Detect Sleep Disorders from Single-Night Hypnogram](../DC-089aec8b5266/README.md) | 睡眠阶段转移特征识别睡眠障碍，论文附件与分析代码不另计原始夜。 |
+| [Real-time sleep spindle detection using adaptive Kalman filtering and innovation variance](../DC-c6282aa54d6a/README.md) | 纺锤波检测算法，配套图表未提供同步呼吸评分。 |
+| [Conditional Spectral Analysis of Replicated Multiple Time Series With Application to Nocturnal Physiology](../DC-67d5b6b0e739/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Data: High Rebound Mattress Toppers Facilitate Core Body Temperature Drop and Enhance Deep Sleep in the Initial Phase of Nocturnal Sleep](../DC-51c06bac18ba/README.md) | 不同床垫的核心温度与脑电指标比较，配图表格不满足连续波形要求。 |
+| [Visual and automatic classification of the cyclic alternating pattern in electroencephalography during sleep](../DC-8a1a36578fa8/README.md) | 脑电周期交替模式检测资料，事件为 EEG 微结构。 |
+| [BindingDB Entry 50043536: Discovery of a potent, selective, and orally bioavailable histamine H3 receptor antagonist SAR110068 for the treatment of sleep-wake disorders.](../DC-e1e723c13c85/README.md) | BindingDB 的化合物记录，关键词相关但不是睡眠监测。 |
+| [Cortical astrocytes independently regulate sleep depth and duration via separate GPCR pathways](../DC-e150f9d24fcf/README.md) | 小鼠星形胶质细胞与睡眠调控，物种不符。 |
 | [The Sleep-EDF Database](../DC-745c091ccf24/README.md) | Sleep-EDF 旧版本，发布者标为过时，按上游队列归并。 |
 | [MIMIC-III-Ext-PPG: A PPG Benchmark Dataset for Cardiorespiratory Analysis](../DC-1bc7dce3223f/README.md) | MIMIC-III 重症监护的 PPG 片段，未确认睡眠呼吸逐事件标签。 |
 | [sleep-edf-database-1.0.0](../DC-9bc872962675/README.md) | 题名指向 Sleep-EDF 1.0.0，不能作为独立新增采集。 |

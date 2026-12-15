@@ -3,14 +3,17 @@
   "folder_id": "MACS_SELF_APPLIED_HOME_PSG",
   "title": "MACS 家庭自装 PSG（美国多中心）",
   "tier": "partially_compatible",
-  "entry_kind": "reviewed_source",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/MACS_SELF_APPLIED_HOME_PSG/README.md",
   "source_urls": [
     "https://doi.org/10.1093/sleep/zpac011",
-    "https://statepi.jhsph.edu/mwccs/work-with-us/"
+    "https://statepi.jhsph.edu/mwccs/work-with-us/",
+    "https://doi.org/10.1093/sleepadvances/zpac011",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9119085/",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9119085.1/zpac011_suppl_supplementary_material.docx"
   ],
   "reason_labels": [
-    "有四路、人工呼吸评分和真实鼻压脱落记录；须向项目申请，未发现免申请下载的原始 PSG 与事件文件。"
+    "完整项目数据需申请，未获得可再利用的人工事件与四路波形。"
   ],
   "historical_quality_candidates": 0,
   "current_final_verified_records": 0,
@@ -23,13 +26,9 @@
     }
   ],
   "latest_review": {
-    "date": "2026-12-11",
-    "round": "catalog/two_tier/round039",
-    "evidence": [
-      "catalog/two_tier/round039/README.md"
-    ],
-    "strict_training_nights_added": 0,
-    "full_training_dedup_completed": false
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round097",
+    "strict_training_nights_added": 0
   },
   "schema": "dataset_source_card_v1",
   "description_screen": {
@@ -45,5 +44,10 @@
     "signals": "鼻压导管、独立胸腹 RIP 带、指端脉氧。研究描述人工睡眠分期和呼吸事件评分。未查到同夜热敏气流或公开的事件时间表。",
     "limitation": "作者记录到鼻导管在睡眠中松脱或产生伪迹，胸腹带的信号质量总体较好。这能帮助解释设备失效；公开论文给出组级结果，无法从中取得每段掉线的起止。",
     "access": "MWCCS 发布方提供研究申请入口，连 Public Use Data Set 也需提交表单；该入口没有承诺提供原始 PSG。"
-  }
+  },
+  "previous_titles": [
+    "MACS 家庭自装 PSG（美国多中心）"
+  ],
+  "catalog_updated_date": "2026-12-15",
+  "review_evidence": "catalog/two_tier/round097/README.md"
 }

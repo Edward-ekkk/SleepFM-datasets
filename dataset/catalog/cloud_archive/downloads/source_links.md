@@ -1,10 +1,35 @@
-# 163 个来源的原件下载与逐项核对
+# 181 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 163 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 181 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，75 项指向原始文件或原始样例，20 项指向处理后文件，63 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，77 项指向原始文件或原始样例，22 项指向处理后文件，77 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 97 批
+
+[设备日志与论文附件](../../two_tier/round097/README.md)
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [高密度睡眠脑电的坏导与异常时段](<../../../partially_compatible/DC-72f7926e430e/README.md>) | 高密度 EEG 有坏导名、带时间的异常段和睡眠阶段，可检查缺损处理。没有呼吸事件监督。 | [访问](<https://zenodo.org/api/records/15222132/files/nap_annotations.txt/content>) |
+| [INSPEC 相机与 CGX 额贴的双时钟对照](<../../../partially_compatible/DC-cbe5a9bc521e/README.md>) | 同一个人两夜同步床旁相机和额头 EEG，有设备时钟漂移和三种自动分期，没有人工呼吸评分。 | [访问](<https://zenodo.org/api/records/23573704/files/inspec-cgx-dataset.zip/content>) |
+| [居家手表与额贴脑电的分期和采集故障日志](<../../../partially_compatible/DC-44ee65720a42/README.md>) | 额贴 EEG 与手表同夜分期，附真实脱落和数据丢失原因。只提供分期与采集日志。 | [访问](<https://zenodo.org/api/records/24334058/files/data%20of%20sleep.xlsx/content>) |
+| [癫痫样放电与呼吸事件的时序研究](<../../../partially_compatible/SUPP_PMC12592808/README.md>) | 完整个体数据需申请，未取得原始 PSG 和逐事件时序。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12592808.1/JSR-34-e70021-s001.docx>) |
+| [Onera 无线贴片 PSG 临床验证](<../../../partially_compatible/SUPP_PMC12048320/README.md>) | 可读取补充 PDF，未确认免申请获取逐夜原始配对。与其他 Onera 队列的独立性待查。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12048320.1/jcsm.11524.sm001.pdf>) |
+| [萨里大学老年睡眠非接触监测](<../../../partially_compatible/PRIMARY278_SURREY_SOMNOFY/README.md>) | 原始数据须向作者申请。可参考双气流采集条件。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC11387924.1/mhealth_v12i1e53643_app1.docx>) |
+| [活动计和呼吸感应带估计分期与严重度](<../../../partially_compatible/SUPP_PMC8590674/README.md>) | 未确认开放原始信号及逐次人工标记。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC8590674.1/11325_2021_2316_MOESM1_ESM.docx>) |
+| [PSG 电子病历向 OMOP 标准转换](<../../../partially_compatible/SUPP_PMC8007756/README.md>) | 临床数据位于内部网络，工作簿不能重建原始信号。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC8007756.1/41598_2021_86564_MOESM1_ESM.docx>) |
+| [不宁腿综合征运动刺激前后 PSG](<../../../partially_compatible/SUPP_PMC13390924/README.md>) | 个体记录需要联系作者，未取得双气流波形或呼吸事件。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13390924.1/tomac_psg_sleep_compatibility_supplementary_materials_zpag060.docx>) |
+| [MACS 家庭自装 PSG（美国多中心）](<../../../partially_compatible/MACS_SELF_APPLIED_HOME_PSG/README.md>) | 完整项目数据需申请，未获得可再利用的人工事件与四路波形。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC9119085.1/zpac011_suppl_supplementary_material.docx>) |
+| [吸烟人群睡眠呼吸暂停与通气控制](<../../../partially_compatible/SUPP_PMC12320116/README.md>) | 公开补充 PDF，原始数据需申请。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12320116.1/01283-2024.SUPPLEMENT.pdf>) |
+| [抑郁症睡眠感知与双气流 PSG](<../../../partially_compatible/SUPP_PMC13396371/README.md>) | 原始数据按申请提供，未确认可下载的逐事件配对。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13396371.1/41598_2026_53826_MOESM1_ESM.docx>) |
+| [下颌运动对照实验室 PSG](<../../../partially_compatible/SUPP_PMC6991283/README.md>) | 可下载补充 PDF，未确认公开连续波形或评分文件。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC6991283.1/jamanetwopen-3-e1919657-s001.pdf>) |
+| [帕金森病脑深部刺激与同步视频 PSG](<../../../partially_compatible/SUPP_PMC13771001/README.md>) | 作者明确个体资料未公开，未下载视频或临床波形。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13771001.1/41531_2026_1441_MOESM1_ESM.docx>) |
+| [SERVE-HF 自适应伺服通气 PSG 子研究](<../../../partially_compatible/SUPP_PMC9787165/README.md>) | 研究访问须经审批，不把随访当独立受试者。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC9787165.1/JSR-31-e13694-s001.docx>) |
+| [澳大利亚脊髓损伤与下颌前移器](<../../../partially_compatible/FIGSHARE_35316904/README.md>) | 19 名参与者的病例系列。材料含访视流程、问卷附表和旧版文档，未取得配对波形。 | [访问](<https://ndownloader.figshare.com/files/72573832>) |
+| [慢阻肺与睡眠呼吸暂停重叠综合征](<../../../partially_compatible/FIGSHARE_5127184/README.md>) | 公开附件为按 AHI 分组的表格，不能用于逐窗监督。 | [访问](<https://ndownloader.figshare.com/files/8714809>) |
+| [prefSLEEP-8 成人额带双通道脑电与伪迹标记](<../../../partially_compatible/PREFSLEEP_8_ZMAX/README.md>) | 有双人分期和合并的觉醒或伪迹标志，没有独立呼吸波形和逐次呼吸事件。 | [访问](<https://zenodo.org/api/records/22975566/files/prefSLEEP-8_v1_3.zip/content>) |
 
 ## 第 96 批
 

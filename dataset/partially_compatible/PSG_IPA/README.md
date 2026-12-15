@@ -1220,3 +1220,7 @@ SN1_SleepStages 和 SN4_LimbMovements 与三个外部候选夜配对。与 patie
 ## 2026-12-15 荷兰参考的量程端点与滤波影响
 
 从 PhysioNet 原始 EDF 重建两份参考文件的四通道信号与掩码。SN4_LimbMovements 的本次边界比较范围内，鼻压有 249 个 32 Hz 位置被屏蔽，94 个对应原始数字量程端点，另 155 个仅因周围端点进入滤波范围。同一位置可能对应多个时移。记录属于睡眠分期和肢动任务，不推算呼吸评分五夜的覆盖率。[分通道统计与程序](../../catalog/two_tier/round089/README.md)
+
+## [第 97 批核查](../../catalog/two_tier/round097/README.md)
+
+[论文原始评分 ZIP](https://pmc-oa-opendata.s3.amazonaws.com/PMC9522290.1/pone.0275530.s005.zip) · [诊断指标比较](https://pmc-oa-opendata.s3.amazonaws.com/PMC9522290.1/pone.0275530.s003.docx) · [PhysioNet 原始校验表](https://physionet.org/files/psg-ipa/1.0.0/SHA256SUMS.txt)。呼吸和肢动两组 240 对标注按各夜开灯和熄灯校正后，19,073 行事件逐一对应。这个数量含多次评分。五个肢动夜使用固定临床呼吸背景，不能作为 12 人独立呼吸复评。与五个专门呼吸评分夜分开统计，十夜均未通过四路覆盖门槛。[逐夜与逐评分校验](<../../catalog/two_tier/round097/psgipa.json>) · [版本对齐程序](<../../catalog/two_tier/round097/verify_psgipa.py>)

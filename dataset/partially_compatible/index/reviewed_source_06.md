@@ -133,7 +133,6 @@
 | [Relationship between Oral Flow Patterns, Nasal Obstruction, and Respiratory Events during Sleep](../PRIMARY284_SUZUKI_ORAL_FLOW_85/README.md) | 来源或模型适配证据未完成核查 |
 | [Relationship between three dimensional soft tissue measures from CBCT and OSA severity in Chinese adults: A retrospective study](../DC-82c2edf651eb/README.md) | 来源或模型适配证据未完成核查 |
 | [Relationship of Obstructive Sleep Apnea and Sickle Cell Disease Severity in Children](../OSF_3PUCS/README.md) | 来源或模型适配证据未完成核查 |
-| [Reliable Contactless Monitoring of Heart Rate, Breathing Rate, and Breathing Disturbance During Sleep in Aging](../PRIMARY278_SURREY_SOMNOFY/README.md) | 来源或模型适配证据未完成核查 |
 | [REM Sleep Imposes a Vascular Load in COPD Patients Independent of Sleep Apnea](../DC-a838b9ceeae1/README.md) | 来源或模型适配证据未完成核查 |
 | [REM_Turku](../DREAM_REM_TURKU/README.md) | 没有合适的精确人工呼吸事件标签 |
 | [REM_Turku](../DREAM_SET_6/README.md) | 没有合适的精确人工呼吸事件标签 |

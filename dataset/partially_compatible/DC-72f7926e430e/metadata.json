@@ -1,18 +1,30 @@
 {
   "source_id": "DC-72f7926e430e",
   "folder_id": "DC-72f7926e430e",
-  "title": "SleepEEGpy: a Python-based software integration package to organize preprocessing, analysis, and visualization of sleep EEG data",
+  "title": "高密度睡眠脑电的坏导与异常时段",
   "tier": "partially_compatible",
-  "entry_kind": "unverified_discovery_lead",
+  "entry_kind": "adapted_or_downloaded_dataset",
   "readme": "partially_compatible/DC-72f7926e430e/README.md",
   "source_urls": [
-    "https://zenodo.org/doi/10.5281/zenodo.15222132"
+    "https://zenodo.org/doi/10.5281/zenodo.15222132",
+    "https://doi.org/10.5281/zenodo.15222132",
+    "https://api.datacite.org/dois/10.5281/zenodo.15222132",
+    "https://zenodo.org/api/records/15222132/files",
+    "https://zenodo.org/api/records/15222132/files/nap_annotations.txt/content",
+    "https://zenodo.org/api/records/15222132/files/older_adult_annotations.txt/content",
+    "https://zenodo.org/api/records/15222132/files/young_adult_annotations.txt/content",
+    "https://zenodo.org/api/records/15222132/files/nap_bad_channels.txt/content",
+    "https://zenodo.org/api/records/15222132/files/nap_staging.txt/content",
+    "https://zenodo.org/api/records/15222132/files/older_adult_bad_channels.txt/content",
+    "https://zenodo.org/api/records/15222132/files/older_adult_staging.txt/content",
+    "https://zenodo.org/api/records/15222132/files/young_adult_bad_channels.txt/content",
+    "https://zenodo.org/api/records/15222132/files/young_adult_staging.txt/content"
   ],
   "reason_labels": [
-    "来源或模型适配证据未完成核查"
+    "高密度 EEG 有坏导名、带时间的异常段和睡眠阶段，可检查缺损处理。没有呼吸事件监督。"
   ],
   "historical_quality_candidates": 0,
-  "current_final_verified_records": null,
+  "current_final_verified_records": 0,
   "is_independent_cohort_count": false,
   "member_refs": [
     {
@@ -22,7 +34,7 @@
     }
   ],
   "schema": "dataset_source_card_v1",
-  "catalog_updated_date": "2026-12-06",
+  "catalog_updated_date": "2026-12-15",
   "review_date_is_not_reverification": true,
   "prior_evidence": [
     {
@@ -38,5 +50,14 @@
       },
       "checked_date": "2026-11-29"
     }
-  ]
+  ],
+  "previous_titles": [
+    "SleepEEGpy: a Python-based software integration package to organize preprocessing, analysis, and visualization of sleep EEG data"
+  ],
+  "latest_review": {
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round097",
+    "strict_training_nights_added": 0
+  },
+  "review_evidence": "catalog/two_tier/round097/README.md"
 }

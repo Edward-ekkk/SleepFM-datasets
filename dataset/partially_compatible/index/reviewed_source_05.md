@@ -4,6 +4,205 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Effect of 24-hour sleep deprivation on cerebral hemodynamics and cognitive performance](../DC-915dfbc28d1c/README.md) | 24 小时睡眠剥夺对血流动力学和认知表现的实验。 |
+| [Toward real-time sleep monitoring using combined wearable-ambient sensors](../DC-2e3c21c38232/README.md) | 研究胸部加速度计和摄像机识别睡姿，胸部位置未证明采集呼吸努力。 |
+| [Daily adolescent sleep, Mexico 2019 〔dataset〕](../DC-3e6a0049f681/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [The University of Arizona Divorce, Sleep, and Social Environment (DSE) Study, 2019](../DC-f384825cd89f/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Sleep Disturbance Predicts Depression Symptoms in Early Adolescence: Initial Findings From the Adolescent Brain Cognitive Development Study](../DC-85bac72fd613/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Disparities in Sleep Duration Among American Children: Effects of Race and Ethnicity, Income, Age, and Sex](../DC-fb76acb86c8f/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Decoupling Sleep and Brain Size in Childhood: An Investigation of Genetic Covariation in the Adolescent Brain Cognitive Development Study](../DC-8c78a6edb445/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Home-EEG assessment of possible compensatory mechanisms for sleep disruption in highly irregular shift workers](../DC-9df135e5028b/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Restless REM sleep impedes overnight amygdala adaptation](../DC-f4e6bf579a9e/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Promoting sleep health and literacy in people with learning disabilities through an inclusive “Sleep Hygiene” resource: Sleep Smart](../DC-fa0377116445/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep Restriction and Reinforcement Learning - Data Analysis](../DC-b72f839fbd46/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Defining Relationships of Early Mediators and Moderators of Sleep (DREAMS)](../DC-bcc38f827718/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Sleep restriction and caffeine in adolescents: resting-state connectivity data and analysis code](../DC-7fe2ff4586bf/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Temporal Dynamics of Physical Activity and Sleep in University Students: A Cross-Lagged Panel Analysis Using Garmin-Derived Data](../DC-9eace45a0af5/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [EEG resting state before sleep](../DC-0bb9e57fb4fe/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Natural sleep electrophysiology: mPFC, thalamus, hippocampus](../DC-666840340435/README.md) | 固定头部的猫在睡眠和清醒时的局部场电位，呼吸相关电位不满足成人标准。 |
+| [Effect of digital detoxification on sleep quality and reaction time among young adults](../DC-8449ea42f895/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Menstrual variations of sleep-wake rhythms in healthy women](../DC-539d992966a0/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Natural VTA activity during NREM sleep influences future exploratory behavior](../DC-c811dc679478/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Data for: Sleep parameters assessed by actigraphy in Fabry's disease patients.](../DC-c879cd14a99b/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Sleep Renormalizes Negative Emotional Generalization. Bar et al.](../DC-8996efa9637e/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [ECSMP: A Dataset on Emotion, Cognition, Sleep, and Multi-model Physiological Signals](../DC-f08dcdab8228/README.md) | ECSMP 有 89 名健康大学生的静息、情绪及认知实验，多模态不代表整夜呼吸监测。 |
+| [Sleep and Awake](../DC-c9dc0febc32d/README.md) | 区分清醒与睡眠的分类实验，根目录响应未能证实睡眠事件原件。 |
+| [Data for: Prevalence of and factors associated with sleep-wake abnormalities in patients with cirrhosis](../DC-2fbe3294020b/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [DPP6 Loss Causes Age-Dependent Sleep Dysregulation and Depression-like Phenotypes Linked to Neurodegeneration](../DC-db3f119aaec2/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Sleep, myoclonic twitching, and EEG activity in human infants](../DC-ef6d7602d8a7/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [The Effect of Audio-Based Autogenic Training on Sleep Quality and COVID-19 Anxiety in University Students](../DC-5c78de837464/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Replication Data for: Tissue corticosteroid rhythms are dysregulated mainly during sleep in primary aldosteronism](../DC-b6eeb54e35e9/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [October_2024_to_Dec_2025_Sleep_Dataset](../DC-9607deee36cc/README.md) | 作者报告 36 人的手表数据共 2,142 行、18 列。夜间指标表不能代表 2,142 份人工呼吸原始记录。 |
+| [Datasets for "Graph Analysis of Single-Channel Sleep Stage EEG with Different Electrode Placements](../DC-98d064c961af/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Subject-wise Sleep Stage Data](../DC-5a3ffef52520/README.md) | 按受试者整理的脑电睡眠分期，标签为分期类别。 |
+| [Objective and Subjective Measures of Sleep in men with Muscular Dystrophy](../DC-bf2c5fb6e8a2/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [A Longitudinal Study of Fatigue, Depression, Functioning, Sleep Disturbance and Quality of Life in Patients with Stroke.](../DC-377e8fe5a518/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Data for: Counteracting Sleep Inertia During Automated Driving: Effects of an Image-Based Reaction-Time Game and a Multimodal Wake-Up Program on Driving Performance, Cognitive Activation and Physiological Arousal After Sleep.](../DC-ecacedd41048/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Adherence to physical activity, sedentary behaviour and sleep recommendations based on self-reported and ActiGraph accelerometer-measured data, by age group and sex](../DC-5b83f28088db/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Assessing Activity Levels and Sleep using Wrist-worn Accelerometery Following Non-Surgically Managed Achilles Tendon Ruptures: A Cross-Sectional Study](../DC-9d8b5cc4d7fd/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Co-sleep: Designing workplace-based wellness through awareness of sleep deprivation (Actigraphy Data)](../DC-d697a6f368b0/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Supporting data for the thesis "Updating Evaluations through Memory Editing Approaches During Wakefulneess and Sleep](../DC-2d03825b83e4/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Supporting data for "Sleep-wake state discrepancy: correlates and implications for treatment](../DC-07e060bf066f/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Research data for the thesis "The impact of sleep on lab-analogue trauma memory](../DC-90ca83238835/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Supporting data for “Insomnia with Objective Short Sleep Duration: Is It a Unique Phenotype in Adolescents?”](../DC-2b8f9cce145f/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Supporting data for “Sleep Variability in Youths – From Clinical Correlates to Treatment Implications”](../DC-a321494f7263/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Coregistration of simultaneous HD-EEG and intracranial EEG during single pulse intracerebral stimulation in wakefulness and sleep](../DC-9ad75123b1b0/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Advancing sleep stage classification: an electrocardiography-driven approach](../DC-9eb382b90ab8/README.md) | 论文题名指向睡眠分期，注册信息无可用摘要。未确认独立原件。 |
+| [EEG Sleep Closed-loop TMR](../DC-b1ee6c5d1071/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Data from "Circadian, Sleep and Caloric Intake Phenotyping in Type 2 Diabetes Patients with Rare Melatonin Receptor 2 Mutations and Controls: A Pilot Study](../DC-9ac118eedb3b/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Assessing Nocturnal Sleep/Wake Effects on Risk of Suicide Phase I Study (ANSWERS)](../DC-16ea50a21f20/README.md) | NSRR 的睡眠与风险研究线索，公开注册记录未给出可匿名下载的配对原件。 |
+| [Associated data for "The experience and management of sleep inertia in Australian volunteer firefighters](../DC-ca5323b0de61/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [EEG and actigraphy recordings in the sleep deprived experiment - concept](../DC-66ba131712bc/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [EEG and actigraphy recordings in the sleep deprived experiment](../DC-8c05c9af0fb4/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [The Study for Mother-Infant Sleep (The SMILE Project): Reducing postpartum insomnia in first-time mothers.](../DC-51dd62db18b6/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Normative iEEG sleep and wake atlases](../DC-030a1c252db0/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Exposure to high temperature and sleep in preadolescents from two European birth cohorts](../DC-274282ca2435/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Bidirectional Day-to-Day Associations of Reported Sleep Duration With Accelerometer Measured Physical Activity and Sedentary Time Among Dutch Adolescents: An Observational Study](../DC-a62896c9e97d/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [The moderating role of conscientiousness in the temporal association between stress and sleep](../DC-4bd7e8b44363/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Capturing sleep–wake cycles by using day-to-day smartphone touchscreen interactions](../DC-1cc6c2bf5f43/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Sleep, hopelessness, and suicidal ideation: An ecological momentary assessment and actigraphy study](../DC-42f6662abd76/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Neural correlates of unusual bodily hallucinations during sleep: an electrophysiological study](../DC-73f2175c4464/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Visual and acoustic cueing of metacognition during sleep](../DC-970a4f272593/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Group-Delivered Mindfulness-Based Cognitive Therapy to Reduce Psychological Distress and Improve Sleep in Patients With Inflammatory Bowel Diseases: A Multicenter Randomized Controlled Trial (MindIBD)](../DC-e4f78e3cf945/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Bayes task data from NSF 2008 Project (Sleep and Decisions) Version 1](../DC-b7c23c9e1974/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Sleep Protocol data from 2012 NSF project (no decision task data) Version 1](../DC-613eff0662af/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Development of the Patient-Reported Outcomes Measurement Information System Pediatric Sleep Health Item Banks 〔Methods Study〕, United States, 2014-2018 Version 1](../DC-8e8946b60605/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [The impact of innovative integrated recreational physical activity intervention on the cognitive abilities, sleep quality and self-efficacy of sport educators](../DC-a193227b3e9c/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Cognitive deficit is associated with phase advance of sleep-wake rhythm, daily napping and prolonged sleep duration - a cross-sectional study in 2947 community-dwelling older adults](../DC-235158155c30/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Effect of COVID-19 restrictions on the sleep of adolescents with and without ADHD](../DC-e03605ccce5c/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Data from: Human brain-wide activation of sleep rhythms](../DC-4da5dc8bcb67/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Data from: The avalanche-like behaviour of large-scale haemodynamic activity from wakefulness to deep sleep](../DC-5a7b8f3046f5/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Data from: NREM2 and sleep spindles are instrumental to the consolidation of motor sequence memories](../DC-c7ffd07b064f/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Nonalcoholic fatty liver disease, sleep behaviors, and incident type 2 diabetes](../DC-dc8d188b4fe3/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Data from: Sleep, major depressive disorder and Alzheimer’s disease: a Mendelian randomisation study](../DC-fcaa118f98d1/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Temporal cluster-based organisation of sleep spindles underlies motor memory consolidation](../DC-59cbfe98d122/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Functional networks in the infant brain during sleep and wake states](../DC-006132ec52bf/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Data from: Online prenatal trial in mindfulness sleep management (OPTIMISM)](../DC-3435e988b84f/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Blindness affects the developmental trajectory of the sleeping brain](../DC-62a0af0e1102/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Sleep EEG from CLIS patients](../DC-b250b6c8263e/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Closed-loop auditory stimulation targeting alpha and theta oscillations during REM sleep induces phase-dependent power and frequency changes](../DC-458bc9144c92/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Bullying and objective sleep](../DC-9138436456c2/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Impact of external stimuli on NREM sleep dynamics: noise-driven differences in Up and Down state transitions](../DC-b7604b79217f/README.md) | 噪声对非快速眼动睡眠的影响，已确认 ZIP 目录。缺少通道和事件配对证据。 |
+| [Noise impact on NREM sleep: differences in Up and Down state transitions](../DC-ca85f9485cbe/README.md) | 非快速眼动睡眠上下态的噪声研究，目录与相近论文的同名 ZIP 大小不同，不能据此判定独立采集。 |
+| [Sleep program](../DC-5f37d2e1c6f8/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Partial Sleep Deprivation EEG](../DC-aaa79f48abf0/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Sleep](../DC-0ee9202107be/README.md) | 目录仅列 Sleep_TRAIN.ts 与 Sleep_TEST.ts。未核实传感器和标注定义，不作逐夜资料。 |
+| [Sleep, Circadian Rhythms, and Lifestyle Change Among Indigenous Communities in Malaysia](../DC-6e37ac484885/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Differential Engagement of Thalamic Nuclei Orchestrates Consciousness States Across Anesthesia, Sleep, and Disorders of Consciousness](../DC-1e49b156ead3/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Hemispherotomy leads to persistent sleep-like slow waves in the isolated cortex of awake humans](../DC-66d403623f28/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Exploring Sleep Patterns and Influencing Factors in Elite Female Football Athletes](../DC-b21e7b121bb5/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [EEG waves and fMRI Signals during REM Sleep](../DC-b2a70542e454/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Charting infant sleep cycle development using actigraphy: Longitudinal evidence for cycle lengthening within the first year of life from 35,000 hours of sleep](../DC-d979caeab684/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |
+| [Sleep disturbances in hospitalized patients as a risk factor for delirium: Sleep Data](../DC-d1798f789c1a/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Do power naps save sleepiness? Cognitive benefits of brief sleep during a 100 miles ultramarathon](../DC-04800efdb0d8/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Data for "Bright light exposure reduces negative affect and modulates EEG activity in sleep-deprived and well-rested adolescents](../DC-20f3a37f13d8/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Evidence-Driven AI Reveals Time-Resolved Sleep–Wake Pathology for Disorder Identification and Prognosis in Disorders of Consciousness](../DC-e33aa7b216cc/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Effects of Caffeine and Late-night Snack Intake on Sleep-Related Masseter Muscle Activity: A Randomized Crossover Study](../DC-e133e3dc3e96/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [SomnoDynamics - 68 region Desikan-Killiany atlas Source Reconstructed hd-EEG dataset across sleep stages](../DC-6c26a130562e/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Written vs. verbal sleep hygiene strategies administration in track and field athletes: a randomized controlled trial study](../DC-328605245257/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Bidirectional links between food intake and sleep: a naturalistic mobile EEG study](../DC-b0bb1b15f9ac/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Modern Times: Toba/Qom longitudinal sleep dataset (2012-2024)](../DC-a9f94a53f9ad/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [MELATONIN AND SLEEP: HORMONAL REGULATION OF THE SLEEP-WAKE CYCLE AND ITS IMPORTANCE FOR HUMAN HEALTH](../DC-f133f3bfad5a/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Interleaved Replay of Novel and Familiar Memory Traces During Slow-Wave Sleep Prevents Catastrophic Forgetting](../DC-6f996f575080/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Self-Reported and Accelerometer-Derived Sleep Measures Are Not Interchangeable: Agreement and Associations With Mortality in NHANES 2011–2014](../DC-2e869fa91372/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Self-reported sleep duration is not a surrogate for accelerometry: divergent mortality associations in NHANES 2011–2014](../DC-ba51b2099d5a/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Data and code archive: Does the choice of Sleep Regularity Index calculator or sleep/wake input change the conclusions? A re-analysis of the NHANES 2011-2014 sleep regularity-obesity association](../DC-cc2b6490bf0d/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Ultra-lightweight sleep stage classification on a microcontroller: results, measurement logs and checkpoints](../DC-b763c8bf8f78/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Sleep Scoring App: example EEG/EMG/NE recording and behavior video](../DC-539d9195e45c/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Self-Reported versus Accelerometer-Derived Sleep Duration in Relation to All-Cause Mortality in NHANES 2011–2014: Limited Individual-Level Agreement and Sensitivity to the Main Sleep-Episode Definition](../DC-d773c1419be7/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [20200618 sleep](../DC-43af0b6a2cc4/README.md) | 注册摘要仅列 EEG，采集和标签未明确。 |
+| [eeg sleep](../DC-a8756b129579/README.md) | 标题与摘要仅提供脑电睡眠关键词，未确认下载文件和评分定义。 |
+| [EEG sleep and BCI K01 from May 2019 to June 2020](../DC-372fb6028f2c/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Acute sleep hygiene strategy improves objective sleep latency following a late-evening soccer-specific training session: A randomized controlled trial](../DC-7aebeb577f04/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [If RAR's acrophase is influenced by the sport discipline, how actigraphy-based sleep parameters vary in triathlon, volleyball and soccer athletes?](../DC-2c568402e370/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Sleep microstructure in Parkinson's disease: cycling alternating pattern (CAP) as a sensitive marker of early NREM sleep instability.](../DC-198b4186fab9/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Is disruption of sleep quality a consequence of severe Covid-19 infection? A case-series examination](../DC-50acf6014ad6/README.md) | 比较重症和轻症感染后的腕部活动监测，呼吸症状是分组条件。 |
+| [Data associated with "Up and Down states during slow oscillations in slow wave sleep and different levels of anesthesia](../DC-8eb174dc0a41/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Single and combined effect of acute sleep restriction and mental fatigue on basketball free-throw performance](../DC-54ddb0d6bac2/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Acute sleep restriction affects sport-specific but not athletic performance in junior tennis players](../DC-6728637435dd/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Sleep characteristics, MRI- and DXA-based morphological parameters, muscle strength and risk of falls in sedentary older subjects: a cross sectional study](../DC-835d390df2d1/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Transition from NREM to REM sleep](../DC-91fe9e254cda/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [How do patients sleep after orthopedic surgery? Changes in objective sleep parameters and pain in hospitalized patients undergoing hip and knee arthroplasty](../DC-ce7bc3feb4ac/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Sleep-like changes in neural processing emerge during sleep deprivation in early auditory cortex - Dataset](../DC-ce4a6f73927d/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Rest EEG recordings in healthy subjects during wakefulness, sleep and anesthesia with ketamine, propofol, and xenon](../DC-5fbea4acde2f/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Light and Perception: Study of the Effects of Daylight and Artificial Light on Affect, Mood and Sleepiness under a Sky-Lighting Machine - Data-sets A-B](../DC-cb2871f655ef/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Scream's roughness grants privileged access to the brain during sleep.](../DC-b5c66487cd6d/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Spindle-locked ripples mediate memory reactivation during human NREM sleep.](../DC-ced270630ef1/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Accelerometry-assessed sleep duration and timing in late childhood and adolescence in Scottish schoolchildren: a feasibility study.](../DC-de03371b3e7c/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Sleep EEG-fMRI Project Sleep EEG-fMRI Project](../DC-ae6016ac4a1d/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [A Dataset for Quantifying Sleep Quality from Wristband Pulse Data via the ESD Model 基于腕带脉搏数据量化睡眠质量的ESD模型数据集](../DC-c0c4c014e836/README.md) | 腕部传感器估计睡眠质量，未见呼吸事件时钟。 |
+| [Supplementary dataset related to the paper "Joint effect of systolic blood pressure variability and sleep patterns on stroke" 论文《收缩压变异性和睡眠模式对卒中的联合作用》相关补充数据集](../DC-e9cecbe93d7b/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Extracting Stress-Related EEG Patterns from Pre-Sleep EEG for Forecasting Slow-Wave Sleep Deficiency](../DC-150405a1d067/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Investigating the Effects of Long-term Isolation and Confinement on Sleep Quality,...](../DC-a8549f74bb9b/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Random auditory stimulation during sleep disturbs traveling slow waves and declarative memory](../DC-616440569319/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [LENS: Lifespan and Sleep-Stage-Resolved Normative EEG Background Slowing - Data and Code](../DC-3b8487498f38/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Sleep dairy](../DC-b431952ee9a6/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep self report (SSR)](../DC-6d268bc9dd21/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep patterns - Actigraph](../DC-9dc57a8da95d/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Patient-Reported Outcomes Measurement Information System (PROMIS) - Sleep Practices, Sleep Disturbance, Sleep-Related Impairment](../DC-d627cd9fbdd0/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Data from: The relations between sleep, time of physical activity, and time outdoors among adult women](../DC-929a0461e52b/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Data from: Latent profile analysis of objectively measured sleep, physical activity, and sedentary time and associations with health in adult women](../DC-468efe68b75a/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [High frequency oscillations detected in the intracranial EEG of epilepsy patients during interictal sleep, patients’ electrode location and outcome of epilepsy surgery CRCNS.org ieeg-1](../DC-1bf3740350ca/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [MOESM1 of Circadian sleep/wake-associated cells show dipeptide repeat protein aggregates in C9orf72-related ALS and FTLD cases](../DC-9e7de315a5a0/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Dataset: Vast amounts of encoded items nullify but do not reverse the effect of sleep on declarative memory](../DC-ba46defa1f71/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Brazilian validation of the item banks on Sleep Disturbance and Wake Disturbance in the Patient-Reported Outcomes Measurement Information System (PROMIS)](../DC-5d38c7a3ffc5/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep Quality Associated with Habitual Physical Activity Level and Autonomic Nervous System of Smokers](../DC-0971945b2154/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Viability and validity of the bispectral index to measure sleep in patients in the intensive care unit](../DC-c9456ed98125/README.md) | 重症监护环境下双频指数与睡眠的评估，未确认独立成人呼吸事件时序。 |
+| [Correlation of sleep quality with fatigue and disease activity among patients with primary Sjögren’s syndrome: a cross-sectional study](../DC-d146ce4fc9ae/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Prevalence of excessive daytime sleepiness and associated factors in adolescents of the RPS cohort, in São Luís (MA), Brazil](../DC-39094af9a8fa/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep-related traits and attention-deficit/hyperactivity disorder comorbidity: Shared genetic risk factors, molecular mechanisms, and causal effects](../DC-9436becbac12/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Dataset: Behavioral Hypnograms](../DC-e1393af6038e/README.md) | 行为睡眠分期表，阶段和脑区名称不能确认呼吸事件。 |
+| [Does exposure to radiofrequency radiation (RFR) affect the circadian rhythm of rest-activity patterns and behavioral sleep variables in humans?](../DC-4b868d968498/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Day and night shift schedules are associated with lower sleep quality in Evening-types](../DC-f7e78b074aca/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Circadian regulation gene polymorphisms are associated with sleep disruption and duration, and circadian phase and rhythm in adults with HIV](../DC-8aee923b5a9f/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Risk of Death in the Elderly with Excessive Daytime Sleepiness, Insomnia and Depression: Prospective Cohort Study in an Urban Population in Northeast Brazil](../DC-74ee1fd513e8/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep quality and daytime sleepiness in university students: prevalence and association with social determinants](../DC-29fc8a2f2983/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Quality of sleep among students at a medical school in Minas Gerais](../DC-1bab3ddc879d/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep-wake, aspects of memory and melatonin in Williams-Beuren syndrome: a review of literature](../DC-ea996cef0b08/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [sleep-diary-sleepmeter-v2](../DC-27e9105128e9/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep and seizures in epilepsy](../DC-7707bed71e9b/README.md) | 消费设备给出的长期睡眠分期与癫痫发作时间，发作时刻不能替代呼吸暂停标记。 |
+| [Relationship between abdominal and neck fat with sleep disorders in obese patients](../DC-616ee77c3257/README.md) | 腹部和颈部脂肪与睡眠质量的关联分析，腹部是人体测量位置。 |
+| [Self-reported and objective sleep duration in patients with CKD: are they telling the same story?](../DC-06eaf765ba63/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Outcome data and script for the study "Music listening for improvement of sleep in post-acute rehabilitation of adults with acquired brain injury: A feasibility study" by Palmquist et al.](../DC-ff21dff21528/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Bayesian Spline-Based Hidden Markov Models with Applications to Actimetry Data and Sleep Analysis](../DC-e175377b403d/README.md) | 脑电、神经或睡眠模型的结果和补充材料，未核实整夜人工呼吸事件原件。 |
+| [Annotated interictal epileptiform discharges in intracranial EEG (iEEG) sleep data](../DC-2d3a2366ca18/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Measuring the dynamic balance of integration and segregation underlying consciousness, anesthesia, and sleep](../DC-3bc660315d74/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Low-frequency deep brain stimulation in NREM sleep modifies memory retention in Parkinson’s disease: Scripts and data.](../DC-19b6d021e7f2/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Parallel cholinergic circuit in oculomotor nucleus to control eye movements and REM sleep](../DC-def053b371ae/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [DATA - IMPACT OF SLEEP RESTRICTION AND TRAINING INTENSIFICATION ON MUCOSAL IMMUNITY AND PSYCHOLOGICAL RESPONSES IN YOUNG SOCCER PLAYERS](../DC-cf551a56a7ff/README.md) | 训练与睡眠限制下的上呼吸道健康和免疫指标，未给出逐次暂停或低通气。 |
+| [Tailored light intervention for sleep and cognition in World Trade Center (WTC) cohort](../DC-64cc7dbf4455/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Monitoring Sleep Architecture Changes in Antidepressant-Triggered Hypomania Associated with Bipolar Disorder: A Case Study Using Wearable Actigraphy During Transition from Venlafaxine ER to Lamotrigine](../DC-7f4a40615869/README.md) | 单例药物调整期间的活动监测，文件用于纵向分期比较，未见呼吸评分。 |
+| [EEG and fMRI signals during REM Sleep](../DC-932b223afa5a/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Longitudinal study of light exposure, sleep, rest-activity rhythms, alertness and cognitive function among adults with stable heart failure](../DC-f8488081e07c/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Meijer et al Layer 6b mediates state-dependent changes in brain activity and effects of orexin on waking and sleep - VIGILANCE STATE ANNOTATION](../DC-ad90c98d9cee/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Temporal drift of sleep-wake representations in hypothalamic neuronal ensembles](../DC-a32b585b5a6d/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Meijer et al Layer 6b mediates state-dependent changes in brain activity and effects of orexin on waking and sleep - EEG SPECTRA](../DC-a3be307e6330/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Meijer et al Layer 6b mediates state-dependent changes in brain activity and effects of orexin on waking and sleep - ANALYSIS FILES](../DC-ef16e6299d24/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [UntitledSleep Efficiency and Physical Capacity in Adults with Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Cross-Sectional Study Item](../DC-a775036b12b0/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Characterizing Endogenous Declarative Memory Reactivation Associated with Sleep Spindles in Humans: A Simultaneous EEG-fMRI study](../DC-a132f6f19027/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Data related to the paper "A hypothalamic ensemble recruited during recovery sleep promotes homeostatic NREM sleep and adipose lipid mobilization](../DC-36f617a3fa39/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [Dataset for: Blindfolding during wakefulness causes decrease in sleep slow wave activity](../DC-76c2989a5ca6/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [QUALITY OF SLEEP, CHRONOTYPE AND PERFORMANCE IN STREET RUNNERS](../DC-b593f41802ce/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [MEYER_et_al._DBarticle_Does_stress_impact_the_relationship_between_sleep_problems_and_ADHD_symptomatology_in_preschoolers.csv](../DC-def6b11099b2/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Validation of fitness tracker for sleep measures in women with asthma](../DC-bf0d65d6e1dc/README.md) | 用运动追踪器评估夜间睡眠指标，未确认呼吸任务配套信号。 |
+| [Effect of the intake of high or low glycemic index high carbohydrate-meals on athletes’ sleep quality in pre-game nights](../DC-68d4b261b82f/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Does childhood experience of attention-deficit hyperactivity disorder symptoms increase sleep/wake cycle disturbances as measured with actigraphy in adult patients with bipolar disorder?](../DC-cc2e2395c1cc/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Sleep-wake imaging ROI timeseries](../DC-f9f20690e64f/README.md) | 神经活动、认知实验或影像研究，未证实同步呼吸通道与逐次评分。 |
+| [A Personalized and Adaptive Distribution Classification of Actigraphy Segments into Sleep-Wake States](../DC-f6aa549deba9/README.md) | 可穿戴活动计的睡眠模式分类研究。 |
+| [Longitudinal Digital Phenotypes of Wearable Sleep-Tracking: Prospective Negative Discordance Exposure, Repeat-Viewing Patterns, and Sleep-Related Worry](../DC-ed6193993e8f/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Replication Data for: Exercise Snacking and Sleep Onset Regularity in Chinese Adolescents: A Cluster Randomized Clinical Trial](../DC-ddbab455aa01/README.md) | 睡眠时长、活动、可穿戴估计或昼夜节律指标，未确认可用于呼吸事件定位。 |
+| [Adolescent Sleep Need Waking EEG, Years 1-3](../DC-6de1ee559eee/README.md) | 青少年睡眠需求研究的清醒脑电，条件不符。 |
+| [PROMIS 2 Sleep Wake](../DC-02a531eea34f/README.md) | 量表、访谈、行为、健康关联或干预结果研究，未见四路原始时序及呼吸事件配套。 |
+| [Muse Sleep-Onset EEG — EEG/EMG Foundation Challenge 2026, Track 03](../DC-7f9fa6fc2c9e/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [MNI Open iEEG Atlas: high-sampling-rate NREM sleep sEEG (normal high-frequency oscillations)](../DC-7dece42a1cff/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [MNI Open iEEG Atlas: normal intracranial EEG in wakefulness and sleep (processed 200 Hz atlas clips)](../DC-cf2741efcaa9/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [Electrophysiological signatures underlying variability in human memory consolidation: raw intracranial EEG (learning and sleep TMR)](../DC-b3e51fb9fb14/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [s500-literature-201: Whole-night hippocampal depth and scalp Cz sleep EEG with spindle and ripple detections, 14 epilepsy patients (Ngo, Fell & Staresina, 2020) (derivative)](../DC-c377e4031c3f/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [interictal iEEG during slow-wave sleep with HFO markings](../DC-2d3627009019/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [iEEG on children during slow wave sleep](../DC-047c9a7f2427/README.md) | 儿童慢波睡眠颅内脑电，年龄和信号不匹配。 |
+| [AMRI 16-N-0031 sleep1](../DC-2fd54a352f93/README.md) | 同步 EEG 和 fMRI，夜间随机安排觉醒刺激。觉醒时间不能用作呼吸事件。 |
+| [The role of REM sleep in neural differentiation of memories in the hippocampus](../DC-b95fadb0c5b1/README.md) | 脑电、睡眠分期、脑电节律或事件相关电位研究，未明确提供呼吸监督。 |
+| [中国临床睡眠数据库 CCSD](../CCSD_NANFANG_PSG/README.md) | 研究者须联系南方医院并提交研究方案，由项目内部审批。未提出申请。 |
 | [Effects of mozart's music on vital signs,oxygen saturation,and sleep duration of preterm infants](../DC-8943bad0d63b/README.md) | 早产儿的音乐干预、血氧和睡眠时长研究，人群不符合成人要求。 |
 | [Association Between Habitual Snoring and Cognitive Performance in a Large Sample of Preadolescent Children](../DC-cf49bbea1dd4/README.md) | 习惯性打鼾与儿童认知研究，人群和标签粒度不符。 |
 | [Replication Data for: Highly comparative time series analysis of oxygen saturation and heart rate to predict respiratory outcomes in extremely preterm infants](../DC-f7944f772a94/README.md) | 极早产婴儿血氧与心率预测，仓库列出建模表。 |

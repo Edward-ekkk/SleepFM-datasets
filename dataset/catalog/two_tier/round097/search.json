@@ -1,0 +1,1197 @@
+{
+  "queries": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%22respiratory+events%22+AND+%28%22edf+files%22+OR+%22annotation+files%22+OR+%22scoring+files%22%29+AND+polysomnography+AND+%28public+OR+available%29&format=json&pageSize=120",
+      "name": "archive",
+      "hit_count": 35,
+      "returned": 35
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28%22oronasal+thermocouple%22+OR+%22thermal+airflow+sensor%22+OR+%22nasal+thermocouple%22+OR+%22thermocouple+airflow%22+OR+%22oronasal+thermistor%22+OR+%22thermistor+airflow%22%29+AND+%28%22pressure+transducer%22+OR+%22nasal+prongs%22+OR+%22pressure+cannula%22+OR+%22pressure+sensor%22%29+AND+%28%22supplementary+dataset%22+OR+%22raw+recordings%22+OR+%22supplementary+data+files%22+OR+%22data+file%22+OR+%22supplemental+dataset%22+OR+%22zenodo%22+OR+%22osf.io%22+OR+%22data+repository%22+OR+%22sharing+statement%22%29+AND+%28hypopnea+OR+hypopnoea%29&format=json&pageSize=400",
+      "name": "bothflow",
+      "hit_count": 21,
+      "returned": 21
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28%22EDF%2B%22+OR+%22edf+files%22+OR+%22EDF+format%22+OR+%22BDF+format%22+OR+%22WFDB%22+OR+%22respiratory+polygraphy%22+OR+%22cardiorespiratory+monitoring%22+OR+%22respiratory+arousals%22+OR+%22respiratory+inductance+plethysmography%22+OR+%22flow+limitation%22+OR+%22respiratory+events%22+OR+%22hypopnoea+events%22%29+AND+%28sleep+OR+PSG+OR+apnoea+OR+apnea%29%29&resource-type-id=dataset&page%5Bsize%5D=200&sort=-created",
+      "name": "dcformat",
+      "hit_count": 167,
+      "returned": 167
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=%28created%3A%5B2026-11-01+TO+%2A%5D+AND+%28titles.title%3A%28polysomnography+OR+%22sleep+disordered+breathing%22+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22obstructive+apnoea%22+OR+%22sleep+hypopnea%22+OR+%22polysomnographic%22+OR+%22sleep+polygraphy%22+OR+%22sleep+breathing%22+OR+%22%E7%9D%A1%E7%9C%A0%E5%91%BC%E5%90%B8%E6%9A%82%E5%81%9C%22%29%29%29&resource-type-id=dataset&page%5Bsize%5D=200&sort=-created",
+      "name": "dcnew",
+      "hit_count": 26,
+      "returned": 26
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=%28%28descriptions.description%3A%28%22thermocouple%22+OR+%22effort+belt%22+OR+%22oronasal+flow%22+OR+%22oro-nasal%22+OR+%22air+flow+signal%22+OR+%22thoracic+effort%22+OR+%22nasal+prongs%22+OR+%22thoracoabdominal+movements%22+OR+%22pressure+cannula%22+OR+%22thermoresistor%22+OR+%22hypopnoeas%22+OR+%22hypopneas%22%29%29+AND+%28sleep+OR+polysomnographic+OR+respiratory%29%29&resource-type-id=dataset&page%5Bsize%5D=200&sort=-created",
+      "name": "dcpairs",
+      "hit_count": 43,
+      "returned": 43
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28%22Noxturnal%22+OR+%22Sleepware%22+OR+%22RemLogic%22+OR+%22Embla%22+OR+%22SOMNOtouch%22+OR+%22SOMNOscreen%22+OR+%22Embletta%22+OR+%22Alice+PDx%22+OR+%22Alice+6%22+OR+%22Nox+A1%22+OR+%22ApneaLink%22+OR+%22Nox+T3%22+OR+%22Alice+NightOne%22+OR+%22Stardust+II%22%29+AND+%28sleep+OR+apnoea+OR+apnea%29%29&resource-type-id=dataset&page%5Bsize%5D=200&sort=-created",
+      "name": "dcvendor",
+      "hit_count": 18,
+      "returned": 18
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+HAS_SUPPL%3AY+AND+%28%22SOMNOtouch%22+OR+%22Alice+NightOne%22+OR+%22Nox+A1%22+OR+%22Nox+T3%22+OR+%22Embletta+Gold%22+OR+%22Embla+N7000%22+OR+%22SOMNOscreen%22+OR+%22Alice+PDX%22+OR+%22Alice+6%22%29+AND+%28%22device+failure%22+OR+%22technical+failures%22+OR+%22signal+quality%22+OR+%22sensor+failure%22+OR+%22uninterpretable%22+OR+%22technically+inadequate%22%29+AND+%28%22nasal+pressure%22+OR+thermistor+OR+%22nasal+cannula%22%29+AND+%28abdominal+OR+thoracoabdominal+OR+%22effort+belts%22%29&format=json&pageSize=400",
+      "name": "hardware",
+      "hit_count": 17,
+      "returned": 17
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%28polysomnograph%2A+OR+polygraphy%29+AND+%28%22Noxturnal%22+OR+%22Noxturnal+software%22+OR+%22Sleepware+G3%22+OR+%22RemLogic%22+OR+%22DOMINO+software%22+OR+%22Embla+software%22+OR+%22ProFusion+PSG%22+OR+%22Compumedics+Profusion%22+OR+%22Polyman%22%29+AND+%28%22exported%22+OR+%22edf%22+OR+%22xml%22+OR+%22event+file%22%29+AND+%28hypopneas+OR+hypopnoeas+OR+%22respiratory+events%22%29+AND+%28airflow+OR+thermistor+OR+thoracic%29&format=json&pageSize=400",
+      "name": "hosp_export",
+      "hit_count": 36,
+      "returned": 36
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+%22pressure+cannula%22+AND+%22signal+loss%22+AND+%22hypopnea%22+AND+HAS_SUPPL%3AY&format=json&pageSize=400",
+      "name": "sensing",
+      "hit_count": 2,
+      "returned": 2
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=OPEN_ACCESS%3AY+AND+TITLE_ABS%3A%22sleep+apnea%22+AND+%22respiratory+events%22+AND+%28%22data.mendeley.com%22+OR+%22datadryad.org%22+OR+%22openneuro.org%22+OR+%22zenodo.org%22%29+AND+%28abdominal+OR+thorax%29&format=json&pageSize=120",
+      "name": "sharing",
+      "hit_count": 2,
+      "returned": 2
+    }
+  ],
+  "primary_hits": 113,
+  "pmcid_and_doi": 96,
+  "open_articles": [
+    {
+      "i": 0,
+      "title": "Performance of six screening scores for obstructive sleep apnoea in an African population: findings from the BeSAS cross-sectional study.",
+      "doi": "10.1016/j.sleepx.2026.100190",
+      "pmcid": "PMC13197807",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13197807.1/PMC13197807.1.xml",
+      "xml_sha256": "400341e048630e3141e13e8eb359702ff299ef03a5e83af1983d79ba7c3dce8d",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 1,
+      "title": "Artificial intelligence-based approaches for sleep-related breathing events identification using EEG and ECG signals.",
+      "doi": "10.1007/s11325-025-03442-9",
+      "pmcid": "PMC12402030",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12402030.1/PMC12402030.1.xml",
+      "xml_sha256": "87b44d4a2153d59251702af8be40ce653d94d9f0a556ece7247bace4867b70f1",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 2,
+      "title": "Benchmarking performance of an automatic polysomnography scoring system in a population with suspected sleep disorders.",
+      "doi": "10.3389/fneur.2023.1123935",
+      "pmcid": "PMC9981786",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9981786.1/PMC9981786.1.xml",
+      "xml_sha256": "9905f37616fe52c6843c89b440cae98f3221509baec0c58c296b3988fc809945",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 3,
+      "title": "OSASUD: A dataset of stroke unit recordings for the detection of Obstructive Sleep Apnea Syndrome.",
+      "doi": "10.1038/s41597-022-01272-y",
+      "pmcid": "PMC9018698",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9018698.1/PMC9018698.1.xml",
+      "xml_sha256": "20f1bfdd910bc933169928c0775a154dcb1fa6e80ca8b2a75e1eaef55fb05f07",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 4,
+      "title": "Sleep Position Detection with a Wireless Audio-Motion Sensor-A Validation Study.",
+      "doi": "10.3390/diagnostics12051195",
+      "pmcid": "PMC9139663",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9139663.1/PMC9139663.1.xml",
+      "xml_sha256": "4b17ebe1528ad1699ad81c84aa571638f6199af90ac73fa58f377cb99c2e440d",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 5,
+      "title": "Refuting a Temporal Correlation: Interictal Epileptic Discharges Do Not Preferentially Occur During Respiratory Events in Patients With Sleep-Related Breathing Disorder and Epilepsy.",
+      "doi": "10.1111/jsr.70021",
+      "pmcid": "PMC12592808",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12592808.1/PMC12592808.1.xml",
+      "xml_sha256": "47431b40f37ce9383e5b5d5e9303d11760b8a9ce7027db5ee5cfbf554d7f5d45",
+      "term": "hosp_export",
+      "attachments_read": [
+        "pmPMC12592808_0"
+      ]
+    },
+    {
+      "i": 6,
+      "title": "Clinical validation of a wireless patch-based polysomnography system.",
+      "doi": "10.5664/jcsm.11524",
+      "pmcid": "PMC12048320",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12048320.1/PMC12048320.1.xml",
+      "xml_sha256": "50ae18a0effc9a00e73180e771240da81b2f8c269f3c891c7430fcae81a7061e",
+      "term": "hosp_export",
+      "attachments_read": [
+        "pmPMC12048320_0"
+      ]
+    },
+    {
+      "i": 7,
+      "title": "Reliable Contactless Monitoring of Heart Rate, Breathing Rate, and Breathing Disturbance During Sleep in Aging: Digital Health Technology Evaluation Study.",
+      "doi": "10.2196/53643",
+      "pmcid": "PMC11387924",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11387924.1/PMC11387924.1.xml",
+      "xml_sha256": "723602e596c4dc9d36c421ebd6f0ee385f11562a964234b7c15b69397106d919",
+      "term": "hosp_export",
+      "attachments_read": [
+        "pmPMC11387924_0"
+      ]
+    },
+    {
+      "i": 8,
+      "title": "Proof of principle study: diagnostic accuracy of a novel algorithm for the estimation of sleep stages and disease severity in patients with sleep-disordered breathing based on actigraphy and respiratory inductance plethysmography.",
+      "doi": "10.1007/s11325-021-02316-0",
+      "pmcid": "PMC8590674",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8590674.1/PMC8590674.1.xml",
+      "xml_sha256": "27c3fbc77a370f158b4351bec20d7c94fa648b567bd3ec90810e7e737a91446a",
+      "term": "hosp_export",
+      "attachments_read": [
+        "pmPMC8590674_0"
+      ]
+    },
+    {
+      "i": 9,
+      "title": "Protocol of the SOMNIA project: an observational study to create a neurophysiological database for advanced clinical sleep monitoring.",
+      "doi": "10.1136/bmjopen-2019-030996",
+      "pmcid": "PMC6886950",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6886950.1/PMC6886950.1.xml",
+      "xml_sha256": "e39d71e3b912beaa6bbeee860adb2212c19d5d47c6dc2e85324da8f32634e026",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 10,
+      "title": "Computer-Assisted Diagnosis of the Sleep Apnea-Hypopnea Syndrome: A Review.",
+      "doi": "10.1155/2015/237878",
+      "pmcid": "PMC4523666",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4523666.1/PMC4523666.1.xml",
+      "xml_sha256": "ff65568f0e827e872556135be4460dab593f2473cab97f7ad0dd0c4adf87f669",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 11,
+      "title": "Mandibular advancement device versus CPAP in lowering 24-hour blood pressure in patients with obstructive sleep apnoea and hypertension: the CRESCENT trial protocol.",
+      "doi": "10.1136/bmjopen-2023-072853",
+      "pmcid": "PMC10254703",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10254703.1/PMC10254703.1.xml",
+      "xml_sha256": "6513c420c2a2be71642ff84e35cb274230c9a3dda644f551c1979bb371239ae4",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 12,
+      "title": "Transforming electronic health record polysomnographic data into the Observational Medical Outcome Partnership's Common Data Model: a pilot feasibility study.",
+      "doi": "10.1038/s41598-021-86564-w",
+      "pmcid": "PMC8007756",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8007756.1/PMC8007756.1.xml",
+      "xml_sha256": "3907d4173b07be896b254ca579a3f2d6184d9e62f61b979e1f8845cd795b15c7",
+      "term": "hosp_export",
+      "attachments_read": [
+        "pmPMC8007756_0",
+        "pmPMC8007756_1",
+        "pmPMC8007756_2"
+      ]
+    },
+    {
+      "i": 13,
+      "title": "Type III home sleep testing versus pulse oximetry: is the respiratory disturbance index better than the oxygen desaturation index to predict the apnoea-hypopnoea index measured during laboratory polysomnography?",
+      "doi": "10.1136/bmjopen-2015-007956",
+      "pmcid": "PMC4486950",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4486950.1/PMC4486950.1.xml",
+      "xml_sha256": "f8227961931b0489d69c48198c59d1041eb83ada8de65c3e0e978b351020460a",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 14,
+      "title": "SAS Care 1: sleep-disordered breathing in acute stroke an transient ischaemic attack - prevalence, evolution and association with functional outcome at 3 months, a prospective observational polysomnography study.",
+      "doi": "10.1183/23120541.00334-2019",
+      "pmcid": "PMC7293990",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7293990.1/PMC7293990.1.xml",
+      "xml_sha256": "34192902ca5a46b66a794ed1e218f3e23e04bf773a4072098ae9d90b0f72e5bf",
+      "term": "hosp_export",
+      "attachments_read": []
+    },
+    {
+      "i": 15,
+      "title": "Acute effects of tonic motor activation (TOMAC) on sleep in adults with medication-refractory restless legs syndrome.",
+      "doi": "10.1093/sleepadvances/zpag060",
+      "pmcid": "PMC13390924",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13390924.1/PMC13390924.1.xml",
+      "xml_sha256": "460f419555f478693f20ac6e6bc94888e0196c4a71542092315cfa721d99cf60",
+      "term": "hardware",
+      "attachments_read": [
+        "pmPMC13390924_0"
+      ]
+    },
+    {
+      "i": 16,
+      "title": "Methods for home-based self-applied polysomnography: the Multicenter AIDS Cohort Study.",
+      "doi": "10.1093/sleepadvances/zpac011",
+      "pmcid": "PMC9119085",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9119085.1/PMC9119085.1.xml",
+      "xml_sha256": "a2c60f3f666c9cba44b82592df42aadfc4e21dbc52293f6e9098ab3c4121835f",
+      "term": "hardware",
+      "attachments_read": [
+        "pmPMC9119085_0"
+      ]
+    },
+    {
+      "i": 17,
+      "title": "Increased loop gain and upper airway collapsibility among smoking patients with obstructive sleep apnoea.",
+      "doi": "10.1183/23120541.01283-2024",
+      "pmcid": "PMC12320116",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12320116.1/PMC12320116.1.xml",
+      "xml_sha256": "a80622625e872502e5a1c6380cb59a2a45f9ce86fea8333622fec943e2ab60c1",
+      "term": "hardware",
+      "attachments_read": [
+        "pmPMC12320116_0"
+      ]
+    },
+    {
+      "i": 18,
+      "title": "Sleep architecture differences and predictive markers of sleep perception impairment in depression.",
+      "doi": "10.1038/s41598-026-53826-4",
+      "pmcid": "PMC13396371",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13396371.1/PMC13396371.1.xml",
+      "xml_sha256": "d160040035badd8808286e92edca7ff5752aae01f370f0c7d047bb0e03cb0bdc",
+      "term": "hardware",
+      "attachments_read": [
+        "pmPMC13396371_0"
+      ]
+    },
+    {
+      "i": 19,
+      "title": "Assessment of Mandibular Movement Monitoring With Machine Learning Analysis for the Diagnosis of Obstructive Sleep Apnea.",
+      "doi": "10.1001/jamanetworkopen.2019.19657",
+      "pmcid": "PMC6991283",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6991283.1/PMC6991283.1.xml",
+      "xml_sha256": "2ac74acbfd098d7aaa009e84ffc1820a4afd8cd98ea912761ddb6bf98be2baa6",
+      "term": "hardware",
+      "attachments_read": [
+        "pmPMC6991283_0"
+      ]
+    },
+    {
+      "i": 20,
+      "title": "Swallowing Function During Sleep in Patients with Head and Neck Cancer: A Polysomnographic Comparison with Matched Controls.",
+      "doi": "10.2147/nss.s567794",
+      "pmcid": "PMC12911968",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12911968.1/PMC12911968.1.xml",
+      "xml_sha256": "eaaf26035d27320a58ba79511287097e5cbb83964d9c81c3b76682dd9e7e41a0",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 21,
+      "title": "Obstructive Sleep Apnea Detection Based on Sleep Sounds via Deep Learning.",
+      "doi": "10.2147/nss.s373367",
+      "pmcid": "PMC9653035",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9653035.1/PMC9653035.1.xml",
+      "xml_sha256": "302c2cf920f9fa8c328026b52cdccf4f276e5c52994e7c88ae6d2dd47659ffd3",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 22,
+      "title": "Poor Sleep Quality and Mood Disorders: Risk Factors of Increasing Chronic Pain in Patients with Insomnia.",
+      "doi": "10.2147/nss.s518518",
+      "pmcid": "PMC12204221",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12204221.1/PMC12204221.1.xml",
+      "xml_sha256": "b99c5c0e37ee050a5fb1c8e912920c47fde153db7b668523384871c07f678356",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 23,
+      "title": "SCUBE-1 Levels and Their Relationship with Endothelial Dysfunction in Obstructive Sleep Apnea Syndrome Patients.",
+      "doi": "10.2147/nss.s509757",
+      "pmcid": "PMC12145096",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12145096.1/PMC12145096.1.xml",
+      "xml_sha256": "b25ea646dd3fbd728ce64acae34b81bb68d20380fddc2353291db784757fd9ed",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 24,
+      "title": "Increased Oxygen Desaturation Time During Sleep Is a Risk Factor for NASH in Patients With Obstructive Sleep Apnea: A Prospective Cohort Study.",
+      "doi": "10.3389/fmed.2022.808417",
+      "pmcid": "PMC8906568",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8906568.1/PMC8906568.1.xml",
+      "xml_sha256": "d12f3e25001c58b13d3905b87c89e379c9604fc90431577a6c2b2988c95a34a7",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 25,
+      "title": "Sex-specific associations between daytime sleepiness, chronic diseases and mortality in obstructive sleep apnea.",
+      "doi": "10.3389/fnins.2023.1210206",
+      "pmcid": "PMC10326268",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10326268.1/PMC10326268.1.xml",
+      "xml_sha256": "ad381c034b3637e44f7da77b6d5cf60784b65796d8a1582adff0170703b34f1e",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 26,
+      "title": "Association between Arousals during Sleep and Subclinical Coronary Atherosclerosis in Patients with Obstructive Sleep Apnea.",
+      "doi": "10.3390/brainsci12101362",
+      "pmcid": "PMC9599630",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9599630.1/PMC9599630.1.xml",
+      "xml_sha256": "e2baaf7549453823499e1cebb1cce496d45e6370eb1ce59a91d7fdf3e23201c2",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 27,
+      "title": "Sleep and perivascular spaces in the middle-aged and elderly population.",
+      "doi": "10.1111/jsr.13485",
+      "pmcid": "PMC9285071",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9285071.1/PMC9285071.1.xml",
+      "xml_sha256": "afbc66585a62ea3f93b568d8bda4a422403399b527bd45350cbda82f02c4f5fc",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 28,
+      "title": "The Rotterdam Study: 2016 objectives and design update.",
+      "doi": "10.1007/s10654-015-0082-x",
+      "pmcid": "PMC4579264",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4579264.1/PMC4579264.1.xml",
+      "xml_sha256": "16816b14ac4e7279922af0cdaab1808f2d6196945d9ea34c48bb4d7d43602dc8",
+      "term": "bothflow",
+      "attachments_read": []
+    },
+    {
+      "i": 29,
+      "title": "Combining Heart Rate Variability and Oximetry to Improve Apneic Event Screening in Non-Desaturating Patients.",
+      "doi": "10.3390/s23094267",
+      "pmcid": "PMC10181515",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10181515.1/PMC10181515.1.xml",
+      "xml_sha256": "0947ae140fa24188b20a71ddd63eabf264452b9822a746c9e99eb8550b47dc15",
+      "term": "sharing",
+      "attachments_read": []
+    },
+    {
+      "i": 30,
+      "title": "AI‑Enhanced Smartwatch AHI Estimation and AI‑Scored Polysomnography for Obstructive Sleep Apnea: Real‑World Validation.",
+      "doi": "10.2147/nss.s540460",
+      "pmcid": "PMC12474664",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12474664.1/PMC12474664.1.xml",
+      "xml_sha256": "00f420b7eacfb6130ba255fb65c55fb4254da42b763802cb5f55f7e66038f9a8",
+      "term": "archive",
+      "attachments_read": []
+    },
+    {
+      "i": 31,
+      "title": "Hypoxic burden as a cause of cardiovascular morbidity in childhood obstructive sleep apnea.",
+      "doi": "10.1038/s41390-025-04153-3",
+      "pmcid": "PMC12920125",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12920125.1/PMC12920125.1.xml",
+      "xml_sha256": "13abba83ea15c289ffb9d984d4f039d3939984e5eb11241c82de2e2ee860a354",
+      "term": "archive",
+      "attachments_read": []
+    },
+    {
+      "i": 32,
+      "title": "The Chinese Clinical Sleep Database: An Innovative Database System Includes Large-Scale Clinical Data of Chinese Population.",
+      "doi": "10.2147/nss.s450578",
+      "pmcid": "PMC10964089",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964089.1/PMC10964089.1.xml",
+      "xml_sha256": "0333eee4a42bedf87727b0fdd11a4abad94dde56fe485c3f17634843c51422bd",
+      "term": "archive",
+      "attachments_read": []
+    },
+    {
+      "i": 33,
+      "title": "Modulation and subcortical sleep signatures in Parkinson's disease under chronic STN-DBS using synchronized sensing and videopolysomnography.",
+      "doi": "10.1038/s41531-026-01441-5",
+      "pmcid": "PMC13771001",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13771001.1/PMC13771001.1.xml",
+      "xml_sha256": "6b52670cbfc801db0d7b10e6204807297a5f4419a8ca04fd4e65ffca7d8758c8",
+      "term": "archive",
+      "attachments_read": [
+        "pmPMC13771001_0"
+      ]
+    },
+    {
+      "i": 34,
+      "title": "Tidal Volume Level Estimation Using Respiratory Sounds.",
+      "doi": "10.1155/2023/4994668",
+      "pmcid": "PMC9949945",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9949945.1/PMC9949945.1.xml",
+      "xml_sha256": "21c7df578241e16e49891518264816f248d4653898a2114ed734da63e1668716",
+      "term": "archive",
+      "attachments_read": []
+    },
+    {
+      "i": 35,
+      "title": "Case-control study of heart rate variability and sleep apnea in childhood sickle cell disease.",
+      "doi": "10.1111/jsr.14209",
+      "pmcid": "PMC11597025",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11597025.1/PMC11597025.1.xml",
+      "xml_sha256": "e39f9ddd9d8b37c4b5cb92c6342e4faf735622a08131d10e3d543f24d1e17e98",
+      "term": "archive",
+      "attachments_read": []
+    },
+    {
+      "i": 36,
+      "title": "Effect of adaptive servo ventilation on central sleep apnea and sleep structure in systolic heart failure patients: polysomnography data from the SERVE-HF major sub study.",
+      "doi": "10.1111/jsr.13694",
+      "pmcid": "PMC9787165",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9787165.1/PMC9787165.1.xml",
+      "xml_sha256": "b4375c5b0ac2f8cdcf9f9cc4e9e02d15fe6725e39787bfb7efe1d14ccc7008f9",
+      "term": "archive",
+      "attachments_read": [
+        "pmPMC9787165_0"
+      ]
+    },
+    {
+      "i": 37,
+      "title": "Mixed-Input Deep Learning Approach to Sleep/Wake State Classification by Using EEG Signals.",
+      "doi": "10.3390/diagnostics13142358",
+      "pmcid": "PMC10378260",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10378260.1/PMC10378260.1.xml",
+      "xml_sha256": "f821ca963c64501ea362c76106e2095160ae61a47000cf030ad38e95469d5c75",
+      "term": "archive",
+      "attachments_read": []
+    },
+    {
+      "i": 38,
+      "title": "Computer-assisted analysis of polysomnographic recordings improves inter-scorer associated agreement and scoring times.",
+      "doi": "10.1371/journal.pone.0275530",
+      "pmcid": "PMC9522290",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9522290.1/PMC9522290.1.xml",
+      "xml_sha256": "a24693953f26d058aac2ca43e4b9667561e0b7b2f81af4e54ba2e3808fc0934a",
+      "term": "archive",
+      "attachments_read": [
+        "plos3",
+        "plos5"
+      ]
+    },
+    {
+      "i": 39,
+      "title": "Novel method combining multiscale attention entropy of overnight blood oxygen level and machine learning for easy sleep apnea screening.",
+      "doi": "10.1177/20552076231211550",
+      "pmcid": "PMC10627021",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10627021.1/PMC10627021.1.xml",
+      "xml_sha256": "723ba53f54bf55cb6100c85cdaec3308e07800456445f1398a1ce6c3784ba12d",
+      "term": "archive",
+      "attachments_read": []
+    },
+    {
+      "i": 40,
+      "title": "Cascading detection model for prediction of apnea-hypopnea events based on nasal flow and arterial blood oxygen saturation.",
+      "doi": "10.1007/s11325-019-01886-4",
+      "pmcid": "PMC7289775",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7289775.1/PMC7289775.1.xml",
+      "xml_sha256": "3ab7bdb6e66d905522409f26d74e7cb377c20b82e8a10a9db9d9fd9b105790a6",
+      "term": "archive",
+      "attachments_read": []
+    },
+    {
+      "i": 41,
+      "title": "Design and validation of a periodic leg movement detector.",
+      "doi": "10.1371/journal.pone.0114565",
+      "pmcid": "PMC4260847",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4260847.1/PMC4260847.1.xml",
+      "xml_sha256": "210382c466253735f65fb01e00a4afb2a18d4b2824ed919ccb1e72159a128549",
+      "term": "archive",
+      "attachments_read": []
+    }
+  ],
+  "doi_hits": 254,
+  "unique_dois": 231,
+  "additional_title_screen": [
+    {
+      "i": 0,
+      "doi": "10.17632/7byy6n8fwr.1",
+      "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness",
+      "query": "dcvendor",
+      "screen": "existing_release_family",
+      "related_card": "CHRONIC_DOC_PSG24"
+    },
+    {
+      "i": 1,
+      "doi": "10.6084/m9.figshare.5127184.v1",
+      "title": "Supplementary Material for: Predictors of the Overlap Syndrome and Its Association with Comorbidities in Patients with Chronic Obstructive Pulmonary Disease",
+      "query": "dcvendor",
+      "screen": "two_DOIs_per_publisher_attachment",
+      "related_card": null
+    },
+    {
+      "i": 2,
+      "doi": "10.6084/m9.figshare.5127184",
+      "title": "Supplementary Material for: Predictors of the Overlap Syndrome and Its Association with Comorbidities in Patients with Chronic Obstructive Pulmonary Disease",
+      "query": "dcvendor",
+      "screen": "two_DOIs_per_publisher_attachment",
+      "related_card": null
+    },
+    {
+      "i": 3,
+      "doi": "10.5061/dryad.9w0vt4bx9",
+      "title": "Data from: Ultrafast venous and sagittal sinus constrictions in the brain driven by abdominal pressure",
+      "query": "dcpairs",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 4,
+      "doi": "10.5281/zenodo.22102105",
+      "title": "Analysis code for temporal compaction of reduced-amplitude respiratory acoustic episodes in APSAA",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 5,
+      "doi": "10.5281/zenodo.22102106",
+      "title": "Analysis code for temporal compaction of reduced-amplitude respiratory acoustic episodes in APSAA",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 6,
+      "doi": "10.5061/dryad.sf7m0cgnj",
+      "title": "Data from: Mean temperature determines whether winter variability accelerates or buffers energy loss",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 7,
+      "doi": "10.5061/dryad.jq2bvq8ph",
+      "title": "Wheat leaf dark respiration acclimates more strongly at night than in the day when responding to nocturnal warming",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 8,
+      "doi": "10.25824/redu/nhdoc1",
+      "title": "Breathing and whole-body kinematics in experienced master cyclists: a 20-km time trial",
+      "query": "dcpairs",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 9,
+      "doi": "10.17632/pm4f2vmjnd.1",
+      "title": "RETROSPECTIVE ANALYSIS OF ROX INDEX IN ASSESSING THE OUTCOME OF HIGH FLOW NASAL CANULA DURING FIRST AND SECOND WAVE OF COVID 19 IN A LOWER MIDDLE-INCOME COUNTRY",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 10,
+      "doi": "10.17632/pm4f2vmjnd",
+      "title": "RETROSPECTIVE ANALYSIS OF ROX INDEX IN ASSESSING THE OUTCOME OF HIGH FLOW NASAL CANULA DURING FIRST AND SECOND WAVE OF COVID 19 IN A LOWER MIDDLE-INCOME COUNTRY",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 11,
+      "doi": "10.5061/dryad.7pvmcvdzb",
+      "title": "Water loss, not overheating, limits the activity period of an endothermic Sonoran Desert bee",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 12,
+      "doi": "10.5061/dryad.fqz612jx1",
+      "title": "Tropical forests are approaching critical temperature thresholds",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 13,
+      "doi": "10.5061/dryad.3xsj3txjw",
+      "title": "A desert bee thermoregulates with an abdominal convector during flight",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 14,
+      "doi": "10.6084/m9.figshare.8223560.v1",
+      "title": "Supplementary Material for: Mask versus Prongs for Nasal Continuous Positive Airway Pressure in Preterm Infants: A Systematic Review and Meta-Analysis",
+      "query": "dcpairs",
+      "screen": "age_or_population_not_target",
+      "related_card": null
+    },
+    {
+      "i": 15,
+      "doi": "10.6084/m9.figshare.8223560",
+      "title": "Supplementary Material for: Mask versus Prongs for Nasal Continuous Positive Airway Pressure in Preterm Infants: A Systematic Review and Meta-Analysis",
+      "query": "dcpairs",
+      "screen": "age_or_population_not_target",
+      "related_card": null
+    },
+    {
+      "i": 16,
+      "doi": "10.14457/cu.the.2013.804",
+      "title": "SATISFACTION OF OXYGEN THERAPY PILOT PROJECT IN TWO DISTRICT HOSPITALS, SAVANNAKHET PROVINCE LAO PDR",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 17,
+      "doi": "10.6084/m9.figshare.5127814.v1",
+      "title": "Supplementary Material for: Effects of Moderate Hyperbilirubinemia on Nutritive Swallowing and Swallowing-Breathing Coordination in Preterm Lambs",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 18,
+      "doi": "10.6084/m9.figshare.5127814",
+      "title": "Supplementary Material for: Effects of Moderate Hyperbilirubinemia on Nutritive Swallowing and Swallowing-Breathing Coordination in Preterm Lambs",
+      "query": "dcpairs",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 19,
+      "doi": "10.82901/nemar.nm001246.v1.0.3",
+      "title": "Nocturnal Sleep Polysomnography and EEG in Children and Adolescents (DREAM De Gennaro Dataset)",
+      "query": "dcnew",
+      "screen": "age_or_population_not_target",
+      "related_card": null
+    },
+    {
+      "i": 20,
+      "doi": "10.82901/nemar.nm001246",
+      "title": "Nocturnal Sleep Polysomnography and EEG in Children and Adolescents (DREAM De Gennaro Dataset)",
+      "query": "dcnew",
+      "screen": "age_or_population_not_target",
+      "related_card": null
+    },
+    {
+      "i": 21,
+      "doi": "10.6084/m9.figshare.35316904",
+      "title": "The feasibility of mandibular advancement device treatment for obstructive sleep apnea in people with tetraplegia",
+      "query": "dcnew",
+      "screen": "two_DOIs_per_publisher_attachment",
+      "related_card": null
+    },
+    {
+      "i": 22,
+      "doi": "10.6084/m9.figshare.35316904.v1",
+      "title": "The feasibility of mandibular advancement device treatment for obstructive sleep apnea in people with tetraplegia",
+      "query": "dcnew",
+      "screen": "two_DOIs_per_publisher_attachment",
+      "related_card": null
+    },
+    {
+      "i": 23,
+      "doi": "10.5281/zenodo.25016059",
+      "title": "Analysis code for \"Sleep apnea symptoms and frailty in older adults: a population-based and Mendelian randomization study\"",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 24,
+      "doi": "10.5281/zenodo.25016060",
+      "title": "Analysis code for \"Sleep apnea symptoms and frailty in older adults: a population-based and Mendelian randomization study\"",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 25,
+      "doi": "10.82901/nemar.nm001152.v1.0.2",
+      "title": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
+      "query": "dcnew",
+      "screen": "existing_release_family",
+      "related_card": "PSG_IPA"
+    },
+    {
+      "i": 26,
+      "doi": "10.82901/nemar.nm001152",
+      "title": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
+      "query": "dcnew",
+      "screen": "existing_release_family",
+      "related_card": "PSG_IPA"
+    },
+    {
+      "i": 27,
+      "doi": "10.5281/zenodo.24387163",
+      "title": "OSAConsensus: a cross-species audit of public transcriptomic resources in obstructive sleep apnea and chronic intermittent hypoxia",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 28,
+      "doi": "10.5281/zenodo.24386009",
+      "title": "OSAConsensus: a cross-species audit of public transcriptomic resources in obstructive sleep apnea and chronic intermittent hypoxia",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 29,
+      "doi": "10.5281/zenodo.24365733",
+      "title": "OSAConsensus: a cross-species audit of public transcriptomic resources in obstructive sleep apnea and chronic intermittent hypoxia",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 30,
+      "doi": "10.5281/zenodo.24364324",
+      "title": "OSAConsensus: a cross-species audit of public transcriptomic resources in obstructive sleep apnea and chronic intermittent hypoxia",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 31,
+      "doi": "10.5281/zenodo.24186895",
+      "title": "OSAConsensus: a cross-species audit of public transcriptomic resources in obstructive sleep apnea and chronic intermittent hypoxia",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 32,
+      "doi": "10.5281/zenodo.24032136",
+      "title": "OSAConsensus: a cross-species audit of public transcriptomic resources in obstructive sleep apnea and chronic intermittent hypoxia",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 33,
+      "doi": "10.5281/zenodo.24032137",
+      "title": "OSAConsensus: a cross-species audit of public transcriptomic resources in obstructive sleep apnea and chronic intermittent hypoxia",
+      "query": "dcnew",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 34,
+      "doi": "10.5281/zenodo.25109272",
+      "title": "Differentiable Renewal Networks (v1.2.1): Code, Manuscript, Result Archives, and Multi-License Empirical Datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 35,
+      "doi": "10.5281/zenodo.25106548",
+      "title": "Differentiable Renewal Networks (v1.2.1): Code, Manuscript, Result Archives, and Multi-License Empirical Datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 36,
+      "doi": "10.5281/zenodo.25106269",
+      "title": "Differentiable Renewal Networks (v1.2.1): Code, Manuscript, Result Archives, and Multi-License Empirical Datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 37,
+      "doi": "10.82901/nemar.nm001262.v1.0.4",
+      "title": "4/24 Extended Wake EEG and Pupillometry",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 38,
+      "doi": "10.5281/zenodo.25034852",
+      "title": "Differentiable Renewal Networks (v1.2.0): Code, Finalized Manuscript, Result Archives, and Multi-License Empirical Datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 39,
+      "doi": "10.57760/sciencedb.01dxz",
+      "title": "Optimized Data on Sleep Cycles and Time",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 40,
+      "doi": "10.5281/zenodo.24989441",
+      "title": "Differentiable Renewal Networks (v1.1.0): Code, Manuscript, Result Archives, and Multi-License Empirical Datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 41,
+      "doi": "10.5281/zenodo.24885654",
+      "title": "Code, frozen protocol and per-fit results for: Matched two-dose continued-pretraining exposure changed mean CBraMod linear-probe balanced accuracy by less than one percentage point on two EEG datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 42,
+      "doi": "10.5281/zenodo.24885655",
+      "title": "Code, frozen protocol and per-fit results for: Matched two-dose continued-pretraining exposure changed mean CBraMod linear-probe balanced accuracy by less than one percentage point on two EEG datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 43,
+      "doi": "10.5281/zenodo.24872995",
+      "title": "Differentiable Renewal Networks (v1.2.1): Code, Manuscript, Result Archives, and Multi-License Empirical Datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 44,
+      "doi": "10.5281/zenodo.24872996",
+      "title": "Differentiable Renewal Networks (v1.0.0): Code, Manuscript, Result Archives, and Multi-License Empirical Datasets",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 45,
+      "doi": "10.5281/zenodo.24838429",
+      "title": "Clinically Annotated SEEG Dataset of Interictal Epileptiform Discharges During Sleep and Wakefulness",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 46,
+      "doi": "10.5281/zenodo.22975566",
+      "title": "prefSLEEP-8: wearable prefrontal EEG recordings with expert sleep-stage and spindle annotations",
+      "query": "dcformat",
+      "screen": "two_DOIs_one_wearable_release",
+      "related_card": null
+    },
+    {
+      "i": 47,
+      "doi": "10.5281/zenodo.22975565",
+      "title": "prefSLEEP-8: wearable prefrontal EEG recordings with expert sleep-stage and spindle annotations",
+      "query": "dcformat",
+      "screen": "two_DOIs_one_wearable_release",
+      "related_card": null
+    },
+    {
+      "i": 48,
+      "doi": "10.17632/5w69rzfymv.1",
+      "title": "Ordinal between stages, not within: construct validity, reliability and cross-montage agreement of a concept-bottleneck sleep-depth index",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 49,
+      "doi": "10.17632/5w69rzfymv",
+      "title": "Ordinal between stages, not within: construct validity, reliability and cross-montage agreement of a concept-bottleneck sleep-depth index",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 50,
+      "doi": "10.25493/8z9c-ne8",
+      "title": "Long-term continuous multimodal physiological recordings in freely moving rats (v1)",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 51,
+      "doi": "10.17632/2c3bzxj65c.2",
+      "title": "Auditing label-derived physiological targets: a concept-bottleneck protocol applied to continuous sleep depth",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 52,
+      "doi": "10.17632/58w3v582k4.4",
+      "title": "An Open-Source Computing Framework for Secondary Analysis of Heterogeneous Continuous Sleep-Depth Trajectories",
+      "query": "dcformat",
+      "screen": "existing_release_family",
+      "related_card": "DC-70f7f9dd81f2"
+    },
+    {
+      "i": 53,
+      "doi": "10.17632/2c3bzxj65c.1",
+      "title": "A concept-bottleneck framework for auditing hypnogram-derived continuous sleep-depth proxies from single-channel EEG",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 54,
+      "doi": "10.82901/nemar.nm000456.v1.0.2",
+      "title": "Human-AI collaboration for co-managing epilepsy in real time: scalp EEG and SEEG from 13 epilepsy monitoring unit patients",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 55,
+      "doi": "10.82901/nemar.nm000456.v1.0.0",
+      "title": "Human-AI collaboration for co-managing epilepsy in real time: scalp EEG and SEEG from 13 epilepsy monitoring unit patients",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 56,
+      "doi": "10.5281/zenodo.22759709",
+      "title": "The Feno program - Fenosoma record v5: the robustness sweeps (2026-08-24)",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 57,
+      "doi": "10.5281/zenodo.22759708",
+      "title": "The Feno program - Fenosoma record v5: the robustness sweeps (2026-08-24)",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 58,
+      "doi": "10.17632/mkpf8ksr8b.1",
+      "title": "Real-Time Photothrombosis (RT-PT) Enables Spatially Versatile Focal Ischemia and Continuous Electrophysiological Monitoring in Freely Behaving Mice [dataset]",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 59,
+      "doi": "10.17632/mkpf8ksr8b",
+      "title": "Real-Time Photothrombosis (RT-PT) Enables Spatially Versatile Focal Ischemia and Continuous Electrophysiological Monitoring in Freely Behaving Mice [dataset]",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 60,
+      "doi": "10.82901/nemar.nm000225.v1.1.0",
+      "title": "PhysioNet 2018 Challenge: Sleep Arousal Detection PSG (Training)",
+      "query": "dcformat",
+      "screen": "existing_release_family",
+      "related_card": "PHYSIONET_2018"
+    },
+    {
+      "i": 61,
+      "doi": "10.5281/zenodo.20328098",
+      "title": "SENSE-42: A multimodal human-computer interaction dataset for neurocognitive user state evaluation",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 62,
+      "doi": "10.5281/zenodo.20328099",
+      "title": "SENSE-42: A multimodal human-computer interaction dataset for neurocognitive user state evaluation",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 63,
+      "doi": "10.5281/zenodo.18577632",
+      "title": "Long-term EEGs from freely behaving mice from six genotypes (wild type and TSC1 knockout across three background strains)",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 64,
+      "doi": "10.5281/zenodo.18577633",
+      "title": "Long-term EEGs from freely behaving mice from six genotypes (wild type and TSC1 knockout across three background strains)",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 65,
+      "doi": "10.5281/zenodo.15322393",
+      "title": "ECoG/EMG mouse data collected from two labs, across four different strains and two recording modalities.",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 66,
+      "doi": "10.5281/zenodo.15322394",
+      "title": "ECoG/EMG mouse data collected from two labs, across four different strains and two recording modalities.",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 67,
+      "doi": "10.60508/0mtq-qz62",
+      "title": "Quantifying Loop Gain using Dynamical Modelling of Ventilatory Control - Data and Code",
+      "query": "dcformat",
+      "screen": "existing_release_family",
+      "related_card": "PRIMARY274_BDSP_HLG_V2"
+    },
+    {
+      "i": 68,
+      "doi": "10.6075/j0r49qz9",
+      "title": "Seal Sleep Capstone. In Data Science &amp; Engineering Master of Advanced Study (DSE MAS) Capstone Projects",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 69,
+      "doi": "10.25504/fairsharing.6ce125",
+      "title": "FAIRsharing record for: European Data Format 'plus'",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 70,
+      "doi": "10.7291/d1zt2b",
+      "title": "Data for: Brain activity of diving seals reveals short sleep cycles at depth",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 71,
+      "doi": "10.5061/dryad.bvq83bk99",
+      "title": "Closed-loop auditory stimulation method to modulate sleep slow waves and motor learning performance in rats",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    },
+    {
+      "i": 72,
+      "doi": "10.25493/a2kp-fkd",
+      "title": "EEG and Morris water maze data for Cyclin D2 KO mice and wildtype mice",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 73,
+      "doi": "10.17632/zwcx948yjc.1",
+      "title": "Dataset of EEG power integral, spontaneous recurrent seizure and behavioral responses following combination drug therapy in soman-exposed rats",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 74,
+      "doi": "10.6084/m9.figshare.7392299.v1",
+      "title": "Supplementary Material for: Obstructive Sleep Apnoea in Children and Adolescents with Ehlers-Danlos Syndrome",
+      "query": "dcformat",
+      "screen": "age_or_population_not_target",
+      "related_card": null
+    },
+    {
+      "i": 75,
+      "doi": "10.6084/m9.figshare.7392299",
+      "title": "Supplementary Material for: Obstructive Sleep Apnoea in Children and Adolescents with Ehlers-Danlos Syndrome",
+      "query": "dcformat",
+      "screen": "age_or_population_not_target",
+      "related_card": null
+    },
+    {
+      "i": 76,
+      "doi": "10.25504/fairsharing.crjxwd",
+      "title": "FAIRsharing record for: National Sleep Research Resource",
+      "query": "dcformat",
+      "screen": "out_of_scope_or_derivative_by_title",
+      "related_card": null
+    },
+    {
+      "i": 77,
+      "doi": "10.5281/zenodo.160344",
+      "title": "Pir Data And Eeg Scoring For Wellcome Open Research Methods Paper (Brown Et Al 2016)",
+      "query": "dcformat",
+      "screen": "other_procedure_or_modality_not_confirmed_eligible",
+      "related_card": null
+    }
+  ],
+  "nemar": {
+    "nm001152": {
+      "url": "https://api.github.com/repos/nemarDatasets/nm001152/git/trees/main?recursive=1",
+      "git_tree": "00c4586ed62233a7803d5a761f6cb86b552a59aa",
+      "blobs": 93,
+      "edf_paths": 20,
+      "bdf_paths": 0,
+      "event_tables": 0,
+      "readme_sha256": "a9af74818988e845390cb145c207a0f99b745ce6537bccb29bcb1651546abf7c",
+      "description_sha256": "5b2e2ca26162fd6bbbe221ffc5dad7f60806fce3493540b770a67f6af030b558"
+    },
+    "nm000225": {
+      "url": "https://api.github.com/repos/nemarDatasets/nm000225/git/trees/main?recursive=1",
+      "git_tree": "30ae75ae22fff0e28a4e0358e89575f827625bcd",
+      "blobs": 9935,
+      "edf_paths": 0,
+      "bdf_paths": 1983,
+      "event_tables": 994,
+      "readme_sha256": "6955d656592aa4cf9aa7c6f1bc8cbc31a3c3e4dbcc580b41abbde2d1685d0e7e",
+      "description_sha256": "ef56e78b341d5f362ca8c56b87126f50bcc24a55e7ebee58cb90b9aea34a2dcb"
+    }
+  },
+  "provider_metadata": [
+    {
+      "url": "https://api.datacite.org/dois/10.60508/0mtq-qz62",
+      "sha256": "3e4896d82db46a57a753f3a2a01265c9227ec47f3e759dc94c4b0383cfec2a80"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.17632/7byy6n8fwr.1",
+      "sha256": "cc6c550e40a5475ec2796913b7318aa867250dd0dd427e634f737794cd08d059"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.17632/7byy6n8fwr.2",
+      "sha256": "ae2382c11f730547176f55341b4c90ce02fcf32f36f044a70526bb7b4009951a"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.17632/cz4mp794z7.2",
+      "sha256": "65cdd6642f1af94de023b1dff570eb6c6b825099ea224ae3799727f81e5ce3d7"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.35316904.v1",
+      "sha256": "4b7679735a75c833e9e1ef6fdd58669d4cd1753690fa12634092a907742fb2cb"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.5127184.v1",
+      "sha256": "b446a324f97474d6bd2c4700235e64fd8b361a9740a22acd538150539724fec8"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.22975566",
+      "sha256": "676bb07dc99673ab9b2d595c19e618262f272e484f32537f3c31883e95630813"
+    }
+  ]
+}

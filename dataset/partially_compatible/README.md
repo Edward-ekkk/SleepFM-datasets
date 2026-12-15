@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,049 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,063 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 97 批](../catalog/two_tier/round097/README.md)核对 [PSG-IPA](./PSG_IPA/README.md) 两个发布版本，补入[居家手表异常记录](./DC-44ee65720a42/README.md)、[双时钟对照](./DC-cbe5a9bc521e/README.md)和[双通道额带](./PREFSLEEP_8_ZMAX/README.md)等材料。[中国临床睡眠数据库](./CCSD_NANFANG_PSG/README.md)原件需审批。严格新增 0 条。
 
 [第 96 批](../catalog/two_tier/round096/README.md)补入[自然睡眠 BCG 与心电](./DC-0edbd6d9504f/README.md)、[间歇采样设备](./DC-d3296ce1ac3b/README.md)和[志愿者及模体呼吸](./DC-9f45c8a0fef4/README.md)。严格新增 0 条。
 
@@ -38,6 +40,24 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [高密度睡眠脑电的坏导与异常时段](./DC-72f7926e430e/README.md) | 0 | 高密度 EEG 有坏导名、带时间的异常段和睡眠阶段，可检查缺损处理。没有呼吸事件监督。 |
+| [INSPEC 相机与 CGX 额贴的双时钟对照](./DC-cbe5a9bc521e/README.md) | 0 | 同一个人两夜同步床旁相机和额头 EEG，有设备时钟漂移和三种自动分期，没有人工呼吸评分。 |
+| [居家手表与额贴脑电的分期和采集故障日志](./DC-44ee65720a42/README.md) | 0 | 额贴 EEG 与手表同夜分期，附真实脱落和数据丢失原因。只提供分期与采集日志。 |
+| [萨里大学老年睡眠非接触监测](./PRIMARY278_SURREY_SOMNOFY/README.md) | 0 | 原始数据须向作者申请。可参考双气流采集条件。 |
+| [MACS 家庭自装 PSG（美国多中心）](./MACS_SELF_APPLIED_HOME_PSG/README.md) | 0 | 完整项目数据需申请，未获得可再利用的人工事件与四路波形。 |
+| [癫痫样放电与呼吸事件的时序研究](./SUPP_PMC12592808/README.md) | 0 | 完整个体数据需申请，未取得原始 PSG 和逐事件时序。 |
+| [Onera 无线贴片 PSG 临床验证](./SUPP_PMC12048320/README.md) | 0 | 可读取补充 PDF，未确认免申请获取逐夜原始配对。与其他 Onera 队列的独立性待查。 |
+| [活动计和呼吸感应带估计分期与严重度](./SUPP_PMC8590674/README.md) | 0 | 未确认开放原始信号及逐次人工标记。 |
+| [PSG 电子病历向 OMOP 标准转换](./SUPP_PMC8007756/README.md) | 0 | 临床数据位于内部网络，工作簿不能重建原始信号。 |
+| [不宁腿综合征运动刺激前后 PSG](./SUPP_PMC13390924/README.md) | 0 | 个体记录需要联系作者，未取得双气流波形或呼吸事件。 |
+| [吸烟人群睡眠呼吸暂停与通气控制](./SUPP_PMC12320116/README.md) | 0 | 公开补充 PDF，原始数据需申请。 |
+| [抑郁症睡眠感知与双气流 PSG](./SUPP_PMC13396371/README.md) | 0 | 原始数据按申请提供，未确认可下载的逐事件配对。 |
+| [下颌运动对照实验室 PSG](./SUPP_PMC6991283/README.md) | 0 | 可下载补充 PDF，未确认公开连续波形或评分文件。 |
+| [帕金森病脑深部刺激与同步视频 PSG](./SUPP_PMC13771001/README.md) | 0 | 作者明确个体资料未公开，未下载视频或临床波形。 |
+| [SERVE-HF 自适应伺服通气 PSG 子研究](./SUPP_PMC9787165/README.md) | 0 | 研究访问须经审批，不把随访当独立受试者。 |
+| [澳大利亚脊髓损伤与下颌前移器](./FIGSHARE_35316904/README.md) | 0 | 19 名参与者的病例系列。材料含访视流程、问卷附表和旧版文档，未取得配对波形。 |
+| [慢阻肺与睡眠呼吸暂停重叠综合征](./FIGSHARE_5127184/README.md) | 0 | 公开附件为按 AHI 分组的表格，不能用于逐窗监督。 |
+| [prefSLEEP-8 成人额带双通道脑电与伪迹标记](./PREFSLEEP_8_ZMAX/README.md) | 0 | 有双人分期和合并的觉醒或伪迹标志，没有独立呼吸波形和逐次呼吸事件。 |
 | [Biostrap 日常设备样例与间歇光电信号](./DC-d3296ce1ac3b/README.md) | 0 | 间歇 PPG、加速度和汇总血氧可以用于检验缺值与时钟，未见人工呼吸事件。 |
 | [自然睡眠床载 BCG、同步心电与心搏表](./DC-0edbd6d9504f/README.md) | 0 | 自然睡眠中的 BCG、心电和心搏表可复核跨午夜对齐，未见独立呼吸信号和事件。 |
 | [Abches 健康志愿者呼吸记录及动态胸廓模体](./DC-9f45c8a0fef4/README.md) | 0 | 呼吸监测含十名健康志愿者和动态模体，适合单通道短时验证。 |

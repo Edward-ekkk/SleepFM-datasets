@@ -1,36 +1,17 @@
 # Dataset on electrocardiograph, sleep and metabolic function of male type 2 diabetes mellitus
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件与访问条件
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-b658030af8db` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[发布页](<https://doi.org/10.17632/9c47vwvtss.3>) · [登记信息](<https://api.datacite.org/dois/10.17632/9c47vwvtss.3>)
 
-## 来源与访问
+[相关来源](<../MENDELEY_9C47VWVTSS/README.md>)。关联条目不再累计原始夜。
 
-- [来源入口 1](https://data.mendeley.com/datasets/9c47vwvtss/3)
+按题名和注册说明筛选。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+## 适用范围
 
-## 通道、标签、时间轴和可用性
+心电、R 峰、睡眠和代谢资料，已按 Mendeley 版本归档，未另计独立采集。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+未确认同一成人睡眠记录提供气流、胸腹双带、血氧和人工呼吸事件。未计算模型监督时长、窗口或完整训练集重叠，严格新增 0 条。[核查记录](<../../catalog/two_tier/round097/sources.json>)
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
-
-- **version_mismatch_review**：Public API returned a different latest version; only listed verified_version is file-checked, not the requested version.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round097/README.md) · [返回部分符合目录](../README.md)

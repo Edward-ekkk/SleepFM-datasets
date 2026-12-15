@@ -1,36 +1,21 @@
-# SleepEEGpy: a Python-based software integration package to organize preprocessing, analysis, and visualization of sleep EEG data
+# 高密度睡眠脑电的坏导与异常时段
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-72f7926e430e` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[发布页](<https://doi.org/10.5281/zenodo.15222132>) · [登记信息](<https://api.datacite.org/dois/10.5281/zenodo.15222132>) · [文件目录响应](<https://zenodo.org/api/records/15222132/files>)
 
-## 来源与访问
+[nap_annotations.txt](<https://zenodo.org/api/records/15222132/files/nap_annotations.txt/content>) · [older_adult_annotations.txt](<https://zenodo.org/api/records/15222132/files/older_adult_annotations.txt/content>) · [young_adult_annotations.txt](<https://zenodo.org/api/records/15222132/files/young_adult_annotations.txt/content>) · [nap_bad_channels.txt](<https://zenodo.org/api/records/15222132/files/nap_bad_channels.txt/content>) · [nap_staging.txt](<https://zenodo.org/api/records/15222132/files/nap_staging.txt/content>) · [older_adult_bad_channels.txt](<https://zenodo.org/api/records/15222132/files/older_adult_bad_channels.txt/content>) · [older_adult_staging.txt](<https://zenodo.org/api/records/15222132/files/older_adult_staging.txt/content>) · [young_adult_bad_channels.txt](<https://zenodo.org/api/records/15222132/files/young_adult_bad_channels.txt/content>) · [young_adult_staging.txt](<https://zenodo.org/api/records/15222132/files/young_adult_staging.txt/content>)
 
-- [来源入口 1](https://zenodo.org/doi/10.5281/zenodo.15222132)
+3 份记录分别为午睡、年轻成人整夜、年长成人整夜。作者提供 250 Hz FIF 及每例三份文本。这里只核对九份文本，未推测分期向量的采样单位。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+坏导数分别为 7、23、36。异常标记在零时刻截断并合并交叠区间，分别有 357.39、1,158.41、119.12 秒。午睡资料含一处约 2.90 秒的 BAD_ACQ_SKIP。其余异常标签包含峰值和坏时段，不能归为同一种采集故障。
 
-## 通道、标签、时间轴和可用性
+发布页标示 CC BY 4.0。请遵守原许可，引用原作者。[读取代码](<../../catalog/two_tier/round097/read_devices.py>) · [核查结果](<../../catalog/two_tier/round097/devices.json>) · [校验清单](<../../catalog/two_tier/round097/receipts.json>)
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 适用范围
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+高密度 EEG 有坏导名、带时间的异常段和睡眠阶段，可检查缺损处理。没有呼吸事件监督。
 
-## 已有逐项结论
+未确认同一成人睡眠记录提供气流、胸腹双带、血氧和人工呼吸事件。未计算模型监督时长、窗口或完整训练集重叠，严格新增 0 条。[核查记录](<../../catalog/two_tier/round097/sources.json>)
 
-- **waveform_files_listed_needs_content_review**：Manifest lists recognized electrophysiology format(s); contents, labels, licensing and participant independence still need review.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round097/README.md) · [返回部分符合目录](../README.md)
