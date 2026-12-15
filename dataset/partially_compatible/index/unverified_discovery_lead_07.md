@@ -13,7 +13,6 @@
 | [Replication Data for: Automatic time in bed detection from hip-worn accelerometers for large epidemiological studies: The Tromsø Study](../DC-7ba9ea2d8f9d/README.md) | 来源或模型适配证据未完成核查 |
 | [Replication Data for: Exercise Snacking and Sleep Onset Regularity in Chinese Adolescents: A Cluster Randomized Clinical Trial](../DC-ddbab455aa01/README.md) | 来源或模型适配证据未完成核查 |
 | [Replication Data for: High resolution daily profiles of tissue adrenal steroids by portable automated collection](../DC-f3eb0d2f8389/README.md) | 来源或模型适配证据未完成核查 |
-| [Replication Data for: Highly comparative time series analysis of oxygen saturation and heart rate to predict respiratory outcomes in extremely preterm infants](../DC-f7944f772a94/README.md) | 来源或模型适配证据未完成核查 |
 | [Replication Data for: Multifactorial Prediction of Depression Diagnosis and Symptom Dimensions](../DC-31ff8e1262ff/README.md) | 来源或模型适配证据未完成核查 |
 | [Replication Data for: Tissue corticosteroid rhythms are dysregulated mainly during sleep in primary aldosteronism](../DC-b6eeb54e35e9/README.md) | 来源或模型适配证据未完成核查 |
 | [REPOSITORIO ECG Y PPG (Sujetos).](../DC-50355f217dd6/README.md) | 来源或模型适配证据未完成核查 |
@@ -21,8 +20,6 @@
 | [Research data for "Bridging the gap between performance and biocompatibility: non-toxic, multifunctional aliphatic photoinitiators based on α-ketoesters for lithography-based manufacturing applications"](../DC-621b64f2aacd/README.md) | 来源或模型适配证据未完成核查 |
 | [Research data for the thesis "<b>The impact of sleep on lab-analogue trauma memory</b>"](../DC-90ca83238835/README.md) | 来源或模型适配证据未完成核查 |
 | [Research data supporting "Transient Topographical Dynamics of the Electroencephalogram Predict Brain Connectivity and Behavioural Responsiveness During Drowsiness"](../DC-944243c2e1fa/README.md) | 来源或模型适配证据未完成核查 |
-| [Resolving phlegm and snoring through Chinese Wellness before sleep](../DC-cb8bd142f66b/README.md) | 来源或模型适配证据未完成核查 |
-| [Respiratory_signals](../DC-9f45c8a0fef4/README.md) | 来源或模型适配证据未完成核查 |
 | [Rest EEG recordings in healthy subjects during wakefulness, sleep and anesthesia with ketamine, propofol, and xenon](../DC-5fbea4acde2f/README.md) | 访问或资质条件未满足 |
 | [Rest-activity patterns and saliva cortisol rhythms during gestational weeks 22 and 32 and postpartum week 1](../DC-418b5796d6c6/README.md) | 来源或模型适配证据未完成核查 |
 | [Restless REM sleep impedes overnight amygdala adaptation](../DC-f4e6bf579a9e/README.md) | 来源或模型适配证据未完成核查 |
@@ -38,7 +35,6 @@
 | [s500-literature-201: Whole-night hippocampal depth and scalp Cz sleep EEG with spindle and ripple detections, 14 epilepsy patients (Ngo, Fell & Staresina, 2020) (derivative)](../DC-c377e4031c3f/README.md) | 来源或模型适配证据未完成核查 |
 | [Sample Data MFC Paper](../DC-25690641ecfd/README.md) | 来源或模型适配证据未完成核查 |
 | [Sample Data MFC Paper 2](../DC-e674a2c0af5b/README.md) | 来源或模型适配证据未完成核查 |
-| [Sample Raw (PPG, Accel, and Gyro) and Processed (steps, calories, sleep, HR, HRV, SPO2, Respiratory Rate, R-R) data over 24 hours](../DC-d3296ce1ac3b/README.md) | 来源或模型适配证据未完成核查 |
 | [SC&PPG modalities](../DC-c76447646a46/README.md) | 来源或模型适配证据未完成核查 |
 | [Schoolgirls in Bamum with Miss Wuhrmann. Schülerinnen aus Bamum mit Fräul. Wuhrmann.](../DC-5a910a46d8c5/README.md) | 来源或模型适配证据未完成核查 |
 | [Scream's roughness grants privileged access to the brain during sleep.](../DC-b5c66487cd6d/README.md) | 来源或模型适配证据未完成核查 |
@@ -58,7 +54,6 @@
 | [Short naps improve subsequent learning in a high school setting](../DC-10276d9caabe/README.md) | 来源或模型适配证据未完成核查 |
 | [Shortened PST Prediction - Laboratory Data](../DC-ea0e5b07dcc1/README.md) | 来源或模型适配证据未完成核查 |
 | [Siefert2024](../DC-617ef4a1cb16/README.md) | 来源或模型适配证据未完成核查 |
-| [Simulated electrocardiogram and photoplethysmogram signals modulated by respiration](../DC-6f04706f51cb/README.md) | 来源或模型适配证据未完成核查 |
 | [Simulated Patient Monitoring and Ventilation Dataset for Sensor Failure Detection](../DC-8a052938ddf4/README.md) | 来源或模型适配证据未完成核查 |
 | [Simultaneous EEG data with passive motor stimulus from preterm infants](../DC-8beaa3ec9b51/README.md) | 来源或模型适配证据未完成核查 |
 | [Single and combined effect of acute sleep restriction and mental fatigue on basketball free-throw performance](../DC-54ddb0d6bac2/README.md) | 来源或模型适配证据未完成核查 |
@@ -80,7 +75,6 @@
 | [Sleep EEG and Dream Recall (DREAM Database)](../DC-d633ae9ce3a5/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep EEG from CLIS patients](../DC-b250b6c8263e/README.md) | 访问或资质条件未满足 |
 | [Sleep EEG-fMRI Project Sleep EEG-fMRI Project](../DC-ae6016ac4a1d/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Inadequacy and the Relationship with Mucosal Immunity and Upper Respiratory Symptoms in Elite Swimmers: A Longitudinal Study Leading into the Commonwealth Games](../DC-9a6c1b63bb20/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep microstructure in Parkinson's disease: cycling alternating pattern (CAP) as a sensitive marker of early NREM sleep instability.](../DC-198b4186fab9/README.md) | 访问或资质条件未满足 |
 | [Sleep patterns - Actigraph](../DC-9dc57a8da95d/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Problems In Dementia: Interviews with Care Home Staff, 2019](../DC-4202be72642a/README.md) | 来源或模型适配证据未完成核查 |
@@ -98,7 +92,6 @@
 | [Sleep, myoclonic twitching, and EEG activity in human infants](../DC-ef6d7602d8a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-Analysis-EEG-Fpz-Cz-and-Pz-Oz](../DC-b59bc5f85794/README.md) | 来源或模型适配证据未完成核查 |
 | [sleep-diary-sleepmeter-v2](../DC-27e9105128e9/README.md) | 来源或模型适配证据未完成核查 |
-| [sleep-edf-database-1.0.0](../DC-9bc872962675/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-like changes in neural processing emerge during sleep deprivation in early auditory cortex - Dataset](../DC-ce4a6f73927d/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-related traits and attention-deficit/hyperactivity disorder comorbidity: Shared genetic risk factors, molecular mechanisms, and causal effects](../DC-9436becbac12/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep-wake imaging ROI timeseries](../DC-f9f20690e64f/README.md) | 来源或模型适配证据未完成核查 |

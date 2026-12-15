@@ -36,7 +36,6 @@
 | [Open iEEG Dataset (Pediatric iEEG, Wayne State University and UCLA)](../DC-1031adc292b7/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenIce Medical Device Network Normal Operation, Data Set 2 (2019-07-24 to 2019-07-24)](../DC-20e1c469d540/README.md) | 来源或模型适配证据未完成核查 |
 | [Outcome data and script for the study <i>"Music listening for improvement of sleep in post-acute rehabilitation of adults with acquired brain injury: A feasibility study"</i> <i>by Palmquist et al.</i>](../DC-ff21dff21528/README.md) | 来源或模型适配证据未完成核查 |
-| [Output Dataset: Processed Blink Detection Models, Evaluation Results, and Experimental Outputs Derived from Sleep-EDF and GazeBase Datasets](../DC-ec15b93be681/README.md) | 来源或模型适配证据未完成核查 |
 | [Pahwa-2015-optimizing-10.1371/journal.pone.0142947](../DC-67a94b698005/README.md) | 来源或模型适配证据未完成核查 |
 | [Paired eye shield vs. no eye shield EEG and ECG activity in neonates receiving intensive care](../DC-d6d16e20a2f1/README.md) | 来源或模型适配证据未完成核查 |
 | [Partial Sleep Deprivation EEG](../DC-aaa79f48abf0/README.md) | 来源或模型适配证据未完成核查 |
@@ -78,7 +77,6 @@
 | [Premature newborn positionings and physiologic parameters – a randomized clinical study](../DC-b19952a30a4c/README.md) | 来源或模型适配证据未完成核查 |
 | [Preprocessed data for sleep staging experiment 睡眠分期实验预处理数据集](../DC-4dca77e77ca3/README.md) | 来源或模型适配证据未完成核查 |
 | [Preprocessed Single-Channel EEG Data for Sleep Stage Classification Using CNN-Transformer Model](../DC-0c233f19318a/README.md) | 访问或资质条件未满足 |
-| [Preprocessed SLeep-EDF dataset](../DC-8a32fac74f3a/README.md) | 来源或模型适配证据未完成核查 |
 | [PresenteeismVoiceComplaintsAutonomicModulation](../DC-9a76bf9ebe11/README.md) | 来源或模型适配证据未完成核查 |
 | [Prevalence of excessive daytime sleepiness and associated factors in adolescents of the RPS cohort, in São Luís (MA), Brazil](../DC-39094af9a8fa/README.md) | 来源或模型适配证据未完成核查 |
 | [Project HealthDesign: Chronology.MD - Personal Health Record Applications for Patients With Crohn's Disease, 2011-2012 Version 2](../DC-c462a0bf3093/README.md) | 来源或模型适配证据未完成核查 |

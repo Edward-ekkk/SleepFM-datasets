@@ -8,8 +8,6 @@
 | [Small sample dataset for Global Context Integration for Pharmacology-Robust Preclinical Sleep Stage Classification](../DC-7941c357bbe7/README.md) | 来源或模型适配证据未完成核查 |
 | [Small sample dataset for Learning Generalizable Multimodal Representations for Sleep Stage Classification Under Treatment and Subject Variability](../DC-11cac3683c53/README.md) | 来源或模型适配证据未完成核查 |
 | [Smartphone PPG](../DC-e9c7a72b057b/README.md) | 来源或模型适配证据未完成核查 |
-| [Snoozzie White Noise Machine Review – Block Snoring & Sleep Better Tonight](../DC-5218d39ccd41/README.md) | 来源或模型适配证据未完成核查 |
-| [snore and insulin dataset.xlsx](../DC-8ae2b60b0d01/README.md) | 来源或模型适配证据未完成核查 |
 | [Socialforskningsinstituttets omnibusundersøgelse, november 1972 Danish Omnibus Survey, November 1972](../DC-e4785b9e6be1/README.md) | 来源或模型适配证据未完成核查 |
 | [SomnoDynamics - 68 region Desikan-Killiany atlas Source Reconstructed hd-EEG dataset across sleep stages](../DC-6c26a130562e/README.md) | 来源或模型适配证据未完成核查 |
 | [Sound files for the measurements of physiological effects of wind turbine noise on sleep Ljudfiler för att mäta fysiologiska effekter av buller från vindkraftverk på sömnen](../DC-b6b5ad624bd4/README.md) | 来源或模型适配证据未完成核查 |
@@ -25,7 +23,6 @@
 | [SSSVE_Dataset](../DC-a360af90501d/README.md) | 来源或模型适配证据未完成核查 |
 | [Standardization of actigraphy processing for research platforms](../DC-1bfb93e17e0a/README.md) | 来源或模型适配证据未完成核查 |
 | [Stanford Longitudinal Study, 1973-1982](../DC-1dcaeac4231d/README.md) | 来源或模型适配证据未完成核查 |
-| [Statistics of each sleep stage in the Sleep-EDFx data set](../DC-6029b03c66b6/README.md) | 来源或模型适配证据未完成核查 |
 | [Stephan_2025_CurrBiol](../DC-f622aabab529/README.md) | 来源或模型适配证据未完成核查 |
 | [StMary-PPGRR.zip](../DC-5fd71256f484/README.md) | 来源或模型适配证据未完成核查 |
 | [STUDY OF THE EFFECT OF GSR TECHNIQUE ON HUMANELECTROPHYSIOLOGICAL PARAMETERS](../DC-a15ec611420a/README.md) | 来源或模型适配证据未完成核查 |
@@ -92,7 +89,6 @@
 | [The RESILIENT Dataset: Multimodal Monitoring of Ageing-Related Comorbidities and Cognitive Decline](../DC-32c53ccbbbd3/README.md) | 来源或模型适配证据未完成核查 |
 | [The role of REM sleep in neural differentiation of memories in the hippocampus](../DC-b95fadb0c5b1/README.md) | 来源或模型适配证据未完成核查 |
 | [The Self-Determination and Mental Health of Youth in Residential Placement, United States, 2003 Version 1](../DC-26029fa999aa/README.md) | 来源或模型适配证据未完成核查 |
-| [The Sleep-EDF Database](../DC-745c091ccf24/README.md) | 来源或模型适配证据未完成核查 |
 | [The SPLENDID chewing detection challenge](../DC-5e9efb683374/README.md) | 来源或模型适配证据未完成核查 |
 | [The Study for Mother-Infant Sleep (The SMILE Project): Reducing postpartum insomnia in first-time mothers.](../DC-51dd62db18b6/README.md) | 来源或模型适配证据未完成核查 |
 | [The top eight emotions with the highest recall growth rate among the five sleep stages](../DC-aa736c9a86ca/README.md) | 来源或模型适配证据未完成核查 |

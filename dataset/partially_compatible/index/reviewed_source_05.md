@@ -4,6 +4,21 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Effects of mozart's music on vital signs,oxygen saturation,and sleep duration of preterm infants](../DC-8943bad0d63b/README.md) | 早产儿的音乐干预、血氧和睡眠时长研究，人群不符合成人要求。 |
+| [Association Between Habitual Snoring and Cognitive Performance in a Large Sample of Preadolescent Children](../DC-cf49bbea1dd4/README.md) | 习惯性打鼾与儿童认知研究，人群和标签粒度不符。 |
+| [Replication Data for: Highly comparative time series analysis of oxygen saturation and heart rate to predict respiratory outcomes in extremely preterm infants](../DC-f7944f772a94/README.md) | 极早产婴儿血氧与心率预测，仓库列出建模表。 |
+| [Sleep Inadequacy and the Relationship with Mucosal Immunity and Upper Respiratory Symptoms in Elite Swimmers: A Longitudinal Study Leading into the Commonwealth Games](../DC-9a6c1b63bb20/README.md) | 游泳运动员睡眠与上呼吸道症状随访，未发现逐夜呼吸事件标注。 |
+| [Wearable-Compatible Respiratory Measurements for Tidal Volume and Minute Ventilation Estimation during Dynamic Activities](../DC-0e5ecc4203f7/README.md) | 实验室和户外活动时潮气量、分钟通气量等可穿戴指标，缺夜间 PSG。 |
+| [A synchronized multimodal dataset for unobtrusive cardiorespiratory monitoring](../DC-e5e86cfab132/README.md) | 雷达和 RGB 视频配合 ECG 与呼吸带，任务为休息、运动后及引导呼吸。 |
+| [A Pillow-Based Ballistocardiography and ECG Dataset with Manual J-Peak Annotations for Sleep Monitoring](../DC-1959c0044f1b/README.md) | 自然睡眠时的枕式 BCG 和心电，人工标记为心搏 J 峰。 |
+| [Bed-Based Ballistocardiography Dataset](../DC-1dc13c931b1d/README.md) | 床上 BCG、心电、光电与血压研究，未明确同步气流和呼吸事件。 |
+| [Evaluation of cardiovascular and cerebrovascular control mechanisms in postural orthostatic tachycardia syndrome via conditional transfer entropy the impact of the respiratory signal type](../DC-03ab15584149/README.md) | 体位性心动过速的心血管和脑血管调节研究，未见可配对原件。 |
+| [A model-based spectral directional approach reveals the long-term impact of COVID-19 on cardiorespiratory control and baroreflex](../DC-d2f9bff73ae1/README.md) | 新冠康复者的仰卧与站立对照，可研究呼吸与心血管调节，未见睡眠事件。 |
+| [Dataset related to the article: Exercise Intolerance and Oxygen Desaturation in Patients with Parkinson's Disease: Triggers for Respiratory Rehabilitation?](../DC-7aa604a3089b/README.md) | 帕金森病患者的运动不耐受和血氧下降，任务不符合整夜呼吸事件研究。 |
+| [snore and insulin dataset.xlsx](../DC-8ae2b60b0d01/README.md) | NHANES 打鼾和胰岛素分析，附件为统计表。 |
+| [Findings of multiprofessional evaluation of mouth breathing children](../DC-1c7f5f624985/README.md) | 儿童口呼吸的多专业评估，未达到成人要求。 |
+| [Automatic respiratory phase detection for functional electrical stimulation synchronization](../DC-3af5eb7d1d20/README.md) | 呼吸相位用于电刺激同步，附件为六幅插图和两份表格，未见人工暂停或低通气标注。 |
+| [Data from: Testing of Full Face Snorkel Masks (FFSMs) to Examine Recreational Snorkeler Deaths](../DC-1cbd3ffa6279/README.md) | 全脸浮潜面罩测试，设备实验与目标睡眠条件不同。 |
 | [Abhinand-and-Roshni/PCG-ECG-UI](../github_562535152/README.md) | 心音与心电展示项目，给出 PCG 和 ECG 的分析入口。 |
 | [aero-del/PPG_Signal_Analysis](../github_1335198576/README.md) | 指向 PhysioNet 脉搏传导时间数据，三种活动的波形与发布方逐字节比对，见同源卡。 |
 | [Bakel-Bakel/PPG-Based-Glucose-Estimation-Project](../github_943587634/README.md) | PPG 血糖估计项目，生化指标不能提供呼吸事件时钟。 |

@@ -39,7 +39,6 @@
 | [Effect of various intensities of tDCS on dual-task cognitive functions in normal subjects](../DC-e39eca165a79/README.md) | 来源或模型适配证据未完成核查 |
 | [Effectiveness of Sleep Stage Transition Probability Features to Detect Sleep Disorders from Single-Night Hypnogram](../DC-089aec8b5266/README.md) | 来源或模型适配证据未完成核查 |
 | [Effects of Caffeine and Late-night Snack Intake on Sleep-Related Masseter Muscle Activity: A Randomized Crossover Study](../DC-e133e3dc3e96/README.md) | 来源或模型适配证据未完成核查 |
-| [Effects of mozart's music on vital signs,oxygen saturation,and sleep duration of preterm infants](../DC-8943bad0d63b/README.md) | 来源或模型适配证据未完成核查 |
 | [Effects of odor types and concentration adjustment modes of olfactory stimulation on driver fatigue Effects of odor types and concentration adjustment modes of olfactory stimulation on driver fatigue](../DC-60aefdb9201d/README.md) | 来源或模型适配证据未完成核查 |
 | [Effects of pelvic-abdominal mechanics exercises during pregnancy on improving perinatal pelvic floor function in primiparous women 孕期盆腹力学运动对改善初产妇围产期盆底功能的效果研究](../DC-19cab799ce5f/README.md) | 来源或模型适配证据未完成核查 |
 | [Effects of photobiostimulation in the treatment of post-herpetic neuralgia: a case report](../DC-5583b85cae0b/README.md) | 来源或模型适配证据未完成核查 |
@@ -59,7 +58,6 @@
 | [Equivalent Low Altitude Building Improves Physiological Adaptation at High Altitude](../DC-8d2eccc2da93/README.md) | 来源或模型适配证据未完成核查 |
 | [Erratum: The Effect of <b><i>IGF2BP2</i></b> Gene Polymorphisms on Pioglitazone Response in Chinese Type 2 Diabetes Patients](../DC-a011b1ba53f4/README.md) | 来源或模型适配证据未完成核查 |
 | [ESCORT Synthetic FHIR R4 Dataset: 500 European Chronic-Care Patients with Risk Tiers and Wearable Time-Series](../DC-d62b999be01f/README.md) | 来源或模型适配证据未完成核查 |
-| [Evaluation of cardiovascular and cerebrovascular control mechanisms in postural orthostatic tachycardia syndrome via conditional transfer entropy the impact of the respiratory signal type](../DC-03ab15584149/README.md) | 访问或资质条件未满足 |
 | [Evaluation of independent component analysis algorithms for artifact removal in photoplethysmographic signals](../DC-8288bd85e8cf/README.md) | 来源或模型适配证据未完成核查 |
 | [Evaluation of the effect of melatonin in patients with Burning mouth syndrome: a double-blind, placebo-controlled randomized clinical trial](../DC-1aa3815b299a/README.md) | 来源或模型适配证据未完成核查 |
 | [Evidence-Driven AI Reveals Time-Resolved Sleep–Wake Pathology for Disorder Identification and Prognosis in Disorders of Consciousness](../DC-e33aa7b216cc/README.md) | 访问或资质条件未满足 |
@@ -84,7 +82,6 @@
 | [Fig 6: Stability of thalamocortical fEPSP amplitude during prolonged periods of sleep or wake](../DC-a4e03e076702/README.md) | 来源或模型适配证据未完成核查 |
 | [Fig 7: Thalamocortical fEPSP amplitude measured before and after prolonged periods of sleep or wake](../DC-84dbc3d0db33/README.md) | 来源或模型适配证据未完成核查 |
 | [Fig 8: Characterization of thalamocortical evoked spiking in visual cortex between behavioral states and its stability across sleep and wake](../DC-7590f782d74f/README.md) | 来源或模型适配证据未完成核查 |
-| [Findings of multiprofessional evaluation of mouth breathing children](../DC-1c7f5f624985/README.md) | 来源或模型适配证据未完成核查 |
 | [Finger - PIP Database: Signals from Novel Biomedical FSR](../DC-874ac0e7a884/README.md) | 来源或模型适配证据未完成核查 |
 | [Fingertip Videos for Heart Rate estimation](../DC-5685130b2073/README.md) | 来源或模型适配证据未完成核查 |
 | [Five guitar dataset](../DC-e3af94b658b7/README.md) | 来源或模型适配证据未完成核查 |

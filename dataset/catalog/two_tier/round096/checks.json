@@ -1,0 +1,150 @@
+{
+  "beats": {
+    "Sub46_heartbeat.csv": {
+      "marks": 33580,
+      "midnight_wraps": 1,
+      "nonpositive_steps": 0,
+      "span_seconds": 37578.381,
+      "rr_missing": 105,
+      "rr_checks": 33474,
+      "rr_within_one_ms": 33474
+    },
+    "Sub01_heartbeat.csv": {
+      "marks": 36550,
+      "midnight_wraps": 1,
+      "nonpositive_steps": 0,
+      "span_seconds": 30970.899,
+      "rr_missing": 330,
+      "rr_checks": 36219,
+      "rr_within_one_ms": 36219
+    }
+  },
+  "prefixes": {
+    "Sub01_ecg.csv": {
+      "signal_columns": 3,
+      "rows": 1091,
+      "step_ms": [
+        5
+      ]
+    },
+    "Sub01_bcg.csv": {
+      "signal_columns": 1,
+      "rows": 1495,
+      "step_ms": [
+        8
+      ]
+    }
+  },
+  "biostrap": [
+    {
+      "kind": "wristband_accel",
+      "rows": 861540,
+      "assumed_ticks_per_second": 1000,
+      "span_seconds": 86399.899,
+      "consecutive_same_timestamp": 21,
+      "raw_reversals": 0,
+      "distinct_times": 861519,
+      "median_distinct_step_seconds": 0.1,
+      "distinct_intervals_over_1s": 37,
+      "longest_distinct_interval_seconds": 87.701
+    },
+    {
+      "kind": "sleep",
+      "rows": 1
+    },
+    {
+      "kind": "biometrics",
+      "rows": 255,
+      "finite_spo2": 255,
+      "zero_spo2": 4
+    },
+    {
+      "kind": "shoepod_accel",
+      "rows": 862794,
+      "assumed_ticks_per_second": 1000,
+      "span_seconds": 86399.898,
+      "consecutive_same_timestamp": 0,
+      "raw_reversals": 0,
+      "distinct_times": 862794,
+      "median_distinct_step_seconds": 0.1,
+      "distinct_intervals_over_1s": 60,
+      "longest_distinct_interval_seconds": 10.102
+    },
+    {
+      "kind": "sleep",
+      "rows": 1
+    },
+    {
+      "kind": "ppg",
+      "rows": 513055,
+      "assumed_ticks_per_second": 1000000000,
+      "span_seconds": 31846.023807959,
+      "consecutive_same_timestamp": 0,
+      "raw_reversals": 0,
+      "distinct_times": 513055,
+      "median_distinct_step_seconds": 0.023809523,
+      "distinct_intervals_over_1s": 264,
+      "longest_distinct_interval_seconds": 193.976192041
+    },
+    {
+      "kind": "ppg",
+      "rows": 510106,
+      "assumed_ticks_per_second": 1000000000,
+      "span_seconds": 31846.023807959,
+      "consecutive_same_timestamp": 0,
+      "raw_reversals": 0,
+      "distinct_times": 510106,
+      "median_distinct_step_seconds": 0.023809523,
+      "distinct_intervals_over_1s": 264,
+      "longest_distinct_interval_seconds": 193.976192041
+    },
+    {
+      "kind": "wristband_accel",
+      "rows": 863070,
+      "assumed_ticks_per_second": 1000,
+      "span_seconds": 86399.848,
+      "consecutive_same_timestamp": 7,
+      "raw_reversals": 0,
+      "distinct_times": 863063,
+      "median_distinct_step_seconds": 0.1,
+      "distinct_intervals_over_1s": 20,
+      "longest_distinct_interval_seconds": 16.8
+    },
+    {
+      "kind": "biometrics",
+      "rows": 253,
+      "finite_spo2": 253,
+      "zero_spo2": 2
+    }
+  ],
+  "optical_compare": {
+    "streams": [
+      {
+        "blocks": 265,
+        "start_intervals_120s_within_50ms": 259,
+        "rows_missing_ir_or_red": 0
+      },
+      {
+        "blocks": 265,
+        "start_intervals_120s_within_50ms": 253,
+        "rows_missing_ir_or_red": 4397
+      }
+    ],
+    "shared_ticks": 495165,
+    "paired_nonmissing": 495165,
+    "equal_ir_and_red": 0
+  },
+  "breathing": {
+    "volunteer_samples_per_series": 10000,
+    "volunteers": 10,
+    "distinct_series": 10,
+    "nonconstant": 10,
+    "nominal_step_s": 0.03,
+    "last_timestamp_s": 299.97,
+    "phantom_samples": 667,
+    "changed_phantom_times_s": [
+      13.68
+    ]
+  },
+  "same_start_in_both_headers": true
+}

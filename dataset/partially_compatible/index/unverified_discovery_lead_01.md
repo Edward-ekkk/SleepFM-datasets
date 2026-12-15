@@ -6,8 +6,6 @@
 |---|---|
 | ["A Multi-Class Electroencephalography Dataset for Imagined Speech Decoding."](../DC-366ebfa69032/README.md) | 来源或模型适配证据未完成核查 |
 | ["A Multi-Modal Physiological and Behavioral Dataset Collected During Music-Based Interventions in Individuals with ADRD"](../DC-f3b8a3371d0b/README.md) | 来源或模型适配证据未完成核查 |
-| ["A Pillow-Based Ballistocardiography and ECG Dataset with Manual J-Peak Annotations for Sleep Monitoring"](../DC-1959c0044f1b/README.md) | 来源或模型适配证据未完成核查 |
-| ["A synchronized multimodal dataset for unobtrusive cardiorespiratory monitoring"](../DC-e5e86cfab132/README.md) | 来源或模型适配证据未完成核查 |
 | ["BioMTL: A PPG-Centered Multi-Task Learning Dataset for Physiological Parameter and State Estimation"](../DC-32e155026211/README.md) | 来源或模型适配证据未完成核查 |
 | ["CAST-Phys"](../DC-c33ac06e1d05/README.md) | 来源或模型适配证据未完成核查 |
 | ["CIRSense Dataset: Real-World 802.11ax CSI Measurements for Wireless Sensing"](../DC-228e54b79595/README.md) | 来源或模型适配证据未完成核查 |
@@ -23,7 +21,6 @@
 | ["Multimodal Wearable Sensor Dataset for Driver Drowsiness Detection"](../DC-a05ed9699d4b/README.md) | 来源或模型适配证据未完成核查 |
 | ["Non-Invasive Three-Sensor-Based Nadi Pariksha (Wrist Pulse Analysis) Dataset for Disease Diagnosis and Prakriti Parikshan"](../DC-7933b3d3b981/README.md) | 来源或模型适配证据未完成核查 |
 | ["October_2024_to_Dec_2025_Sleep_Dataset"](../DC-9607deee36cc/README.md) | 来源或模型适配证据未完成核查 |
-| ["Output Dataset: Processed Blink Detection Models, Results, and Experimental Outputs Derived from Sleep-EDF and GazeBase"](../DC-1277b5eebb88/README.md) | 来源或模型适配证据未完成核查 |
 | ["Physiological and Self-Report Data from a Proof-of-Concept Evaluation of the NEST Virtual Reality Stress Reduction System"](../DC-93f9f654b49c/README.md) | 来源或模型适配证据未完成核查 |
 | ["Physiology-driven User Perception Prediction for Networked Collaborative Virtual Reality"](../DC-a404fe018406/README.md) | 来源或模型适配证据未完成核查 |
 | ["PPG Biometric Identification"](../DC-7816930904f2/README.md) | 来源或模型适配证据未完成核查 |
@@ -35,7 +32,6 @@
 | ["TRINA EmotionDrive: Dataset of Emotional Responses Using Six Biosignals and Questionnaires in Driving Simulation"](../DC-788ee4a62726/README.md) | 来源或模型适配证据未完成核查 |
 | ["Unobtrusive Emotion Detection from Eye Tracking and Physiological Signals"](../DC-9e47a3c25efc/README.md) | 来源或模型适配证据未完成核查 |
 | ["Wavelet Decomposed PPG signals with Nadi Features"](../DC-0dc268f382f9/README.md) | 来源或模型适配证据未完成核查 |
-| ["Wearable-Compatible Respiratory Measurements for Tidal Volume and Minute Ventilation Estimation during Dynamic Activities"](../DC-0e5ecc4203f7/README.md) | 来源或模型适配证据未完成核查 |
 | ["Wrist-worn PPG segments"](../DC-9e4dacffcb73/README.md) | 来源或模型适配证据未完成核查 |
 | ["Zayed University Physiological Wellness Dataset 2025/u201d (ZU-PWD /u201925)"](../DC-371dc31cbee4/README.md) | 来源或模型适配证据未完成核查 |
 | [1319f584-6196-4081-afd6-f810ec392804](../DC-16c3ff7967ba/README.md) | 来源或模型适配证据未完成核查 |
@@ -50,7 +46,6 @@
 | [<b>Additional Info</b> "PPG Signals and Cholesterol Data: Repository for the Validation of Total Blood Cholesterol Estimation Methods" project](../DC-e4599fea7272/README.md) | 来源或模型适配证据未完成核查 |
 | [<b>Annotated </b><b>interictal epileptiform discharges in </b><b>intracranial EEG (iEEG) sleep data</b>](../DC-2d3a2366ca18/README.md) | 来源或模型适配证据未完成核查 |
 | [<b>Assessing Activity Levels and Sleep using Wrist-worn Accelerometery Following Non-Surgically Managed Achilles Tendon Ruptures: A Cross-Sectional Study</b>](../DC-9d8b5cc4d7fd/README.md) | 来源或模型适配证据未完成核查 |
-| [<b>Breathing pattern, respiratory variability, and sighing in people with neuromuscular disease: a scoping review</b>](../DC-d9b6dfd64a39/README.md) | 来源或模型适配证据未完成核查 |
 | [<b>Characterizing Endogenous Declarative Memory Reactivation Associated with Sleep Spindles in Humans: A Simultaneous EEG-fMRI study</b>](../DC-a132f6f19027/README.md) | 来源或模型适配证据未完成核查 |
 | [<b>Cholesterol data of subjects from PPG signal files (Excel)</b>](../DC-306c77048ba0/README.md) | 来源或模型适配证据未完成核查 |
 | [<b>Dataset for Synchronous Dual‑wavelength Photoplethysmography, Electrocardiography and Pulse Wave</b>](../DC-754e92f915f2/README.md) | 来源或模型适配证据未完成核查 |
@@ -67,7 +62,6 @@
 | [<b>PPG Signals Subject Files (Format: .txt) (Only PPG signal data)</b>](../DC-26dcd308881f/README.md) | 来源或模型适配证据未完成核查 |
 | [<b>PPG Subject Files in .txt Format (PPG signal Only)</b>](../DC-85ed6eecf5d8/README.md) | 来源或模型适配证据未完成核查 |
 | [<i>Behavioral lateralization is not</i>](../DC-057efd17bd61/README.md) | 来源或模型适配证据未完成核查 |
-| [A ballistocardiogram dataset with reference ECG signals for bedside heart rhythm assessment](../DC-0edbd6d9504f/README.md) | 来源或模型适配证据未完成核查 |
 | [A Benchmark Resource for Dicrotic Notch Detection in Photoplethysmography](../DC-a19ba8d2992b/README.md) | 来源或模型适配证据未完成核查 |
 | [A Dataset for Depth-Based Whole Body Photoplethysmography in Remote Pulmonary Function Testing](../DC-ffd4c71d4c10/README.md) | 来源或模型适配证据未完成核查 |
 | [A Dataset for Evaluating and Validating Blood Perfusion Monitoring During an Occlusion Protocol: Multi-spectral and Plethysmography data](../DC-eb8e2f83ded8/README.md) | 访问或资质条件未满足 |
@@ -79,7 +73,6 @@
 | [A human video database for facial feature detection under spectacles with varying alertness levels](../DC-55b56c472fb5/README.md) | 来源或模型适配证据未完成核查 |
 | [A Longitudinal Health and Lifestyle Dataset of 60 Students for AI-Based Monitoring and Digital Twin Applications](../DC-1ccdec3e7172/README.md) | 来源或模型适配证据未完成核查 |
 | [A Longitudinal Study of Fatigue, Depression, Functioning, Sleep Disturbance and Quality of Life in Patients with Stroke.](../DC-377e8fe5a518/README.md) | 来源或模型适配证据未完成核查 |
-| [A model-based spectral directional approach reveals the long-term impact of COVID-19 on cardiorespiratory control and baroreflex](../DC-d2f9bff73ae1/README.md) | 访问或资质条件未满足 |
 | [A Multi-wavelength Wrist-worn Photoplethysmography Dataset For Heart Rate Monitoring](../DC-2fe1e63718bd/README.md) | 来源或模型适配证据未完成核查 |
 | [A Multimodal Clinical-Psychosocial and Audio Dataset of Psychiatric Patients](../DC-5b69b9d44a38/README.md) | 来源或模型适配证据未完成核查 |
 | [A Multimodal Dataset for Investigating Working Memory in Presence of Music](../DC-e84322cf09b9/README.md) | 来源或模型适配证据未完成核查 |

@@ -1,36 +1,25 @@
-# A ballistocardiogram dataset with reference ECG signals for bedside heart rhythm assessment
+# 自然睡眠床载 BCG、同步心电与心搏表
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-0edbd6d9504f` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[发布入口](<https://doi.org/10.6084/m9.figshare.28643153.v1>) · [DataCite 元数据](<https://api.datacite.org/dois/10.6084/m9.figshare.28643153.v1>) · [版本目录](<https://api.figshare.com/v2/articles/28643153/versions/1>)
 
-## 来源与访问
+[Sub01_heartbeat.csv](<https://ndownloader.figshare.com/files/53303216>) · [Overall_info.xlsx](<https://ndownloader.figshare.com/files/53303201>) · [ReadData.py](<https://ndownloader.figshare.com/files/53303345>) · [Sub01_bcg.csv（仅读文件开头）](<https://ndownloader.figshare.com/files/53303357>) · [Sub01_ecg.csv（仅读文件开头）](<https://ndownloader.figshare.com/files/53303552>) · [Sub46_heartbeat.csv](<https://ndownloader.figshare.com/files/53303327>)
 
-- [来源入口 1](https://figshare.com/articles/dataset/A_ballistocardiogram_dataset_with_reference_ECG_signals_for_bedside_heart_rhythm_assessment/28643153/1)
+以上链接指向发布方，许可为 CC BY 4.0，引用时请按发布页注明作者及 DOI。[校验清单](<../../catalog/two_tier/round096/receipts.json>) · [读取程序](<../../catalog/two_tier/round096/read_samples.py>) · [实测统计](<../../catalog/two_tier/round096/checks.json>)
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+## 时间与标签
 
-## 通道、标签、时间轴和可用性
+作者报告 46 人，自然睡眠条件。[发布目录](<../../catalog/two_tier/round096/bcg_manifest.json>)的 142 个文件含 46 组三件套，另有一个总表和三个脚本。与 [关联来源](<../FIGSHARE_BCG32_212NIGHTS/README.md>) 的发布号不同，未假定参与者独立。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+编号 01 的两份原始信号各读 32 KiB，首时刻相同。单路 BCG 的步长 8 毫秒，三路心电的步长 5 毫秒。这里只确认开头，未验证整夜漂移。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+完整核对编号 01 与 46 的两张心搏表，共 70,130 行，缺少 RR 间隔 435 行。两表各跨午夜一次。处理换日后，69,693 个可比较间隔与时间戳差均在 1 毫秒以内。不能用心搏标记生成呼吸监督。
 
-## 已有逐项结论
+## 判定
 
-- **tabular_files_listed**：原站列出表格；不等同整夜波形，需要区分时序、标签与汇总指标
+自然睡眠中的 BCG、心电和心搏表可复核跨午夜对齐，未见独立呼吸信号和事件。
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+未确认同夜的实测气流、胸腹双带、连续血氧与人工逐事件评分。未生成监督窗口，未完成训练集去重，严格新增 0 条。[核查范围](<../../catalog/two_tier/round096/sources.json>)
 
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round096/README.md) · [返回部分符合目录](../README.md)

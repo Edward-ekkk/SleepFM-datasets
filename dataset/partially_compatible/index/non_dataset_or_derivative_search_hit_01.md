@@ -4,6 +4,18 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [The Sleep-EDF Database](../DC-745c091ccf24/README.md) | Sleep-EDF 旧版本，发布者标为过时，按上游队列归并。 |
+| [MIMIC-III-Ext-PPG: A PPG Benchmark Dataset for Cardiorespiratory Analysis](../DC-1bc7dce3223f/README.md) | MIMIC-III 重症监护的 PPG 片段，未确认睡眠呼吸逐事件标签。 |
+| [sleep-edf-database-1.0.0](../DC-9bc872962675/README.md) | 题名指向 Sleep-EDF 1.0.0，不能作为独立新增采集。 |
+| [Simulated electrocardiogram and photoplethysmogram signals modulated by respiration](../DC-6f04706f51cb/README.md) | 呼吸调制的模拟 ECG 和 PPG，可用于算法演示，不计真实病例。 |
+| [Output Dataset: Processed Blink Detection Models, Results, and Experimental Outputs Derived from Sleep-EDF and GazeBase](../DC-1277b5eebb88/README.md) | 眨眼检测输出取自 Sleep-EDF 和 GazeBase，原始数据不随附。 |
+| [Preprocessed SLeep-EDF dataset](../DC-8a32fac74f3a/README.md) | Sleep-EDF 预处理文件，发布用于时序学习，未新增采集。 |
+| [Multi-year observations reveal a larger than expected autumn respiration signal across northeast Eurasia](../DC-6d2fdb954809/README.md) | 欧亚大陆生态系统呼吸观测，检索词命中非人体研究。 |
+| [Snoozzie White Noise Machine Review – Block Snoring & Sleep Better Tonight](../DC-5218d39ccd41/README.md) | 白噪声设备评测，未确认提供可分析的信号。 |
+| [Resolving phlegm and snoring through Chinese Wellness before sleep](../DC-cb8bd142f66b/README.md) | 化痰和打鼾的科普资料，未确认提供实测波形。 |
+| [Statistics of each sleep stage in the Sleep-EDFx data set](../DC-6029b03c66b6/README.md) | Sleep-EDFx 分期汇总，不能据此恢复呼吸标注。 |
+| [Breathing pattern, respiratory variability, and sighing in people with neuromuscular disease: a scoping review](../DC-d9b6dfd64a39/README.md) | 神经肌肉疾病呼吸模式的范围综述，未见连续采集资料。 |
+| [Output Dataset: Processed Blink Detection Models, Evaluation Results, and Experimental Outputs Derived from Sleep-EDF and GazeBase Datasets](../DC-ec15b93be681/README.md) | 眨眼检测派生与复现文件，作者说明不附 Sleep-EDF 或 GazeBase 原件。 |
 | [AFordable/SleepSuiteEEG](../github_1208184253/README.md) | 睡眠脑电处理项目，脑电输出无法替代气流和呼吸努力。 |
 | [ak5hay19/sleep-stage-detection-imbalanced-eeg](../github_1183502507/README.md) | 睡眠分期检测实现，验证目标为分期类别。 |
 | [Andrea-Coa/data-visualization-project](../github_1354244771/README.md) | BATIMIX 围绕睡眠剥夺后的个体易感性进行可视化。 |

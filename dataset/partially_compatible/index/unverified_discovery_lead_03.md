@@ -46,7 +46,6 @@
 | [Data from: Spindle oscillations in communicating axons within a reconstituted hippocampal formation are strongest in CA3 without thalamus](../DC-b8c189072d55/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: Study "Leopards, vervets, and baboons in Laikipia, Kenya" [baboons]](../DC-075dfba236a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: SUDEP in the North American SUDEP Registry: the full spectrum of epilepsies](../DC-d4718447fe78/README.md) | 来源或模型适配证据未完成核查 |
-| [Data from: Testing of Full Face Snorkel Masks (FFSMs) to Examine Recreational Snorkeler Deaths](../DC-1cbd3ffa6279/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: The avalanche-like behaviour of large-scale haemodynamic activity from wakefulness to deep sleep](../DC-5a7b8f3046f5/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: The bear circadian clock doesn't 'sleep' during winter dormancy](../DC-582c80961f5a/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: The relations between sleep, time of physical activity, and time outdoors among adult women](../DC-929a0461e52b/README.md) | 来源或模型适配证据未完成核查 |
@@ -81,7 +80,6 @@
 | [Dataset on electrocardiograph, sleep and metabolic function of male type 2 diabetes mellitus](../DC-b658030af8db/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset PPG, ECG y CPVs tipo 1 y 2](../DC-206d6c610733/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset related to Lower limb movement in 10 Meter Walk Test](../DC-39efe00603d5/README.md) | 来源或模型适配证据未完成核查 |
-| [Dataset related to the article: Exercise Intolerance and Oxygen Desaturation in Patients with Parkinson's Disease: Triggers for Respiratory Rehabilitation?](../DC-7aa604a3089b/README.md) | 访问或资质条件未满足 |
 | [Dataset supporting paper ‘Acute effects of an anthocyanin-rich blackcurrant beverage on markers of cardiovascular disease risk in healthy adults: a randomized, double-blind, placebo-controlled, crossover trial’](../DC-4b7ab633ceb7/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset: Behavioral Hypnograms](../DC-e1393af6038e/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset: Breakthroughs is bulbar palsy found in PubMed Literature, July 2026. - PathMap Experiment #000072](../DC-54b56f2b28bb/README.md) | 来源或模型适配证据未完成核查 |

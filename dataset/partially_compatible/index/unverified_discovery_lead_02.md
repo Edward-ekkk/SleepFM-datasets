@@ -7,13 +7,11 @@
 | [Assessing Nocturnal Sleep/Wake Effects on Risk of Suicide Phase I Study (ANSWERS)](../DC-16ea50a21f20/README.md) | 来源或模型适配证据未完成核查 |
 | [Assessing Risk of Health Outcomes From Brain Activity in Sleep](../DC-0c7afb34e289/README.md) | 来源或模型适配证据未完成核查 |
 | [Associated data for "The experience and management of sleep inertia in Australian volunteer firefighters"](../DC-ca5323b0de61/README.md) | 来源或模型适配证据未完成核查 |
-| [Association Between Habitual Snoring and Cognitive Performance in a Large Sample of Preadolescent Children](../DC-cf49bbea1dd4/README.md) | 来源或模型适配证据未完成核查 |
 | [Associations between Structured and Unstructured Activities in the Kindergarten on Children's Physical Fitness: A Compositional and Isotemporal Substitution Analysis Version 1](../DC-8c23079bf554/README.md) | 来源或模型适配证据未完成核查 |
 | [Atherosclerosis Risk in Communities Study (ARIC-BioLINCC)](../DC-58351b95b3a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Attentional Bias Patterns Toward Social Threat Under Emotional Body Odor Exposure 情绪体味（恐惧和中性）对社会威胁注意模式的影响](../DC-6a634a1d7ab6/README.md) | 来源或模型适配证据未完成核查 |
 | [Atypical Work Hours and Adaptation in Law Enforcement: Targets for Disease Prevention, Buffalo, New York, 2019-2024 Version 1](../DC-b97c35e5e756/README.md) | 来源或模型适配证据未完成核查 |
 | [Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment](../DC-d2c5c48ea986/README.md) | 来源或模型适配证据未完成核查 |
-| [Automatic respiratory phase detection for functional electrical stimulation synchronization](../DC-3af5eb7d1d20/README.md) | 来源或模型适配证据未完成核查 |
 | [AUTONOMIC DYSFUNCTION IN CHILDREN AND ADOLESCENTS: NEUROCARDIAC MECHANISMS, CLINICAL MANIFESTATIONS, AND MODERN APPROACHES TO DIAGNOSIS AND MANAGEMENT](../DC-0d4c5579c01c/README.md) | 来源或模型适配证据未完成核查 |
 | [Available IPD datapackage for study 'A Randomized, Double-blind, Placebo-controlled, 2-arm Parallel-group, Multicenter 24-week Study Followed by an Extension Assessing the Efficacy and Safety of AVE0010 on Top of a Sulfonylurea in Patients With Type 2 Diabetes Not Adequately Controlled With Sulfonylurea'](../DC-013091f57d3e/README.md) | 来源或模型适配证据未完成核查 |
 | [Available IPD datapackage for study 'A Randomized, Double-blind, Placebo-controlled, 2-arm Parallel-group, Multicenter Study With a 24-week Main Treatment Period and an Extension Assessing the Efficacy and Safety of AVE0010 in Patients With Type 2 Diabetes Insufficiently Controlled With Basal Insulin'](../DC-f85ef95de532/README.md) | 来源或模型适配证据未完成核查 |
@@ -36,7 +34,6 @@
 | [Bayes task data from NSF 2008 Project (Sleep and Decisions) Version 1](../DC-b7c23c9e1974/README.md) | 来源或模型适配证据未完成核查 |
 | [Bayesian Function-on-Scalars Regression for High-Dimensional Data](../DC-b20df37d00ee/README.md) | 来源或模型适配证据未完成核查 |
 | [Bayesian Spline-Based Hidden Markov Models with Applications to Actimetry Data and Sleep Analysis](../DC-e175377b403d/README.md) | 来源或模型适配证据未完成核查 |
-| [Bed-Based Ballistocardiography Dataset](../DC-1dc13c931b1d/README.md) | 来源或模型适配证据未完成核查 |
 | [Bedroom air temperatures](../DC-520b1a9050bb/README.md) | 来源或模型适配证据未完成核查 |
 | [Befolkningen i Glostrup: MONICA II-kohorten, del 1, 1986-1987 The Glostrup Population Studies: The Multinational Monitoring of trends and determinants of Cardiovascular desease, ll-Cohort, Part 1, 1986-1987](../DC-9bcd348195d3/README.md) | 来源或模型适配证据未完成核查 |
 | [Behavioral_Stress_Dataset](../DC-eed1ec0a7123/README.md) | 来源或模型适配证据未完成核查 |

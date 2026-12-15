@@ -1,36 +1,23 @@
-# Sample Raw (PPG, Accel, and Gyro) and Processed (steps, calories, sleep, HR, HRV, SPO2, Respiratory Rate, R-R) data over 24 hours
+# Biostrap 日常设备样例与间歇光电信号
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-d3296ce1ac3b` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[发布入口](<https://doi.org/10.5281/zenodo.5047418>) · [DataCite 元数据](<https://api.datacite.org/dois/10.5281/zenodo.5047418>) · [版本目录](<https://zenodo.org/api/records/5047418>)
 
-## 来源与访问
+[Biostrap-raw-and-processed-data-sample.zip](<https://zenodo.org/api/records/5047418/files/Biostrap-raw-and-processed-data-sample.zip/content>)
 
-- [来源入口 1](https://zenodo.org/record/5047418)
+以上链接指向发布方，许可为 CC BY 4.0，引用时请按发布页注明作者及 DOI。[校验清单](<../../catalog/two_tier/round096/receipts.json>) · [读取程序](<../../catalog/two_tier/round096/read_samples.py>) · [实测统计](<../../catalog/two_tier/round096/checks.json>)
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+## 采样间隔和空值
 
-## 通道、标签、时间轴和可用性
+完整读取公开 ZIP。两个 PPG 表分别有 513,055 和 510,106 行。根据整数时间戳量级推断其单位为纳秒，加速度时间戳为毫秒。PPG 的典型步长为 23.81 毫秒，按超过一秒的间隔分段，各有 265 段。264 个段首间隔中分别有 259 和 253 个在 120 秒前后 50 毫秒内，不能将这些定期间隔直接视为意外掉线。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+两表在相同时间戳上有 495,165 对完整红光和红外值，没有一对两列都相同。第二表有 4,397 行缺红光或红外值。两个生理汇总表在 255 和 253 行中分别出现 4 和 2 个零血氧，无法由此判断生理含义。未根据文件数推断参与人数。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+## 判定
 
-## 已有逐项结论
+间歇 PPG、加速度和汇总血氧可以用于检验缺值与时钟，未见人工呼吸事件。
 
-- **archive_contents_unverified**：Repository lists compressed containers; filenames/descriptions do not establish original waveforms, labels or independence.
+未确认同夜的实测气流、胸腹双带、连续血氧与人工逐事件评分。未生成监督窗口，未完成训练集去重，严格新增 0 条。[核查范围](<../../catalog/two_tier/round096/sources.json>)
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round096/README.md) · [返回部分符合目录](../README.md)

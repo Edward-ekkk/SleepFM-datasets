@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 160,
+  "source_count": 163,
   "entry_counts": {
-    "original_file": 73,
+    "original_file": 75,
     "published_attachment": 63,
-    "processed_file": 19,
+    "processed_file": 20,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 132,
+  "preferred_urls_not_previously_in_source_readme": 135,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -4287,6 +4287,114 @@
       ],
       "provider_reference": "https://physionet.org/content/pulse-transit-time-ppg/1.1.0/",
       "project_pointer": "dataset/catalog/two_tier/round095/receipts.json"
+    },
+    {
+      "source_id": "DC-d3296ce1ac3b",
+      "readme": "dataset/partially_compatible/DC-d3296ce1ac3b/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Biostrap 日常设备样例与间歇光电信号",
+      "url": "https://zenodo.org/api/records/5047418/files/Biostrap-raw-and-processed-data-sample.zip/content",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 52649082,
+        "sha256_complete": "4ad3e976b27b2ab5f3c0cd9589f1d45c5810fba8efa2858666a6162685d41779"
+      },
+      "scope": "间歇 PPG、加速度和汇总血氧可以用于检验缺值与时钟，未见人工呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.5281/zenodo.5047418",
+      "project_pointer": "dataset/catalog/two_tier/round096/receipts.json"
+    },
+    {
+      "source_id": "DC-0edbd6d9504f",
+      "readme": "dataset/partially_compatible/DC-0edbd6d9504f/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "自然睡眠床载 BCG、同步心电与心搏表",
+      "url": "https://ndownloader.figshare.com/files/53303216",
+      "access_check": {
+        "status": 200,
+        "format": "CSV",
+        "bytes": 844572,
+        "sha256_complete": "8a1393a70a36806bdd99806faa5551e8ff71711fd9d897fa2c3c7b782d948172"
+      },
+      "scope": "自然睡眠中的 BCG、心电和心搏表可复核跨午夜对齐，未见独立呼吸信号和事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "Overall_info.xlsx",
+          "url": "https://ndownloader.figshare.com/files/53303201",
+          "check": {
+            "status": 200,
+            "format": "XLSX",
+            "bytes": 31012,
+            "sha256_complete": "0a92112eacadd7ea1bdbef6f19a966f227fa72a8f6c8aba3877bc9f983b2bd41"
+          }
+        },
+        {
+          "label": "ReadData.py",
+          "url": "https://ndownloader.figshare.com/files/53303345",
+          "check": {
+            "status": 200,
+            "format": "PY",
+            "bytes": 1226,
+            "sha256_complete": "995fcbd1352add8ef51ea80820e44f29d79bbc4d0057ab5f922f0edd87cc707f"
+          }
+        },
+        {
+          "label": "Sub01_bcg.csv",
+          "url": "https://ndownloader.figshare.com/files/53303357",
+          "check": {
+            "status": 206,
+            "format": "CSV",
+            "bytes": 32768,
+            "sha256_prefix": "3c2ff00d8dee26b5bf4f682022447db997dd6356fa8d71043e93e848a2e3097b"
+          }
+        },
+        {
+          "label": "Sub01_ecg.csv",
+          "url": "https://ndownloader.figshare.com/files/53303552",
+          "check": {
+            "status": 206,
+            "format": "CSV",
+            "bytes": 32768,
+            "sha256_prefix": "05a72d51b6ade0498cdce9261d5fbe7434e8fbd38ea95d58de5e7f8df0818c82"
+          }
+        },
+        {
+          "label": "Sub46_heartbeat.csv",
+          "url": "https://ndownloader.figshare.com/files/53303327",
+          "check": {
+            "status": 200,
+            "format": "CSV",
+            "bytes": 797609,
+            "sha256_complete": "953207cd442679fda4c1b356eb13e883a7770abbde99b7a84e1b793b465ddb47"
+          }
+        }
+      ],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.28643153.v1",
+      "project_pointer": "dataset/catalog/two_tier/round096/receipts.json"
+    },
+    {
+      "source_id": "DC-9f45c8a0fef4",
+      "readme": "dataset/partially_compatible/DC-9f45c8a0fef4/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Abches 健康志愿者呼吸记录及动态胸廓模体",
+      "url": "https://ndownloader.figshare.com/files/11507405",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 227380,
+        "sha256_complete": "4ce5f400cfc33bf79ae3fb8dfd88f25a23509949efa7d5596ee69a06e6e1583a"
+      },
+      "scope": "呼吸监测含十名健康志愿者和动态模体，适合单通道短时验证。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.6290924.v1",
+      "project_pointer": "dataset/catalog/two_tier/round096/receipts.json"
     }
   ],
   "incremental_review": {
@@ -4401,5 +4509,15 @@
       "DC-1fc79857e73d"
     ],
     "scope": "Five prior leads and thirteen publication supplements. No strict nights."
+  },
+  "round096": {
+    "date": "2026-12-15",
+    "prior_index_commit": "b4dd00371c202f4299dead5992f4364e9bfd2266",
+    "new_source_access_entries": [
+      "DC-d3296ce1ac3b",
+      "DC-0edbd6d9504f",
+      "DC-9f45c8a0fef4"
+    ],
+    "scope": "Three existing DOI records. Two optical streams, paired cardiac recordings, short respiratory waveforms."
   }
 }

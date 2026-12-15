@@ -25,13 +25,13 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round095/README.md"
+      "evidence": "round096/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round095/README.md"
+      "evidence": "round096/README.md"
     },
     {
       "id": "close_full_admission_audit",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round095/SUMMARY.json",
+  "current_round": "round096/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round095/SUMMARY.json",
+  "latest_completed_round": "round096/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "优先在期刊附件、机构仓储和临床数据发布平台检索可直接下载的 EDF、原始多导信号与人工呼吸事件文件组合。重点确认鼻压和热敏并录、不同设备及明确的信号故障。先核对作者说明和文件目录，找到配对再抽查时钟。旧 DOI 按呼吸和设备相关性排序，跳过明确来自已用训练来源的条目。对受限研究只追踪独立公开发布。",
+      "action": "优先查新公开临床完整记录和人工事件配对，按气流类型、标注文件名和厂商导出格式检索医院、大学仓储和期刊附录。对既有论文先查新增公开版本。同步按说明筛选 255 项睡眠相关 DOI，排除动物、综述及派生重复来源后再查文件。其余 676 项降低优先级，1 项训练来源派生表继续跳过。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round095/README.md",
+      "latest_evidence": "round096/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -83,24 +83,26 @@
       "metadata_screen": "round093/metadata_screen.json",
       "github_screen": "round095/repository_checks.json",
       "github_remaining": 0,
-      "datacite_queue": "round095/datacite_queue.json",
+      "datacite_queue": "round096/datacite_queue.json",
       "clinical_publications": "round095/literature.json",
-      "latest_attachment_check": "round095/extras_checks.json"
+      "latest_attachment_check": "round095/extras_checks.json",
+      "datacite_last_checked": "round096/sources.json"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "优先在期刊附件、机构仓储和临床数据发布平台检索可直接下载的 EDF、原始多导信号与人工呼吸事件文件组合。重点确认鼻压和热敏并录、不同设备及明确的信号故障。先核对作者说明和文件目录，找到配对再抽查时钟。旧 DOI 按呼吸和设备相关性排序，跳过明确来自已用训练来源的条目。对受限研究只追踪独立公开发布。",
-      "latest_evidence": "round095/README.md",
+      "action": "优先查新公开临床完整记录和人工事件配对，按气流类型、标注文件名和厂商导出格式检索医院、大学仓储和期刊附录。对既有论文先查新增公开版本。同步按说明筛选 255 项睡眠相关 DOI，排除动物、综述及派生重复来源后再查文件。其余 676 项降低优先级，1 项训练来源派生表继续跳过。",
+      "latest_evidence": "round096/README.md",
       "source_sensor_reference": "round072/README.md",
       "latest_attachment_check": "round095/extras_checks.json",
       "screening_queries": "round093/new_search.json",
       "metadata_screen": "round093/metadata_screen.json",
       "github_screen": "round095/repository_checks.json",
       "github_remaining": 0,
-      "datacite_queue": "round095/datacite_queue.json",
-      "clinical_publications": "round095/literature.json"
+      "datacite_queue": "round096/datacite_queue.json",
+      "clinical_publications": "round095/literature.json",
+      "datacite_last_checked": "round096/sources.json"
     },
     {
       "priority": 3,
@@ -160,7 +162,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round095/SUMMARY.json",
+  "latest_checkpoint": "round096/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

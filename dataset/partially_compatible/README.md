@@ -4,6 +4,8 @@
 
 归档保留 4,049 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
+[第 96 批](../catalog/two_tier/round096/README.md)补入[自然睡眠 BCG 与心电](./DC-0edbd6d9504f/README.md)、[间歇采样设备](./DC-d3296ce1ac3b/README.md)和[志愿者及模体呼吸](./DC-9f45c8a0fef4/README.md)。严格新增 0 条。
+
 [第 95 批](../catalog/two_tier/round095/README.md)核对[北京双中心双气流研究](./SUPP_PMC13791171/README.md)等 13 份公开附件，补入 5 项旧线索的文件入口。[四部位光学设备](./github_1240260705/README.md)有可复核的时间戳缺口。严格新增 0 条。
 
 [第 94 批](../catalog/two_tier/round094/README.md)补入[四路 EDF](./github_506021574/README.md)和[三设备治疗文件](./github_935793231/README.md)。[132 个片段](./github_1173553117/README.md)可能与训练来源重叠，未计入。另新增[波士顿临床研究](./BOSTON_HODGKIN_SLEEP_42/README.md)说明。严格新增 0 夜。
@@ -36,6 +38,9 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [Biostrap 日常设备样例与间歇光电信号](./DC-d3296ce1ac3b/README.md) | 0 | 间歇 PPG、加速度和汇总血氧可以用于检验缺值与时钟，未见人工呼吸事件。 |
+| [自然睡眠床载 BCG、同步心电与心搏表](./DC-0edbd6d9504f/README.md) | 0 | 自然睡眠中的 BCG、心电和心搏表可复核跨午夜对齐，未见独立呼吸信号和事件。 |
+| [Abches 健康志愿者呼吸记录及动态胸廓模体](./DC-9f45c8a0fef4/README.md) | 0 | 呼吸监测含十名健康志愿者和动态模体，适合单通道短时验证。 |
 | [RML 睡眠分期与仅含头部的 EDF](./github_852183962/README.md) | 0 | EDF 仅有文件头，两份 RML 的睡眠阶段不能提供人工呼吸事件。 |
 | [Dreem 头带的两次睡眠记录](./github_656933738/README.md) | 0 | Dreem 头带提供多轴传感和睡眠分期，缺独立气流、胸腹带及血氧。 |
 | [四部位可穿戴 PPG 与参考心电](./github_1240260705/README.md) | 0 | 多部位 PPG 与心电可以分析采样缺口，缺少目标呼吸传感器与评分。 |
