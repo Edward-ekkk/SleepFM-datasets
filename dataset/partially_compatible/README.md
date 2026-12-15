@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,030 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,033 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 92 批](../catalog/two_tier/round092/README.md)新增[梅奥双气流](./MAYO_EMBLETTA_OCST_129/README.md)、[智利低幅信号](./SANTIAGO_APNEALINK_301/README.md)和[阿根廷设备中断](./BRITANICO_APNEALINK_325/README.md)三项研究说明。补齐 288 对公开参考比较，尚有 2 对缺少连续片段。严格新增 0 夜。
 
 [第 91 批](../catalog/two_tier/round091/README.md)核对 15 对雅典同夜输入、64 个 MGH 查询夜和三项研究的 123 份不同附件。新增[加拿大金斯顿同夜研究](./KINGSTON_MEDIBYTE_SIMULTANEOUS/README.md)和[北大人民医院分夜研究](./PKUPH_PRESSURE_THERMISTOR_2006/README.md)两项说明，严格新增 0 夜。
 

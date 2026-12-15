@@ -1,5 +1,9 @@
 # PhysioNet Challenge 2018
 
+## [第 92 批复核](../../catalog/two_tier/round092/README.md)
+
+第三批 64 夜与两组公开参考之间原有 290 对待核。对其中 288 对按同一时移另取连续 600 秒片段，未达到相似度复查阈值。tr03-0900 和 tr03-1100 各有一对仍待核。未完成全训练库复查。[时间段安排](../../catalog/two_tier/round092/plan.json) · [逐对结果](../../catalog/two_tier/round092/comparison.json)
+
 ## [第 91 批复核](../../catalog/two_tier/round091/README.md)
 
 按第 3 批历史查询顺序重建 64 夜四通道与 64 份模板，完整散列均匹配。与两组共 102 份公开参考比较，覆盖 6,528 对，其中 526 对有片段缺少两路完整支持。此范围不能替代完整训练去重。[原件与重建结果](../../catalog/two_tier/round091/restored.json) · [逐对结果](../../catalog/two_tier/round091/pairs.csv)

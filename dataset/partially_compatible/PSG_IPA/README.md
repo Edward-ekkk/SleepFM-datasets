@@ -1,5 +1,9 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+## [第 92 批复核](../../catalog/two_tier/round092/README.md)
+
+与第三批 64 夜 MGH 的 208 对待核比较中，206 对已覆盖全部待查时移，未见相似度告警。余下两对都涉及睡眠分期任务的 [SN1 原始 EDF](https://physionet.org/files/psg-ipa/1.0.0/Sleep_stages/PSG/SN1_SleepStages.edf)。在可重叠范围内，只剔除原生量程端点时，最长两路连续片段也仅约 304 秒。未调整掩码或降低 600 秒要求。此文件不计入呼吸事件组的 5 夜。[量程和滤波复核](../../catalog/two_tier/round092/holds.json)
+
 ## [第 91 批复核](../../catalog/two_tier/round091/README.md)
 
 本组作为公开去重参考，与第三批 64 个 MGH 夜进行 1,280 对片段比较。单路达到 0.95 的时移出现 0 次，有 342 对至少一个峰缺少两路完整支持。参考数量不折算为新事件标注夜数。[对照结果与待核项](../../catalog/two_tier/round091/screen.json)

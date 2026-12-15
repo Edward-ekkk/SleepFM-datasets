@@ -1,5 +1,11 @@
 # kaggle_tariq_audio2
 
+## [第 92 批复核](../../catalog/two_tier/round092/README.md)
+
+[发布页](https://www.kaggle.com/datasets/tariqkhan1940/sleep-apnea-with-recorded-audios-2) · [官方目录](<https://www.kaggle.com/api/v1/datasets/list/tariqkhan1940/sleep-apnea-with-recorded-audios-2>) · [文件类型核对](../../catalog/two_tier/round092/access.json)
+
+本次目录返回 20 项，包括 8 个 WAV、9 个 CSV 和 3 个 JSON。CSV 名称对应心率、血氧、分期各 3 件，未看到独立气流、胸带及腹带原件。单凭 annotation.json 文件名无法确认人工呼吸事件定义。本次没有下载音频或推算受试者数。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

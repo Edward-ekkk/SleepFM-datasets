@@ -1,5 +1,9 @@
 # Audio-Polygraphy Dataset for Sleep Apnea Analysis
 
+## [第 92 批复核](../../catalog/two_tier/round092/README.md)
+
+[同步方法论文](https://doi.org/10.1186/s13636-025-00410-9)的可用性段落提到需合理请求，同一作者的 [Zenodo 数据页](https://zenodo.org/records/14096541)当前元数据标为开放。匿名请求原 ZIP 第一个字节成功，报告总长 3,927,427,834 字节，与原先全包检查一致。本次只核验入口，未重下载，仍按既有 32 夜登记。原件保留作者链接。[接口核查](../../catalog/two_tier/round092/access.json)
+
 ## 原件下载
 
 [作者完整 APSAA.zip](<https://zenodo.org/api/records/14096541/files/APSAA.zip/content>)

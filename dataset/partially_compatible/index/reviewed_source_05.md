@@ -4,6 +4,9 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [梅奥诊所 Embletta 双气流与记录时长研究](../MAYO_EMBLETTA_OCST_129/README.md) | 同夜采集鼻压与热敏，研究记录了设备故障时间。未确认独立胸腹两路及可下载的逐夜数据。 |
+| [智利圣地亚哥 ApneaLink 低幅信号与人工复核](../SANTIAGO_APNEALINK_301/README.md) | 存在低幅信号被自动剔除的实例。仅描述单条努力带，未找到公开的逐夜波形和人工标记。 |
+| [布宜诺斯艾利斯英国医院居家自装设备与信号中断](../BRITANICO_APNEALINK_325/README.md) | 分开报告未开机、提前关机和信号断开。单胸带，无独立腹带，未找到逐夜波形与事件文件。 |
 | [加拿大金斯顿 MediByte 与同夜 Sandman PSG](../KINGSTON_MEDIBYTE_SIMULTANEOUS/README.md) | 同夜压力和热敏，人工独立评分并报告了真实信号故障。未找到免申请下载的原波形与逐次评分。 |
 | [北京大学人民医院压力与热敏气流的分夜研究](../PKUPH_PRESSURE_THERMISTOR_2006/README.md) | 两种传感器在不同夜采集。仅核到摘要及 PDF 条目，未核到公开波形和逐次评分表。 |
 | [慢性心衰成人家庭监测与同夜 Nox-T3 和 PSG 对照](../CHF_HSAT_PENN_PKU_NOX_T3/README.md) | 实验室 PSG 明确同夜双气流。未找到免申请的原波形和逐次技师评分文件。 |

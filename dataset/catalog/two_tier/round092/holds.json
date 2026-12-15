@@ -1,0 +1,91 @@
+{
+  "reference": "SN1_SleepStages",
+  "task": "Sleep_stages",
+  "official_url": "https://physionet.org/files/psg-ipa/1.0.0/Sleep_stages/PSG/SN1_SleepStages.edf",
+  "sha256": "d45cf761dc689c4898e4eef465196aa7fd4a44b7587a1332b0fbdf9c7f6c53d4",
+  "bytes": 128290832,
+  "channels": {
+    "Flow": {
+      "hz": 256,
+      "native_rejected": 252370,
+      "archive_signal_match": true
+    },
+    "SpO2": {
+      "hz": 4,
+      "native_rejected": 253,
+      "archive_signal_match": true
+    },
+    "Thor": {
+      "hz": 32,
+      "native_rejected": 14110,
+      "archive_signal_match": true
+    },
+    "Abdo": {
+      "hz": 32,
+      "native_rejected": 16047,
+      "archive_signal_match": true
+    }
+  },
+  "required_samples": 19200,
+  "frequency": 32,
+  "overlap_bounds": [
+    {
+      "query": "tr03-0900",
+      "lag_interval": [
+        -725088,
+        -724287
+      ],
+      "positions": 801,
+      "max_reference_overlap_32hz": 238272,
+      "native_endpoint_bins_32hz": {
+        "Flow": 10954,
+        "Thor": 5689,
+        "Abdo": 7334
+      },
+      "additional_filter_or_boundary_bins_32hz": {
+        "Flow": 18340,
+        "Thor": 0,
+        "Abdo": 0
+      },
+      "longest_without_native_endpoints_32hz": {
+        "Flow+Thor": 9721,
+        "Flow+Abdo": 7151,
+        "Thor+Abdo": 5369
+      },
+      "longest_after_full_mask_32hz": {
+        "Flow+Thor": 9701,
+        "Flow+Abdo": 7151,
+        "Thor+Abdo": 5369
+      }
+    },
+    {
+      "query": "tr03-1100",
+      "lag_interval": [
+        -775968,
+        -775199
+      ],
+      "positions": 769,
+      "max_reference_overlap_32hz": 146880,
+      "native_endpoint_bins_32hz": {
+        "Flow": 6871,
+        "Thor": 1491,
+        "Abdo": 5593
+      },
+      "additional_filter_or_boundary_bins_32hz": {
+        "Flow": 13150,
+        "Thor": 0,
+        "Abdo": 0
+      },
+      "longest_without_native_endpoints_32hz": {
+        "Flow+Thor": 9721,
+        "Flow+Abdo": 4630,
+        "Thor+Abdo": 5369
+      },
+      "longest_after_full_mask_32hz": {
+        "Flow+Thor": 9701,
+        "Flow+Abdo": 4630,
+        "Thor+Abdo": 5369
+      }
+    }
+  ]
+}

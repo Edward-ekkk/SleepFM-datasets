@@ -25,19 +25,19 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round091/README.md"
+      "evidence": "round092/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round091/README.md"
+      "evidence": "round092/README.md"
     },
     {
       "id": "close_full_admission_audit",
       "status": "DEFERRED_TO_RECORD_ADMISSION",
-      "action": "第三批 64 夜已复现全部四路和原模板。102 份公开参考的 6,528 对中尚有 290 对的 504,920 个不同时移需要完整输入支持。参考端已排查。SN1_SleepStages 两对的 1,570 个时移在参考侧即缺少支持。另 288 对按已存参考可用区间和原时移，优先取查询端可对齐短段，避免重复下载整夜。完整训练比对仍需原授权主机。前两批 12 对仍保留原连续性要求，另查 472 份实际气流替换和 212、980 条既有训练参考回执缺口。",
-      "latest_evidence": "round091/README.md"
+      "action": "第三批 64 夜与 102 份公开参考之间的 290 对已补查 288 对，未见疑似重复。余下两对 SN1_SleepStages 共 1,570 个时移，原生量程端点已使最长连续双路不足 304 秒。维持待核，仅在获得独立身份依据或新原件时重开，不重复下载。后续公开比对先查存档回执和未覆盖的来源组合。完整训练复查仍需授权主机。前两批 12 对保留原要求。继续核对 472 份替换气流及 212、980 条训练参考回执缺口。",
+      "latest_evidence": "round092/README.md"
     },
     {
       "id": "acquisition_condition_evaluation",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round091/SUMMARY.json",
+  "current_round": "round092/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round091/SUMMARY.json",
+  "latest_completed_round": "round092/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "继续从论文附件、大学临床与设备厂商公开文件目录查整夜四路及人工事件配对。优先有同步双气流、可定位掉线或量程异常的数据。分开登记只有摘要、统计表、研究说明的命中，不重复下载已核的附件。",
+      "action": "优先从论文补充文件、设备数据导出示例、大学与医院数据仓库寻找成人四实测通道和人工逐次事件。先核实发布内容，再核对同夜压力与热敏、故障时间及评分是否可公开配对。已登记项目只跟进新的数据文件、版本或访问变化。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round091/README.md",
+      "latest_evidence": "round092/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -79,17 +79,17 @@
       "institution_file_index_checkpoint": "round078/repositories.json",
       "unmapped_parent_results": "round078/unmatched_parent_review.json",
       "lower_priority_partial_only_doi": "10.7910/DVN/RWM03Y",
-      "screening_queries": "round091/discovery.json"
+      "screening_queries": "round092/discovery.json"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "继续从论文附件、大学临床与设备厂商公开文件目录查整夜四路及人工事件配对。优先有同步双气流、可定位掉线或量程异常的数据。分开登记只有摘要、统计表、研究说明的命中，不重复下载已核的附件。",
-      "latest_evidence": "round091/README.md",
+      "action": "优先从论文补充文件、设备数据导出示例、大学与医院数据仓库寻找成人四实测通道和人工逐次事件。先核实发布内容，再核对同夜压力与热敏、故障时间及评分是否可公开配对。已登记项目只跟进新的数据文件、版本或访问变化。",
+      "latest_evidence": "round092/README.md",
       "source_sensor_reference": "round072/README.md",
       "latest_attachment_check": "round086/evidence.json",
-      "screening_queries": "round091/discovery.json"
+      "screening_queries": "round092/discovery.json"
     },
     {
       "priority": 3,
@@ -107,15 +107,17 @@
         "flow_replacement": 472
       },
       "pending_thermal_source_comparison": "round082/check_fit_reference_join.py",
-      "supplemental_public_comparison": "round091/README.md",
-      "next_public_comparison": "第三批 64 夜已复现全部四路和原模板。102 份公开参考的 6,528 对中尚有 290 对的 504,920 个不同时移需要完整输入支持。参考端已排查。SN1_SleepStages 两对的 1,570 个时移在参考侧即缺少支持。另 288 对按已存参考可用区间和原时移，优先取查询端可对齐短段，避免重复下载整夜。完整训练比对仍需原授权主机。",
+      "supplemental_public_comparison": "round092/README.md",
+      "next_public_comparison": "第三批 64 夜与 102 份公开参考之间的 290 对已补查 288 对，未见疑似重复。余下两对 SN1_SleepStages 共 1,570 个时移，原生量程端点已使最长连续双路不足 304 秒。维持待核，仅在获得独立身份依据或新原件时重开，不重复下载。后续公开比对先查存档回执和未覆盖的来源组合。完整训练复查仍需授权主机。",
       "third_public_batch_verified_inputs": 64,
       "third_public_batch_reference_views": 102,
-      "third_public_batch_remaining_pairs": 290,
-      "third_public_batch_remaining_intervals": "round091/alternate.json",
+      "third_public_batch_remaining_pairs": 2,
+      "third_public_batch_remaining_intervals": "round092/comparison.json",
       "query_registry_followup": "round091/join.json",
       "reference_support_intervals": "round091/reference_support.json",
-      "third_batch_pairs_needing_query_segments": 288
+      "third_batch_pairs_needing_query_segments": 0,
+      "third_public_batch_reference_limits": "round092/holds.json",
+      "third_public_batch_remaining_shifts": 1570
     },
     {
       "priority": 4,
@@ -147,7 +149,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round091/SUMMARY.json",
+  "latest_checkpoint": "round092/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
