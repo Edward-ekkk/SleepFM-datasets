@@ -1,5 +1,9 @@
 # PhysioNet Challenge 2018
 
+## [第 91 批复核](../../catalog/two_tier/round091/README.md)
+
+按第 3 批历史查询顺序重建 64 夜四通道与 64 份模板，完整散列均匹配。与两组共 102 份公开参考比较，覆盖 6,528 对，其中 526 对有片段缺少两路完整支持。此范围不能替代完整训练去重。[原件与重建结果](../../catalog/two_tier/round091/restored.json) · [逐对结果](../../catalog/two_tier/round091/pairs.csv)
+
 ## 原件下载
 
 [MGH 训练分区示例 tr03-0005.mat](<https://physionet.org/files/challenge-2018/1.0.0/training/tr03-0005/tr03-0005.mat>)

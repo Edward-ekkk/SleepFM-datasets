@@ -1,5 +1,9 @@
 # An optimized framework for processing multicentric polysomnographic data incorporating expert human oversight
 
+## [第 91 批复核](../../catalog/two_tier/round091/README.md)
+
+[同项目呼吸评分研究](https://doi.org/10.1111/jsr.14391)补充了设备和人工标注信息。[研究全文](https://www.utupub.fi/server/api/core/bitstreams/fc40ba19-10e9-4878-86f5-619fc3809df0/content)描述了 2021 年在冰岛用 Nox A1 采集的 50 份家庭 PSG，由 7 个睡眠中心的 10 名专家评分。使用鼻压、呼吸努力带和血氧，呼吸暂停用鼻压判读。研究声明数据不共享。未取得可公开下载的事件时钟与原波形，也没有跨论文逐夜对应表，保守合并为关联研究线索。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

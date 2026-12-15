@@ -1,5 +1,9 @@
 # Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological
 
+## [第 91 批复核](../../catalog/two_tier/round091/README.md)
+
+本组作为公开去重参考，与第三批 64 个 MGH 夜进行 5,248 对片段比较。单路达到 0.95 的时移出现 0 次，有 184 对至少一个峰缺少两路完整支持。参考数量不折算为新事件标注夜数。[对照结果与待核项](../../catalog/two_tier/round091/screen.json)
+
 ## 原件下载
 
 [PressureFlow.rar 原始鼻压导出](<https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/6da8b71f-9f25-443c-bbcb-df26b8f461d4/file_downloaded>)

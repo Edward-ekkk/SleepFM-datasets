@@ -1,36 +1,24 @@
-# MENDELEY_DMS8VYW4J9
+# MMSAC 睡眠呼吸与代谢特征表
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件与版本
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `MENDELEY_DMS8VYW4J9` |
-| 条目类型 | `non_dataset_or_derivative_search_hit`；不是独立队列数量证明 |
-| 尚缺条件 | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[Mendeley Data 发布页](<https://data.mendeley.com/datasets/dms8vyw4j9/1>) · [MMSAC_Dataset.csv](<https://data.mendeley.com/public-files/datasets/dms8vyw4j9/files/ba4bb0f3-8aea-4cfb-8d4f-9786ded4f462/file_downloaded>) · [许可 CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>)
 
-## 来源与访问
+发布者列出 2 个下载地址，按 SHA-256 合并为 2 份不同内容，共 2,585,184 字节。按不同散列完整下载并核对大小。下表保留全部地址，同名文件依据散列区分。
 
-- [来源入口 1](https://data.mendeley.com/datasets/dms8vyw4j9/1)
+Omar Elzeki 等，Mendeley Data 第 1 版，DOI 10.17632/dms8vyw4j9.1。可用于比较特征字典及识别重复键。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+CSV 中有 10,044 行、47 列，所有整行均不同。鼻气流、胸部用力和血氧各为一列统计值，没有逐采样点时钟和独立腹带波形。说明文件注明使用合成组合键。实际有 7,766 种键值，其中 1,792 种出现多次，涉及 4,070 行。键值重复不能确定是同一个人，无法据此推算独立夜数。
 
-## 通道、标签、时间轴和可用性
+## 实验用途
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+**部分符合。** 只有汇总特征，缺少四通道原波形和带起止时间的人工事件。 不签发监督窗口或独立记录数，未用于冻结模型或训练集去重。严格新增 0 夜。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+[读取程序](../../catalog/two_tier/round091/read_attachments.py) · [逐文件结构核对](../../catalog/two_tier/round091/inspections.json) · [历史核查](metadata.json) · [返回目录](../README.md)
 
-## 已有逐项结论
+## 发布方全部下载地址
 
-- **EXCLUDED_PATIENT_FEATURE_TABLES**：Current author landing page describes10044patient rows with47engineered features, derived from listed Kaggle/other structured health tables. Signal-like column names are scalar features, not released continuous quartet waveforms/manual intervals. No original acquisitions added.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+| 文件名 | 字节 | 原件 | SHA-256 |
+|---|---:|---|---|
+| Dataset Description.docx | 36424 | [下载](<https://data.mendeley.com/public-files/datasets/dms8vyw4j9/files/00beea16-136f-4306-8a4f-912f0c0c3dfb/file_downloaded>) | `00c711798712c962096bdd7e6817cc0221a2ee3a4136e901506c9b29bf6c1aed` |
+| MMSAC_Dataset.csv | 2548760 | [下载](<https://data.mendeley.com/public-files/datasets/dms8vyw4j9/files/ba4bb0f3-8aea-4cfb-8d4f-9786ded4f462/file_downloaded>) | `713c9a65cb06bfc8dd2b92aa6e8726feb92e47f1d0b7f30618f5633baa22bf0e` |

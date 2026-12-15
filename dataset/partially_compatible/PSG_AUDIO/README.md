@@ -1,5 +1,9 @@
 # PSG-Audio
 
+## [第 91 批复核](../../catalog/two_tier/round091/README.md)
+
+公开去重参考中有 15 夜各存压力、热敏两种输入。记录标识、原件、时间轴、事件区间及其余三通道散列对应。质量候选中这 15 夜各只取热敏版本。30 份计划共同保留 20,703 个输入窗，逐窗标签一致，含 20,702 个可监督目标。一个夜的压力版标注另将全部 ChannelFail 区间设为未知。仅比较可用窗口，未计算新的 AHI 或模型性能。[逐夜口径与结果](../../catalog/two_tier/round091/athens_by_night.csv)
+
 ## [第 90 批核查](../../catalog/two_tier/round090/README.md)
 
 [声音降噪项目](../NDR_APNEA_AUDIO_FEATURES/README.md)中另附的 RML 与已存 A001 评分的 241,848 字节及 SHA-256 完全相同。文件散列为 `717154eaada649c78d8b1c5b17d5a7f4c253bc487a61f0a9addb1b5bcad1e770`。[核对明细](../../catalog/two_tier/round090/publication.json)。该副本不计新记录。特征表中的其他标识与原夜的关系仍未查明。

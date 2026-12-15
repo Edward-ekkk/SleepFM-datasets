@@ -4,6 +4,9 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [MMSAC 睡眠呼吸与代谢特征表](../MENDELEY_DMS8VYW4J9/README.md) | 只有汇总特征，缺少四通道原波形和带起止时间的人工事件。 |
+| [呼吸音分类研究的图表与结果](../DC-7a8559b9f210/README.md) | 现有材料可核对声音分类统计，缺少原始声音与四路波形和人工事件的配对。 |
+| [呼吸事件前后脑电与血氧统计](../SPECTRAL_ENTROPY_RESP_STATS/README.md) | 可研究事件相关统计表的字段，未核到完整气流、胸腹带和血氧原件或配对的人工事件时间轴。 |
 | [睡眠呼吸声音降噪项目的分类特征表](../NDR_APNEA_AUDIO_FEATURES/README.md) | 声学特征表没有原始四通道或逐行绝对时钟。另附的示例评分文件与已有雅典 A001 重复。 |
 | [rsleep 的鼻压四通道短段和独立 Noxturnal 事件表示例](../RSLEEP_NOX_EXPORT_TESTS/README.md) | 四通道共 120 秒。三份事件表与 EDF 均无时钟重叠，不能用于事件监督。 |
 | [SANSA 同夜 PSG 评分的两张附表](../PRIMARY262_SANSA_NCT06070389/README.md) | 只有不同入排条件下的汇总结果，待原始 PSG 和人工事件表。 |

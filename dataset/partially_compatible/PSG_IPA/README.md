@@ -1,5 +1,9 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+## [第 91 批复核](../../catalog/two_tier/round091/README.md)
+
+本组作为公开去重参考，与第三批 64 个 MGH 夜进行 1,280 对片段比较。单路达到 0.95 的时移出现 0 次，有 342 对至少一个峰缺少两路完整支持。参考数量不折算为新事件标注夜数。[对照结果与待核项](../../catalog/two_tier/round091/screen.json)
+
 ## [第 90 批核查](../../catalog/two_tier/round090/README.md)
 
 [5 份 PSG 和 60 份纯人工评分原件](../../catalog/two_tier/round090/official_files.csv) · [逐夜覆盖、有效秒数和监督窗](../../catalog/two_tier/round090/by_night.csv)

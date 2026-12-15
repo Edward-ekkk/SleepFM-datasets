@@ -1,10 +1,10 @@
-# 135 个来源的原件下载与逐项核对
+# 138 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 135 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 138 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，67 项指向原始文件或原始样例，15 项指向处理后文件，48 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，67 项指向原始文件或原始样例，16 项指向处理后文件，50 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
-最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
 
 ## A
 
@@ -133,6 +133,7 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [MMSAC 睡眠呼吸与代谢特征表](<../../../partially_compatible/MENDELEY_DMS8VYW4J9/README.md>) | MMSAC 特征 CSV | [下载](<https://data.mendeley.com/public-files/datasets/dms8vyw4j9/files/ba4bb0f3-8aea-4cfb-8d4f-9786ded4f462/file_downloaded>) |
 | [下颌前移器治疗前后配对 AHI](<../../../partially_compatible/MAD_PAIRED_PSG65/README.md>) | 论文附件、发表数据表或方法材料 | [作者数据表 BD Efectividad_DAM_0.xlsx](<https://data.mendeley.com/public-files/datasets/h9fpkk2dgf/files/3d7a10a3-7455-4a78-858b-25e86621c3b0/file_downloaded>) |
 | [MIT-BIH Polysomnographic Database](<../../../partially_compatible/MITBIH_PSG/README.md>) | 作者发布的原始文件或原始样例 | [slp01a.dat 原始多导波形](<https://physionet.org/files/slpdb/1.0.0/slp01a.dat>) |
 
@@ -191,6 +192,8 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [呼吸事件前后脑电与血氧统计](<../../../partially_compatible/SPECTRAL_ENTROPY_RESP_STATS/README.md>) | 脑电和血氧统计 | [下载](<https://data.mendeley.com/public-files/datasets/smfczbwgwj/files/9320fb8b-e8a7-4929-8d52-64996baa5de7/file_downloaded>) |
+| [呼吸音分类研究的图表与结果](<../../../partially_compatible/DC-7a8559b9f210/README.md>) | 声音分类配图统计 | [下载](<https://data.mendeley.com/public-files/datasets/wrf77nvb8z/files/1ec58eb0-b525-46b1-9e7b-cc43dafe8691/file_downloaded>) |
 | [SANSA 同夜 PSG 评分的两张附表](<../../../partially_compatible/PRIMARY262_SANSA_NCT06070389/README.md>) | 论文汇总表 | [SANSA 的 AHI 和总睡眠时间汇总表](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12206633.1/Table_1.docx>) |
 | [斯坦福 Arc 腕部活动与 PSG 睡眠判别研究](<../../../partially_compatible/STANFORD_ARC_SLEEP_WAKE/README.md>) | 论文附件、发表数据表或方法材料 | [分期与活动量原包（RAR）](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7498244.1/pone.0238464.s001.rar>) |
 | [上海交大近红外与热成像呼吸监测](<../../../partially_compatible/SHANGHAI_NIR_THERMAL_BREATHING/README.md>) | 作者发布的原始文件或原始样例 | [近红外和热成像视频 ZIP](<https://ndownloader.figshare.com/files/9558223>) |

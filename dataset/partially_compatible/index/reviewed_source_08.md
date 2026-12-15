@@ -28,7 +28,6 @@
 | [somnyfit-website/psg-age-estimation](../GITHUB-somnyfit-website_psg-age-estimation/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Source code for "Feasibility of Radar-Based Respiratory Event Screening of Acute Stroke Patients in a Clinical Ward"](../ZENODO_SOURCE_20817924/README.md) | 来源或模型适配证据未完成核查 |
 | [Spectral Features Dominate BCG Respiratory-Event Detection](../BCG_USZ155_260828242/README.md) | 来源或模型适配证据未完成核查 |
-| [Spectral power and sample entropy respiratory-event statistics](../SPECTRAL_ENTROPY_RESP_STATS/README.md) | 通道不齐或没有四通道发布证据 |
 | [Speech-based OSA severity conference materials](../SPEECH_OSA_10006340/README.md) | 来源或模型适配证据未完成核查 |
 | [SPSleepNet: enhancing EEG-based sleep staging for OSA patients via sleep position integration](../PRIMARY259_EYE_ENT_SPSLEEPNET_02030/README.md) | 来源或模型适配证据未完成核查 |
 | [SS1 Sleep Annotations SS1 Annotations de sommeil](../MASS_SS1_PUBLIC_ANNOTATIONS/README.md) | 访问或资质条件未满足 |

@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [加拿大金斯顿 MediByte 与同夜 Sandman PSG](../KINGSTON_MEDIBYTE_SIMULTANEOUS/README.md) | 同夜压力和热敏，人工独立评分并报告了真实信号故障。未找到免申请下载的原波形与逐次评分。 |
+| [北京大学人民医院压力与热敏气流的分夜研究](../PKUPH_PRESSURE_THERMISTOR_2006/README.md) | 两种传感器在不同夜采集。仅核到摘要及 PDF 条目，未核到公开波形和逐次评分表。 |
 | [慢性心衰成人家庭监测与同夜 Nox-T3 和 PSG 对照](../CHF_HSAT_PENN_PKU_NOX_T3/README.md) | 实验室 PSG 明确同夜双气流。未找到免申请的原波形和逐次技师评分文件。 |
 | [鼻内氟替卡松研究的鼻压与热敏评分](../FLUTICASONE_DUAL_AIRFLOW_PSG/README.md) | 可用于核对两种气流传感器在评分中的分工。未见可下载的原始波形和逐次事件表。 |
 | [儿童鼻腔通畅度与口面特征研究](../NASAL_PATENCY_CHILDREN_123/README.md) | 儿童鼻腔通畅度资料，仅作测量方法参考，排除出成人整夜任务。 |

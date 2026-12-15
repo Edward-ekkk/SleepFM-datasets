@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 135,
+  "source_count": 138,
   "entry_counts": {
     "original_file": 67,
-    "published_attachment": 48,
-    "processed_file": 15,
+    "published_attachment": 50,
+    "processed_file": 16,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 107,
+  "preferred_urls_not_previously_in_source_readme": 110,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -3446,6 +3446,63 @@
       "other_checked_links": [],
       "provider_reference": "https://github.com/Solomon-Nderit/Evaluating-Noise-Reduction-Techniques/tree/74be30cf90cd8ff261b0f164623ca009ba800601/data/datasets",
       "project_pointer": "dataset/catalog/two_tier/round090/publication.json"
+    },
+    {
+      "source_id": "MENDELEY_DMS8VYW4J9",
+      "readme": "dataset/partially_compatible/MENDELEY_DMS8VYW4J9/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "MMSAC 睡眠呼吸与代谢特征表",
+      "url": "https://data.mendeley.com/public-files/datasets/dms8vyw4j9/files/ba4bb0f3-8aea-4cfb-8d4f-9786ded4f462/file_downloaded",
+      "access_check": {
+        "status": 200,
+        "format": "csv",
+        "bytes": 2548760,
+        "sha256_complete": "713c9a65cb06bfc8dd2b92aa6e8726feb92e47f1d0b7f30618f5633baa22bf0e"
+      },
+      "scope": "只有汇总特征，缺少四通道原波形和带起止时间的人工事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://data.mendeley.com/datasets/dms8vyw4j9/1",
+      "project_pointer": "dataset/catalog/two_tier/round091/attachments.json"
+    },
+    {
+      "source_id": "DC-7a8559b9f210",
+      "readme": "dataset/partially_compatible/DC-7a8559b9f210/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "呼吸音分类研究的图表与结果",
+      "url": "https://data.mendeley.com/public-files/datasets/wrf77nvb8z/files/1ec58eb0-b525-46b1-9e7b-cc43dafe8691/file_downloaded",
+      "access_check": {
+        "status": 200,
+        "format": "xlsx",
+        "bytes": 45833,
+        "sha256_complete": "17429e3ff1289763cf8f592924659acc1539eed67057045b7603056dfe6da652"
+      },
+      "scope": "现有材料可核对声音分类统计，缺少原始声音与四路波形和人工事件的配对。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://data.mendeley.com/datasets/wrf77nvb8z/1",
+      "project_pointer": "dataset/catalog/two_tier/round091/attachments.json"
+    },
+    {
+      "source_id": "SPECTRAL_ENTROPY_RESP_STATS",
+      "readme": "dataset/partially_compatible/SPECTRAL_ENTROPY_RESP_STATS/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "呼吸事件前后脑电与血氧统计",
+      "url": "https://data.mendeley.com/public-files/datasets/smfczbwgwj/files/9320fb8b-e8a7-4929-8d52-64996baa5de7/file_downloaded",
+      "access_check": {
+        "status": 200,
+        "format": "xlsx",
+        "bytes": 9742,
+        "sha256_complete": "699c86a714992094a1bb23a29eb717e71e85e3707c75e86ff412fe0d00f8df3d"
+      },
+      "scope": "可研究事件相关统计表的字段，未核到完整气流、胸腹带和血氧原件或配对的人工事件时间轴。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://data.mendeley.com/datasets/smfczbwgwj/2",
+      "project_pointer": "dataset/catalog/two_tier/round091/attachments.json"
     }
   ],
   "incremental_review": {
@@ -3507,5 +3564,15 @@
       "NDR_APNEA_AUDIO_FEATURES"
     ],
     "scope": "Acoustic features only. Example RML is identical to the archived Athens A001 scoring file."
+  },
+  "round091": {
+    "date": "2026-12-15",
+    "prior_index_commit": "1036ff7177f9cf117f7a22cedc0bd8aa843d05ef",
+    "new_source_access_entries": [
+      "MENDELEY_DMS8VYW4J9",
+      "DC-7a8559b9f210",
+      "SPECTRAL_ENTROPY_RESP_STATS"
+    ],
+    "scope": "Three existing Mendeley study entries with checked tables. No additional clinical record claimed."
   }
 }

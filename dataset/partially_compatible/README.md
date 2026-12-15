@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,028 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,030 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 91 批](../catalog/two_tier/round091/README.md)核对 15 对雅典同夜输入、64 个 MGH 查询夜和三项研究的 123 份不同附件。新增[加拿大金斯顿同夜研究](./KINGSTON_MEDIBYTE_SIMULTANEOUS/README.md)和[北大人民医院分夜研究](./PKUPH_PRESSURE_THERMISTOR_2006/README.md)两项说明，严格新增 0 夜。
 
 [第 90 批](../catalog/two_tier/round090/README.md)复核 PSG-IPA 的 5 夜和 60 份人工评分，新增 1 份声音特征表，另发现 1 份雅典评分副本。新增严格准入 0 夜。
 
@@ -26,6 +28,9 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [MMSAC 睡眠呼吸与代谢特征表](./MENDELEY_DMS8VYW4J9/README.md) | 0 | 只有汇总特征，缺少四通道原波形和带起止时间的人工事件。 |
+| [呼吸音分类研究的图表与结果](./DC-7a8559b9f210/README.md) | 0 | 现有材料可核对声音分类统计，缺少原始声音与四路波形和人工事件的配对。 |
+| [呼吸事件前后脑电与血氧统计](./SPECTRAL_ENTROPY_RESP_STATS/README.md) | 0 | 可研究事件相关统计表的字段，未核到完整气流、胸腹带和血氧原件或配对的人工事件时间轴。 |
 | [睡眠呼吸声音降噪项目的分类特征表](./NDR_APNEA_AUDIO_FEATURES/README.md) | 0 | 声学特征表没有原始四通道或逐行绝对时钟。另附的示例评分文件与已有雅典 A001 重复。 |
 | [rsleep 的鼻压四通道短段和独立 Noxturnal 事件表示例](./RSLEEP_NOX_EXPORT_TESTS/README.md) | 0 | 四通道共 120 秒。三份事件表与 EDF 均无时钟重叠，不能用于事件监督。 |
 | [SANSA 同夜 PSG 评分的两张附表](./PRIMARY262_SANSA_NCT06070389/README.md) | 0 | 只有不同入排条件下的汇总结果，待原始 PSG 和人工事件表。 |

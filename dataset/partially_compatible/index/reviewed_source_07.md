@@ -120,7 +120,6 @@
 | [Sleep apnea and respiratory anomaly detection from a wearable band and oxygen saturation](../AIRGO_MGH_412/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep apnea cardiac surgery clinical tables and supplementary figures](../CARDIAC_CRP_13102546/README.md) | 通道不齐或没有四通道发布证据 |
 | [Sleep Apnea Detection Based on Thoracic and Abdominal Movement Signals of Wearable Piezo-Electric Bands](../ARXIV_1612_04185_PIEZO34/README.md) | 来源或模型适配证据未完成核查 |
-| [Sleep Apnea Detection from Respiratory Sounds: Dataset Documentation](../DC-7a8559b9f210/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep Apnea Heart Rate Detection](../GITHUB_mo-gaafar_apnea-bcg-heartrate-detection/README.md) | 通道不齐或没有四通道发布证据 |
 | [Sleep apnea in adults with Down syndrome: STOP-Bang screening thesis](../UNB_DOWN_SYNDROME_SLEEP_THESIS/README.md) | 来源或模型适配证据未完成核查 |
 | [Sleep apnea in refugee and migrant populations: scoping-review tables](../MENDELEY_MIGRANT_REVIEW_K3FV9M999B/README.md) | 来源或模型适配证据未完成核查 |
