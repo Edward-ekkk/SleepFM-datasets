@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [西澳居家与实验室对照及信号丢失记录](../WASDRI_APNEALINK_OX_104/README.md) | 论文报告 13 次便携检查因信号丢失而失败，未提供可定位到时刻的故障标记或逐夜 PSG。 |
+| [纽约大学睡眠结构与纵向血浆指标研究](../NYU_AGING_PSG_64/README.md) | 同夜使用压力和热敏。论文附有披露表，未找到公开 PSG 与逐事件标注。 |
 | [Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment](../DC-d2c5c48ea986/README.md) | 耳部心血管监测资料列有呼吸努力参考信号。未明确同夜双努力带、鼻压或热敏、血氧与人工事件的配对。 |
 | [Deidentified data comparing esophageal and model computed catheter data.](../DC-1410f457e264/README.md) | 机械通气中通过食管测量与模型估计比较呼吸肌努力。未明确整夜诊断 PSG 及呼吸事件标注。 |
 | [Multiplexed Photoplethysmographic Signals.](../DC-feb53b8886ca/README.md) | 题名仅提多路光电容积描记，登记未提供摘要。 |

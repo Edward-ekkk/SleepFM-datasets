@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 189,
+  "source_count": 190,
   "entry_counts": {
     "original_file": 77,
-    "published_attachment": 83,
+    "published_attachment": 84,
     "processed_file": 24,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 161,
+  "preferred_urls_not_previously_in_source_readme": 162,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -5057,6 +5057,25 @@
       "other_checked_links": [],
       "provider_reference": "https://doi.org/10.1038/s41598-020-69935-7",
       "project_pointer": "dataset/catalog/two_tier/round098/receipts.json"
+    },
+    {
+      "source_id": "TIANJIN_GRAEL_737",
+      "readme": "dataset/partially_compatible/TIANJIN_GRAEL_737/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "天津医科大学总医院双气流与低氧指标研究",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230229.1/11325_2026_3721_MOESM1_ESM.docx",
+      "access_check": {
+        "status": 200,
+        "bytes": 57479,
+        "format": "DOCX",
+        "sha256_complete": "f6342610fd700754d96c24883d5ebbeb48141e81e1aeee88f6ea4ed7b8c41c98"
+      },
+      "scope": "补充 DOCX 只有六张统计表。没有可配对的整夜波形与逐次人工呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.1007/s11325-026-03721-z",
+      "project_pointer": "dataset/catalog/two_tier/round099/search.json"
     }
   ],
   "incremental_review": {
@@ -5221,5 +5240,13 @@
       "SUPP_PMC7421543"
     ],
     "scope": "Public device and supplementary files. Archived originals and event-level checks are reported separately."
+  },
+  "round099": {
+    "date": "2026-12-15",
+    "prior_index_commit": "9e22e6bcf0a3d0cfe53ae88d766143ab07aa5986",
+    "new_source_access_entries": [
+      "TIANJIN_GRAEL_737"
+    ],
+    "scope": "Public supplement with six summary tables only."
   }
 }

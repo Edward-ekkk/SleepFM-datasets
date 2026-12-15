@@ -25,13 +25,13 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round098/README.md"
+      "evidence": "round099/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round098/README.md"
+      "evidence": "round099/README.md"
     },
     {
       "id": "close_full_admission_audit",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round098/SUMMARY.json",
+  "current_round": "round099/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round098/SUMMARY.json",
+  "latest_completed_round": "round099/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "先追查三篇临床研究的母队列、资助编号、公开评分与原始信号配对。继续跨机构检索双气流、胸腹带、血氧与人工事件同夜公开的成人资料，并留意真实传感器故障标记。已初筛的历史线索无新证据不再逐项重取。",
+      "action": "三项临床追溯已完成。继续从开放的临床信号仓库、机构开放科学平台和设备验证论文中找原始文件。优先按文件清单中的 EDF、XML、事件表和传感器说明对照，检索范围包括原始出版库和独立的补标发布。已查的临床摘要或汇总表没有新增原件证据时跳过。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round098/README.md",
+      "latest_evidence": "round099/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -84,29 +84,29 @@
       "github_screen": "round095/repository_checks.json",
       "github_remaining": 0,
       "datacite_queue": "round098/datacite_queue.json",
-      "clinical_publications": "round098/search.json",
-      "latest_attachment_check": "round098/receipts.json",
+      "clinical_publications": "round099/search.json",
+      "latest_attachment_check": "round099/search.json",
       "datacite_last_checked": "round098/sources.json",
-      "clinical_next": "round098/next.json",
-      "unscreened_previous_dois": 0
+      "unscreened_previous_dois": 0,
+      "prior_clinical_followup_completed": "round098/next.json"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "先追查三篇临床研究的母队列、资助编号、公开评分与原始信号配对。继续跨机构检索双气流、胸腹带、血氧与人工事件同夜公开的成人资料，并留意真实传感器故障标记。已初筛的历史线索无新证据不再逐项重取。",
-      "latest_evidence": "round098/README.md",
+      "action": "三项临床追溯已完成。继续从开放的临床信号仓库、机构开放科学平台和设备验证论文中找原始文件。优先按文件清单中的 EDF、XML、事件表和传感器说明对照，检索范围包括原始出版库和独立的补标发布。已查的临床摘要或汇总表没有新增原件证据时跳过。",
+      "latest_evidence": "round099/README.md",
       "source_sensor_reference": "round072/README.md",
-      "latest_attachment_check": "round098/receipts.json",
+      "latest_attachment_check": "round099/search.json",
       "screening_queries": "round093/new_search.json",
       "metadata_screen": "round093/metadata_screen.json",
       "github_screen": "round095/repository_checks.json",
       "github_remaining": 0,
       "datacite_queue": "round098/datacite_queue.json",
-      "clinical_publications": "round098/search.json",
+      "clinical_publications": "round099/search.json",
       "datacite_last_checked": "round098/sources.json",
-      "clinical_next": "round098/next.json",
-      "unscreened_previous_dois": 0
+      "unscreened_previous_dois": 0,
+      "prior_clinical_followup_completed": "round098/next.json"
     },
     {
       "priority": 3,
@@ -167,7 +167,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round098/SUMMARY.json",
+  "latest_checkpoint": "round099/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,
