@@ -50,7 +50,11 @@ def chunks(f, member, prefix, ending):
 
 
 def read_native(f, member, prefix, ending, reference):
-    blocks = chunks(f, member, prefix, ending)
+    return decode_native(chunks(f, member, prefix, ending), member, reference)
+
+
+def decode_native(blocks, member, reference):
+    """Parse a verified archive member from a streaming decoder."""
     first = next(blocks)
     hdr = parse_edf(first, member["raw"])
     h = hdr["header_bytes"]
@@ -83,7 +87,7 @@ def read_native(f, member, prefix, ending, reference):
     return hdr, native, digest.hexdigest()
 
 
-def make_view(hdr, native, flow):
+def resampled_view(hdr, native, flow):
     n = hdr["seconds"]
     values, valid, qc = [], [], {}
     for key in (flow, "SpO2", "Thor", "Abdo"):
@@ -99,8 +103,11 @@ def make_view(hdr, native, flow):
         qc[key] = dict(invalid_native=int((~good).sum()), different_values=int(np.unique(digital).size),
                        native_sha256=sha256(digital.astype("<i2", copy=False).tobytes()).hexdigest(),
                        descending_calibration=ch["physical"][1] < ch["physical"][0])
-    arr = np.stack(values)
-    ok = np.stack(valid)
+    return np.stack(values), np.stack(valid), qc
+
+
+def make_view(hdr, native, flow):
+    arr, ok, qc = resampled_view(hdr, native, flow)
     y, joint, _ = normalization(arr, ok)
     starts, _ = strict_starts(joint, y)
     constant = []
@@ -139,6 +146,11 @@ def read_pair(f, spec, index, reference, prefix, ending):
     require(sha256(x).hexdigest() == reference["xml_sha256"], "Annotation mismatch")
     stages, events = read_scores(x)
     hdr, raw, sha = read_native(f, edf, prefix, ending, reference)
+    yield from views_from_native(hdr, raw, sha, events, reference)
+
+
+def views_from_native(hdr, raw, sha, events, reference):
+    """Apply identical channel, QC and provisional target logic to either decoder."""
     n = hdr["seconds"]
     positive, artifact = raster(events, n)
     status = next(k for k in ("Ox Status", "OxStatus") if k in raw)

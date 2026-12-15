@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 205,
+  "source_count": 207,
   "entry_counts": {
-    "original_file": 82,
+    "original_file": 84,
     "published_attachment": 90,
     "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 177,
+  "preferred_urls_not_previously_in_source_readme": 179,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -5749,6 +5749,44 @@
       "other_checked_links": [],
       "provider_reference": "https://doi.org/10.6084/m9.figshare.19729675.v1",
       "project_pointer": "dataset/catalog/two_tier/round102/downloads.json"
+    },
+    {
+      "source_id": "EDFPLUS_OSAS_20MIN",
+      "readme": "dataset/partially_compatible/EDFPLUS_OSAS_20MIN/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "OSAS 口鼻热敏与胸腹带四路片段",
+      "url": "https://www.edfplus.info/downloads/files/osas.zip",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 5416205,
+        "sha256_complete": "47289f364b6326c271cb88924e3046920e03709ed4dd55efadb8b8fecb7453db"
+      },
+      "scope": "20 分钟实测四通道，同一片段的两个版本。没有逐事件暂停或低通气评分。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://www.edfplus.info/downloads/",
+      "project_pointer": "dataset/catalog/two_tier/round103/downloads.json"
+    },
+    {
+      "source_id": "EDFPLUS_DOS_POLYMAN_SAMPLE",
+      "readme": "dataset/partially_compatible/EDFPLUS_DOS_POLYMAN_SAMPLE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "DOS Polyman 附带的口鼻热敏短记录",
+      "url": "https://www.edfplus.info/downloads/software/dospolyman.zip",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 1343848,
+        "sha256_complete": "df2e2c595ff7d3936f419348ef8725d6d9ad68366fef386580948b39eec1bc2a"
+      },
+      "scope": "只有 1 Hz 口鼻热敏，缺两路努力带、血氧与可验证的呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://www.edfplus.info/downloads/",
+      "project_pointer": "dataset/catalog/two_tier/round103/downloads.json"
     }
   ],
   "incremental_review": {
@@ -5950,5 +5988,14 @@
       "FIGSHARE_MATTRESS_19729675"
     ],
     "scope": "Four EDF prefixes, three staging files, two oximetry workbooks, a ZIP containing two annotation demos and two device study attachments."
+  },
+  "round103": {
+    "date": "2026-12-15",
+    "prior_index_commit": "53386b18c44a49bcd2e4ab244fbb5fb0abe5970a",
+    "new_source_access_entries": [
+      "EDFPLUS_OSAS_20MIN",
+      "EDFPLUS_DOS_POLYMAN_SAMPLE"
+    ],
+    "scope": "Two provider ZIPs, signal members only. The two OSAS files share identical signal samples."
   }
 }

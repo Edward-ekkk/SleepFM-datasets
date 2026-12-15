@@ -22,3 +22,5 @@ python check_fit_reference_join.py data/MANIFEST.json private_dedup/plan.json mo
 
 
 本批对已有筛查范围作了修正。全库仍有 1,108 个历史质量候选，通过完整训练集去重等全部终审的累计为 0/2,000。23 份模型身份、准备和筛查证据提供汇总散列，完整训练数据留在授权环境。[训练范围记录](training_scope.json) · [关联审计程序](bind_training_scope.py) · [下一项逐点比较](check_fit_reference_join.py) · [此前主库和补充库的覆盖范围](../round058/README.md)
+
+[第 103 批进展](../round103/README.md) 训练主机上的训练键与实际替换气流已逐点比对。472 份均有差异，外部相似性复查另计。

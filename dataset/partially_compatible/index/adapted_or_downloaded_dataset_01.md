@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [OSAS 口鼻热敏与胸腹带四路片段](../EDFPLUS_OSAS_20MIN/README.md) | 20 分钟实测四通道，同一片段的两个版本。没有逐事件暂停或低通气评分。 |
+| [DOS Polyman 附带的口鼻热敏短记录](../EDFPLUS_DOS_POLYMAN_SAMPLE/README.md) | 只有 1 Hz 口鼻热敏，缺两路努力带、血氧与可验证的呼吸事件。 |
 | [Mobile Sleep Lab 移动与固定睡眠实验室](../DC-fea49ab2edd4/README.md) | 移动与固定实验室各抽读一份 EDF，均缺当前呼吸模型的四路信号。60 份记录对应分期表。 |
 | [YASA 教学数据中的整夜 EDF 与分期](../DC-a046b0349e6b/README.md) | 抽读的 23 路 EDF 中未见四路呼吸信号。配套 CSV 仅有分期。 |
 | [失眠与睡眠状态感知研究的 PSG 示例](../INSOMNIA_HYPNODENSITY_EXAMPLE/README.md) | 42 路 EDF 中未找到所需呼吸四路。专家分期表没有呼吸事件区间。 |

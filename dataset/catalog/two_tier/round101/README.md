@@ -48,3 +48,5 @@ python check_clock.py /path/to/archives
 ~~~
 
 [本来源原件和说明](../../../partially_compatible/ZENODO_7822289_PSG/README.md) · [统计](SUMMARY.json) · [待办](next.json) · [工作清单](../WORKLIST.md)
+
+[第 103 批进展](../round103/README.md) 两包已核对发布方 MD5，时间核对已从 13 对扩展到 33 对。

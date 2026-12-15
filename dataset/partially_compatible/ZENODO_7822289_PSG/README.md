@@ -4,7 +4,7 @@
 
 [CSA 压缩包，3.44 GB](<https://zenodo.org/api/records/7822289/files/CSA%20patients%20edf%20data.rar/content>) · [OSA 压缩包，3.55 GB](<https://zenodo.org/api/records/7822289/files/OSA%20patients%20edf%20data.rar/content>) · [发布页与 CC BY 4.0 许可](<https://zenodo.org/records/7822289>)
 
-文件由发布者原址提供。两份 RAR 共 6,987,573,524 字节。[原始大小、发布方 MD5 与本次读取区段的 SHA-256](<../../catalog/two_tier/round100/ranges.json>)。这里只确认已读区段、全部评分及试读的完整成员，整包校验另计。EDF 头部含个体字段，读取程序不会导出文件名、身份字段、绝对起始时间或原始波形。
+文件由发布者原址提供。两份 RAR 共 6,987,573,524 字节。[原始大小、发布方 MD5 与本次读取区段的 SHA-256](<../../catalog/two_tier/round100/ranges.json>)。两份原包的发布方 MD5 均通过。[整包大小与 SHA-256](../../catalog/two_tier/round103/verification.json)。EDF 头部含个体字段，读取程序不会导出文件名、身份字段、绝对起始时间或原始波形。
 
 ## 为什么值得继续核对
 
@@ -13,7 +13,7 @@
 | 文件配置 | 气流 | 胸带和腹带 | 血氧 | 可判定的范围 |
 |---|---|---|---|---|
 | 30 对 | Nasal Pressure 与 Airflow 均为 32 Hz | 各 32 Hz | 16 Hz | Airflow 没有传感器说明，不能直接认定为热敏 |
-| 3 对 | NASAL KANUL 64 Hz，Termistor 或 Thermistor 256 Hz | 各 128 Hz | 1 Hz | 可做鼻导管和热敏对照的候选，需检查整夜有效性 |
+| 3 对 | NASAL KANUL 64 Hz，Termistor 或 Thermistor 256 Hz | 各 128 Hz | 1 Hz | 已对照同夜窗口，两个输入版本合计仍只算一条候选 |
 
 第二种配置的部分导联物理量程为递减顺序，读取器保留标定方向。Pressure 和 CPAP Flow 均未作为鼻导管替代。模型输入顺序固定为气流、血氧、胸带、腹带。同一时刻只使用一路气流。
 
@@ -23,9 +23,13 @@ XML 中 4,686 个暂停或低通气区间包括 3,178 次低通气、1,039 次�
 
 试读假设第一采样点和 XML 事件以同一零点计起，且评分覆盖完整记录。仅用于测试读取和窗口几何。还需独立证据核实该假设，不能直接用于整夜 AHI。[全部配对与采样率](<../../catalog/two_tier/round100/paired.json>) · [5 对试读](<../../catalog/two_tier/round100/pilot.json>)
 
-## 时间对照进展
+## 整包读取与同夜对照
 
-[第 101 批核查](../../catalog/two_tier/round101/README.md)在前 13 对文件的 1,436 条可比血氧下降区间中，原时间的最低值有 1,423 条与 XML 完全一致。提前或延后 29 秒分别为 413 条与 701 条。保留原时间轴。主气流的信号窗口覆盖率有 8/13 达到 80%。包括前述 5 对。尚未确认全部呼吸事件的评分来源。
+[第 103 批完整核验](../../catalog/two_tier/round103/README.md)已读完两份原包。主气流下，75,219 个候选窗口有 56,132 个通过信号检查，17/33 条的窗口覆盖率达到 80%。其中 223 个通过信号检查的窗口与血氧伪差区间重叠，已单列。按原时间轴试算的 6,443 个阳性窗口仅供核对读取。逐条的时长、窗口数、标签与时钟证据在[完整清单](../../catalog/two_tier/round103/complete.json)中。
+
+同夜两种气流均有明确名称的 3 条共用 7,558 个窗口起点。C15 如果分别按各自的有效时段归一化，胸腹带数值也会改变。用两种气流共同有效的时段核算后，血氧与两路努力带逐点相同。[原处理对照](../../catalog/two_tier/round103/paired_views.json) · [共同时段对照](../../catalog/two_tier/round103/shared_mask.json)。此检查没有改变训练输入或计算模型准确率。
+
+4,573 段有条件同时比较 5 个偏移量的血氧下降中，原时间最低值与 XML 相同的有 4,469 段。提前或延后 29 秒只有 1,083 和 2,211 段相同。保留原点。这个结果支持血氧与 XML 的时间对应关系，尚不能证明暂停和低通气全部经过人工评分。
 
 ## 身份与发表版本
 
@@ -37,7 +41,7 @@ CSA 包有 16 对，四个子组各 4 对。OSA 包有 17 对，四个子组为 
 
 ## 复核方式
 
-[轻量核查程序](<../../catalog/two_tier/round100/inspect_psg.py>)读取 39 个已核对的区段，合计 34,950,469 字节，包含全部 XML、目录和各 EDF 文件头及少量开头样本。[四路试读程序](<../../catalog/two_tier/round100/read_psg.py>)读取原始 RAR 并核对发布方 MD5，按 32 Hz 的原模型流程构造窗口。[运行说明](<../../catalog/two_tier/round100/README.md>)
+[轻量核查程序](<../../catalog/two_tier/round100/inspect_psg.py>)读取 39 个已核对的区段，合计 34,950,469 字节，包含全部 XML、目录和各 EDF 文件头及少量开头样本。[四路试读程序](<../../catalog/two_tier/round100/read_psg.py>)读取原始 RAR 并核对发布方 MD5，按 32 Hz 的原模型流程构造窗口。旧解码器在 O17 上出现兼容问题。复现全部 33 对请用[完整解码器](../../catalog/two_tier/round103/read_archives.py)和[新版运行说明](../../catalog/two_tier/round103/README.md)。
 
 ## 实验用途
 

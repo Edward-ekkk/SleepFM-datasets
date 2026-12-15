@@ -1,0 +1,39 @@
+{
+  "priorities": "按来源说明优先核对免申请的整夜四通道和逐条人工呼吸事件。追查 Polyman 官方演示资料是否有可与两份评分对应的公开波形，区分报告程序、短片段和配套原件。核对睡眠查看器示例与论文补充材料的来源，排除训练队列和重复发布。",
+  "training": "历史 1,108 条候选的三个参考范围已全部核验回执。472 条实际训练气流与原参考均有差异。授权主机正在按冻结输入复查，待完整汇总和复核异常后再更新状态。训练队列只用于排重。",
+  "training_probe": "thermal_probe.json",
+  "archive_full_check_pending": false,
+  "training_dedup_completed": false,
+  "pending": [
+    {
+      "id": "POLYMAN_INSTALLER_DEMOS",
+      "listing": "https://www.edfplus.info/downloads/",
+      "author": "https://sites.google.com/view/diegoalvarezestevez/projects/polyman",
+      "action": "只检查公开说明和可直接读取的数据成员，避免运行安装程序。单独检验与报告文件的配对依据。"
+    },
+    {
+      "id": "VIEWER4",
+      "url": "https://github.com/DennisDean/SleepScienceViewer4",
+      "action": "核对示范信号和标注是否有公开独立来源。"
+    },
+    {
+      "id": "ZENODO_7822289_PSG",
+      "url": "https://zenodo.org/records/7822289",
+      "action": "整包读取完成。优先查版本、逐人年龄、评分流程和额外文件归属，另做独立去重，不能套用 1,108 条历史候选的回执。"
+    }
+  ],
+  "prior_artifact_checks": [
+    {
+      "url": "https://github.com/KeondoPark/SleepMaMi/blob/main/data/README.md",
+      "outcome": "说明既有队列的预处理方法。未确认额外免申请原件。"
+    },
+    {
+      "url": "https://uef-smartsleeplab.github.io/sleeplab-format/examples/edf_conversion/",
+      "outcome": "复用 Sleep Cassette 的格式转换示例。"
+    },
+    {
+      "url": "https://www.thoracic.org/professionals/clinical-resources/sleep/sleep-modules/interpreting-sleep-studies-primer.php",
+      "outcome": "教学报告和图例，未确认四路整夜数据与事件文件。"
+    }
+  ]
+}

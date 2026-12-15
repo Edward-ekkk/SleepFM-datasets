@@ -52,3 +52,5 @@ python read_psg.py /path/to/archives
 第一条按核对区段在线复查，第二条在本地复查相同区段。第三条先核对整包 MD5 再读取两种气流配置。另有 [OSASUD 比对程序](check_osasud.py)与[设备和表格核查程序](check_tables.py)。
 
 [统计](SUMMARY.json) · [下一步](next.json) · [长期任务](../WORKLIST.md) · [198 个材料入口](../../cloud_archive/downloads/source_links.md)
+
+[第 103 批进展](../round103/README.md) 完整读取请用第 103 批的 UnRAR 入口。libarchive 在 O17 上出现解码兼容问题。

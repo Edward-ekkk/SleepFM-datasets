@@ -20,3 +20,5 @@
 | [澳大利亚 NeuRA](../../../partially_compatible/NEURA_VARIABLE_MASK_PRESSURE/README.md) | 新取得出版社原附件内 95.704 秒的流量和两路压力，可用 Python 读取 | 0 |
 | [山东大学齐鲁医院](../../../partially_compatible/QILU_IR_UWB_PSG/README.md) | 40 人的 PSG 有双气流方案，另 39 人为床垫对照，尚缺公开逐夜文件 | 0 |
 | [北京大学人民医院](../../../partially_compatible/PKUPH_MIANYUN_SARA/README.md) | 130 人同夜做手机与人工 PSG 对照，年龄含未成年人，尚缺公开逐夜文件 | 0 |
+
+[第 103 批进展](../round103/README.md) 原有的 212 条和 980 条回执缺口均已补齐。旧气流与实际训练气流分开统计。

@@ -25,19 +25,19 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round102/README.md"
+      "evidence": "round103/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round102/README.md"
+      "evidence": "round103/README.md"
     },
     {
       "id": "close_full_admission_audit",
-      "status": "DEFERRED_TO_RECORD_ADMISSION",
-      "action": "第三批 64 夜与 102 份公开参考之间的 290 对已补查 288 对，未见疑似重复。余下两对 SN1_SleepStages 共 1,570 个时移，原生量程端点已使最长连续双路不足 304 秒。维持待核，仅在获得独立身份依据或新原件时重开，不重复下载。后续公开比对先查存档回执和未覆盖的来源组合。完整训练复查仍需授权主机。前两批 12 对保留原要求。继续核对 472 份替换气流及 212、980 条训练参考回执缺口。",
-      "latest_evidence": "round092/README.md"
+      "status": "RUNNING",
+      "action": "历史 1,108 条候选的三个参考范围已全部核验回执。472 条实际训练气流与原参考均有差异。授权主机正在按冻结输入复查，待完整汇总和复核异常后再更新状态。训练队列只用于排重。第三批 64 夜与 102 份公开参考之间的 290 对已补查 288 对，未见疑似重复。余下两对 SN1_SleepStages 共 1,570 个时移，原生量程端点已使最长连续双路不足 304 秒。维持待核，仅在获得独立身份依据或新原件时重开，不重复下载。后续公开比对先查存档回执和未覆盖的来源组合。前两批 12 对保留原要求。",
+      "latest_evidence": "round103/README.md"
     },
     {
       "id": "acquisition_condition_evaluation",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round102/SUMMARY.json",
+  "current_round": "round103/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round102/SUMMARY.json",
+  "latest_completed_round": "round103/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "继续核对 Zenodo 7822289 两个原包及全部 33 对文件。核查 EDF 标准站点的 OSAS 和 Polyman 短例，按信号内容区分格式副本及独立记录，追查配套评分。新检索优先检查发布方的参考记录、评分示例和设备导出，不重复请求本批已确认的目录。",
+      "action": "按来源说明优先核对免申请的整夜四通道和逐条人工呼吸事件。追查 Polyman 官方演示资料是否有可与两份评分对应的公开波形，区分报告程序、短片段和配套原件。核对睡眠查看器示例与论文补充材料的来源，排除训练队列和重复发布。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round102/README.md",
+      "latest_evidence": "round103/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -85,11 +85,11 @@
       "github_remaining": 0,
       "datacite_queue": "round098/datacite_queue.json",
       "clinical_publications": "round101/publication.json",
-      "latest_attachment_check": "round102/downloads.json",
+      "latest_attachment_check": "round103/downloads.json",
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round102/next.json",
+      "clinical_next": "round103/next.json",
       "publication_file_queue": "round101/queue.json",
       "publication_file_check": "round102/attachment_inventory.json",
       "publication_primary_unanswered": 0,
@@ -99,10 +99,10 @@
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "继续核对 Zenodo 7822289 两个原包及全部 33 对文件。核查 EDF 标准站点的 OSAS 和 Polyman 短例，按信号内容区分格式副本及独立记录，追查配套评分。新检索优先检查发布方的参考记录、评分示例和设备导出，不重复请求本批已确认的目录。",
-      "latest_evidence": "round102/README.md",
+      "action": "按来源说明优先核对免申请的整夜四通道和逐条人工呼吸事件。追查 Polyman 官方演示资料是否有可与两份评分对应的公开波形，区分报告程序、短片段和配套原件。核对睡眠查看器示例与论文补充材料的来源，排除训练队列和重复发布。",
+      "latest_evidence": "round103/README.md",
       "source_sensor_reference": "round072/README.md",
-      "latest_attachment_check": "round102/downloads.json",
+      "latest_attachment_check": "round103/downloads.json",
       "screening_queries": "round102/osf.json",
       "metadata_screen": "round093/metadata_screen.json",
       "github_screen": "round095/repository_checks.json",
@@ -112,7 +112,7 @@
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round102/next.json",
+      "clinical_next": "round103/next.json",
       "publication_file_queue": "round101/queue.json",
       "publication_file_check": "round102/attachment_inventory.json",
       "publication_primary_unanswered": 0,
@@ -121,9 +121,9 @@
     {
       "priority": 3,
       "source": "TRAINING_REFERENCE_DEDUP",
-      "status": "DEFERRED_TO_RECORD_ADMISSION",
-      "action": "优先对训练实际采用替换气流的 472 夜做来源键和时钟核对，逐点比未替换 HDF。对真实不同的输入补做单导联相似筛查；两导联结果仅在相同已有时移、时间轴和其他导联一致的条件下复用。其余 212 条对 SHHS 主库缺模板回执，980 条对 MESA/MrOS 缺该项回执，仍单独追查。",
-      "latest_evidence": "round082/README.md",
+      "status": "RUNNING",
+      "action": "历史 1,108 条候选的三个参考范围已全部核验回执。472 条实际训练气流与原参考均有差异。授权主机正在按冻结输入复查，待完整汇总和复核异常后再更新状态。训练队列只用于排重。",
+      "latest_evidence": "round103/README.md",
       "first_batch_query_queries_verified": 64,
       "first_batch_held_conversion_inputs": [],
       "first_batch_two_apsaa_peak_pairs_still_held": 0,
@@ -133,9 +133,8 @@
         "nights": 6173,
         "flow_replacement": 472
       },
-      "pending_thermal_source_comparison": "round082/check_fit_reference_join.py",
       "supplemental_public_comparison": "round092/README.md",
-      "next_public_comparison": "第三批 64 夜与 102 份公开参考之间的 290 对已补查 288 对，未见疑似重复。余下两对 SN1_SleepStages 共 1,570 个时移，原生量程端点已使最长连续双路不足 304 秒。维持待核，仅在获得独立身份依据或新原件时重开，不重复下载。后续公开比对先查存档回执和未覆盖的来源组合。完整训练复查仍需授权主机。",
+      "next_public_comparison": "第三批 64 夜与 102 份公开参考之间的 290 对已补查 288 对，未见疑似重复。余下两对 SN1_SleepStages 共 1,570 个时移，原生量程端点已使最长连续双路不足 304 秒。维持待核，仅在获得独立身份依据或新原件时重开，不重复下载。后续公开比对先查存档回执和未覆盖的来源组合。",
       "third_public_batch_verified_inputs": 64,
       "third_public_batch_reference_views": 102,
       "third_public_batch_remaining_pairs": 2,
@@ -145,7 +144,18 @@
       "third_batch_pairs_needing_query_segments": 0,
       "third_public_batch_reference_limits": "round092/holds.json",
       "third_public_batch_remaining_shifts": 1570,
-      "publication_alignment_evidence": "round097/psgipa.json"
+      "publication_alignment_evidence": "round097/psgipa.json",
+      "matched_fit_keys": 6173,
+      "thermal_source_comparison": "round103/join.json",
+      "training_reference_coverage": "round103/coverage.json",
+      "historical_missing_template_receipts": {
+        "shhs_main": 0,
+        "mesa_mros": 0,
+        "shhs_extra": 0
+      },
+      "thermal_replay": "round103/thermal_rescreen.py",
+      "thermal_probe": "round103/thermal_probe.json",
+      "training_dedup_completed": false
     },
     {
       "priority": 4,
@@ -177,7 +187,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round102/SUMMARY.json",
+  "latest_checkpoint": "round103/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

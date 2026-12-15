@@ -1,6 +1,8 @@
 # SleepFM 数据来源与模型适配目录
 
-[第 102 批公开附件与多设备血氧](dataset/catalog/two_tier/round102/README.md)核对 556 个不同入口及 7 份 ZIP 目录，补入 412 条缺配对波形的标注示例和面罩实验血氧对照。严格新增 0 条。[205 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+[第 103 批整包与去重复核](dataset/catalog/two_tier/round103/README.md)完成土耳其 33 对整夜文件读取，3 对明确标有鼻导管和热敏。补齐 1,108 条历史候选的训练参考回执。472 条替换气流正在复查，严格新增 0 条。[207 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+
+[第 102 批公开附件与多设备血氧](dataset/catalog/two_tier/round102/README.md)核对 556 个不同入口及 7 份 ZIP 目录，补入 412 条缺配对波形的标注示例和面罩实验血氧对照。严格新增 0 条。[下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
 [第 101 批原研究与时间轴复核](dataset/catalog/two_tier/round101/README.md)确认原研究直接引用该数据。多出的一对位于 OSA 重度组。13 对试读文件中，按原时间读取的血氧最低值有 1,423/1,436 条与评分相符。未调整时钟，严格新增 0 条。
 
@@ -57,7 +59,7 @@
 
 该次排查覆盖 67 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
-截至 2026-12-15 第 102 批，4,085 张来源卡中有 205 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
+截至 2026-12-15 第 103 批，4,087 张来源卡中有 207 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
 
 旧版 LFS 原件与附件清单覆盖 56 个来源目录，当时登记 6,754 个文件条目、6,670 个不同文件哈希。[旧版清单与统计范围](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)
 
