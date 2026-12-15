@@ -11,3 +11,9 @@
 ## 公开说明复核
 
 R1 v1.3／R2 v1.2 修正了旧 EDF 时长缩短 10 倍的问题和 PSG 与事件的对时。R2 v1.2 还补入一份遗漏的第二夜。R1 v1.4／R2 v1.3 又修正了 PSG 偏移方向，作者说明此次未更改人工事件。应用当前版本配对波形和评分，避免把历史版本、补档和时钟错误当作新夜或真实信号脱落。[作者版本说明](https://www.paawsstudy.org/data.html) [跨仓储核查与读取方式](../../catalog/two_tier/round074/README.md)
+
+## 2026-12-15 官方下载状态
+
+[第一批 v1.4](<https://repository.library.northeastern.edu/collections/neu%3Acn69m462g>) · [第二批 v1.3](<https://repository.library.northeastern.edu/collections/neu%3Agb19f5810>) · [发布方故障说明和许可](https://www.paawsstudy.org/data.html)
+
+两个大学馆藏入口本次匿名访问都返回 HTTP 403。282 夜为发布方报告规模，本次未取得原件。需保留官方入口，不镜像原始数据。[检查记录](../../catalog/two_tier/round086/evidence.json)

@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [CPAP 治疗导出与无效血氧样例](../CPAP_EXPORT_INVALID_OXIMETRY/README.md) | 适合测试无效血氧识别。缺少胸带、腹带和有效血氧，5 条中枢性暂停为设备标记，未证实有人工复核。 |
 | [日本睡眠中心 Alice 6 鼾声与睡眠分期研究](../TEIKYO_SNORING_ALICE6/README.md) | 可查分期与鼾声汇总。缺少双气流原波形和逐事件起止，无法重做同夜传感器比较。 |
 | [巴西圣保罗 ERA 睡眠与维生素 D 基线研究](../BRAZIL_ERA_EMBLA/README.md) | 可比较 AHI、时长和血氧分布。没有逐事件时间表和连续四路原波形。 |
 | [布尔诺 ICRC 睡眠呼吸与微循环研究](../BRNO_ICRC_MICROCIRCULATION/README.md) | 只可比较分期呼吸指数与血氧。无连续呼吸信号或人工事件起止。 |

@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 130,
+  "source_count": 131,
   "entry_counts": {
-    "original_file": 65,
+    "original_file": 66,
     "published_attachment": 46,
     "processed_file": 14,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 102,
+  "preferred_urls_not_previously_in_source_readme": 103,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -3279,6 +3279,66 @@
       ],
       "provider_reference": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0238464",
       "project_pointer": "dataset/catalog/two_tier/round085/clinical.json"
+    },
+    {
+      "source_id": "CPAP_EXPORT_INVALID_OXIMETRY",
+      "readme": "dataset/partially_compatible/CPAP_EXPORT_INVALID_OXIMETRY/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "气流和压力 EDF",
+      "url": "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005316_BRP.edf",
+      "access_check": {
+        "status": 200,
+        "format": "edf_or_bdf",
+        "bytes": 1765612,
+        "sha256_complete": "d067eaf310941717a11b9c74ca0d551794dd0e9a0ccb9ab222bc99e49f29b843"
+      },
+      "scope": "项目的单次治疗导出样例包含 5 个 EDF 和 5 个 CRC 配套文件。气流和压力为 25 Hz，记录标称时长 4 小时 54 分。血氧标签存在，但 17,640 个样点均为同一个无效值，落在 (0, 100] 的样点为 0。文件无法说明是未连接探头还是采集故障。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "漏气及设备参数 EDF",
+          "url": "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005317_PLD.edf",
+          "check": {
+            "status": 200,
+            "format": "edf_or_bdf",
+            "bytes": 162164,
+            "sha256_complete": "7634d2297ca30e01d0c856eda5148871c015f36be160f70c7c7522668c3c33d6"
+          }
+        },
+        {
+          "label": "血氧和脉搏 EDF",
+          "url": "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005317_SAD.edf",
+          "check": {
+            "status": 200,
+            "format": "edf_or_bdf",
+            "bytes": 72172,
+            "sha256_complete": "037e0a0c0817d480805addea89a3015ceb7ad4259efb3ff069caf3dfd9875329"
+          }
+        },
+        {
+          "label": "设备事件 EDF",
+          "url": "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005314_EVE.edf",
+          "check": {
+            "status": 200,
+            "format": "edf_or_bdf",
+            "bytes": 1008,
+            "sha256_complete": "91eec1bbdeb1b8982e0b6de4fda3084ed069c798f45f053c8d5918821ed43806"
+          }
+        },
+        {
+          "label": "配套注释 EDF",
+          "url": "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005314_CSL.edf",
+          "check": {
+            "status": 200,
+            "format": "edf_or_bdf",
+            "bytes": 800,
+            "sha256_complete": "30d78e6231d04c1ea509198bf30de80ad0a3e0df737a357d4de71614681174d6"
+          }
+        }
+      ],
+      "provider_reference": "https://github.com/nicholasohjj/cpap/tree/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/",
+      "project_pointer": "dataset/catalog/two_tier/round086/cpap.json"
     }
   ],
   "incremental_review": {
@@ -3307,5 +3367,13 @@
     ],
     "prior_index_commit": "8107030b9b248071de305ccb1678996a6a5f5d64",
     "scope": "Six distinct published attachments from five research articles, including a byte-identical Figshare copy checked separately. Prior 125 rows preserved."
+  },
+  "round086": {
+    "date": "2026-12-15",
+    "new_source_access_entries": [
+      "CPAP_EXPORT_INVALID_OXIMETRY"
+    ],
+    "prior_index_commit": "7eaf3a11ee6bfce3e74654a80de97182af9e5ec2",
+    "scope": "One additional device example only. The four publication-only sources have no matching waveform/score release. The first 130 entries were preserved."
   }
 }

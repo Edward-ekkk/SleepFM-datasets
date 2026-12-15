@@ -4,6 +4,10 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [巴塞罗那医院 Somté 与 Embletta 双气流研究](../BARCELONA_SOMTE_EMBLETTA_EXERCISE/README.md) | 可确认同夜双气流采集方案。附件不支持鼻压和热敏的逐夜配对评估。 |
+| [越南 SOHEW 医护人员居家呼吸监测](../VIETNAM_SOHEW_HSAT/README.md) | 有真实故障统计。未取得逐段信号，无法估计掉线持续时间或模型性能。 |
+| [Miniscreen plus 与 WatchPAT 分夜居家监测](../MINISCREEN_WATCHPAT_HOME/README.md) | 可参考两种设备的自报脱落情况。无法据问卷标出真实掉线的时间段。 |
+| [麦吉尔大学帕金森病居家监测与实验室 PSG](../MCGILL_PD_EMBLETTA_GOLD/README.md) | 可参考整次记录失败的定义。不能把该比例用作某一导联的缺失率。 |
 | [深圳市人民医院 UMS 额贴与 Alice 6 同步 PSG](../SHENZHEN_UMS_ALICE6/README.md) | 原始 UMS 数据需要申请。公开图表不能定位整夜波形与人工呼吸事件。 |
 | [悉尼 Westmead 妇科肿瘤与乳腺肿瘤成人双气流 PSG](../WESTMEAD_ONCOLOGY_PSG/README.md) | 作者明确记录同夜双气流，公开附件只说明治疗方案。 |
 | [MANIKANDAN-17K/SleepApneaModel](../SOURCE_MANIKANDAN-17K_SleepApneaModel/README.md) | 包含别名/重复发布，不能计新增记录 |

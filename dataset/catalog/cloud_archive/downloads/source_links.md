@@ -1,10 +1,10 @@
-# 130 个来源的原件下载与逐项核对
+# 131 个来源的原件下载与逐项核对
 
-2026 年 12 月 14 日逐一核对了以下 130 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 131 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，65 项指向原始文件或原始样例，14 项指向处理后文件，46 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，66 项指向原始文件或原始样例，14 项指向处理后文件，46 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
-最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
 
 ## A
 
@@ -34,6 +34,7 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [CPAP 治疗导出与无效血氧样例](<../../../partially_compatible/CPAP_EXPORT_INVALID_OXIMETRY/README.md>) | 作者发布的原始文件或原始样例 | [气流和压力 EDF](<https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005316_BRP.edf>) |
 | [卡利亚里卒中住院队列的同夜鼻压与口部热敏](<../../../partially_compatible/CAGLIARI_STROKE_HSAT/README.md>) | 论文附件、发表数据表或方法材料 | [卒中 HSAT 研究补充 ZIP](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12693645.1/jcm-14-08332-s001.zip>) |
 | [Cardiorespiratory DB v3](<../../../partially_compatible/CARDIORESPIRATORY_DB_V3/README.md>) | 作者发布的原始文件或原始样例 | [Cardiorespiratory DB.zip 作者原包](<https://data.mendeley.com/public-files/datasets/y7vs4yby9y/files/e48f9b0b-99db-499a-acfe-6728bd865f03/file_downloaded>) |
 | [CASE original physiological recordings and continuous affect ratings](<../../../partially_compatible/CASE/README.md>) | 作者发布的原始文件或原始样例 | [CASE_full.zip 作者原始研究包](<https://ndownloader.figshare.com/files/16260497>) |

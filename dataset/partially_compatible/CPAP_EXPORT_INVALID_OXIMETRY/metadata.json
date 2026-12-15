@@ -1,0 +1,35 @@
+{
+  "schema": "dataset_source_card_v1",
+  "source_id": "CPAP_EXPORT_INVALID_OXIMETRY",
+  "folder_id": "CPAP_EXPORT_INVALID_OXIMETRY",
+  "title": "CPAP 治疗导出与无效血氧样例",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/CPAP_EXPORT_INVALID_OXIMETRY/README.md",
+  "source_urls": [
+    "https://github.com/nicholasohjj/cpap/tree/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/",
+    "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005314_CSL.edf",
+    "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005314_EVE.edf",
+    "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005316_BRP.edf",
+    "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005317_PLD.edf",
+    "https://raw.githubusercontent.com/nicholasohjj/cpap/f48ce57eba20854f6800a63733356095fd348338/public/sample-data/20260712/20260713_005317_SAD.edf"
+  ],
+  "reason_labels": [
+    "适合测试无效血氧识别。缺少胸带、腹带和有效血氧，5 条中枢性暂停为设备标记，未证实有人工复核。"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": 0,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/two_tier/ADDITIONAL_SOURCES.jsonl",
+      "id": "CPAP_EXPORT_INVALID_OXIMETRY",
+      "line": 169
+    }
+  ],
+  "latest_review": {
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round086",
+    "strict_training_nights_added": 0
+  }
+}
