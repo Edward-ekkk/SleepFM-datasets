@@ -4,6 +4,12 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [bigsasi 读取示例中的四通道与 XML 呼吸事件](../BIGSASI_READ_PSG_EXAMPLE/README.md) | 来源和研究再使用许可未明确。单列为待溯源示例，不作独立原始夜。 |
+| [中日友好医院慢性血栓栓塞性肺病双气流 PSG](../CJFH_CTEPD_DUAL_AIRFLOW/README.md) | 采集方案符合四路和双气流的检索条件，未开放直接下载。 |
+| [苏州市第五人民医院尘肺患者 Nox-T3 整夜监测](../SUZHOU_NOX_T3_PNEUMOCONIOSIS/README.md) | 有便携四路与人工核验说明，缺公开原件。 |
+| [意大利 OSA 性别比较研究的整夜 PSG](../NEUROLINT_OSA_SEX_PSG_28/README.md) | 论文介绍符合气流、血氧、胸腹带和人工事件方向。未取得原件。 |
+| [法国 PROOF 与 SYNAPSE 老年居家呼吸监测](../PROOF_SYNAPSE_HYPNOPTT/README.md) | 居家四路和手工评分有文献依据，尚无可直接下载的逐夜资料。 |
+| [干燥综合征夜间低氧与 SOMNOscreen Plus 监测](../PSS_SOMNOSCREEN_NIGHT/README.md) | 未取得逐夜原始信号和人工事件，不能把 132 名参与者计作可用记录。 |
 | [西澳居家与实验室对照及信号丢失记录](../WASDRI_APNEALINK_OX_104/README.md) | 论文报告 13 次便携检查因信号丢失而失败，未提供可定位到时刻的故障标记或逐夜 PSG。 |
 | [纽约大学睡眠结构与纵向血浆指标研究](../NYU_AGING_PSG_64/README.md) | 同夜使用压力和热敏。论文附有披露表，未找到公开 PSG 与逐事件标注。 |
 | [Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment](../DC-d2c5c48ea986/README.md) | 耳部心血管监测资料列有呼吸努力参考信号。未明确同夜双努力带、鼻压或热敏、血氧与人工事件的配对。 |

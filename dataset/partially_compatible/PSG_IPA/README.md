@@ -1,5 +1,9 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+## [第 107 批复核](../../catalog/two_tier/round107/README.md)
+
+截至前 640 条查询，共 41 对比较存在不可比时移。27 对参考分期记录 SN1，14 对参考肢动记录 SN4。对应时移的参考侧无法提供连续 600 秒两路可比信号。该问题未涉及专门做呼吸事件评分的 5 夜。本次未新增严格准入记录。
+
 ## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
 
 原有技术清单登记 10 条，其中 0 条进入历史质量候选。10 条的历史输入覆盖均低于 80%。其中 5 条原始人工呼吸评分记录的比较用途另计。

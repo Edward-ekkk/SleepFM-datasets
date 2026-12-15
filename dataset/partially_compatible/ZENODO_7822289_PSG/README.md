@@ -1,5 +1,9 @@
 # 土耳其睡眠呼吸研究的两组 PSG 与 ProFusion XML
 
+## [第 107 批复核](../../catalog/two_tier/round107/README.md)
+
+33 份记录对 12 个来源的 1,630 份参考共 53,790 对，其中 30,760 对至少有一次时移具备两路可比信号。最高单路绝对相关 0.8712，未触发复核。仍需核实论文所述 32 人与文件的对应关系、人工事件和时间起点。本次未新增严格准入记录。
+
 ## 原件下载
 
 [CSA 压缩包，3.44 GB](<https://zenodo.org/api/records/7822289/files/CSA%20patients%20edf%20data.rar/content>) · [OSA 压缩包，3.55 GB](<https://zenodo.org/api/records/7822289/files/OSA%20patients%20edf%20data.rar/content>) · [发布页与 CC BY 4.0 许可](<https://zenodo.org/records/7822289>)

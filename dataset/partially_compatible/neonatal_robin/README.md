@@ -1,5 +1,9 @@
 # Cardiorespiratory polysomnography recordings of neonates with Robin sequence
 
+## [第 107 批复核](../../catalog/two_tier/round107/README.md)
+
+作为参考与 MGH 比较时有 3 对腹带单路告警。双方触发片段几乎全平，避开原片段后未复现。新生儿记录保留作参考，不进入成人计数。本次未新增严格准入记录。
+
 ## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
 
 原有技术清单登记 19 条，其中 0 条进入历史质量候选。19 条均为新生儿记录，不属于成人目标，保留在部分符合目录。

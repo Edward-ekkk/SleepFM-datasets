@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 209,
+  "source_count": 210,
   "entry_counts": {
-    "original_file": 86,
+    "original_file": 87,
     "published_attachment": 90,
     "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 181,
+  "preferred_urls_not_previously_in_source_readme": 182,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -5856,6 +5856,25 @@
       ],
       "provider_reference": "https://github.com/EEGKit/StagPoint.EuropeanDataFormat.Net/tree/ef55beeddceae45fc529fc1e508b7102f343fbfa/StagPoint.Edf.Tests/Test%20Files",
       "project_pointer": "dataset/catalog/two_tier/round106/downloads.json"
+    },
+    {
+      "source_id": "BIGSASI_AROUSAL_STAGING",
+      "readme": "dataset/partially_compatible/BIGSASI_AROUSAL_STAGING/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "bigsasi 觉醒检测示例中的睡眠分期和记录边界",
+      "url": "https://codeload.github.com/bigsasi/arousals-detection/zip/7034ef739e0d34e5a8b1e0bed0f6ec8d2ab7624b",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 48549402,
+        "sha256_complete": "a1f8e976a3ea2473f07873acedcab8a72f42ac3413f257d515e763afbd07a090"
+      },
+      "scope": "儿童演示记录只有脑电、颏肌电和心电。可测试分期越界处理。没有可供成人呼吸模型使用的四通道或事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://github.com/bigsasi/arousals-detection/tree/7034ef739e0d34e5a8b1e0bed0f6ec8d2ab7624b/DemoFiles",
+      "project_pointer": "dataset/catalog/two_tier/round107/downloads.json"
     }
   ],
   "incremental_review": {
@@ -6082,5 +6101,13 @@
       "STAGPOINT_EDFD_OXIMETRY"
     ],
     "scope": "One discontinuous oximetry fixture, three matched segments. Four additional known examples checked as mirrors."
+  },
+  "round107": {
+    "date": "2026-12-15",
+    "prior_index_commit": "6f5be5ef3496cd5958a35a1737d438d75eadc12a",
+    "new_source_access_entries": [
+      "BIGSASI_AROUSAL_STAGING"
+    ],
+    "scope": "One timing fixture with three non-respiratory channels and accompanying stage annotations."
   }
 }

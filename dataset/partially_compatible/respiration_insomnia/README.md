@@ -1,5 +1,9 @@
 # Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological
 
+## [第 107 批复核](../../catalog/two_tier/round107/README.md)
+
+参考记录 normal_04 涉及 1 对存在不可比时移的比较。对应时移的参考侧缺少连续 600 秒两路可比信号，仍待核对。本次未新增严格准入记录。
+
 ## [第 92 批复核](../../catalog/two_tier/round092/README.md)
 
 与第三批 64 夜 MGH 的 82 对剩余比较覆盖 52,557 个时移。最大单路绝对相关为 0.2551，无达到阈值的候选。82 对是记录配对数。本次未补充逐事件评分，未改变准入。[逐对结果](../../catalog/two_tier/round092/comparison.json)

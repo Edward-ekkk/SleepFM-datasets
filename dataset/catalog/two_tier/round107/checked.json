@@ -1,0 +1,88 @@
+{
+  "staging_demo": {
+    "signal": {
+      "blocks": 1312,
+      "duration_seconds": 39360,
+      "samples_per_block": [
+        7680,
+        7680,
+        7680
+      ],
+      "rates_hz": {
+        "EEG O2-Cz": 256.0,
+        "EMG chin+-chin-": 256.0,
+        "ECG": 256.0
+      }
+    },
+    "matching_header_subject_and_start": true,
+    "stage_intervals": 92,
+    "stage_end_seconds": 39600,
+    "stage_epochs_within_signal": {
+      "W": 275,
+      "N1": 30,
+      "N2": 258,
+      "N3": 507,
+      "R": 242
+    },
+    "excess_seconds": 240,
+    "excess_stage": "W",
+    "raw_sha256": [
+      "0ad0c5991427e5de0213c3ea0df93db0a40ff8d6053ad02929bd6b4e113e805e",
+      "01dc6867361175a1515f17a546eab9828ff51f0662f2a36980e48b3b45d1f4a9"
+    ],
+    "respiratory_events": 0,
+    "admitted": 0
+  },
+  "header_and_xml": {
+    "header": {
+      "blocks": 32520,
+      "duration_seconds": 32520,
+      "samples_per_block": [
+        1,
+        1,
+        125,
+        125,
+        125,
+        50,
+        50,
+        125,
+        10,
+        10,
+        1,
+        1,
+        10,
+        1
+      ],
+      "rates_hz": {
+        "SaO2": 1.0,
+        "H.R.": 1.0,
+        "EEG(sec)": 125.0,
+        "ECG": 125.0,
+        "EMG": 125.0,
+        "EOG(L)": 50.0,
+        "EOG(R)": 50.0,
+        "EEG": 125.0,
+        "THOR RES": 10.0,
+        "ABDO RES": 10.0,
+        "POSITION": 1.0,
+        "LIGHT": 1.0,
+        "NEW AIR": 10.0,
+        "OX stat": 1.0
+      }
+    },
+    "epoch_seconds": 30,
+    "stage_epochs": 1084,
+    "event_rows": 370,
+    "event_types": {
+      "SpO2 artifact": 29,
+      "Arousal ()": 183,
+      "Hypopnea": 85,
+      "SpO2 desaturation": 71,
+      "Obstructive Apnea": 2
+    },
+    "distinct_respiratory_intervals": 87,
+    "label_settings_excluded": 36,
+    "verified_complete_signal": false,
+    "trained_or_admitted": false
+  }
+}

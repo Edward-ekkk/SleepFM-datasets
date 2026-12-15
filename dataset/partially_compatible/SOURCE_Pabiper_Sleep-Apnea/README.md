@@ -1,5 +1,9 @@
 # Pabiper/Sleep-Apnea
 
+## [第 107 批复核](../../catalog/two_tier/round107/README.md)
+
+[论文](https://doi.org/10.1038/s41467-026-76274-0)关联的[代码目录](https://github.com/Pabiper/Sleep-Apnea/tree/d9e4a3f68c521f64755bc2ef44527506dd3faf02)共 15 个文件，未发现可配对的整夜信号和事件标签。已有训练队列不计入新增数据。本次未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [bigsasi 觉醒检测示例中的睡眠分期和记录边界](../BIGSASI_AROUSAL_STAGING/README.md) | 儿童演示记录只有脑电、颏肌电和心电。可测试分期越界处理。没有可供成人呼吸模型使用的四通道或事件。 |
 | [StagPoint 不连续血氧记录与三个连续分段](../STAGPOINT_EDFD_OXIMETRY/README.md) | 不连续 EDF 与分段逐点相同。可测读取器是否误把时间缺口拼接。没有四通道和人工呼吸事件配对。 |
 | [Polyman 官方鼻压四通道与配套评分片段](../EDFPLUS_POLYMAN_SCORED_PSG/README.md) | 两个 15 分钟四通道示例各有对应的阻塞性暂停标注。长度不足，人工评分来源未证实。 |
 | [OSAS 口鼻热敏与胸腹带四路片段](../EDFPLUS_OSAS_20MIN/README.md) | 20 分钟实测四通道，同一片段的两个版本。没有逐事件暂停或低通气评分。 |
