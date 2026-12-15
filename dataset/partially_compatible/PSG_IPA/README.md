@@ -1,5 +1,9 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+## [第 112 批核对](../../catalog/two_tier/round112/README.md)
+
+首轮已核对的 1,044 条中，53 对比较的参考端为本来源的 SN1 分期或 SN4 肢动记录，分别有 31 对和 22 对缺少双路可比信号。未涉及专门评定呼吸事件的 5 夜。 本批未新增严格准入记录。
+
 ## [第 111 批核对](../../catalog/two_tier/round111/README.md)
 
 前 1,024 条查询的 52 对比较在本来源参考端缺少双路可比信号。31 对指向 SN1 分期，21 对指向 SN4 肢动。未涉及专门评定呼吸事件的 5 夜。 本批未新增严格准入记录。

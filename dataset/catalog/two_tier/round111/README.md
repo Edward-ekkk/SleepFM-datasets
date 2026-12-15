@@ -1,5 +1,7 @@
 # 第 111 批 | 采集质量与跨来源去重
 
+[第 112 批](../round112/README.md)核对了第 17 组 iSLEEPS 的 20 条首轮回执。[逐条表](../round112/progress.csv) · [各来源监督量](../round112/exposure.csv)
+
 **首轮已核对 1,024/1,108 条候选，979 条在已查范围内暂未见异常，45 条待复核，84 条未核。复查了 iSLEEPS 的 31 份原始 EDF，另登记 1 个需申请的来源。严格准入 0/2,000 条。** 本批复核已有 MGH 候选 192 条。新增可公开取得的成人事件监督记录 0 条，修复旧记录 0 条。完整去重与准入复查仍未结束。
 
 [逐条进度](progress.csv) · [31 条质量对照](impact.csv) · [统计与口径](SUMMARY.json) · [来源证据](sources.json) · [223 项材料索引](../../cloud_archive/downloads/source_links.md) · [后续任务](next.json)

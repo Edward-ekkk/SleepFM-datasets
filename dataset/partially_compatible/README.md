@@ -2,9 +2,11 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,116 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,117 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[第 111 批采集质量与去重进度](../catalog/two_tier/round111/README.md) · 首轮已核对 1,024/1,108 条候选，979 条在已查范围内暂未见异常，45 条待复核，84 条未核。复查了 iSLEEPS 的 31 份原始 EDF，另登记 1 个需申请的来源。严格准入 0/2,000 条。[最新逐条清单](../catalog/two_tier/round111/progress.csv) · [223 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+[第 112 批设备对照与监督量](../catalog/two_tier/round112/README.md) · 已核首轮 1,044/1,108 条，998 条暂未见异常，46 条待复核，64 条未核。新增 1 个设备研究来源说明，给 1 个已有来源补上公开附件。严格准入 0/2,000 条。[最新逐条清单](../catalog/two_tier/round112/progress.csv) · [224 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+
+[第 111 批采集质量与去重进度](../catalog/two_tier/round111/README.md) · 首轮已核对 1,024/1,108 条候选，979 条在已查范围内暂未见异常，45 条待复核，84 条未核。复查了 iSLEEPS 的 31 份原始 EDF，另登记 1 个需申请的来源。严格准入 0/2,000 条。[第 111 批逐条清单](../catalog/two_tier/round111/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
 [第 110 批双气流、采集失败及去重进度](../catalog/two_tier/round110/README.md) · 新增 11 项部分符合的来源说明，其中 10 项附有已复核的公开文件。首轮累计核对 832/1,108 条候选，790 条暂未见异常，42 条待复核，276 条尚待核对。严格通过 0/2,000 条。[第 110 批逐条清单](../catalog/two_tier/round110/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 

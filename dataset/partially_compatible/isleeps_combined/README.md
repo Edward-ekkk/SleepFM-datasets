@@ -1,5 +1,9 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## [第 112 批核对](../../catalog/two_tier/round112/README.md)
+
+31 条候选中先完成第 17 组的 20 条首轮核验。19 条暂未发现异常，1 条在 PSG-IPA 的参考端缺少可比信号。前 11 条仍在第 16 组等待核对。原窗口计划不变。 本批未新增严格准入记录。
+
 ## [第 111 批核对](../../catalog/two_tier/round111/README.md)
 
 复查 31 份 EDF、93 路原生采样值、31 份四路输入和 31 份计划。原计划有 72,272 个有标签窗口。试算排除任何触及数字上下限的输入会损失 13,140 个，仅排除持续至少 1 秒的触顶段会损失 201 个。尚无证据把所有短触顶都归为设备削顶。模型和原计划不变。[逐条对照](../../catalog/two_tier/round111/impact.csv) · [读取程序](../../catalog/two_tier/round111/endpoint_audit.py) 本批未新增严格准入记录。

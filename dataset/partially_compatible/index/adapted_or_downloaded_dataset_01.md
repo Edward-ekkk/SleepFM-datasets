@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [德国七中心 Onera 贴片与常规 PSG 同夜对照](../PRIMARY258_ONERA_PSG206_00857/README.md) | 七个中心公开了设备与检查数。作者明确不公开临床原始记录。 |
 | [安特卫普房颤研究的 NOX-T3s 与实验室 PSG](../ANTWERP_NOXFIB_AF_T3S/README.md) | 四路传感器有明确依据。实际失败原因可作采集质量参考，未取得与事件配对的原始波形。 |
 | [膝骨关节炎伴失眠的居家 PSG 与手表](../KNEE_OA_INSOMNIA_HOME_PSG/README.md) | 可参考居家检查失败标准。未见逐通道掉线区间、原始四路及人工呼吸事件配对。 |
 | [BedScales 床脚载荷监测与实验室双气流 PSG](../BEDSCALES_DUAL_AIRFLOW/README.md) | 同时具备不同传感器和技师判读的研究设计，未找到免申请的配对整夜文件。 |

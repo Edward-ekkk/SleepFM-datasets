@@ -1,36 +1,22 @@
-# Clinical validation of respiratory outcomes for a patch-based polysomnography system
+# 德国七中心 Onera 贴片与常规 PSG 同夜对照
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+[论文设备表下载](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13244203.1/00857-2025.SUPPLEMENT.pdf>) · [临床研究全文](<https://pmc.ncbi.nlm.nih.gov/articles/PMC13244203/>) · [论文 DOI](<https://doi.org/10.1183/23120541.00857-2025>) · [核查记录](../../catalog/two_tier/round112/sources.json)
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `PRIMARY258_ONERA_PSG206_00857` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+**部分符合。** 七个中心公开了设备与检查数。作者明确不公开临床原始记录。 公开的设备表为 1 页，78,057 字节。两次完整读取内容一致，SHA-256 为 2dc04a9d98c3114ceb0bfa90760b4e46ff6481f7be7bf461dd433eff76cd704a。
 
-## 来源与访问
+## 同夜比较的对象
 
-- [来源入口 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13244203/)
+两套设备同步检查 344 人，206 人达到论文评分分析条件。三名独立评分者进行盲评。临床筛选允许鼻压不足时用热敏作为备用，也允许胸腹努力信号保留一路。不能假定 206 人都同时保留两种气流和两路呼吸努力。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+| 采集端 | 已说明的通道 | 对四通道模型的意义 |
+|---|---|---|
+| 常规 PSG | 鼻压、胸腹努力和血氧，部分情形可用热敏 | 设备配置符合研究方向，逐夜质量和时间轴无法核证 |
+| Onera 贴片 | 鼻导管、单路生物阻抗努力和额部反射式血氧等 | 未提供独立胸带及腹带，不能复制努力信号凑齐四路 |
 
-## 通道、标签、时间轴和可用性
+## 设备表的分母
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+附表按七中心列出常规 PSG 系统，其中两中心用 Nox A1，另有一个中心列出两种设备但未按设备拆分人数。七行合计 344 人。表中没有进入评分分析的 206 人按设备分组的明细，也没有逐段失效时间。差额 138 人含多类排除原因，不能全部归因于掉线。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+未取得逐夜波形、人工事件起止或配套时间轴。无法生成模型窗口、复算 AHI 或做训练集去重。新增严格记录 0 条。[同名软件的合成示例](../GH142-ONERA/README.md)不计入临床队列。
 
-## 已有逐项结论
-
-- **EXCLUDED_CLINICAL_ORIGINALS_WILL_NOT_BE_PUBLIC**：The original study describes simultaneous patch-based and conventional PSG, 206 participants scored for analysis, and three independent scorers. Its Data availability statement says the clinical data will not be publicly released. Supplements are a figure and a table. The companion sleep-staging article describes the same study design and sample size and is not counted separately.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[目录记录与先前审查](metadata.json) · [本批结果](../../catalog/two_tier/round112/README.md) · [返回来源目录](../README.md)

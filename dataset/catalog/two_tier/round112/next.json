@@ -1,0 +1,85 @@
+{
+  "round": 112,
+  "search": "优先寻找免申请且发布实际文件的成人四路记录，重点补充 MGH 以外的设备和中心。先查数据说明与访问方式，关注同夜独立鼻压和热敏、胸带、腹带、血氧、人工呼吸事件和真实掉线。分别记录单根导管分流、可选备用热敏、独立双传感器的证据。排除重复版本和需要授权的临床原件，不以论文人数补计。",
+  "search_evidence": [
+    "sources.json",
+    "exposure.csv"
+  ],
+  "reviewed_sources": [
+    "NYU_ARES_UNICORDER_2008",
+    "PRIMARY258_ONERA_PSG206_00857",
+    "PSG_IPA",
+    "isleeps_combined"
+  ],
+  "separate_from_record_count": true,
+  "verification": "首轮只剩第 16 组 64 条。核对第 16 组后比对第 17 组的串行回执与先行核验摘要，避免重复累加。继续第 2、4–17 组反向复核。复核 5 对不同键告警与参考侧不可比时移。保留土耳其 33 条身份、人工事件和时钟未决项。",
+  "reviewed_batches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17
+  ],
+  "pending_batches": [
+    16
+  ],
+  "compare_serial_receipt": [
+    17
+  ],
+  "alternate_polarity_pending": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "pending_states": {
+    "no_flag_in_original_pass": 998,
+    "gap": 43,
+    "alert_and_gap": 1,
+    "alert": 2,
+    "awaiting_review": 64
+  },
+  "exclude_from_search": [
+    "MESA",
+    "MrOS",
+    "SHHS"
+  ],
+  "full_dedup_complete": false,
+  "strict_nights": 0,
+  "target": 2000,
+  "latest_public_status": {
+    "checked_utc": "2026-12-15T17:59:44.587015+00:00",
+    "public_jobs": {
+      "16": {
+        "written": 879,
+        "latest_seconds_ago": 2
+      }
+    },
+    "public_running": true,
+    "public_queued": [],
+    "validator_running": true
+  }
+}

@@ -53,7 +53,6 @@
 | [Cleveland Children's Sleep and Health Study](../CCSHS/README.md) | 来源或模型适配证据未完成核查 |
 | [Cleveland Family Study](../CFS/README.md) | 来源或模型适配证据未完成核查 |
 | [cliffordlab/CVDSleepPrediction](../GH143-CVD_SLEEP/README.md) | 来源或模型适配证据未完成核查 |
-| [Clinical validation of respiratory outcomes for a patch-based polysomnography system](../PRIMARY258_ONERA_PSG206_00857/README.md) | 来源或模型适配证据未完成核查 |
 | [cmanell/projet_ML-DL](../SOURCE_cmanell_projet_ML-DL/README.md) | 来源或模型适配证据未完成核查 |
 | [CMazzolaNVISION/CERTAIN_T5_1_Breathing_Testbeds](../GITHUB-CMazzolaNVISION_CERTAIN_T5_1_Breathing_Testbeds/README.md) | 来源或模型适配证据未完成核查 |
 | [CNN_sleep_apnea](../GITHUB_arlenejohn_CNN_sleep_apnea/README.md) | 来源或模型适配证据未完成核查 |

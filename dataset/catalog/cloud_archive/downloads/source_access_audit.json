@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 223,
+  "source_count": 224,
   "entry_counts": {
     "original_file": 87,
-    "published_attachment": 103,
+    "published_attachment": 104,
     "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 195,
+  "preferred_urls_not_previously_in_source_readme": 196,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -6225,6 +6225,25 @@
       "other_checked_links": [],
       "provider_reference": "https://doi.org/10.3390/jcm15218296",
       "project_pointer": "dataset/catalog/two_tier/round110/downloads.json"
+    },
+    {
+      "source_id": "PRIMARY258_ONERA_PSG206_00857",
+      "readme": "dataset/partially_compatible/PRIMARY258_ONERA_PSG206_00857/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "德国七中心 Onera 贴片与常规 PSG 同夜对照",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13244203.1/00857-2025.SUPPLEMENT.pdf",
+      "access_check": {
+        "status": 200,
+        "format": "PDF",
+        "bytes": 78057,
+        "sha256_complete": "2dc04a9d98c3114ceb0bfa90760b4e46ff6481f7be7bf461dd433eff76cd704a"
+      },
+      "scope": "七个中心公开了设备与检查数。作者明确不公开临床原始记录。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13244203/",
+      "project_pointer": "dataset/catalog/two_tier/round112/sources.json"
     }
   ],
   "incremental_review": {
@@ -6486,5 +6505,13 @@
       "NOX_T3S_CPAP_LONGITUDINAL"
     ],
     "scope": "Ten additional studies with 20 public supplements. No new original PSG or strict admissions."
+  },
+  "round112": {
+    "date": "2026-12-16",
+    "prior_index_commit": "023f62586696ecc6389728411f898e1926bf20be",
+    "new_source_access_entries": [
+      "PRIMARY258_ONERA_PSG206_00857"
+    ],
+    "scope": "One existing study, one open centre and instrument table. No original clinical night."
   }
 }
