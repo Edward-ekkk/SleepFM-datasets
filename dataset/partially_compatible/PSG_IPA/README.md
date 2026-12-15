@@ -1,5 +1,11 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
+
+原有技术清单登记 10 条，其中 0 条进入历史质量候选。10 条的历史输入覆盖均低于 80%。其中 5 条原始人工呼吸评分记录的比较用途另计。
+
+这一轮没有可计入成人训练目标的记录。 本次严格新增 0 条。
+
 ## [第 92 批复核](../../catalog/two_tier/round092/README.md)
 
 与第三批 64 夜 MGH 的 208 对待核比较中，206 对已覆盖全部待查时移，未见相似度告警。余下两对都涉及睡眠分期任务的 [SN1 原始 EDF](https://physionet.org/files/psg-ipa/1.0.0/Sleep_stages/PSG/SN1_SleepStages.edf)。在可重叠范围内，只剔除原生量程端点时，最长两路连续片段也仅约 304 秒。未调整掩码或降低 600 秒要求。此文件不计入呼吸事件组的 5 夜。[量程和滤波复核](../../catalog/two_tier/round092/holds.json)

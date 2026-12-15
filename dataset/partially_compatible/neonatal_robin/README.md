@@ -1,5 +1,11 @@
 # Cardiorespiratory polysomnography recordings of neonates with Robin sequence
 
+## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
+
+原有技术清单登记 19 条，其中 0 条进入历史质量候选。19 条均为新生儿记录，不属于成人目标，保留在部分符合目录。
+
+这一轮没有可计入成人训练目标的记录。 本次严格新增 0 条。
+
 ## 原件下载
 
 [19份原始 EDF 与配套事件 TXT 压缩包](<https://zenodo.org/api/records/7711137/files/neonatal_robin_polysomnography.zip/content>)

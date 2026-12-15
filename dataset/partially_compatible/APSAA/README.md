@@ -1,5 +1,11 @@
 # Audio-Polygraphy Dataset for Sleep Apnea Analysis
 
+## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
+
+原有技术清单登记 32 条，其中 31 条进入历史质量候选。按每窗中央 10 秒计，共 73,296 个已知监督窗口，含 18,174 个阳性窗口，合计 203.6 小时。最短一条有 19,610 秒有效监督。该来源缺少脑电人工睡眠时长。呼吸事件窗口与整夜 AHI 评估分别核查。
+
+这 31 条在三个历史训练参考范围均有完整批次回执。实际换用气流的训练输入和公开来源间的重复情况仍需单独复核。[历史批次覆盖](../../catalog/two_tier/round103/coverage.json) · [最新分项进度](../../catalog/two_tier/round105/comparison_status.json) 本次严格新增 0 条。
+
 ## [第 92 批复核](../../catalog/two_tier/round092/README.md)
 
 [同步方法论文](https://doi.org/10.1186/s13636-025-00410-9)的可用性段落提到需合理请求，同一作者的 [Zenodo 数据页](https://zenodo.org/records/14096541)当前元数据标为开放。匿名请求原 ZIP 第一个字节成功，报告总长 3,927,427,834 字节，与原先全包检查一致。本次只核验入口，未重下载，仍按既有 32 夜登记。原件保留作者链接。[接口核查](../../catalog/two_tier/round092/access.json)

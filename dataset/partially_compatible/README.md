@@ -4,6 +4,8 @@
 
 归档保留 4,088 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
+[第 105 批逐来源候选与监督时长](../catalog/two_tier/round105/README.md)核对 1,475 条登记，1,093 条原输入达标，15 条热敏版本达标。合计 1,108 条候选，严格准入 0 条。训练实际气流与公开来源的比对仍在运行。
+
 [第 104 批](../catalog/two_tier/round104/README.md)补入官方演示的两对鼻压四通道和暂停评分，均长 15 分钟，保留量程端点信息。严格新增 0 条。
 
 [第 103 批](../catalog/two_tier/round103/README.md)核验土耳其 33 对整夜文件及双气流窗口，补入 2 个短记录示例来源。历史去重回执补齐，替换气流另行复查。严格新增 0 条。

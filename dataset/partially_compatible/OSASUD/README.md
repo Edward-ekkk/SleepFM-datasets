@@ -1,5 +1,11 @@
 # Obstructive Sleep Apnea Stroke Unit Dataset
 
+## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
+
+原有技术清单登记 30 条，其中 24 条进入历史质量候选。按每窗中央 10 秒计，共 67,932 个已知监督窗口，含 12,183 个阳性窗口，合计 188.7 小时。最短一条有 21,860 秒有效监督。保留原有秒级专家标签的定义。未选 6 条，其中 5 条的输入覆盖不足，原因可重叠。
+
+这 24 条在三个历史训练参考范围均有完整批次回执。实际换用气流的训练输入和公开来源间的重复情况仍需单独复核。[历史批次覆盖](../../catalog/two_tier/round103/coverage.json) · [最新分项进度](../../catalog/two_tier/round105/comparison_status.json) 本次严格新增 0 条。
+
 ## 原件下载
 
 [dataset_OSAS.pickle（作者波形及逐秒标签）](<https://ndownloader.figshare.com/files/34135113>)

@@ -1,5 +1,11 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
+
+原有技术清单登记 88 条，其中 31 条进入历史质量候选。按每窗中央 10 秒计，共 72,272 个已知监督窗口，含 13,122 个阳性窗口，合计 200.8 小时。最短一条有 17,980 秒有效监督。按历史登记取同夜热敏输入，同一记录其他气流版本没有增加例数。原始文件数与这一轮历史技术登记数分开统计。
+
+这 31 条在三个历史训练参考范围均有完整批次回执。实际换用气流的训练输入和公开来源间的重复情况仍需单独复核。[历史批次覆盖](../../catalog/two_tier/round103/coverage.json) · [最新分项进度](../../catalog/two_tier/round105/comparison_status.json) 本次严格新增 0 条。
+
 ## 原件下载
 
 [iSLEEPS 原作者录制的整夜 EDF 示例](<https://ndownloader.figshare.com/files/55164521>)

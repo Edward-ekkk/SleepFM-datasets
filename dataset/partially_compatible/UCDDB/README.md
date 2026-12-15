@@ -1,5 +1,11 @@
 # St Vincent's / University College Dublin Sleep Apnea Database
 
+## [第 105 批候选与去重复核](../../catalog/two_tier/round105/README.md)
+
+原有技术清单登记 25 条，其中 25 条进入历史质量候选。按每窗中央 10 秒计，共 57,093 个已知监督窗口，含 6,196 个阳性窗口，合计 158.6 小时。最短一条有 19,430 秒有效监督。沿用人工事件读取规则，保留不确定标记的原意，未将其强行改成阳性。
+
+这 25 条在三个历史训练参考范围均有完整批次回执。实际换用气流的训练输入和公开来源间的重复情况仍需单独复核。[历史批次覆盖](../../catalog/two_tier/round103/coverage.json) · [最新分项进度](../../catalog/two_tier/round105/comparison_status.json) 本次严格新增 0 条。
+
 ## 原件下载
 
 [下载一夜多导波形 ucddb002（REC/EDF）](<https://physionet.org/files/ucddb/1.0.0/ucddb002.rec>)
