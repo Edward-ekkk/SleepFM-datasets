@@ -8,7 +8,6 @@
 | [Atherosclerosis Risk in Communities Study (ARIC-BioLINCC)](../DC-58351b95b3a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Attentional Bias Patterns Toward Social Threat Under Emotional Body Odor Exposure 情绪体味（恐惧和中性）对社会威胁注意模式的影响](../DC-6a634a1d7ab6/README.md) | 来源或模型适配证据未完成核查 |
 | [Atypical Work Hours and Adaptation in Law Enforcement: Targets for Disease Prevention, Buffalo, New York, 2019-2024 Version 1](../DC-b97c35e5e756/README.md) | 来源或模型适配证据未完成核查 |
-| [Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment](../DC-d2c5c48ea986/README.md) | 来源或模型适配证据未完成核查 |
 | [AUTONOMIC DYSFUNCTION IN CHILDREN AND ADOLESCENTS: NEUROCARDIAC MECHANISMS, CLINICAL MANIFESTATIONS, AND MODERN APPROACHES TO DIAGNOSIS AND MANAGEMENT](../DC-0d4c5579c01c/README.md) | 来源或模型适配证据未完成核查 |
 | [Available IPD datapackage for study 'A Randomized, Double-blind, Placebo-controlled, 2-arm Parallel-group, Multicenter 24-week Study Followed by an Extension Assessing the Efficacy and Safety of AVE0010 on Top of a Sulfonylurea in Patients With Type 2 Diabetes Not Adequately Controlled With Sulfonylurea'](../DC-013091f57d3e/README.md) | 来源或模型适配证据未完成核查 |
 | [Available IPD datapackage for study 'A Randomized, Double-blind, Placebo-controlled, 2-arm Parallel-group, Multicenter Study With a 24-week Main Treatment Period and an Extension Assessing the Efficacy and Safety of AVE0010 in Patients With Type 2 Diabetes Insufficiently Controlled With Basal Insulin'](../DC-f85ef95de532/README.md) | 来源或模型适配证据未完成核查 |
@@ -64,7 +63,6 @@
 | [Chrono‑Light Thermophysiology Response (CLTR) Dataset](../DC-27e3b58231a1/README.md) | 来源或模型适配证据未完成核查 |
 | [Circadian and brain state modulation of network hyperexcitability in Alzheimer's disease - rodent datasets](../DC-4b5c52acb0fe/README.md) | 来源或模型适配证据未完成核查 |
 | [Circadian Genes in Major Depressive Disorder](../DC-e36fec46f1a7/README.md) | 来源或模型适配证据未完成核查 |
-| [Circadian multimodal physiological, ocular and behavioural data from a 40-hour forced-desynchrony protocol](../DC-d89e38a1eeaf/README.md) | 来源或模型适配证据未完成核查 |
 | [Clarkson University Affective Dataset (CUADS)](../DC-a49524dc8264/README.md) | 来源或模型适配证据未完成核查 |
 | [CLBP-400: A Real-World Video Dataset for Cuff-Less Blood Pressure Estimation via rPPG](../DC-cc23a053c9d2/README.md) | 来源或模型适配证据未完成核查 |
 | [Clinical reasoning: A two-day old boy with sudden cardiac arrest and encephalopathy](../DC-ea04083e6ce6/README.md) | 来源或模型适配证据未完成核查 |

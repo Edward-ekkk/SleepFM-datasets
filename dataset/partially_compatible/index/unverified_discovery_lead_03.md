@@ -37,7 +37,6 @@
 | [Data: Pharmacological enhancement of glymphatic function in humans increases the clearance of Alzheimer's disease-related proteins](../DC-efd67f70d662/README.md) | 访问或资质条件未满足 |
 | [Data_WP4_6 Multi sensor data for personal exposure monitoring in the ULLs](../DC-c3a3aa7dae4b/README.md) | 来源或模型适配证据未完成核查 |
 | [Database for Cognitive Load Affect and Stress recognition](../DC-cb0d2980f268/README.md) | 来源或模型适配证据未完成核查 |
-| [Database Quiroga et al](../DC-73f5f1f79f52/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset](../DC-b3f7dc83cde9/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset "FULL" for Drowsiness Detection in Drivers](../DC-a48542a22c70/README.md) | 来源或模型适配证据未完成核查 |
 | [Dataset "SMALL" for Drowsiness Detection in Drivers](../DC-b528e7d6adf8/README.md) | 来源或模型适配证据未完成核查 |
@@ -62,7 +61,6 @@
 | [Daytime experiences shape neural activity and dream content](../DC-2b3048dc5230/README.md) | 来源或模型适配证据未完成核查 |
 | [dcdb209f-61ca-44f6-ab83-9ccf7cc425e9](../DC-8bd44aa209b5/README.md) | 来源或模型适配证据未完成核查 |
 | [DCIEM/HCRC](../DC-f78099b80266/README.md) | 来源或模型适配证据未完成核查 |
-| [Deidentified data comparing esophageal and model computed catheter data.](../DC-1410f457e264/README.md) | 来源或模型适配证据未完成核查 |
 | [Demographic, lifestyle, medical history and clinical laboratory data collected through electronic case report forms (eCRF) from healthy donors of the Milieu Intérieur cohort (France, 2012–2013)](../DC-6519c9a0976a/README.md) | 来源或模型适配证据未完成核查 |
 | [Dengue Dataset](../DC-159cf7074086/README.md) | 来源或模型适配证据未完成核查 |
 | [Derila Ergo: The Ultimate Pillow for Neck Support and Comfort](../DC-ae8be3793e8e/README.md) | 来源或模型适配证据未完成核查 |

@@ -39,7 +39,6 @@
 | [EOG recordings of saccades](../DC-03ae89905b23/README.md) | 来源或模型适配证据未完成核查 |
 | [Epilepsy-iEEG-Interictal-Multicenter-Dataset](../DC-563182223a7b/README.md) | 来源或模型适配证据未完成核查 |
 | [EPOC](../DC-b66c3ace8fb8/README.md) | 来源或模型适配证据未完成核查 |
-| [Equivalent Low Altitude Building Improves Physiological Adaptation at High Altitude](../DC-8d2eccc2da93/README.md) | 来源或模型适配证据未完成核查 |
 | [Erratum: The Effect of <b><i>IGF2BP2</i></b> Gene Polymorphisms on Pioglitazone Response in Chinese Type 2 Diabetes Patients](../DC-a011b1ba53f4/README.md) | 来源或模型适配证据未完成核查 |
 | [ESCORT Synthetic FHIR R4 Dataset: 500 European Chronic-Care Patients with Risk Tiers and Wearable Time-Series](../DC-d62b999be01f/README.md) | 来源或模型适配证据未完成核查 |
 | [Evaluation of independent component analysis algorithms for artifact removal in photoplethysmographic signals](../DC-8288bd85e8cf/README.md) | 来源或模型适配证据未完成核查 |
@@ -74,7 +73,6 @@
 | [GroupAffect-4: A Multimodal Dataset of Four-Person Collaborative Interaction (Subset Release — No Audio, <4 GB)](../DC-308ce2ec91b5/README.md) | 访问或资质条件未满足 |
 | [GSR and PPG Signals with Extracted Features During Startle Events While Walking with a Smart Cane](../DC-dc982768588c/README.md) | 来源或模型适配证据未完成核查 |
 | [Gtarru ghost transport and rapid reconnaissance unit](../DC-5e0270be7661/README.md) | 来源或模型适配证据未完成核查 |
-| [Hammock and nesting in preterm infants: randomized controlled trial](../DC-a1b7394a7565/README.md) | 来源或模型适配证据未完成核查 |
 | [Hand Perfusion Monitoring during an Occlusion Protocol: Multi-spectral and PPG data](../DC-6d3f8965afe9/README.md) | 来源或模型适配证据未完成核查 |
 | [Harvard-Emory ECG Database](../DC-635b91014b28/README.md) | 来源或模型适配证据未完成核查 |
 | [HCI-SENSE-42: Cleaned and downsampled EEG files for 42 participants](../DC-6416746a5329/README.md) | 来源或模型适配证据未完成核查 |

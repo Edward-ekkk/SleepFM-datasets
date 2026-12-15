@@ -1,36 +1,27 @@
-# A Dataset of University Students' Stress and Anxiety Levels based on Questionnaires and Wearable Sensors
+# SSAQS 墨西哥大学生的腕表血氧和睡眠汇总
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-523e8e3ee7db` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[发布页](<https://doi.org/10.5281/zenodo.18706837>) · [登记信息](<https://api.datacite.org/dois/10.5281/zenodo.18706837>) · [本版文件目录](<https://zenodo.org/api/records/18706837/files>)
 
-## 来源与访问
+[SSAQS dataset.zip](<https://zenodo.org/api/records/18706837/files/SSAQS%20dataset.zip/content>)
 
-- [来源入口 1](https://zenodo.org/doi/10.5281/zenodo.18706837)
+已核对发布方校验值并计算 SHA-256。保留原字节下载地址，引用和使用遵守发布页许可。
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+## 分钟级质控
 
-## 通道、标签、时间轴和可用性
+2025 年 2 至 7 月，两所大学使用 Fitbit Inspire 3。ZIP 中有 35 个日问卷目录，32 个同时含 oxygen.csv 和 sleep.csv。32 份完整血氧序列按逐目录带时间和值的摘要检查均不完全相同，未确认受试者跨来源身份。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+978,367 行血氧记录。按目录分开，没有重复时间戳。188,398 个读数正好为 50。按时间相邻必须恰隔 60 秒计算，32 份导出都出现连续至少 5 点等于 50 的片段，共 6,511 段，最长连续 120 点。文件没有说明 50 的物理含义，不能据此标为掉线、削顶或低氧。
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+1,829 行睡眠汇总仅提供时刻、评分及深睡分钟数，不用来反推整夜边界。[相关来源](<../DC-59caa82f1bf2/README.md>)登记疑似同一项目，两个版本不累计。发布页标示 CC BY 4.0。
 
-## 已有逐项结论
+[读取与核对代码](<../../catalog/two_tier/round098/read_conditions.py>) · [统计结果](<../../catalog/two_tier/round098/conditions.json>) · [文件校验值](<../../catalog/two_tier/round098/receipts.json>)
 
-- **archive_contents_unverified**：Repository lists compressed containers; filenames/descriptions do not establish original waveforms, labels or independence.
+## 模型适用范围
 
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
+Fitbit Inspire 3 腕表分钟血氧与睡眠汇总用于检查重复值和采集间断。没有气流、胸腹双带或人工事件。
 
-## 后续处理
+未确认同一成人睡眠记录提供气流、胸腹双带、血氧和人工呼吸事件。未计算监督窗口或完成训练集去重，严格新增 0 夜。[本批筛选记录](<../../catalog/two_tier/round098/sources.json>)
 
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round098/README.md) · [返回部分符合目录](../README.md)

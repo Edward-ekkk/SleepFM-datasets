@@ -40,7 +40,6 @@
 | [Short naps improve subsequent learning in a high school setting](../DC-10276d9caabe/README.md) | 来源或模型适配证据未完成核查 |
 | [Shortened PST Prediction - Laboratory Data](../DC-ea0e5b07dcc1/README.md) | 来源或模型适配证据未完成核查 |
 | [Siefert2024](../DC-617ef4a1cb16/README.md) | 来源或模型适配证据未完成核查 |
-| [Simulated Patient Monitoring and Ventilation Dataset for Sensor Failure Detection](../DC-8a052938ddf4/README.md) | 来源或模型适配证据未完成核查 |
 | [Simultaneous EEG data with passive motor stimulus from preterm infants](../DC-8beaa3ec9b51/README.md) | 来源或模型适配证据未完成核查 |
 | [Single pixel s*t Landsat time series training data for CNN](../DC-43ae47cd94d6/README.md) | 来源或模型适配证据未完成核查 |
 | [Skew Scale Mixture Model](../DC-d053cdebea75/README.md) | 来源或模型适配证据未完成核查 |

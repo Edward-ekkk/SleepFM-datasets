@@ -1,6 +1,8 @@
 # SleepFM 数据来源与模型适配目录
 
-[第 97 批双版本评分与设备故障日志](dataset/catalog/two_tier/round097/README.md)核对 255 项 DOI 和 42 篇开放全文。PSG-IPA 按夜对齐后，240 对评分中的呼吸事件一一对应。另补入 30 人 60 夜的手表和额贴分期对照，严格新增 0 条。[181 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+[第 98 批双气流研究与腕表血氧](dataset/catalog/two_tier/round098/README.md)完成 676 条历史线索初筛和 33 篇开放全文核查。补入两份设备导出和六处论文附件，未找到新增公开整夜四路与人工评分配对。严格新增 0 条。[189 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+
+[第 97 批双版本评分与设备故障日志](dataset/catalog/two_tier/round097/README.md)核对 255 项 DOI 和 42 篇开放全文。PSG-IPA 按夜对齐后，240 对评分中的呼吸事件一一对应。另补入 30 人 60 夜的手表和额贴分期对照，严格新增 0 条。[下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
 [第 96 批夜间心电与间歇采样](dataset/catalog/two_tier/round096/README.md)复核 30 项旧线索，3 项补入可下载的原件或标注。区分跨午夜换日、间歇采样和人工噪声。严格新增 0 条。[下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
@@ -47,7 +49,7 @@
 
 该次排查覆盖 67 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
-截至 2026-12-15 第 97 批，4,063 张来源卡中有 181 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
+截至 2026-12-15 第 98 批，4,072 张来源卡中有 189 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
 
 旧版 LFS 原件与附件清单覆盖 56 个来源目录，当时登记 6,754 个文件条目、6,670 个不同文件哈希。[旧版清单与统计范围](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)
 

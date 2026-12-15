@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,063 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,072 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 98 批](../catalog/two_tier/round098/README.md)对照研究中的双气流和开放范围，补入 [SSAQS](./DC-523e8e3ee7db/README.md) 与 [ElderlyPhysio](./DC-80afc9f59f57/README.md) 两份血氧导出和六个附件入口。严格新增 0 条。
 
 [第 97 批](../catalog/two_tier/round097/README.md)核对 [PSG-IPA](./PSG_IPA/README.md) 两个发布版本，补入[居家手表异常记录](./DC-44ee65720a42/README.md)、[双时钟对照](./DC-cbe5a9bc521e/README.md)和[双通道额带](./PREFSLEEP_8_ZMAX/README.md)等材料。[中国临床睡眠数据库](./CCSD_NANFANG_PSG/README.md)原件需审批。严格新增 0 条。
 
@@ -40,6 +42,14 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [高海拔增压环境下的睡眠和血氧统计](./DC-8d2eccc2da93/README.md) | 0 | 高海拔不同压力环境下的组级血氧、睡眠和其他指标，未公开个体时序或逐次呼吸事件。 |
+| [SSAQS 墨西哥大学生的腕表血氧和睡眠汇总](./DC-523e8e3ee7db/README.md) | 0 | Fitbit Inspire 3 腕表分钟血氧与睡眠汇总用于检查重复值和采集间断。没有气流、胸腹双带或人工事件。 |
+| [ElderlyPhysio-v02 腕表血氧、设备分期与呼吸率](./DC-80afc9f59f57/README.md) | 0 | 可比较分期表和分钟血氧的时钟及重复时间戳。呼吸率是汇总量，未提供胸腹带、实测气流或人工事件。 |
+| [心冲击信号呼吸率算法的多场景验证](./SUPP_PMC12864821/README.md) | 0 | 受参与者同意范围限制，研究数据未公开。 |
+| [吞咽时鼻部与口鼻呼吸相位配对](./SUPP_PMC11522850/README.md) | 0 | 仅用于不同采集位置的呼吸相位对照。吞咽试次不能视为整夜事件，也不能当作鼻压和热敏的比较。 |
+| [双维卷积与呼吸努力信号的严重程度研究](./SUPP_PMC10605440/README.md) | 0 | 原始研究数据须联系通讯作者，附件仅作方法参考。 |
+| [60 GHz 调频连续波雷达与实验室 PSG 事件检测](./SUPP_PMC9570824/README.md) | 0 | 补充 ZIP 内只有一份 PDF。未查到与雷达逐夜配对的原始 PSG 和事件表，不能与其他雷达研究累加。 |
+| [Kempenhaeghe 腕部反射式光电估计 AHI](./SUPP_PMC7421543/README.md) | 0 | 原始数据需向睡眠中心提交研究请求。 |
 | [高密度睡眠脑电的坏导与异常时段](./DC-72f7926e430e/README.md) | 0 | 高密度 EEG 有坏导名、带时间的异常段和睡眠阶段，可检查缺损处理。没有呼吸事件监督。 |
 | [INSPEC 相机与 CGX 额贴的双时钟对照](./DC-cbe5a9bc521e/README.md) | 0 | 同一个人两夜同步床旁相机和额头 EEG，有设备时钟漂移和三种自动分期，没有人工呼吸评分。 |
 | [居家手表与额贴脑电的分期和采集故障日志](./DC-44ee65720a42/README.md) | 0 | 额贴 EEG 与手表同夜分期，附真实脱落和数据丢失原因。只提供分期与采集日志。 |

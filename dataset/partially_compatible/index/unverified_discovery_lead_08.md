@@ -14,7 +14,6 @@
 | [Speech Development and Brain Structure/Function in Infants with Isolated Oral Clefts: Relationship Anesthesia Exposure and Oxygenation](../DC-c52aba710c1d/README.md) | 来源或模型适配证据未完成核查 |
 | [Spiking Seizure Classification Dataset](../DC-3fea6a5d4cf1/README.md) | 来源或模型适配证据未完成核查 |
 | [SpiralNet Genesis: A Recursive Harmonic Framework for Reality Construction and Conscious Ontology](../DC-7f080459a24b/README.md) | 来源或模型适配证据未完成核查 |
-| [SSAQS: A Dataset of University Students’ Stress and Anxiety Levels based on Questionnaires and Wearable Sensors](../DC-59caa82f1bf2/README.md) | 来源或模型适配证据未完成核查 |
 | [SSSVE_Dataset](../DC-a360af90501d/README.md) | 来源或模型适配证据未完成核查 |
 | [Standardization of actigraphy processing for research platforms](../DC-1bfb93e17e0a/README.md) | 来源或模型适配证据未完成核查 |
 | [Stanford Longitudinal Study, 1973-1982](../DC-1dcaeac4231d/README.md) | 来源或模型适配证据未完成核查 |
@@ -36,7 +35,6 @@
 | [Swallowing safety across the lifespan: Reference FEES Data in Healthy Adults](../DC-4f0591da392a/README.md) | 来源或模型适配证据未完成核查 |
 | [SWEC iEEG Dataset](../DC-f7fa8c4dffd7/README.md) | 来源或模型适配证据未完成核查 |
 | [SWEC-ETHZ iEEG Seizure Detection Dataset for Bangalore Neuromorphic BNEW Workshop 2025](../DC-38308c0a45c7/README.md) | 来源或模型适配证据未完成核查 |
-| [SYNAPSE: cognitive performance, EEG, wrist physiology, facial thermography and indoor environment under warm and cool LED lighting and urban soundscapes](../DC-d4ec6d99b633/README.md) | 访问或资质条件未满足 |
 | [SynapseSet: A Synthetic EEG-to-Text Dataset for Neural Language Model Training](../DC-d6189c9c6eb6/README.md) | 来源或模型适配证据未完成核查 |
 | [SynthADAs: A Synthetic Multimodal Electrophysiological Dataset Associated with Anxious-Depressive Attacks](../DC-e33b5674213c/README.md) | 访问或资质条件未满足 |
 | [System and Method for Measuring and Utilizing Personal Neural Carrier Frequency (FANM)-Version 2](../DC-ba793eff3eaa/README.md) | 来源或模型适配证据未完成核查 |
@@ -55,7 +53,6 @@
 | [The dataset of photoplethysmography signals collected from a pulse sensor to measure blood glucose level](../DC-dc44af0bf9f1/README.md) | 来源或模型适配证据未完成核查 |
 | [The Demidoff Table](../DC-96c9b0f15f5e/README.md) | 来源或模型适配证据未完成核查 |
 | [The diel niche of brown bears: constraints on adaptive capacity in human-modified landscapes](../DC-680a091316e0/README.md) | 来源或模型适配证据未完成核查 |
-| [THE EFFECT OF A NEW INTRANASAL SPLINT WITH A CENTRAL AIRWAY ON C-REACTIVE PROTEIN DYNAMICS IN THE POSTOPERATIVE PERIOD FOLLOWING NASAL SEPTUM SURGERY](../DC-4047c0f012bd/README.md) | 来源或模型适配证据未完成核查 |
 | [The Effects of endogenous and exogenous risk factors in patients with Alzheimer's and Parkinson's diseases using clinical indexes and endophenotypes (biomarkers) as inputs to artificial intelligence](../DC-cf74bf0d6b24/README.md) | 来源或模型适配证据未完成核查 |
 | [The Future of Families and Child Wellbeing Study (FFCWS), Public Use, United States, 1998-2024 Version 6](../DC-db95e1e0b177/README.md) | 来源或模型适配证据未完成核查 |
 | [THE IMPORTANCE OF MENTAL RELAXATION IN THE PRODUCTIVITY OF STUDENTS](../DC-7edf2214eeba/README.md) | 来源或模型适配证据未完成核查 |
@@ -76,14 +73,12 @@
 | [Transcutaneous Pacing in the Prehospital Setting: A Retrospective Cohort Study of Electrical Capture](../DC-9bcdf83a87eb/README.md) | 来源或模型适配证据未完成核查 |
 | [UBFC-rPPG Dataset UBFC-rPPG Dataset](../DC-06c14d38c9c8/README.md) | 来源或模型适配证据未完成核查 |
 | [UCI dataset](../DC-291c66828099/README.md) | 来源或模型适配证据未完成核查 |
-| [UL-DD: A multimodal drowsiness dataset using video, biometric, and behavioral data](../DC-330953c61002/README.md) | 访问或资质条件未满足 |
 | [UnB \| Registros de mastofauna do PPG-Ciências Ambientais](../DC-01e7f5c1f1e3/README.md) | 来源或模型适配证据未完成核查 |
 | [Underwater ambient sound in tropical cyclones](../DC-c5b4885125f5/README.md) | 来源或模型适配证据未完成核查 |
 | [Unexpectedly prolonged fasting and its consequences on elderly patients undergoing spinal anesthetics. A prospective observational study](../DC-6620cf74ae5c/README.md) | 来源或模型适配证据未完成核查 |
 | [Universal Controlled Harmonics - Hyperbolic String Theory Redox (UCH-HSTR) Integrated with VAMDC Quantum Spectral Collapse Records](../DC-7bbc0a766c07/README.md) | 来源或模型适配证据未完成核查 |
 | [Unravelling the physiological and psychosocial signatures of pain by machine learning](../DC-23e588577d09/README.md) | 来源或模型适配证据未完成核查 |
 | [Using Heartfulness Meditation and Brain Entrainment to Improve Teenage Mental Wellbeing](../DC-04f936659d62/README.md) | 来源或模型适配证据未完成核查 |
-| [Validación de procesos con análisis inicial de criticidad aplicado a la obtención del principio activo policosanol (PPG)](../DC-d3c1e45653df/README.md) | 来源或模型适配证据未完成核查 |
 | [Validation Group -- Wrist](../DC-53ab0a428a83/README.md) | 来源或模型适配证据未完成核查 |
 | [Variations of autonomic arousal mediate the reportability of mind-blanking occurrences](../DC-1a9a283366d2/README.md) | 来源或模型适配证据未完成核查 |
 | [VARIAÇÃO DIURNA ENTRE MATUTINOS E VESPERTINOS NOS TEMPOS DE REAÇÃO SIMPLES E DE MOVIMENTO](../DC-6e3f930281e4/README.md) | 来源或模型适配证据未完成核查 |

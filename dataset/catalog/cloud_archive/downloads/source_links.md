@@ -1,10 +1,25 @@
-# 181 个来源的原件下载与逐项核对
+# 189 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 181 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 189 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，77 项指向原始文件或原始样例，22 项指向处理后文件，77 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，77 项指向原始文件或原始样例，24 项指向处理后文件，83 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 98 批
+
+[腕表血氧与临床附件](../../two_tier/round098/README.md)
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [高海拔增压环境下的睡眠和血氧统计](<../../../partially_compatible/DC-8d2eccc2da93/README.md>) | 高海拔不同压力环境下的组级血氧、睡眠和其他指标，未公开个体时序或逐次呼吸事件。 | [访问](<https://data.mendeley.com/public-files/datasets/xzx7s9hywy/files/c0580f58-902a-41a8-bc46-08f793e6ab6d/file_downloaded>) |
+| [SSAQS 墨西哥大学生的腕表血氧和睡眠汇总](<../../../partially_compatible/DC-523e8e3ee7db/README.md>) | Fitbit Inspire 3 腕表分钟血氧与睡眠汇总用于检查重复值和采集间断。没有气流、胸腹双带或人工事件。 | [访问](<https://zenodo.org/api/records/18706837/files/SSAQS%20dataset.zip/content>) |
+| [ElderlyPhysio-v02 腕表血氧、设备分期与呼吸率](<../../../partially_compatible/DC-80afc9f59f57/README.md>) | 可比较分期表和分钟血氧的时钟及重复时间戳。呼吸率是汇总量，未提供胸腹带、实测气流或人工事件。 | [访问](<https://zenodo.org/api/records/18745170/files/ElderlyPhysio-V02.zip/content>) |
+| [心冲击信号呼吸率算法的多场景验证](<../../../partially_compatible/SUPP_PMC12864821/README.md>) | 受参与者同意范围限制，研究数据未公开。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12864821.1/41598_2025_33325_MOESM1_ESM.docx>) |
+| [吞咽时鼻部与口鼻呼吸相位配对](<../../../partially_compatible/SUPP_PMC11522850/README.md>) | 仅用于不同采集位置的呼吸相位对照。吞咽试次不能视为整夜事件，也不能当作鼻压和热敏的比较。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC11522850.1/EPH-109-1955-s001.xlsx>) |
+| [双维卷积与呼吸努力信号的严重程度研究](<../../../partially_compatible/SUPP_PMC10605440/README.md>) | 原始研究数据须联系通讯作者，附件仅作方法参考。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC10605440.1/diagnostics-13-03187-s001.zip>) |
+| [60 GHz 调频连续波雷达与实验室 PSG 事件检测](<../../../partially_compatible/SUPP_PMC9570824/README.md>) | 补充 ZIP 内只有一份 PDF。未查到与雷达逐夜配对的原始 PSG 和事件表，不能与其他雷达研究累加。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC9570824.1/sensors-22-07177-s001.zip>) |
+| [Kempenhaeghe 腕部反射式光电估计 AHI](<../../../partially_compatible/SUPP_PMC7421543/README.md>) | 原始数据需向睡眠中心提交研究请求。 | [访问](<https://pmc-oa-opendata.s3.amazonaws.com/PMC7421543.1/41598_2020_69935_MOESM1_ESM.pdf>) |
 
 ## 第 97 批
 

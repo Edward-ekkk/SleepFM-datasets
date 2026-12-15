@@ -11,7 +11,6 @@
 | ["CIRSense Dataset: Real-World 802.11ax CSI Measurements for Wireless Sensing"](../DC-228e54b79595/README.md) | 来源或模型适配证据未完成核查 |
 | ["CRHE-Long-Term-PPG-BP-Dataset"](../DC-d0e21b40c2b3/README.md) | 来源或模型适配证据未完成核查 |
 | ["Dataset for /"Unraveling Affective States from The Auriculomotor System/""](../DC-a000ae3feb03/README.md) | 来源或模型适配证据未完成核查 |
-| ["Dataset relative to /"Single-channel wearable EEG using low-power Qvar sensor and machine learning for drowsiness detection/""](../DC-6d1b99cd4684/README.md) | 来源或模型适配证据未完成核查 |
 | ["Experimental Dataset for Motion Artifact Removal in PPG Signals"](../DC-a8d42714b91a/README.md) | 来源或模型适配证据未完成核查 |
 | ["MAVISE: Multimodal dataset for analyzing Anxiety experience in a Virtual Immersive Social Environment"](../DC-267fac60cfb8/README.md) | 来源或模型适配证据未完成核查 |
 | ["MFD: Multimodal Driver Fatigue"](../DC-b718ed2470ae/README.md) | 来源或模型适配证据未完成核查 |
@@ -36,7 +35,6 @@
 | [1319f584-6196-4081-afd6-f810ec392804](../DC-16c3ff7967ba/README.md) | 来源或模型适配证据未完成核查 |
 | [16 Seconds Index Finger PPG Video](../DC-faba8bb0675e/README.md) | 来源或模型适配证据未完成核查 |
 | [24-hour movement behaviors regarding different accelerometer metrics and cardiometabolic variables of Belgian adults](../DC-988877f890ef/README.md) | 来源或模型适配证据未完成核查 |
-| [24-hour physiological monitoring: Electrocardiogram, interstitial glucose, and ambulatory blood pressure](../DC-72d379828cb4/README.md) | 来源或模型适配证据未完成核查 |
 | [2D Data for Training Artificial Neural Networks in Measuring Depression Levels](../DC-f26059e75938/README.md) | 来源或模型适配证据未完成核查 |
 | [45cb579e-7b4f-4aa5-9c9a-a8bdc467c47b](../DC-f833ea9e544d/README.md) | 来源或模型适配证据未完成核查 |
 | [5a9126db-baf2-4de7-8dd8-0a995985c125](../DC-7e315591cca4/README.md) | 来源或模型适配证据未完成核查 |
@@ -60,7 +58,6 @@
 | [A Dataset for Evaluating and Validating Blood Perfusion Monitoring During an Occlusion Protocol: Multi-spectral and Plethysmography data](../DC-eb8e2f83ded8/README.md) | 访问或资质条件未满足 |
 | [A dataset for the test-retest reliability assessment of EEG & ERP quantities](../DC-dff7ba12cbaf/README.md) | 来源或模型适配证据未完成核查 |
 | [A Dataset of neurophysiological measurements of patients with completely locked-In syndrome](../DC-708de17f9515/README.md) | 访问或资质条件未满足 |
-| [A Dataset of University Students' Stress and Anxiety Levels based on Questionnaires and Wearable Sensors](../DC-523e8e3ee7db/README.md) | 来源或模型适配证据未完成核查 |
 | [A dataset on the physiological state and behavior of drivers in conditionally automated driving](../DC-4b4dcaad0ae3/README.md) | 来源或模型适配证据未完成核查 |
 | [A human video database for facial feature detection under spectacles with varying alertness levels](../DC-55b56c472fb5/README.md) | 来源或模型适配证据未完成核查 |
 | [A Longitudinal Health and Lifestyle Dataset of 60 Students for AI-Based Monitoring and Digital Twin Applications](../DC-1ccdec3e7172/README.md) | 来源或模型适配证据未完成核查 |
@@ -86,7 +83,6 @@
 | [ADABase: Cognitive Driving Private Set](../DC-b7dc32dfda10/README.md) | 访问或资质条件未满足 |
 | [ADABase: Cognitive Driving Public Set](../DC-82a319140947/README.md) | 访问或资质条件未满足 |
 | [Adaptive Bayesian Time–Frequency Analysis of Multivariate Time Series](../DC-818802a56238/README.md) | 来源或模型适配证据未完成核查 |
-| [Adaptive Neuro-Fuzzy and Deep Neural Network Integration for Infant Health Status Prediction Using Multi-Modal Sensor Data and Circuitry Incubator Simulation](../DC-1156248f1762/README.md) | 来源或模型适配证据未完成核查 |
 | [Adaptive PPG Motion Artifact Cancellation Filter and Biometric Signal Isolation Engine](../DC-d9f3f206eb50/README.md) | 来源或模型适配证据未完成核查 |
 | [ADEPT++: Extending Edge-Centric AAL Systems with Learning-Based Imputation and Synthetic Data Generation](../DC-63ef3e7cce12/README.md) | 访问或资质条件未满足 |
 | [Adolescence is characterized by more sedentary behavior and less physical activity even among highly active forager-farmers](../DC-75f930008a4d/README.md) | 来源或模型适配证据未完成核查 |

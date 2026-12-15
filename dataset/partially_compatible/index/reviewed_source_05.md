@@ -4,6 +4,32 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment](../DC-d2c5c48ea986/README.md) | 耳部心血管监测资料列有呼吸努力参考信号。未明确同夜双努力带、鼻压或热敏、血氧与人工事件的配对。 |
+| [Deidentified data comparing esophageal and model computed catheter data.](../DC-1410f457e264/README.md) | 机械通气中通过食管测量与模型估计比较呼吸肌努力。未明确整夜诊断 PSG 及呼吸事件标注。 |
+| [Multiplexed Photoplethysmographic Signals.](../DC-feb53b8886ca/README.md) | 题名仅提多路光电容积描记，登记未提供摘要。 |
+| [Paired eye shield vs. no eye shield EEG and ECG activity in neonates receiving intensive care](../DC-d6d16e20a2f1/README.md) | 登记题名涉及重症监护新生儿的脑电和心电，与成人睡眠入组条件不符。 |
+| [Circadian multimodal physiological, ocular and behavioural data from a 40-hour forced-desynchrony protocol](../DC-d89e38a1eeaf/README.md) | 12 名成人进行 40 小时超短睡眠与清醒交替实验，每段黑暗睡眠时长 75 分钟，未明确整夜四路和事件配对。 |
+| [Multi-Sensor Medical IoT](../DC-b53c1c8e72de/README.md) | 每行是多传感器统计与活动类别，监督的是日常活动，未查到呼吸事件起止。 |
+| [Multimodal Women's Health Wearable Dataset (MMWHD)](../DC-52743a1ccff8/README.md) | 100 位模拟参与者的分钟级可穿戴序列，含血氧与睡眠状态。合成数据不能计为实测原始夜。 |
+| [Simulated Patient Monitoring and Ventilation Dataset for Sensor Failure Detection](../DC-8a052938ddf4/README.md) | 患者模拟器、转运呼吸机及血氧仪的模拟记录，不能计为独立成人夜。 |
+| [Dataset relative to /"Single-channel wearable EEG using low-power Qvar sensor and machine learning for drowsiness detection/](../DC-6d1b99cd4684/README.md) | F7 单通道可穿戴脑电与限睡实验，未明确同夜呼吸事件和四路原件。 |
+| [PPG-DaLiA](../DC-2844884a9546/README.md) | 登记题名为 PPG-DaLiA，本次注册响应没有摘要，未据此推断存在夜间呼吸标记。 |
+| [24-hour physiological monitoring: Electrocardiogram, interstitial glucose, and ambulatory blood pressure](../DC-72d379828cb4/README.md) | 30 位志愿者的 24 小时心电、连续血糖与动态血压。长时监测说明未列本模型要求的波形与评分。 |
+| [芬兰居家指环、腕表与睡眠统计](../DC-818ecff4349f/README.md) | 39 位参与者的手表、指环和手机研究。原始光电和惯性信号、气压与睡眠统计有辅助价值，气压字段不能认作鼻压气流。未读取手机行为记录。 |
+| [UL-DD: A multimodal drowsiness dataset using video, biometric, and behavioral data](../DC-330953c61002/README.md) | 驾驶困倦与血氧研究，采集环境是驾驶任务，未明确整夜睡眠记录与呼吸事件。 |
+| [THE EFFECT OF A NEW INTRANASAL SPLINT WITH A CENTRAL AIRWAY ON C-REACTIVE PROTEIN DYNAMICS IN THE POSTOPERATIVE PERIOD FOLLOWING NASAL SEPTUM SURGERY](../DC-4047c0f012bd/README.md) | 鼻中隔术后鼻内支具研究，涉及血氧与睡眠舒适度，未明确鼻压波形、胸腹努力和人工评分的公开配对。 |
+| [Raw data of the article entitled: Non-Invasive Monitoring of Transcatheter Heart Valve Using Photoplethysmography and Machine Learning](../DC-579ea523d1a9/README.md) | 题名指向经导管心脏瓣膜的光电监测，注册摘要缺失。未据此确认可用睡眠信号。 |
+| [PICU- FE: A longitudinal analysis-ready dataset of harmonized hourly vital signs time-series from a Spanish Paediatric Intensive Care Unit](../DC-f0a76638820b/README.md) | 儿科重症监护的汇总资料，人群及时间分辨率均不满足成人事件监督要求。 |
+| [SYNAPSE: cognitive performance, EEG, wrist physiology, facial thermography and indoor environment under warm and cool LED lighting and urban soundscapes](../DC-d4ec6d99b633/README.md) | 灯光和环境声音下的认知表现、脑电及腕部生理数据，缺少整夜呼吸事件监督证据。 |
+| [SSAQS 校方存档与 Zenodo 发布版本](../DC-59caa82f1bf2/README.md) | 与 Zenodo 上的 SSAQS 在项目题名、招募时间、两所学校和设备方面吻合。校方目录请求超时，按疑似同源处理，未推断文件完全相同。 |
+| [Hammock and nesting in preterm infants: randomized controlled trial](../DC-a1b7394a7565/README.md) | 早产儿体位干预研究，未达到成人睡眠队列要求。 |
+| [Premature newborn positionings and physiologic parameters – a randomized clinical study](../DC-b19952a30a4c/README.md) | 早产儿监护研究，未达到成人睡眠队列要求。 |
+| [Adaptive Neuro-Fuzzy and Deep Neural Network Integration for Infant Health Status Prediction Using Multi-Modal Sensor Data and Circuitry Incubator Simulation](../DC-1156248f1762/README.md) | 婴儿保温箱仿真及合成监测资料，不计入成人实测样本。 |
+| [Database Quiroga et al](../DC-73f5f1f79f52/README.md) | 成人糖尿病受试者的人体测量、生物电阻抗与临床变量表，未确认呼吸事件时间轴。 |
+| [Embla N700 双气流与睡眠呼吸暂停生物标志物](../STUDY_PMC10604585/README.md) | 个体数据需向通讯作者索取。未确认可直接获得同夜波形和人工逐事件文件。 |
+| [Alice 6 体形指数与睡眠呼吸暂停研究](../STUDY_PMC12182242/README.md) | 未查到免申请取得原始波形与逐次评分的证据。 |
+| [Alice 5 与 ApneaLink 使用同一鼻导管的对照](../STUDY_PMC3524694/README.md) | 没有找到可公开取得的原始波形与事件表。不能把两个设备的读数计成两夜。 |
+| [创伤后应激症状与睡眠觉醒通气反应](../STUDY_PMC13153357/README.md) | 作者限定使用目的，个体资料须向作者申请。 |
 | [Effect of 24-hour sleep deprivation on cerebral hemodynamics and cognitive performance](../DC-915dfbc28d1c/README.md) | 24 小时睡眠剥夺对血流动力学和认知表现的实验。 |
 | [Toward real-time sleep monitoring using combined wearable-ambient sensors](../DC-2e3c21c38232/README.md) | 研究胸部加速度计和摄像机识别睡姿，胸部位置未证明采集呼吸努力。 |
 | [Daily adolescent sleep, Mexico 2019 〔dataset〕](../DC-3e6a0049f681/README.md) | 儿童或青少年研究，未证实独立成人呼吸配对。 |

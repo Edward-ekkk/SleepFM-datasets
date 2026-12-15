@@ -25,7 +25,6 @@
 | [Open iEEG Dataset (Pediatric iEEG, Wayne State University and UCLA)](../DC-1031adc292b7/README.md) | 来源或模型适配证据未完成核查 |
 | [OpenIce Medical Device Network Normal Operation, Data Set 2 (2019-07-24 to 2019-07-24)](../DC-20e1c469d540/README.md) | 来源或模型适配证据未完成核查 |
 | [Pahwa-2015-optimizing-10.1371/journal.pone.0142947](../DC-67a94b698005/README.md) | 来源或模型适配证据未完成核查 |
-| [Paired eye shield vs. no eye shield EEG and ECG activity in neonates receiving intensive care](../DC-d6d16e20a2f1/README.md) | 来源或模型适配证据未完成核查 |
 | [Participant Study Data for Cardiovascular Metric Estimation with a Developed PPG Device](../DC-5ad397f1376e/README.md) | 来源或模型适配证据未完成核查 |
 | [Pediatric Gastrointestinal Risk Dataset (PedGI-FRAD)](../DC-f5cd08da9210/README.md) | 来源或模型适配证据未完成核查 |
 | [Pediatric Photoplethysmography (PPG) In Vivo Data collection](../DC-029c0ae72bac/README.md) | 来源或模型适配证据未完成核查 |
@@ -39,7 +38,6 @@
 | [PhysioCGM: a multimodal physiological dataset for non-invasive blood glucose estimation](../DC-f28bfe5e903f/README.md) | 来源或模型适配证据未完成核查 |
 | [Physiological and psychometric data on emotional dysregulation among mexican medical residents using a smartwatch](../DC-cfaab79d36d4/README.md) | 来源或模型适配证据未完成核查 |
 | [Physiological Data](../DC-19e0b0790c81/README.md) | 来源或模型适配证据未完成核查 |
-| [PICU- FE: A longitudinal analysis-ready dataset of harmonized hourly vital signs time-series from a Spanish Paediatric Intensive Care Unit](../DC-f0a76638820b/README.md) | 访问或资质条件未满足 |
 | [PoliceWear: a multimodal wearable dataset of shift-working police officers](../DC-a7f010572d9d/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG and pressure recordings from a multilayer vascular finger phantom with pale, medium and dark skin tone layers across multiple haemodynamic conditions](../DC-69ec224f37e1/README.md) | 访问或资质条件未满足 |
 | [PPG Blood Pressure](../DC-1c3ee820d5c1/README.md) | 来源或模型适配证据未完成核查 |
@@ -56,11 +54,9 @@
 | [PPG-Bioseñales](../DC-a858482e6eab/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG-BP Database](../DC-145950c3dda9/README.md) | 来源或模型适配证据未完成核查 |
 | [PPG-BP Database PPG-BP Database](../DC-ded1bc940cf6/README.md) | 来源或模型适配证据未完成核查 |
-| [PPG-DaLiA](../DC-2844884a9546/README.md) | 来源或模型适配证据未完成核查 |
 | [Predicting Positive Psychological States using Machine Learning and Digital Biomarkers from Everyday Wearable Data](../DC-dc6e57d889a5/README.md) | 来源或模型适配证据未完成核查 |
 | [Pregnancy 24/7 Cohort Study](../DC-7b4969687fec/README.md) | 来源或模型适配证据未完成核查 |
 | [Premature birth and circadian preference in young adulthood: evidence from two birth cohorts](../DC-f71fb1c8d772/README.md) | 来源或模型适配证据未完成核查 |
-| [Premature newborn positionings and physiologic parameters – a randomized clinical study](../DC-b19952a30a4c/README.md) | 来源或模型适配证据未完成核查 |
 | [PresenteeismVoiceComplaintsAutonomicModulation](../DC-9a76bf9ebe11/README.md) | 来源或模型适配证据未完成核查 |
 | [Project HealthDesign: Chronology.MD - Personal Health Record Applications for Patients With Crohn's Disease, 2011-2012 Version 2](../DC-c462a0bf3093/README.md) | 来源或模型适配证据未完成核查 |
 | [Project Zion](../DC-230af09362bb/README.md) | 来源或模型适配证据未完成核查 |
@@ -77,7 +73,6 @@
 | [Quantum Harmonic Nonreciprocity: UCH-HSTR Framework Application to Observed Nonreciprocal Thermal Emission Phenomena](../DC-7eae24c49c1d/README.md) | 来源或模型适配证据未完成核查 |
 | [Radar revelations: Insect availability influences parental provisioning in breeding Tree Swallows (Tachycineta bicolor)](../DC-dd6f1e66b135/README.md) | 来源或模型适配证据未完成核查 |
 | [Raising Active Children: How Family and School Shape Health-Promoting Physical Activity -Findings from the FAMIPASS Study](../DC-164f05936919/README.md) | 来源或模型适配证据未完成核查 |
-| [Raw data of the article entitled: Non-Invasive Monitoring of Transcatheter Heart Valve Using Photoplethysmography and Machine Learning](../DC-579ea523d1a9/README.md) | 访问或资质条件未满足 |
 | [Raw diffraction images of human orexin 2 receptor bound to the subtype-selective antagonist EMPA](../DC-9c75ad04b226/README.md) | 来源或模型适配证据未完成核查 |
 | [Raw EEG data for phoneme morphing experiment supporting: Effects of alertness on perceptual detection and discrimination](../DC-769d4b763693/README.md) | 来源或模型适配证据未完成核查 |
 | [Raw PPG Signal Measured Using Wearable Sensor-kit in Varying Levels of Activity](../DC-f5a8c94a280d/README.md) | 来源或模型适配证据未完成核查 |

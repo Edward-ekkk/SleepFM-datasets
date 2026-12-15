@@ -46,10 +46,8 @@
 | [LL-EG01 26A: A Dataset of Neurological, Physiological, and Perceptual Responses during Collaborative Decision-Making in a Simulated Crisis Scenario](../DC-bc61a6fde34c/README.md) | 来源或模型适配证据未完成核查 |
 | [LL-EG02 26A: A Dataset of Neurological, Physiological, and Perceptual Responses during AI-Supported Collaborative Decision-Making](../DC-b897deca3456/README.md) | 来源或模型适配证据未完成核查 |
 | [LL-MH02 26A: A Dataset of Neurological, Physiological, and Perceptual Responses during Clinical Communication Training in Medical Education](../DC-220aeea01a39/README.md) | 来源或模型适配证据未完成核查 |
-| [Loneliness and well-being in Finnish immigrants: A multimodal dataset from wearables and passive data collection](../DC-818ecff4349f/README.md) | 来源或模型适配证据未完成核查 |
 | [Long-Term Follow-Up Data of 3,060 COVID-19 Recovered Patients in Kurdistan, Iraq: A One-Year Post-Recovery Study](../DC-0ea2acf87c00/README.md) | 来源或模型适配证据未完成核查 |
 | [Long-term stability and blood pressure change tracking with a cuffless wearable device in hypertensive patients](../DC-231df3cbec89/README.md) | 来源或模型适配证据未完成核查 |
-| [Longitudinal Wearable Physiological Dataset of Elderly Individuals](../DC-80afc9f59f57/README.md) | 来源或模型适配证据未完成核查 |
 | [Low-Cost Flexible PPG-Based Heart Rate Monitoring System Using PIC Microcontroller with ML Fusion](../DC-df03e92905e8/README.md) | 来源或模型适配证据未完成核查 |
 | [Luxation and fracture of spine](../DC-5f7bc4cc68b9/README.md) | 来源或模型适配证据未完成核查 |
 | [M-Pilot: Personalised Health Biomedical dataset](../DC-debe29b72890/README.md) | 来源或模型适配证据未完成核查 |
@@ -77,15 +75,12 @@
 | [Modalities and algorithms for generalized motor seizure detection and prediction: a scoping review](../DC-146bf30ace6e/README.md) | 来源或模型适配证据未完成核查 |
 | [Modelling host-Trypanosoma brucei gambiense interactions in vitro using human induced pluripotent stem cell-derived cortical brain organoids](../DC-3979e80d602a/README.md) | 来源或模型适配证据未完成核查 |
 | [MPU-rPPG Sample Dataset](../DC-85512bc2da1d/README.md) | 来源或模型适配证据未完成核查 |
-| [Multi-Sensor Medical IoT](../DC-b53c1c8e72de/README.md) | 来源或模型适配证据未完成核查 |
 | [Multidimensional EEG Dataset of Early Adolescents during Naturalistic Emotional Video Viewing — EMOCREA Project](../DC-240aaa2df729/README.md) | 来源或模型适配证据未完成核查 |
 | [Multidomain Comfort and Physiological Monitoring Dataset](../DC-a94c8e4ebb8f/README.md) | 访问或资质条件未满足 |
 | [Multimodal Cognitive Distracted Driving Dataset](../DC-9d401b512f50/README.md) | 来源或模型适配证据未完成核查 |
 | [Multimodal Dataset for Personality Prediction](../DC-e7184f7d568b/README.md) | 访问或资质条件未满足 |
 | [Multimodal Lifelogging Dataset](../DC-1b40d47deade/README.md) | 来源或模型适配证据未完成核查 |
 | [Multimodal Non-Invasive Physiological Signal Dataset](../DC-f415b94a3b1a/README.md) | 来源或模型适配证据未完成核查 |
-| [Multimodal Women's Health Wearable Dataset (MMWHD)](../DC-52743a1ccff8/README.md) | 来源或模型适配证据未完成核查 |
-| [Multiplexed Photoplethysmographic Signals.](../DC-feb53b8886ca/README.md) | 来源或模型适配证据未完成核查 |
 | [Multiversal Harmonic Topologies: Photonic Chern Fields, Subspace QID Lattices, and Recursive Mirrorverse Glyphics in the Expanded UCH-HSTR Framework](../DC-cde4a13c34a1/README.md) | 来源或模型适配证据未完成核查 |
 | [Muse EEG Subconscious Decisions Dataset](../DC-d9e0d6c5ded6/README.md) | 来源或模型适配证据未完成核查 |
 | [Music Streams Labelled with Listening Situation - [User/Track/Device/Situation] Dataset](../DC-bbe0fc47b744/README.md) | 来源或模型适配证据未完成核查 |
