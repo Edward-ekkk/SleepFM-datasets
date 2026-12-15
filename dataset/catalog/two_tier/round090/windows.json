@@ -1,0 +1,2472 @@
+{
+  "recordings": 5,
+  "native_bytes": 602774528,
+  "manual_annotation_files": 60,
+  "manual_bytes": 3717120,
+  "counts": {
+    "all_contexts": {
+      "count": 11517,
+      "clean": 4026,
+      "any_direct_violation": 7480,
+      "filter_only": 11,
+      "center_affected": 4129,
+      "outside_center_only": 3362
+    },
+    "supervised": {
+      "count": 10291,
+      "clean": 3836,
+      "any_direct_violation": 6444,
+      "filter_only": 11,
+      "center_affected": 3475,
+      "outside_center_only": 2980
+    },
+    "unanimous_positive": {
+      "count": 596,
+      "clean": 10,
+      "any_direct_violation": 585,
+      "filter_only": 1,
+      "center_affected": 68,
+      "outside_center_only": 518
+    },
+    "unanimous_negative": {
+      "count": 8520,
+      "clean": 3615,
+      "any_direct_violation": 4895,
+      "filter_only": 10,
+      "center_affected": 3030,
+      "outside_center_only": 1875
+    },
+    "mixed_votes": {
+      "count": 1175,
+      "clean": 211,
+      "any_direct_violation": 964,
+      "filter_only": 0,
+      "center_affected": 377,
+      "outside_center_only": 587
+    }
+  },
+  "affected_channels": {
+    "Flow": {
+      "affected": 7301,
+      "unanimous_positive_affected": 585,
+      "unanimous_positive_sole_cause": 46,
+      "unanimous_positive_center_affected": 52,
+      "sole_cause": 2913,
+      "direct": 7283,
+      "seconds_with_native_issue": 9763,
+      "one_second_or_less_masked_bins": 684
+    },
+    "SpO2": {
+      "affected": 239,
+      "unanimous_positive_affected": 0,
+      "unanimous_positive_sole_cause": 0,
+      "unanimous_positive_center_affected": 0,
+      "sole_cause": 0,
+      "direct": 239,
+      "seconds_with_native_issue": 466,
+      "one_second_or_less_masked_bins": 1
+    },
+    "Thor": {
+      "affected": 2148,
+      "unanimous_positive_affected": 80,
+      "unanimous_positive_sole_cause": 0,
+      "unanimous_positive_center_affected": 3,
+      "sole_cause": 46,
+      "direct": 2148,
+      "seconds_with_native_issue": 3236,
+      "one_second_or_less_masked_bins": 796
+    },
+    "Abdo": {
+      "affected": 3970,
+      "unanimous_positive_affected": 524,
+      "unanimous_positive_sole_cause": 1,
+      "unanimous_positive_center_affected": 47,
+      "sole_cause": 108,
+      "direct": 3970,
+      "seconds_with_native_issue": 7206,
+      "one_second_or_less_masked_bins": 891
+    }
+  },
+  "mutually_exclusive_masks": {
+    "clean": 4026,
+    "Flow": 2913,
+    "SpO2": 0,
+    "Flow+SpO2": 21,
+    "Thor": 46,
+    "Flow+Thor": 535,
+    "SpO2+Thor": 1,
+    "Flow+SpO2+Thor": 5,
+    "Abdo": 108,
+    "Flow+Abdo": 2293,
+    "SpO2+Abdo": 0,
+    "Flow+SpO2+Abdo": 8,
+    "Thor+Abdo": 35,
+    "Flow+Thor+Abdo": 1322,
+    "SpO2+Thor+Abdo": 0,
+    "Flow+SpO2+Thor+Abdo": 204
+  },
+  "vote_count_histogram": [
+    {
+      "all": 8520,
+      "retained": 3615
+    },
+    {
+      "all": 288,
+      "retained": 63
+    },
+    {
+      "all": 162,
+      "retained": 37
+    },
+    {
+      "all": 116,
+      "retained": 21
+    },
+    {
+      "all": 81,
+      "retained": 17
+    },
+    {
+      "all": 63,
+      "retained": 15
+    },
+    {
+      "all": 67,
+      "retained": 12
+    },
+    {
+      "all": 65,
+      "retained": 11
+    },
+    {
+      "all": 57,
+      "retained": 10
+    },
+    {
+      "all": 72,
+      "retained": 14
+    },
+    {
+      "all": 75,
+      "retained": 8
+    },
+    {
+      "all": 129,
+      "retained": 3
+    },
+    {
+      "all": 596,
+      "retained": 10
+    }
+  ],
+  "original_quality_pass": 0,
+  "aggregation": "Sum across separate nights. Each time position counted once. Twelve manual scorers per night.",
+  "strict_added": 0,
+  "records": [
+    {
+      "record_id": "SN1_Respiration",
+      "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/PSG/SN1_Respiration.edf",
+      "sha256": "d2c38e3dc0eb4ca0ac9695a137096f25a302998075f5bc97f3365cf0091cdff9",
+      "bytes": 122368520,
+      "duration_seconds": 23281,
+      "channels": {
+        "Flow": {
+          "label": "Resp nasal",
+          "hz": 256,
+          "samples": 5959936,
+          "low_samples": 144250,
+          "high_samples": 51556,
+          "direct_invalid_bins_32hz": 28330,
+          "extra_masked_bins_32hz": 50732,
+          "final_invalid_bins_32hz": 79062,
+          "longest_low_run_samples": 609,
+          "longest_high_run_samples": 529
+        },
+        "SpO2": {
+          "label": "SaO2",
+          "hz": 4,
+          "samples": 93124,
+          "low_samples": 3,
+          "high_samples": 322,
+          "direct_invalid_bins_32hz": 2600,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 2600,
+          "longest_low_run_samples": 3,
+          "longest_high_run_samples": 66
+        },
+        "Thor": {
+          "label": "Resp chest",
+          "hz": 32,
+          "samples": 744992,
+          "low_samples": 7229,
+          "high_samples": 13212,
+          "direct_invalid_bins_32hz": 20441,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 20441,
+          "longest_low_run_samples": 249,
+          "longest_high_run_samples": 148
+        },
+        "Abdo": {
+          "label": "Resp abdomen",
+          "hz": 32,
+          "samples": 744992,
+          "low_samples": 6465,
+          "high_samples": 46777,
+          "direct_invalid_bins_32hz": 53242,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 53242,
+          "longest_low_run_samples": 225,
+          "longest_high_run_samples": 148
+        }
+      },
+      "window_counts": {
+        "all_contexts": {
+          "count": 2141,
+          "clean": 181,
+          "any_direct_violation": 1958,
+          "filter_only": 2,
+          "center_affected": 1508,
+          "outside_center_only": 452
+        },
+        "supervised": {
+          "count": 2021,
+          "clean": 181,
+          "any_direct_violation": 1838,
+          "filter_only": 2,
+          "center_affected": 1401,
+          "outside_center_only": 439
+        },
+        "unanimous_positive": {
+          "count": 25,
+          "clean": 0,
+          "any_direct_violation": 25,
+          "filter_only": 0,
+          "center_affected": 7,
+          "outside_center_only": 18
+        },
+        "unanimous_negative": {
+          "count": 1917,
+          "clean": 181,
+          "any_direct_violation": 1734,
+          "filter_only": 2,
+          "center_affected": 1354,
+          "outside_center_only": 382
+        },
+        "mixed_votes": {
+          "count": 79,
+          "clean": 0,
+          "any_direct_violation": 79,
+          "filter_only": 0,
+          "center_affected": 40,
+          "outside_center_only": 39
+        }
+      },
+      "channel_impacts": {
+        "Flow": {
+          "affected": 1848,
+          "unanimous_positive_affected": 25,
+          "unanimous_positive_sole_cause": 2,
+          "unanimous_positive_center_affected": 7,
+          "sole_cause": 482,
+          "direct": 1844,
+          "seconds_with_native_issue": 3251,
+          "one_second_or_less_masked_bins": 138
+        },
+        "SpO2": {
+          "affected": 47,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 0,
+          "direct": 47,
+          "seconds_with_native_issue": 87,
+          "one_second_or_less_masked_bins": 0
+        },
+        "Thor": {
+          "affected": 757,
+          "unanimous_positive_affected": 16,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 1,
+          "sole_cause": 6,
+          "direct": 757,
+          "seconds_with_native_issue": 1302,
+          "one_second_or_less_masked_bins": 309
+        },
+        "Abdo": {
+          "affected": 1242,
+          "unanimous_positive_affected": 23,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 2,
+          "sole_cause": 88,
+          "direct": 1242,
+          "seconds_with_native_issue": 3971,
+          "one_second_or_less_masked_bins": 147
+        }
+      },
+      "mutually_exclusive_masks": {
+        "clean": 181,
+        "Flow": 482,
+        "SpO2": 0,
+        "Flow+SpO2": 0,
+        "Thor": 6,
+        "Flow+Thor": 230,
+        "SpO2+Thor": 0,
+        "Flow+SpO2+Thor": 0,
+        "Abdo": 88,
+        "Flow+Abdo": 633,
+        "SpO2+Abdo": 0,
+        "Flow+SpO2+Abdo": 0,
+        "Thor+Abdo": 18,
+        "Flow+Thor+Abdo": 456,
+        "SpO2+Thor+Abdo": 0,
+        "Flow+SpO2+Thor+Abdo": 47
+      },
+      "known_by_number_of_positive_manual_votes": [
+        {
+          "all": 1917,
+          "retained": 181,
+          "excluded": 1736
+        },
+        {
+          "all": 21,
+          "retained": 0,
+          "excluded": 21
+        },
+        {
+          "all": 15,
+          "retained": 0,
+          "excluded": 15
+        },
+        {
+          "all": 7,
+          "retained": 0,
+          "excluded": 7
+        },
+        {
+          "all": 4,
+          "retained": 0,
+          "excluded": 4
+        },
+        {
+          "all": 4,
+          "retained": 0,
+          "excluded": 4
+        },
+        {
+          "all": 2,
+          "retained": 0,
+          "excluded": 2
+        },
+        {
+          "all": 6,
+          "retained": 0,
+          "excluded": 6
+        },
+        {
+          "all": 3,
+          "retained": 0,
+          "excluded": 3
+        },
+        {
+          "all": 1,
+          "retained": 0,
+          "excluded": 1
+        },
+        {
+          "all": 7,
+          "retained": 0,
+          "excluded": 7
+        },
+        {
+          "all": 9,
+          "retained": 0,
+          "excluded": 9
+        },
+        {
+          "all": 25,
+          "retained": 0,
+          "excluded": 25
+        }
+      ],
+      "per_scorer": [
+        {
+          "reference": "manual:1",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer1.edf",
+          "sha256": "81483cdcca9e041d72d695687b45182a32d3efcd4016a0ec4389372ed03fd1f5",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 972,
+          "respiratory_rows": 37,
+          "positive": {
+            "all": 57,
+            "retained": 0,
+            "excluded": 57
+          },
+          "negative": {
+            "all": 1964,
+            "retained": 181,
+            "excluded": 1783
+          }
+        },
+        {
+          "reference": "manual:2",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer2.edf",
+          "sha256": "7f60b6b30967d5c0ab0cdff8f00e2075e428f7716417c9a7882ad5f1c9dacf41",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 973,
+          "respiratory_rows": 38,
+          "positive": {
+            "all": 66,
+            "retained": 0,
+            "excluded": 66
+          },
+          "negative": {
+            "all": 1955,
+            "retained": 181,
+            "excluded": 1774
+          }
+        },
+        {
+          "reference": "manual:3",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer3.edf",
+          "sha256": "508fbe1353c9150dba255972f2097f0dad463b86e584311306a111a7b2100316",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 970,
+          "respiratory_rows": 35,
+          "positive": {
+            "all": 52,
+            "retained": 0,
+            "excluded": 52
+          },
+          "negative": {
+            "all": 1969,
+            "retained": 181,
+            "excluded": 1788
+          }
+        },
+        {
+          "reference": "manual:4",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer4.edf",
+          "sha256": "6cfeccc54ae4f1c2dd5b32fbb25a61290ac6150f3e8793c7d14057a8457b80d6",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 966,
+          "respiratory_rows": 31,
+          "positive": {
+            "all": 47,
+            "retained": 0,
+            "excluded": 47
+          },
+          "negative": {
+            "all": 1974,
+            "retained": 181,
+            "excluded": 1793
+          }
+        },
+        {
+          "reference": "manual:5",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer5.edf",
+          "sha256": "49ebf72e477516efcfe5c5ffa7d2c4367a2c1f71bf3facc810349b9cb569a54e",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 969,
+          "respiratory_rows": 34,
+          "positive": {
+            "all": 56,
+            "retained": 0,
+            "excluded": 56
+          },
+          "negative": {
+            "all": 1965,
+            "retained": 181,
+            "excluded": 1784
+          }
+        },
+        {
+          "reference": "manual:6",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer6.edf",
+          "sha256": "36040758b183fbb66e5527e1acbeac339be105e9aed6543f919b313667fcaba9",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 970,
+          "respiratory_rows": 35,
+          "positive": {
+            "all": 61,
+            "retained": 0,
+            "excluded": 61
+          },
+          "negative": {
+            "all": 1960,
+            "retained": 181,
+            "excluded": 1779
+          }
+        },
+        {
+          "reference": "manual:7",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer7.edf",
+          "sha256": "b752abf418101a24fa0c0924e4a90b6f6cc0fb089d2d406561c2b0096214960c",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 966,
+          "respiratory_rows": 31,
+          "positive": {
+            "all": 49,
+            "retained": 0,
+            "excluded": 49
+          },
+          "negative": {
+            "all": 1972,
+            "retained": 181,
+            "excluded": 1791
+          }
+        },
+        {
+          "reference": "manual:8",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer8.edf",
+          "sha256": "1c2975b9d10747e448a240b4372924b9f947ea30cdc440f3e9ad89321baa663c",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 964,
+          "respiratory_rows": 29,
+          "positive": {
+            "all": 51,
+            "retained": 0,
+            "excluded": 51
+          },
+          "negative": {
+            "all": 1970,
+            "retained": 181,
+            "excluded": 1789
+          }
+        },
+        {
+          "reference": "manual:9",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer9.edf",
+          "sha256": "555b15196dc501a59db20995b68840d80b252b43328a60d45b7ffa946bbf9d7e",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 962,
+          "respiratory_rows": 27,
+          "positive": {
+            "all": 42,
+            "retained": 0,
+            "excluded": 42
+          },
+          "negative": {
+            "all": 1979,
+            "retained": 181,
+            "excluded": 1798
+          }
+        },
+        {
+          "reference": "manual:10",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer10.edf",
+          "sha256": "db81b40532786dd5bd1ec80dcdc4df730f491e6689fff44b87fe4bee32d4d420",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 965,
+          "respiratory_rows": 30,
+          "positive": {
+            "all": 58,
+            "retained": 0,
+            "excluded": 58
+          },
+          "negative": {
+            "all": 1963,
+            "retained": 181,
+            "excluded": 1782
+          }
+        },
+        {
+          "reference": "manual:11",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer11.edf",
+          "sha256": "4796ef837d5760b7c6facc67a055264fef9ace112dab2a4842d6f1cbf7dc5eb1",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 973,
+          "respiratory_rows": 38,
+          "positive": {
+            "all": 62,
+            "retained": 0,
+            "excluded": 62
+          },
+          "negative": {
+            "all": 1959,
+            "retained": 181,
+            "excluded": 1778
+          }
+        },
+        {
+          "reference": "manual:12",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN1_Respiration_manual_scorer12.edf",
+          "sha256": "ea34aa114c9f6ffe3671d572b1a8219a698bad245983dc3ba7383c3140c49922",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 972,
+          "respiratory_rows": 37,
+          "positive": {
+            "all": 63,
+            "retained": 0,
+            "excluded": 63
+          },
+          "negative": {
+            "all": 1958,
+            "retained": 181,
+            "excluded": 1777
+          }
+        }
+      ],
+      "coverage": 0.08453993460999533,
+      "known_among_retained": 1.0,
+      "supervised_seconds": 1810,
+      "original_quality_pass": false,
+      "mask_changed": false
+    },
+    {
+      "record_id": "SN2_Respiration",
+      "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/PSG/SN2_Respiration.edf",
+      "sha256": "d202de572827a6bcb8233205e03f4caedb875769c00f677fc269ab1cc4e84059",
+      "bytes": 98337216,
+      "duration_seconds": 20728,
+      "channels": {
+        "Flow": {
+          "label": "Resp nasal",
+          "hz": 256,
+          "samples": 5306368,
+          "low_samples": 50764,
+          "high_samples": 23595,
+          "direct_invalid_bins_32hz": 10354,
+          "extra_masked_bins_32hz": 10108,
+          "final_invalid_bins_32hz": 20462,
+          "longest_low_run_samples": 350,
+          "longest_high_run_samples": 397
+        },
+        "SpO2": {
+          "label": "SaO2",
+          "hz": 4,
+          "samples": 82912,
+          "low_samples": 481,
+          "high_samples": 314,
+          "direct_invalid_bins_32hz": 6360,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 6360,
+          "longest_low_run_samples": 196,
+          "longest_high_run_samples": 43
+        },
+        "Thor": {
+          "label": "Resp chest",
+          "hz": 32,
+          "samples": 663296,
+          "low_samples": 1787,
+          "high_samples": 2118,
+          "direct_invalid_bins_32hz": 3905,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 3905,
+          "longest_low_run_samples": 57,
+          "longest_high_run_samples": 81
+        },
+        "Abdo": {
+          "label": "Resp abdomen",
+          "hz": 32,
+          "samples": 663296,
+          "low_samples": 2697,
+          "high_samples": 4478,
+          "direct_invalid_bins_32hz": 7175,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 7175,
+          "longest_low_run_samples": 162,
+          "longest_high_run_samples": 226
+        }
+      },
+      "window_counts": {
+        "all_contexts": {
+          "count": 1885,
+          "clean": 1377,
+          "any_direct_violation": 506,
+          "filter_only": 2,
+          "center_affected": 252,
+          "outside_center_only": 256
+        },
+        "supervised": {
+          "count": 1663,
+          "clean": 1373,
+          "any_direct_violation": 288,
+          "filter_only": 2,
+          "center_affected": 66,
+          "outside_center_only": 224
+        },
+        "unanimous_positive": {
+          "count": 1,
+          "clean": 1,
+          "any_direct_violation": 0,
+          "filter_only": 0,
+          "center_affected": 0,
+          "outside_center_only": 0
+        },
+        "unanimous_negative": {
+          "count": 1562,
+          "clean": 1301,
+          "any_direct_violation": 259,
+          "filter_only": 2,
+          "center_affected": 60,
+          "outside_center_only": 201
+        },
+        "mixed_votes": {
+          "count": 100,
+          "clean": 71,
+          "any_direct_violation": 29,
+          "filter_only": 0,
+          "center_affected": 6,
+          "outside_center_only": 23
+        }
+      },
+      "channel_impacts": {
+        "Flow": {
+          "affected": 489,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 184,
+          "direct": 485,
+          "seconds_with_native_issue": 762,
+          "one_second_or_less_masked_bins": 57
+        },
+        "SpO2": {
+          "affected": 65,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 0,
+          "direct": 65,
+          "seconds_with_native_issue": 214,
+          "one_second_or_less_masked_bins": 0
+        },
+        "Thor": {
+          "affected": 210,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 0,
+          "direct": 210,
+          "seconds_with_native_issue": 322,
+          "one_second_or_less_masked_bins": 71
+        },
+        "Abdo": {
+          "affected": 319,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 7,
+          "direct": 319,
+          "seconds_with_native_issue": 496,
+          "one_second_or_less_masked_bins": 134
+        }
+      },
+      "mutually_exclusive_masks": {
+        "clean": 1377,
+        "Flow": 184,
+        "SpO2": 0,
+        "Flow+SpO2": 0,
+        "Thor": 0,
+        "Flow+Thor": 4,
+        "SpO2+Thor": 0,
+        "Flow+SpO2+Thor": 1,
+        "Abdo": 7,
+        "Flow+Abdo": 107,
+        "SpO2+Abdo": 0,
+        "Flow+SpO2+Abdo": 0,
+        "Thor+Abdo": 12,
+        "Flow+Thor+Abdo": 129,
+        "SpO2+Thor+Abdo": 0,
+        "Flow+SpO2+Thor+Abdo": 64
+      },
+      "known_by_number_of_positive_manual_votes": [
+        {
+          "all": 1562,
+          "retained": 1301,
+          "excluded": 261
+        },
+        {
+          "all": 32,
+          "retained": 15,
+          "excluded": 17
+        },
+        {
+          "all": 15,
+          "retained": 15,
+          "excluded": 0
+        },
+        {
+          "all": 7,
+          "retained": 6,
+          "excluded": 1
+        },
+        {
+          "all": 6,
+          "retained": 6,
+          "excluded": 0
+        },
+        {
+          "all": 11,
+          "retained": 9,
+          "excluded": 2
+        },
+        {
+          "all": 6,
+          "retained": 4,
+          "excluded": 2
+        },
+        {
+          "all": 5,
+          "retained": 3,
+          "excluded": 2
+        },
+        {
+          "all": 8,
+          "retained": 7,
+          "excluded": 1
+        },
+        {
+          "all": 6,
+          "retained": 3,
+          "excluded": 3
+        },
+        {
+          "all": 3,
+          "retained": 3,
+          "excluded": 0
+        },
+        {
+          "all": 1,
+          "retained": 0,
+          "excluded": 1
+        },
+        {
+          "all": 1,
+          "retained": 1,
+          "excluded": 0
+        }
+      ],
+      "per_scorer": [
+        {
+          "reference": "manual:1",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer1.edf",
+          "sha256": "4d4ad45e893c7511def06bb9b82719d0f1373addf9a35c2aa7207a0b5d6e35ab",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1185,
+          "respiratory_rows": 29,
+          "positive": {
+            "all": 36,
+            "retained": 29,
+            "excluded": 7
+          },
+          "negative": {
+            "all": 1627,
+            "retained": 1344,
+            "excluded": 283
+          }
+        },
+        {
+          "reference": "manual:2",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer2.edf",
+          "sha256": "02fb45e1a953ff64ce67b9e047a4b901d1344019d61bcb182f2f16e18118523d",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1180,
+          "respiratory_rows": 24,
+          "positive": {
+            "all": 40,
+            "retained": 35,
+            "excluded": 5
+          },
+          "negative": {
+            "all": 1623,
+            "retained": 1338,
+            "excluded": 285
+          }
+        },
+        {
+          "reference": "manual:3",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer3.edf",
+          "sha256": "35cc1a7a8d83a309e0520f308bcfa98a255f3f639b1edcf8707f7a84706ca142",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1174,
+          "respiratory_rows": 18,
+          "positive": {
+            "all": 27,
+            "retained": 16,
+            "excluded": 11
+          },
+          "negative": {
+            "all": 1636,
+            "retained": 1357,
+            "excluded": 279
+          }
+        },
+        {
+          "reference": "manual:4",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer4.edf",
+          "sha256": "7a422290c56737de4a35df3987660eaea4058a669225c289a183375b064c96f7",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1164,
+          "respiratory_rows": 8,
+          "positive": {
+            "all": 16,
+            "retained": 9,
+            "excluded": 7
+          },
+          "negative": {
+            "all": 1647,
+            "retained": 1364,
+            "excluded": 283
+          }
+        },
+        {
+          "reference": "manual:5",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer5.edf",
+          "sha256": "2ee707a1aa561281d2e1f1e38c69f5a8811a51444224f07fe2d1574937aa1e49",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1174,
+          "respiratory_rows": 18,
+          "positive": {
+            "all": 31,
+            "retained": 25,
+            "excluded": 6
+          },
+          "negative": {
+            "all": 1632,
+            "retained": 1348,
+            "excluded": 284
+          }
+        },
+        {
+          "reference": "manual:6",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer6.edf",
+          "sha256": "0b728424ec8f4da9f90102cfb6334df9b5b6fcbefac220e317c15bde8ba273c1",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1179,
+          "respiratory_rows": 23,
+          "positive": {
+            "all": 27,
+            "retained": 21,
+            "excluded": 6
+          },
+          "negative": {
+            "all": 1636,
+            "retained": 1352,
+            "excluded": 284
+          }
+        },
+        {
+          "reference": "manual:7",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer7.edf",
+          "sha256": "67bb8337ce99049b297126d2d40ef2fb141a4bed805550cc5788504f97db468d",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1188,
+          "respiratory_rows": 33,
+          "positive": {
+            "all": 41,
+            "retained": 22,
+            "excluded": 19
+          },
+          "negative": {
+            "all": 1622,
+            "retained": 1351,
+            "excluded": 271
+          }
+        },
+        {
+          "reference": "manual:8",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer8.edf",
+          "sha256": "6085c76afd4f3c3843480903b0138199d081a80a2fe9a9305f00d3f3efaf6bea",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1188,
+          "respiratory_rows": 32,
+          "positive": {
+            "all": 50,
+            "retained": 36,
+            "excluded": 14
+          },
+          "negative": {
+            "all": 1613,
+            "retained": 1337,
+            "excluded": 276
+          }
+        },
+        {
+          "reference": "manual:9",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer9.edf",
+          "sha256": "e8b634bc7d1cd9505c08ac7837ccec0ddaa6a1f387e2be8ffae047548dd1bb26",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1165,
+          "respiratory_rows": 9,
+          "positive": {
+            "all": 14,
+            "retained": 5,
+            "excluded": 9
+          },
+          "negative": {
+            "all": 1649,
+            "retained": 1368,
+            "excluded": 281
+          }
+        },
+        {
+          "reference": "manual:10",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer10.edf",
+          "sha256": "9272ecf1cbb585dd40c019a88d25bfca6db14235f2f64357dafafb45553c0977",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1171,
+          "respiratory_rows": 15,
+          "positive": {
+            "all": 40,
+            "retained": 38,
+            "excluded": 2
+          },
+          "negative": {
+            "all": 1623,
+            "retained": 1335,
+            "excluded": 288
+          }
+        },
+        {
+          "reference": "manual:11",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer11.edf",
+          "sha256": "dd3440bfd9dac1e84461bfd15632d90e4b513532c7b259c30d74c17c055c2501",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1183,
+          "respiratory_rows": 27,
+          "positive": {
+            "all": 45,
+            "retained": 35,
+            "excluded": 10
+          },
+          "negative": {
+            "all": 1618,
+            "retained": 1338,
+            "excluded": 280
+          }
+        },
+        {
+          "reference": "manual:12",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN2_Respiration_manual_scorer12.edf",
+          "sha256": "79f81d66d78e77bcc8725f28c4ec813cd4820b54c5cc5b6bb655eda8ddc6a5f3",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1175,
+          "respiratory_rows": 19,
+          "positive": {
+            "all": 37,
+            "retained": 31,
+            "excluded": 6
+          },
+          "negative": {
+            "all": 1626,
+            "retained": 1342,
+            "excluded": 284
+          }
+        }
+      ],
+      "coverage": 0.7305039787798409,
+      "known_among_retained": 0.9970951343500363,
+      "supervised_seconds": 13730,
+      "original_quality_pass": false,
+      "mask_changed": false
+    },
+    {
+      "record_id": "SN3_Respiration",
+      "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/PSG/SN3_Respiration.edf",
+      "sha256": "1d50b306a4dc9766aa7878538df760dbd2e5945f49ea057341e6c279eb7dddb7",
+      "bytes": 112189696,
+      "duration_seconds": 23648,
+      "channels": {
+        "Flow": {
+          "label": "Resp nasal",
+          "hz": 256,
+          "samples": 6053888,
+          "low_samples": 113139,
+          "high_samples": 118036,
+          "direct_invalid_bins_32hz": 31733,
+          "extra_masked_bins_32hz": 33405,
+          "final_invalid_bins_32hz": 65138,
+          "longest_low_run_samples": 511,
+          "longest_high_run_samples": 385
+        },
+        "SpO2": {
+          "label": "SaO2",
+          "hz": 4,
+          "samples": 94592,
+          "low_samples": 3,
+          "high_samples": 101,
+          "direct_invalid_bins_32hz": 832,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 832,
+          "longest_low_run_samples": 3,
+          "longest_high_run_samples": 40
+        },
+        "Thor": {
+          "label": "Resp chest",
+          "hz": 32,
+          "samples": 756736,
+          "low_samples": 784,
+          "high_samples": 1562,
+          "direct_invalid_bins_32hz": 2346,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 2346,
+          "longest_low_run_samples": 95,
+          "longest_high_run_samples": 133
+        },
+        "Abdo": {
+          "label": "Resp abdomen",
+          "hz": 32,
+          "samples": 756736,
+          "low_samples": 6932,
+          "high_samples": 16597,
+          "direct_invalid_bins_32hz": 23529,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 23529,
+          "longest_low_run_samples": 136,
+          "longest_high_run_samples": 114
+        }
+      },
+      "window_counts": {
+        "all_contexts": {
+          "count": 2177,
+          "clean": 206,
+          "any_direct_violation": 1970,
+          "filter_only": 1,
+          "center_affected": 795,
+          "outside_center_only": 1176
+        },
+        "supervised": {
+          "count": 2069,
+          "clean": 206,
+          "any_direct_violation": 1862,
+          "filter_only": 1,
+          "center_affected": 725,
+          "outside_center_only": 1138
+        },
+        "unanimous_positive": {
+          "count": 562,
+          "clean": 8,
+          "any_direct_violation": 553,
+          "filter_only": 1,
+          "center_affected": 60,
+          "outside_center_only": 494
+        },
+        "unanimous_negative": {
+          "count": 1037,
+          "clean": 171,
+          "any_direct_violation": 866,
+          "filter_only": 0,
+          "center_affected": 496,
+          "outside_center_only": 370
+        },
+        "mixed_votes": {
+          "count": 470,
+          "clean": 27,
+          "any_direct_violation": 443,
+          "filter_only": 0,
+          "center_affected": 169,
+          "outside_center_only": 274
+        }
+      },
+      "channel_impacts": {
+        "Flow": {
+          "affected": 1961,
+          "unanimous_positive_affected": 553,
+          "unanimous_positive_sole_cause": 43,
+          "unanimous_positive_center_affected": 44,
+          "sole_cause": 550,
+          "direct": 1960,
+          "seconds_with_native_issue": 2452,
+          "one_second_or_less_masked_bins": 107
+        },
+        "SpO2": {
+          "affected": 9,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 0,
+          "direct": 9,
+          "seconds_with_native_issue": 30,
+          "one_second_or_less_masked_bins": 0
+        },
+        "Thor": {
+          "affected": 271,
+          "unanimous_positive_affected": 61,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 2,
+          "sole_cause": 1,
+          "direct": 271,
+          "seconds_with_native_issue": 165,
+          "one_second_or_less_masked_bins": 170
+        },
+        "Abdo": {
+          "affected": 1370,
+          "unanimous_positive_affected": 497,
+          "unanimous_positive_sole_cause": 1,
+          "unanimous_positive_center_affected": 45,
+          "sole_cause": 9,
+          "direct": 1370,
+          "seconds_with_native_issue": 1690,
+          "one_second_or_less_masked_bins": 179
+        }
+      },
+      "mutually_exclusive_masks": {
+        "clean": 206,
+        "Flow": 550,
+        "SpO2": 0,
+        "Flow+SpO2": 0,
+        "Thor": 1,
+        "Flow+Thor": 50,
+        "SpO2+Thor": 0,
+        "Flow+SpO2+Thor": 0,
+        "Abdo": 9,
+        "Flow+Abdo": 1141,
+        "SpO2+Abdo": 0,
+        "Flow+SpO2+Abdo": 0,
+        "Thor+Abdo": 0,
+        "Flow+Thor+Abdo": 211,
+        "SpO2+Thor+Abdo": 0,
+        "Flow+SpO2+Thor+Abdo": 9
+      },
+      "known_by_number_of_positive_manual_votes": [
+        {
+          "all": 1037,
+          "retained": 171,
+          "excluded": 866
+        },
+        {
+          "all": 73,
+          "retained": 14,
+          "excluded": 59
+        },
+        {
+          "all": 44,
+          "retained": 0,
+          "excluded": 44
+        },
+        {
+          "all": 33,
+          "retained": 2,
+          "excluded": 31
+        },
+        {
+          "all": 29,
+          "retained": 2,
+          "excluded": 27
+        },
+        {
+          "all": 23,
+          "retained": 2,
+          "excluded": 21
+        },
+        {
+          "all": 24,
+          "retained": 1,
+          "excluded": 23
+        },
+        {
+          "all": 27,
+          "retained": 0,
+          "excluded": 27
+        },
+        {
+          "all": 25,
+          "retained": 0,
+          "excluded": 25
+        },
+        {
+          "all": 38,
+          "retained": 3,
+          "excluded": 35
+        },
+        {
+          "all": 45,
+          "retained": 2,
+          "excluded": 43
+        },
+        {
+          "all": 109,
+          "retained": 1,
+          "excluded": 108
+        },
+        {
+          "all": 562,
+          "retained": 8,
+          "excluded": 554
+        }
+      ],
+      "per_scorer": [
+        {
+          "reference": "manual:1",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer1.edf",
+          "sha256": "c840648634830e2bd97d92d0f97e27ff1ded4f206dc0a2d52dafccf61e13cde3",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1526,
+          "respiratory_rows": 339,
+          "positive": {
+            "all": 703,
+            "retained": 15,
+            "excluded": 688
+          },
+          "negative": {
+            "all": 1366,
+            "retained": 191,
+            "excluded": 1175
+          }
+        },
+        {
+          "reference": "manual:2",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer2.edf",
+          "sha256": "08fc36e8f8622fd00c9d25ea5d1f3d9a70e4c1ca5e31ca71f9618e8bf8c03f92",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1499,
+          "respiratory_rows": 313,
+          "positive": {
+            "all": 776,
+            "retained": 14,
+            "excluded": 762
+          },
+          "negative": {
+            "all": 1293,
+            "retained": 192,
+            "excluded": 1101
+          }
+        },
+        {
+          "reference": "manual:3",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer3.edf",
+          "sha256": "bd43df1564e04cea8e79b353489f62696c5b2fc2781d63b3e95d12d64b642e87",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1516,
+          "respiratory_rows": 330,
+          "positive": {
+            "all": 850,
+            "retained": 17,
+            "excluded": 833
+          },
+          "negative": {
+            "all": 1219,
+            "retained": 189,
+            "excluded": 1030
+          }
+        },
+        {
+          "reference": "manual:4",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer4.edf",
+          "sha256": "7ff102c75b086c116b6ace42d6cd85a7c964b4834500f6d34c90c293c9f6492f",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1500,
+          "respiratory_rows": 314,
+          "positive": {
+            "all": 826,
+            "retained": 15,
+            "excluded": 811
+          },
+          "negative": {
+            "all": 1243,
+            "retained": 191,
+            "excluded": 1052
+          }
+        },
+        {
+          "reference": "manual:5",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer5.edf",
+          "sha256": "9496b9dc310461b2cc92c26cad61abca8df6e8b2ea9200371d8b3ecbcfeed577",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1514,
+          "respiratory_rows": 328,
+          "positive": {
+            "all": 826,
+            "retained": 19,
+            "excluded": 807
+          },
+          "negative": {
+            "all": 1243,
+            "retained": 187,
+            "excluded": 1056
+          }
+        },
+        {
+          "reference": "manual:6",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer6.edf",
+          "sha256": "4ef6b566fe562f447e61f24ecb05198817d143257abba32c9e3495b5b15ba18e",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1513,
+          "respiratory_rows": 327,
+          "positive": {
+            "all": 851,
+            "retained": 13,
+            "excluded": 838
+          },
+          "negative": {
+            "all": 1218,
+            "retained": 193,
+            "excluded": 1025
+          }
+        },
+        {
+          "reference": "manual:7",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer7.edf",
+          "sha256": "1f036ce8d5fdd76d2c41b33514fc5dc7c3eccb6d6c33b0cbd67d0994e0e848df",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1507,
+          "respiratory_rows": 321,
+          "positive": {
+            "all": 752,
+            "retained": 21,
+            "excluded": 731
+          },
+          "negative": {
+            "all": 1317,
+            "retained": 185,
+            "excluded": 1132
+          }
+        },
+        {
+          "reference": "manual:8",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer8.edf",
+          "sha256": "b1678dc84f15833bf635c5feb51eae9d3cd31c78d48b2018fb4ff56198d7c500",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1513,
+          "respiratory_rows": 327,
+          "positive": {
+            "all": 864,
+            "retained": 17,
+            "excluded": 847
+          },
+          "negative": {
+            "all": 1205,
+            "retained": 189,
+            "excluded": 1016
+          }
+        },
+        {
+          "reference": "manual:9",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer9.edf",
+          "sha256": "7fa87459a392c88fa4687d99ab38c23732d2a5cb94be1b7e062716268627604f",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1522,
+          "respiratory_rows": 336,
+          "positive": {
+            "all": 837,
+            "retained": 17,
+            "excluded": 820
+          },
+          "negative": {
+            "all": 1232,
+            "retained": 189,
+            "excluded": 1043
+          }
+        },
+        {
+          "reference": "manual:10",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer10.edf",
+          "sha256": "89969778aa67751659ad8980bf2ffbfe3d635eddfb1afca9b73e10a3df8d539e",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1459,
+          "respiratory_rows": 273,
+          "positive": {
+            "all": 812,
+            "retained": 17,
+            "excluded": 795
+          },
+          "negative": {
+            "all": 1257,
+            "retained": 189,
+            "excluded": 1068
+          }
+        },
+        {
+          "reference": "manual:11",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer11.edf",
+          "sha256": "0f9b4aa513a3ac608c8aaef6d770a57c13a970f4bf36ef4018b51c98a83a7a62",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1507,
+          "respiratory_rows": 321,
+          "positive": {
+            "all": 790,
+            "retained": 16,
+            "excluded": 774
+          },
+          "negative": {
+            "all": 1279,
+            "retained": 190,
+            "excluded": 1089
+          }
+        },
+        {
+          "reference": "manual:12",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN3_Respiration_manual_scorer12.edf",
+          "sha256": "77591084316ccb14b5acde4b731880e2c34032dacee4846ed76f09917d4014a5",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1517,
+          "respiratory_rows": 331,
+          "positive": {
+            "all": 872,
+            "retained": 17,
+            "excluded": 855
+          },
+          "negative": {
+            "all": 1197,
+            "retained": 189,
+            "excluded": 1008
+          }
+        }
+      ],
+      "coverage": 0.09462563160312357,
+      "known_among_retained": 1.0,
+      "supervised_seconds": 2060,
+      "original_quality_pass": false,
+      "mask_changed": false
+    },
+    {
+      "record_id": "SN4_Respiration",
+      "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/PSG/SN4_Respiration.edf",
+      "sha256": "93637c220a559540a5a67039f447e544cab44d82e1dee1182934547a810141fc",
+      "bytes": 143618696,
+      "duration_seconds": 30273,
+      "channels": {
+        "Flow": {
+          "label": "Resp nasal",
+          "hz": 256,
+          "samples": 7749888,
+          "low_samples": 20419,
+          "high_samples": 8531,
+          "direct_invalid_bins_32hz": 4222,
+          "extra_masked_bins_32hz": 11052,
+          "final_invalid_bins_32hz": 15274,
+          "longest_low_run_samples": 354,
+          "longest_high_run_samples": 230
+        },
+        "SpO2": {
+          "label": "SaO2",
+          "hz": 4,
+          "samples": 121092,
+          "low_samples": 3,
+          "high_samples": 204,
+          "direct_invalid_bins_32hz": 1656,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 1656,
+          "longest_low_run_samples": 3,
+          "longest_high_run_samples": 76
+        },
+        "Thor": {
+          "label": "Resp chest",
+          "hz": 32,
+          "samples": 968736,
+          "low_samples": 3812,
+          "high_samples": 5682,
+          "direct_invalid_bins_32hz": 9494,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 9494,
+          "longest_low_run_samples": 145,
+          "longest_high_run_samples": 136
+        },
+        "Abdo": {
+          "label": "Resp abdomen",
+          "hz": 32,
+          "samples": 968736,
+          "low_samples": 1591,
+          "high_samples": 1217,
+          "direct_invalid_bins_32hz": 2808,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 2808,
+          "longest_low_run_samples": 121,
+          "longest_high_run_samples": 110
+        }
+      },
+      "window_counts": {
+        "all_contexts": {
+          "count": 2840,
+          "clean": 1875,
+          "any_direct_violation": 961,
+          "filter_only": 4,
+          "center_affected": 316,
+          "outside_center_only": 649
+        },
+        "supervised": {
+          "count": 2166,
+          "clean": 1689,
+          "any_direct_violation": 473,
+          "filter_only": 4,
+          "center_affected": 114,
+          "outside_center_only": 363
+        },
+        "unanimous_positive": {
+          "count": 1,
+          "clean": 1,
+          "any_direct_violation": 0,
+          "filter_only": 0,
+          "center_affected": 0,
+          "outside_center_only": 0
+        },
+        "unanimous_negative": {
+          "count": 1991,
+          "clean": 1590,
+          "any_direct_violation": 397,
+          "filter_only": 4,
+          "center_affected": 101,
+          "outside_center_only": 300
+        },
+        "mixed_votes": {
+          "count": 174,
+          "clean": 98,
+          "any_direct_violation": 76,
+          "filter_only": 0,
+          "center_affected": 13,
+          "outside_center_only": 63
+        }
+      },
+      "channel_impacts": {
+        "Flow": {
+          "affected": 926,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 484,
+          "direct": 920,
+          "seconds_with_native_issue": 639,
+          "one_second_or_less_masked_bins": 245
+        },
+        "SpO2": {
+          "affected": 74,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 0,
+          "direct": 74,
+          "seconds_with_native_issue": 61,
+          "one_second_or_less_masked_bins": 1
+        },
+        "Thor": {
+          "affected": 457,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 31,
+          "direct": 457,
+          "seconds_with_native_issue": 642,
+          "one_second_or_less_masked_bins": 107
+        },
+        "Abdo": {
+          "affected": 321,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 3,
+          "direct": 321,
+          "seconds_with_native_issue": 225,
+          "one_second_or_less_masked_bins": 121
+        }
+      },
+      "mutually_exclusive_masks": {
+        "clean": 1875,
+        "Flow": 484,
+        "SpO2": 0,
+        "Flow+SpO2": 2,
+        "Thor": 31,
+        "Flow+Thor": 123,
+        "SpO2+Thor": 1,
+        "Flow+SpO2+Thor": 3,
+        "Abdo": 3,
+        "Flow+Abdo": 19,
+        "SpO2+Abdo": 0,
+        "Flow+SpO2+Abdo": 0,
+        "Thor+Abdo": 4,
+        "Flow+Thor+Abdo": 227,
+        "SpO2+Thor+Abdo": 0,
+        "Flow+SpO2+Thor+Abdo": 68
+      },
+      "known_by_number_of_positive_manual_votes": [
+        {
+          "all": 1991,
+          "retained": 1590,
+          "excluded": 401
+        },
+        {
+          "all": 52,
+          "retained": 27,
+          "excluded": 25
+        },
+        {
+          "all": 32,
+          "retained": 21,
+          "excluded": 11
+        },
+        {
+          "all": 22,
+          "retained": 12,
+          "excluded": 10
+        },
+        {
+          "all": 14,
+          "retained": 8,
+          "excluded": 6
+        },
+        {
+          "all": 5,
+          "retained": 3,
+          "excluded": 2
+        },
+        {
+          "all": 14,
+          "retained": 7,
+          "excluded": 7
+        },
+        {
+          "all": 12,
+          "retained": 8,
+          "excluded": 4
+        },
+        {
+          "all": 4,
+          "retained": 3,
+          "excluded": 1
+        },
+        {
+          "all": 8,
+          "retained": 5,
+          "excluded": 3
+        },
+        {
+          "all": 8,
+          "retained": 2,
+          "excluded": 6
+        },
+        {
+          "all": 3,
+          "retained": 2,
+          "excluded": 1
+        },
+        {
+          "all": 1,
+          "retained": 1,
+          "excluded": 0
+        }
+      ],
+      "per_scorer": [
+        {
+          "reference": "manual:1",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer1.edf",
+          "sha256": "c944cabc7bcdff28fc7e8c9c6b2bee2b8ba6f88072bf3ccb2e7ac0104d9ae0b6",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1454,
+          "respiratory_rows": 33,
+          "positive": {
+            "all": 57,
+            "retained": 31,
+            "excluded": 26
+          },
+          "negative": {
+            "all": 2109,
+            "retained": 1658,
+            "excluded": 451
+          }
+        },
+        {
+          "reference": "manual:2",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer2.edf",
+          "sha256": "f5ca6010a586474b11297e70c3b6da5f3e28370217d45dc1d394542a56f4eb1a",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1459,
+          "respiratory_rows": 38,
+          "positive": {
+            "all": 101,
+            "retained": 60,
+            "excluded": 41
+          },
+          "negative": {
+            "all": 2065,
+            "retained": 1629,
+            "excluded": 436
+          }
+        },
+        {
+          "reference": "manual:3",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer3.edf",
+          "sha256": "cc9febcd0128e81b2d89d9cf5dfc917249d9b22ce26e63d597b9802aeac68ae8",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1442,
+          "respiratory_rows": 21,
+          "positive": {
+            "all": 53,
+            "retained": 28,
+            "excluded": 25
+          },
+          "negative": {
+            "all": 2113,
+            "retained": 1661,
+            "excluded": 452
+          }
+        },
+        {
+          "reference": "manual:4",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer4.edf",
+          "sha256": "12a77206574673b7ffa0385164d270e8e3ba99e6e4157428d00664986efeab92",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1422,
+          "respiratory_rows": 1,
+          "positive": {
+            "all": 4,
+            "retained": 4,
+            "excluded": 0
+          },
+          "negative": {
+            "all": 2162,
+            "retained": 1685,
+            "excluded": 477
+          }
+        },
+        {
+          "reference": "manual:5",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer5.edf",
+          "sha256": "66793705c1739c9c5231e309cd1e502534a74c58192faaaf75ba35ea8d10ae9f",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1445,
+          "respiratory_rows": 24,
+          "positive": {
+            "all": 50,
+            "retained": 27,
+            "excluded": 23
+          },
+          "negative": {
+            "all": 2116,
+            "retained": 1662,
+            "excluded": 454
+          }
+        },
+        {
+          "reference": "manual:6",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer6.edf",
+          "sha256": "122a7363f4c82e9b8bfcb5306f80baa3a4d474c12e01e13189b03f98b71dec6e",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1443,
+          "respiratory_rows": 22,
+          "positive": {
+            "all": 35,
+            "retained": 20,
+            "excluded": 15
+          },
+          "negative": {
+            "all": 2131,
+            "retained": 1669,
+            "excluded": 462
+          }
+        },
+        {
+          "reference": "manual:7",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer7.edf",
+          "sha256": "64d5b612f2f6703c3350e85d6917e11c49e76b6f563cbb45a9651b7b6128924d",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1455,
+          "respiratory_rows": 34,
+          "positive": {
+            "all": 68,
+            "retained": 36,
+            "excluded": 32
+          },
+          "negative": {
+            "all": 2098,
+            "retained": 1653,
+            "excluded": 445
+          }
+        },
+        {
+          "reference": "manual:8",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer8.edf",
+          "sha256": "9dd10e13724c656af8a6342b776e8cfad23227eebf62a55ad861a76c7a3b550e",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1437,
+          "respiratory_rows": 16,
+          "positive": {
+            "all": 28,
+            "retained": 13,
+            "excluded": 15
+          },
+          "negative": {
+            "all": 2138,
+            "retained": 1676,
+            "excluded": 462
+          }
+        },
+        {
+          "reference": "manual:9",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer9.edf",
+          "sha256": "f660ebec42570d51007eb1abc7c2013f8387e1122e2f26d79f72498e274f66b0",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1443,
+          "respiratory_rows": 22,
+          "positive": {
+            "all": 43,
+            "retained": 20,
+            "excluded": 23
+          },
+          "negative": {
+            "all": 2123,
+            "retained": 1669,
+            "excluded": 454
+          }
+        },
+        {
+          "reference": "manual:10",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer10.edf",
+          "sha256": "ecc4929ac8f152d45276139f1437e0c8c48403140cb2c52a51e4b4bc53ea28b5",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1453,
+          "respiratory_rows": 31,
+          "positive": {
+            "all": 78,
+            "retained": 43,
+            "excluded": 35
+          },
+          "negative": {
+            "all": 2088,
+            "retained": 1646,
+            "excluded": 442
+          }
+        },
+        {
+          "reference": "manual:11",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer11.edf",
+          "sha256": "67f858f1afecc9bb71a5c95cf22860ac54fb62656dec2d0b08c47e38b1a1b1e2",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1435,
+          "respiratory_rows": 14,
+          "positive": {
+            "all": 40,
+            "retained": 32,
+            "excluded": 8
+          },
+          "negative": {
+            "all": 2126,
+            "retained": 1657,
+            "excluded": 469
+          }
+        },
+        {
+          "reference": "manual:12",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN4_Respiration_manual_scorer12.edf",
+          "sha256": "0abaaa6fa47fbc3612451de4078c96fb22e31b898f530c354eb6768c58eb6b58",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1453,
+          "respiratory_rows": 32,
+          "positive": {
+            "all": 103,
+            "retained": 59,
+            "excluded": 44
+          },
+          "negative": {
+            "all": 2063,
+            "retained": 1630,
+            "excluded": 433
+          }
+        }
+      ],
+      "coverage": 0.6602112676056338,
+      "known_among_retained": 0.9008,
+      "supervised_seconds": 16890,
+      "original_quality_pass": false,
+      "mask_changed": false
+    },
+    {
+      "record_id": "SN5_Respiration",
+      "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/PSG/SN5_Respiration.edf",
+      "sha256": "2d34a111d0a77c53f009193e435441b9f7a5861faf162246cb23fd380da31f44",
+      "bytes": 126260400,
+      "duration_seconds": 26614,
+      "channels": {
+        "Flow": {
+          "label": "Resp nasal",
+          "hz": 256,
+          "samples": 6813184,
+          "low_samples": 24286,
+          "high_samples": 72648,
+          "direct_invalid_bins_32hz": 18433,
+          "extra_masked_bins_32hz": 45911,
+          "final_invalid_bins_32hz": 64344,
+          "longest_low_run_samples": 230,
+          "longest_high_run_samples": 338
+        },
+        "SpO2": {
+          "label": "SaO2",
+          "hz": 4,
+          "samples": 106456,
+          "low_samples": 26,
+          "high_samples": 239,
+          "direct_invalid_bins_32hz": 2120,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 2120,
+          "longest_low_run_samples": 23,
+          "longest_high_run_samples": 44
+        },
+        "Thor": {
+          "label": "Resp chest",
+          "hz": 32,
+          "samples": 851648,
+          "low_samples": 7193,
+          "high_samples": 8733,
+          "direct_invalid_bins_32hz": 15926,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 15926,
+          "longest_low_run_samples": 229,
+          "longest_high_run_samples": 166
+        },
+        "Abdo": {
+          "label": "Resp abdomen",
+          "hz": 32,
+          "samples": 851648,
+          "low_samples": 5514,
+          "high_samples": 6240,
+          "direct_invalid_bins_32hz": 11754,
+          "extra_masked_bins_32hz": 0,
+          "final_invalid_bins_32hz": 11754,
+          "longest_low_run_samples": 142,
+          "longest_high_run_samples": 141
+        }
+      },
+      "window_counts": {
+        "all_contexts": {
+          "count": 2474,
+          "clean": 387,
+          "any_direct_violation": 2085,
+          "filter_only": 2,
+          "center_affected": 1258,
+          "outside_center_only": 829
+        },
+        "supervised": {
+          "count": 2372,
+          "clean": 387,
+          "any_direct_violation": 1983,
+          "filter_only": 2,
+          "center_affected": 1169,
+          "outside_center_only": 816
+        },
+        "unanimous_positive": {
+          "count": 7,
+          "clean": 0,
+          "any_direct_violation": 7,
+          "filter_only": 0,
+          "center_affected": 1,
+          "outside_center_only": 6
+        },
+        "unanimous_negative": {
+          "count": 2013,
+          "clean": 372,
+          "any_direct_violation": 1639,
+          "filter_only": 2,
+          "center_affected": 1019,
+          "outside_center_only": 622
+        },
+        "mixed_votes": {
+          "count": 352,
+          "clean": 15,
+          "any_direct_violation": 337,
+          "filter_only": 0,
+          "center_affected": 149,
+          "outside_center_only": 188
+        }
+      },
+      "channel_impacts": {
+        "Flow": {
+          "affected": 2077,
+          "unanimous_positive_affected": 7,
+          "unanimous_positive_sole_cause": 1,
+          "unanimous_positive_center_affected": 1,
+          "sole_cause": 1213,
+          "direct": 2074,
+          "seconds_with_native_issue": 2659,
+          "one_second_or_less_masked_bins": 137
+        },
+        "SpO2": {
+          "affected": 44,
+          "unanimous_positive_affected": 0,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 0,
+          "direct": 44,
+          "seconds_with_native_issue": 74,
+          "one_second_or_less_masked_bins": 0
+        },
+        "Thor": {
+          "affected": 453,
+          "unanimous_positive_affected": 3,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 8,
+          "direct": 453,
+          "seconds_with_native_issue": 805,
+          "one_second_or_less_masked_bins": 139
+        },
+        "Abdo": {
+          "affected": 718,
+          "unanimous_positive_affected": 4,
+          "unanimous_positive_sole_cause": 0,
+          "unanimous_positive_center_affected": 0,
+          "sole_cause": 1,
+          "direct": 718,
+          "seconds_with_native_issue": 824,
+          "one_second_or_less_masked_bins": 310
+        }
+      },
+      "mutually_exclusive_masks": {
+        "clean": 387,
+        "Flow": 1213,
+        "SpO2": 0,
+        "Flow+SpO2": 19,
+        "Thor": 8,
+        "Flow+Thor": 128,
+        "SpO2+Thor": 0,
+        "Flow+SpO2+Thor": 1,
+        "Abdo": 1,
+        "Flow+Abdo": 393,
+        "SpO2+Abdo": 0,
+        "Flow+SpO2+Abdo": 8,
+        "Thor+Abdo": 1,
+        "Flow+Thor+Abdo": 299,
+        "SpO2+Thor+Abdo": 0,
+        "Flow+SpO2+Thor+Abdo": 16
+      },
+      "known_by_number_of_positive_manual_votes": [
+        {
+          "all": 2013,
+          "retained": 372,
+          "excluded": 1641
+        },
+        {
+          "all": 110,
+          "retained": 7,
+          "excluded": 103
+        },
+        {
+          "all": 56,
+          "retained": 1,
+          "excluded": 55
+        },
+        {
+          "all": 47,
+          "retained": 1,
+          "excluded": 46
+        },
+        {
+          "all": 28,
+          "retained": 1,
+          "excluded": 27
+        },
+        {
+          "all": 20,
+          "retained": 1,
+          "excluded": 19
+        },
+        {
+          "all": 21,
+          "retained": 0,
+          "excluded": 21
+        },
+        {
+          "all": 15,
+          "retained": 0,
+          "excluded": 15
+        },
+        {
+          "all": 17,
+          "retained": 0,
+          "excluded": 17
+        },
+        {
+          "all": 19,
+          "retained": 3,
+          "excluded": 16
+        },
+        {
+          "all": 12,
+          "retained": 1,
+          "excluded": 11
+        },
+        {
+          "all": 7,
+          "retained": 0,
+          "excluded": 7
+        },
+        {
+          "all": 7,
+          "retained": 0,
+          "excluded": 7
+        }
+      ],
+      "per_scorer": [
+        {
+          "reference": "manual:1",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer1.edf",
+          "sha256": "21cc8faca710ebe778f760237b65bce5e5a14da63d459e6930801034c9e3780f",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1509,
+          "respiratory_rows": 101,
+          "positive": {
+            "all": 144,
+            "retained": 6,
+            "excluded": 138
+          },
+          "negative": {
+            "all": 2228,
+            "retained": 381,
+            "excluded": 1847
+          }
+        },
+        {
+          "reference": "manual:2",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer2.edf",
+          "sha256": "592374d705e3e19c2321aae8bc60e8172d60cff01a6c6b48bbe9a659bafe1db5",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1504,
+          "respiratory_rows": 96,
+          "positive": {
+            "all": 190,
+            "retained": 9,
+            "excluded": 181
+          },
+          "negative": {
+            "all": 2182,
+            "retained": 378,
+            "excluded": 1804
+          }
+        },
+        {
+          "reference": "manual:3",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer3.edf",
+          "sha256": "de4e8cd675c7a093cf01a3b6a3c09bf0223661a087c55ad85c6f14a497ffe5ec",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1468,
+          "respiratory_rows": 60,
+          "positive": {
+            "all": 98,
+            "retained": 6,
+            "excluded": 92
+          },
+          "negative": {
+            "all": 2274,
+            "retained": 381,
+            "excluded": 1893
+          }
+        },
+        {
+          "reference": "manual:4",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer4.edf",
+          "sha256": "94935afbdcebca8b628d39ac1930b83f9217d72dbe2ce6ae3b87f2cb97f4e8c2",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1448,
+          "respiratory_rows": 40,
+          "positive": {
+            "all": 64,
+            "retained": 0,
+            "excluded": 64
+          },
+          "negative": {
+            "all": 2308,
+            "retained": 387,
+            "excluded": 1921
+          }
+        },
+        {
+          "reference": "manual:5",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer5.edf",
+          "sha256": "e36e1200361ca490b34a118a609bfdd2fb0a969125620ced2826f1244255a229",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1455,
+          "respiratory_rows": 47,
+          "positive": {
+            "all": 75,
+            "retained": 5,
+            "excluded": 70
+          },
+          "negative": {
+            "all": 2297,
+            "retained": 382,
+            "excluded": 1915
+          }
+        },
+        {
+          "reference": "manual:6",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer6.edf",
+          "sha256": "00774cc8e8794b883b28a8cfb1aaf46c4b68f022f2081d22090c27036950f5cc",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1491,
+          "respiratory_rows": 83,
+          "positive": {
+            "all": 113,
+            "retained": 7,
+            "excluded": 106
+          },
+          "negative": {
+            "all": 2259,
+            "retained": 380,
+            "excluded": 1879
+          }
+        },
+        {
+          "reference": "manual:7",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer7.edf",
+          "sha256": "7a4174ed9bdc7b8a835eca334acad3423fc9fc225c4bc819aa85b2dc67cda7b7",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1492,
+          "respiratory_rows": 84,
+          "positive": {
+            "all": 121,
+            "retained": 5,
+            "excluded": 116
+          },
+          "negative": {
+            "all": 2251,
+            "retained": 382,
+            "excluded": 1869
+          }
+        },
+        {
+          "reference": "manual:8",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer8.edf",
+          "sha256": "45ff75030d33cee38e31f8a15f41b6249f9904b6ce7a25cec2d9fe485704cfbd",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1478,
+          "respiratory_rows": 69,
+          "positive": {
+            "all": 113,
+            "retained": 4,
+            "excluded": 109
+          },
+          "negative": {
+            "all": 2259,
+            "retained": 383,
+            "excluded": 1876
+          }
+        },
+        {
+          "reference": "manual:9",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer9.edf",
+          "sha256": "8db14a3253c829f6a7db4d55698be0cdb696d787a70392b3ee883ea72b51a402",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1433,
+          "respiratory_rows": 25,
+          "positive": {
+            "all": 40,
+            "retained": 1,
+            "excluded": 39
+          },
+          "negative": {
+            "all": 2332,
+            "retained": 386,
+            "excluded": 1946
+          }
+        },
+        {
+          "reference": "manual:10",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer10.edf",
+          "sha256": "accafff88c54695605274dc866a917cec58b8e1404e6cff1c5aa3165ef59ee30",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1451,
+          "respiratory_rows": 43,
+          "positive": {
+            "all": 113,
+            "retained": 1,
+            "excluded": 112
+          },
+          "negative": {
+            "all": 2259,
+            "retained": 386,
+            "excluded": 1873
+          }
+        },
+        {
+          "reference": "manual:11",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer11.edf",
+          "sha256": "ed13bdb321c8ac565e4ccbbf3e0351331602cce7dc7f3f6854c09b769a7c8a4f",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1479,
+          "respiratory_rows": 71,
+          "positive": {
+            "all": 138,
+            "retained": 4,
+            "excluded": 134
+          },
+          "negative": {
+            "all": 2234,
+            "retained": 383,
+            "excluded": 1851
+          }
+        },
+        {
+          "reference": "manual:12",
+          "url": "https://physionet.org/files/psg-ipa/1.0.0/Resp_events/Annotations/manual/SN5_Respiration_manual_scorer12.edf",
+          "sha256": "d077d63111c97d5d8aee13b5ae3e6c51006d5d86fae4e80a221be302df12d06a",
+          "bytes": 61952,
+          "clock_matches": true,
+          "tal_count": 1500,
+          "respiratory_rows": 92,
+          "positive": {
+            "all": 185,
+            "retained": 10,
+            "excluded": 175
+          },
+          "negative": {
+            "all": 2187,
+            "retained": 377,
+            "excluded": 1810
+          }
+        }
+      ],
+      "coverage": 0.15642683912691996,
+      "known_among_retained": 1.0,
+      "supervised_seconds": 3870,
+      "original_quality_pass": false,
+      "mask_changed": false
+    }
+  ]
+}

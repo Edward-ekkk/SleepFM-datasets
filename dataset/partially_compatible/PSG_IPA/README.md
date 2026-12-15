@@ -1,5 +1,11 @@
 # PolySomnoGraphic Inter-scorer Performance Assessment
 
+## [第 90 批核查](../../catalog/two_tier/round090/README.md)
+
+[5 份 PSG 和 60 份纯人工评分原件](../../catalog/two_tier/round090/official_files.csv) · [逐夜覆盖、有效秒数和监督窗](../../catalog/two_tier/round090/by_night.csv)
+
+仅限呼吸评分任务。按原规则从波形重建 4,026 个可读取窗口，其中 3,836 个目标有可用监督。12 人一致阳性的 596 个目标窗仅 10 个保留。5 夜都未达到 80% 输入覆盖率。当前仍留作采集条件研究，未改变质量门槛或增加独立夜数。
+
 ## 原件下载
 
 [呼吸评分组 SN1_Respiration.edf 原始 PSG](<https://physionet.org/files/psg-ipa/1.0.0/Resp_events/PSG/SN1_Respiration.edf>)

@@ -1,5 +1,9 @@
 # PSG-Audio
 
+## [第 90 批核查](../../catalog/two_tier/round090/README.md)
+
+[声音降噪项目](../NDR_APNEA_AUDIO_FEATURES/README.md)中另附的 RML 与已存 A001 评分的 241,848 字节及 SHA-256 完全相同。文件散列为 `717154eaada649c78d8b1c5b17d5a7f4c253bc487a61f0a9addb1b5bcad1e770`。[核对明细](../../catalog/two_tier/round090/publication.json)。该副本不计新记录。特征表中的其他标识与原夜的关系仍未查明。
+
 ## 原件下载
 
 [雅典 V3 第一组记录的第1个原始 EDF 分段](<https://china.scidb.cn/download?fileId=61a0ca3f89f14b48842cf1ef>)

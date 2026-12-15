@@ -1,5 +1,9 @@
 # SAGIC Ohio State respiratory-event scoring studies
 
+## [第 90 批核查](../../catalog/two_tier/round090/README.md)
+
+[居家监测研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC4702196/)和[气流算法比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC6615031/)涉及 15 次居家记录与 9 名技师。Embletta Gold 的鼻压、胸带、腹带采样率各为 50 Hz，血氧 3 Hz。文中比较鼻压、开方后的鼻压和由呼吸带推算的气流，这些版本不能证明同步采了热敏。暂未确认可免申请公开下载的配对波形与人工事件，未重复计入样本。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |
