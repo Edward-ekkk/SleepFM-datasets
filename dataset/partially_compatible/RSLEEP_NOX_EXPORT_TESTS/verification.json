@@ -1,0 +1,93 @@
+{
+  "edf": {
+    "duration_seconds": 120,
+    "blocks": 12,
+    "clock_step_seconds": 10,
+    "embedded_event_count": 0,
+    "channels": {
+      "Nasal Pressure": {
+        "hz": 200,
+        "unit": "cmH2O",
+        "samples": 24000,
+        "distinct_codes": 1650,
+        "digital_rail_hits": 0,
+        "minimum": -0.15335521561326892,
+        "maximum": 0.6862215735343487
+      },
+      "Saturation": {
+        "hz": 3,
+        "unit": "%",
+        "samples": 360,
+        "distinct_codes": 3,
+        "digital_rail_hits": 0,
+        "minimum": 93.95143436994522,
+        "maximum": 95.95146488845467
+      },
+      "Chest": {
+        "hz": 25,
+        "unit": "V",
+        "samples": 3000,
+        "distinct_codes": 1479,
+        "digital_rail_hits": 0,
+        "minimum": -2.6261177404095562e-05,
+        "maximum": 7.548753318887907e-05
+      },
+      "Abdomen": {
+        "hz": 25,
+        "unit": "V",
+        "samples": 3000,
+        "distinct_codes": 1466,
+        "digital_rail_hits": 0,
+        "minimum": -4.226813562425606e-05,
+        "maximum": 8.671834467604601e-05
+      }
+    },
+    "input_shape": [
+      4,
+      3840
+    ],
+    "full_contexts_after_standard_trim": 0
+  },
+  "tables": {
+    "noxturnal_events_example_unicode.csv": {
+      "rows": 1411,
+      "respiratory_rows": 0,
+      "respiratory_labels": {
+        "A. Obstructive": 0,
+        "Hypopnée": 0,
+        "A. Centrale": 0,
+        "A. Mixte": 0
+      },
+      "possible_overlap_with_edf": 0,
+      "possible_respiratory_overlap_with_edf": 0
+    },
+    "noxturnal_events_example_unicode_2.csv": {
+      "rows": 1412,
+      "respiratory_rows": 204,
+      "respiratory_labels": {
+        "A. Obstructive": 114,
+        "Hypopnée": 89,
+        "A. Centrale": 0,
+        "A. Mixte": 1
+      },
+      "possible_overlap_with_edf": 0,
+      "possible_respiratory_overlap_with_edf": 0
+    },
+    "noxturnal_events_example_unicode_3.csv": {
+      "rows": 2063,
+      "respiratory_rows": 129,
+      "respiratory_labels": {
+        "A. Obstructive": 64,
+        "Hypopnée": 38,
+        "A. Centrale": 24,
+        "A. Mixte": 3
+      },
+      "possible_overlap_with_edf": 0,
+      "possible_respiratory_overlap_with_edf": 0
+    }
+  },
+  "copies_per_file": 3,
+  "unique_payloads": 4,
+  "matched_events": 0,
+  "training_records_added": 0
+}

@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 133,
+  "source_count": 134,
   "entry_counts": {
-    "original_file": 66,
+    "original_file": 67,
     "published_attachment": 48,
     "processed_file": 14,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 105,
+  "preferred_urls_not_previously_in_source_readme": 106,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -3377,6 +3377,56 @@
       "other_checked_links": [],
       "provider_reference": "https://journals.sagepub.com/doi/full/10.1177/20552076241291707",
       "project_pointer": "dataset/catalog/two_tier/round088/discovery.json"
+    },
+    {
+      "source_id": "RSLEEP_NOX_EXPORT_TESTS",
+      "readme": "dataset/partially_compatible/RSLEEP_NOX_EXPORT_TESTS/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "四通道 EDF 读取样例",
+      "url": "https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/subject1.edf",
+      "access_check": {
+        "status": 200,
+        "format": "edf_or_bdf",
+        "bytes": 1791136,
+        "sha256_complete": "0972a74b4f114005605b33296fb22836586d9baa15ed38ce210440552349d466"
+      },
+      "scope": "四通道共 120 秒。三份事件表与 EDF 均无时钟重叠，不能用于事件监督。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "事件表示例 1",
+          "url": "https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/noxturnal_events_example_unicode.csv",
+          "check": {
+            "status": 200,
+            "format": "csv_utf16",
+            "bytes": 138448,
+            "sha256_complete": "6785285a1e39c0a014b4360520c876f599e1f54bd6687f2d6b5939d89ecc9a9a"
+          }
+        },
+        {
+          "label": "事件表示例 2",
+          "url": "https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/noxturnal_events_example_unicode_2.csv",
+          "check": {
+            "status": 200,
+            "format": "csv_utf16",
+            "bytes": 147718,
+            "sha256_complete": "55882ea8b1c47739652fce56f9d59aa9d15a9a0098e708a3fbf94994cf080c84"
+          }
+        },
+        {
+          "label": "事件表示例 3",
+          "url": "https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/noxturnal_events_example_unicode_3.csv",
+          "check": {
+            "status": 200,
+            "format": "csv_utf16",
+            "bytes": 215098,
+            "sha256_complete": "389ed4fa4d93fa3c0b0dc6cf33d0a38cca09afdedbebf067e295036ffaa018d7"
+          }
+        }
+      ],
+      "provider_reference": "https://github.com/boupetch/rsleep/tree/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data",
+      "project_pointer": "dataset/catalog/two_tier/round089/discovery.json"
     }
   ],
   "incremental_review": {
@@ -3422,5 +3472,13 @@
       "SAGE_PARK1000_REQUEST_ONLY"
     ],
     "scope": "Two newly linked DOCX attachments of existing studies. No new raw recordings."
+  },
+  "round089": {
+    "date": "2026-12-15",
+    "prior_index_commit": "8575a3dbfb19eb328f3f54ffd4bdc33615e98b09",
+    "new_source_access_entries": [
+      "RSLEEP_NOX_EXPORT_TESTS"
+    ],
+    "scope": "A short four-channel EDF. No aligned annotations. Two duplicate publications collapsed."
   }
 }

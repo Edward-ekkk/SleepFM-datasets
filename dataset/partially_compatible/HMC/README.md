@@ -34,3 +34,7 @@
 先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
 
 [返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+
+## HMC 的 NEMAR 版本
+
+[镜像登记](https://raw.githubusercontent.com/nemarDatasets/nm001123/1787291ff8ab8a9b36dbced82c9b5000dfcfe885/dataset_description.json)把原库 DOI 10.13026/t79q-fr32 列为来源。示例 SN001 的[导联表](https://raw.githubusercontent.com/nemarDatasets/nm001123/1787291ff8ab8a9b36dbced82c9b5000dfcfe885/sub-SN001/eeg/sub-SN001_task-sleep_channels.tsv)列出 4 路脑电、2 路眼电、颏肌电和心电。[事件文件](https://raw.githubusercontent.com/nemarDatasets/nm001123/1787291ff8ab8a9b36dbced82c9b5000dfcfe885/sub-SN001/eeg/sub-SN001_task-sleep_events.tsv)只有分期及开关灯。按同一来源登记，未另计 151 夜。这里只核对元数据和样例，没有逐文件作信号等价判定。[本批证据](../../catalog/two_tier/round089/discovery.json)

@@ -94,3 +94,7 @@ Kaggle 上的 ECG2PSG 数据卡明确标为本来源的处理副本，作者标�
 ## 2026-12-15 首批五对参考比较
 
 patient_26 的三路呼吸输入首尾各缺 2 秒。首段不在本次对齐范围内。与两份参考的 1,890 个不同时移中，有 573 个在记录末尾出现同一导联的共同缺失，未能排除高相关。严格准入仍需连续有效片段与完整训练集去重。[补充计算和未决范围](../../catalog/two_tier/round088/README.md)
+
+## 2026-12-15 原始时钟、采样率和边界
+
+30 份原采样率 HDF5 的文件身份都与通道登记相符。既有登记中，三路呼吸均未报原生无效采样，30 份血氧各有非零无效计数。对 patient_26 另取回 20,414,068 字节的归档，32,393 行逐秒时钟和事件计数一致。三路呼吸首尾各两秒均有实测值，转换器在重采样后将它们屏蔽。血氧有 4,109 秒不满足原有效规则，原因未定。原训练掩码保持不变。[对照结果与读取方法](../../catalog/two_tier/round089/README.md) · [公开原采样率归档样例](https://media.githubusercontent.com/media/Edward-ekkk/SleepFM-datasets/8575a3dbfb19eb328f3f54ffd4bdc33615e98b09/dataset/partially_compatible/OSASUD/data/previous_publication/processed/OSASUD_native/patient_26.h5)

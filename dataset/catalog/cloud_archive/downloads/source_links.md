@@ -1,10 +1,10 @@
-# 133 个来源的原件下载与逐项核对
+# 134 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 133 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 134 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，66 项指向原始文件或原始样例，14 项指向处理后文件，48 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，67 项指向原始文件或原始样例，14 项指向处理后文件，48 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
-最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
 
 ## A
 
@@ -178,6 +178,7 @@
 
 | 来源 README | 入口内容 | 直接下载或选文件 |
 |---|---|---|
+| [rsleep 鼻压、血氧及胸腹带](<../../../partially_compatible/RSLEEP_NOX_EXPORT_TESTS/README.md>) | 120 秒读取样例 | [四通道 EDF](<https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/subject1.edf>) |
 | [Synchronized overnight PSG-radar dataset for 60 participants](<../../../partially_compatible/RADAR_PSG60/README.md>) | 作者发布的原始文件或原始样例 | [作者发布的 PolysomnographyDataset_912_d230426.mat](<https://ndownloader.figshare.com/files/62900329>) |
 | [Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological](<../../../partially_compatible/respiration_insomnia/README.md>) | 作者发布的原始文件或原始样例 | [PressureFlow.rar 原始鼻压导出](<https://data.mendeley.com/public-files/datasets/zt4rgyf5yf/files/6da8b71f-9f25-443c-bbcb-df26b8f461d4/file_downloaded>) |
 | [Human Respiration Dataset - ventilator control tables](<../../../partially_compatible/RESPIRATOR_TRAINING/README.md>) | 处理后数据或派生参数 | [trainingDS.csv 呼吸机训练参数及控制值](<https://zenodo.org/api/records/7324274/files/trainingDS.csv/content>) |

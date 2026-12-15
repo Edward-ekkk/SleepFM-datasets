@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [rsleep 的鼻压四通道短段和独立 Noxturnal 事件表示例](../RSLEEP_NOX_EXPORT_TESTS/README.md) | 四通道共 120 秒。三份事件表与 EDF 均无时钟重叠，不能用于事件监督。 |
 | [SANSA 同夜 PSG 评分的两张附表](../PRIMARY262_SANSA_NCT06070389/README.md) | 只有不同入排条件下的汇总结果，待原始 PSG 和人工事件表。 |
 | [Park 成人 PSG 人工评分一致性附表](../SAGE_PARK1000_REQUEST_ONLY/README.md) | 只有评分者与算法的 AHI 及总睡眠时间汇总。原始记录需联系作者。 |
 | [CPAP 治疗导出与无效血氧样例](../CPAP_EXPORT_INVALID_OXIMETRY/README.md) | 适合测试无效血氧识别。缺少胸带、腹带和有效血氧，5 条中枢性暂停为设备标记，未证实有人工复核。 |

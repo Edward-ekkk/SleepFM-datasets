@@ -1,0 +1,34 @@
+{
+  "schema": "dataset_source_card_v1",
+  "source_id": "RSLEEP_NOX_EXPORT_TESTS",
+  "folder_id": "RSLEEP_NOX_EXPORT_TESTS",
+  "title": "rsleep 的鼻压四通道短段和独立 Noxturnal 事件表示例",
+  "tier": "partially_compatible",
+  "entry_kind": "adapted_or_downloaded_dataset",
+  "readme": "partially_compatible/RSLEEP_NOX_EXPORT_TESTS/README.md",
+  "source_urls": [
+    "https://github.com/boupetch/rsleep/tree/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data",
+    "https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/noxturnal_events_example_unicode.csv",
+    "https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/noxturnal_events_example_unicode_2.csv",
+    "https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/noxturnal_events_example_unicode_3.csv",
+    "https://raw.githubusercontent.com/boupetch/rsleep/c41da24c9a5544818a85706d7afbfab52ec01467/tests/testthat/data/subject1.edf"
+  ],
+  "reason_labels": [
+    "四通道共 120 秒。三份事件表与 EDF 均无时钟重叠，不能用于事件监督。"
+  ],
+  "historical_quality_candidates": 0,
+  "current_final_verified_records": 0,
+  "is_independent_cohort_count": false,
+  "member_refs": [
+    {
+      "path": "catalog/two_tier/ADDITIONAL_SOURCES.jsonl",
+      "id": "RSLEEP_NOX_EXPORT_TESTS",
+      "line": 175
+    }
+  ],
+  "latest_review": {
+    "date": "2026-12-15",
+    "round": "catalog/two_tier/round089",
+    "strict_training_nights_added": 0
+  }
+}

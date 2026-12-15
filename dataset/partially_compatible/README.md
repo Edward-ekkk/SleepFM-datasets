@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,026 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,027 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 89 批](../catalog/two_tier/round089/README.md)补入四通道短段读取样例，追溯意大利和荷兰两侧的波形缺口。新增严格准入 0 夜。
 
 [第 88 批](../catalog/two_tier/round088/README.md)登记[心衰成人的双气流研究](./CHF_HSAT_PENN_PKU_NOX_T3/README.md)，补入 SANSA 及 Park 两份评分汇总附件，复核首批 5 对记录。
 
@@ -22,6 +24,7 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [rsleep 的鼻压四通道短段和独立 Noxturnal 事件表示例](./RSLEEP_NOX_EXPORT_TESTS/README.md) | 0 | 四通道共 120 秒。三份事件表与 EDF 均无时钟重叠，不能用于事件监督。 |
 | [SANSA 同夜 PSG 评分的两张附表](./PRIMARY262_SANSA_NCT06070389/README.md) | 0 | 只有不同入排条件下的汇总结果，待原始 PSG 和人工事件表。 |
 | [Park 成人 PSG 人工评分一致性附表](./SAGE_PARK1000_REQUEST_ONLY/README.md) | 0 | 只有评分者与算法的 AHI 及总睡眠时间汇总。原始记录需联系作者。 |
 | [CPAP 治疗导出与无效血氧样例](./CPAP_EXPORT_INVALID_OXIMETRY/README.md) | 0 | 适合测试无效血氧识别。缺少胸带、腹带和有效血氧，5 条中枢性暂停为设备标记，未证实有人工复核。 |
