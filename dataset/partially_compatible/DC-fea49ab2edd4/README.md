@@ -1,9 +1,25 @@
-# Mobile Sleep Lab
+# Mobile Sleep Lab 移动与固定睡眠实验室
 
-**部分符合目录中的候选或相关材料，不是已准入训练集。** 更新：2026-12-06。
+## 原件下载
 
-[官方 Zenodo](https://zenodo.org/records/14020530)，CC-BY-4.0。本轮重新取得文件清单：60 个 EDF 加 1 个 CSV，约 28.08 GB；没有再次下载 60 个大文件。历史逐头部审查未发现当前模型所需呼吸四通道，适合另行研究移动与传统实验室的睡眠分期。最新清单不等于本轮全体波形校验。原始有效监督时长/窗口未成立，不计严格训练夜；原工作清单的历史证据和去重限制保留。先复用既有头部与分期，若具体实验需要再小批获取原件。
+[s00109_HSL1.EDF](<https://zenodo.org/api/records/14020530/files/s00109_HSL1.EDF/content>) · [s00109_MSL1.EDF](<https://zenodo.org/api/records/14020530/files/s00109_MSL1.EDF/content>) · [SleepStaging.csv](<https://zenodo.org/api/records/14020530/files/SleepStaging.csv/content>)
 
-[本轮官方文件清单与审查证据](../../catalog/two_tier/round001/non_github_source_manifest_search.json)。
+[发布页](<https://zenodo.org/records/14020530>) · [文件核验](<../../catalog/two_tier/round102/downloads.json>) · [读取程序](<../../catalog/two_tier/round102/check_materials.py>) · [统计结果](<../../catalog/two_tier/round102/checked.json>)
 
-[本轮汇总](../../catalog/two_tier/round001/README.md) · [历史审查及来源身份](metadata.json) · [返回目录](../README.md)
+## 采集与原件
+
+[原始论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11706495/)比较 15 名健康成人在传统实验室和移动实验室的睡眠。每人每种环境各两夜。HSL 为固定实验室，MSL 为移动实验室。发布方采用 CC BY 4.0。
+
+[全部 60 份 EDF 的官方地址、大小和 MD5](../../catalog/two_tier/round102/mobile_index.json) · [历史核对](../../catalog/two_tier/round001/non_github_source_manifest_search.json)。原始 EDF 合计 28,076,250,400 字节。本次读取同一编号两种环境的各 32 KiB 文件头和一份完整 CSV，未下载全套 EDF。
+
+## 信号和分期
+
+两份文件各 14 路，均为 500 Hz，包含脑电、眼电、肌电、心电等。未见口鼻气流、血氧或胸腹带。两份 EDF 分别长 31,727 和 31,883 秒。文件名和分期表 60 组列名一一对应。66,876 个分期的编号连续，跨午夜按日循环复核后相邻时间均隔 30 秒。分期不提供每次暂停或低通气起止。
+
+## 实验范围
+
+没有同时满足当前四通道和人工事件要求的可验证配对。有效监督时长和窗口数未成立，未进行训练集去重，未计入独立原始夜。
+
+**部分符合。** 移动与固定实验室各抽读一份 EDF，均缺当前呼吸模型的四路信号。60 份记录对应分期表。
+
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round102/README.md) · [返回部分符合目录](../README.md)

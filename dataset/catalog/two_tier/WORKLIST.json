@@ -25,13 +25,13 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round101/README.md"
+      "evidence": "round102/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round101/README.md"
+      "evidence": "round102/README.md"
     },
     {
       "id": "close_full_admission_audit",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round101/SUMMARY.json",
+  "current_round": "round102/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round101/SUMMARY.json",
+  "latest_completed_round": "round102/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "继续校验两个 Zenodo 原包，完成其余成员读取和血氧时间对照。保留 OSA 重度组全部五对文件，追查评分归属与独立身份。继续检查 381 项论文与软件附件的目录及其子项目，按公开访问、四通道和人工事件线索筛选。",
+      "action": "继续核对 Zenodo 7822289 两个原包及全部 33 对文件。核查 EDF 标准站点的 OSAS 和 Polyman 短例，按信号内容区分格式副本及独立记录，追查配套评分。新检索优先检查发布方的参考记录、评分示例和设备导出，不重复请求本批已确认的目录。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round101/README.md",
+      "latest_evidence": "round102/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -79,28 +79,31 @@
       "institution_file_index_checkpoint": "round078/repositories.json",
       "unmapped_parent_results": "round078/unmatched_parent_review.json",
       "lower_priority_partial_only_doi": "10.7910/DVN/RWM03Y",
-      "screening_queries": "round100/search.json",
+      "screening_queries": "round102/osf.json",
       "metadata_screen": "round093/metadata_screen.json",
       "github_screen": "round095/repository_checks.json",
       "github_remaining": 0,
       "datacite_queue": "round098/datacite_queue.json",
       "clinical_publications": "round101/publication.json",
-      "latest_attachment_check": "round101/groups.json",
+      "latest_attachment_check": "round102/downloads.json",
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round101/next.json",
-      "publication_file_queue": "round101/queue.json"
+      "clinical_next": "round102/next.json",
+      "publication_file_queue": "round101/queue.json",
+      "publication_file_check": "round102/attachment_inventory.json",
+      "publication_primary_unanswered": 0,
+      "publication_primary_unavailable": 17
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "继续校验两个 Zenodo 原包，完成其余成员读取和血氧时间对照。保留 OSA 重度组全部五对文件，追查评分归属与独立身份。继续检查 381 项论文与软件附件的目录及其子项目，按公开访问、四通道和人工事件线索筛选。",
-      "latest_evidence": "round101/README.md",
+      "action": "继续核对 Zenodo 7822289 两个原包及全部 33 对文件。核查 EDF 标准站点的 OSAS 和 Polyman 短例，按信号内容区分格式副本及独立记录，追查配套评分。新检索优先检查发布方的参考记录、评分示例和设备导出，不重复请求本批已确认的目录。",
+      "latest_evidence": "round102/README.md",
       "source_sensor_reference": "round072/README.md",
-      "latest_attachment_check": "round101/groups.json",
-      "screening_queries": "round100/search.json",
+      "latest_attachment_check": "round102/downloads.json",
+      "screening_queries": "round102/osf.json",
       "metadata_screen": "round093/metadata_screen.json",
       "github_screen": "round095/repository_checks.json",
       "github_remaining": 0,
@@ -109,8 +112,11 @@
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round101/next.json",
-      "publication_file_queue": "round101/queue.json"
+      "clinical_next": "round102/next.json",
+      "publication_file_queue": "round101/queue.json",
+      "publication_file_check": "round102/attachment_inventory.json",
+      "publication_primary_unanswered": 0,
+      "publication_primary_unavailable": 17
     },
     {
       "priority": 3,
@@ -171,7 +177,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round101/SUMMARY.json",
+  "latest_checkpoint": "round102/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

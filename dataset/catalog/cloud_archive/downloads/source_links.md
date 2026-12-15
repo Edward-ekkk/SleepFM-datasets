@@ -1,10 +1,24 @@
-# 198 个来源的原件下载与逐项核对
+# 205 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 198 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 205 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，79 项指向原始文件或原始样例，27 项指向处理后文件，87 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，82 项指向原始文件或原始样例，28 项指向处理后文件，90 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 102 批
+
+[分期、EDF+ 标注和血氧设备对照](../../two_tier/round102/README.md)
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [Mobile Sleep Lab 移动与固定睡眠实验室](<../../../partially_compatible/DC-fea49ab2edd4/README.md>) | 移动与固定实验室各抽读一份 EDF，均缺当前呼吸模型的四路信号。60 份记录对应分期表。 | [访问](<https://zenodo.org/api/records/14020530/files/s00109_HSL1.EDF/content>) |
+| [YASA 教学数据中的整夜 EDF 与分期](<../../../partially_compatible/DC-a046b0349e6b/README.md>) | 抽读的 23 路 EDF 中未见四路呼吸信号。配套 CSV 仅有分期。 | [访问](<https://zenodo.org/api/records/14564285/files/night_young.edf/content>) |
+| [失眠与睡眠状态感知研究的 PSG 示例](<../../../partially_compatible/INSOMNIA_HYPNODENSITY_EXAMPLE/README.md>) | 42 路 EDF 中未找到所需呼吸四路。专家分期表没有呼吸事件区间。 | [访问](<https://zenodo.org/api/records/13143111/files/psg.edf/content>) |
+| [Polyman 睡眠报告的两份 EDF+ 标注示例](<../../../partially_compatible/POLYMAN_ANNOTATION_DEMOS/README.md>) | 两份纯标注 EDF+ 共有 412 条暂停或低通气区间。未找到对应波形，不能单独用于监督。 | [访问](<https://zenodo.org/api/records/3903097/files/PolymanReport.zip/content>) |
+| [口鼻面罩条件下的多设备血氧对照](<../../../partially_compatible/OSF_ORONASAL_MASK_OXIMETRY/README.md>) | 可比较不同面罩条件和血氧设备的缺值。实验表缺少整夜四路波形和人工呼吸事件。 | [访问](<https://osf.io/download/n38s7/>) |
+| [COPD 夜间呼气流量受限与 EPAP 调整附件](<../../../partially_compatible/FIGSHARE_COPD_EPAP_17468507/README.md>) | 有通气设备压力与呼吸阻抗的案例材料，未提供逐夜四通道波形和暂停标注。 | [访问](<https://ndownloader.figshare.com/files/32157233>) |
+| [非接触式床垫睡眠传感器的部署说明](<../../../partially_compatible/FIGSHARE_MATTRESS_19729675/README.md>) | 附件说明床下压电传感器和呼吸率，未提供与人工事件配对的整夜四路信号。 | [访问](<https://ndownloader.figshare.com/files/35049529>) |
 
 ## 第 100 批
 

@@ -4,6 +4,13 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Mobile Sleep Lab 移动与固定睡眠实验室](../DC-fea49ab2edd4/README.md) | 移动与固定实验室各抽读一份 EDF，均缺当前呼吸模型的四路信号。60 份记录对应分期表。 |
+| [YASA 教学数据中的整夜 EDF 与分期](../DC-a046b0349e6b/README.md) | 抽读的 23 路 EDF 中未见四路呼吸信号。配套 CSV 仅有分期。 |
+| [失眠与睡眠状态感知研究的 PSG 示例](../INSOMNIA_HYPNODENSITY_EXAMPLE/README.md) | 42 路 EDF 中未找到所需呼吸四路。专家分期表没有呼吸事件区间。 |
+| [Polyman 睡眠报告的两份 EDF+ 标注示例](../POLYMAN_ANNOTATION_DEMOS/README.md) | 两份纯标注 EDF+ 共有 412 条暂停或低通气区间。未找到对应波形，不能单独用于监督。 |
+| [口鼻面罩条件下的多设备血氧对照](../OSF_ORONASAL_MASK_OXIMETRY/README.md) | 可比较不同面罩条件和血氧设备的缺值。实验表缺少整夜四路波形和人工呼吸事件。 |
+| [COPD 夜间呼气流量受限与 EPAP 调整附件](../FIGSHARE_COPD_EPAP_17468507/README.md) | 有通气设备压力与呼吸阻抗的案例材料，未提供逐夜四通道波形和暂停标注。 |
+| [非接触式床垫睡眠传感器的部署说明](../FIGSHARE_MATTRESS_19729675/README.md) | 附件说明床下压电传感器和呼吸率，未提供与人工事件配对的整夜四路信号。 |
 | [Nox T3 公开演示波形与六段台架重放](../DRYAD_BENCH_NOX1/README.md) | 实测鼻压、血氧及胸腹双带可读，未附人工事件时间轴。台架重放不增加原始夜。 |
 | [心率动力学与暂停预测的复用来源说明](../DRYAD_D45GS/README.md) | 作者说明明确复用了 Apnea-ECG 和 UCDDB，不把派生文件当作新采集。 |
 | [土耳其睡眠呼吸研究的两组 PSG 与 ProFusion XML](../ZENODO_7822289_PSG/README.md) | 33 对波形与评分文件，作者摘要为 32 人。身份、评分来源、精确时钟和训练集去重仍待核实。 |

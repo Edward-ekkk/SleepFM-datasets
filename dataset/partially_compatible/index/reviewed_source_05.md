@@ -416,7 +416,6 @@
 | [MinaMoazami/SleepApnea-Classification-ECG](../GITHUB_MinaMoazami_SleepApnea-Classification-ECG/README.md) | 来源或模型适配证据未完成核查 |
 | [MIRROR-HF_DUST_PSG_AUDIO](../MIRROR-HF_DUST_PSG_AUDIO/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [mMaRuf1998/Dream-Sleep-Apnea](../SOURCE_mMaRuf1998_Dream-Sleep-Apnea/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory](../DC-fea49ab2edd4/README.md) | 仅来源清单/衍生物审查，未新增当前模型可监督原始夜 |
 | [mobilemodem/dosed](../SOURCE_mobilemodem_dosed/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [MODA sleep spindle dataset](../MODA_MASS_SPINDLE_ANNOTATIONS/README.md) | 时长、信号质量或采集条件有差异 |
 | [Model deteksi sleep apnea dari sinyal pernapasan berbasis deep learning](../PNJ_29400/README.md) | 来源或模型适配证据未完成核查 |

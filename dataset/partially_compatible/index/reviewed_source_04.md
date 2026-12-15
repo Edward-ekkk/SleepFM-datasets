@@ -85,7 +85,6 @@
 | [joshuabmoore/somnodex](../SOURCE_joshuabmoore_somnodex/README.md) | 来源或模型适配证据未完成核查 |
 | [joycezw/fuckingpapers](../SOURCE_joycezw_fuckingpapers/README.md) | 来源或模型适配证据未完成核查 |
 | [JulianBvW/Wearable-Sleep-Event-Detection](../GITHUB-JulianBvW_Wearable-Sleep-Event-Detection/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Jupyter Notebook for Article "Sleep and wake intrusions: A continuous approach to explain insomnia and sleep state misperception"](../INSOMNIA_HYPNODENSITY_EXAMPLE/README.md) | 通道不齐或没有四通道发布证据 |
 | [jyoti-131/SleepApnea](../SOURCE_jyoti-131_SleepApnea/README.md) | 来源或模型适配证据未完成核查 |
 | [kaggle_tariq_audio2](../KAGGLE_TARIQ_AUDIO2/README.md) | 通道不齐或没有四通道发布证据 |
 | [Karanshrivastav/sleep-apnea-detection](../SOURCE_Karanshrivastav_sleep-apnea-detection/README.md) | 包含别名/重复发布，不能计新增记录 |

@@ -1,36 +1,21 @@
-# Sample data for YASA Python library
+# YASA 教学数据中的整夜 EDF 与分期
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-a046b0349e6b` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[night_young.edf](<https://zenodo.org/api/records/14564285/files/night_young.edf/content>) · [night_young_hypno.csv](<https://zenodo.org/api/records/14564285/files/night_young_hypno.csv/content>)
 
-## 来源与访问
+[发布页](<https://zenodo.org/records/14564285>) · [文件核验](<../../catalog/two_tier/round102/downloads.json>) · [读取程序](<../../catalog/two_tier/round102/check_materials.py>) · [统计结果](<../../catalog/two_tier/round102/checked.json>)
 
-- [来源入口 1](https://zenodo.org/doi/10.5281/zenodo.14564285)
+## 文件范围
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+CC BY 4.0。该库是用于 YASA 的测试和教学文件集合。核查 night_young.edf 的前 32 KiB 与完整同名 CSV。另有 NPZ、FIF 和片段，未把它们按新受试者计数。
 
-## 通道、标签、时间轴和可用性
+EDF 含 9,640 个 3 秒块，28,920 秒，23 路均为 200 Hz，包括脑电、眼电、肌电和心电。CSV 有 964 行分期值。按每段 30 秒计算与记录总长相符，尚无独立的时间起点证明。用途限于分期文件读取测试。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 实验范围
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+没有同时满足当前四通道和人工事件要求的可验证配对。有效监督时长和窗口数未成立，未进行训练集去重，未计入独立原始夜。
 
-## 已有逐项结论
+**部分符合。** 抽读的 23 路 EDF 中未见四路呼吸信号。配套 CSV 仅有分期。
 
-- **HOLD_YASA_TUTORIAL_SIGNALS_NO_NATIVE_EVENT_REFERENCE**：Official manifest lists 13 tutorial/test assets, including EEG/EOG/ECG examples, sleep hypnograms and one EDF. The deposit is a software sample collection, not an established independent respiratory-event cohort. Quartet, provenance, native event intervals and whole waveforms have not been verified.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round102/README.md) · [返回部分符合目录](../README.md)

@@ -46,7 +46,6 @@
 | [SakthiV1211/ApneaDetection](../GITHUB_SakthiV1211_ApneaDetection/README.md) | 来源或模型适配证据未完成核查 |
 | [samlyme/hacktech](../SOURCE_samlyme_hacktech/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [samosaman/PSG-Audio](../MIRROR-HF_samosaman_PSG-Audio/README.md) | 包含别名/重复发布，不能计新增记录 |
-| [Sample data for YASA Python library](../DC-a046b0349e6b/README.md) | 来源或模型适配证据未完成核查 |
 | [Samuelsantos777/psg-audio-v3-unofficial-mirror](../MIRROR-HF_Samuelsantos777_psg-audio-v3-unofficial-mirror/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [Sandeep-git1/Health-Sensing](../SOURCE_Sandeep-git1_Health-Sensing/README.md) | 来源或模型适配证据未完成核查 |
 | [Sanjana-Nambiar/Bioengineering-Case-Study](../GITHUB-Sanjana-Nambiar_Bioengineering-Case-Study/README.md) | 包含别名/重复发布，不能计新增记录 |

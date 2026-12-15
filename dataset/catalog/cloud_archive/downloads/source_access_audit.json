@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 198,
+  "source_count": 205,
   "entry_counts": {
-    "original_file": 79,
-    "published_attachment": 87,
-    "processed_file": 27,
+    "original_file": 82,
+    "published_attachment": 90,
+    "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 170,
+  "preferred_urls_not_previously_in_source_readme": 177,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -5554,6 +5554,201 @@
       "other_checked_links": [],
       "provider_reference": "https://zenodo.org/records/20838010",
       "project_pointer": "dataset/catalog/two_tier/round100/downloads.json"
+    },
+    {
+      "source_id": "DC-fea49ab2edd4",
+      "readme": "dataset/partially_compatible/DC-fea49ab2edd4/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Mobile Sleep Lab 移动与固定睡眠实验室",
+      "url": "https://zenodo.org/api/records/14020530/files/s00109_HSL1.EDF/content",
+      "access_check": {
+        "status": 206,
+        "format": "EDF",
+        "bytes": 32768,
+        "first_byte": 0,
+        "last_byte": 32767,
+        "sha256_range": "37fbe25afc48612164b674e243830771c70b6f6c8531afc448d9d94f2d51d7bb"
+      },
+      "scope": "移动与固定实验室各抽读一份 EDF，均缺当前呼吸模型的四路信号。60 份记录对应分期表。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "s00109_MSL1.EDF",
+          "url": "https://zenodo.org/api/records/14020530/files/s00109_MSL1.EDF/content",
+          "check": {
+            "status": 206,
+            "format": "EDF",
+            "bytes": 32768,
+            "first_byte": 0,
+            "last_byte": 32767,
+            "sha256_range": "6c6494b394cfb1c80dd6df3ce579a5277e88283cab792da9d218a2baed125536"
+          }
+        },
+        {
+          "label": "SleepStaging.csv",
+          "url": "https://zenodo.org/api/records/14020530/files/SleepStaging.csv/content",
+          "check": {
+            "status": 200,
+            "format": "CSV",
+            "bytes": 1215275,
+            "sha256_complete": "1d3eaadb3059e09618698444ca670e48c249056f3b18bfecb5ce0ff8d86a6bed"
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/14020530",
+      "project_pointer": "dataset/catalog/two_tier/round102/downloads.json"
+    },
+    {
+      "source_id": "DC-a046b0349e6b",
+      "readme": "dataset/partially_compatible/DC-a046b0349e6b/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "YASA 教学数据中的整夜 EDF 与分期",
+      "url": "https://zenodo.org/api/records/14564285/files/night_young.edf/content",
+      "access_check": {
+        "status": 206,
+        "format": "EDF",
+        "bytes": 32768,
+        "first_byte": 0,
+        "last_byte": 32767,
+        "sha256_range": "ae60de00b922a79cd5ea1f711ebcb5ebe5f5d5a87dcca2b12a3c8646eee1affe"
+      },
+      "scope": "抽读的 23 路 EDF 中未见四路呼吸信号。配套 CSV 仅有分期。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "night_young_hypno.csv",
+          "url": "https://zenodo.org/api/records/14564285/files/night_young_hypno.csv/content",
+          "check": {
+            "status": 200,
+            "format": "CSV",
+            "bytes": 2897,
+            "sha256_complete": "e2cee785eece600a47083eaaa3f9e8f41e81be3f11f389a4f7bf7f776cd9f115"
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/14564285",
+      "project_pointer": "dataset/catalog/two_tier/round102/downloads.json"
+    },
+    {
+      "source_id": "INSOMNIA_HYPNODENSITY_EXAMPLE",
+      "readme": "dataset/partially_compatible/INSOMNIA_HYPNODENSITY_EXAMPLE/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "失眠与睡眠状态感知研究的 PSG 示例",
+      "url": "https://zenodo.org/api/records/13143111/files/psg.edf/content",
+      "access_check": {
+        "status": 206,
+        "format": "EDF",
+        "bytes": 32768,
+        "first_byte": 0,
+        "last_byte": 32767,
+        "sha256_range": "4baf08458f749cb4dfa51611748360c10bc8d35541377cc7fc6c52f5aafb9227"
+      },
+      "scope": "42 路 EDF 中未找到所需呼吸四路。专家分期表没有呼吸事件区间。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "hypnogram.xls",
+          "url": "https://zenodo.org/api/records/13143111/files/hypnogram.xls/content",
+          "check": {
+            "status": 200,
+            "format": "XLS",
+            "bytes": 74847,
+            "sha256_complete": "371c92293959a73b73c7f2a3ebeea2a0b68bd07427815061ee8e9a8598b7981f"
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/13143111",
+      "project_pointer": "dataset/catalog/two_tier/round102/downloads.json"
+    },
+    {
+      "source_id": "POLYMAN_ANNOTATION_DEMOS",
+      "readme": "dataset/partially_compatible/POLYMAN_ANNOTATION_DEMOS/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "Polyman 睡眠报告的两份 EDF+ 标注示例",
+      "url": "https://zenodo.org/api/records/3903097/files/PolymanReport.zip/content",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 5769789,
+        "sha256_complete": "e4457941faff4e8b60144709bdf8dba48f09af35d6c9b6b727c9da1d56e20f63"
+      },
+      "scope": "两份纯标注 EDF+ 共有 412 条暂停或低通气区间。未找到对应波形，不能单独用于监督。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/3903097",
+      "project_pointer": "dataset/catalog/two_tier/round102/downloads.json"
+    },
+    {
+      "source_id": "OSF_ORONASAL_MASK_OXIMETRY",
+      "readme": "dataset/partially_compatible/OSF_ORONASAL_MASK_OXIMETRY/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "口鼻面罩条件下的多设备血氧对照",
+      "url": "https://osf.io/download/n38s7/",
+      "access_check": {
+        "status": 200,
+        "format": "XLSX",
+        "bytes": 1850499,
+        "sha256_complete": "beac176c0e8515ccc81ae574c7f0813b36cba69f93acdc42ea02ee0d4c32c066"
+      },
+      "scope": "可比较不同面罩条件和血氧设备的缺值。实验表缺少整夜四路波形和人工呼吸事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "Master Data Spreadsheet Experiment 2.xlsx",
+          "url": "https://osf.io/download/d3w94/",
+          "check": {
+            "status": 200,
+            "format": "XLSX",
+            "bytes": 409686,
+            "sha256_complete": "273b4d395d698a9b2f40a09ddc98fb5c35d58cca7f2b7d0315ddd7aba95c3bbf"
+          }
+        }
+      ],
+      "provider_reference": "https://osf.io/bu2mg/",
+      "project_pointer": "dataset/catalog/two_tier/round102/downloads.json"
+    },
+    {
+      "source_id": "FIGSHARE_COPD_EPAP_17468507",
+      "readme": "dataset/partially_compatible/FIGSHARE_COPD_EPAP_17468507/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "COPD 夜间呼气流量受限与 EPAP 调整附件",
+      "url": "https://ndownloader.figshare.com/files/32157233",
+      "access_check": {
+        "status": 200,
+        "format": "DOCX",
+        "bytes": 170469,
+        "sha256_complete": "486ac7d6c97b4c8dbaa9f3b97c0c242f6665c3ae533372d0794d85c8cd070557"
+      },
+      "scope": "有通气设备压力与呼吸阻抗的案例材料，未提供逐夜四通道波形和暂停标注。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.17468507.v1",
+      "project_pointer": "dataset/catalog/two_tier/round102/downloads.json"
+    },
+    {
+      "source_id": "FIGSHARE_MATTRESS_19729675",
+      "readme": "dataset/partially_compatible/FIGSHARE_MATTRESS_19729675/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "非接触式床垫睡眠传感器的部署说明",
+      "url": "https://ndownloader.figshare.com/files/35049529",
+      "access_check": {
+        "status": 200,
+        "format": "DOCX",
+        "bytes": 3155649,
+        "sha256_complete": "031e5650cd2ae64bc9e6470bbcf6d72a936e81a219c795d2c186922f33c952f6"
+      },
+      "scope": "附件说明床下压电传感器和呼吸率，未提供与人工事件配对的整夜四路信号。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.6084/m9.figshare.19729675.v1",
+      "project_pointer": "dataset/catalog/two_tier/round102/downloads.json"
     }
   ],
   "incremental_review": {
@@ -5741,5 +5936,19 @@
       "DESAT_EVENT_FILTER_TOOL"
     ],
     "scope": "PSG byte ranges, public mirror and device files, summaries and scripts. Strict added 0."
+  },
+  "round102": {
+    "date": "2026-12-15",
+    "prior_index_commit": "396315ba2703c0c4cf1d49779ab1239b4c5ec6cc",
+    "new_source_access_entries": [
+      "DC-fea49ab2edd4",
+      "DC-a046b0349e6b",
+      "INSOMNIA_HYPNODENSITY_EXAMPLE",
+      "POLYMAN_ANNOTATION_DEMOS",
+      "OSF_ORONASAL_MASK_OXIMETRY",
+      "FIGSHARE_COPD_EPAP_17468507",
+      "FIGSHARE_MATTRESS_19729675"
+    ],
+    "scope": "Four EDF prefixes, three staging files, two oximetry workbooks, a ZIP containing two annotation demos and two device study attachments."
   }
 }

@@ -1,36 +1,21 @@
-# Jupyter Notebook for Article "Sleep and wake intrusions: A continuous approach to explain insomnia and sleep state misperception"
+# 失眠与睡眠状态感知研究的 PSG 示例
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `INSOMNIA_HYPNODENSITY_EXAMPLE` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 通道不齐或没有四通道发布证据 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[psg.edf](<https://zenodo.org/api/records/13143111/files/psg.edf/content>) · [hypnogram.xls](<https://zenodo.org/api/records/13143111/files/hypnogram.xls/content>)
 
-## 来源与访问
+[发布页](<https://zenodo.org/records/13143111>) · [文件核验](<../../catalog/two_tier/round102/downloads.json>) · [读取程序](<../../catalog/two_tier/round102/check_materials.py>) · [统计结果](<../../catalog/two_tier/round102/checked.json>)
 
-- [来源入口 1](https://zenodo.org/records/13143111)
+## 波形与标签
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+发布方提供一个 PSG 示例、人工分期和分析代码，采用 CC BY 4.0。抽读 EDF 前 32 KiB。4,356 个 10 秒块共 43,560 秒。42 路包括脑电、眼电、心电、运动和阻抗等。未发现明确的气流、血氧和胸腹带。
 
-## 通道、标签、时间轴和可用性
+已核对 XLS 的完整发布方 MD5，文件解析提示旧式 OLE 容器长度不规则。能读出连续 916 段人工分期，915 个相邻时间差均为 30 秒。分期合计 27,480 秒，短于 EDF 16,080 秒。未按文件起点强行对齐，差额未当作信号掉线。
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 实验范围
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+没有同时满足当前四通道和人工事件要求的可验证配对。有效监督时长和窗口数未成立，未进行训练集去重，未计入独立原始夜。
 
-## 已有逐项结论
+**部分符合。** 42 路 EDF 中未找到所需呼吸四路。专家分期表没有呼吸事件区间。
 
-- **EXCLUDED_NATIVE_HEADER_NO_RESPIRATORY_QUARTET**：Complete5-file primary manifest inspected. Only originalEDF is461050048bytes; read complete11008-byte header via boundedHTTP206 and closed response without reading signal body. All42channels are neurophysiology/impedance/activity/ECG, with no named respiratory quartet or EDF annotation channel. Full74847-byte companionXLS matches providerMD5 and parses into918rows/3columns;916stage entries useWake/N1/N2/N3/REM. Source gate fails before full-waveform sample/QC. Raw header remainsprivate; no wholeEDF integrity/person-dedup/TimeBase claim.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round102/README.md) · [返回部分符合目录](../README.md)
