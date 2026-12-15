@@ -1,6 +1,8 @@
 # SleepFM 数据来源与模型适配目录
 
-[第 112 批设备对照与监督量](dataset/catalog/two_tier/round112/README.md) · 已核首轮 1,044/1,108 条，998 条暂未见异常，46 条待复核，64 条未核。新增 1 个设备研究来源说明，给 1 个已有来源补上公开附件。严格准入 0/2,000 条。[最新逐条清单](dataset/catalog/two_tier/round112/progress.csv) · [224 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+[第 113 批首轮比对与公开材料](dataset/catalog/two_tier/round113/README.md) · 1,108 条候选已完成首轮比对，1,059 条暂未见异常，49 条待复核。反向极性补查已核对 256 条。新增 6 张来源卡，补齐 2 个原有来源的附件入口。严格准入 0/2,000 条。[最新逐条清单](dataset/catalog/two_tier/round113/progress.csv) · [231 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+
+[第 112 批设备对照与监督量](dataset/catalog/two_tier/round112/README.md) · 已核首轮 1,044/1,108 条，998 条暂未见异常，46 条待复核，64 条未核。新增 1 个设备研究来源说明，给 1 个已有来源补上公开附件。严格准入 0/2,000 条。[第 112 批逐条清单](dataset/catalog/two_tier/round112/progress.csv) · [下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
 [第 111 批采集质量与去重进度](dataset/catalog/two_tier/round111/README.md) · 首轮已核对 1,024/1,108 条候选，979 条在已查范围内暂未见异常，45 条待复核，84 条未核。复查了 iSLEEPS 的 31 份原始 EDF，另登记 1 个需申请的来源。严格准入 0/2,000 条。[第 111 批逐条清单](dataset/catalog/two_tier/round111/progress.csv) · [下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
@@ -77,7 +79,7 @@
 
 该次排查覆盖 67 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
-截至 2026-12-16 第 112 批，4,117 张来源卡中有 224 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
+截至 2026-12-16 第 113 批，4,123 张来源卡中有 231 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
 
 旧版 LFS 原件与附件清单覆盖 56 个来源目录，当时登记 6,754 个文件条目、6,670 个不同文件哈希。[旧版清单与统计范围](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)
 

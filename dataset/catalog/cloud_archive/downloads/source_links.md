@@ -1,10 +1,24 @@
-# 224 个来源的原件下载与逐项核对
+# 231 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 16 日，已分批核对以下 224 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 16 日，已分批核对以下 231 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，87 项指向原始文件或原始样例，28 项指向处理后文件，104 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，87 项指向原始文件或原始样例，28 项指向处理后文件，111 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 113 批
+
+[设备、事件与公开范围](../../two_tier/round113/README.md)
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [Sleepiz One+ 非接触雷达与同步 PSG](<../../../partially_compatible/SLEEPIZ_ONE_PLUS_RADAR_PSG/README.md>) | 可分析设备采集失败的类型。未公开同步波形和逐事件文件。 | [11325_2024_3057_MOESM1_ESM.docx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC11303430.1/11325_2024_3057_MOESM1_ESM.docx>) |
+| [轻度 OSA 患者的长期 PAP 依从性](<../../../partially_compatible/FIGSHARE_26614375/README.md>) | 公开临床和依从性变量，未见按时间对齐的四路信号及呼吸事件起止。 | [12890_2023_2612_MOESM2_ESM.xlsx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC10472589.1/12890_2023_2612_MOESM2_ESM.xlsx>) · [12890_2023_2612_MOESM1_ESM.docx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC10472589.1/12890_2023_2612_MOESM1_ESM.docx>) · [Figshare 同一工作簿](<https://ndownloader.figshare.com/files/48442978>) |
+| [RICCADSA 冠心病与睡眠呼吸暂停](<../../../partially_compatible/RICCADSA/README.md>) | 有四路采集说明，未取得免申请的同步波形和事件时间表。 | [jcm-10-03413-s001.zip](<https://pmc-oa-opendata.s3.amazonaws.com/PMC8348542.1/jcm-10-03413-s001.zip>) |
+| [巴里大学居家呼吸监测与 PAP 依从性](<../../../partially_compatible/BARI_HSAT_PAP_HYPOXIA/README.md>) | 可参考缺氧指标和随访设计。公开附件不能提供整夜信号及呼吸事件时间轴。 | [clockssleep-08-00061-s001.zip](<https://pmc-oa-opendata.s3.amazonaws.com/PMC13692412.1/clockssleep-08-00061-s001.zip>) |
+| [特发性肺纤维化夜间氧减波形分型](<../../../partially_compatible/IPF_NOCTURNAL_DESATURATION_60/README.md>) | 可参考血氧分组。缺少整夜四路波形与人工呼吸事件。 | [11325_2021_2456_MOESM2_ESM.xlsx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC9418279.1/11325_2021_2456_MOESM2_ESM.xlsx>) · [11325_2021_2456_MOESM3_ESM.xlsx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC9418279.1/11325_2021_2456_MOESM3_ESM.xlsx>) |
+| [天津医科大学总医院 Grael 睡眠监测与代谢指标](<../../../partially_compatible/TIANJIN_GRAEL_METABOLIC_737/README.md>) | 同夜双气流及独立胸腹通道的采集描述匹配，当前只能核对论文方法。 | [Table1.docx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC12872566.1/Table1.docx>) |
+| [ApneaLink 门诊睡眠呼吸暂停筛查](<../../../partially_compatible/APNEALINK_OUTPATIENT_SCREEN/README.md>) | 可对照筛查指标。整夜 AHI 汇总不足以重建人工事件起止，未见四路波形。 | [pone.0198315.s001.xlsx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC5976202.1/pone.0198315.s001.xlsx>) |
 
 ## 第 112 批
 

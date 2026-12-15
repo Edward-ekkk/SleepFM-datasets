@@ -1,29 +1,30 @@
-# Additional file 2 of Long term adherence to continuous positive Airway pressure in mild obstructive sleep apnea
+# 轻度 OSA 患者的长期 PAP 依从性
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `FIGSHARE_26614375` |
-| 条目类型 | `non_dataset_or_derivative_search_hit`；不是独立队列数量证明 |
-| 尚缺条件 | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[12890_2023_2612_MOESM2_ESM.xlsx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC10472589.1/12890_2023_2612_MOESM2_ESM.xlsx>) · [12890_2023_2612_MOESM1_ESM.docx](<https://pmc-oa-opendata.s3.amazonaws.com/PMC10472589.1/12890_2023_2612_MOESM1_ESM.docx>) · [Figshare 同一工作簿](<https://ndownloader.figshare.com/files/48442978>)
 
-## 来源与访问
+[文件大小与 SHA-256](<../../catalog/two_tier/round113/downloads.json>) · [附件结构](<../../catalog/two_tier/round113/checked.json>)
+
+临床工作簿有 225 个非空行、61 列，另一个表为空。补充文档有 5 张表。Figshare 与论文第二个附件同为 83,211 字节且 SHA-256 相同，只登记一份。
+
+## 采集与标注
+
+222 名轻度 OSA 患者，居家检查使用 Nox T3 鼻压、呼吸感应信号及血氧。本文未充分说明是否可独立读取两条努力带。分母涉及居家记录分析时间，低通气采用 3% 或 4% 氧减条件。
+
+## 实验用途
+
+**部分符合。** 公开临床和依从性变量，未见按时间对齐的四路信号及呼吸事件起止。 本次新增严格准入 0 夜。
+
+[论文与获取声明](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10472589/>) · [本批结果](<../../catalog/two_tier/round113/README.md>) · [返回来源目录](../README.md)
+
+## 原有入口
 
 - [来源入口 1](https://springernature.figshare.com/articles/dataset/Additional_file_2_of_Long_term_adherence_to_continuous_positive_Airway_pressure_in_mild_obstructive_sleep_apnea/26614375)
 
 许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
 
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
+## 历史核查记录
 
 - **NOT_ADMITTED_CLINICAL_SUMMARIES_SUPPLEMENTS_OR_SOFTWARE**：Sole complete XLSX parsed: clinical/PAP-usage sheet225rows61columns plus empty second sheet. This is clinical follow-up and CPAP adherence information, including date fields and formulas, not sampled respiratory channels or expert event intervals. All cells/ZIP CRCs checked; formulas not evaluated, dates/clinical cells not republished.
 

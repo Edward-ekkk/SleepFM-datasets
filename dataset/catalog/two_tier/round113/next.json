@@ -1,0 +1,81 @@
+{
+  "round": 113,
+  "search": "从可直接下载的临床波形和评分文件目录反查配套论文。优先 MGH 之外的成人原始记录，要求气流、胸带、腹带、血氧和人工呼吸事件。先看采集与开放说明，重点查同夜鼻压和热敏、真实掉线和削顶。只出现 AHI 表、文档、限制访问的来源归入部分符合，文件或访问条件改变后再查。排除已使用的训练队列。",
+  "search_evidence": [
+    "search.json",
+    "sources.json",
+    "downloads.json",
+    "checked.json",
+    "exposure.csv"
+  ],
+  "reviewed_sources": [
+    "SLEEPIZ_ONE_PLUS_RADAR_PSG",
+    "BARI_HSAT_PAP_HYPOXIA",
+    "BRAZIL_ALICE_PDX_IBLUE64",
+    "IPF_NOCTURNAL_DESATURATION_60",
+    "TIANJIN_GRAEL_METABOLIC_737",
+    "APNEALINK_OUTPATIENT_SCREEN",
+    "FIGSHARE_26614375",
+    "RICCADSA",
+    "PSG_IPA",
+    "PSG_AUDIO",
+    "isleeps_combined",
+    "UCDDB"
+  ],
+  "separate_from_record_count": true,
+  "verification": "首轮已覆盖 1,108 条。继续反向极性第 4 至 17 组，未核签的组不计入。逐对核实 6 对不同键告警的来源、真实时间重合及平段影响。为 56 对缺口核对替代参考版本和连续性，单列辅助证据。继续跟进土耳其 33 条身份、人工事件与时钟问题。",
+  "reviewed_batches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "pending_batches": [],
+  "compare_serial_receipt": [],
+  "alternate_polarity_pending": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "pending_states": {
+    "no_flag_in_original_pass": 1059,
+    "gap": 45,
+    "alert_and_gap": 1,
+    "alert": 3
+  },
+  "exclude_from_search": [
+    "MESA",
+    "MrOS",
+    "SHHS"
+  ],
+  "full_dedup_complete": false,
+  "strict_nights": 0,
+  "target": 2000,
+  "gap_evidence": "gap_summary.json",
+  "new_alert": "alert16.json"
+}

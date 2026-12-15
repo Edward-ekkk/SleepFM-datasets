@@ -1,29 +1,30 @@
-# Randomized Intervention with CPAP in Coronary Artery Disease and OSA
+# RICCADSA 冠心病与睡眠呼吸暂停
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `RICCADSA` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[jcm-10-03413-s001.zip](<https://pmc-oa-opendata.s3.amazonaws.com/PMC8348542.1/jcm-10-03413-s001.zip>)
 
-## 来源与访问
+[文件大小与 SHA-256](<../../catalog/two_tier/round113/downloads.json>) · [附件结构](<../../catalog/two_tier/round113/checked.json>)
+
+补充压缩包仅含一份 PDF。论文申明个体数据需联系通讯作者。历史研究入口仍按原访问条件处理。
+
+## 采集与标注
+
+论文使用 Embletta 记录鼻压、胸腹呼吸感应信号和血氧。所述测量与模型四路输入有对应关系。本文属于已经登记的 RICCADSA 研究。
+
+## 实验用途
+
+**部分符合。** 有四路采集说明，未取得免申请的同步波形和事件时间表。 本次新增严格准入 0 夜。
+
+[论文与获取声明](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8348542/>) · [本批结果](<../../catalog/two_tier/round113/README.md>) · [返回来源目录](../README.md)
+
+## 原有入口
 
 - [来源入口 1](https://sleepdata.org/datasets/riccadsa)
 
 许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
 
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
+## 历史核查记录
 
 - **HOLD_CURRENT_PRIMARY_ACCESS_PAGE_UNAVAILABLE**：不能把511全当完整PSG；HSAT与PSG规则不同，CPAP干预需分开
 

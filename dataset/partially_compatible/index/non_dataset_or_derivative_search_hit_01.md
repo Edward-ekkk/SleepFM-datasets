@@ -253,7 +253,6 @@
 | [addicarey/SleepApnoeaCompressedCNN](../SOURCE_addicarey_SleepApnoeaCompressedCNN/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Additional file 1 of Sleep in disorders of consciousness: behavioral and polysomnographic recording](../FIGSHARE_SOURCE_13266011/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Additional file 10 of Benchmarking inflammation-nutrition and TyG-related indices for 5-year mortality risk in adults with questionnaire-defined obstructive sleep apnea: a survey-weighted NHANES derivation cohort with multicenter external validation](../FIGSHARE_SOURCE_32988844/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
-| [Additional file 2 of Long term adherence to continuous positive Airway pressure in mild obstructive sleep apnea](../FIGSHARE_26614375/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Additional file 2: of Screening and managing obstructive sleep apnoea in nocturnal heart block patients: an observational study](../FIGSHARE_4330208/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Additional file 2: of The association between circulating adiponectin levels, lung function and adiposity in subjects from the general population; data from the Akershus Sleep Apnea Project](../FIGSHARE_SOURCE_6077600/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |
 | [Additional file1: Transient intracranial pressure elevations (B waves) are associated with sleep apnea](../ICP_APNEA_PUBLISHED_SUPPLEMENT/README.md) | 可能仅文档/衍生物/无关搜索命中，不能当作已取得的数据集 |

@@ -118,7 +118,6 @@
 | [Rakibrahman016/printocent](../GITHUB-Rakibrahman016_printocent/README.md) | 来源或模型适配证据未完成核查 |
 | [Ram6023/Sleep-Disorder-Detection](../SOURCE_Ram6023_Sleep-Disorder-Detection/README.md) | 来源或模型适配证据未完成核查 |
 | [Randomised controlled trial of online behavioural sleep intervention for children with epilepsy](../CASTLE_COSI_SLEEP_INTERVENTION/README.md) | 来源或模型适配证据未完成核查 |
-| [Randomized Intervention with CPAP in Coronary Artery Disease and OSA](../RICCADSA/README.md) | 来源或模型适配证据未完成核查 |
 | [ranjmalak1982-jpg/The-Opening-from-the-All-Knower-The-Generous-a-comparative-study-between-microorganisms-and-Jinn](../SOURCE_ranjmalak1982-jpg_The-Opening-from-the-All-Knower-The-G_0e32203aa5cb/README.md) | 来源或模型适配证据未完成核查 |
 | [Raw data of paper entitled: "Short-term effects of DAPAgliflozin on Lung fUNction, sleep apneas, and circulatinG surfactant protein B in Heart Failure with reduced ejection fraction (DAPA-LUNG-HF)"](../DAPA_LUNG_HF_20085175/README.md) | 访问或资质条件未满足 |
 | [Real-time sleep apnea/hypopnea cortical-interaction supporting data](../IEEE_CORTICAL_APNEA_0WC84R42/README.md) | 来源或模型适配证据未完成核查 |

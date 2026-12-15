@@ -1,5 +1,9 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## [第 113 批核对](../../catalog/two_tier/round113/README.md)
+
+31 条历史候选的首轮比对完成。28 条暂未见异常，2 条参考侧连续性不足，1 条胸带长平段附近触发单路告警，尚未认定为重复。 本批未新增严格准入记录。
+
 ## [第 112 批核对](../../catalog/two_tier/round112/README.md)
 
 31 条候选中先完成第 17 组的 20 条首轮核验。19 条暂未发现异常，1 条在 PSG-IPA 的参考端缺少可比信号。前 11 条仍在第 16 组等待核对。原窗口计划不变。 本批未新增严格准入记录。

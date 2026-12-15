@@ -4,6 +4,13 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [Sleepiz One+ 非接触雷达与同步 PSG](../SLEEPIZ_ONE_PLUS_RADAR_PSG/README.md) | 可分析设备采集失败的类型。未公开同步波形和逐事件文件。 |
+| [轻度 OSA 患者的长期 PAP 依从性](../FIGSHARE_26614375/README.md) | 公开临床和依从性变量，未见按时间对齐的四路信号及呼吸事件起止。 |
+| [RICCADSA 冠心病与睡眠呼吸暂停](../RICCADSA/README.md) | 有四路采集说明，未取得免申请的同步波形和事件时间表。 |
+| [巴里大学居家呼吸监测与 PAP 依从性](../BARI_HSAT_PAP_HYPOXIA/README.md) | 可参考缺氧指标和随访设计。公开附件不能提供整夜信号及呼吸事件时间轴。 |
+| [特发性肺纤维化夜间氧减波形分型](../IPF_NOCTURNAL_DESATURATION_60/README.md) | 可参考血氧分组。缺少整夜四路波形与人工呼吸事件。 |
+| [天津医科大学总医院 Grael 睡眠监测与代谢指标](../TIANJIN_GRAEL_METABOLIC_737/README.md) | 同夜双气流及独立胸腹通道的采集描述匹配，当前只能核对论文方法。 |
+| [ApneaLink 门诊睡眠呼吸暂停筛查](../APNEALINK_OUTPATIENT_SCREEN/README.md) | 可对照筛查指标。整夜 AHI 汇总不足以重建人工事件起止，未见四路波形。 |
 | [德国七中心 Onera 贴片与常规 PSG 同夜对照](../PRIMARY258_ONERA_PSG206_00857/README.md) | 七个中心公开了设备与检查数。作者明确不公开临床原始记录。 |
 | [安特卫普房颤研究的 NOX-T3s 与实验室 PSG](../ANTWERP_NOXFIB_AF_T3S/README.md) | 四路传感器有明确依据。实际失败原因可作采集质量参考，未取得与事件配对的原始波形。 |
 | [膝骨关节炎伴失眠的居家 PSG 与手表](../KNEE_OA_INSOMNIA_HOME_PSG/README.md) | 可参考居家检查失败标准。未见逐通道掉线区间、原始四路及人工呼吸事件配对。 |

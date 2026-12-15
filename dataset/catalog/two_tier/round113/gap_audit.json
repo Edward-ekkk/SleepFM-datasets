@@ -1,0 +1,4026 @@
+{
+  "control_tests": {
+    "primary": {
+      "random_completions": 1900,
+      "masked_inverted_copy_retained": true,
+      "flat_reference_unresolved": true,
+      "variable_overlap_checked": true
+    },
+    "edge": {
+      "qr_comparisons": 700,
+      "inverted_copy_retained": true,
+      "flat_unresolved": true
+    },
+    "held_inverted_pair": true
+  },
+  "trace_tests": {
+    "independent_pearsons": 10108,
+    "inverted": true,
+    "flat_preserved": true
+  },
+  "source_hashes": {
+    "bound_missing.py": "4d8be6bc67c9e2b2795d2287a6166791bf6ebb988954b6798484fdc2c0a7e228",
+    "audit_first.py": "b42f511197e4aed351eb9688f469d3e52d978ea5a54ba0d7c8a316a054bbb2dc",
+    "bounds.py": "c72ca90060a82082f24f4e4642afb6e50775f87977d7cb9d759265510859db80",
+    "original_signals.py": "9ce1eece92115f8ab7e0be513c47a8864b96a5a1f287809b28ac27b83f350862",
+    "trace": "05a72ff09b942b23581ce8dc8dc8f032933ea2ee4ff81046bc0034a1f6368397"
+  },
+  "originals": {
+    "edge": {
+      "original_sha256": "a5c943c5533e63768e683048fefa9c33a71b3045475f92b671634f6bd25ebb7b",
+      "bytes": 20414068,
+      "channels": [
+        {
+          "hz": 20,
+          "native_sha256": "e022c444032e4b86574f9cef1e6f17b9b634c54bc34676eccee8311f91da5390",
+          "endpoint_samples": null,
+          "excluded_32hz": 128
+        },
+        {
+          "hz": 10,
+          "native_sha256": "ba0585fa409a13374009ed985db87e96545d5cd325dc317baed7e1383a738c9d",
+          "endpoint_samples": null,
+          "excluded_32hz": 128
+        },
+        {
+          "hz": 10,
+          "native_sha256": "587f9e46bfaf8a8931797f4da7c44913e92bcd6cca1e49e4cc097f4768c77958",
+          "endpoint_samples": null,
+          "excluded_32hz": 128
+        }
+      ],
+      "original_url": "https://media.githubusercontent.com/media/Edward-ekkk/SleepFM-datasets/8575a3dbfb19eb328f3f54ffd4bdc33615e98b09/dataset/partially_compatible/OSASUD/data/previous_publication/processed/OSASUD_native/patient_26.h5",
+      "masked_f64_sha256": "1fa5615147c429b4c405791f909a7f03cc99102474cc3a479859881d2cfbcfe8",
+      "unmasked_f64_sha256": "01c2201e09c25f896465843896a9093716f718c55b6e999e9bde095ec4d80da8",
+      "width": 1036576
+    },
+    "SN1_SleepStages": {
+      "original_sha256": "d45cf761dc689c4898e4eef465196aa7fd4a44b7587a1332b0fbdf9c7f6c53d4",
+      "bytes": 128290832,
+      "channels": [
+        {
+          "hz": 256,
+          "native_sha256": "5894cfa134d2ff50d3d6ecd9af727c53172361dc28be0f1270b93fb8bda8e63d",
+          "endpoint_samples": 252370,
+          "excluded_32hz": 98073
+        },
+        {
+          "hz": 32,
+          "native_sha256": "233756e900f60447d31a076c6317b60abae3d04f0a68c9759d17e6e0cbf2b5e2",
+          "endpoint_samples": 14110,
+          "excluded_32hz": 14110
+        },
+        {
+          "hz": 32,
+          "native_sha256": "589f64bd1c3a331c7bb6589b831274d739cd91fd83b714e711ba927249d02a67",
+          "endpoint_samples": 16047,
+          "excluded_32hz": 16047
+        }
+      ],
+      "original_url": "https://physionet.org/files/psg-ipa/1.0.0/Sleep_stages/PSG/SN1_SleepStages.edf",
+      "masked_f64_sha256": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d",
+      "unmasked_f64_sha256": "2bf966d6c7f553e73ad3caff406fe9a8808a34427d32a0af5170981c41bbd582",
+      "width": 865344
+    },
+    "SN4_LimbMovements": {
+      "original_sha256": "2fe1ad4c0d6f5a855a6d97968ef643d6fd52d9efa7d845a467b361e5a5591c58",
+      "bytes": 133406120,
+      "channels": [
+        {
+          "hz": 256,
+          "native_sha256": "49191dcb31fc48b2721a335cadc61b7dbac57368df2080d90be08df05472b12d",
+          "endpoint_samples": 59018,
+          "excluded_32hz": 25709
+        },
+        {
+          "hz": 32,
+          "native_sha256": "0b854791d9976727a9bf5659b0e028176a1595641232954f99686bcad6ffc7c9",
+          "endpoint_samples": 561,
+          "excluded_32hz": 561
+        },
+        {
+          "hz": 32,
+          "native_sha256": "7973ed5d197efc7cebb93f97deb2eee62dd12d64915f1a5c540f25167833886f",
+          "endpoint_samples": 20372,
+          "excluded_32hz": 20372
+        }
+      ],
+      "original_url": "https://physionet.org/files/psg-ipa/1.0.0/Limb_movements/PSG/SN4_LimbMovements.edf",
+      "masked_f64_sha256": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e",
+      "unmasked_f64_sha256": "11118bf1a590382c4dfb6f40958113c43fac8fb1c83facb95246417f2c27f617",
+      "width": 812192
+    }
+  },
+  "step": [
+    480,
+    30
+  ],
+  "pairs": [
+    {
+      "batch": 0,
+      "ordinal": 7,
+      "source": "APSAA",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "dc63efe289ee631ba522711fd44028c0bc8c5f546022664abc9ac2d2baef0709",
+      "lags": [
+        [
+          -626880,
+          -626079
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 818304,
+        "sha": "d608e551cc4f6aac7e6f948f60daf03aba2db2551d0bbcbc56e144735d866edb"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -626880,
+            -626079
+          ],
+          "starts": 138272625,
+          "finite_region": {
+            "starts": 138272625,
+            "direct_checks": 1083,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.6804125799055446,
+              0.9353537977358966,
+              0.49346044265488453
+            ],
+            "max_direct_difference": 9.155345571942863e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 0,
+      "ordinal": 45,
+      "source": "OSASUD",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "dc63efe289ee631ba522711fd44028c0bc8c5f546022664abc9ac2d2baef0709",
+      "lags": [
+        [
+          -886016,
+          -885023
+        ]
+      ],
+      "n": 993,
+      "occurrences": 6152,
+      "query": {
+        "width": 1036576,
+        "sha": "1fa5615147c429b4c405791f909a7f03cc99102474cc3a479859881d2cfbcfe8"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -886016,
+            -885023
+          ],
+          "starts": 130934001,
+          "finite_region": {
+            "starts": 130870449,
+            "direct_checks": 900,
+            "refinements": 24,
+            "max_upper_per_lead": [
+              0.6838995205621731,
+              0.8749330557353713,
+              0.938253539958357
+            ],
+            "max_direct_difference": 1.5085854787599828e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": {
+            "starts_over_lags": 63552,
+            "unresolved_at_095": {
+              "starts": 7455,
+              "distinct_lags": 211
+            },
+            "unresolved_at_0995_two_leads": {
+              "starts": 0,
+              "distinct_lags": 0
+            },
+            "any_coincident_gap": {
+              "starts": 7455,
+              "distinct_lags": 211
+            },
+            "coincident_gap_two_leads": {
+              "starts": 0,
+              "distinct_lags": 0
+            },
+            "noncoincident_unresolved_lead_windows": 0,
+            "max_without_coincident_gap": 0.3903296947108132,
+            "coincident_gaps": {
+              "Flow": {
+                "starts": 0,
+                "distinct_lags": 0
+              },
+              "Thor": {
+                "starts": 0,
+                "distinct_lags": 0
+              },
+              "Abdo": {
+                "starts": 7455,
+                "distinct_lags": 211
+              }
+            }
+          }
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -886016,
+            -885023
+          ],
+          "starts": 130934001,
+          "finite_region": {
+            "starts": 130934001,
+            "direct_checks": 900,
+            "refinements": 24,
+            "max_upper_per_lead": [
+              0.5187255850982386,
+              0.8749330557353713,
+              0.9314681975332
+            ],
+            "max_direct_difference": 2.348962864842652e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 993,
+          "starts": 130934001,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 993,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.20260870447651141,
+          "max_difference": 9.409140133698202e-15,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 993,
+          "starts": 130934001,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 993,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.16040080866977344,
+          "max_difference": 5.881406472951767e-14,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 993,
+          "starts": 130934001,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 993,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.19844342053248976,
+          "max_difference": 1.4460654895742664e-13,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 0,
+      "ordinal": 45,
+      "source": "OSASUD",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "6be602412879aafade495899804d48b00d4023522b3b0bd8397fe08b2395d9a4",
+      "lags": [
+        [
+          -845216,
+          -844319
+        ]
+      ],
+      "n": 897,
+      "occurrences": 3845,
+      "query": {
+        "width": 1036576,
+        "sha": "1fa5615147c429b4c405791f909a7f03cc99102474cc3a479859881d2cfbcfe8"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -845216,
+            -844319
+          ],
+          "starts": 154830273,
+          "finite_region": {
+            "starts": 154772865,
+            "direct_checks": 1152,
+            "refinements": 23,
+            "max_upper_per_lead": [
+              0.6953956119363779,
+              0.8751640587172593,
+              0.9385959378108573
+            ],
+            "max_direct_difference": 1.3739146050018025e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": {
+            "starts_over_lags": 57408,
+            "unresolved_at_095": {
+              "starts": 20930,
+              "distinct_lags": 362
+            },
+            "unresolved_at_0995_two_leads": {
+              "starts": 16153,
+              "distinct_lags": 337
+            },
+            "any_coincident_gap": {
+              "starts": 20930,
+              "distinct_lags": 362
+            },
+            "coincident_gap_two_leads": {
+              "starts": 16153,
+              "distinct_lags": 337
+            },
+            "noncoincident_unresolved_lead_windows": 0,
+            "max_without_coincident_gap": 0.571811104436549,
+            "coincident_gaps": {
+              "Flow": {
+                "starts": 20001,
+                "distinct_lags": 362
+              },
+              "Thor": {
+                "starts": 2144,
+                "distinct_lags": 65
+              },
+              "Abdo": {
+                "starts": 17082,
+                "distinct_lags": 337
+              }
+            }
+          }
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -845216,
+            -844319
+          ],
+          "starts": 154830273,
+          "finite_region": {
+            "starts": 154830273,
+            "direct_checks": 1152,
+            "refinements": 23,
+            "max_upper_per_lead": [
+              0.6910333261809436,
+              0.8751640587172593,
+              0.9227876196423065
+            ],
+            "max_direct_difference": 2.5594439353321397e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 897,
+          "starts": 154830273,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 897,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.1686204961644786,
+          "max_difference": 2.5091040356528538e-14,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 897,
+          "starts": 154830273,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 897,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.14541716490895792,
+          "max_difference": 1.1631251517485452e-12,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 897,
+          "starts": 154830273,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 897,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.19293819479403834,
+          "max_difference": 8.304468224196171e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 0,
+      "ordinal": 62,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "dc63efe289ee631ba522711fd44028c0bc8c5f546022664abc9ac2d2baef0709",
+      "lags": [
+        [
+          -838944,
+          -838015
+        ]
+      ],
+      "n": 929,
+      "occurrences": 3076,
+      "query": {
+        "width": 970720,
+        "sha": "bb561325fb89c427f970919c2194a6873766ae7bcb0e9bbbd4ab98a8d9ff5ec0"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -838944,
+            -838015
+          ],
+          "starts": 105015089,
+          "finite_region": {
+            "starts": 105015089,
+            "direct_checks": 807,
+            "refinements": 32,
+            "max_upper_per_lead": [
+              0.7078447595412678,
+              0.9526019968142272,
+              0.5493673291293368
+            ],
+            "max_direct_difference": 1.0429654165311497e-07,
+            "not_excluded_single": 157,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -838944,
+            -838015
+          ],
+          "starts": 105015089,
+          "finite_region": {
+            "starts": 105015089,
+            "direct_checks": 807,
+            "refinements": 32,
+            "max_upper_per_lead": [
+              0.554759897272251,
+              0.9526019968142272,
+              0.5226234156695045
+            ],
+            "max_direct_difference": 1.0600119229597915e-07,
+            "not_excluded_single": 157,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 929,
+          "starts": 105015089,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 929,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.02907848308380475,
+          "max_difference": 1.214306433183765e-15,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 929,
+          "starts": 105015089,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 929,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.31745609554627946,
+          "max_difference": 1.7930101847696278e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 929,
+          "starts": 105015089,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 929,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.16621991444167625,
+          "max_difference": 8.951173136040325e-15,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 0,
+      "ordinal": 62,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "6be602412879aafade495899804d48b00d4023522b3b0bd8397fe08b2395d9a4",
+      "lags": [
+        [
+          -776064,
+          -775135
+        ]
+      ],
+      "n": 929,
+      "occurrences": 4614,
+      "query": {
+        "width": 970720,
+        "sha": "bb561325fb89c427f970919c2194a6873766ae7bcb0e9bbbd4ab98a8d9ff5ec0"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -776064,
+            -775135
+          ],
+          "starts": 163430609,
+          "finite_region": {
+            "starts": 163430609,
+            "direct_checks": 1200,
+            "refinements": 32,
+            "max_upper_per_lead": [
+              0.663768756845636,
+              0.9661030576904064,
+              0.5957857021074768
+            ],
+            "max_direct_difference": 6.322537576819443e-08,
+            "not_excluded_single": 190,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -776064,
+            -775135
+          ],
+          "starts": 163430609,
+          "finite_region": {
+            "starts": 163430609,
+            "direct_checks": 1200,
+            "refinements": 32,
+            "max_upper_per_lead": [
+              0.5547391081706677,
+              0.95391063459848,
+              0.5900544117420978
+            ],
+            "max_direct_difference": 1.064128982292134e-07,
+            "not_excluded_single": 160,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 929,
+          "starts": 163430609,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 929,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.03724030416869917,
+          "max_difference": 1.033895191682177e-15,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 929,
+          "starts": 163430609,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 929,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.4737310502526219,
+          "max_difference": 4.234390615920347e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 929,
+          "starts": 163430609,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 929,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.16918287593730214,
+          "max_difference": 4.08006961549745e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "ordinal": 94,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "912e6964f6d7bf1dc216eec76b110ac1eb47ad82ba67023c8fbc49642430f0ca",
+      "lags": [
+        [
+          -835744,
+          -834815
+        ],
+        [
+          -772000,
+          -771231
+        ]
+      ],
+      "n": 1698,
+      "occurrences": 3845,
+      "query": {
+        "width": 923040,
+        "sha": "d591383a5abc3f18237f8b7f273bbcb2815467079ea37ad87b44fa18a46f8fcc"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -835744,
+            -834815
+          ],
+          "starts": 63693169,
+          "finite_region": {
+            "starts": 63693169,
+            "direct_checks": 438,
+            "refinements": 2,
+            "max_upper_per_lead": [
+              0.6890263972704214,
+              0.9168311092605651,
+              0.5389928056224584
+            ],
+            "max_direct_difference": 1.2621353080721764e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        },
+        {
+          "limits": [
+            -772000,
+            -771231
+          ],
+          "starts": 101681025,
+          "finite_region": {
+            "starts": 101681025,
+            "direct_checks": 834,
+            "refinements": 1,
+            "max_upper_per_lead": [
+              0.657343066358747,
+              0.9498445979457678,
+              0.5737263658372259
+            ],
+            "max_direct_difference": 1.6528300938317697e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "ordinal": 94,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "9eac4e2f013d1240831543aa91f206d22b57a5125652f7f3e73542174f282723",
+      "lags": [
+        [
+          -772992,
+          -771935
+        ]
+      ],
+      "n": 1057,
+      "occurrences": 7690,
+      "query": {
+        "width": 923040,
+        "sha": "d591383a5abc3f18237f8b7f273bbcb2815467079ea37ad87b44fa18a46f8fcc"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -772992,
+            -771935
+          ],
+          "starts": 138865489,
+          "finite_region": {
+            "starts": 138865489,
+            "direct_checks": 831,
+            "refinements": 2,
+            "max_upper_per_lead": [
+              0.5727929421158167,
+              0.9196001263274199,
+              0.5894902976940077
+            ],
+            "max_direct_difference": 1.0664001087734576e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "ordinal": 110,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "912e6964f6d7bf1dc216eec76b110ac1eb47ad82ba67023c8fbc49642430f0ca",
+      "lags": [
+        [
+          -681536,
+          -680479
+        ]
+      ],
+      "n": 1057,
+      "occurrences": 7690,
+      "query": {
+        "width": 864800,
+        "sha": "f2ef77aaa064d93327b5e7e8a02d9be481e8628d4cf2f4eba785b0ded9bde0fd"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -681536,
+            -680479
+          ],
+          "starts": 173974801,
+          "finite_region": {
+            "starts": 173974801,
+            "direct_checks": 1059,
+            "refinements": 8,
+            "max_upper_per_lead": [
+              0.797982107835114,
+              0.9255473866241898,
+              0.6153096202267483
+            ],
+            "max_direct_difference": 1.34584934211035e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "ordinal": 110,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "9eac4e2f013d1240831543aa91f206d22b57a5125652f7f3e73542174f282723",
+      "lags": [
+        [
+          -640672,
+          -639807
+        ]
+      ],
+      "n": 865,
+      "occurrences": 3076,
+      "query": {
+        "width": 864800,
+        "sha": "f2ef77aaa064d93327b5e7e8a02d9be481e8628d4cf2f4eba785b0ded9bde0fd"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -640672,
+            -639807
+          ],
+          "starts": 177637265,
+          "finite_region": {
+            "starts": 177637265,
+            "direct_checks": 1308,
+            "refinements": 7,
+            "max_upper_per_lead": [
+              0.7666278736977755,
+              0.9253658370070811,
+              0.6314944995913562
+            ],
+            "max_direct_difference": 1.0735303275499763e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "ordinal": 111,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "respiration_insomnia",
+        "normal_04"
+      ],
+      "receipt_sha256": "012d22bccd055371de7ef7a30a1095431bf1fda3d629b3169111da60734159de",
+      "lags": [
+        [
+          -691040,
+          -689983
+        ]
+      ],
+      "n": 1057,
+      "occurrences": 7690,
+      "query": {
+        "width": 815360,
+        "sha": "39f2876d780fcf2dcf359516b50b93db46a2835ac91c75c290c90a80a3b64e9b"
+      },
+      "ref": {
+        "width": 1010880,
+        "sha": "4335beb07a4be5d82d4e80b3535cb3eb021918e65911344a89cc676cd4e45647"
+      },
+      "standard": [
+        {
+          "limits": [
+            -691040,
+            -689983
+          ],
+          "starts": 111670993,
+          "finite_region": {
+            "starts": 111670993,
+            "direct_checks": 666,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.48832917815357363,
+              0.7988313784364046,
+              0.6250632059649258
+            ],
+            "max_direct_difference": 1.1168459064514469e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "ordinal": 112,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "912e6964f6d7bf1dc216eec76b110ac1eb47ad82ba67023c8fbc49642430f0ca",
+      "lags": [
+        [
+          -954624,
+          -953695
+        ],
+        [
+          -932416,
+          -931391
+        ]
+      ],
+      "n": 1954,
+      "occurrences": 11535,
+      "query": {
+        "width": 1088960,
+        "sha": "cd784d4e2f1cccc17e986f1c15010ea3530024039e5397ac0a97b9043f9a6502"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -954624,
+            -953695
+          ],
+          "starts": 107393329,
+          "finite_region": {
+            "starts": 107393329,
+            "direct_checks": 726,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.7909851923956034,
+              0.9400724425451913,
+              0.5841150523749935
+            ],
+            "max_direct_difference": 1.0869532110491242e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        },
+        {
+          "limits": [
+            -932416,
+            -931391
+          ],
+          "starts": 141303425,
+          "finite_region": {
+            "starts": 141303425,
+            "direct_checks": 867,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.7797743673248885,
+              0.9392010501373267,
+              0.5630399662914756
+            ],
+            "max_direct_difference": 8.598397646664147e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "ordinal": 112,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "9eac4e2f013d1240831543aa91f206d22b57a5125652f7f3e73542174f282723",
+      "lags": [
+        [
+          -891584,
+          -890719
+        ]
+      ],
+      "n": 865,
+      "occurrences": 3076,
+      "query": {
+        "width": 1088960,
+        "sha": "cd784d4e2f1cccc17e986f1c15010ea3530024039e5397ac0a97b9043f9a6502"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -891584,
+            -890719
+          ],
+          "starts": 154496785,
+          "finite_region": {
+            "starts": 154496785,
+            "direct_checks": 1122,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.7840404375427037,
+              0.9391473771865794,
+              0.595611263115931
+            ],
+            "max_direct_difference": 2.449938248799688e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "ordinal": 146,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "2386906af3be127ff70719c5bfcc3b4abe13e4670baf1a31c7090e316867f9e1",
+      "lags": [
+        [
+          -725088,
+          -724287
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 962560,
+        "sha": "578ac430ed761d4535b84db1ae053406dde50ebb15c5c5016a1709cfdeb5385c"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -725088,
+            -724287
+          ],
+          "starts": 175157073,
+          "finite_region": {
+            "starts": 175157073,
+            "direct_checks": 3279,
+            "refinements": 636,
+            "max_upper_per_lead": [
+              0.9917693332042281,
+              0.8545509469746249,
+              0.5845350998152045
+            ],
+            "max_direct_difference": 1.0310135534208342e-07,
+            "not_excluded_single": 439,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -725088,
+            -724287
+          ],
+          "starts": 175157073,
+          "finite_region": {
+            "starts": 175157073,
+            "direct_checks": 1485,
+            "refinements": 38,
+            "max_upper_per_lead": [
+              0.9426279826359184,
+              0.8545509469746249,
+              0.5700939116163798
+            ],
+            "max_direct_difference": 1.9711155996998686e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 801,
+          "starts": 175157073,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.07959957688740836,
+          "max_difference": 1.637578961322106e-14,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 175157073,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.21617231609674517,
+          "max_difference": 1.3941625631730403e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 175157073,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.13715832394182428,
+          "max_difference": 2.002564780667626e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "ordinal": 165,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "2386906af3be127ff70719c5bfcc3b4abe13e4670baf1a31c7090e316867f9e1",
+      "lags": [
+        [
+          -775968,
+          -775199
+        ]
+      ],
+      "n": 769,
+      "occurrences": 769,
+      "query": {
+        "width": 922080,
+        "sha": "3a05b58f1925912e51134c6a181997eb8ddc3b1d2eeb7b712874ef36a71b4f6a"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -775968,
+            -775199
+          ],
+          "starts": 97891393,
+          "finite_region": {
+            "starts": 97891393,
+            "direct_checks": 1284,
+            "refinements": 161,
+            "max_upper_per_lead": [
+              0.9903028726348334,
+              0.8662778097383876,
+              0.6228941079080672
+            ],
+            "max_direct_difference": 2.1380921063490765e-07,
+            "not_excluded_single": 721,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -775968,
+            -775199
+          ],
+          "starts": 97891393,
+          "finite_region": {
+            "starts": 97891393,
+            "direct_checks": 1230,
+            "refinements": 143,
+            "max_upper_per_lead": [
+              0.9771034663467909,
+              0.9300119792925968,
+              0.6053417095169538
+            ],
+            "max_direct_difference": 2.6521325334786724e-06,
+            "not_excluded_single": 536,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 769,
+          "starts": 97891393,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.24506234377819622,
+          "max_difference": 8.134604101428522e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 769,
+          "starts": 97891393,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.29929777299809235,
+          "max_difference": 5.029310301551959e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 769,
+          "starts": 97891393,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.26832337244498206,
+          "max_difference": 9.18709552877317e-15,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "ordinal": 192,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "5251dbadeca2bfe7dac2e8a965a2e957297d96935abc6e9c80680f966f788ac8",
+      "lags": [
+        [
+          -597056,
+          -596287
+        ]
+      ],
+      "n": 769,
+      "occurrences": 769,
+      "query": {
+        "width": 849120,
+        "sha": "f48e3257840044951d23c236c09d7d3e0a9b266992114da5b13344d6b13bffce"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -597056,
+            -596287
+          ],
+          "starts": 179368481,
+          "finite_region": {
+            "starts": 179368481,
+            "direct_checks": 1461,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.9409612413094792,
+              0.827420896775663,
+              0.7802880111845126
+            ],
+            "max_direct_difference": 7.632571968896329e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "ordinal": 202,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "5251dbadeca2bfe7dac2e8a965a2e957297d96935abc6e9c80680f966f788ac8",
+      "lags": [
+        [
+          -555584,
+          -554751
+        ]
+      ],
+      "n": 833,
+      "occurrences": 2307,
+      "query": {
+        "width": 759840,
+        "sha": "865e4833d150c3f2d213668d68a28694101b363858015f3db71be1443dd18346"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -555584,
+            -554751
+          ],
+          "starts": 154499009,
+          "finite_region": {
+            "starts": 154499009,
+            "direct_checks": 1164,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.888376278861345,
+              0.6766690370718278,
+              0.719175786470904
+            ],
+            "max_direct_difference": 9.595957474461958e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "ordinal": 206,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "5251dbadeca2bfe7dac2e8a965a2e957297d96935abc6e9c80680f966f788ac8",
+      "lags": [
+        [
+          -756160,
+          -755359
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 909120,
+        "sha": "68f9e4598b3ad584b434984ac3984cddca5beac5c281d78cd58fc7e7f132d6d6"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -756160,
+            -755359
+          ],
+          "starts": 107462961,
+          "finite_region": {
+            "starts": 107462961,
+            "direct_checks": 843,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.9366810533932445,
+              0.8915461557397394,
+              0.797239852959296
+            ],
+            "max_direct_difference": 1.6499543793041527e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "ordinal": 215,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "5251dbadeca2bfe7dac2e8a965a2e957297d96935abc6e9c80680f966f788ac8",
+      "lags": [
+        [
+          -708320,
+          -707551
+        ]
+      ],
+      "n": 769,
+      "occurrences": 769,
+      "query": {
+        "width": 963840,
+        "sha": "460f69f18723d1aec62cb992843f7bb09803cca6963420a0fa8e4011e6882b87"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -708320,
+            -707551
+          ],
+          "starts": 182026145,
+          "finite_region": {
+            "starts": 182026145,
+            "direct_checks": 1506,
+            "refinements": 8,
+            "max_upper_per_lead": [
+              0.6600537050001754,
+              0.9495475896832122,
+              0.5803186528192715
+            ],
+            "max_direct_difference": 1.6331964713955927e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "ordinal": 220,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "5251dbadeca2bfe7dac2e8a965a2e957297d96935abc6e9c80680f966f788ac8",
+      "lags": [
+        [
+          -869312,
+          -868543
+        ]
+      ],
+      "n": 769,
+      "occurrences": 769,
+      "query": {
+        "width": 1057440,
+        "sha": "4c6e3ba881cdea480da18f61fb1cb50f51c5b9558ae833c7ae3c323dd571f398"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -869312,
+            -868543
+          ],
+          "starts": 130201697,
+          "finite_region": {
+            "starts": 130201697,
+            "direct_checks": 1770,
+            "refinements": 236,
+            "max_upper_per_lead": [
+              0.999125986097708,
+              0.8452779721534369,
+              0.8169399399554456
+            ],
+            "max_direct_difference": 1.4660006267264158e-07,
+            "not_excluded_single": 748,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -869312,
+            -868543
+          ],
+          "starts": 130201697,
+          "finite_region": {
+            "starts": 130201697,
+            "direct_checks": 1170,
+            "refinements": 36,
+            "max_upper_per_lead": [
+              0.9938691105424066,
+              0.8452779721534369,
+              0.8092324522660713
+            ],
+            "max_direct_difference": 2.81252117269315e-07,
+            "not_excluded_single": 743,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 769,
+          "starts": 130201697,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.10351742111079577,
+          "max_difference": 4.812122922359663e-15,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 769,
+          "starts": 130201697,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.22468088534706845,
+          "max_difference": 1.6442402994698568e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 769,
+          "starts": 130201697,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.15368269635404436,
+          "max_difference": 1.4557799410397365e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "ordinal": 236,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "5251dbadeca2bfe7dac2e8a965a2e957297d96935abc6e9c80680f966f788ac8",
+      "lags": [
+        [
+          -654400,
+          -653599
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 759200,
+        "sha": "8f0637245ff5dc2a53f9351a9746ffb285674f27ce6acaf35a16c181dec8f009"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -654400,
+            -653599
+          ],
+          "starts": 68886801,
+          "finite_region": {
+            "starts": 68886801,
+            "direct_checks": 723,
+            "refinements": 60,
+            "max_upper_per_lead": [
+              0.9671683114317923,
+              0.837551232642458,
+              0.9323994094426429
+            ],
+            "max_direct_difference": 8.255673385297591e-07,
+            "not_excluded_single": 47,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -654400,
+            -653599
+          ],
+          "starts": 68886801,
+          "finite_region": {
+            "starts": 68886801,
+            "direct_checks": 564,
+            "refinements": 7,
+            "max_upper_per_lead": [
+              0.937057486544786,
+              0.8346276345680886,
+              0.9283961148671217
+            ],
+            "max_direct_difference": 2.4861670917400783e-06,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 801,
+          "starts": 68886801,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.02311874101241025,
+          "max_difference": 7.840950111415168e-16,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 68886801,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.259487290520371,
+          "max_difference": 2.1765922397776194e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 68886801,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.2311424653865092,
+          "max_difference": 1.9761969838327786e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "ordinal": 260,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "011b2b5c709dd1ce7652bbf2e396fbffcedf51b8b585073950a3da0b3c9691ec",
+      "lags": [
+        [
+          -786944,
+          -786047
+        ]
+      ],
+      "n": 897,
+      "occurrences": 3845,
+      "query": {
+        "width": 940320,
+        "sha": "dd20ab0ed07ca75112e96a734b2b888437f98ee2a5571f5325304caadbbed368"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -786944,
+            -786047
+          ],
+          "starts": 120758625,
+          "finite_region": {
+            "starts": 120758625,
+            "direct_checks": 846,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.7839107729983581,
+              0.7713313053189721,
+              0.45053012845410745
+            ],
+            "max_direct_difference": 9.096384676055003e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "ordinal": 270,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "093b8dc1c8bb926e6ddbd3c72e2c9189c2e81199aafa053be9d97ede565a2fb1",
+      "lags": [
+        [
+          -727936,
+          -726911
+        ]
+      ],
+      "n": 1025,
+      "occurrences": 6921,
+      "query": {
+        "width": 966720,
+        "sha": "2fbbf4a45411f6abd11c5889987f6fc95be00066c8cf863d3891e0794f501256"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -727936,
+            -726911
+          ],
+          "starts": 225599425,
+          "finite_region": {
+            "starts": 225599425,
+            "direct_checks": 3393,
+            "refinements": 671,
+            "max_upper_per_lead": [
+              0.9993032677116035,
+              0.773794043764846,
+              0.5238686650256787
+            ],
+            "max_direct_difference": 4.614066859365273e-06,
+            "not_excluded_single": 1025,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -727936,
+            -726911
+          ],
+          "starts": 225599425,
+          "finite_region": {
+            "starts": 225599425,
+            "direct_checks": 1821,
+            "refinements": 147,
+            "max_upper_per_lead": [
+              0.9971537591423166,
+              0.8309391339839957,
+              0.5680008377947008
+            ],
+            "max_direct_difference": 2.888883239404727e-06,
+            "not_excluded_single": 1025,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 1025,
+          "starts": 225599425,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 1025,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.08770476471214989,
+          "max_difference": 1.3522585828873446e-12,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 1025,
+          "starts": 225599425,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 1025,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.24042337590848334,
+          "max_difference": 1.1249334797014399e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 1025,
+          "starts": 225599425,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 1025,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.20612241881712576,
+          "max_difference": 2.883804306463844e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "ordinal": 274,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "011b2b5c709dd1ce7652bbf2e396fbffcedf51b8b585073950a3da0b3c9691ec",
+      "lags": [
+        [
+          -771872,
+          -770975
+        ]
+      ],
+      "n": 897,
+      "occurrences": 3845,
+      "query": {
+        "width": 922560,
+        "sha": "e7fbf346bf123c75c521bbf23138ba3e3a0d45c3c73fc356e67753672279f42e"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -771872,
+            -770975
+          ],
+          "starts": 118347489,
+          "finite_region": {
+            "starts": 118347489,
+            "direct_checks": 828,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.43055236899532057,
+              0.8115806812323197,
+              0.6522534813790064
+            ],
+            "max_direct_difference": 7.502261650804698e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "ordinal": 315,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "093b8dc1c8bb926e6ddbd3c72e2c9189c2e81199aafa053be9d97ede565a2fb1",
+      "lags": [
+        [
+          -815904,
+          -815071
+        ]
+      ],
+      "n": 833,
+      "occurrences": 2307,
+      "query": {
+        "width": 995680,
+        "sha": "72aaadb84b59f4016db8536619d320423b91fbdd494e73dbdc291ba8bbb6ebf5"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -815904,
+            -815071
+          ],
+          "starts": 134107169,
+          "finite_region": {
+            "starts": 134107169,
+            "direct_checks": 1011,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.8908526709338724,
+              0.7315953609603437,
+              0.8044108010056704
+            ],
+            "max_direct_difference": 2.0611863013608733e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 325,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "55e0acf3dfd94a8c7a31fb6f468b0dde6a54b7abc6b41b6947eac07f8cb41628",
+      "lags": [
+        [
+          -764768,
+          -763935
+        ]
+      ],
+      "n": 833,
+      "occurrences": 2307,
+      "query": {
+        "width": 887360,
+        "sha": "64ee738cec6d12e457c3ed62b3ea0f4dda35b94756302027c598564e2411bf3b"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -764768,
+            -763935
+          ],
+          "starts": 86472897,
+          "finite_region": {
+            "starts": 86472897,
+            "direct_checks": 2409,
+            "refinements": 585,
+            "max_upper_per_lead": [
+              0.9963678670928025,
+              0.8464902998276249,
+              0.526205359733786
+            ],
+            "max_direct_difference": 1.4587033259072513e-07,
+            "not_excluded_single": 747,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -764768,
+            -763935
+          ],
+          "starts": 86472897,
+          "finite_region": {
+            "starts": 86472897,
+            "direct_checks": 897,
+            "refinements": 81,
+            "max_upper_per_lead": [
+              0.9721325202780178,
+              0.8464902998276249,
+              0.4340162227283317
+            ],
+            "max_direct_difference": 3.18528229591164e-07,
+            "not_excluded_single": 392,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 833,
+          "starts": 86472897,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 833,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.07186207911344605,
+          "max_difference": 1.707661789751569e-14,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 833,
+          "starts": 86472897,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 833,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.2821321954695549,
+          "max_difference": 3.174682738915635e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 833,
+          "starts": 86472897,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 833,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.1980850640566522,
+          "max_difference": 1.3627987627273797e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 325,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "6dd9b36f455c5977e8506d0f9d1a68a9f7f68487a8529cb3dc26f9f6758da7c6",
+      "lags": [
+        [
+          -723872,
+          -723071
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 887360,
+        "sha": "64ee738cec6d12e457c3ed62b3ea0f4dda35b94756302027c598564e2411bf3b"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -723872,
+            -723071
+          ],
+          "starts": 115895889,
+          "finite_region": {
+            "starts": 115895889,
+            "direct_checks": 1230,
+            "refinements": 107,
+            "max_upper_per_lead": [
+              0.9931288781533287,
+              0.8464315494844298,
+              0.4829448700445729
+            ],
+            "max_direct_difference": 2.9934750163385093e-07,
+            "not_excluded_single": 482,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -723872,
+            -723071
+          ],
+          "starts": 115895889,
+          "finite_region": {
+            "starts": 115895889,
+            "direct_checks": 1230,
+            "refinements": 107,
+            "max_upper_per_lead": [
+              0.9721426528347061,
+              0.8464315494844298,
+              0.45165340397412646
+            ],
+            "max_direct_difference": 3.043995116663867e-07,
+            "not_excluded_single": 377,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 801,
+          "starts": 115895889,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.07354698943287367,
+          "max_difference": 2.7651492207070305e-14,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 115895889,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.2427152159546113,
+          "max_difference": 6.893097204141441e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 115895889,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.2066086994786367,
+          "max_difference": 1.582067810090848e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 328,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "55e0acf3dfd94a8c7a31fb6f468b0dde6a54b7abc6b41b6947eac07f8cb41628",
+      "lags": [
+        [
+          -794528,
+          -793727
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 915040,
+        "sha": "3bef5c1dfeb8a41ae09e3ef9f626f44b535ecbabc30201adbbdeb20cb75807d4"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -794528,
+            -793727
+          ],
+          "starts": 81472113,
+          "finite_region": {
+            "starts": 81472113,
+            "direct_checks": 639,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.8017040237506046,
+              0.817734933952802,
+              0.46418516622845074
+            ],
+            "max_direct_difference": 9.784032022064348e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 328,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "6dd9b36f455c5977e8506d0f9d1a68a9f7f68487a8529cb3dc26f9f6758da7c6",
+      "lags": [
+        [
+          -753824,
+          -752927
+        ]
+      ],
+      "n": 897,
+      "occurrences": 3845,
+      "query": {
+        "width": 915040,
+        "sha": "3bef5c1dfeb8a41ae09e3ef9f626f44b535ecbabc30201adbbdeb20cb75807d4"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -753824,
+            -752927
+          ],
+          "starts": 127791105,
+          "finite_region": {
+            "starts": 127791105,
+            "direct_checks": 894,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.7433400699341848,
+              0.8199548644071504,
+              0.4718373066614082
+            ],
+            "max_direct_difference": 9.091249146553348e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 330,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "55e0acf3dfd94a8c7a31fb6f468b0dde6a54b7abc6b41b6947eac07f8cb41628",
+      "lags": [
+        [
+          -569536,
+          -568511
+        ]
+      ],
+      "n": 1025,
+      "occurrences": 6921,
+      "query": {
+        "width": 759200,
+        "sha": "ce6ca78bb54c3fd75a0012413961a02b0536d3b41e057364253f89634395f214"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -569536,
+            -568511
+          ],
+          "starts": 175251425,
+          "finite_region": {
+            "starts": 175251425,
+            "direct_checks": 1074,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.7474133778024571,
+              0.7871028707083686,
+              0.936683583305537
+            ],
+            "max_direct_difference": 1.1115183326526612e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 334,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "6dd9b36f455c5977e8506d0f9d1a68a9f7f68487a8529cb3dc26f9f6758da7c6",
+      "lags": [
+        [
+          -829152,
+          -828287
+        ]
+      ],
+      "n": 865,
+      "occurrences": 3076,
+      "query": {
+        "width": 982880,
+        "sha": "a8646be5c5d4080ac8f6251972b329f9df041944045ad2ab8b74594a95cf2609"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -829152,
+            -828287
+          ],
+          "starts": 116741265,
+          "finite_region": {
+            "starts": 116741265,
+            "direct_checks": 849,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.9163505264927406,
+              0.8988491560199157,
+              0.5786775978762119
+            ],
+            "max_direct_difference": 5.277166560298252e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 337,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "6dd9b36f455c5977e8506d0f9d1a68a9f7f68487a8529cb3dc26f9f6758da7c6",
+      "lags": [
+        [
+          -624512,
+          -623679
+        ]
+      ],
+      "n": 833,
+      "occurrences": 2307,
+      "query": {
+        "width": 835840,
+        "sha": "7dbb34f1440749904e40aedd713bd3b7ee40d47266b3b4fb99af5292faffa80b"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -624512,
+            -623679
+          ],
+          "starts": 160389985,
+          "finite_region": {
+            "starts": 160389985,
+            "direct_checks": 1449,
+            "refinements": 80,
+            "max_upper_per_lead": [
+              0.893157706721682,
+              0.8678930475568118,
+              0.9906785730678839
+            ],
+            "max_direct_difference": 4.7351810326251575e-07,
+            "not_excluded_single": 728,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -624512,
+            -623679
+          ],
+          "starts": 160389985,
+          "finite_region": {
+            "starts": 160389985,
+            "direct_checks": 1422,
+            "refinements": 71,
+            "max_upper_per_lead": [
+              0.882335958489573,
+              0.8677795214766246,
+              0.9869368491585854
+            ],
+            "max_direct_difference": 8.518790858211278e-07,
+            "not_excluded_single": 721,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 833,
+          "starts": 160389985,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 833,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.05224885479817328,
+          "max_difference": 1.8596235662471372e-15,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 833,
+          "starts": 160389985,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 833,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.3090641553737818,
+          "max_difference": 7.042283423075446e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 833,
+          "starts": 160389985,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 833,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.2198478118330172,
+          "max_difference": 5.203337760661952e-13,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 338,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "55e0acf3dfd94a8c7a31fb6f468b0dde6a54b7abc6b41b6947eac07f8cb41628",
+      "lags": [
+        [
+          -599584,
+          -598591
+        ]
+      ],
+      "n": 993,
+      "occurrences": 6152,
+      "query": {
+        "width": 811584,
+        "sha": "1d7c452511cf4d193d021c7dfbce36a3b60a0490d794425adc8d06931fbe44df"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -599584,
+            -598591
+          ],
+          "starts": 191943921,
+          "finite_region": {
+            "starts": 191943921,
+            "direct_checks": 1212,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.8433992635173564,
+              0.9296631325797563,
+              0.8716118543549594
+            ],
+            "max_direct_difference": 1.0781148566951781e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 344,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "55e0acf3dfd94a8c7a31fb6f468b0dde6a54b7abc6b41b6947eac07f8cb41628",
+      "lags": [
+        [
+          -663968,
+          -663167
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 872960,
+        "sha": "c9f0adb9e56449e5e0c9dadafb7f460b06f1a605b6ad3823f572017ecdbedf5b"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -663968,
+            -663167
+          ],
+          "starts": 152344593,
+          "finite_region": {
+            "starts": 152344593,
+            "direct_checks": 1335,
+            "refinements": 47,
+            "max_upper_per_lead": [
+              0.9958433952704733,
+              0.9296084560464646,
+              0.837585149053795
+            ],
+            "max_direct_difference": 1.1828527220203444e-07,
+            "not_excluded_single": 775,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -663968,
+            -663167
+          ],
+          "starts": 152344593,
+          "finite_region": {
+            "starts": 152344593,
+            "direct_checks": 1287,
+            "refinements": 31,
+            "max_upper_per_lead": [
+              0.9952367329331826,
+              0.9280386993237658,
+              0.8353346933665976
+            ],
+            "max_direct_difference": 2.0103574278201863e-07,
+            "not_excluded_single": 774,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 801,
+          "starts": 152344593,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.09481902057063507,
+          "max_difference": 1.186550857568136e-14,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 152344593,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.32141051534267917,
+          "max_difference": 4.188316360398403e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 152344593,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.12105724064196807,
+          "max_difference": 2.105260410445453e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 351,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "55e0acf3dfd94a8c7a31fb6f468b0dde6a54b7abc6b41b6947eac07f8cb41628",
+      "lags": [
+        [
+          -624864,
+          -623935
+        ]
+      ],
+      "n": 929,
+      "occurrences": 4614,
+      "query": {
+        "width": 834240,
+        "sha": "6567e2722c408ba66702b68995072f949efefa944e77ded8ce135ca605495933"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -624864,
+            -623935
+          ],
+          "starts": 177105489,
+          "finite_region": {
+            "starts": 177105489,
+            "direct_checks": 1197,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.7592526370797987,
+              0.8029172612298245,
+              0.5944284837262286
+            ],
+            "max_direct_difference": 1.1765405107111437e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 360,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "55e0acf3dfd94a8c7a31fb6f468b0dde6a54b7abc6b41b6947eac07f8cb41628",
+      "lags": [
+        [
+          -690528,
+          -689759
+        ]
+      ],
+      "n": 769,
+      "occurrences": 769,
+      "query": {
+        "width": 884160,
+        "sha": "45ebe93638c30ea937bf4758c29cc8ada3247f016e57ef710af75dff872271cc"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -690528,
+            -689759
+          ],
+          "starts": 134434273,
+          "finite_region": {
+            "starts": 134434273,
+            "direct_checks": 1269,
+            "refinements": 57,
+            "max_upper_per_lead": [
+              0.9891698406907367,
+              0.8281686414218471,
+              0.9144638261116139
+            ],
+            "max_direct_difference": 1.5519847074152437e-07,
+            "not_excluded_single": 745,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -690528,
+            -689759
+          ],
+          "starts": 134434273,
+          "finite_region": {
+            "starts": 134434273,
+            "direct_checks": 1227,
+            "refinements": 43,
+            "max_upper_per_lead": [
+              0.9793898632703072,
+              0.8281686414218471,
+              0.9272284874450981
+            ],
+            "max_direct_difference": 4.683252666311168e-06,
+            "not_excluded_single": 717,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 769,
+          "starts": 134434273,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.23129899392099146,
+          "max_difference": 3.838596107641479e-14,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 769,
+          "starts": 134434273,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.34091586460619233,
+          "max_difference": 1.865174681370263e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 769,
+          "starts": 134434273,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 769,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.3273121743345824,
+          "max_difference": 4.057865155004947e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "ordinal": 364,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "55e0acf3dfd94a8c7a31fb6f468b0dde6a54b7abc6b41b6947eac07f8cb41628",
+      "lags": [
+        [
+          -642144,
+          -641343
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 754560,
+        "sha": "766ad5a2ef4fb93847d2b35dad566a2d753ee0808f7ebb7cf8ae5b78c0c9e431"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -642144,
+            -641343
+          ],
+          "starts": 74987217,
+          "finite_region": {
+            "starts": 74987217,
+            "direct_checks": 1107,
+            "refinements": 173,
+            "max_upper_per_lead": [
+              0.9680722399790892,
+              0.9368750781193197,
+              0.7927446888949488
+            ],
+            "max_direct_difference": 2.8133258481166656e-07,
+            "not_excluded_single": 58,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -642144,
+            -641343
+          ],
+          "starts": 74987217,
+          "finite_region": {
+            "starts": 74987217,
+            "direct_checks": 588,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.9337862491912392,
+              0.9368750781193197,
+              0.7614704425160171
+            ],
+            "max_direct_difference": 2.8133258481166656e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 801,
+          "starts": 74987217,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.14056913213980574,
+          "max_difference": 5.467848396278896e-15,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 74987217,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.2700366885060059,
+          "max_difference": 1.1474154959500993e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 74987217,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.1869288928650793,
+          "max_difference": 1.784683512084939e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "ordinal": 390,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "7675b94bf43244b2de77807c162a75f41fdcef5f61f398ea8cd75ad079685ddd",
+      "lags": [
+        [
+          -681824,
+          -681023
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 866080,
+        "sha": "4c101b9c3cdf35fd6337cf15905a398d2bb9cddbe31666849463d409baf2615c"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -681824,
+            -681023
+          ],
+          "starts": 132531057,
+          "finite_region": {
+            "starts": 132531057,
+            "direct_checks": 1038,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.4544556575773594,
+              0.6778229302214152,
+              0.6701829417229611
+            ],
+            "max_direct_difference": 6.713236097577457e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "ordinal": 447,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "69719cf08030de62fc5bca8cd8e695e66679bb8fdcea98e0ba2875152c4d27a6",
+      "lags": [
+        [
+          -753248,
+          -752447
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 926720,
+        "sha": "9c84f7bf9732341239817e0c29cf29b67a18974b0bc6b25944bd5391e6d42b65"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -753248,
+            -752447
+          ],
+          "starts": 123893073,
+          "finite_region": {
+            "starts": 123893073,
+            "direct_checks": 2682,
+            "refinements": 570,
+            "max_upper_per_lead": [
+              0.9996663626145937,
+              0.935333272151467,
+              0.6220557143052448
+            ],
+            "max_direct_difference": 2.0056186680189603e-07,
+            "not_excluded_single": 801,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -753248,
+            -752447
+          ],
+          "starts": 123893073,
+          "finite_region": {
+            "starts": 123893073,
+            "direct_checks": 1296,
+            "refinements": 108,
+            "max_upper_per_lead": [
+              0.9995845594317139,
+              0.935333272151467,
+              0.5908849291656894
+            ],
+            "max_direct_difference": 6.199226021130766e-07,
+            "not_excluded_single": 801,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 801,
+          "starts": 123893073,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.07962930264898398,
+          "max_difference": 3.4168501361619974e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 123893073,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.35657657584666996,
+          "max_difference": 8.532063944244328e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 123893073,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.27630191309942115,
+          "max_difference": 2.4202861936828413e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "ordinal": 447,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "7675b94bf43244b2de77807c162a75f41fdcef5f61f398ea8cd75ad079685ddd",
+      "lags": [
+        [
+          -712416,
+          -711519
+        ]
+      ],
+      "n": 897,
+      "occurrences": 3845,
+      "query": {
+        "width": 926720,
+        "sha": "9c84f7bf9732341239817e0c29cf29b67a18974b0bc6b25944bd5391e6d42b65"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -712416,
+            -711519
+          ],
+          "starts": 175411041,
+          "finite_region": {
+            "starts": 175411041,
+            "direct_checks": 2109,
+            "refinements": 294,
+            "max_upper_per_lead": [
+              0.9996223124128893,
+              0.9495041524086725,
+              0.6109503029267166
+            ],
+            "max_direct_difference": 2.0095535877701076e-07,
+            "not_excluded_single": 897,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -712416,
+            -711519
+          ],
+          "starts": 175411041,
+          "finite_region": {
+            "starts": 175411041,
+            "direct_checks": 1782,
+            "refinements": 185,
+            "max_upper_per_lead": [
+              0.9995842565528249,
+              0.9492294076487656,
+              0.5771889452954277
+            ],
+            "max_direct_difference": 2.741943056425167e-07,
+            "not_excluded_single": 897,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 897,
+          "starts": 175411041,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 897,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.10343160233967623,
+          "max_difference": 3.1360469776586797e-12,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 897,
+          "starts": 175411041,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 897,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.3555024536760038,
+          "max_difference": 1.0965672814222671e-12,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 897,
+          "starts": 175411041,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 897,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.2141312492650503,
+          "max_difference": 2.8727020762175925e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "ordinal": 499,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "861a387c874ed01c16a2f5de530560d53911e5c822c7879fe13f561cabb43e5b",
+      "lags": [
+        [
+          -683776,
+          -682751
+        ]
+      ],
+      "n": 1025,
+      "occurrences": 6921,
+      "query": {
+        "width": 923136,
+        "sha": "9711df362dcaa8ee561d2261fa5435b6b4bb2cff3451ea7991562d58750451b3"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -683776,
+            -682751
+          ],
+          "starts": 226189825,
+          "finite_region": {
+            "starts": 226189825,
+            "direct_checks": 1392,
+            "refinements": 3,
+            "max_upper_per_lead": [
+              0.6748031904702451,
+              0.9375929026008207,
+              0.89758057775292
+            ],
+            "max_direct_difference": 1.2009637813392704e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "ordinal": 570,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "4516da58ec4f1e7105f3109e16bd6ba296ada16d3de97015965c926466e1768a",
+      "lags": [
+        [
+          -794496,
+          -793503
+        ]
+      ],
+      "n": 993,
+      "occurrences": 6152,
+      "query": {
+        "width": 1034496,
+        "sha": "3be19f6587792b822b0da1cdf734fe4ddf043a4f08c1a3a481005771e97ef255"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -794496,
+            -793503
+          ],
+          "starts": 219747921,
+          "finite_region": {
+            "starts": 219747921,
+            "direct_checks": 1389,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.6545373801251406,
+              0.9462917660972392,
+              0.499463113692161
+            ],
+            "max_direct_difference": 1.288599393023393e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "ordinal": 630,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "6c19c8e4fa58628a7420a5710c4de5bd1b772944d96e9dc8719d6ee1b7b64b73",
+      "lags": [
+        [
+          -592384,
+          -591583
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 779392,
+        "sha": "a1934f86ebb58c142609d4ac3f930e9522b23b3d9d5bc17fe7090ead4ff6f442"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -592384,
+            -591583
+          ],
+          "starts": 134735409,
+          "finite_region": {
+            "starts": 134735409,
+            "direct_checks": 1092,
+            "refinements": 12,
+            "max_upper_per_lead": [
+              0.8808934146152395,
+              0.9483176101457865,
+              0.6500720699732826
+            ],
+            "max_direct_difference": 1.612897617270237e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "ordinal": 671,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "96e29903b4cb5cd9084aeaefee116d84d0953173c8e4f169d8dfccc5568169a9",
+      "lags": [
+        [
+          -785472,
+          -784575
+        ]
+      ],
+      "n": 897,
+      "occurrences": 3845,
+      "query": {
+        "width": 942208,
+        "sha": "529c1ac140b52fc59bef380cd4d33bed600ad94e23d048896596e8d2466b1725"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -785472,
+            -784575
+          ],
+          "starts": 123772545,
+          "finite_region": {
+            "starts": 123772545,
+            "direct_checks": 867,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.5619586628698316,
+              0.6649421155635654,
+              0.7671223980819225
+            ],
+            "max_direct_difference": 1.8086605250988708e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "ordinal": 685,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "9c56a5d31ec2475e8211b989f9e956216a76d7cb5af92def81ef4a13182c6e35",
+      "lags": [
+        [
+          -736960,
+          -736127
+        ]
+      ],
+      "n": 833,
+      "occurrences": 2307,
+      "query": {
+        "width": 904704,
+        "sha": "3785771a586d9e196130603ecd3cc6b961987a71db979286351fa35062eb0007"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -736960,
+            -736127
+          ],
+          "starts": 124084513,
+          "finite_region": {
+            "starts": 124084513,
+            "direct_checks": 957,
+            "refinements": 7,
+            "max_upper_per_lead": [
+              0.6920792013489673,
+              0.9417577459731086,
+              0.761116086960557
+            ],
+            "max_direct_difference": 1.6379306842090324e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "ordinal": 685,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "96e29903b4cb5cd9084aeaefee116d84d0953173c8e4f169d8dfccc5568169a9",
+      "lags": [
+        [
+          -696256,
+          -695391
+        ]
+      ],
+      "n": 865,
+      "occurrences": 3076,
+      "query": {
+        "width": 904704,
+        "sha": "3785771a586d9e196130603ecd3cc6b961987a71db979286351fa35062eb0007"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -696256,
+            -695391
+          ],
+          "starts": 164074065,
+          "finite_region": {
+            "starts": 164074065,
+            "direct_checks": 1218,
+            "refinements": 9,
+            "max_upper_per_lead": [
+              0.6827220121079105,
+              0.9394782457242977,
+              0.7610405541665232
+            ],
+            "max_direct_difference": 3.3065076601723753e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 11,
+      "ordinal": 705,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "8d8088b83d2a9df593e73cea15af77025ea13612d3f88b5932bc50279aa97ca8",
+      "lags": [
+        [
+          -630464,
+          -629567
+        ]
+      ],
+      "n": 897,
+      "occurrences": 3845,
+      "query": {
+        "width": 842240,
+        "sha": "b50ecea49ecbdffadfa5464f0021d4cbcb116299005524f285fa0a44e39ccfb9"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -630464,
+            -629567
+          ],
+          "starts": 173143425,
+          "finite_region": {
+            "starts": 173143425,
+            "direct_checks": 1218,
+            "refinements": 2,
+            "max_upper_per_lead": [
+              0.9388097686518563,
+              0.9447236121129,
+              0.9376982001225543
+            ],
+            "max_direct_difference": 7.357730136096918e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "ordinal": 791,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "a8f719e42535c19cce02a3ad0837fff51a87720e1f04070d7cdd3657182a0af2",
+      "lags": [
+        [
+          -760352,
+          -759487
+        ]
+      ],
+      "n": 865,
+      "occurrences": 3076,
+      "query": {
+        "width": 910592,
+        "sha": "f0bce1a18b5c69b95f08a6aeb7c6af43cdbe7ea234d00d3c49cd063d27b0e8be"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -760352,
+            -759487
+          ],
+          "starts": 113724145,
+          "finite_region": {
+            "starts": 113724145,
+            "direct_checks": 825,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.9368332607999044,
+              0.8934803414408056,
+              0.8283363766842247
+            ],
+            "max_direct_difference": 1.2656836832769525e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "ordinal": 806,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "a8f719e42535c19cce02a3ad0837fff51a87720e1f04070d7cdd3657182a0af2",
+      "lags": [
+        [
+          -591552,
+          -590655
+        ]
+      ],
+      "n": 897,
+      "occurrences": 3845,
+      "query": {
+        "width": 811776,
+        "sha": "34488d28182a5632066a0425198c00f709735a189e1626398daf0d1db81d5690"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -591552,
+            -590655
+          ],
+          "starts": 180721281,
+          "finite_region": {
+            "starts": 180721281,
+            "direct_checks": 1263,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.547427846734503,
+              0.8415286378127761,
+              0.612805203432091
+            ],
+            "max_direct_difference": 1.2632397913825422e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "ordinal": 816,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "1eba9f09d1c3ed5a360c6415a8f9a654ba1d1b37b342bb8f34d5c3832b303cbf",
+      "lags": [
+        [
+          -735648,
+          -734879
+        ]
+      ],
+      "n": 769,
+      "occurrences": 769,
+      "query": {
+        "width": 917888,
+        "sha": "8bcce5241b2185004b0d3fcd40c5fae33d6154258bbef931ba519a55c1a2cfa9"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -735648,
+            -734879
+          ],
+          "starts": 125673825,
+          "finite_region": {
+            "starts": 125673825,
+            "direct_checks": 1026,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.5382667843468959,
+              0.8805152572535959,
+              0.7777862083653605
+            ],
+            "max_direct_difference": 1.1906481771351007e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "ordinal": 852,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "1375600f3d4de5f69138c0d05c350a8d736c08902016797ccc5212a575f80af2",
+      "lags": [
+        [
+          -802176,
+          -801151
+        ]
+      ],
+      "n": 1025,
+      "occurrences": 6921,
+      "query": {
+        "width": 983424,
+        "sha": "a6c3c1cb08348892ebf76acb35afaa9325a8e7a5c8c9eee6d11de9178697b6ff"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -802176,
+            -801151
+          ],
+          "starts": 166625025,
+          "finite_region": {
+            "starts": 166625025,
+            "direct_checks": 1077,
+            "refinements": 19,
+            "max_upper_per_lead": [
+              0.8983796220148651,
+              0.938087629159621,
+              0.674583149080832
+            ],
+            "max_direct_difference": 2.1506346140759414e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "ordinal": 852,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "881351418f970ba4566e648c7ee3c36c2e398f7e139e1336c1f732fba09dbc7b",
+      "lags": [
+        [
+          -761408,
+          -760479
+        ]
+      ],
+      "n": 929,
+      "occurrences": 4614,
+      "query": {
+        "width": 983424,
+        "sha": "a6c3c1cb08348892ebf76acb35afaa9325a8e7a5c8c9eee6d11de9178697b6ff"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -761408,
+            -760479
+          ],
+          "starts": 188848049,
+          "finite_region": {
+            "starts": 188848049,
+            "direct_checks": 1323,
+            "refinements": 16,
+            "max_upper_per_lead": [
+              0.8672541919518734,
+              0.9384547604913346,
+              0.779406931654575
+            ],
+            "max_direct_difference": 2.014464758268164e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "ordinal": 872,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "881351418f970ba4566e648c7ee3c36c2e398f7e139e1336c1f732fba09dbc7b",
+      "lags": [
+        [
+          -641184,
+          -640383
+        ]
+      ],
+      "n": 801,
+      "occurrences": 1538,
+      "query": {
+        "width": 858496,
+        "sha": "3a536d4aef727515fd6802253438b7e4aa5370d6162f2afd13dd89132b4a003d"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -641184,
+            -640383
+          ],
+          "starts": 159008913,
+          "finite_region": {
+            "starts": 159008913,
+            "direct_checks": 1470,
+            "refinements": 75,
+            "max_upper_per_lead": [
+              0.9532434818250278,
+              0.9293976328375526,
+              0.6539713331323751
+            ],
+            "max_direct_difference": 2.652660233068427e-07,
+            "not_excluded_single": 1,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "diagnostic_bound": [
+        {
+          "limits": [
+            -641184,
+            -640383
+          ],
+          "starts": 159008913,
+          "finite_region": {
+            "starts": 159008913,
+            "direct_checks": 1452,
+            "refinements": 69,
+            "max_upper_per_lead": [
+              0.9498831131067371,
+              0.9283559409577993,
+              0.6475609412480259
+            ],
+            "max_direct_difference": 2.713294368836272e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ],
+      "measured": [
+        {
+          "lags": 801,
+          "starts": 159008913,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.08608376878815294,
+          "max_difference": 9.832412661836543e-15,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 159008913,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.2858609844789065,
+          "max_difference": 2.1738166822160565e-13,
+          "lags_at_least_095": 0
+        },
+        {
+          "lags": 801,
+          "starts": 159008913,
+          "flat": 0,
+          "entirely_flat_lags": 0,
+          "directly_rechecked": 801,
+          "low_variance_recalculated": 0,
+          "max_abs_direct": 0.23653651309936352,
+          "max_difference": 2.3703261575747092e-14,
+          "lags_at_least_095": 0
+        }
+      ]
+    },
+    {
+      "batch": 14,
+      "ordinal": 954,
+      "source": "PHYSIONET_2018",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "32c454ddbdfca1af1f0ceb80ccc1f7c1ef498659258266dc1f6863cae595743d",
+      "lags": [
+        [
+          -797408,
+          -796639
+        ]
+      ],
+      "n": 769,
+      "occurrences": 769,
+      "query": {
+        "width": 902656,
+        "sha": "2202b8cb82559c35db1dda1e0c5ae3d6c2b5d56119513d14bb0a7b7ce553ebdc"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -797408,
+            -796639
+          ],
+          "starts": 66466977,
+          "finite_region": {
+            "starts": 66466977,
+            "direct_checks": 546,
+            "refinements": 1,
+            "max_upper_per_lead": [
+              0.6562693630224045,
+              0.9473737930940712,
+              0.5060746111786054
+            ],
+            "max_direct_difference": 2.1123852916166141e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 16,
+      "ordinal": 1039,
+      "source": "PSG_AUDIO",
+      "reference": [
+        "PSG_IPA",
+        "SN1_SleepStages"
+      ],
+      "receipt_sha256": "2187146c67f03bcd229adffff31c4aa7c0e9feaaca4bf2ff6c7246ed16b016bc",
+      "lags": [
+        [
+          -475136,
+          -474079
+        ]
+      ],
+      "n": 1057,
+      "occurrences": 7690,
+      "query": {
+        "width": 717248,
+        "sha": "f3f6f945a11c8739ed4d06641fe48c919bdc044c1c7899b846292a0028115a53"
+      },
+      "ref": {
+        "width": 865344,
+        "sha": "14a2ba88d17a877a5505599a9e0dea53c13447a9bbfe12199643ba5ec5100e3d"
+      },
+      "standard": [
+        {
+          "limits": [
+            -475136,
+            -474079
+          ],
+          "starts": 236177137,
+          "finite_region": {
+            "starts": 236177137,
+            "direct_checks": 1401,
+            "refinements": 0,
+            "max_upper_per_lead": [
+              0.8022788555776295,
+              0.8308056440020913,
+              0.5313945204482878
+            ],
+            "max_direct_difference": 6.159662677140965e-08,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 16,
+      "ordinal": 1080,
+      "source": "isleeps_combined",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "5ef9957a20122fb326163a038507c1e9fcd0212782f1598e301dfacfd9342ae5",
+      "lags": [
+        [
+          -658336,
+          -657375
+        ]
+      ],
+      "n": 961,
+      "occurrences": 5383,
+      "query": {
+        "width": 837184,
+        "sha": "17c6c718765e4ba9ed60ce99c31fb48d905ce534e2913d5f36ee5fcf41de2976"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -658336,
+            -657375
+          ],
+          "starts": 153883969,
+          "finite_region": {
+            "starts": 153883969,
+            "direct_checks": 1032,
+            "refinements": 9,
+            "max_upper_per_lead": [
+              0.9411035234766123,
+              0.9362815896160991,
+              0.6939137979853663
+            ],
+            "max_direct_difference": 1.3927871675423198e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    },
+    {
+      "batch": 17,
+      "ordinal": 1100,
+      "source": "isleeps_combined",
+      "reference": [
+        "PSG_IPA",
+        "SN4_LimbMovements"
+      ],
+      "receipt_sha256": "25c4c40141e52d7faa47fbddb480373ae03c9a6c8a4e8ba6d1d48c3f8265ab97",
+      "lags": [
+        [
+          -701344,
+          -700479
+        ]
+      ],
+      "n": 865,
+      "occurrences": 3076,
+      "query": {
+        "width": 865280,
+        "sha": "5e9de35e7796e11922d1e3bba33b0f5900a48be5060494cf50cc78cbb73f19b5"
+      },
+      "ref": {
+        "width": 812192,
+        "sha": "5aa813d1ef9dd95d09b9534624a7c66ee14796b944670795a3e7064ca6034d2e"
+      },
+      "standard": [
+        {
+          "limits": [
+            -701344,
+            -700479
+          ],
+          "starts": 125571185,
+          "finite_region": {
+            "starts": 125571185,
+            "direct_checks": 1071,
+            "refinements": 53,
+            "max_upper_per_lead": [
+              0.404098386985346,
+              0.9489906930973359,
+              0.4074280318361374
+            ],
+            "max_direct_difference": 1.2472219189374467e-07,
+            "not_excluded_single": 0,
+            "not_excluded_double": 0
+          },
+          "edge": null
+        }
+      ]
+    }
+  ]
+}
