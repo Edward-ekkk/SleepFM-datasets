@@ -1,6 +1,6 @@
 {
   "schema": "broad_collection_two_tiers_v1",
-  "updated_date": "2026-12-15",
+  "updated_date": "2026-12-16",
   "objective": "持续搜集与睡眠呼吸及真实采集条件研究有关的数据来源，不限于 GitHub，覆盖论文附件、机构仓库和公开数据平台。保留此前因通道、标签、时长、质量、人群、时间对齐或访问条件不满足而排除的来源；分为完全符合当前 TimeBase 模型标准和部分符合两个目录。每个数据集/候选来源单独提供 README，记录来源、采集条件、通道、标签、时钟、原始记录数、有效时长和监督窗口、去重、读取方式、许可、现有用途与缺项。可合法公开取得且有明确研究用途的部分模态数据也允许抽样、下载和适配，不再只因未达到完整训练门槛而从目录丢弃。访问受限或资质未满足的来源保留元数据与原因，不绕过条件或再分发受限原件。完全符合类须逐记录完成四个实测通道、人工事件时间轴、完整性、质量/时长、实际模型读取及完整训练集去重的核验；既有训练门槛不降低。来源不等于原始夜，镜像、评分者、传感器版本和窗口不重复计样本；保留每一原始夜的状态。继续服务于冻结 TimeBase 在不同设备、气流传感器及真实缺损条件下的验证，按条件、来源和可评范围报告结果。2,000 条无需新申请即可下载的独立成人事件监督原始记录仍为次要严格目标，部分符合和仅线索不计入；新增采集、既有修复、归档恢复与严格准入分开统计。",
   "tasks": [
     {
@@ -24,20 +24,20 @@
     {
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
-      "action": "不重复本批已查的仅论文、工具及镜像。优先寻找无需申请的成人 PSG 波形和人工事件文件，追查多语言临床数据存储库、设备研究的独立公开文件目录及论文关联的新版本。先看介绍，再看原件和标注能否配对。优先同夜鼻压及热敏、胸腹双带、血氧和实测掉线或削顶。未取得波形的研究仅作部分材料。",
-      "evidence": "round110/README.md"
+      "action": "继续寻找免申请的成人 PSG 与人工呼吸事件文件，优先临床论文公开数据、国家或机构数据平台、设备对照研究。先看采集和标注说明，再看能否公开配对。重点是同夜鼻压和热敏、独立胸腹带及血氧、真实缺损或持续饱和。区分导出触顶和确认的设备故障。已查的申请入口、工具、镜像与格式说明仅在出现新的公开下载或说明时再查。",
+      "evidence": "round111/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
-      "action": "不重复本批已查的仅论文、工具及镜像。优先寻找无需申请的成人 PSG 波形和人工事件文件，追查多语言临床数据存储库、设备研究的独立公开文件目录及论文关联的新版本。先看介绍，再看原件和标注能否配对。优先同夜鼻压及热敏、胸腹双带、血氧和实测掉线或削顶。未取得波形的研究仅作部分材料。",
-      "evidence": "round110/README.md"
+      "action": "继续寻找免申请的成人 PSG 与人工呼吸事件文件，优先临床论文公开数据、国家或机构数据平台、设备对照研究。先看采集和标注说明，再看能否公开配对。重点是同夜鼻压和热敏、独立胸腹带及血氧、真实缺损或持续饱和。区分导出触顶和确认的设备故障。已查的申请入口、工具、镜像与格式说明仅在出现新的公开下载或说明时再查。",
+      "evidence": "round111/README.md"
     },
     {
       "id": "close_full_admission_audit",
       "status": "RUNNING",
-      "action": "继续核对第 13–17 组。反向复核第 1、2、4–17 组。签收后合并不同键告警和参考侧未决时移。保留土耳其 33 条文件的身份、人工事件和时钟未决项。不降低质量要求。",
-      "latest_evidence": "round110/README.md",
+      "action": "对第 16、17 组分别核对独立结果、同键对照和参考缺口。继续第 2、4–17 组反向复核。分开列出不同键告警和缺两路信号的比较。保留土耳其 33 条文件的身份、人工事件和时钟未决项。完整审查前保持原准入标准。",
+      "latest_evidence": "round111/README.md",
       "thermal_progress": "round106/thermal_full.json"
     },
     {
@@ -59,18 +59,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round110/SUMMARY.json",
+  "current_round": "round111/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round110/SUMMARY.json",
+  "latest_completed_round": "round111/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "不重复本批已查的仅论文、工具及镜像。优先寻找无需申请的成人 PSG 波形和人工事件文件，追查多语言临床数据存储库、设备研究的独立公开文件目录及论文关联的新版本。先看介绍，再看原件和标注能否配对。优先同夜鼻压及热敏、胸腹双带、血氧和实测掉线或削顶。未取得波形的研究仅作部分材料。",
+      "action": "继续寻找免申请的成人 PSG 与人工呼吸事件文件，优先临床论文公开数据、国家或机构数据平台、设备对照研究。先看采集和标注说明，再看能否公开配对。重点是同夜鼻压和热敏、独立胸腹带及血氧、真实缺损或持续饱和。区分导出触顶和确认的设备故障。已查的申请入口、工具、镜像与格式说明仅在出现新的公开下载或说明时再查。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round110/README.md",
+      "latest_evidence": "round111/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -90,21 +90,23 @@
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round110/next.json",
+      "clinical_next": "round111/next.json",
       "publication_file_queue": "round101/queue.json",
       "publication_file_check": "round102/attachment_inventory.json",
       "publication_primary_unanswered": 0,
       "publication_primary_unavailable": 17,
       "latest_paper_screen": "round110/search.json",
       "latest_doi_check": "round110/search.json",
-      "latest_release_check": "round110/bundles.json"
+      "latest_release_check": "round110/bundles.json",
+      "latest_provider_check": "round111/sources.json",
+      "latest_quality_sensitivity": "round111/quality.json"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "不重复本批已查的仅论文、工具及镜像。优先寻找无需申请的成人 PSG 波形和人工事件文件，追查多语言临床数据存储库、设备研究的独立公开文件目录及论文关联的新版本。先看介绍，再看原件和标注能否配对。优先同夜鼻压及热敏、胸腹双带、血氧和实测掉线或削顶。未取得波形的研究仅作部分材料。",
-      "latest_evidence": "round110/README.md",
+      "action": "继续寻找免申请的成人 PSG 与人工呼吸事件文件，优先临床论文公开数据、国家或机构数据平台、设备对照研究。先看采集和标注说明，再看能否公开配对。重点是同夜鼻压和热敏、独立胸腹带及血氧、真实缺损或持续饱和。区分导出触顶和确认的设备故障。已查的申请入口、工具、镜像与格式说明仅在出现新的公开下载或说明时再查。",
+      "latest_evidence": "round111/README.md",
       "source_sensor_reference": "round072/README.md",
       "latest_attachment_check": "round110/downloads.json",
       "screening_queries": "round102/osf.json",
@@ -116,21 +118,23 @@
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round110/next.json",
+      "clinical_next": "round111/next.json",
       "publication_file_queue": "round101/queue.json",
       "publication_file_check": "round102/attachment_inventory.json",
       "publication_primary_unanswered": 0,
       "publication_primary_unavailable": 17,
       "latest_paper_screen": "round110/search.json",
       "latest_doi_check": "round110/search.json",
-      "latest_release_check": "round110/bundles.json"
+      "latest_release_check": "round110/bundles.json",
+      "latest_provider_check": "round111/sources.json",
+      "latest_quality_sensitivity": "round111/quality.json"
     },
     {
       "priority": 3,
       "source": "TRAINING_REFERENCE_DEDUP",
       "status": "RUNNING",
-      "action": "继续核对第 13–17 组。反向复核第 1、2、4–17 组。签收后合并不同键告警和参考侧未决时移。保留土耳其 33 条文件的身份、人工事件和时钟未决项。不降低质量要求。",
-      "latest_evidence": "round110/README.md",
+      "action": "对第 16、17 组分别核对独立结果、同键对照和参考缺口。继续第 2、4–17 组反向复核。分开列出不同键告警和缺两路信号的比较。保留土耳其 33 条文件的身份、人工事件和时钟未决项。完整审查前保持原准入标准。",
+      "latest_evidence": "round111/README.md",
       "first_batch_query_queries_verified": 64,
       "first_batch_held_conversion_inputs": [],
       "first_batch_two_apsaa_peak_pairs_still_held": 0,
@@ -164,11 +168,11 @@
       "thermal_probe": "round103/thermal_probe.json",
       "training_dedup_completed": false,
       "thermal_progress": "round106/thermal_full.json",
-      "public_progress": "round107/audit.json",
+      "public_progress": "round111/SUMMARY.json",
       "thermal_replay_completed": true,
       "polarity_recheck": "round106/alternate_polarity.py",
       "distinct_key_alerts": "round107/review.json",
-      "ordinal_ledger": "round110/progress.csv",
+      "ordinal_ledger": "round111/progress.csv",
       "reference_gaps": "round107/gaps.json",
       "turkish_cross_check": "round107/cross_check.json",
       "polarity_controls": "round107/controls.json",
@@ -177,7 +181,9 @@
       "public_batch_10_11": "round109/checks.json",
       "feature_pilot_rescore": "round109/rescore.json",
       "public_batch_12": "round110/checks.json",
-      "public_batch_11_repeat": "round110/repeat11.json"
+      "public_batch_11_repeat": "round110/repeat11.json",
+      "public_batch_13_15": "round111/checks.json",
+      "polarity_batch_1": "round111/polarity.json"
     },
     {
       "priority": 4,
@@ -209,7 +215,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round110/SUMMARY.json",
+  "latest_checkpoint": "round111/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

@@ -1,5 +1,9 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## [第 111 批核对](../../catalog/two_tier/round111/README.md)
+
+复查 31 份 EDF、93 路原生采样值、31 份四路输入和 31 份计划。原计划有 72,272 个有标签窗口。试算排除任何触及数字上下限的输入会损失 13,140 个，仅排除持续至少 1 秒的触顶段会损失 201 个。尚无证据把所有短触顶都归为设备削顶。模型和原计划不变。[逐条对照](../../catalog/two_tier/round111/impact.csv) · [读取程序](../../catalog/two_tier/round111/endpoint_audit.py) 本批未新增严格准入记录。
+
 ## [第 109 批复核](../../catalog/two_tier/round109/README.md)
 
 在 24 条补充方法试验中，192,116 个时移原位置的参考端存在平直信号。固定时移并改用其他可比较起点后，均未触发告警。此项仅为方法试验。31 条作为正式查询的原始记录仍未纳入首轮已核计数。本批未新增严格准入记录。

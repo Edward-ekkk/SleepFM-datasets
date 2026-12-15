@@ -1,5 +1,9 @@
 # AI-Hub self-administered sleep test data
 
+## [第 111 批核对](../../catalog/two_tier/round111/README.md)
+
+[官方说明](https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71400)列出 1,142 份体动、心电和睡眠声音检查。配套 PSG 结果可在检查前后六个月内取得，不能认作同夜人工事件。仅符合国籍条件的人员可申请。另见[实验室 PSG 项目](../AIHUB_PSG_EMBLA_NOX_210/README.md)。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

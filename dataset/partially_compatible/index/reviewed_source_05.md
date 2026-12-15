@@ -4,6 +4,7 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [韩国 AI Hub 的 Embla 与 Nox 睡眠检查](../AIHUB_PSG_EMBLA_NOX_210/README.md) | 仅开放给符合国籍条件的申请人。无法免申请取得原始波形和配套标注。 |
 | [低成本应变式胸带的呼吸努力和睡姿测量](../STRAIN_GAUGE_CHEST_BELT_2026/README.md) | 低成本应变式胸带与体位检测方法，未见可取的四路整夜信号及事件评分。 |
 | [Johns Hopkins 同步 WatchPAT 与 Embla 双气流 PSG](../JHU_EMBLA_WATCHPAT_SYNC/README.md) | 采集配置与人工事件方向匹配，未找到免申请逐夜材料。 |
 | [中国成人问卷筛查模型与 4,036 人 PSG 研究](../CN_GBM_SCREEN_PSG4036/README.md) | 论文研究规模大，尚未核实公开下载地址及开放文件范围。 |
