@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 190,
+  "source_count": 198,
   "entry_counts": {
-    "original_file": 77,
-    "published_attachment": 84,
-    "processed_file": 24,
+    "original_file": 79,
+    "published_attachment": 87,
+    "processed_file": 27,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 162,
+  "preferred_urls_not_previously_in_source_readme": 170,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -5076,6 +5076,484 @@
       "other_checked_links": [],
       "provider_reference": "https://doi.org/10.1007/s11325-026-03721-z",
       "project_pointer": "dataset/catalog/two_tier/round099/search.json"
+    },
+    {
+      "source_id": "ZENODO_7822289_PSG",
+      "readme": "dataset/partially_compatible/ZENODO_7822289_PSG/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "土耳其睡眠呼吸研究的两组 PSG 与 ProFusion XML",
+      "url": "https://zenodo.org/api/records/7822289/files/CSA%20patients%20edf%20data.rar/content",
+      "access_check": {
+        "status": 206,
+        "format": "RAR",
+        "bytes": 1048576,
+        "first_byte": 0,
+        "last_byte": 1048575,
+        "sha256_range": "b8c2d5ecd1119a661e9ce7bd97673fda8feb1ee42522908dfd4044de7025347b"
+      },
+      "scope": "33 对波形与评分文件，作者摘要为 32 人。身份、评分来源、精确时钟和训练集去重仍待核实。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "OSA patients edf data.rar",
+          "url": "https://zenodo.org/api/records/7822289/files/OSA%20patients%20edf%20data.rar/content",
+          "check": {
+            "status": 206,
+            "format": "RAR",
+            "bytes": 1048576,
+            "first_byte": 0,
+            "last_byte": 1048575,
+            "sha256_range": "3c3127974ecec207026ae185e9b515158ae488ce879f718b557666b4e810d07b"
+          }
+        }
+      ],
+      "provider_reference": "https://zenodo.org/records/7822289",
+      "project_pointer": "dataset/catalog/two_tier/round100/ranges.json"
+    },
+    {
+      "source_id": "KAGGLE_OSASUD_PARQUET",
+      "readme": "dataset/partially_compatible/KAGGLE_OSASUD_PARQUET/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "OSASUD 的 Parquet 镜像",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/osasud_1hz.parquet?datasetVersionNumber=1",
+      "access_check": {
+        "status": 200,
+        "format": "PARQUET",
+        "bytes": 6338669,
+        "sha256_complete": "6a685bac8a65bd52f986ab8d66547f49d73082d7555250f4e54d69c00a8a44b9"
+      },
+      "scope": "与 30 夜原始记录相同，不增加独立夜。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "SCHEMA_REPORT.txt",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/SCHEMA_REPORT.txt?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "TXT",
+            "bytes": 4329,
+            "sha256_complete": "bfa13cdafa4c47da4d0db2936f14406b602c0af6de47c93b8393987084d9969d"
+          }
+        },
+        {
+          "label": "patient_1.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_1.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 11085999,
+            "sha256_complete": "d6bca22df3908f5390924d72bf07979387e4005246f21cd0542cdbaa94248c6c"
+          }
+        },
+        {
+          "label": "patient_2.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_2.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 8910951,
+            "sha256_complete": "fd391049bc386ad46b004b5135dc00d30c22ced6f3905dec184b29dae8a8cc6b"
+          }
+        },
+        {
+          "label": "patient_3.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_3.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 5751875,
+            "sha256_complete": "bb55b10e3d2cbf246439c9bcbfe22ec7ea2321c588346f9f754bce3e0c2fe601"
+          }
+        },
+        {
+          "label": "patient_4.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_4.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 13773969,
+            "sha256_complete": "c3354d186d2519d1fed15d867839de7c6ccb0cefdde59707d310675ea32f2685"
+          }
+        },
+        {
+          "label": "patient_5.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_5.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 15953321,
+            "sha256_complete": "06a06ca292e493a9a973b57806fd80354977fb6dcb987c452bb0de22dd558510"
+          }
+        },
+        {
+          "label": "patient_6.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_6.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 6948195,
+            "sha256_complete": "7781c9e466b37902c8543d8e41cf819111cf615194b700417333fc3bf80343a9"
+          }
+        },
+        {
+          "label": "patient_7.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_7.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14337353,
+            "sha256_complete": "3e0e5a632c95571e1b146144e026e4d149bf1ed227e817e473f297259b68383f"
+          }
+        },
+        {
+          "label": "patient_8.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_8.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 13794162,
+            "sha256_complete": "6efe3d8491982a517423df8ea5733a831eaaa8a2455c5ee835a7a06343f3319e"
+          }
+        },
+        {
+          "label": "patient_9.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_9.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 13815656,
+            "sha256_complete": "09a1b38266f584f0d8af3c6245d20e3b57b206a8a2a2878036f08ef6094169f6"
+          }
+        },
+        {
+          "label": "patient_10.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_10.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 17519458,
+            "sha256_complete": "ed930b69f91c3861e1f4289c02f74b3269d25e09dd86d3615082070dcf7bfc51"
+          }
+        },
+        {
+          "label": "patient_11.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_11.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 12763410,
+            "sha256_complete": "a8e4b279ae7ab188bae4d9562f47db3dd70cf2a8e53bcaa5dee168a4f780fe1a"
+          }
+        },
+        {
+          "label": "patient_12.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_12.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 12749358,
+            "sha256_complete": "217aa87f5458f477af52f8c0a1109842e84e1467d48ed8d602cc4f8b7eafce29"
+          }
+        },
+        {
+          "label": "patient_13.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_13.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14137411,
+            "sha256_complete": "1731236ca180a449cdd8ca8ad8229f0598cb8a64dfaab32edb3e3346bf2b128f"
+          }
+        },
+        {
+          "label": "patient_14.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_14.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14801076,
+            "sha256_complete": "9d508e7574e0ff1e8774626554f10db94b6a4919cd79802fe2a3528969d9e61e"
+          }
+        },
+        {
+          "label": "patient_15.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_15.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14508984,
+            "sha256_complete": "d40b754fc93ada0f62a58bc1cbb593e2d02a767de708dd489ea573edad1b1b62"
+          }
+        },
+        {
+          "label": "patient_16.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_16.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14120048,
+            "sha256_complete": "9cece1a50dc71aaf033ed6255cad2310495b89a725a5970fce60d66db9ebaee1"
+          }
+        },
+        {
+          "label": "patient_17.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_17.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 12255749,
+            "sha256_complete": "66f5ddddf42b3aaed3b3f092cd8e5195eb49e0594445f6e7645cbc05212004ac"
+          }
+        },
+        {
+          "label": "patient_18.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_18.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14588262,
+            "sha256_complete": "c44ab0767021bc3fc3fd973cc57483243227e6223d17864570afdd6c00cc8219"
+          }
+        },
+        {
+          "label": "patient_19.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_19.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 13746278,
+            "sha256_complete": "6f760d4fdf0f4eaa73c60dd62e29cb1d24c21dd5648c04b8f2bc67c2914abcff"
+          }
+        },
+        {
+          "label": "patient_20.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_20.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14299607,
+            "sha256_complete": "b0c4cea42cf6f8dfb052570cec8d3bf00d8fb01b91e195e42ba69e4b11fa8d51"
+          }
+        },
+        {
+          "label": "patient_21.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_21.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14438110,
+            "sha256_complete": "98ecdbcb6bb3402881dd018bbd5be2a191f2e53c0bb781a2a51e19c3b78ca83f"
+          }
+        },
+        {
+          "label": "patient_22.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_22.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 11915508,
+            "sha256_complete": "32c8ef845416a399f95df449358a90fad0c0ba374eb832d5bdf8b50b0d678884"
+          }
+        },
+        {
+          "label": "patient_23.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_23.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 14876170,
+            "sha256_complete": "b4de25be6afbff927ef4fd0f0b000946a5bc0206518fdca32419bcd6835a15df"
+          }
+        },
+        {
+          "label": "patient_24.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_24.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 15783348,
+            "sha256_complete": "fc45479f1c16de80aa241d007a3a72bdf6fbeca868f8d53391d026f6813c470d"
+          }
+        },
+        {
+          "label": "patient_25.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_25.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 15978634,
+            "sha256_complete": "405200f3e304c8f6d50ac76b24a1f361eec65e11a5466eebfbd179ee2e0073d4"
+          }
+        },
+        {
+          "label": "patient_26.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_26.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 13906614,
+            "sha256_complete": "d37bd5561b7d421676072ccd5268c6efd1f3f6b77775483c9c16569a2e6933c2"
+          }
+        },
+        {
+          "label": "patient_27.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_27.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 12350049,
+            "sha256_complete": "eb05b3b41411de32e68c7a1cf30ddfb12a5a8735bd3bf668187f41bda00839f8"
+          }
+        },
+        {
+          "label": "patient_28.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_28.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 10191948,
+            "sha256_complete": "94967a0564c32506b27e7818c001543b5f06c9683953c487648f3876281cec71"
+          }
+        },
+        {
+          "label": "patient_29.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_29.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 11785222,
+            "sha256_complete": "7da8c2365b84ac2a82cf632c97fc82ac035d1f9c38a0859f1afa5012219c5017"
+          }
+        },
+        {
+          "label": "patient_30.parquet",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/waveforms%2Fpatient_30.parquet?datasetVersionNumber=1",
+          "check": {
+            "status": 200,
+            "format": "PARQUET",
+            "bytes": 13226730,
+            "sha256_complete": "46e7b58f368062d8b4c87efdc2b3939154eb6b24cbd59ff1dbd24bf36bd4b42e"
+          }
+        }
+      ],
+      "provider_reference": "https://www.kaggle.com/datasets/menes97/osasud-sleep-apnea-original-parquet",
+      "project_pointer": "dataset/catalog/two_tier/round100/downloads.json"
+    },
+    {
+      "source_id": "KAGGLE_OSASUD_CLASSIFICATION",
+      "readme": "dataset/partially_compatible/KAGGLE_OSASUD_CLASSIFICATION/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "名为 OSASUD 的十时点分类特征表",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/ucimachinelearning/osasud-sleep-apnea-classification-dataset-2026?datasetVersionNumber=1",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 64804598,
+        "sha256_complete": "24150dd3873efeba6bf7fad7f9507b77b977bef7ab44f6cae98fef3a6528c05a"
+      },
+      "scope": "未提供气流及胸腹带波形。记录键不能唯一识别事件，不作为整夜原始记录。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://www.kaggle.com/datasets/ucimachinelearning/osasud-sleep-apnea-classification-dataset-2026",
+      "project_pointer": "dataset/catalog/two_tier/round100/downloads.json"
+    },
+    {
+      "source_id": "KAGGLE_YFRITE_POLYSOM",
+      "readme": "dataset/partially_compatible/KAGGLE_YFRITE_POLYSOM/README.md",
+      "kind": "processed_file",
+      "link_hosting": "provider",
+      "label": "六路脑电与两夜呼吸指标表",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/yfrite/polysom/patients.csv?datasetVersionNumber=3",
+      "access_check": {
+        "status": 200,
+        "format": "CSV",
+        "bytes": 3692,
+        "sha256_complete": "2e344d309d0284c7d8bbe0ae3b1dbc230476779cd7faf0b05074064f3a3d0339"
+      },
+      "scope": "40 位用户共 80 个用户夜键，仅提供整夜指标和脑电目录。未确认四路呼吸波形或逐事件时间。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://www.kaggle.com/datasets/yfrite/polysom",
+      "project_pointer": "dataset/catalog/two_tier/round100/downloads.json"
+    },
+    {
+      "source_id": "DRYAD_BENCH_NOX1",
+      "readme": "dataset/partially_compatible/DRYAD_BENCH_NOX1/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "Nox T3 公开演示波形与六段台架重放",
+      "url": "https://zenodo.org/api/records/4944090/files/Bench_test_raw_data.zip/content",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 24066965,
+        "sha256_complete": "27531cf157ca113aec6ee6423a59077f882e73d91f6e43529c93f97173754c9d"
+      },
+      "scope": "实测鼻压、血氧及胸腹双带可读，未附人工事件时间轴。台架重放不增加原始夜。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.5061/dryad.55nc054",
+      "project_pointer": "dataset/catalog/two_tier/round100/downloads.json"
+    },
+    {
+      "source_id": "DRYAD_D45GS",
+      "readme": "dataset/partially_compatible/DRYAD_D45GS/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "心率动力学与暂停预测的复用来源说明",
+      "url": "https://zenodo.org/api/records/4994456/files/README_for_Data.docx/content",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 32966,
+        "sha256_complete": "432c9355c74cf2f84cd467dbd55ad48561147c2a19944133661e3fb4b38b05c5"
+      },
+      "scope": "作者说明明确复用了 Apnea-ECG 和 UCDDB，不把派生文件当作新采集。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://doi.org/10.5061/dryad.d45gs",
+      "project_pointer": "dataset/catalog/two_tier/round100/downloads.json"
+    },
+    {
+      "source_id": "SOMNONETZ_EVENT_TOOL",
+      "readme": "dataset/partially_compatible/SOMNONETZ_EVENT_TOOL/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "SomnoNetz 呼吸幅值下降检测代码",
+      "url": "https://zenodo.org/api/records/1453429/files/somnonetz/respiratory-events-0.1.zip/content",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 20154,
+        "sha256_complete": "17ca455aaa7bfd5d792674373d46c662afcaa1b4812461ad070cebee3d429683"
+      },
+      "scope": "公开文件为代码，未附受试者整夜信号与人工事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/1453429",
+      "project_pointer": "dataset/catalog/two_tier/round100/downloads.json"
+    },
+    {
+      "source_id": "DESAT_EVENT_FILTER_TOOL",
+      "readme": "dataset/partially_compatible/DESAT_EVENT_FILTER_TOOL/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "呼吸与氧减事件筛选代码",
+      "url": "https://zenodo.org/api/records/20838010/files/EricStaykov/Filter-Scored-Respiratory-Desaturation-Events-v1.0.1.zip/content",
+      "access_check": {
+        "status": 200,
+        "format": "ZIP",
+        "bytes": 3240,
+        "sha256_complete": "1942f2a0725feb1e5c643cab1934272f2d8417102f127b7f128b4328df871b2d"
+      },
+      "scope": "公开文件为代码，未附受试者整夜信号与人工事件。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/20838010",
+      "project_pointer": "dataset/catalog/two_tier/round100/downloads.json"
     }
   ],
   "incremental_review": {
@@ -5248,5 +5726,20 @@
       "TIANJIN_GRAEL_737"
     ],
     "scope": "Public supplement with six summary tables only."
+  },
+  "round100": {
+    "date": "2026-12-15",
+    "prior_index_commit": "fbcc7f2356955ce34e8ea67b98e073aaa781829f",
+    "new_source_access_entries": [
+      "ZENODO_7822289_PSG",
+      "KAGGLE_OSASUD_PARQUET",
+      "KAGGLE_OSASUD_CLASSIFICATION",
+      "KAGGLE_YFRITE_POLYSOM",
+      "DRYAD_BENCH_NOX1",
+      "DRYAD_D45GS",
+      "SOMNONETZ_EVENT_TOOL",
+      "DESAT_EVENT_FILTER_TOOL"
+    ],
+    "scope": "PSG byte ranges, public mirror and device files, summaries and scripts. Strict added 0."
   }
 }

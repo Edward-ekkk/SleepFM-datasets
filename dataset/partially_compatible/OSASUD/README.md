@@ -98,3 +98,7 @@ patient_26 的三路呼吸输入首尾各缺 2 秒。首段不在本次对齐范
 ## 2026-12-15 原始时钟、采样率和边界
 
 30 份原采样率 HDF5 的文件身份都与通道登记相符。既有登记中，三路呼吸均未报原生无效采样，30 份血氧各有非零无效计数。对 patient_26 另取回 20,414,068 字节的归档，32,393 行逐秒时钟和事件计数一致。三路呼吸首尾各两秒均有实测值，转换器在重采样后将它们屏蔽。血氧有 4,109 秒不满足原有效规则，原因未定。原训练掩码保持不变。[对照结果与读取方法](../../catalog/two_tier/round089/README.md) · [公开原采样率归档样例](https://media.githubusercontent.com/media/Edward-ekkk/SleepFM-datasets/8575a3dbfb19eb328f3f54ffd4bdc33615e98b09/dataset/partially_compatible/OSASUD/data/previous_publication/processed/OSASUD_native/patient_26.h5)
+
+## [第 100 批的同名数据核查](../../catalog/two_tier/round100/README.md)
+
+[Parquet 镜像](<../KAGGLE_OSASUD_PARQUET/README.md>)的 30 夜、四路信号和 961,357 秒标签与存档逐一对应，不能另计。[同名十时点特征表](<../KAGGLE_OSASUD_CLASSIFICATION/README.md>)缺少气流和胸腹波形，患者与时间字段组合不能唯一确定事件，不作为原件。

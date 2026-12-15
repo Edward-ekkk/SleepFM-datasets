@@ -36,8 +36,6 @@
 | [Dreem-Organization/dosed](../SOURCE_Dreem-Organization_dosed/README.md) | 来源或模型适配证据未完成核查 |
 | [drh-bme/Sleep-Wake_State_Controller](../GH145-SLEEP_WAKE_CONTROLLER/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [drmcoder/book](../SOURCE_drmcoder_book/README.md) | 来源或模型适配证据未完成核查 |
-| [DRYAD_BENCH_NOX1](../DRYAD_BENCH_NOX1/README.md) | 来源或模型适配证据未完成核查 |
-| [DRYAD_D45GS](../DRYAD_D45GS/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [dslab-uniud/OSAS](../GITHUB_dslab-uniud_OSAS/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [dslaborg/AnySleep](../GITHUB-dslaborg_AnySleep/README.md) | 包含别名/重复发布，不能计新增记录 |
 | [dslaborg/Sleep-Datasets](../GITHUB-dslaborg_Sleep-Datasets/README.md) | 包含别名/重复发布，不能计新增记录 |

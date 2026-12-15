@@ -1,10 +1,25 @@
-# 190 个来源的原件下载与逐项核对
+# 198 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 15 日，已分批核对以下 190 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 15 日，已分批核对以下 198 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，77 项指向原始文件或原始样例，24 项指向处理后文件，84 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，79 项指向原始文件或原始样例，27 项指向处理后文件，87 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 100 批
+
+[33 对 PSG 与评分、镜像核对和 Nox 演示文件](../../two_tier/round100/README.md)
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [土耳其睡眠呼吸研究的两组 PSG 与 ProFusion XML](<../../../partially_compatible/ZENODO_7822289_PSG/README.md>) | 33 对波形与评分文件，作者摘要为 32 人。身份、评分来源、精确时钟和训练集去重仍待核实。 | [访问](<https://zenodo.org/api/records/7822289/files/CSA%20patients%20edf%20data.rar/content>) |
+| [OSASUD 的 Parquet 镜像](<../../../partially_compatible/KAGGLE_OSASUD_PARQUET/README.md>) | 与 30 夜原始记录相同，不增加独立夜。 | [访问](<https://www.kaggle.com/api/v1/datasets/download/menes97/osasud-sleep-apnea-original-parquet/osasud_1hz.parquet?datasetVersionNumber=1>) |
+| [名为 OSASUD 的十时点分类特征表](<../../../partially_compatible/KAGGLE_OSASUD_CLASSIFICATION/README.md>) | 未提供气流及胸腹带波形。记录键不能唯一识别事件，不作为整夜原始记录。 | [访问](<https://www.kaggle.com/api/v1/datasets/download/ucimachinelearning/osasud-sleep-apnea-classification-dataset-2026?datasetVersionNumber=1>) |
+| [六路脑电与两夜呼吸指标表](<../../../partially_compatible/KAGGLE_YFRITE_POLYSOM/README.md>) | 40 位用户共 80 个用户夜键，仅提供整夜指标和脑电目录。未确认四路呼吸波形或逐事件时间。 | [访问](<https://www.kaggle.com/api/v1/datasets/download/yfrite/polysom/patients.csv?datasetVersionNumber=3>) |
+| [Nox T3 公开演示波形与六段台架重放](<../../../partially_compatible/DRYAD_BENCH_NOX1/README.md>) | 实测鼻压、血氧及胸腹双带可读，未附人工事件时间轴。台架重放不增加原始夜。 | [访问](<https://zenodo.org/api/records/4944090/files/Bench_test_raw_data.zip/content>) |
+| [心率动力学与暂停预测的复用来源说明](<../../../partially_compatible/DRYAD_D45GS/README.md>) | 作者说明明确复用了 Apnea-ECG 和 UCDDB，不把派生文件当作新采集。 | [访问](<https://zenodo.org/api/records/4994456/files/README_for_Data.docx/content>) |
+| [SomnoNetz 呼吸幅值下降检测代码](<../../../partially_compatible/SOMNONETZ_EVENT_TOOL/README.md>) | 公开文件为代码，未附受试者整夜信号与人工事件。 | [访问](<https://zenodo.org/api/records/1453429/files/somnonetz/respiratory-events-0.1.zip/content>) |
+| [呼吸与氧减事件筛选代码](<../../../partially_compatible/DESAT_EVENT_FILTER_TOOL/README.md>) | 公开文件为代码，未附受试者整夜信号与人工事件。 | [访问](<https://zenodo.org/api/records/20838010/files/EricStaykov/Filter-Scored-Respiratory-Desaturation-Events-v1.0.1.zip/content>) |
 
 ## 第 99 批
 

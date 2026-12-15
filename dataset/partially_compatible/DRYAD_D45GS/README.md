@@ -1,40 +1,21 @@
-# DRYAD_D45GS
+# 心率动力学与暂停预测的复用来源说明
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DRYAD_D45GS` |
-| 条目类型 | `reviewed_source`；不是独立队列数量证明 |
-| 尚缺条件 | 包含别名/重复发布，不能计新增记录 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[README_for_Data.docx](<https://zenodo.org/api/records/4994456/files/README_for_Data.docx/content>)
 
-## 来源与访问
+[发布页](<https://doi.org/10.5061/dryad.d45gs>) · [下载与 SHA-256 清单](<../../catalog/two_tier/round100/downloads.json>)
 
-- [来源入口 1](https://datadryad.org/dataset/doi:10.5061/dryad.d45gs)
+[同一 DOI 的公开存档](https://zenodo.org/records/4994456) · [作者 Data.rar](https://zenodo.org/api/records/4994456/files/Data.rar/content)
 
-许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
+已下载 README 并核对发布方 MD5。说明将 14 人的 20 份 Apnea-ECG 记录与 10 份 UCDDB 记录分别列出。只核查了说明文件和目录，未重新获取约 1 GB 的数据压缩包，未从论文中的其他人数推算新增文件。
 
-## 通道、标签、时间轴和可用性
+[Apnea-ECG](../APNEA_ECG/README.md) · [UCDDB](../UCDDB/README.md)
 
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
+## 使用范围
 
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
+作者说明明确复用了 Apnea-ECG 和 UCDDB，不把派生文件当作新采集。
 
-## 已有逐项结论
+本批严格新增 0 夜，未完成训练集重叠核验。
 
-- **ALIAS_DERIVED_APNEA_ECG_UCDDB**：Complete current two-filemanifest and source UsageNotes identify existing Apnea-ECG/UCDDB exports. Legacy childDOI IsPartOf explicitly binds it to this already-worklisted deposit. No raw bodies redownloaded or additional originals counted.
-
-原始记录、别名依据、检查日期及证据文件路径均在 [metadata.json](metadata.json)；同一来源的镜像/版本不额外计原始夜。目录合并仅用于导航，并未完成波形或受试者去重。
-
-## 后续处理
-
-先明确本来源能支持的具体实验，再核对访问条件与文件清单。合法公开且有明确用途的部分模态数据也可抽样、适配并保留；只因缺少完整四通道或标签不再丢弃目录条目。已证实为重复、纯代码或无关资料的来源不反复下载。晋升完整类别必须附逐记录通过清单和完整证据。
-
-[返回部分符合目录](../README.md) · [分类标准](../../catalog/two_tier/POLICY.md)
-
-## 2026-12-15 来源去重
-
-[Dryad 原始说明及下载](https://datadryad.org/dataset/doi:10.5061/dryad.d45gs)写明第一组 20 条取自 [Apnea-ECG](../APNEA_ECG/README.md)，第二组 10 条取自 [UCDDB](../UCDDB/README.md)。评分按分钟提供，不能代替逐次事件的精确起止。按来源合并，新增独立记录为 0。未重新下载重复压缩包。
+[历史来源登记](metadata.json) · [本批复核](../../catalog/two_tier/round100/README.md) · [返回部分符合目录](../README.md)

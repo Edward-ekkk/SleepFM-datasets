@@ -2,7 +2,9 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,075 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,081 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 100 批](../catalog/two_tier/round100/README.md)核对[33 对 PSG 与评分](./ZENODO_7822289_PSG/README.md)、[OSASUD 重复导出](./KAGGLE_OSASUD_PARQUET/README.md)、[同名特征表](./KAGGLE_OSASUD_CLASSIFICATION/README.md)、[Polysom](./KAGGLE_YFRITE_POLYSOM/README.md)、[SomnoNetz](./SOMNONETZ_EVENT_TOOL/README.md)和[事件筛选工具](./DESAT_EVENT_FILTER_TOOL/README.md)。严格新增 0 条。
 
 [第 99 批](../catalog/two_tier/round099/README.md)核对[天津](./TIANJIN_GRAEL_737/README.md)、[西澳](./WASDRI_APNEALINK_OX_104/README.md)、[纽约大学](./NYU_AGING_PSG_64/README.md)的同夜双气流研究。严格新增 0 条。
 
@@ -44,6 +46,14 @@
 
 | 来源 | 历史质量候选（待终审） | 主要限制 |
 |---|---:|---|
+| [Nox T3 公开演示波形与六段台架重放](./DRYAD_BENCH_NOX1/README.md) | 0 | 实测鼻压、血氧及胸腹双带可读，未附人工事件时间轴。台架重放不增加原始夜。 |
+| [心率动力学与暂停预测的复用来源说明](./DRYAD_D45GS/README.md) | 0 | 作者说明明确复用了 Apnea-ECG 和 UCDDB，不把派生文件当作新采集。 |
+| [土耳其睡眠呼吸研究的两组 PSG 与 ProFusion XML](./ZENODO_7822289_PSG/README.md) | 0 | 33 对波形与评分文件，作者摘要为 32 人。身份、评分来源、精确时钟和训练集去重仍待核实。 |
+| [OSASUD 的 Parquet 镜像](./KAGGLE_OSASUD_PARQUET/README.md) | 0 | 与 30 夜原始记录相同，不增加独立夜。 |
+| [名为 OSASUD 的十时点分类特征表](./KAGGLE_OSASUD_CLASSIFICATION/README.md) | 0 | 未提供气流及胸腹带波形。记录键不能唯一识别事件，不作为整夜原始记录。 |
+| [六路脑电与两夜呼吸指标表](./KAGGLE_YFRITE_POLYSOM/README.md) | 0 | 40 位用户共 80 个用户夜键，仅提供整夜指标和脑电目录。未确认四路呼吸波形或逐事件时间。 |
+| [SomnoNetz 呼吸幅值下降检测代码](./SOMNONETZ_EVENT_TOOL/README.md) | 0 | 公开文件为代码，未附受试者整夜信号与人工事件。 |
+| [呼吸与氧减事件筛选代码](./DESAT_EVENT_FILTER_TOOL/README.md) | 0 | 公开文件为代码，未附受试者整夜信号与人工事件。 |
 | [天津医科大学总医院双气流与低氧指标研究](./TIANJIN_GRAEL_737/README.md) | 0 | 补充 DOCX 只有六张统计表。没有可配对的整夜波形与逐次人工呼吸事件。 |
 | [高海拔增压环境下的睡眠和血氧统计](./DC-8d2eccc2da93/README.md) | 0 | 高海拔不同压力环境下的组级血氧、睡眠和其他指标，未公开个体时序或逐次呼吸事件。 |
 | [SSAQS 墨西哥大学生的腕表血氧和睡眠汇总](./DC-523e8e3ee7db/README.md) | 0 | Fitbit Inspire 3 腕表分钟血氧与睡眠汇总用于检查重复值和采集间断。没有气流、胸腹双带或人工事件。 |

@@ -1,0 +1,40 @@
+# 土耳其睡眠呼吸研究的两组 PSG 与 ProFusion XML
+
+## 原件下载
+
+[CSA 压缩包，3.44 GB](<https://zenodo.org/api/records/7822289/files/CSA%20patients%20edf%20data.rar/content>) · [OSA 压缩包，3.55 GB](<https://zenodo.org/api/records/7822289/files/OSA%20patients%20edf%20data.rar/content>) · [发布页与 CC BY 4.0 许可](<https://zenodo.org/records/7822289>)
+
+文件由发布者原址提供。两份 RAR 共 6,987,573,524 字节。[原始大小、发布方 MD5 与本次读取区段的 SHA-256](<../../catalog/two_tier/round100/ranges.json>)。这里只确认已读区段、全部评分及试读的完整成员，整包校验另计。EDF 头部含个体字段，读取程序不会导出文件名、身份字段、绝对起始时间或原始波形。
+
+## 为什么值得继续核对
+
+该条目按期刊文章登记，摘要只强调 EEG 与 ECG。程序按 RAR 实际目录逐项核对，发现 33 份 EDF 和 33 份同目录的 XML。其中 32 个信号文件没有扩展名。根据 EDF 文件头、每路采样率和压缩前长度确认格式。每对只计一个待核记录，另一路气流只用于条件对照。
+
+| 文件配置 | 气流 | 胸带和腹带 | 血氧 | 可判定的范围 |
+|---|---|---|---|---|
+| 30 对 | Nasal Pressure 与 Airflow 均为 32 Hz | 各 32 Hz | 16 Hz | Airflow 没有传感器说明，不能直接认定为热敏 |
+| 3 对 | NASAL KANUL 64 Hz，Termistor 或 Thermistor 256 Hz | 各 128 Hz | 1 Hz | 可做鼻导管和热敏对照的候选，需检查整夜有效性 |
+
+第二种配置的部分导联物理量程为递减顺序，读取器保留标定方向。Pressure 和 CPAP Flow 均未作为鼻导管替代。模型输入顺序固定为气流、血氧、胸带、腹带。同一时刻只使用一路气流。
+
+## 时间与标注
+
+XML 中 4,686 个暂停或低通气区间包括 3,178 次低通气、1,039 次阻塞性暂停、262 次中枢性暂停和 207 次混合性暂停。另有 145 行血氧伪差。只读取实际 ScoredEvent，排除了设置表、RERA、觉醒及血氧下降。全部 XML 分期按每段 30 秒展开后比 EDF 多 29 秒。两条呼吸事件结束晚于 EDF 末尾，均位于原有末段裁边之外。未把分期尾差当作时钟偏移，也未增加或外推信号。
+
+试读假设第一采样点和 XML 事件以同一零点计起，且评分覆盖完整记录。仅用于测试读取和窗口几何。还需独立证据核实该假设，不能直接用于整夜 AHI。[全部配对与采样率](<../../catalog/two_tier/round100/paired.json>) · [5 对试读](<../../catalog/two_tier/round100/pilot.json>)
+
+## 身份与发表版本
+
+CSA 包有 16 对，四个子组各 4 对。OSA 包有 17 对，四个子组为 4、4、4、5 对。33 份 XML 的哈希及 33 段信号起始样本的哈希分别互异，这只排除了这些内容逐字节相同。没有据此认定 33 人或擅自删除其中一份。
+
+[相关论文](https://doi.org/10.29109/gujsc.1837129)报告在安卡拉使用 Compumedics E-Series 和 ProFusion 3，临床人工评分，CSA 与 OSA 各 16 人。作者和方法有交集，论文与登记未明确给出这批文件的逐人对应。未将论文的年龄、气流传感器和人工标签归属直接套入所有文件。[版本关系](<../../catalog/two_tier/round100/publication.json>)
+
+## 复核方式
+
+[轻量核查程序](<../../catalog/two_tier/round100/inspect_psg.py>)读取 39 个已核对的区段，合计 34,950,469 字节，包含全部 XML、目录和各 EDF 文件头及少量开头样本。[四路试读程序](<../../catalog/two_tier/round100/read_psg.py>)读取原始 RAR 并核对发布方 MD5，按 32 Hz 的原模型流程构造窗口。[运行说明](<../../catalog/two_tier/round100/README.md>)
+
+## 实验用途
+
+**部分符合。** 33 对波形与评分文件，作者摘要为 32 人。身份、评分来源、精确时钟和训练集去重仍待核实。 本次新增严格准入 0 夜。
+
+[发布方说明](<https://zenodo.org/records/7822289>) · [核查证据与开放范围](<../../catalog/two_tier/round100/paired.json>) · [本批汇总](../../catalog/two_tier/round100/README.md) · [返回来源目录](../README.md)
