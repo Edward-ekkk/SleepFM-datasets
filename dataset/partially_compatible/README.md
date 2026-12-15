@@ -4,7 +4,9 @@
 
 归档保留 4,104 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[第 108 批双气流论文与反向信号复核](../catalog/two_tier/round108/README.md) · 新增 8 项来源说明，取得 3 份研究附件，其中 1 份补入旧条目。没有新增可做事件监督的整夜原件。合并反向核查后，5 对告警涉及 3 条候选，仍待核对。[最新逐条清单](../catalog/two_tier/round108/progress.csv) · [213 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+[第 109 批逐条去重进度](../catalog/two_tier/round109/README.md) · 1,108 条历史候选中已核对 768 条首轮回执。729 条在当前范围内未见告警或不可比时移，39 条有待核项，另有 340 条等待核对。严格准入 0/2,000。[最新逐条清单](../catalog/two_tier/round109/progress.csv)
+
+[第 108 批双气流论文与反向信号复核](../catalog/two_tier/round108/README.md) · 新增 8 项来源说明，取得 3 份研究附件，其中 1 份补入旧条目。没有新增可做事件监督的整夜原件。合并反向核查后，5 对告警涉及 3 条候选，仍待核对。[第 108 批逐条清单](../catalog/two_tier/round108/progress.csv) · [213 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
 [第 107 批公开来源去重进度](../catalog/two_tier/round107/README.md) · 1,108 条历史候选中，640 条已核对原比对回执。其中 604 条既未触发告警，也未发现不可比时移，36 条仍有待核项。另有 468 条等待核对。严格准入仍为 0/2,000 条。[逐条清单](../catalog/two_tier/round107/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 

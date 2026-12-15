@@ -36,8 +36,8 @@
     {
       "id": "close_full_admission_audit",
       "status": "RUNNING",
-      "action": "核验第 10–17 组首轮回执。反向核对已完成第 0 组补查及第 3 组，继续第 1、2、4–17 组。保持未决时移和告警并集。补充特征仅做方法评估，先排查第二组 192,116 个不可比时移和多模板代价。保留土耳其人数、事件和时钟缺项。",
-      "latest_evidence": "round108/README.md",
+      "action": "继续核对第 12–17 组首轮回执，交叉检查第 11 组独立和队列校验摘要。继续第 1、2、4–17 组反向复核并合并不同键告警。未决时移继续保留。试验结果不改变正式阈值。保留土耳其个体和时钟核验。",
+      "latest_evidence": "round109/README.md",
       "thermal_progress": "round106/thermal_full.json"
     },
     {
@@ -59,10 +59,10 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round108/SUMMARY.json",
+  "current_round": "round109/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round108/SUMMARY.json",
+  "latest_completed_round": "round109/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
@@ -90,7 +90,7 @@
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round108/next.json",
+      "clinical_next": "round109/next.json",
       "publication_file_queue": "round101/queue.json",
       "publication_file_check": "round102/attachment_inventory.json",
       "publication_primary_unanswered": 0,
@@ -115,7 +115,7 @@
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round108/next.json",
+      "clinical_next": "round109/next.json",
       "publication_file_queue": "round101/queue.json",
       "publication_file_check": "round102/attachment_inventory.json",
       "publication_primary_unanswered": 0,
@@ -127,8 +127,8 @@
       "priority": 3,
       "source": "TRAINING_REFERENCE_DEDUP",
       "status": "RUNNING",
-      "action": "核验第 10–17 组首轮回执。反向核对已完成第 0 组补查及第 3 组，继续第 1、2、4–17 组。保持未决时移和告警并集。补充特征仅做方法评估，先排查第二组 192,116 个不可比时移和多模板代价。保留土耳其人数、事件和时钟缺项。",
-      "latest_evidence": "round108/README.md",
+      "action": "继续核对第 12–17 组首轮回执，交叉检查第 11 组独立和队列校验摘要。继续第 1、2、4–17 组反向复核并合并不同键告警。未决时移继续保留。试验结果不改变正式阈值。保留土耳其个体和时钟核验。",
+      "latest_evidence": "round109/README.md",
       "first_batch_query_queries_verified": 64,
       "first_batch_held_conversion_inputs": [],
       "first_batch_two_apsaa_peak_pairs_still_held": 0,
@@ -166,12 +166,14 @@
       "thermal_replay_completed": true,
       "polarity_recheck": "round106/alternate_polarity.py",
       "distinct_key_alerts": "round107/review.json",
-      "ordinal_ledger": "round108/progress.csv",
+      "ordinal_ledger": "round109/progress.csv",
       "reference_gaps": "round107/gaps.json",
       "turkish_cross_check": "round107/cross_check.json",
       "polarity_controls": "round107/controls.json",
       "polarity_results": "round108/polarity.json",
-      "feature_pilot": "round108/pilot.json"
+      "feature_pilot": "round108/pilot.json",
+      "public_batch_10_11": "round109/checks.json",
+      "feature_pilot_rescore": "round109/rescore.json"
     },
     {
       "priority": 4,
@@ -203,7 +205,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round108/SUMMARY.json",
+  "latest_checkpoint": "round109/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

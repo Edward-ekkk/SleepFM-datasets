@@ -1,5 +1,9 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## [第 109 批复核](../../catalog/two_tier/round109/README.md)
+
+在 24 条补充方法试验中，192,116 个时移原位置的参考端存在平直信号。固定时移并改用其他可比较起点后，均未触发告警。此项仅为方法试验。31 条作为正式查询的原始记录仍未纳入首轮已核计数。本批未新增严格准入记录。
+
 ## [第 108 批复核](../../catalog/two_tier/round108/README.md)
 
 作为参考时与 MGH 的单路告警累计 2 对，包括 1 对新发现的反向相关。该片段双方腹带几乎全平。未按重复剔除。31 条 iSLEEPS 候选作为查询时仍待核对。本批没有新增严格准入记录。
