@@ -25,13 +25,13 @@
       "id": "recover_useful_partial_datasets",
       "status": "RUNNING_CONTINUOUS",
       "action": "按数据集说明、通道字典、人工评分说明及公开文件目录分类。先核对是否开放匹配的原始波形与逐次事件，再决定是否取件或做终审；描述筛选阶段无需逐夜抽查。",
-      "evidence": "round100/README.md"
+      "evidence": "round101/README.md"
     },
     {
       "id": "broader_source_search",
       "status": "RUNNING_CONTINUOUS",
       "action": "检索论文附件、医院/大学仓库、PhysioNet、Zenodo、Figshare、Mendeley、ScienceDB、OSF、Dataverse、OpenNeuro 及 GitHub；先登记再按用途分流，双气流、实测掉线/削顶优先。",
-      "evidence": "round100/README.md"
+      "evidence": "round101/README.md"
     },
     {
       "id": "close_full_admission_audit",
@@ -58,18 +58,18 @@
   "user_resume_requested": true,
   "user_resume_date": "2026-12-15",
   "execution_status": "RUNNING_CONTINUOUS",
-  "current_round": "round100/SUMMARY.json",
+  "current_round": "round101/SUMMARY.json",
   "application_goal_status_observed": "active",
   "application_goal_resume_api_available": false,
-  "latest_completed_round": "round100/SUMMARY.json",
+  "latest_completed_round": "round101/SUMMARY.json",
   "next_batch": [
     {
       "priority": 1,
       "source": "OPEN_CLINICAL_REPOSITORY_DESCRIPTIONS",
       "status": "NEXT",
-      "action": "先完成 Zenodo 两个原包的全文件校验和 33 对波形与标注读取，核对 32 人与 33 对文件的差异、人工评分证据及时间零点，按训练参考可用性继续去重。同步检查历史登记为论文或软件的来源，按原始附件、文件目录和标注信息筛选。",
+      "action": "继续校验两个 Zenodo 原包，完成其余成员读取和血氧时间对照。保留 OSA 重度组全部五对文件，追查评分归属与独立身份。继续检查 381 项论文与软件附件的目录及其子项目，按公开访问、四通道和人工事件线索筛选。",
       "catalogue_search_receipt": "round045/regional_catalogues_followup.json",
-      "latest_evidence": "round100/README.md",
+      "latest_evidence": "round101/README.md",
       "multi_repository_index": "round074/screen.json",
       "incremental_search": "SomnoDex 的 8 个呼吸相关开放来源已映射。仅在出现新条目、开放方式或通道／评分变更时复查。优先查标有呼吸但尚无血氧字段的原始仓库和作者公开独立评分附件。",
       "paired_sensor_literature": "round075/literature_search.json",
@@ -84,31 +84,33 @@
       "github_screen": "round095/repository_checks.json",
       "github_remaining": 0,
       "datacite_queue": "round098/datacite_queue.json",
-      "clinical_publications": "round100/publication.json",
-      "latest_attachment_check": "round100/downloads.json",
+      "clinical_publications": "round101/publication.json",
+      "latest_attachment_check": "round101/groups.json",
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round100/next.json"
+      "clinical_next": "round101/next.json",
+      "publication_file_queue": "round101/queue.json"
     },
     {
       "priority": 2,
       "source": "CONDITION_SPECIFIC_INDEXES",
       "status": "NEXT",
-      "action": "先完成 Zenodo 两个原包的全文件校验和 33 对波形与标注读取，核对 32 人与 33 对文件的差异、人工评分证据及时间零点，按训练参考可用性继续去重。同步检查历史登记为论文或软件的来源，按原始附件、文件目录和标注信息筛选。",
-      "latest_evidence": "round100/README.md",
+      "action": "继续校验两个 Zenodo 原包，完成其余成员读取和血氧时间对照。保留 OSA 重度组全部五对文件，追查评分归属与独立身份。继续检查 381 项论文与软件附件的目录及其子项目，按公开访问、四通道和人工事件线索筛选。",
+      "latest_evidence": "round101/README.md",
       "source_sensor_reference": "round072/README.md",
-      "latest_attachment_check": "round100/downloads.json",
+      "latest_attachment_check": "round101/groups.json",
       "screening_queries": "round100/search.json",
       "metadata_screen": "round093/metadata_screen.json",
       "github_screen": "round095/repository_checks.json",
       "github_remaining": 0,
       "datacite_queue": "round098/datacite_queue.json",
-      "clinical_publications": "round100/publication.json",
+      "clinical_publications": "round101/publication.json",
       "datacite_last_checked": "round098/sources.json",
       "unscreened_previous_dois": 0,
       "prior_clinical_followup_completed": "round098/next.json",
-      "clinical_next": "round100/next.json"
+      "clinical_next": "round101/next.json",
+      "publication_file_queue": "round101/queue.json"
     },
     {
       "priority": 3,
@@ -169,7 +171,7 @@
     "payload_destination": "Publish eligible large unchanged originals in GitHub Releases with source, checksum and README. Respect upstream redistribution terms.",
     "new_user_confirmation_required": false
   },
-  "latest_checkpoint": "round100/SUMMARY.json",
+  "latest_checkpoint": "round101/SUMMARY.json",
   "implementation_policy": {
     "priority": "TWO_TIER_DATASET_LIBRARY",
     "max_concurrent_downloads": 2,

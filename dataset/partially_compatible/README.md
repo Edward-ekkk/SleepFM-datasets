@@ -4,6 +4,8 @@
 
 归档保留 4,081 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
+[第 101 批](../catalog/two_tier/round101/README.md)核对[土耳其 PSG 原研究](./ZENODO_7822289_PSG/README.md)的严重度分组和时间轴。多出的一对位于 OSA 重度组。保留全部原件入口，严格新增 0 条。
+
 [第 100 批](../catalog/two_tier/round100/README.md)核对[33 对 PSG 与评分](./ZENODO_7822289_PSG/README.md)、[OSASUD 重复导出](./KAGGLE_OSASUD_PARQUET/README.md)、[同名特征表](./KAGGLE_OSASUD_CLASSIFICATION/README.md)、[Polysom](./KAGGLE_YFRITE_POLYSOM/README.md)、[SomnoNetz](./SOMNONETZ_EVENT_TOOL/README.md)和[事件筛选工具](./DESAT_EVENT_FILTER_TOOL/README.md)。严格新增 0 条。
 
 [第 99 批](../catalog/two_tier/round099/README.md)核对[天津](./TIANJIN_GRAEL_737/README.md)、[西澳](./WASDRI_APNEALINK_OX_104/README.md)、[纽约大学](./NYU_AGING_PSG_64/README.md)的同夜双气流研究。严格新增 0 条。
