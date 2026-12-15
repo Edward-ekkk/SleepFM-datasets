@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-15",
+  "queries": [
+    {
+      "query": "edf",
+      "search": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28%22EDF%22+OR+%22European+data+format%22+OR+%22PSG+signals%22%29+AND+%28apnoea+OR+apnea+OR+airflow+OR+nasal+OR+%22respiratory+effort%22%29%29&page%5Bsize%5D=240&resource-type-id=dataset",
+      "reported": 14,
+      "returned": 14
+    },
+    {
+      "query": "events",
+      "search": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28%22respiratory+event+annotations%22+OR+%22scored+respiratory+events%22+OR+%22manual+apnea%22+OR+%22apnea+annotations%22+OR+%22apnea+events%22+OR+%22apnoea+events%22+OR+%22hypopnea+events%22+OR+%22scored+events%22%29+AND+%28PSG+OR+breathing+OR+flow+OR+SpO2+OR+sleep%29%29&page%5Bsize%5D=240&resource-type-id=dataset",
+      "reported": 9,
+      "returned": 9
+    },
+    {
+      "query": "flow",
+      "search": "https://api.datacite.org/dois?query=%28descriptions.description%3A%28%22nasal+pressure%22+OR+%22nasal+cannula%22+OR+%22nasal+airflow%22+OR+%22nasal+flow%22+OR+%22thermistor%22+OR+%22respiratory+belts%22+OR+%22RIP+belts%22%29+AND+%28sleep+OR+apnoea+OR+apnea%29%29&page%5Bsize%5D=240&resource-type-id=dataset",
+      "reported": 25,
+      "returned": 25
+    },
+    {
+      "query": "intl",
+      "search": "https://api.datacite.org/dois?query=%28titles.title%3A%28polissonografia+OR+polisomnograf%C3%ADa+OR+polysomnographie+OR+schlafapnoe+OR+%22apneia+do+sono%22+OR+%22apnea+del+sue%C3%B1o%22+OR+%22apn%C3%A9es+du+sommeil%22+OR+%22%E7%9D%A1%E7%9C%A0%E5%91%BC%E5%90%B8%E6%9A%82%E5%81%9C%22+OR+%22%E5%A4%9A%E5%AF%BC%E7%9D%A1%E7%9C%A0%22%29+AND+%28PSG+OR+respiration+OR+airflow+OR+apnea+OR+%E5%91%BC%E5%90%B8+OR+sono+OR+apn%C3%A9e+OR+hypopnea%29%29&page%5Bsize%5D=240&resource-type-id=dataset",
+      "reported": 2,
+      "returned": 2
+    },
+    {
+      "query": "thesis",
+      "search": "https://api.datacite.org/dois?query=%28titles.title%3A%28%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22sleep+disordered+breathing%22%29+AND+descriptions.description%3A%28%22nasal+pressure%22+OR+thermistor+OR+%22thermal+sensor%22+OR+%22airflow+signal%22+OR+%22thoracoabdominal%22+OR+%22raw+PSG%22%29%29&page%5Bsize%5D=240&resource-type-id=dissertation",
+      "reported": 0,
+      "returned": 0
+    }
+  ],
+  "hits": 50,
+  "distinct_dois": 48,
+  "method": "After checking literal URLs and DOIs and normalizing titles against the preceding catalog, review each remaining key. Results include references, versions and unrelated studies.",
+  "reviewed": [
+    {
+      "doi": "10.5061/dryad.hx3ffbgm0",
+      "title": "Spike-induced cytoarchitectonic changes in epileptic human cortex are reduced via MAP2K inhibition",
+      "disposition": "非目标皮层研究"
+    },
+    {
+      "doi": "10.7291/d1zt2b",
+      "title": "Data for: Brain activity of diving seals reveals short sleep cycles at depth",
+      "disposition": "非人类睡眠研究"
+    },
+    {
+      "doi": "10.5281/zenodo.14873843",
+      "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
+      "disposition": "iSLEEPS 父 DOI"
+    },
+    {
+      "doi": "10.5281/zenodo.14096540",
+      "title": "Audio-Polygraphy Dataset for Sleep Apnea Analysis  (APSAA)",
+      "disposition": "APSAA 父 DOI"
+    },
+    {
+      "doi": "10.34760/686e3d46f1be3",
+      "title": "IMPORTANCE",
+      "disposition": "长期呼吸支持登记"
+    },
+    {
+      "doi": "10.17632/8m6922x96r",
+      "title": "Disposable low-cost cardboard incubator for thermoregulation of stable preterm infant – a randomized controlled non-inferiority trial",
+      "disposition": "早产儿保温装置"
+    },
+    {
+      "doi": "10.6084/m9.figshare.7710536",
+      "title": "Nasal patency and otorhinolaryngologic-orofacial features in children",
+      "disposition": "儿童鼻腔检查"
+    },
+    {
+      "doi": "10.6084/m9.figshare.6235550.v1",
+      "title": "Sleep disorders in children with moderate to severe persistent allergic rhinitis",
+      "disposition": "儿童鼻炎问卷"
+    },
+    {
+      "doi": "10.6084/m9.figshare.20014967",
+      "title": "Impacto da fluticasona intranasal em pacientes com apneia obstrutiva do sono: um estudo prospectivo",
+      "disposition": "同夜双气流临床研究"
+    },
+    {
+      "doi": "10.60508/fgaz-qv16",
+      "title": "The Boston Childrens Hospital Sleep Corpus",
+      "disposition": "既有 BCH_SLEEP 儿童队列"
+    }
+  ],
+  "parents": [
+    {
+      "source_id": "isleeps_combined",
+      "publication_doi": "10.5281/zenodo.14873844",
+      "parent_doi": "10.5281/zenodo.14873843",
+      "datacite": "https://api.datacite.org/dois/10.5281/zenodo.14873844"
+    },
+    {
+      "source_id": "APSAA",
+      "publication_doi": "10.5281/zenodo.14096541",
+      "parent_doi": "10.5281/zenodo.14096540",
+      "datacite": "https://api.datacite.org/dois/10.5281/zenodo.14096541"
+    }
+  ],
+  "scielo": [
+    {
+      "source_id": "FLUTICASONE_DUAL_AIRFLOW_PSG",
+      "doi": "10.6084/m9.figshare.20014967.v1",
+      "catalog": "https://api.figshare.com/v2/articles/20014967",
+      "publisher_page": "https://scielo.figshare.com/articles/dataset/Impacto_da_fluticasona_intranasal_em_pacientes_com_apneia_obstrutiva_do_sono_um_estudo_prospectivo/20014967",
+      "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9422482/",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9422482.1/PMC9422482.1.xml",
+      "xml_sha256": "9143f17bac28e9033df22719a330db1d86ea85b7bc3e50e1a4cd351b06e4180b",
+      "paper_doi": "10.1016/j.bjorl.2019.07.007",
+      "supplements": 0,
+      "listed_extensions": {
+        ".tif": 1,
+        ".png": 1,
+        ".jpg": 1
+      },
+      "primary_404": 3,
+      "verified_payloads": 0,
+      "scope": "50 名受试者完成问卷。用药前接受实验室 PSG，记录口鼻热敏、鼻压、脉搏血氧和呼吸感应体积描记。作者用口鼻热敏判断呼吸暂停，鼻压判断低通气。未见两条独立努力带的导联表，未核准逐次事件的评分者或起止时钟。"
+    },
+    {
+      "source_id": "NASAL_PATENCY_CHILDREN_123",
+      "doi": "10.6084/m9.figshare.7710536.v1",
+      "catalog": "https://api.figshare.com/v2/articles/7710536",
+      "publisher_page": "https://scielo.figshare.com/articles/dataset/Nasal_patency_and_otorhinolaryngologic-orofacial_features_in_children/7710536",
+      "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9442814/",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9442814.1/PMC9442814.1.xml",
+      "xml_sha256": "7d421b456dcf2d9e9bebf3bee7d3ddb80aba6b0b20d32e13d221883f7f3260f0",
+      "paper_doi": "10.1016/j.bjorl.2017.10.014",
+      "supplements": 0,
+      "listed_extensions": {
+        ".jpg": 2
+      },
+      "primary_404": 2,
+      "verified_payloads": 0,
+      "scope": "作者报告 123 名 6–12 岁儿童接受鼻腔通畅性和口面特征评估。鼻部检查不能证明整夜有气流、胸带、腹带、血氧和人工事件文件。"
+    },
+    {
+      "source_id": "RHINITIS_SLEEP_QUESTIONNAIRE_167",
+      "doi": "10.6084/m9.figshare.6235550.v1",
+      "catalog": "https://api.figshare.com/v2/articles/6235550",
+      "publisher_page": "https://scielo.figshare.com/articles/dataset/Sleep_disorders_in_children_with_moderate_to_severe_persistent_allergic_rhinitis/6235550/1",
+      "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449172/",
+      "xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9449172.1/PMC9449172.1.xml",
+      "xml_sha256": "d1b8cbd053531cbc6e22516eed438c1acb2f67b23d6193ead137edef6be3b788",
+      "paper_doi": "10.1016/j.bjorl.2017.01.008",
+      "supplements": 0,
+      "listed_extensions": {
+        ".jpg": 4
+      },
+      "primary_404": 4,
+      "verified_payloads": 0,
+      "scope": "研究报告 167 名 4–10 岁儿童，家长填写睡眠习惯问卷。研究包含鼻吸气峰流量测量。未找到整夜四通道和逐次事件起止文件。"
+    }
+  ],
+  "importance": {
+    "source_api": "https://api.datacite.org/dois/10.34760/686e3d46f1be3",
+    "url": "https://umcgresearchdatacatalogue.nl/UMCG/catalogue/all/collections/International_HMV_Databank",
+    "relationships": []
+  }
+}

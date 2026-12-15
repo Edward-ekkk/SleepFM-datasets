@@ -4,6 +4,10 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [鼻内氟替卡松研究的鼻压与热敏评分](../FLUTICASONE_DUAL_AIRFLOW_PSG/README.md) | 可用于核对两种气流传感器在评分中的分工。未见可下载的原始波形和逐次事件表。 |
+| [儿童鼻腔通畅度与口面特征研究](../NASAL_PATENCY_CHILDREN_123/README.md) | 儿童鼻腔通畅度资料，仅作测量方法参考，排除出成人整夜任务。 |
+| [儿童过敏性鼻炎与睡眠习惯问卷](../RHINITIS_SLEEP_QUESTIONNAIRE_167/README.md) | 问卷与鼻通气测量，排除出成人整夜任务。 |
+| [欧洲 IMPORTANCE 长期呼吸支持登记研究](../IMPORTANCE_LONG_TERM_RESPIRATORY_SUPPORT/README.md) | 公开登记项目说明未列出可匿名下载的整夜四导联与逐次人工评分文件。 |
 | [巴塞罗那医院 Somté 与 Embletta 双气流研究](../BARCELONA_SOMTE_EMBLETTA_EXERCISE/README.md) | 可确认同夜双气流采集方案。附件不支持鼻压和热敏的逐夜配对评估。 |
 | [越南 SOHEW 医护人员居家呼吸监测](../VIETNAM_SOHEW_HSAT/README.md) | 有真实故障统计。未取得逐段信号，无法估计掉线持续时间或模型性能。 |
 | [Miniscreen plus 与 WatchPAT 分夜居家监测](../MINISCREEN_WATCHPAT_HOME/README.md) | 可参考两种设备的自报脱落情况。无法据问卷标出真实掉线的时间段。 |

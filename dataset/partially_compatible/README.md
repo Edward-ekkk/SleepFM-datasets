@@ -2,7 +2,11 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,021 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,025 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+
+[第 87 批](../catalog/two_tier/round087/README.md)复核 MGH 与公开参考的 7 对记录，另登记 4 项研究说明。
+
+[鼻压与热敏分工](./FLUTICASONE_DUAL_AIRFLOW_PSG/README.md) · [儿童鼻部检查](./NASAL_PATENCY_CHILDREN_123/README.md) · [儿童过敏性鼻炎](./RHINITIS_SLEEP_QUESTIONNAIRE_167/README.md) · [IMPORTANCE 登记](./IMPORTANCE_LONG_TERM_RESPIRATORY_SUPPORT/README.md)
 
 [第 86 批采集故障和双气流](../catalog/two_tier/round086/README.md)新增 4 项研究说明和 1 份设备导出样例，另核对 PAAWS 和 Dryad 旧来源。
 
