@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 239,
+  "source_count": 241,
   "entry_counts": {
     "original_file": 89,
-    "published_attachment": 116,
+    "published_attachment": 118,
     "processed_file": 29,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 211,
+  "preferred_urls_not_previously_in_source_readme": 213,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -6722,6 +6722,55 @@
       ],
       "provider_reference": "https://osf.io/xsbhw/",
       "project_pointer": "dataset/catalog/two_tier/round118/pulse.json"
+    },
+    {
+      "source_id": "PASHOS_BARCELONA_HSAT",
+      "readme": "dataset/partially_compatible/PASHOS_BARCELONA_HSAT/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "筛查工具和附表 DOCX",
+      "url": "https://ndownloader.figshare.com/files/33249510",
+      "access_check": {
+        "status": 200,
+        "format": "DOCX",
+        "bytes": 26791,
+        "sha256_complete": "32b652bb129f928060ce73e5b1c767f8d45102031ae9215555fcf429a2611350"
+      },
+      "scope": "居家端采集鼻气流与血氧。发布附件只有筛查工具和统计表，缺少胸腹带原件和人工事件起止。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://springernature.figshare.com/articles/journal_contribution/Additional_file_1_of_A_new_tool_to_screen_patients_with_severe_obstructive_sleep_apnea_in_the_primary_care_setting_a_prospective_multicenter_study/18482385",
+      "project_pointer": "dataset/catalog/two_tier/round119/attachments.json"
+    },
+    {
+      "source_id": "WILSON_PREGNANCY_SDB",
+      "readme": "dataset/partially_compatible/WILSON_PREGNANCY_SDB/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "母体结局 XLSX",
+      "url": "https://ndownloader.figshare.com/files/21768966",
+      "access_check": {
+        "status": 200,
+        "format": "XLSX",
+        "bytes": 35650,
+        "sha256_complete": "01ed86b4caa523e184d2ca834436d8965e977082cb3a587d941ed32f152e426a"
+      },
+      "scope": "可研究整夜指数及采集环境。两份表均缺连续 PSG 和逐次呼吸事件，无法做同夜波形对照。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "血压表 XLSX",
+          "url": "https://ndownloader.figshare.com/files/21768969",
+          "check": {
+            "status": 200,
+            "format": "XLSX",
+            "bytes": 81745,
+            "sha256_complete": "0d7e42ba6045ccdb52e4e555e6bbe16518c4666f6ec18de3b2fcacbca20aee2f"
+          }
+        }
+      ],
+      "provider_reference": "https://figshare.com/articles/dataset/Sleep-Disordered_Breathing_Does_Not_Impact_Maternal_Outcomes_in_Women_with_Hypertensive_Disorders_of_Pregnancy/11874831",
+      "project_pointer": "dataset/catalog/two_tier/round119/attachments.json"
     }
   ],
   "incremental_review": {
@@ -7034,5 +7083,14 @@
       "BERLIN_WRIST_PULSE_XSBHW"
     ],
     "scope": "Three clinical studies, one radar software release and a pulse-peak dataset. No full PSG supervision acquired."
+  },
+  "round119": {
+    "date": "2026-12-16",
+    "prior_index_commit": "17ded6de92a141bab3d09bb8359f598eca14ad98",
+    "new_source_access_entries": [
+      "PASHOS_BARCELONA_HSAT",
+      "WILSON_PREGNANCY_SDB"
+    ],
+    "scope": "Three published supplements, no additional PSG nights."
   }
 }

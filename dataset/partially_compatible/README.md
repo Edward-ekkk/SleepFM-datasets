@@ -2,9 +2,11 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,130 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,132 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[第 118 批监督窗口复算和设备对照](../catalog/two_tier/round118/README.md) · 新增 5 个部分符合来源。按原文件重算 1,108 份候选窗口计划，共 2,614,494 个可监督窗口，267,744 个阳性。仍有 46 条涉及参考信号缺口，全部候选保留原终审状态。严格新增 0 条，累计 0/2,000。[逐条监督清单](../catalog/two_tier/round118/candidates.csv) · [239 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+[第 119 批双气流检索与临床附表](../catalog/two_tier/round119/README.md) · 新增 2 个部分符合来源，公开材料为 3 份临床附表，未提供逐夜四路波形和人工事件。历史候选 1,108 条，严格终审 0/2,000。[241 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+
+[第 118 批监督窗口复算和设备对照](../catalog/two_tier/round118/README.md) · 新增 5 个部分符合来源。按原文件重算 1,108 份候选窗口计划，共 2,614,494 个可监督窗口，267,744 个阳性。仍有 46 条涉及参考信号缺口，全部候选保留原终审状态。严格新增 0 条，累计 0/2,000。[逐条监督清单](../catalog/two_tier/round118/candidates.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
 [第 117 批公开来源与双气流核查](../catalog/two_tier/round117/README.md) · 新增 1 个群体趋势来源。BOAS 有 19 个双气流夜，来自 12 人，缺人工呼吸事件。新增 2,795,167 个时间偏移的复核未触发新告警。严格新增 0 条，当前为 0/2,000。[公开参考对照清单](../catalog/two_tier/round114/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 

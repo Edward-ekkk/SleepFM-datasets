@@ -4,6 +4,8 @@
 
 | 来源 | 当前限制 |
 |---|---|
+| [西班牙巴塞罗那 PASHOS 社区筛查](<../PASHOS_BARCELONA_HSAT/README.md>) | 居家端采集鼻气流与血氧。发布附件只有筛查工具和统计表，缺少胸腹带原件和人工事件起止。 |
+| [澳大利亚妊娠期睡眠呼吸障碍与高血压](<../WILSON_PREGNANCY_SDB/README.md>) | 可研究整夜指数及采集环境。两份表均缺连续 PSG 和逐次呼吸事件，无法做同夜波形对照。 |
 | [澳大利亚慢性肾病研究的 ApneaLink 和 PSG 配对指标](../CKD_APNEALINK_PSG/README.md) | 有 57 行不同夜的两种 AHI 指标，适合比较采集条件。缺少四路波形和逐次人工事件。 |
 | [FREESIAS 儿童睡眠垫与呼吸带对照的方法附件](../FREESIAS_BCG_RESP/README.md) | 可参考睡眠垫的呼吸率质控和与呼吸带对照的方法。儿童研究，不计入成人目标，附件未发布整夜呼吸波形和逐事件标注。 |
 | [印度 Patna 实验室 AHI 和 ODI 研究采集表](../PATNA_AHI_ODI_FORM/README.md) | 公开件为调查与临床采集表。原始 PSG 资料需向作者申请，无法用此表构造呼吸事件监督。 |
