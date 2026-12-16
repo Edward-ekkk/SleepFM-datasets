@@ -1,0 +1,2282 @@
+{
+  "tally": {
+    "hosts": 88,
+    "all_requested_queries_returned": 61,
+    "any_search_response": 62,
+    "queries": 122,
+    "responses": 136,
+    "searches_completed": 89,
+    "host_file_entries": 3971,
+    "distinct_parent_and_basename": 2454,
+    "parent_dois": 41,
+    "parents_seen_across_sites": 18,
+    "file_index_rows_not_waveforms": true,
+    "pilot_not_included": true
+  },
+  "source_directory": "https://dataverse.org/installations/",
+  "pilot": [
+    {
+      "host": "borealisdata.ca",
+      "term": "fileName:*.edf",
+      "status": 200,
+      "total": 1507,
+      "url": "https://borealisdata.ca/api/search?q=fileName%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "70909759b230a5fc7334a1e613a0123b87bb50fca78109d9411b64e983315e4d"
+    },
+    {
+      "host": "borealisdata.ca",
+      "term": "filename:*.edf",
+      "status": 200,
+      "total": 0,
+      "url": "https://borealisdata.ca/api/search?q=filename%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "ed132ca32d1ce22313c3d9037ceded8dcb52782dcb51471f939eeff1b4ac9a0e"
+    },
+    {
+      "host": "borealisdata.ca",
+      "term": "name:*.edf",
+      "status": 200,
+      "total": 1507,
+      "url": "https://borealisdata.ca/api/search?q=name%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "acec12cef7f4f9190f87b386f31be9bc38b2eec2cd86f9706ed2e0b184819b4c"
+    },
+    {
+      "host": "dataverse.harvard.edu",
+      "term": "fileName:*.edf",
+      "status": 200,
+      "total": 1987,
+      "url": "https://dataverse.harvard.edu/api/search?q=fileName%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "8b6037b3a605018aa1ca1ced3d94dbd8fc799a910c330e9f203817b39e1dda08"
+    },
+    {
+      "host": "dataverse.harvard.edu",
+      "term": "filename:*.edf",
+      "status": 200,
+      "total": 0,
+      "url": "https://dataverse.harvard.edu/api/search?q=filename%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "ed132ca32d1ce22313c3d9037ceded8dcb52782dcb51471f939eeff1b4ac9a0e"
+    },
+    {
+      "host": "dataverse.harvard.edu",
+      "term": "name:*.edf",
+      "status": 200,
+      "total": 1987,
+      "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "6b73e7efe1c11355bb7556bd0e0287a5d26445d6d245d7eb4e77c4b133ae0494"
+    },
+    {
+      "host": "dataverse.nl",
+      "term": "fileName:*.edf",
+      "status": 200,
+      "total": 7,
+      "url": "https://dataverse.nl/api/search?q=fileName%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "6138d1c85e645dfec4dcd21b38fb9660cac8f6e48f53bebcb06f9924f778bb65"
+    },
+    {
+      "host": "dataverse.nl",
+      "term": "filename:*.edf",
+      "status": 200,
+      "total": 0,
+      "url": "https://dataverse.nl/api/search?q=filename%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "ed132ca32d1ce22313c3d9037ceded8dcb52782dcb51471f939eeff1b4ac9a0e"
+    },
+    {
+      "host": "dataverse.nl",
+      "term": "name:*.edf",
+      "status": 200,
+      "total": 7,
+      "url": "https://dataverse.nl/api/search?q=name%3A%2A.edf&type=file&per_page=10&start=0",
+      "sha256": "62fa4bc64144e7a9508cd30f73db735638a8398e0e8138d002094e7fae225d1f"
+    }
+  ],
+  "queries": [
+    {
+      "host": "agh.rodbuk.pl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:40.773211+00:00",
+          "url": "https://agh.rodbuk.pl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "arcadados.fiocruz.br",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:22.217345+00:00",
+          "url": "https://arcadados.fiocruz.br/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "archive.data.jhu.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:33.269925+00:00",
+          "url": "https://archive.data.jhu.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 403,
+          "sha256": "6689812ad0395883d537ca71c5e894b4b8468f98de17664a94674f1797b7760c",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "bonndata.uni-bonn.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:22.218277+00:00",
+          "url": "https://bonndata.uni-bonn.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "borealisdata.ca",
+      "term": "name:*.edf",
+      "index_total": 1507,
+      "received": 1507,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:23.424128+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "d8d81b2e5d2815943a2e3efa8551a385d761e188c9a7451f1c518bae5d3488da"
+        },
+        {
+          "offset": 250,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:30.808769+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=250",
+          "status": 200,
+          "sha256": "67f355a954bc653a9306198577cbb780e77d31c510400ffcc8dcbfd5c605190a"
+        },
+        {
+          "offset": 500,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:36.889491+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=500",
+          "status": 200,
+          "sha256": "9a2ac4160f02df5053882ae23e940f85d696337f8e3d576756fddce1aa183f7a"
+        },
+        {
+          "offset": 750,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:42.666198+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=750",
+          "status": 200,
+          "sha256": "2a9ca4c1170bef10c0e0d53c0097dbbff815b95d2b3b2e4f9a2a0cf96d45938b"
+        },
+        {
+          "offset": 1000,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:49.980640+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=1000",
+          "status": 200,
+          "sha256": "41d6e6ca58741ab2e40d4936c6299e0c1ba2e3b2c8165c1f64f0ba761c9eea5b"
+        },
+        {
+          "offset": 1250,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:56.679241+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=1250",
+          "status": 200,
+          "sha256": "2ae23f1b965250f14d2260ae56317d3aaed5b1d9ca7081e8a41d328acfc14b20"
+        },
+        {
+          "offset": 1500,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:03.242861+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=1500",
+          "status": 200,
+          "sha256": "56c8d5babb755bbfa100cad5752117a8d16afc7b244a33a0c1da93981862fd45"
+        }
+      ]
+    },
+    {
+      "host": "borealisdata.ca",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:05.454354+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "borealisdata.ca",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 2,
+      "received": 2,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:07.715371+00:00",
+          "url": "https://borealisdata.ca/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "c1e58094c6f11accb649b3a4f3607609f0f89f023b2cdf885248689a43672cfc"
+        }
+      ]
+    },
+    {
+      "host": "cedapdados.ufrgs.br",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:23.427470+00:00",
+          "error": "ReadTimeout"
+        }
+      ]
+    },
+    {
+      "host": "dadosabertos.rnp.br",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:40.466142+00:00",
+          "error": "SSLError"
+        }
+      ]
+    },
+    {
+      "host": "danebadawcze.uw.edu.pl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:23.990181+00:00",
+          "url": "https://danebadawcze.uw.edu.pl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "414cae2a038fa2f5b8eb1d97d93478ba45e555a1ba14d6004a2703a36b180355",
+          "error": "KeyError"
+        }
+      ]
+    },
+    {
+      "host": "dare.uol.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:24.956964+00:00",
+          "url": "https://dare.uol.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "darus.uni-stuttgart.de",
+      "term": "name:*.edf",
+      "index_total": 350,
+      "received": 350,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:30.358489+00:00",
+          "url": "https://darus.uni-stuttgart.de/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "77fa7af28648596ace38efbb36bd41aafb9de22efeceed3e578820395c309aa6"
+        },
+        {
+          "offset": 250,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:37.211728+00:00",
+          "url": "https://darus.uni-stuttgart.de/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=250",
+          "status": 200,
+          "sha256": "5b219441039857578d232b9347b7bfdaf9b8547222939f18a801ab02b72fe979"
+        }
+      ]
+    },
+    {
+      "host": "darus.uni-stuttgart.de",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:46.972817+00:00",
+          "url": "https://darus.uni-stuttgart.de/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "darus.uni-stuttgart.de",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:51.951712+00:00",
+          "error": "ReadTimeout"
+        }
+      ]
+    },
+    {
+      "host": "data.brin.go.id",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:22.218549+00:00",
+          "url": "https://data.brin.go.id/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "data.fz-juelich.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 9,
+      "received": 9,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:33.507213+00:00",
+          "url": "https://data.fz-juelich.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "825ba3eb4bdc84335bc8a2bf86d1ba8b825d263661ebf44cba5447d49a3a40ca"
+        }
+      ]
+    },
+    {
+      "host": "data.goettingen-research-online.de",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:04.335430+00:00",
+          "url": "https://data.goettingen-research-online.de/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "data.goettingen-research-online.de",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:06.741590+00:00",
+          "url": "https://data.goettingen-research-online.de/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "data.goettingen-research-online.de",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:09.173048+00:00",
+          "url": "https://data.goettingen-research-online.de/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "data.inrae.fr",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:22.768025+00:00",
+          "url": "https://entrepot.recherche.data.gouv.fr/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "data.inrae.fr",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:27.258278+00:00",
+          "url": "https://entrepot.recherche.data.gouv.fr/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "data.inrae.fr",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:31.613674+00:00",
+          "url": "https://entrepot.recherche.data.gouv.fr/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "data.scielo.org",
+      "term": "name:*.edf",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:03.486940+00:00",
+          "url": "https://data.scielo.org/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 403,
+          "sha256": "e50a31d321d7f7c972553207d2972786da33634a4c51179b6e1814b36ff9d8b5",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "data.tu-dortmund.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:42.348424+00:00",
+          "url": "https://data.tu-dortmund.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "datadoi.ee",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:26.115506+00:00",
+          "url": "https://datadoi.ee/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "datahub.polen.fccn.pt",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:36.367028+00:00",
+          "url": "https://datahub.polen.fccn.pt/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "datahub.tec.mx",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:42.284797+00:00",
+          "error": "ReadTimeout"
+        }
+      ]
+    },
+    {
+      "host": "datarepositorium.sdum.uminho.pt",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:26.333104+00:00",
+          "error": "SSLError"
+        }
+      ]
+    },
+    {
+      "host": "datarepositorium.uminho.pt",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:52.382691+00:00",
+          "url": "https://datarepositorium.uminho.pt/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "datarepositorium.uminho.pt",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:56.777699+00:00",
+          "url": "https://datarepositorium.uminho.pt/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "datarepositorium.uminho.pt",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:00.158298+00:00",
+          "url": "https://datarepositorium.uminho.pt/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "datasets.lib.berkeley.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:42.458217+00:00",
+          "url": "https://datasets.lib.berkeley.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataspace.ust.hk",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:27.149754+00:00",
+          "url": "https://dataspace.hkust.edu.hk/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "datav.udec.cl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:39.993891+00:00",
+          "url": "https://datav.udec.cl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.acg.maine.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:34.958081+00:00",
+          "url": "https://dataverse.acg.maine.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 404,
+          "sha256": "dd67ef7f173a0f0e2fed7d21d5aad4d58702f9dbb405ff153907ad0b7471d6c4",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ada.edu.au",
+      "term": "name:*.edf",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:17.003103+00:00",
+          "url": "https://dataverse.ada.edu.au/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "e52b2e2e297fa55b4d13019de866b4a8c6eda689438b4901083d365b15704ef3",
+          "error": "JSONDecodeError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ada.edu.au",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:18.633554+00:00",
+          "url": "https://dataverse.ada.edu.au/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6737c4cef55a3a3f66a8e7cd995b1e9bf8b05bb9a7b967ed8dbef772d78c8abd",
+          "error": "JSONDecodeError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ada.edu.au",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:20.179772+00:00",
+          "url": "https://dataverse.ada.edu.au/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "2c8ca6832476b7517f19562c8040ceaf90d738b3920111f16c3baf8989799ba3",
+          "error": "JSONDecodeError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.arcc.uwyo.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:44.365636+00:00",
+          "url": "https://dataverse.arcc.uwyo.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.asu.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 1,
+      "received": 1,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:22.217716+00:00",
+          "url": "https://dataverse.asu.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "a0c32fc5e9589784036a5407c4d095e39b558061a1ac2b2cf35a6642eb1ce09c"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.bsc.es",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:22.218968+00:00",
+          "url": "https://dataverse.bsc.es/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.carc.usc.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:43.965171+00:00",
+          "url": "https://dataverse.carc.usc.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.cidacs.org",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:23.732706+00:00",
+          "url": "https://dataverse.cidacs.org/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.csuc.cat",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:34.164097+00:00",
+          "url": "https://dataverse.csuc.cat/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.csuc.cat",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:36.695335+00:00",
+          "url": "https://dataverse.csuc.cat/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.csuc.cat",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 48,
+      "received": 48,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:39.134945+00:00",
+          "url": "https://dataverse.csuc.cat/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "5ba663a3c9cff069ac5e133579482022a8fc1d4e951ac3054d5263aa2214b9ff"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.dartmouth.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:25.003959+00:00",
+          "url": "https://dataverse.dartmouth.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.deic.dk",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:27.805990+00:00",
+          "url": "https://dataverse.deic.dk/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 503,
+          "sha256": "9030d69eb49ea5277cf33996d1a2f0fc14dfdebfa59bad9fb251662cf547d254",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.fiu.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:30.549407+00:00",
+          "url": "https://dataverse.fiu.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.harvard.edu",
+      "term": "name:*.edf",
+      "index_total": 1987,
+      "received": 1987,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:23.423540+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6c307914407d110ff3a9da96f31bb37541a07414edd559ae3d4f05b2ecb254d8"
+        },
+        {
+          "offset": 250,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:28.877134+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=250",
+          "status": 200,
+          "sha256": "843b7d232432b71c8fd53ce168a0552d2b22f76c66eb98db4c7d8f295ed4b893"
+        },
+        {
+          "offset": 500,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:34.585055+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=500",
+          "status": 200,
+          "sha256": "54d6f05759db32670849a4f73f55a785ea9889aacc2698d80333a8656850243b"
+        },
+        {
+          "offset": 750,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:39.821528+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=750",
+          "status": 200,
+          "sha256": "9965fe938444a6cedefe6546bbef19a27a8130565cbbbc43d5d03d94e68ff0f6"
+        },
+        {
+          "offset": 1000,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:45.240661+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=1000",
+          "status": 200,
+          "sha256": "6d52f218a792ca729632c6d7a560773afe08cff15d43eeb0d396d4856561976a"
+        },
+        {
+          "offset": 1250,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:50.619126+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=1250",
+          "status": 200,
+          "sha256": "03a1abff3edad35fc3cf2b980f22fb4ec7581c79deb1dbb686c179499dc9678a"
+        },
+        {
+          "offset": 1500,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:55.706679+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=1500",
+          "status": 200,
+          "sha256": "7fa109a7884c336d512c98f6f7fe26c3672b86f1b4a2eace800bd71c1c29d00a"
+        },
+        {
+          "offset": 1750,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:01.055160+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=1750",
+          "status": 200,
+          "sha256": "5eb9d0e8e85ad787261a997487e5aeca4d900e50090e295baa3a364b0b043f92"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.harvard.edu",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 3,
+      "received": 3,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:06.054533+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "49048bb1b5298d5a3e9f8a21e3a4edae71e442703184f5eddad3536771f31345"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.harvard.edu",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 4,
+      "received": 4,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:10.488299+00:00",
+          "url": "https://dataverse.harvard.edu/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "c46c95b77e01ce6b6a6212f9c1ce0768c6b6396dc6606459a63a3b5630ed3eb2"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ideal.ufpb.br",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:26.256469+00:00",
+          "url": "https://dataverse.ideal.ufpb.br/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.iit.it",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 49,
+      "received": 49,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:32.970377+00:00",
+          "url": "https://dataverse.iit.it/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "f725d46f9254cda94d34c55cd7e77795d4c8080bca1e651a639d66d09112da67"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ird.fr",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:21.590182+00:00",
+          "url": "https://dataverse.ird.fr/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ird.fr",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:24.677617+00:00",
+          "url": "https://dataverse.ird.fr/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ird.fr",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:27.661304+00:00",
+          "url": "https://dataverse.ird.fr/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.javeriana.edu.co",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:39.996394+00:00",
+          "url": "https://dataverse.javeriana.edu.co/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.lib.nycu.edu.tw",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:35.016446+00:00",
+          "url": "https://dataverse.lib.nycu.edu.tw/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.lib.unb.ca",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:43.524300+00:00",
+          "url": "https://dataverse.lib.unb.ca/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.lib.virginia.edu",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:16.237366+00:00",
+          "url": "https://dataverse.lib.virginia.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.lib.virginia.edu",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:18.506081+00:00",
+          "url": "https://dataverse.lib.virginia.edu/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.lib.virginia.edu",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:22.009283+00:00",
+          "url": "https://dataverse.lib.virginia.edu/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.nl",
+      "term": "name:*.edf",
+      "index_total": 7,
+      "received": 7,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:23.424382+00:00",
+          "url": "https://dataverse.nl/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "62fa4bc64144e7a9508cd30f73db735638a8398e0e8138d002094e7fae225d1f"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.nl",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 1,
+      "received": 1,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:25.560372+00:00",
+          "url": "https://dataverse.nl/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "aa90512705efb45391bb3454f81171aa736ca3562e9131112de9d900794505bf"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.nl",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:27.751211+00:00",
+          "url": "https://dataverse.nl/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.no",
+      "term": "name:*.edf",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:32.694251+00:00",
+          "url": "https://dataverse.no/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 403,
+          "sha256": "1f2e1251b1d5fab2f47bbfe3e09b149064e61571f98a5e02c6ace5f86bacb1d5",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.orc.gmu.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:31.435144+00:00",
+          "url": "https://dataverse.orc.gmu.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.rhi.hi.is",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:27.314772+00:00",
+          "url": "https://gagnis.hi.is/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.rsu.lv",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:41.715089+00:00",
+          "url": "https://dataverse.rsu.lv/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.tdl.org",
+      "term": "name:*.edf",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:11.919311+00:00",
+          "url": "https://dataverse.tdl.org/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 403,
+          "sha256": "14163a9ad9399060757a1a277eff3a35578e8282f2946312d1d2256a54ef1070",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ucla.edu",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:16.539908+00:00",
+          "url": "https://dataverse.ucla.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ucla.edu",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:18.642955+00:00",
+          "url": "https://dataverse.ucla.edu/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ucla.edu",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:20.667015+00:00",
+          "url": "https://dataverse.ucla.edu/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.uclouvain.be",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 1,
+      "received": 1,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:35.512374+00:00",
+          "url": "https://dataverse.uclouvain.be/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "bd887e3188f42181e0dc7c2bfd120c97ecbd91f6ffaa1ffce07587d22862134a"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.udel.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:42.799685+00:00",
+          "url": "https://dataverse.udel.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.ufabc.edu.br",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:36.983246+00:00",
+          "error": "SSLError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.uliege.be",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:43.232552+00:00",
+          "url": "https://dataverse.uliege.be/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.unb.br",
+      "term": "name:*.edf",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:20.026065+00:00",
+          "error": "ReadTimeout"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.unc.edu",
+      "term": "name:*.edf",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:12.840130+00:00",
+          "url": "https://dataverse.unc.edu/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 401,
+          "sha256": "2cfca4418893183cbb6f3e43f3e9721d3974f6a967c91d3814a44be2dcf6d436",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.unc.edu",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:14.162484+00:00",
+          "url": "https://dataverse.unc.edu/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 401,
+          "sha256": "2cfca4418893183cbb6f3e43f3e9721d3974f6a967c91d3814a44be2dcf6d436",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.unc.edu",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:15.468746+00:00",
+          "url": "https://dataverse.unc.edu/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 401,
+          "sha256": "2cfca4418893183cbb6f3e43f3e9721d3974f6a967c91d3814a44be2dcf6d436",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.unimi.it",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:10.387521+00:00",
+          "url": "https://dataverse.unimi.it/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.unimi.it",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:12.304157+00:00",
+          "url": "https://dataverse.unimi.it/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.unimi.it",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:14.303563+00:00",
+          "url": "https://dataverse.unimi.it/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "dataverse.yale.edu",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:44.929887+00:00",
+          "url": "https://dataverse.yale.edu/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "datos.uchile.cl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:38.024934+00:00",
+          "url": "https://datos.uchile.cl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "datos.unlp.edu.ar",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:38.432596+00:00",
+          "url": "https://datos.unlp.edu.ar/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 502,
+          "sha256": "0c55b04b58cffb26a7e0faf86b7940dcc1773184657436ed6f36b495b7d36004",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "datos.usach.cl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:39.357527+00:00",
+          "url": "https://datos.usach.cl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "datosdeinvestigacion.udea.edu.co",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:38.659591+00:00",
+          "url": "https://datosdeinvestigacion.udea.edu.co/challenge?next=%2Fapi%2Fsearch",
+          "status": 200,
+          "sha256": "7edd8ad963967f7ebba8f2b1440df48d1f495fe4204b3b71c26e561f41b036c9",
+          "error": "JSONDecodeError"
+        }
+      ]
+    },
+    {
+      "host": "datosinvestigacion.udistrital.edu.co",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:40.385291+00:00",
+          "url": "https://datosinvestigacion.udistrital.edu.co/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "dmportal.biodata.pt",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:22.217983+00:00",
+          "url": "https://dmportal.biodata.pt/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "domusdados.unifesp.br",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:27.868707+00:00",
+          "url": "https://domusdados.unifesp.br/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 403,
+          "sha256": "bc613b319080b2934935df41c9e1e9ed6a8f0ba95fdb665ef9b52024e227f0ad",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "dunas.ua.pt",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:28.836181+00:00",
+          "error": "ReadTimeout"
+        }
+      ]
+    },
+    {
+      "host": "dvn.fudan.edu.cn",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:30.623654+00:00",
+          "error": "SSLError"
+        }
+      ]
+    },
+    {
+      "host": "edatos.consorciomadrono.es",
+      "term": "name:*.edf",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:44.354845+00:00",
+          "error": "ReadTimeout"
+        }
+      ]
+    },
+    {
+      "host": "edmond.mpdl.mpg.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:29.437866+00:00",
+          "url": "https://edmond.mpg.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "entrepot.recherche.data.gouv.fr",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:23.424771+00:00",
+          "url": "https://entrepot.recherche.data.gouv.fr/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "entrepot.recherche.data.gouv.fr",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:25.791867+00:00",
+          "url": "https://entrepot.recherche.data.gouv.fr/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "entrepot.recherche.data.gouv.fr",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:28.446277+00:00",
+          "url": "https://entrepot.recherche.data.gouv.fr/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "health-study-hub.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:31.781860+00:00",
+          "url": "https://health-study-hub.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 404,
+          "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "heidata.uni-heidelberg.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:32.151908+00:00",
+          "url": "https://heidata.uni-heidelberg.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "infraverse.zih.tu-dresden.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:33.732716+00:00",
+          "url": "https://infraverse.zih.tu-dresden.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "lifesciences.datastations.nl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:24.658189+00:00",
+          "url": "https://lifesciences.datastations.nl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "opendata.pku.edu.cn",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:36.349166+00:00",
+          "url": "https://opendata.pku.edu.cn/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "osnadata.ub.uni-osnabrueck.de",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:36.073195+00:00",
+          "url": "https://osnadata.ub.uni-osnabrueck.de/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "rdr.kuleuven.be",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 2,
+      "received": 2,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:34.243862+00:00",
+          "url": "https://rdr.kuleuven.be/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "937860691801ea9a0b7c3a91fa624665a11c982d384f931dbf2d32b7bf137e93"
+        }
+      ]
+    },
+    {
+      "host": "redata.anii.org.uy",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:37.520365+00:00",
+          "url": "https://redata.anii.org.uy/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "redu.unicamp.br",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:48:59.979684+00:00",
+          "url": "https://redu.unicamp.br/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "ab574723487b045b4a9d11436ed8de1b087c5204951ff56984d486b8ef503922"
+        }
+      ]
+    },
+    {
+      "host": "redu.unicamp.br",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:02.374563+00:00",
+          "url": "https://redu.unicamp.br/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd810f4a1bbd8734d13927d0ac1492d8ee6b43aea85e1f5769621551f3d7b024"
+        }
+      ]
+    },
+    {
+      "host": "redu.unicamp.br",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:04.673048+00:00",
+          "url": "https://redu.unicamp.br/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "6e1714f077539007078649cf902b5cd8e9107515fe0006c8a545fe7344e5046c"
+        }
+      ]
+    },
+    {
+      "host": "repod.icm.edu.pl",
+      "term": "name:*.edf",
+      "index_total": 0,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:06.915715+00:00",
+          "url": "https://repod.icm.edu.pl/api/search?q=name%3A%2A.edf&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "9f04f8fb91dbed4b710ef8f5952aef68bee447383e6eea3b235f06f55d8a2045",
+          "error": "KeyError"
+        }
+      ]
+    },
+    {
+      "host": "repod.icm.edu.pl",
+      "term": "name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml",
+      "index_total": 0,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:09.641311+00:00",
+          "url": "https://repod.icm.edu.pl/api/search?q=name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "bd32aa103d528759fafa8d83e92f31161a1cc1c201d84506a43b00d1f89c28b0",
+          "error": "KeyError"
+        }
+      ]
+    },
+    {
+      "host": "repod.icm.edu.pl",
+      "term": "name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen*",
+      "index_total": 0,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 250,
+          "checked_utc": "2026-12-16T02:49:16.979344+00:00",
+          "url": "https://repod.icm.edu.pl/api/search?q=name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A&type=file&per_page=250&start=0",
+          "status": 200,
+          "sha256": "283b6128ad856befd21083e7c2602047f22551ba698a7602c8e89ee0560dd004",
+          "error": "KeyError"
+        }
+      ]
+    },
+    {
+      "host": "repositoriopesquisas.ibict.br",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:32.808907+00:00",
+          "url": "https://repositoriopesquisas.ibict.br/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 403,
+          "sha256": "78342a0905a72ce44da083dcb5d23b8ea0c16992ba2a82eece97e033d76ba3d3",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "research-data.urosario.edu.co",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:39.311105+00:00",
+          "url": "https://research-data.urosario.edu.co/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 403,
+          "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "researchdata.cuhk.edu.hk",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:23.814526+00:00",
+          "url": "https://researchdata.cuhk.edu.hk/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "researchdata.lib.polyu.edu.hk",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:36.843559+00:00",
+          "url": "https://researchdata.lib.polyu.edu.hk/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "researchdata.ntu.edu.sg",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": null,
+      "received": 0,
+      "complete": false,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:28.629718+00:00",
+          "url": "https://researchdata.ntu.edu.sg/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 403,
+          "sha256": "80c1d58e89f188a43e8413c3b3052c0f9ba92d5acd2e6f0c134f23c24c9b7c86",
+          "error": "HTTPError"
+        }
+      ]
+    },
+    {
+      "host": "sano.rodbuk.pl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:41.862815+00:00",
+          "url": "https://sano.rodbuk.pl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "uj.rodbuk.pl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:40.882612+00:00",
+          "url": "https://uj.rodbuk.pl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    },
+    {
+      "host": "uwr.rodbuk.pl",
+      "term": "name:*.edf OR name:*.rml OR name:*.edf.gz OR name:*.edfz OR name:*.edf.zip OR name:*.psg OR name:*.sprof OR name:*.resp OR name:*.slp OR name:*.edf.xml OR name:*apnea* OR name:*apnoea* OR name:*hypopnea* OR name:*polysomno* OR name:*polisono* OR name:*polissonog* OR name:*polisonno* OR name:*polisomno* OR name:*noxturnal* OR name:*somnoscreen* OR name:*hypopnoea* OR name:*apneia* OR name:*respiratory_event* OR name:*thermistor* OR name:*nasal_pressure*",
+      "index_total": 0,
+      "received": 0,
+      "complete": true,
+      "pages": [
+        {
+          "offset": 0,
+          "n": 200,
+          "checked_utc": "2026-12-16T02:59:43.613659+00:00",
+          "url": "https://uwr.rodbuk.pl/api/search?q=name%3A%2A.edf+OR+name%3A%2A.rml+OR+name%3A%2A.edf.gz+OR+name%3A%2A.edfz+OR+name%3A%2A.edf.zip+OR+name%3A%2A.psg+OR+name%3A%2A.sprof+OR+name%3A%2A.resp+OR+name%3A%2A.slp+OR+name%3A%2A.edf.xml+OR+name%3A%2Aapnea%2A+OR+name%3A%2Aapnoea%2A+OR+name%3A%2Ahypopnea%2A+OR+name%3A%2Apolysomno%2A+OR+name%3A%2Apolisono%2A+OR+name%3A%2Apolissonog%2A+OR+name%3A%2Apolisonno%2A+OR+name%3A%2Apolisomno%2A+OR+name%3A%2Anoxturnal%2A+OR+name%3A%2Asomnoscreen%2A+OR+name%3A%2Ahypopnoea%2A+OR+name%3A%2Aapneia%2A+OR+name%3A%2Arespiratory_event%2A+OR+name%3A%2Athermistor%2A+OR+name%3A%2Anasal_pressure%2A&type=file&per_page=200&start=0",
+          "status": 200,
+          "sha256": "24afafb8eea89977797ec6091b724076c4e03ee48c94ab85e810b5ea8574a64e"
+        }
+      ]
+    }
+  ]
+}

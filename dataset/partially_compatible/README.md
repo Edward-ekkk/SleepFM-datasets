@@ -4,7 +4,9 @@
 
 归档保留 4,124 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[第 114 批双气流样例和反向复核](../catalog/two_tier/round114/README.md) · 1,108 条候选已完成首轮和反向复核，1,055 条暂未见异常，53 条待核。新增 1 份同夜双气流样例，1,583 个共同信号窗口，未提供人工呼吸事件。严格准入 0/2,000 条。[最新逐条清单](../catalog/two_tier/round114/progress.csv) · [233 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+[第 115 批检索结果与去重告警复核](../catalog/two_tier/round115/README.md) · 核对 41 个研究条目，未增加可计数的成人原始夜。12 对告警可追溯到恒值片段的检索误报，另有 56 对连续性缺口仍待补证。严格准入 0/2,000 条。[最新逐条清单](../catalog/two_tier/round114/progress.csv) · [233 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+
+[第 114 批双气流样例和反向复核](../catalog/two_tier/round114/README.md) · 1,108 条候选已完成首轮和反向复核，1,055 条暂未见异常，53 条待核。新增 1 份同夜双气流样例，1,583 个共同信号窗口，未提供人工呼吸事件。严格准入 0/2,000 条。[第 114 批逐条清单](../catalog/two_tier/round114/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
 [第 113 批首轮比对与公开材料](../catalog/two_tier/round113/README.md) · 1,108 条候选已完成首轮比对，1,059 条暂未见异常，49 条待复核。反向极性补查已核对 256 条。新增 6 张来源卡，补齐 2 个原有来源的附件入口。严格准入 0/2,000 条。[第 113 批逐条清单](../catalog/two_tier/round113/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 

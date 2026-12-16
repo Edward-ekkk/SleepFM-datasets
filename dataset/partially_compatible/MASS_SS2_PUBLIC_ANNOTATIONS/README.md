@@ -1,5 +1,9 @@
 # SS2 Sleep Annotations
 
+## [第 115 批核对](../../catalog/two_tier/round115/mass.md)
+
+[独立注释目录](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/Y889CS)列出 72 份 EDF，元数据中没有标为受限。这里包括分期、不同评分者的睡眠纺锤波和 K 复合波，不能按文件数增加独立记录。 MASS SS2 的[原站信号与分期目录](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/K26LXJ)列出 19 份整夜 PSG 和 19 份配套分期，38 份文件均受限。列有热敏气流，未列出独立胸腹带和血氧。 [波形核查](../DC-464eb670f199/README.md) 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

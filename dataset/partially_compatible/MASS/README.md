@@ -1,5 +1,9 @@
 # Montreal Archive of Sleep Studies
 
+## [第 115 批核对](../../catalog/two_tier/round115/mass.md)
+
+MASS SS1 的[原站信号与分期目录](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/OVISPE)列出 53 份整夜 PSG 和 53 份配套分期，106 份文件均受限。热敏气流和气流导管，未列出胸腹双带与血氧。导管类型及逐夜双气流情况未核实。 哈佛索引对这批文件给出的大小均为 -1，未标受限。以持有文件的原站为准。[独立注释目录](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/8ZEAWT)列出 53 份 EDF，元数据中没有标为受限。作者另有呼吸事件的说明，尚未取得可配对的整夜波形。此前匿名请求注释时遇到访客登记，本批未重新提交。 [注释核查](../MASS_SS1_PUBLIC_ANNOTATIONS/README.md) 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

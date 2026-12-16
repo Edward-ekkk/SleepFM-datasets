@@ -1,5 +1,9 @@
 # SS5 Biosignals and Sleep stages SS5 Biosignaux et stades de sommeil
 
+## [第 115 批核对](../../catalog/two_tier/round115/mass.md)
+
+MASS SS5 的[原站信号与分期目录](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/WZQMAB)列出 26 份整夜 PSG 和 26 份配套分期，52 份文件均受限。公布的信号表仅列脑电、眼电、肌电和心电。 哈佛索引对这批文件给出的大小均为 -1，未标受限。以持有文件的原站为准。[独立注释目录](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/7BBHEH)列出 26 份 EDF，元数据中没有标为受限。注释文件名无法确认人工呼吸事件类型及起止时间。 [注释核查](../ROUTE273_MASS_SS5_ANNOTATIONS/README.md) 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

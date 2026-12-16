@@ -1,5 +1,9 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## [第 115 批核对](../../catalog/two_tier/round115/README.md)
+
+作为查询端有 3 对告警，作为参考端有 8 对。其中 2 对是本研究不同记录键间的比较，两个方向的统计有交集。参考导联在告警片段中间 594 秒均为常值。这些位置需要原始采集和记录对应关系的进一步证据。 本批未新增严格准入记录。
+
 ## [第 114 批核对](../../catalog/two_tier/round114/README.md)
 
 31 条历史候选合并核对后 27 条暂未见异常，4 条待核。序号 1095 触发反向胸带告警，1079 新增一对不同键告警。对既有全部告警另做全时移复核，尚未确认重复。 本批未新增严格准入记录。

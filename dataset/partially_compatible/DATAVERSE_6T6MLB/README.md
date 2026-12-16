@@ -1,5 +1,9 @@
 # Positive Airway Pressure and Mask Factors Affecting Adherence in Patients with Obstructive Sleep Apnea
 
+## [第 115 批核对](../../catalog/two_tier/round115/README.md)
+
+[原站条目](https://doi.org/10.7910/DVN/6T6MLB)的公开说明确认研究材料是正压通气依从性问卷。此次文件索引同样显示受限，命中的是 15,049 字节表格。缺整夜四路原始信号与逐事件时间。保留为排除说明。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

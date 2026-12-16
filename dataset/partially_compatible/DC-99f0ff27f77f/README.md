@@ -1,5 +1,9 @@
 # Millimeter-wave vital sensing with reference — 全部24人48条件
 
+## [第 115 批核对](../../catalog/two_tier/round115/README.md)
+
+按文件名检索命中 [CORA 原站](https://doi.org/10.34810/DATA2962) 的 48 个带有 Apnea 字样的附件。原站清单共 98 个文件，与之前核对的 24 人静息和主动屏息研究为同一 DOI。保留雷达与参考传感器的实验用途。主动屏息不计作睡眠呼吸事件，未重新下载或重复计数。 本批未新增严格准入记录。
+
 ## 原件下载
 
 [静息／屏息原件示例：VS01_Apnea.mat](<https://dataverse.csuc.cat/api/access/datafile/403514>)

@@ -1,5 +1,9 @@
 # Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological
 
+## [第 115 批核对](../../catalog/two_tier/round115/README.md)
+
+本来源作为参考时，1 对比较有连续性缺口。1,057 个原时移经逐段双精度计算仍需核对。保留以前的未屏蔽信号试算和原时间轴，尚未据此放行或删除记录。
+
 ## [第 107 批复核](../../catalog/two_tier/round107/README.md)
 
 参考记录 normal_04 涉及 1 对存在不可比时移的比较。对应时移的参考侧缺少连续 600 秒两路可比信号，仍待核对。本次未新增严格准入记录。

@@ -1,5 +1,9 @@
 # Search strategy for Insomnia polysomnography and actigraphy
 
+## [第 115 批核对](../../catalog/two_tier/round115/README.md)
+
+[Borealis 目录](https://doi.org/10.5683/SP3/C0SY7K)只有 1 份 RTF 附件，描述为失眠综述的检索策略。另一个站点还收录了相同 DOI 的条目。归并后没有临床记录。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

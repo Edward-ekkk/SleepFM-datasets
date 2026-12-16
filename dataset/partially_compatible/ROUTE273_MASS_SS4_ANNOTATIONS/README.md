@@ -1,5 +1,9 @@
 # MASS SS4 Sleep Annotations
 
+## [第 115 批核对](../../catalog/two_tier/round115/mass.md)
+
+[独立注释目录](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/CHG82L)列出 40 份 EDF，元数据中没有标为受限。注释文件名无法确认人工呼吸事件类型及起止时间。 MASS SS4 的[原站信号与分期目录](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/MUELFO)列出 40 份整夜 PSG 和 40 份配套分期，80 份文件均受限。列有热敏气流与血氧，未列出胸腹双带。 [波形核查](../DC-a5edead5aaa1/README.md) 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |
