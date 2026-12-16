@@ -1,5 +1,9 @@
 # 心率动力学与暂停预测的复用来源说明
 
+## [第 116 批核对](../../catalog/two_tier/round116/README.md)
+
+[Dryad 目录](https://doi.org/10.5061/dryad.d45gs)有 Data.rar 与作者说明两份文件。结合已核说明，归入 Apnea-ECG 和 UCDDB 的复用材料，不按压缩包再算原始夜。 本批未新增严格准入记录。
+
 ## 原件下载
 
 [README_for_Data.docx](<https://zenodo.org/api/records/4994456/files/README_for_Data.docx/content>)

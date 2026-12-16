@@ -1,5 +1,9 @@
 # Data from: physiological and emotional assessment of college students using wearable and mobile devices during the 2020 COVID-19 lockdown: an intensive, longitudinal dataset
 
+## [第 116 批核对](../../catalog/two_tier/round116/README.md)
+
+[Dryad 研究说明](https://datadryad.org/dataset/doi:10.7280/D1WH6T)列出 21 名加州学生，Samsung 手表和 Oura 戒指等设备，发布包为 ifh_affect.zip 与 README.md。手表每两小时采集 12 分钟，脉搏波、加速度和陀螺仪为 20 Hz，压力为 10 Hz。压力来自手表，未见连续鼻压或人工呼吸事件依据。间歇采集属于计划安排，不能标作真实掉线。官网说明可查，匿名说明文件 API 返回 401，未下载大包。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

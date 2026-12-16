@@ -1,6 +1,8 @@
 # SleepFM 数据来源与模型适配目录
 
-[第 115 批检索结果与去重告警复核](dataset/catalog/two_tier/round115/README.md) · 核对 41 个研究条目，未增加可计数的成人原始夜。12 对告警可追溯到恒值片段的检索误报，另有 56 对连续性缺口仍待补证。严格准入 0/2,000 条。[最新逐条清单](dataset/catalog/two_tier/round114/progress.csv) · [233 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+[第 116 批同键对照与 Dryad 文件核查](dataset/catalog/two_tier/round116/README.md) · 1,108 条候选的 1,123 组同键对照全部找回。同夜版本只计一次。Dryad 核对 48 个 DOI 和 21 份文件清单。严格新增 0 条，当前为 0/2,000。[最新逐条清单](dataset/catalog/two_tier/round114/progress.csv) · [233 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
+
+[第 115 批检索结果与去重告警复核](dataset/catalog/two_tier/round115/README.md) · 核对 41 个研究条目，未增加可计数的成人原始夜。12 对告警可追溯到恒值片段的检索误报，另有 56 对连续性缺口仍待补证。严格准入 0/2,000 条。[第 115 批沿用的逐条清单](dataset/catalog/two_tier/round114/progress.csv) · [下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
 [第 114 批双气流样例和反向复核](dataset/catalog/two_tier/round114/README.md) · 1,108 条候选已完成首轮和反向复核，1,055 条暂未见异常，53 条待核。新增 1 份同夜双气流样例，1,583 个共同信号窗口，未提供人工呼吸事件。严格准入 0/2,000 条。[第 114 批逐条清单](dataset/catalog/two_tier/round114/progress.csv) · [下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
@@ -83,7 +85,7 @@
 
 该次排查覆盖 67 个材料来源，包括当时已登记的原件、适配材料及一个公开的呼吸相位派生来源。
 
-截至 2026-12-16 第 115 批，4,124 张来源卡中有 233 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
+截至 2026-12-16 第 116 批，4,124 张来源卡中有 233 项已登记原件或适配材料。其余条目含候选、镜像、受限来源和非数据命中。历史质量筛查保留了 1,108 条原始记录候选，通过全部终审的独立成人事件监督记录为 0/2,000。[最新取得的厂商四通道和人工标记](dataset/catalog/two_tier/round083/README.md)及[实际训练输入去重范围](dataset/catalog/two_tier/round082/README.md)已分别核对。
 
 旧版 LFS 原件与附件清单覆盖 56 个来源目录，当时登记 6,754 个文件条目、6,670 个不同文件哈希。[旧版清单与统计范围](dataset/catalog/two_tier/PAYLOAD_IDENTITY_AUDIT.json)
 

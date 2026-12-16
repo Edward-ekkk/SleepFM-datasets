@@ -1,5 +1,9 @@
 # Data from: Modifying maternal sleep position in the third trimester of pregnancy with positional therapy: a randomized pilot trial
 
+## [第 116 批核对](../../catalog/two_tier/round116/README.md)
+
+[Dryad 文件清单](https://doi.org/10.5061/dryad.qg1b2n0)有 4 份 DOCX 文档。包含 PSG 分析代码和结果，缺整夜原始信号与呼吸事件时间轴。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

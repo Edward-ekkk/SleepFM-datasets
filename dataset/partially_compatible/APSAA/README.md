@@ -1,5 +1,9 @@
 # Audio-Polygraphy Dataset for Sleep Apnea Analysis
 
+## [第 116 批核对](../../catalog/two_tier/round116/README.md)
+
+本来源 31 条历史候选对应 31 组同键对照。用原时钟核对 186 个片段，原检索与双精度检索均找回，每段至少两路呼吸信号绝对相关大于 0.995。这项对照只验证相同记录能否被识别。 本批未新增严格准入记录。
+
 ## [第 107 批复核](../../catalog/two_tier/round107/README.md)
 
 31 条历史候选的原比对回执已核对。30 条未见告警或缺口，1 条与 PSG-IPA 比较时有不可比时移，保留复核。本次未新增严格准入记录。

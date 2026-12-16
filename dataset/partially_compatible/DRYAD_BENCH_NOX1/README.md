@@ -1,5 +1,9 @@
 # Nox T3 公开演示波形与六段台架重放
 
+## [第 116 批核对](../../catalog/two_tier/round116/README.md)
+
+[Dryad 清单](https://doi.org/10.5061/dryad.55nc054)仅列一个台架试验包。按同一 DOI 和历史核查归并，不重复下载。保留设备和计时诊断用途。现有演示没有人工事件时间轴。 本批未新增严格准入记录。
+
 ## 原件下载
 
 [Bench_test_raw_data.zip](<https://zenodo.org/api/records/4944090/files/Bench_test_raw_data.zip/content>)

@@ -1,5 +1,9 @@
 # An electrophysiological marker of arousal level in humans
 
+## [第 116 批核对](../../catalog/two_tier/round116/README.md)
+
+[Dryad 发布目录](https://doi.org/10.6078/D1NX1V)有 12 个文件，含睡眠脑电图表与分析结果。未确认可取得呼吸四路及人工呼吸事件。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |
