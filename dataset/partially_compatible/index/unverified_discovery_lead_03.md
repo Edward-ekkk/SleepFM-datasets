@@ -30,7 +30,6 @@
 | [Data from: Study "Leopards, vervets, and baboons in Laikipia, Kenya" [baboons]](../DC-075dfba236a7/README.md) | 来源或模型适配证据未完成核查 |
 | [Data from: SUDEP in the North American SUDEP Registry: the full spectrum of epilepsies](../DC-d4718447fe78/README.md) | 来源或模型适配证据未完成核查 |
 | [Data Related to Osorio-Forero, Foustoukos, Cardis et al., "Noradrenergic locus coeruleus activity functionally partitions NREMS to gatekeep the NREM-REM cycle"](../DC-99a3e8be1977/README.md) | 来源或模型适配证据未完成核查 |
-| [Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves](../DC-0af8d7635918/README.md) | 来源或模型适配证据未完成核查 |
 | [Data sets](../DC-04e420737780/README.md) | 来源或模型适配证据未完成核查 |
 | [Data supporting the publication: Exploring the correlation between continuous wearable sensor data, emotional arousal and lifestyle: an observational study](../DC-43afce8fb8f5/README.md) | 来源或模型适配证据未完成核查 |
 | [Data-PPG-BVP-refined -  source signals + refined ones](../DC-1209d461e738/README.md) | 来源或模型适配证据未完成核查 |

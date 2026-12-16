@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 231,
+  "source_count": 233,
   "entry_counts": {
-    "original_file": 87,
+    "original_file": 89,
     "published_attachment": 111,
     "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 203,
+  "preferred_urls_not_previously_in_source_readme": 205,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -6409,6 +6409,50 @@
       "other_checked_links": [],
       "provider_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5976202/",
       "project_pointer": "dataset/catalog/two_tier/round113/downloads.json"
+    },
+    {
+      "source_id": "NARCOLEPSY_HRV_EDF_5895263",
+      "readme": "dataset/partially_compatible/NARCOLEPSY_HRV_EDF_5895263/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "anonymized_sample.edf",
+      "url": "https://zenodo.org/api/records/5895263/files/anonymized_sample.edf/content",
+      "access_check": {
+        "status": 206,
+        "format": "EDF+C",
+        "bytes": 305827908,
+        "sha256_complete": "f07e8df6b6f6f621df77f9746ef5147c32eea680e2be2cb3b7c2c5278e82adea",
+        "first_byte": 0,
+        "last_byte": 305827907,
+        "header_http_206": true,
+        "complete_md5_verified": true
+      },
+      "scope": "同夜两路气流、血氧和独立胸腹带均可读取。没有人工呼吸事件，1,583 个共同窗口仅用于采集质量对照。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/5895263",
+      "project_pointer": "dataset/catalog/two_tier/round114/sources.json"
+    },
+    {
+      "source_id": "DC-0af8d7635918",
+      "readme": "dataset/partially_compatible/DC-0af8d7635918/README.md",
+      "kind": "original_file",
+      "link_hosting": "provider",
+      "label": "OL_13.edf",
+      "url": "https://zenodo.org/api/records/6642860/files/OL_13.edf/content",
+      "access_check": {
+        "status": 206,
+        "format": "EDF",
+        "bytes": 262144,
+        "first_byte": 0,
+        "last_byte": 262143,
+        "sha256_range": "955e069941ef930ebbccd7b1fe5c7f3fad11d589bf01fc44e279e4ad67584b70"
+      },
+      "scope": "已抽查一份 EDF，包含脑电、眼电、肌电和参考通道。所查文件缺少气流、血氧和胸腹努力。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [],
+      "provider_reference": "https://zenodo.org/records/6642860",
+      "project_pointer": "dataset/catalog/two_tier/round114/sources.json"
     }
   ],
   "incremental_review": {
@@ -6692,5 +6736,14 @@
       "APNEALINK_OUTPATIENT_SCREEN"
     ],
     "scope": "Nine distinct published supplements. One identical mirror excluded. No new adult clinical waveform."
+  },
+  "round114": {
+    "date": "2026-12-16",
+    "prior_index_commit": "ce3aae9cf33c9548b70e9290e50e55a759ce177e",
+    "new_source_access_entries": [
+      "NARCOLEPSY_HRV_EDF_5895263",
+      "DC-0af8d7635918"
+    ],
+    "scope": "One complete EDF+C verified against the publisher MD5, and a header-only sample from a previously registered study. No new event supervision."
   }
 }

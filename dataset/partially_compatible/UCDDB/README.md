@@ -1,5 +1,9 @@
 # St Vincent's / University College Dublin Sleep Apnea Database
 
+## [第 114 批核对](../../catalog/two_tier/round114/README.md)
+
+25 条历史候选已全部完成既定反向补查，现有范围内未见告警和缺口。仍需完成训练独立性和质量终审。 本批未新增严格准入记录。
+
 ## [第 113 批核对](../../catalog/two_tier/round113/README.md)
 
 25 条候选均完成公开参考首轮比对，暂未发现不同键告警或连续性缺口。历史有标签窗口合计 57,093 个，按 10 秒目标区间计 158.59 小时。仍待反向极性补查及完整终审。 本批未新增严格准入记录。

@@ -1,29 +1,24 @@
-# Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves
+# 睡眠慢波与运动记忆研究的脑电 EDF 样例
 
-归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
+## 原件下载
 
-| 项目 | 当前记录 |
-|---|---|
-| 来源标识 | `DC-0af8d7635918` |
-| 条目类型 | `unverified_discovery_lead`；不是独立队列数量证明 |
-| 尚缺条件 | 来源或模型适配证据未完成核查 |
-| 历史质量候选 | 0 条；不等于最终准入数量 |
-| 当前最终准入 | 未通过完整终审，不计入 2,000 条严格目标 |
-| 目录整理日期 | 2026-12-06；不是重新验证日期 |
+[OL_13.edf 原始样例，158,785,584 字节](<https://zenodo.org/api/records/6642860/files/OL_13.edf/content>) · [Zenodo 全部文件及署名](<https://zenodo.org/records/6642860>) · [本次读取区段与校验值](<../../catalog/two_tier/round114/sources.json>)
 
-## 来源与访问
+Data set of manuscript entiteld Sigma Oscillations Protect or Reinstate Motor Memory Depending on their Temporal Coordination with Slow Waves。原件采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+
+## 实验用途
+
+**部分符合。** 已抽查一份 EDF，包含脑电、眼电、肌电和参考通道。所查文件缺少气流、血氧和胸腹努力。 本次从作者文件读取前 262,144 字节，按文件头核对 13 路、6,107 秒和文件总长。仅检查这一份样例，没有检验整件散列或该项目所有 EDF。不能据此制作四路输入或人工事件标签。严格新增 0 条。
+
+[本批结果](<../../catalog/two_tier/round114/README.md>) · [返回来源目录](../README.md)
+
+## 旧版目录入口
 
 - [来源入口 1](https://zenodo.org/record/6642860)
 
 许可与访问依据保存在 [metadata.json](metadata.json)。有入口或许可证名称不等于已经满足下载、培训或再分发条件。受限来源只保留说明及已有合法材料。
 
-## 通道、标签、时间轴和可用性
-
-目前没有为本条目签发完整模型准入。四通道、事件起止、信号时钟、有效时长、读取代码和训练集去重分别按下面的已有核查记录判断；没有原文件证据的字段保持未核实。来源名称、论文样本量或元数据关键词不能代替验证。
-
-可能用途需在取得并核查原件后确认；仅代码、论文、特征表或无关命中保留为搜索审计，不算已收集的原始数据。
-
-## 已有逐项结论
+## 历史核查记录
 
 - **waveform_files_listed_needs_content_review**：Manifest lists recognized electrophysiology format(s); contents, labels, licensing and participant independence still need review.
 

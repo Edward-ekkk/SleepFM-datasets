@@ -1,0 +1,153 @@
+{
+  "sha256": "f07e8df6b6f6f621df77f9746ef5147c32eea680e2be2cb3b7c2c5278e82adea",
+  "seconds": 27242,
+  "geometry": {
+    "channels": [
+      "Flow",
+      "SpO2",
+      "Thor",
+      "Abdo"
+    ],
+    "sampling_hz": 32,
+    "input_seconds": 80,
+    "target_seconds": [
+      40,
+      50
+    ],
+    "stride_seconds": 10,
+    "trim_each_end_seconds": 900,
+    "dtype": "float32"
+  },
+  "possible": 2537,
+  "channels": {
+    "Druck Flow": {
+      "hz": 256,
+      "conversion": "polyphase_full_default_FIR_support_invalidated",
+      "native_samples": 6973952,
+      "digital_sha256": "9f2c7768556c336293d81a6d94729fe04ae3942f975c78bfee009df04bedd23a",
+      "invalid_native": {
+        "total": 34076,
+        "longest": 205,
+        "runs": 3630
+      },
+      "longest_invalid_seconds": 0.80078125,
+      "longest_constant_seconds": 1.8515625,
+      "invalid_32hz": 13186,
+      "device_transducer_specified": false
+    },
+    "Flow Th": {
+      "hz": 32,
+      "conversion": "none",
+      "native_samples": 871744,
+      "digital_sha256": "3c97ff5f3ff2d00f6cde831b9b5705e19a0007c35da99f08470b51d2f6d6b6ca",
+      "invalid_native": {
+        "total": 0,
+        "longest": 0,
+        "runs": 0
+      },
+      "longest_invalid_seconds": 0.0,
+      "longest_constant_seconds": 0.78125,
+      "invalid_32hz": 0,
+      "device_transducer_specified": false
+    },
+    "SPO2": {
+      "hz": 4,
+      "conversion": "native_sample_zero_order_hold",
+      "native_samples": 108968,
+      "digital_sha256": "09894d8ad37f63aeba9213c8df0c3c6740ba7a0db96d1ec5501ac8423c1ed1da",
+      "invalid_native": {
+        "total": 1485,
+        "longest": 495,
+        "runs": 28
+      },
+      "longest_invalid_seconds": 123.75,
+      "longest_constant_seconds": 543.25,
+      "invalid_32hz": 11880,
+      "device_transducer_specified": false
+    },
+    "RIP.Thrx": {
+      "hz": 32,
+      "conversion": "none",
+      "native_samples": 871744,
+      "digital_sha256": "8605745d297ffabc76e69754d57099c26937dfa9a3e9d442924427e70a8a9f20",
+      "invalid_native": {
+        "total": 14090,
+        "longest": 38,
+        "runs": 3830
+      },
+      "longest_invalid_seconds": 1.1875,
+      "longest_constant_seconds": 4.90625,
+      "invalid_32hz": 14090,
+      "device_transducer_specified": false
+    },
+    "RIP.Abdom": {
+      "hz": 32,
+      "conversion": "none",
+      "native_samples": 871744,
+      "digital_sha256": "94b3420acd4d0b2305322469df5ad1392c9b0d16c8e46ff4b9e0a8f36e8c4218",
+      "invalid_native": {
+        "total": 575,
+        "longest": 17,
+        "runs": 213
+      },
+      "longest_invalid_seconds": 0.53125,
+      "longest_constant_seconds": 1.21875,
+      "invalid_32hz": 575,
+      "device_transducer_specified": false
+    }
+  },
+  "consecutive_timekeeping_records": 27242,
+  "marker_counts": {
+    "start": 1,
+    "lights_off": 1,
+    "lights_on": 1
+  },
+  "manual_event_file": false,
+  "supervised_targets": 0,
+  "strict_added": 0,
+  "window_combinations": {
+    "usable": 1583,
+    "Druck Flow + RIP.Thrx": 178,
+    "Druck Flow + RIP.Thrx + RIP.Abdom": 76,
+    "Druck Flow + SPO2 + RIP.Thrx": 40,
+    "Druck Flow + SPO2 + RIP.Thrx + RIP.Abdom": 82,
+    "RIP.Thrx + RIP.Abdom": 4,
+    "RIP.Thrx": 527,
+    "Druck Flow": 31,
+    "SPO2 + RIP.Thrx": 16
+  },
+  "affected_windows": {
+    "Druck Flow": 407,
+    "Flow Th": 0,
+    "SPO2": 138,
+    "RIP.Thrx": 923,
+    "RIP.Abdom": 162
+  },
+  "individual": {
+    "Druck Flow": {
+      "signal_windows": 1583,
+      "signal_coverage": 0.6239653133622388,
+      "input_start_sha256": "8184fe2cb8bd78ec49f3881b21b74e146aae85bf2922a4e1e019b006de3dd3b7"
+    },
+    "Flow Th": {
+      "signal_windows": 1614,
+      "signal_coverage": 0.6361844698462751,
+      "input_start_sha256": "42db7dcfe28dfe6252edaa8edcc3f8ce1777f6c84f2a3c78cce288a26eb8e024"
+    },
+    "intersection": 1583
+  },
+  "paired": {
+    "Druck Flow": {
+      "signal_windows": 1583,
+      "signal_coverage": 0.6239653133622388,
+      "input_start_sha256": "8184fe2cb8bd78ec49f3881b21b74e146aae85bf2922a4e1e019b006de3dd3b7"
+    },
+    "Flow Th": {
+      "signal_windows": 1583,
+      "signal_coverage": 0.6239653133622388,
+      "input_start_sha256": "8184fe2cb8bd78ec49f3881b21b74e146aae85bf2922a4e1e019b006de3dd3b7"
+    },
+    "intersection": 1583,
+    "identical_other_channels": true
+  }
+}
