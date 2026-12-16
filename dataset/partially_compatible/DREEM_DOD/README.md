@@ -1,5 +1,9 @@
 # Dreem Open Datasets — existing originals and restoration status
 
+## [第 118 批核对](../../catalog/two_tier/round118/README.md)
+
+[后续论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12999980/)提到呼吸事件评分。目前已有 [Dreem 公开件](https://zenodo.org/records/15900394)结构核查不能确认对应原始四路和人工事件文件一同发布。论文使用的资料范围不能直接代替公开文件清单。 本批未新增严格准入记录。
+
 **部分符合：已有历史原件结构审计，本轮没有新增下载或恢复转移。**
 
 [Zenodo 官方数据](https://zenodo.org/records/15900394) · [作者项目](https://github.com/Dreem-Organization/dreem-learning-open)，DOD-H / DOD-O，公开发布标注 MIT。

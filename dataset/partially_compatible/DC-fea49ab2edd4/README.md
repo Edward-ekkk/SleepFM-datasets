@@ -1,5 +1,9 @@
 # Mobile Sleep Lab 移动与固定睡眠实验室
 
+## [第 118 批核对](../../catalog/two_tier/round118/README.md)
+
+[移动睡眠实验室论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11706495/)指向已登记的移动与固定实验室对照资料。可用于采集环境研究，按原来源保留。没有取得新的独立呼吸事件记录。 本批未新增严格准入记录。
+
 ## 原件下载
 
 [s00109_HSL1.EDF](<https://zenodo.org/api/records/14020530/files/s00109_HSL1.EDF/content>) · [s00109_MSL1.EDF](<https://zenodo.org/api/records/14020530/files/s00109_MSL1.EDF/content>) · [SleepStaging.csv](<https://zenodo.org/api/records/14020530/files/SleepStaging.csv/content>)

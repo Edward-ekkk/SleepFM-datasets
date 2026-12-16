@@ -1,5 +1,9 @@
 # St Vincent's / University College Dublin Sleep Apnea Database
 
+## [第 118 批核对](../../catalog/two_tier/round118/README.md)
+
+重读 25 份既有窗口计划，确认 57,093 个监督窗口，其中 6,196 个阳性，按互不重叠的目标段计 158.59 小时。该来源未发现公开参考连续性缺口。[逐条监督与缺口清单](../../catalog/two_tier/round118/candidates.csv)按公开序号列出。窗口核对不替代完整的去重和来源质控。 本批未新增严格准入记录。
+
 ## [第 116 批核对](../../catalog/two_tier/round116/README.md)
 
 本来源 25 条历史候选对应 25 组同键对照。用原时钟核对 150 个片段，原检索与双精度检索均找回，每段至少两路呼吸信号绝对相关大于 0.995。这项对照只验证相同记录能否被识别。 本批未新增严格准入记录。

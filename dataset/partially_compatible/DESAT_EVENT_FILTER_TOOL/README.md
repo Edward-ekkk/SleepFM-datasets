@@ -1,5 +1,9 @@
 # 呼吸与氧减事件筛选代码
 
+## [第 118 批核对](../../catalog/two_tier/round118/README.md)
+
+核对[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13747345/)和[发布目录](https://zenodo.org/records/20838010)。可直接取得的材料为事件筛选程序，处理后的个体数据需要另行联系作者。不能按论文中的病例数登记为开放原件。 本批未新增严格准入记录。
+
 ## 原件下载
 
 [Filter-Scored-Respiratory-Desaturation-Events-v1.0.1.zip](<https://zenodo.org/api/records/20838010/files/EricStaykov/Filter-Scored-Respiratory-Desaturation-Events-v1.0.1.zip/content>)

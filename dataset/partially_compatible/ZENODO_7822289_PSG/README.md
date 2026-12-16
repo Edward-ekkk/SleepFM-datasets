@@ -1,5 +1,9 @@
 # 土耳其睡眠呼吸研究的两组 PSG 与 ProFusion XML
 
+## [第 118 批核对](../../catalog/two_tier/round118/README.md)
+
+[论文第 2.2 节](https://dergipark.org.tr/tr/download/article-file/5483503#page=4)明确由认证技师用 ProFusion 评分。[早期稿](https://www.researchsquare.com/article/rs-2589738/v1)给出 Zenodo 线索。论文描述 32 人，原包有 33 对 EDF/XML，重度 OSA 目录有 5 份，缺少从中识别论文 4 人的独立证据。论文称全通道 256 Hz，实际导出文件有两种采样率组合，按通道头读取。33 份的血氧低点在 5 个测试偏移中均以不移动时吻合最多。XML 记录 4,686 个事件，31 份指向首选气流，其余 2 份共 37 个事件指向另一气流。17 份达到输入数量与覆盖要求，暂不能确定逐份事件标注、时钟和个体独立性。[核查分项](../../catalog/two_tier/round118/clinical.json) 本批未新增严格准入记录。
+
 ## [第 107 批复核](../../catalog/two_tier/round107/README.md)
 
 33 份记录对 12 个来源的 1,630 份参考共 53,790 对，其中 30,760 对至少有一次时移具备两路可比信号。最高单路绝对相关 0.8712，未触发复核。仍需核实论文所述 32 人与文件的对应关系、人工事件和时间起点。本次未新增严格准入记录。

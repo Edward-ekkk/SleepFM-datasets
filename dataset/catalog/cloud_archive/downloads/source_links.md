@@ -1,10 +1,22 @@
-# 234 个来源的原件下载与逐项核对
+# 239 个来源的原件下载与逐项核对
 
-截至 2026 年 12 月 16 日，已分批核对以下 234 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
+截至 2026 年 12 月 16 日，已分批核对以下 239 个来源。点击来源名称可进入该数据集的 README；右列直达作者文件、实际文件目录或标出的项目镜像。每个目录均另有至少一个已匿名读到内容的文件样例。
 
-按主入口所提供的内容，89 项指向原始文件或原始样例，28 项指向处理后文件，112 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
+按主入口所提供的内容，89 项指向原始文件或原始样例，29 项指向处理后文件，116 项指向论文附件、发表数据表或方法材料，5 项指向发布方的文件目录。对于后者，可在该来源 README 内取同一记录的波形、头文件或评分。
 
 最初 119 项均读取过实际文件，其中 91 个主地址首次写入对应 README。第 83–84 批补充 6 个入口。[第 85 批](../../two_tier/round085/README.md)补充 5 项研究的 6 份不同附件。[第 86 批](../../two_tier/round086/README.md)补充一个设备导出样例。[第 88 批](../../two_tier/round088/README.md)补入两份以前登记研究的评分附表。[第 89 批](../../two_tier/round089/README.md)补入一段两分钟的四通道读取样例。[第 90 批](../../two_tier/round090/README.md)补入一份声学特征表。[第 91 批](../../two_tier/round091/README.md)补入 3 项已有研究的 125 个公开附件链接。[第 93 批](../../two_tier/round093/README.md)补入 13 组五设备实验的原件链接及 Withings 的分组表。[第 94 批](../../two_tier/round094/README.md)补入一份四通道 EDF 和一组三设备测试文件。大文件按文件头、压缩包目录或指定成员核查，整件读取的文件另有校验记录。外部链接未计入 GitHub 存储或新增实验夜数。[临床和设备核查](../../two_tier/round084/README.md) · [机器可读核对结果](source_access_audit.json) · [按夜及文件下载](README.md) · [此前的归档批次、来源和镜像索引](https://github.com/Edward-ekkk/SleepFM-datasets/blob/d0f448bb3cc5e13dc433b8b885d47137900757f4/dataset/catalog/cloud_archive/downloads/source_links.md)
+
+## 第 118 批
+
+[临床设备对照及数据准入复核](../../two_tier/round118/README.md)
+
+| 来源 README | 入口内容 | 直接下载或选文件 |
+|---|---|---|
+| [澳大利亚慢性肾病研究的 ApneaLink 和 PSG 配对指标](<../../../partially_compatible/CKD_APNEALINK_PSG/README.md>) | 有 57 行不同夜的两种 AHI 指标，适合比较采集条件。缺少四路波形和逐次人工事件。 | [研究数据 XLSX](<https://ndownloader.figshare.com/files/7986223>) · [样本比较 XLSX](<https://ndownloader.figshare.com/files/7986244>) |
+| [FREESIAS 儿童睡眠垫与呼吸带对照的方法附件](<../../../partially_compatible/FREESIAS_BCG_RESP/README.md>) | 可参考睡眠垫的呼吸率质控和与呼吸带对照的方法。儿童研究，不计入成人目标，附件未发布整夜呼吸波形和逐事件标注。 | [信号处理补充材料](<https://ndownloader.figshare.com/files/53518041>) · [研究补充文档](<https://ndownloader.figshare.com/files/59142086>) |
+| [印度 Patna 实验室 AHI 和 ODI 研究采集表](<../../../partially_compatible/PATNA_AHI_ODI_FORM/README.md>) | 公开件为调查与临床采集表。原始 PSG 资料需向作者申请，无法用此表构造呼吸事件监督。 | [调查及采集表 DOCX](<https://ndownloader.figshare.com/files/48589262>) |
+| [侧置雷达呼吸监测的代码与设备参数](<../../../partially_compatible/RADAR_RANGE_BIN_14930777/README.md>) | 雷达分析代码和采集参数可用于方法对照。参与者原始数据未开放，不能生成整夜事件标签。 | [呼吸估计代码](<https://zenodo.org/api/records/14930777/files/breathing_classification_rateCompute.py/content>) |
+| [柏林睡眠实验室的腕部脉搏和心电 R 峰位置](<../../../partially_compatible/BERLIN_WRIST_PULSE_XSBHW/README.md>) | 发布的是同一时段的两列峰位置，没有可直接输入的呼吸四路和人工事件。11 个文件仅含相同的空表头。 | [全部文件索引](<../../two_tier/round118/pulse.json>) |
 
 ## 第 117 批
 

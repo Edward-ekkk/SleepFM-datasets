@@ -1,5 +1,9 @@
 # Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients
 
+## [第 118 批核对](../../catalog/two_tier/round118/README.md)
+
+重读 31 份既有窗口计划，确认 72,272 个监督窗口，其中 13,122 个阳性，按互不重叠的目标段计 200.76 小时。有 2 条涉及公开参考连续性缺口。另有 2 条只涉及此前的数值告警，详见[精度复核](../../catalog/two_tier/round115/README.md)。[逐条监督与缺口清单](../../catalog/two_tier/round118/candidates.csv)按公开序号列出。窗口核对不替代完整的去重和来源质控。 本批未新增严格准入记录。
+
 ## [第 116 批核对](../../catalog/two_tier/round116/README.md)
 
 本来源 31 条历史候选对应 31 组同键对照。用原时钟核对 186 个片段，原检索与双精度检索均找回，每段至少两路呼吸信号绝对相关大于 0.995。这项对照只验证相同记录能否被识别。 本批未新增严格准入记录。
