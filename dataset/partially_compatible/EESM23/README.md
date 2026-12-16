@@ -1,5 +1,9 @@
 # Ear-EEG Sleep Monitoring 2023
 
+## [第 117 批核对](../../catalog/two_tier/round117/README.md)
+
+[发布方说明](https://github.com/OpenNeuroDatasets/ds005178)列出 10 名健康参与者。前两次设计为常规 PSG 与耳 EEG 同采，后续主要为耳 EEG，只有作者接受的记录进入 BIDS。未确认呼吸四路与人工呼吸事件配对。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

@@ -1,10 +1,14 @@
 # Synchronized overnight PSG-radar dataset for 60 participants
 
+## [第 117 批核对](../../catalog/two_tier/round117/README.md)
+
+[登记说明](https://doi.org/10.57760/sciencedb.010gz)写有胸腹努力。核对同一 ScienceDB 记录的作者说明和两份 MATLAB 脚本，三份文件的 MD5 均与清单一致。公开说明列出了腹带，提取脚本在 PSG 侧使用 ABD、BR、HR、EventsN、SleepStage 和 Time_Compensated。现有公开证据不足以确认实测胸带、气流和血氧。暂不把雷达估计当作实测气流。本批没有逐个重读 60 个 MAT。[说明和脚本的下载地址、哈希及字段](../../catalog/two_tier/round117/radar.json) 本批未新增严格准入记录。
+
 ## 原件下载
 
 [作者发布的 PolysomnographyDataset_912_d230426.mat](<https://ndownloader.figshare.com/files/62900329>)
 
-ScienceDB 有60个同步雷达/PSG 参考 MAT；作者 Figshare 的34个已与其中的同名文件匹配。参考结构有腹带、分期和呼吸事件，缺实测气流、胸带、血氧。
+ScienceDB 有60个同步雷达/PSG 参考 MAT；作者 Figshare 的34个已与其中的同名文件匹配。已核参考结构有腹带、分期和呼吸事件。实测气流、胸带与血氧仍待证实。
 
 [同一文件在 ScienceDB 的地址](<https://china.scidb.cn/download?fileId=fb4c98cd2dd221cf0ba2f1d44ea0c29d>) · [发布方说明](<https://www.scidb.cn/detail?dataSetId=4d3cecbb86504334829bd31142a6732f>) · [项目文件清单或核查记录](<../../catalog/two_tier/round080/radar_downloads.json>)
 

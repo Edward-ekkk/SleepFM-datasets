@@ -1,5 +1,9 @@
 # Wearanize+ OA: A multimodal dataset (N=130) with wearable-based at-home overnight sleep recordings (Open Access)
 
+## [第 117 批核对](../../catalog/two_tier/round117/README.md)
+
+本页登记的[开放版](https://data.ru.nl/collections/di/dcmn/DSC_wrnzpoa_t0000925a_195)与[同研究受限版](https://data.ru.nl/collections/di/dcmn/DSC_wearanize_t0000657a_579)应区分。后者的发布方元数据标注 restrictedAccess，介绍列出 130 人、三种可穿戴设备和同期 PSG。不能将受限版的采集说明当作开放版四路原件和人工事件的证明，或把两版人数相加。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

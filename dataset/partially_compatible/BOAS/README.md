@@ -1,5 +1,9 @@
 # Bitbrain Open Access Sleep (BOAS)
 
+## [第 117 批核对](../../catalog/two_tier/round117/README.md)
+
+[作者主分支说明](https://github.com/OpenNeuroDatasets/ds005555/blob/main/README)、[参与者表](https://github.com/OpenNeuroDatasets/ds005555/blob/main/participants.tsv)和[通道表](https://github.com/OpenNeuroDatasets/ds005555/blob/main/channels.tsv)对应 128 夜、100 人。按通道组筛出 49 夜、31 人，逐份读 EDF 文件头。热敏、胸带、腹带与血氧四路定标范围均非零的有 47 夜、30 人。其中鼻压和热敏均有的 19 夜、12 人与此前已核双气流记录完全重合。另 28 夜只有热敏气流，尚未核实信号有效时长。sub-23 和 sub-127 的血氧定标上下限均为 0。人工分期和断开标记可用于采集条件研究，未确认人工呼吸事件起止。[49 份原件及文件头结果](../../catalog/two_tier/round117/boas.json) · [复核代码](../../catalog/two_tier/round117/boas_headers.py) 本批未新增严格准入记录。
+
 ## 原件下载
 
 [sub-103 原始整夜 PSG（EDF）](<https://s3.amazonaws.com/openneuro.org/ds005555/sub-103/eeg/sub-103_task-Sleep_acq-psg_eeg.edf>)

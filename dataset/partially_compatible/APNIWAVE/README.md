@@ -1,5 +1,9 @@
 # APNIWAVE radar sleep-apnea screening dataset
 
+## [第 117 批核对](../../catalog/two_tier/round117/README.md)
+
+[作者登记说明](https://doi.org/10.5281/zenodo.7703321)列出 11 名患者和 1,011 个 10 秒超宽带雷达片段。可用于雷达采集条件研究，不可将片段数计为原始夜。该次核对使用 DOI 注册记录，文件目录请求超时。 本批未新增严格准入记录。
+
 ## 原件下载
 
 [五档距离的雷达片段 CSV](<https://zenodo.org/records/7703322/files/Multiple%20Distances%20Three%20Events.csv?download=1>)

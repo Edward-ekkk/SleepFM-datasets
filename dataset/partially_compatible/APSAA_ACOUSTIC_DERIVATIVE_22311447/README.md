@@ -1,5 +1,9 @@
 # Digital Acoustic Phenotypes of Overnight Respiratory Activity replication
 
+## [第 117 批核对](../../catalog/two_tier/round117/README.md)
+
+[Zenodo 概念记录](https://zenodo.org/records/22311446)说明材料来自 [APSAA v2](https://doi.org/10.5281/zenodo.14096541)，包含事件表示和结果表。对照已有派生版本和原研究，避免把分析文件计为独立采集。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

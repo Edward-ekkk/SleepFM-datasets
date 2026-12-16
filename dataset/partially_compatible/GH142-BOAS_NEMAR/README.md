@@ -1,5 +1,9 @@
 # nemarDatasets/on005555
 
+## [第 117 批核对](../../catalog/two_tier/round117/README.md)
+
+[NEMAR 条目](https://nemar.org/dataset/on005555)指向同一 OpenNeuro 数据集。分期、断开标记及衍生事件表按 [BOAS 原来源](../BOAS/README.md)归组。文件名带 events 不足以证明有人工作出的呼吸暂停和低通气起止。 本批未新增严格准入记录。
+
 归档：**部分符合／待核查**。本页保留此前的排除理由，不代表已经下载或能直接训练。
 
 | 项目 | 当前记录 |

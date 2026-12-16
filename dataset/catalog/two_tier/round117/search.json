@@ -1,0 +1,683 @@
+{
+  "summary": {
+    "portals": [
+      "DataCite",
+      "OpenAlex",
+      "BioStudies",
+      "B2SHARE"
+    ],
+    "pages": 22,
+    "hits_with_repeats": {
+      "datacite": 559,
+      "ebi": 2,
+      "eudat": 3,
+      "oa": 520
+    },
+    "normalized_datacite_openalex_keys": 737,
+    "prior_automatches": 250,
+    "selected": 34,
+    "first_try": 24,
+    "alternate_endpoint": 10
+  },
+  "scope": "DataCite and OpenAlex use lower-case DOI, remove trailing .vN(.N) versions, fall back on URL. Title and prefix matches are hints only. BioStudies and B2SHARE are separate. Selected responses may be metadata only. No exhaustive review of all studies implied.",
+  "pages": [
+    {
+      "page": "datacite_0_1",
+      "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28polysomnography+OR+polysomnographic+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22sleep-disordered+breathing%22+OR+hypopnea+OR+hypopnoea%29+OR+descriptions.description%3A%28polysomnography+OR+polysomnographic+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22sleep-disordered+breathing%22+OR+hypopnea+OR+hypopnoea%29%29+AND+types.resourceTypeGeneral%3ADataset+AND+NOT+%28prefix%3A10.5281+OR+prefix%3A10.5061+OR+prefix%3A10.6084+OR+prefix%3A10.17632+OR+prefix%3A10.7910%29&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+      "hits": 288,
+      "retrieved": 100,
+      "sha256": "46e3368f3a3bf7a36bd05e0958068538332f60f684324adf23094228484d904d",
+      "http": 200
+    },
+    {
+      "page": "datacite_0_2",
+      "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28polysomnography+OR+polysomnographic+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22sleep-disordered+breathing%22+OR+hypopnea+OR+hypopnoea%29+OR+descriptions.description%3A%28polysomnography+OR+polysomnographic+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22sleep-disordered+breathing%22+OR+hypopnea+OR+hypopnoea%29%29+AND+types.resourceTypeGeneral%3ADataset+AND+NOT+%28prefix%3A10.5281+OR+prefix%3A10.5061+OR+prefix%3A10.6084+OR+prefix%3A10.17632+OR+prefix%3A10.7910%29&page%5Bsize%5D=100&page%5Bnumber%5D=2",
+      "hits": 288,
+      "retrieved": 100,
+      "sha256": "d60b4a25da3526c1197329c5639039072e6f0782d38319698e05117a91b46c7c",
+      "http": 200
+    },
+    {
+      "page": "datacite_0_3",
+      "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28polysomnography+OR+polysomnographic+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22sleep-disordered+breathing%22+OR+hypopnea+OR+hypopnoea%29+OR+descriptions.description%3A%28polysomnography+OR+polysomnographic+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+%22sleep-disordered+breathing%22+OR+hypopnea+OR+hypopnoea%29%29+AND+types.resourceTypeGeneral%3ADataset+AND+NOT+%28prefix%3A10.5281+OR+prefix%3A10.5061+OR+prefix%3A10.6084+OR+prefix%3A10.17632+OR+prefix%3A10.7910%29&page%5Bsize%5D=100&page%5Bnumber%5D=3",
+      "hits": 288,
+      "retrieved": 88,
+      "sha256": "0bb1e9406fcc1b41e32bb6504737b364d9c8964c4e85528d3a8836183a69e263",
+      "http": 200
+    },
+    {
+      "page": "datacite_1_1",
+      "url": "https://api.datacite.org/dois?query=types.resourceTypeGeneral%3ADataset+AND+%28titles.title%3A%28%22OSAHS%22+OR+%22sleep-related+breathing%22+OR+%22sleep+polygraphy%22+OR+%22sleep+respiration%22+OR+%22sleep+breathing%22+OR+%22sleep+apnoea%22+OR+%22polissonografia%22+OR+%22polisomnograf%C3%ADa%22+OR+%22polisonnografia%22+OR+polysomnographie+OR+polisomnografia+OR+Schlafapnoe+OR+%22sleep+respiratory%22+OR+%22nocturnal+breathing%22+OR+%22sleep+hypopnea%22+OR+%22%E7%9D%A1%E7%9C%A0%E5%91%BC%E5%90%B8%E6%9A%82%E5%81%9C%22+OR+%22%E5%A4%9A%E5%AF%BC%E7%9D%A1%E7%9C%A0%22+OR+%22%E5%A4%9A%E5%B0%8E%E7%9D%A1%E7%9C%A0%22+OR+%22%E7%9D%A1%E7%9C%A0%E6%99%82%E7%84%A1%E5%91%BC%E5%90%B8%22+OR+%22uyku+apnesi%22+OR+%22apneia+do+sono%22%29+OR+descriptions.description%3A%28%22sleep+hypopnoea%22+OR+%22airflow+signal%22+OR+%22oronasal+thermistor%22+OR+%22nasal+pressure%22+OR+%22thoracic+effort%22+OR+%22abdominal+effort%22+OR+%22respiratory+events%22+OR+%22nasal+flow%22+OR+%22respiratory+effort+belts%22+OR+%22respiratory+polygraphy%22%29%29&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+      "hits": 271,
+      "retrieved": 100,
+      "sha256": "70176d6df3a92cebd0fcc82fe7a01e40ffedba94e79b2535f841921ad94654bd",
+      "http": 200
+    },
+    {
+      "page": "datacite_1_2",
+      "url": "https://api.datacite.org/dois?query=types.resourceTypeGeneral%3ADataset+AND+%28titles.title%3A%28%22OSAHS%22+OR+%22sleep-related+breathing%22+OR+%22sleep+polygraphy%22+OR+%22sleep+respiration%22+OR+%22sleep+breathing%22+OR+%22sleep+apnoea%22+OR+%22polissonografia%22+OR+%22polisomnograf%C3%ADa%22+OR+%22polisonnografia%22+OR+polysomnographie+OR+polisomnografia+OR+Schlafapnoe+OR+%22sleep+respiratory%22+OR+%22nocturnal+breathing%22+OR+%22sleep+hypopnea%22+OR+%22%E7%9D%A1%E7%9C%A0%E5%91%BC%E5%90%B8%E6%9A%82%E5%81%9C%22+OR+%22%E5%A4%9A%E5%AF%BC%E7%9D%A1%E7%9C%A0%22+OR+%22%E5%A4%9A%E5%B0%8E%E7%9D%A1%E7%9C%A0%22+OR+%22%E7%9D%A1%E7%9C%A0%E6%99%82%E7%84%A1%E5%91%BC%E5%90%B8%22+OR+%22uyku+apnesi%22+OR+%22apneia+do+sono%22%29+OR+descriptions.description%3A%28%22sleep+hypopnoea%22+OR+%22airflow+signal%22+OR+%22oronasal+thermistor%22+OR+%22nasal+pressure%22+OR+%22thoracic+effort%22+OR+%22abdominal+effort%22+OR+%22respiratory+events%22+OR+%22nasal+flow%22+OR+%22respiratory+effort+belts%22+OR+%22respiratory+polygraphy%22%29%29&page%5Bsize%5D=100&page%5Bnumber%5D=2",
+      "hits": 271,
+      "retrieved": 100,
+      "sha256": "3d2c3c9193a27e8b57ff3fc36b294c8125add20aa88480ea9ff735e59861f8e8",
+      "http": 200
+    },
+    {
+      "page": "datacite_1_3",
+      "url": "https://api.datacite.org/dois?query=types.resourceTypeGeneral%3ADataset+AND+%28titles.title%3A%28%22OSAHS%22+OR+%22sleep-related+breathing%22+OR+%22sleep+polygraphy%22+OR+%22sleep+respiration%22+OR+%22sleep+breathing%22+OR+%22sleep+apnoea%22+OR+%22polissonografia%22+OR+%22polisomnograf%C3%ADa%22+OR+%22polisonnografia%22+OR+polysomnographie+OR+polisomnografia+OR+Schlafapnoe+OR+%22sleep+respiratory%22+OR+%22nocturnal+breathing%22+OR+%22sleep+hypopnea%22+OR+%22%E7%9D%A1%E7%9C%A0%E5%91%BC%E5%90%B8%E6%9A%82%E5%81%9C%22+OR+%22%E5%A4%9A%E5%AF%BC%E7%9D%A1%E7%9C%A0%22+OR+%22%E5%A4%9A%E5%B0%8E%E7%9D%A1%E7%9C%A0%22+OR+%22%E7%9D%A1%E7%9C%A0%E6%99%82%E7%84%A1%E5%91%BC%E5%90%B8%22+OR+%22uyku+apnesi%22+OR+%22apneia+do+sono%22%29+OR+descriptions.description%3A%28%22sleep+hypopnoea%22+OR+%22airflow+signal%22+OR+%22oronasal+thermistor%22+OR+%22nasal+pressure%22+OR+%22thoracic+effort%22+OR+%22abdominal+effort%22+OR+%22respiratory+events%22+OR+%22nasal+flow%22+OR+%22respiratory+effort+belts%22+OR+%22respiratory+polygraphy%22%29%29&page%5Bsize%5D=100&page%5Bnumber%5D=3",
+      "hits": 271,
+      "retrieved": 71,
+      "sha256": "c6fe894f54296317d655d23ed66cf6500b242140009a9bae491b75e08f1899e4",
+      "http": 200
+    },
+    {
+      "page": "ebi_0_1",
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/search?query=%28polysomnography+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22%29+AND+%28%22nasal+pressure%22+OR+%22thermistor%22+OR+%22oronasal%22+OR+%22effort+belts%22%29+AND+%28%22data+availability%22+OR+%22dataset%22+OR+%22supplementary+data%22%29&page=1&pageSize=100",
+      "hits": 0,
+      "retrieved": 0,
+      "sha256": "a6525dd4d9d1f525277c4fdfb8cfc81cf77bc3f798b35b9b85460f4f7ce839e7",
+      "http": 200
+    },
+    {
+      "page": "ebi_1_1",
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/search?query=%28polysomnography+OR+%22sleep+apnea%22+OR+%22sleep+apnoea%22%29+AND+%28%22EDF+files%22+OR+%22European+Data+Format%22+OR+%22PSG+recordings%22+OR+%22scored+respiratory+events%22%29+AND+%28open+OR+publicly+OR+freely%29&page=1&pageSize=100",
+      "hits": 2,
+      "retrieved": 2,
+      "sha256": "bac81b80ea9d54c11f49d93c444a8758fb6d01c7deff4d4d347a23f50cb7b273",
+      "http": 200
+    },
+    {
+      "page": "ebi_2_1",
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/search?query=%28%22PSG-Audio%22+OR+%22nasal+cannula%22%29+AND+%28%22open+database%22+OR+%22public+database%22+OR+%22open+dataset%22+OR+%22publicly+available+dataset%22%29&page=1&pageSize=100",
+      "hits": 0,
+      "retrieved": 0,
+      "sha256": "a05f88ddae4aa4d68fbeea67d73713f8d828a01f71c5017259d918dfb8f1c7cb",
+      "http": 200
+    },
+    {
+      "page": "eudat_0_1",
+      "url": "https://b2share.eudat.eu/api/records?q=sleep&page=1&size=100",
+      "hits": 1,
+      "retrieved": 1,
+      "sha256": "516990894bd8964bb387a3e2bd4f86bafbb8f30a6f475cf9c72b11386d82d279",
+      "http": 200
+    },
+    {
+      "page": "eudat_1_1",
+      "url": "https://b2share.eudat.eu/api/records?q=apnoea&page=1&size=100",
+      "hits": 0,
+      "retrieved": 0,
+      "sha256": "e4db8ab1c5fa9b6d44736de454c971ac9b5862ae19bf54c9c0fa2807be8b3583",
+      "http": 200
+    },
+    {
+      "page": "eudat_2_1",
+      "url": "https://b2share.eudat.eu/api/records?q=apnea&page=1&size=100",
+      "hits": 0,
+      "retrieved": 0,
+      "sha256": "0f504dc32d97ee65771ac882141e71c84bc00c37d01229bd6d928ca9d9d97bd1",
+      "http": 200
+    },
+    {
+      "page": "eudat_3_1",
+      "url": "https://b2share.eudat.eu/api/records?q=%22respiratory+effort%22&page=1&size=100",
+      "hits": 0,
+      "retrieved": 0,
+      "sha256": "4da6209768d79e85acc50f71d2e753d7fc5a91d22cc927b2956485ddbb88ed72",
+      "http": 200
+    },
+    {
+      "page": "eudat_4_1",
+      "url": "https://b2share.eudat.eu/api/records?q=%22airflow%22&page=1&size=100",
+      "hits": 2,
+      "retrieved": 2,
+      "sha256": "05c09972afa36917ad335e3063223efbdbfa8022544f13863fc9653a169e1e0f",
+      "http": 200
+    },
+    {
+      "page": "eudat_5_1",
+      "url": "https://b2share.eudat.eu/api/records?q=%22SpO2%22&page=1&size=100",
+      "hits": 0,
+      "retrieved": 0,
+      "sha256": "2d4c0c28593ec54af791aa563653eff0f407c62f8f4a207d01c933de2d87dd34",
+      "http": 200
+    },
+    {
+      "page": "oa_0_1",
+      "url": "https://api.openalex.org/works?filter=type%3Adataset%2Ctitle_and_abstract.search%3Apolysomnography&select=id%2Cdoi%2Ctitle%2Cprimary_location&page=1&per_page=100",
+      "hits": 156,
+      "retrieved": 100,
+      "sha256": "eceafcf55470dd5fd95dd9481360295369b6914f081dab9ab77939e6ec211f34",
+      "http": 200
+    },
+    {
+      "page": "oa_0_2",
+      "url": "https://api.openalex.org/works?filter=type%3Adataset%2Ctitle_and_abstract.search%3Apolysomnography&select=id%2Cdoi%2Ctitle%2Cprimary_location&page=2&per_page=100",
+      "hits": 156,
+      "retrieved": 56,
+      "sha256": "a3714d90c84a3b0dc3968621d87e0ef1dfa9d568952a6db471d6938141363f68",
+      "http": 200
+    },
+    {
+      "page": "oa_1_1",
+      "url": "https://api.openalex.org/works?filter=type%3Adataset%2Ctitle_and_abstract.search%3A%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+hypopnea+OR+hypopnoea&select=id%2Cdoi%2Ctitle%2Cprimary_location&page=1&per_page=100",
+      "hits": 311,
+      "retrieved": 100,
+      "sha256": "80605fb98d0ef75f4def423988ef5b6e1d94f98c955572ece5501443fd19f58c",
+      "http": 200
+    },
+    {
+      "page": "oa_1_2",
+      "url": "https://api.openalex.org/works?filter=type%3Adataset%2Ctitle_and_abstract.search%3A%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+hypopnea+OR+hypopnoea&select=id%2Cdoi%2Ctitle%2Cprimary_location&page=2&per_page=100",
+      "hits": 311,
+      "retrieved": 100,
+      "sha256": "eea46ceffed7922932e262b1f92827af31e38da9d0886cb2c6e0c3cc6566b95b",
+      "http": 200
+    },
+    {
+      "page": "oa_1_3",
+      "url": "https://api.openalex.org/works?filter=type%3Adataset%2Ctitle_and_abstract.search%3A%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+hypopnea+OR+hypopnoea&select=id%2Cdoi%2Ctitle%2Cprimary_location&page=3&per_page=100",
+      "hits": 311,
+      "retrieved": 100,
+      "sha256": "2830a537f25def37b25e2b3da2b67dcc1898b2f7c6f215b4a6e87ba48c4605a3",
+      "http": 200
+    },
+    {
+      "page": "oa_1_4",
+      "url": "https://api.openalex.org/works?filter=type%3Adataset%2Ctitle_and_abstract.search%3A%22sleep+apnea%22+OR+%22sleep+apnoea%22+OR+hypopnea+OR+hypopnoea&select=id%2Cdoi%2Ctitle%2Cprimary_location&page=4&per_page=100",
+      "hits": 311,
+      "retrieved": 11,
+      "sha256": "3edffcb499a8f5ee8d29fc1c86e516c4f193d65ce1766c8de06a60cf66885caa",
+      "http": 200
+    },
+    {
+      "page": "oa_2_1",
+      "url": "https://api.openalex.org/works?filter=type%3Adataset%2Ctitle_and_abstract.search%3A%22sleep+disordered+breathing%22+OR+%22nasal+pressure%22+OR+%22respiratory+effort%22+OR+%22oronasal+airflow%22+OR+%22respiratory+polygraphy%22&select=id%2Cdoi%2Ctitle%2Cprimary_location&page=1&per_page=100",
+      "hits": 53,
+      "retrieved": 53,
+      "sha256": "003d9d82857df59ded4d2bd39ad8ae9195c1a2d59424c9a83b4700a6813e4723",
+      "http": 200
+    }
+  ],
+  "follow_up": [
+    {
+      "key": "10.34973/j6jf-9e62",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.ru.nl/collections/di/dcmn/DSC_wearanize_t0000657a_579",
+          "status": 200,
+          "sha256": "5de92c5c3d5a11d17efdada7d3e32b0d8cd8e749f9391c233041246a5bd742ef"
+        }
+      ],
+      "finding": "机构库限制访问。130 人的睡眠分期不计为呼吸事件。"
+    },
+    {
+      "key": "10.57760/sciencedb.010gz",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.datacite.org/dois/10.57760/sciencedb.010gz",
+          "status": 200,
+          "sha256": "cdc0e72a96526ca4562c30c66cf996733bfa96e2c09e013a4e8173c057e97660"
+        }
+      ],
+      "finding": "原始说明与代码存在导联差异。见 radar.json。"
+    },
+    {
+      "key": "10.17605/osf.io/bhsvt",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.osf.io/v2/nodes/bhsvt/files/osfstorage/",
+          "status": 200,
+          "sha256": "337a5845bf62ccbe2bee6d47834c9d6317bc033ab935af60bc66d75c688ef71a"
+        }
+      ],
+      "finding": "本次公开目录未列文件。"
+    },
+    {
+      "key": "10.21227/25et-7q91",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://ieee-dataport.org/documents/bmc-cpap-machine-sleep-apnea-dataset",
+          "status": 200,
+          "sha256": "71cffbd08c3cae1f3e13799ab3d2000d819c8c9c6cc189b073d8dc45c5b7adfc"
+        }
+      ],
+      "finding": "已登记的 CPAP 研究。"
+    },
+    {
+      "key": "10.14457/tu.the.2023.63",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.datacite.org/dois/10.14457/tu.the.2023.63",
+          "status": 200,
+          "sha256": "c56a0940d1cfb5080a2bbbe774d2e868f095b61d5a324815cc262314cbf92c0b"
+        }
+      ],
+      "finding": "睡眠呼吸速率研究，四路和人工事件未确认。"
+    },
+    {
+      "key": "10.25442/hku.23259242",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.figshare.com/v2/articles/23259242",
+          "status": 200,
+          "sha256": "23acd62b5b7257e8c825253b22778c14f07ef9d1c7affe42fc5470e2f69a2664"
+        }
+      ],
+      "finding": "觉醒研究，未建立呼吸通道与事件的配对证据。"
+    },
+    {
+      "key": "10.21227/cs4x-ns34",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://ieee-dataport.org/documents/sleep-disorder-cap-dataset",
+          "status": 403,
+          "sha256": "320abc4923db21823fb18f7086bdd865667abb9062751fd676d8c5844ee3416b",
+          "error": "HTTPError"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.21227/cs4x-ns34",
+          "status": 200,
+          "sha256": "fb90c20eee5d03db3c11c8ef265a7c2d5a51ee285a8ab5f77e5167c29211bc9f"
+        }
+      ],
+      "finding": "说明指向已有 CAP。"
+    },
+    {
+      "key": "10.21227/0wc8-4r42",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://ieee-dataport.org/documents/real-time-impact-sleep-apneahypopnea-interaction-between-various-cortical-areas-supporting",
+          "status": 404,
+          "sha256": "3b321b1de66cbcdfdf991076f12f7f3398cad588000a48fce410f834bf399ca8",
+          "error": "HTTPError"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.21227/0wc8-4r42",
+          "status": 200,
+          "sha256": "ffcc31554730688c8af9b8e084988731774e8a7d0f4e7b66452943c5b8904c06"
+        }
+      ],
+      "finding": "描述为论文佐证表格。"
+    },
+    {
+      "key": "10.17632/fks5wd8cp4.1",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/fks5wd8cp4",
+          "status": 200,
+          "sha256": "350fa11651b6f3d94cef91552c05c60294ecc0fc853b5fc90c6e5a686b8e95c8"
+        }
+      ],
+      "finding": "两个版本归为一个来源。见 parameters.json。"
+    },
+    {
+      "key": "10.17632/5nwnnzg82y",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/5nwnnzg82y",
+          "status": 200,
+          "sha256": "e6bdf967cdbe6e2baeebef99564bd7d899b8ca45a77d7cf807d9ceb77b301706"
+        }
+      ],
+      "finding": "已登记鼻腔减充血研究。"
+    },
+    {
+      "key": "10.17632/pnrp24rkyj",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/pnrp24rkyj",
+          "status": 200,
+          "sha256": "13725a84a81c4d51de4813507240eb41a8390f4b6401fae5c0089e1e4f6d9328"
+        }
+      ],
+      "finding": "儿科检查指标。"
+    },
+    {
+      "key": "10.17632/smfczbwgwj.2",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/smfczbwgwj",
+          "status": 200,
+          "sha256": "5c2f45549747018f722249602621f3e0f6d1bf34af6d104455b7dcad9de33bac"
+        }
+      ],
+      "finding": "频谱和熵统计。"
+    },
+    {
+      "key": "10.6084/m9.figshare.14611581",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.figshare.com/v2/articles/14611581",
+          "status": 200,
+          "sha256": "6f78731328e56c9fb380124ac5d8742e02224e00d47fa15da3b625706015a55b"
+        }
+      ],
+      "finding": "PSG-Audio 的描述性元数据。"
+    },
+    {
+      "key": "10.18112/openneuro.ds005178",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.datacite.org/dois/10.18112/openneuro.ds005178",
+          "status": 404,
+          "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b",
+          "error": "HTTPError"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/master/README",
+          "status": 200,
+          "sha256": "f760a2c1ef9e5ad445bf09a3f72de67745bdf74749b04719c7d3ea38a4aae9e2"
+        }
+      ],
+      "finding": "耳 EEG 研究，部分有 PSG。"
+    },
+    {
+      "key": "10.18112/openneuro.ds005555",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.datacite.org/dois/10.18112/openneuro.ds005555",
+          "status": 404,
+          "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b",
+          "error": "HTTPError"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005555/master/README",
+          "status": 200,
+          "sha256": "8b85d3d2876ef760e2d3b4ae01e355b7b8142e2f8dfa5dd205b5d6c8492e01b5"
+        }
+      ],
+      "finding": "BOAS。同一发布项目按 main 版和实际文件核对。见 boas.json。"
+    },
+    {
+      "key": "10.5281/zenodo.20604247",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/20604247",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://zenodo.org/api/records/20604247/files",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.20604247",
+          "status": 200,
+          "sha256": "486218903d05ea730df2cdf8cd3b31f6c24d8bb4d76312a8dd94594e78afe6e5"
+        }
+      ],
+      "finding": "分析代码。"
+    },
+    {
+      "key": "10.17632/vp4bj6scjr",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/vp4bj6scjr",
+          "status": 200,
+          "sha256": "64b6a6915e813f1ad8d0bab84d0e0ca8c20d62dc48730d5c5775abc5680fe82e"
+        }
+      ],
+      "finding": "睡眠深度分析复现材料。"
+    },
+    {
+      "key": "10.5281/zenodo.22180540",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/22180540",
+          "status": 200,
+          "sha256": "95f3c24c063b0b9d06c2199e6bee4bf5605cc9f9415ddf9e1274fb94a9762932"
+        }
+      ],
+      "finding": "派生睡眠分期数据。"
+    },
+    {
+      "key": "10.5281/zenodo.19598217",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/19598217",
+          "status": 200,
+          "sha256": "83c9d6004b93c9639097a5395cba463a7f8f4edf6555d92a598086b78bdd122d"
+        }
+      ],
+      "finding": "舌部图像任务。"
+    },
+    {
+      "key": "10.17632/h9fpkk2dgf",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/h9fpkk2dgf",
+          "status": 200,
+          "sha256": "0f17603b818c825c68c32b7f38112e9d48ace8c0fa8b51078376e62b1fb82892"
+        }
+      ],
+      "finding": "已有下颌前移装置研究。"
+    },
+    {
+      "key": "10.17632/wrf77nvb8z",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/wrf77nvb8z",
+          "status": 200,
+          "sha256": "ad4f2056597606352aee376f7a1df49934b9dbde4d4729a3a883279375898927"
+        }
+      ],
+      "finding": "声音模型处理结果。"
+    },
+    {
+      "key": "10.17632/dms8vyw4j9",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/dms8vyw4j9",
+          "status": 200,
+          "sha256": "d57575cb870fa6eb2b7bde1cc8c299e966b6a40c44236e55d8b9a448027f4bef"
+        }
+      ],
+      "finding": "既有数据仓库整合。"
+    },
+    {
+      "key": "10.5256/f1000research.16688.d226331",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.datacite.org/dois/10.5256/f1000research.16688.d226331",
+          "status": 404,
+          "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b",
+          "error": "HTTPError"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.5256/f1000research.16688.d226331",
+          "status": 200,
+          "sha256": "f9c1f1b289165e42373b8f30e003bafc3bb842366b4a4fc9944e219c5e8a9a3f"
+        }
+      ],
+      "finding": "注册条目，原始导联和人工事件待证。"
+    },
+    {
+      "key": "10.5281/zenodo.7703321",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/7703321",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://zenodo.org/api/records/7703321/files",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.7703321",
+          "status": 200,
+          "sha256": "248729febe247d9f8435e38c3f645457adcd16d68521cedac5d9fc9687123f1b"
+        }
+      ],
+      "finding": "已登记 APNIWAVE。1,011 个雷达短片段。"
+    },
+    {
+      "key": "10.5281/zenodo.25014508",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/25014508",
+          "status": 200,
+          "sha256": "875251dcd397b5dc9a61161fd709d624a33546631ca531b8588f793cd1cee9de"
+        }
+      ],
+      "finding": "模型文件。"
+    },
+    {
+      "key": "10.17632/k3fv9m999b",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/k3fv9m999b",
+          "status": 200,
+          "sha256": "6952fe4b0fc19599770eacb96d9fb2ac84661184775ccb9d9255378d8839c9db"
+        }
+      ],
+      "finding": "范围综述。"
+    },
+    {
+      "key": "10.5281/zenodo.21039202",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/21039202",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://zenodo.org/api/records/21039202/files",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.21039202",
+          "status": 200,
+          "sha256": "9b7bf75429c9ad494a3ec90eb7ac21514a73085680c6c2f8a6df8052af3e7d7f"
+        }
+      ],
+      "finding": "仅注册元数据，未拿到清单。"
+    },
+    {
+      "key": "10.7910/dvn/f1vwdf",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.datacite.org/dois/10.7910/dvn/f1vwdf",
+          "status": 200,
+          "sha256": "85a8bbd4e856680507a6c388d7e3e02aa4833e9013309f75259b25156849e1b1"
+        }
+      ],
+      "finding": "数字健康访谈研究。"
+    },
+    {
+      "key": "10.5281/zenodo.22779426",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/22779426",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://zenodo.org/api/records/22779426/files",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.22779426",
+          "status": 200,
+          "sha256": "f7a7ac9e8288ab3760990bfc6b0fc70a2b7a760a6a853c711ef599045a5f9bf5"
+        }
+      ],
+      "finding": "系统综述附件。"
+    },
+    {
+      "key": "10.17632/53c6zzvhdw",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://data.mendeley.com/public-api/datasets/53c6zzvhdw",
+          "status": 200,
+          "sha256": "fa21079d8867c06472fc216afe638c90b1e0a5f57faa762061a727a93f56950b"
+        }
+      ],
+      "finding": "横断面调查。"
+    },
+    {
+      "key": "10.5281/zenodo.21451347",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/21451347",
+          "error": "ReadTimeout"
+        },
+        {
+          "url": "https://zenodo.org/api/records/21451347/files",
+          "status": 404,
+          "sha256": "065d91af06a01eb55620e8b4f41c6c760fa8ac3fef0a2a18123db62ba255cdd1",
+          "error": "HTTPError"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.21451347",
+          "status": 200,
+          "sha256": "cc50164dd26aebaeebbee6b102b013d28feae866864131226b068ed9208980d6"
+        }
+      ],
+      "finding": "健康问卷。"
+    },
+    {
+      "key": "10.5281/zenodo.22311446",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/22311446",
+          "status": 200,
+          "sha256": "de5f1ff8915f9a17560dfb5d5439720a24c5c6a81b1a897b5764f8250d43a594"
+        }
+      ],
+      "finding": "现有 APSAA 数据的派生成果。"
+    },
+    {
+      "key": "10.5281/zenodo.18163397",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://zenodo.org/api/records/18163397",
+          "status": 200,
+          "sha256": "4f3630fe66c01295e86ac65f1ba94163843de8b60279aa5d3e24229347f4b4b7"
+        }
+      ],
+      "finding": "汇总工作簿。"
+    },
+    {
+      "key": "10.6084/m9.figshare.31988655",
+      "normalized_for_lookup": true,
+      "requests": [
+        {
+          "url": "https://api.figshare.com/v2/articles/31988655",
+          "status": 200,
+          "sha256": "fce4881371e32cd45e3e8403e8a364d8cfdc1dd10f0038eefcda72415d00a996"
+        }
+      ],
+      "finding": "呼吸困难分类表格。"
+    }
+  ]
+}

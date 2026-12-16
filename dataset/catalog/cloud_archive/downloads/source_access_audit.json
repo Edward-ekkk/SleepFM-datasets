@@ -1,14 +1,14 @@
 {
   "review_date": "2026-12-14",
   "baseline_commit": "d0f448bb3cc5e13dc433b8b885d47137900757f4",
-  "source_count": 233,
+  "source_count": 234,
   "entry_counts": {
     "original_file": 89,
-    "published_attachment": 111,
+    "published_attachment": 112,
     "processed_file": 28,
     "file_directory": 5
   },
-  "preferred_urls_not_previously_in_source_readme": 205,
+  "preferred_urls_not_previously_in_source_readme": 206,
   "verification": "Anonymous access to the indicated file bytes or file index, including file-level examples for directory entries. Partial HTTP reads verify routing and content type; they are not full-file integrity checks.",
   "rows": [
     {
@@ -6453,6 +6453,36 @@
       "other_checked_links": [],
       "provider_reference": "https://zenodo.org/records/6642860",
       "project_pointer": "dataset/catalog/two_tier/round114/sources.json"
+    },
+    {
+      "source_id": "CHINA_NIGHT_RESP_PARAMETERS",
+      "readme": "dataset/partially_compatible/CHINA_NIGHT_RESP_PARAMETERS/README.md",
+      "kind": "published_attachment",
+      "link_hosting": "provider",
+      "label": "夜间呼吸参数 V2 工作簿",
+      "url": "https://data.mendeley.com/public-files/datasets/fks5wd8cp4/files/3fc2bba8-c110-40a1-885a-1de0e785d1a5/file_downloaded",
+      "access_check": {
+        "status": 200,
+        "format": "XLSX",
+        "bytes": 26825,
+        "sha256_complete": "ddffcac5df6c9b01900b96f375a628d5af99c64c13c2a50b08d2739474db45d1"
+      },
+      "scope": "可比较夜间通气量、呼吸率和血氧的群体趋势。没有个人整夜波形、胸腹带或人工暂停和低通气起止时间。",
+      "already_had_this_exact_url": false,
+      "other_checked_links": [
+        {
+          "label": "V1 原表",
+          "url": "https://data.mendeley.com/public-files/datasets/fks5wd8cp4/files/802c7443-b6ca-479e-b68d-71919320b418/file_downloaded",
+          "check": {
+            "status": 200,
+            "format": "XLSX",
+            "bytes": 19428,
+            "sha256_complete": "b2206f87d39f4bee34342c67b6216c8b811fc64651d199083a815b7a9bd933af"
+          }
+        }
+      ],
+      "provider_reference": "https://data.mendeley.com/datasets/fks5wd8cp4/2",
+      "project_pointer": "dataset/catalog/two_tier/round117/parameters.json"
     }
   ],
   "incremental_review": {
@@ -6745,5 +6775,13 @@
       "DC-0af8d7635918"
     ],
     "scope": "One complete EDF+C verified against the publisher MD5, and a header-only sample from a previously registered study. No new event supervision."
+  },
+  "round117": {
+    "date": "2026-12-16",
+    "prior_index_commit": "1a8ecbad10b927eb73afaaa5694087cc96d48348",
+    "new_source_access_entries": [
+      "CHINA_NIGHT_RESP_PARAMETERS"
+    ],
+    "scope": "Two complete XLSX versions from a single study, checked against publisher hashes. Group trends only. No new adult event-supervised nights."
   }
 }

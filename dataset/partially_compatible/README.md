@@ -2,9 +2,11 @@
 
 本目录保留不满足全部标准的来源。**部分符合不等于可直接训练**；还包括待核线索、受限来源和非数据搜索命中，分别标注，不能把文件夹数当数据集数或 sample 数。
 
-归档保留 4,124 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
+归档保留 4,125 张来源卡片，含已有数据、研究说明、受限入口和镜像。[四个临床和设备来源的原始记录可用性](../catalog/two_tier/round054/README.md) · [同夜床垫、鼻压监测与设备故障](../catalog/two_tier/round049/README.md) · [同夜双气流与可下载的 AHI](../catalog/two_tier/round048/README.md) · [注册试验与已取得资料](../catalog/two_tier/round047/README.md) · [双气流真实缺损](../catalog/two_tier/round046/README.md)
 
-[第 116 批同键对照与 Dryad 文件核查](../catalog/two_tier/round116/README.md) · 1,108 条候选的 1,123 组同键对照全部找回。同夜版本只计一次。Dryad 核对 48 个 DOI 和 21 份文件清单。严格新增 0 条，当前为 0/2,000。[最新逐条清单](../catalog/two_tier/round114/progress.csv) · [233 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+[第 117 批公开来源与双气流核查](../catalog/two_tier/round117/README.md) · 新增 1 个群体趋势来源。BOAS 有 19 个双气流夜，来自 12 人，缺人工呼吸事件。新增 2,795,167 个时间偏移的复核未触发新告警。严格新增 0 条，当前为 0/2,000。[最新逐条清单](../catalog/two_tier/round114/progress.csv) · [234 个来源的下载索引](../catalog/cloud_archive/downloads/source_links.md)
+
+[第 116 批同键对照与 Dryad 文件核查](../catalog/two_tier/round116/README.md) · 1,108 条候选的 1,123 组同键对照全部找回。同夜版本只计一次。Dryad 核对 48 个 DOI 和 21 份文件清单。严格新增 0 条，当前为 0/2,000。[第 116 批沿用的逐条清单](../catalog/two_tier/round114/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 
 [第 115 批检索结果与去重告警复核](../catalog/two_tier/round115/README.md) · 核对 41 个研究条目，未增加可计数的成人原始夜。12 对告警可追溯到恒值片段的检索误报，另有 56 对连续性缺口仍待补证。严格准入 0/2,000 条。[第 115 批沿用的逐条清单](../catalog/two_tier/round114/progress.csv) · [下载索引](../catalog/cloud_archive/downloads/source_links.md)
 

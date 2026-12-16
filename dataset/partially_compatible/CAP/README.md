@@ -1,5 +1,9 @@
 # CAP Sleep Database
 
+## [第 117 批核对](../../catalog/two_tier/round117/README.md)
+
+[IEEE DataPort 的同名登记](https://doi.org/10.21227/cs4x-ns34)说明数据来自 PhysioNet CAP。该页面访问受限，本次由 DOI 注册元数据核对。没有新的独立采集证据。 本批未新增严格准入记录。
+
 ## [第 110 批核对](../../catalog/two_tier/round110/README.md)
 
 [mrpheus v0.3.0 发布包](https://zenodo.org/records/25017674)内另有本库 40 分钟 EDF 节选。TORACE 和 ADDOME 都是 64 Hz，SAO2 是 1 Hz，通道表没有独立气流。节选未另计。[头部检查](../../catalog/two_tier/round110/read_examples.py) 本批未新增严格准入记录。
