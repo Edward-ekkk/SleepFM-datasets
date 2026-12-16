@@ -16,10 +16,12 @@
     "APNIWAVE",
     "APSAA_ACOUSTIC_DERIVATIVE_22311447",
     "GH142-BOAS_NEMAR",
-    "CHINA_NIGHT_RESP_PARAMETERS"
+    "CHINA_NIGHT_RESP_PARAMETERS",
+    "PSG_IPA",
+    "respiration_insomnia"
   ],
   "separate_from_record_count": true,
-  "verification": "公开参考的新增时移已复核。优先查明 56 对连续性缺口的参考原件和导出时钟，包括 PSG-IPA 和 Respiration in insomnia 的屏蔽范围。按原准入要求核清训练参考覆盖与同人身份，记录哪些候选可单独解除保留。核对土耳其 33 份记录的身份、时钟和人工事件。",
+  "verification": "已定位 56 对连续性缺口的屏蔽范围。仅在新增原件或独立时钟证据可补足时重查，保持原去重条件。按原准入要求核清训练参考覆盖与同人身份，记录哪些候选可单独解除保留。核对土耳其 33 份记录的身份、时钟和人工事件。",
   "reviewed_batches": [
     0,
     1,
@@ -65,5 +67,7 @@
   "source_ledgers_unchanged": false,
   "same_key": "../round116/pairs.csv",
   "new_offsets": "delta.json",
-  "per_query": "delta.csv"
+  "per_query": "delta.csv",
+  "support": "support.json",
+  "mask_check": "check_support.py"
 }

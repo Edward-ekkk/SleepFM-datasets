@@ -1,5 +1,9 @@
 # Respiration in insomnia: fully night-time respiratory signals in sleep state misperception and psycho-physiological
 
+## [第 117 批连续性核对](../../catalog/two_tier/round117/README.md)
+
+normal_04 的 1,057 个未决时移均有超过 1 小时的重叠。最长未屏蔽双路片段为 589.56 秒，仍短于去重要求的 600 秒。跨通道时钟仍待核实。 未改模型输入与准入规则。
+
 ## [第 115 批核对](../../catalog/two_tier/round115/README.md)
 
 本来源作为参考时，1 对比较有连续性缺口。1,057 个原时移经逐段双精度计算仍需核对。保留以前的未屏蔽信号试算和原时间轴，尚未据此放行或删除记录。
