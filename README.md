@@ -1,5 +1,7 @@
 # SleepFM 数据来源与模型适配目录
 
+[公开睡眠与呼吸信号目录](dataset/catalog/public_signals/README.md) · 2026 年 12 月 18 日按采集项目与实验归并，收录 278 个公开信号来源，其中 95 个涉及睡眠或夜间监测。[214 个来源核到文件响应](dataset/catalog/public_signals/file_checked.csv)，其余依据目录和来源说明收录。可单独查看[原始信号](dataset/catalog/public_signals/raw.csv)、[处理后信号](dataset/catalog/public_signals/processed.csv)及[处理状态待核](dataset/catalog/public_signals/unclear.csv)。历史睡眠时长和人工标注筛选共 [13 个来源、1,417 条记录](dataset/catalog/public_signals/screened.csv)，训练准入另行核定。
+
 [第 119 批双气流检索与临床附表](dataset/catalog/two_tier/round119/README.md) · 新增 2 个部分符合来源，公开材料为 3 份临床附表，未提供逐夜四路波形和人工事件。历史候选 1,108 条，严格终审 0/2,000。[241 个来源的下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
 
 [第 118 批监督窗口复算和设备对照](dataset/catalog/two_tier/round118/README.md) · 新增 5 个部分符合来源。按原文件重算 1,108 份候选窗口计划，共 2,614,494 个可监督窗口，267,744 个阳性。仍有 46 条涉及参考信号缺口，全部候选保留原终审状态。严格新增 0 条，累计 0/2,000。[逐条监督清单](dataset/catalog/two_tier/round118/candidates.csv) · [下载索引](dataset/catalog/cloud_archive/downloads/source_links.md)
